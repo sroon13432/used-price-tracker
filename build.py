@@ -24,8 +24,11 @@ BASE_URL = os.environ.get("SITE_BASE_URL", "https://sroon13432.github.io/used-pr
 SITE_NAME = "중고시세 랩"
 PARTNERS_ID = "AF8120266"
 
-CATEGORY_ORDER = ["pc-part", "apple", "camera", "console"]
-CATEGORY_ICON = {"pc-part": "🧩", "apple": "🍎", "camera": "📷", "console": "🎮"}
+CATEGORY_ORDER = ["pc-part", "apple", "phone", "laptop", "tablet", "camera", "console", "audio"]
+CATEGORY_ICON = {"pc-part": "🧩", "apple": "🍎", "phone": "📱", "laptop": "💻",
+                 "tablet": "📲", "camera": "📷", "console": "🎮", "audio": "🎧"}
+CATEGORY_SLUG = {"pc-part": "pc-parts", "apple": "apple", "phone": "phones", "laptop": "laptops",
+                 "tablet": "tablets", "camera": "cameras", "console": "consoles", "audio": "audio"}
 
 
 # ---------------------------------------------------------------- helpers
@@ -191,12 +194,13 @@ p{margin:8px 0}
 .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-size:14px;
 color:var(--sub);cursor:pointer}
 .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip .cnt{opacity:.5;font-size:12px;margin-left:2px}
 input.search{flex:1;min-width:180px;border:1px solid var(--line);background:#fff;border-radius:10px;
 padding:10px 14px;font-size:15px;font-family:inherit}
 select.sort{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;font-size:14px;font-family:inherit}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin:8px 0 40px}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;
-color:inherit;transition:.15s ease}
+color:inherit;transition:.15s ease;content-visibility:auto;contain-intrinsic-size:auto 200px}
 .card:hover{border-color:#c9d3ff;box-shadow:0 6px 22px rgba(20,80,255,.07);text-decoration:none}
 .card .cat{font-size:12px;color:var(--sub)}
 .card .name{font-size:17px;font-weight:750;margin:4px 0 12px;letter-spacing:-.01em}
@@ -328,6 +332,11 @@ def render_index(models, collected_at):
     avg_disc = [m["discount"] for m in models if m["discount"] is not None]
     avg = round(sum(avg_disc) / len(avg_disc)) if avg_disc else None
 
+    cats = [c for c in CATEGORY_ORDER if any(m["category"] == c for m in models)]
+    chips = "\n ".join(
+        f'<button class="chip" data-cat="{c}">{CATEGORY_ICON[c]} {esc(next(m["category_name"] for m in models if m["category"] == c))}'
+        f' <span class="cnt">{sum(1 for m in models if m["category"] == c)}</span></button>'
+        for c in cats)
     cards = []
     for m in sorted(models, key=lambda x: (CATEGORY_ORDER.index(x["category"]), x["name"])):
         st = m["stats"]
@@ -367,7 +376,7 @@ def render_index(models, collected_at):
         "@graph": [
             {"@type": "WebSite", "name": SITE_NAME, "url": BASE_URL,
              "inLanguage": "ko-KR",
-             "description": "IT·PC부품·카메라·애플기기 중고 시세와 새제품 최저가를 함께 보여주는 페이지"},
+             "description": "PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향 중고 시세와 새제품 최저가를 함께 보여주는 페이지"},
             {"@type": "ItemList", "name": "기기별 중고 시세",
              "numberOfItems": len(models),
              "itemListElement": [
@@ -379,14 +388,14 @@ def render_index(models, collected_at):
     }
 
     html = head(f"{SITE_NAME} — 기기별 중고 시세와 새제품 최저가 비교",
-                "번개장터 실제 매물로 계산한 IT·PC부품·카메라·애플기기 중고 시세(중앙값·범위·표본)와 다나와 새제품 최저가를 한눈에 비교합니다.",
+                "번개장터 실제 매물로 계산한 PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향 중고 시세(중앙값·범위·표본)와 다나와 새제품 최저가를 한눈에 비교합니다.",
                 BASE_URL, jsonld)
     html += f"""<section class="hero"><div class="wrap">
 <h1>중고로 살까, 새 걸 살까?<br>기기별 중고 시세부터 확인하세요</h1>
 <p class="lead">번개장터에 실제로 올라온 매물을 모아 중앙값·분포·표본 수를 계산하고, 다나와 새제품 최저가와 나란히 붙였습니다.
 부품만 파는 글·매입글·PC 본체 묶음은 걸러내고 순수한 기기 호가만 셉니다.</p>
 <div class="stats">
- <div class="stat"><div class="k">추적 기기</div><div class="v">{len(models)}종</div><div class="d">PC부품·애플·카메라·콘솔</div></div>
+ <div class="stat"><div class="k">추적 기기</div><div class="v">{len(models)}종</div><div class="d">{len(cats)}개 카테고리</div></div>
  <div class="stat"><div class="k">분석에 쓴 중고 매물</div><div class="v">{total_used:,}건</div><div class="d">수집 {total_listings:,}건에서 필터링</div></div>
  <div class="stat"><div class="k">새제품 대비 평균 할인</div><div class="v">{f'{avg}%' if avg is not None else '—'}</div><div class="d">새제품가 확인 {len(avg_disc)}종 기준</div></div>
  <div class="stat"><div class="k">데이터 갱신</div><div class="v">{collected_at.strftime('%m/%d %H:%M')}</div><div class="d">KST · 번개장터·다나와</div></div>
@@ -394,11 +403,8 @@ def render_index(models, collected_at):
 </div></section>
 <main class="wrap" id="models">
 <div class="toolbar">
- <button class="chip on" data-cat="all">전체</button>
- <button class="chip" data-cat="pc-part">🧩 PC 부품</button>
- <button class="chip" data-cat="apple">🍎 애플 기기</button>
- <button class="chip" data-cat="camera">📷 카메라</button>
- <button class="chip" data-cat="console">🎮 콘솔/게임</button>
+ <button class="chip on" data-cat="all">전체 {len(models)}</button>
+{chips}
  <input class="search" id="q" type="search" placeholder="기기 이름으로 찾기 (예: 4060, 맥북, 스위치)" aria-label="기기 검색">
  <select class="sort" id="sort" aria-label="정렬">
   <option value="name">이름순</option>
@@ -621,13 +627,13 @@ def render_about(models, collected_at, np_raw):
 <p class="lead">이 사이트의 숫자는 실제 공개 매물에서 계산합니다. 방문자 수, 리뷰, 매물을 지어내지 않습니다.</p>
 <h2>1. 무엇을 모으나</h2>
 <p>번개장터 공개 검색 결과에서 <strong>제목·가격·판매상태·등록시각·원문 링크</strong>를 수집합니다.
-검색어당 최대 4페이지, 요청 사이 1.6~2.4초 간격을 두고 순차로 가져옵니다(한 번에 몰아치지 않습니다).</p>
+모델별 검색어당 최대 2페이지(60건×2), 요청 사이 0.3~0.5초 간격을 두고 순차로 가져옵니다(한 번에 몰아치지 않습니다).</p>
 <h2>2. 무엇을 빼나</h2>
 <ul>
 <li><strong>부품·주변기기 글</strong>: 쿨러, 케이스, 박스만, 빈박스, 설명서, 케이블, 스트랩, 필름 등</li>
 <li><strong>매입·구매 글</strong>: 매입, 삽니다, 구합니다, 구매글, 렌탈·대여</li>
 <li><strong>다른 모델·묶음</strong>: 예) RTX 4060 검색에서 4060 Ti, PC 본체·노트북, 게이밍 PC</li>
-<li><strong>정상 범위를 벗어난 호가</strong>: 모델별 허용 범위(예: 4060 그래픽카드 15만~70만원) 밖</li>
+<li><strong>정상 범위를 벗어난 호가</strong>: 모델별 허용 범위(예: 4060 그래픽카드 9만~70만원) 밖</li>
 </ul>
 <p>미개봉·새제품 표기 매물과 상위 구성(512GB·16GB 등) 매물은 목록에는 남기지만 <strong>중고 시세 통계에서는 제외</strong>합니다.
 중앙값·평균·사분위는 남은 중고 매물로만 계산하고, 사분위에서 1.5 IQR을 벗어난 극단값은 통계에서 한 번 더 제외합니다.</p>
