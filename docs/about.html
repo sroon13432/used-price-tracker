@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데이터 수집 방법과 한계 — 중고시세 랩</title>
+<meta name="description" content="번개장터 매물 수집 방식, 이상치 필터 기준, 다나와 새제품 최저가 확인 방식과 이 사이트가 하지 않는 것.">
+<link rel="canonical" href="https://sroon13432.github.io/used-price-tracker/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="중고시세 랩">
+<meta property="og:title" content="데이터 수집 방법과 한계 — 중고시세 랩">
+<meta property="og:description" content="번개장터 매물 수집 방식, 이상치 필터 기준, 다나와 새제품 최저가 확인 방식과 이 사이트가 하지 않는 것.">
+<meta property="og:url" content="https://sroon13432.github.io/used-price-tracker/about.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="데이터 수집 방법과 한계 — 중고시세 랩">
+<meta name="twitter:description" content="번개장터 매물 수집 방식, 이상치 필터 기준, 다나와 새제품 최저가 확인 방식과 이 사이트가 하지 않는 것.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">중고시세<span>랩</span></a>
+<nav class="top">
+<a href="index.html#models">기기별 시세</a>
+<a href="about.html">데이터 안내</a>
+</nav>
+</div></header>
+<main class="wrap">
+<h1>데이터 수집 방법과 한계</h1>
+<p class="lead">이 사이트의 숫자는 실제 공개 매물에서 계산합니다. 방문자 수, 리뷰, 매물을 지어내지 않습니다.</p>
+<h2>1. 무엇을 모으나</h2>
+<p>번개장터 공개 검색 결과에서 <strong>제목·가격·판매상태·등록시각·원문 링크</strong>를 수집합니다.
+검색어당 최대 4페이지, 요청 사이 1.6~2.4초 간격을 두고 순차로 가져옵니다(한 번에 몰아치지 않습니다).</p>
+<h2>2. 무엇을 빼나</h2>
+<ul>
+<li><strong>부품·주변기기 글</strong>: 쿨러, 케이스, 박스만, 빈박스, 설명서, 케이블, 스트랩, 필름 등</li>
+<li><strong>매입·구매 글</strong>: 매입, 삽니다, 구합니다, 구매글, 렌탈·대여</li>
+<li><strong>다른 모델·묶음</strong>: 예) RTX 4060 검색에서 4060 Ti, PC 본체·노트북, 게이밍 PC</li>
+<li><strong>정상 범위를 벗어난 호가</strong>: 모델별 허용 범위(예: 4060 그래픽카드 15만~70만원) 밖</li>
+</ul>
+<p>미개봉·새제품 표기 매물과 상위 구성(512GB·16GB 등) 매물은 목록에는 남기지만 <strong>중고 시세 통계에서는 제외</strong>합니다.
+중앙값·평균·사분위는 남은 중고 매물로만 계산하고, 사분위에서 1.5 IQR을 벗어난 극단값은 통계에서 한 번 더 제외합니다.</p>
+<h2>3. 새제품 최저가는 어떻게 확인하나</h2>
+<p>다나와 통합검색 인기상품순 결과에서 해당 모델의 새제품 최저가와 판매 몰 수를 확인해 기록합니다(확인 시각 표기).
+단종·재고 없음으로 판매처가 확인되지 않으면 <strong>가격을 비워 둡니다</strong>. 추정값을 넣지 않습니다.</p>
+<h2>4. 이 사이트가 하지 않는 것</h2>
+<ul>
+<li>방문자 수·리뷰·별점을 만들지 않습니다.</li>
+<li>체결가를 아는 것처럼 쓰지 않습니다. 표시 가격은 모두 <strong>판매 호가</strong>입니다.</li>
+<li>확인하지 않은 새제품 가격을 표시하지 않습니다.</li>
+</ul>
+<h2>5. 이번 수집 요약 (2026-12-08 01:57 KST)</h2>
+<table><thead><tr><th>모델</th><th style="text-align:right">수집</th><th style="text-align:right">중복 제거</th>
+<th style="text-align:right">필터 후</th><th style="text-align:right">통계 표본</th><th style="text-align:right">새제품 최저가</th></tr></thead>
+<tbody><tr><td>RTX 4060</td><td class='num'>158건</td><td class='num'>70건</td><td class='num'>10건</td><td class='num'>10건</td><td class='num'>970,200원</td></tr><tr><td>RTX 4070 SUPER</td><td class='num'>145건</td><td class='num'>93건</td><td class='num'>3건</td><td class='num'>3건</td><td class='num'>944,900원</td></tr><tr><td>맥북 에어 M2</td><td class='num'>106건</td><td class='num'>53건</td><td class='num'>36건</td><td class='num'>27건</td><td class='num'>1,390,000원</td></tr><tr><td>소니 RX10M3</td><td class='num'>173건</td><td class='num'>139건</td><td class='num'>1건</td><td class='num'>1건</td><td class='num'>—</td></tr><tr><td>소니 A7M3</td><td class='num'>173건</td><td class='num'>92건</td><td class='num'>58건</td><td class='num'>54건</td><td class='num'>1,600,000원</td></tr><tr><td>아이패드 에어 5</td><td class='num'>720건</td><td class='num'>468건</td><td class='num'>200건</td><td class='num'>162건</td><td class='num'>909,810원</td></tr><tr><td>애플워치 울트라 2</td><td class='num'>552건</td><td class='num'>183건</td><td class='num'>137건</td><td class='num'>120건</td><td class='num'>—</td></tr><tr><td>PS5 슬림</td><td class='num'>117건</td><td class='num'>102건</td><td class='num'>20건</td><td class='num'>19건</td><td class='num'>1,149,950원</td></tr><tr><td>스위치 OLED</td><td class='num'>480건</td><td class='num'>249건</td><td class='num'>163건</td><td class='num'>144건</td><td class='num'>422,810원</td></tr></tbody></table>
+<p class="note">누적 수집 2,624건 · 필터 후 628건 ·
+통계 사용 540건</p>
+<h2>6. 수집 도구</h2>
+<p>Python(<code>requests</code>) 수집 스크립트와 정적 사이트 빌더로 만들어졌습니다. 원본 응답은 <code>data/raw/</code>에 그대로 보관해,
+필터 기준을 바꾸면 언제든 같은 원본에서 통계를 다시 계산할 수 있습니다.</p>
+<p class="note">문의·정정 요청은 저장소 이슈로 남겨 주세요. 잘못된 가격을 발견하면 근거 링크와 함께 알려주시면 고칩니다.</p>
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>중고시세 랩</strong> — 번개장터 공개 매물을 직접 수집해 만든 중고 시세 비교 페이지입니다. 새제품 최저가는 다나와 통합검색 기준이며 확인 시각을 함께 표시합니다.</p>
+<p class="note">가격은 매물 호가(판매 등록가)이며 실제 거래 체결가는 아닙니다. 상품 상태·구성·지역에 따라 달라질 수 있습니다.
+본 페이지는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다.</p>
+<p class="note"><a href="about.html">수집 방법과 한계</a></p>
+</div></footer>
+</body>
+</html>

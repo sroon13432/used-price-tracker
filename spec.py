@@ -1,0 +1,167 @@
+# -*- coding: utf-8 -*-
+"""수집 대상 모델 정의.
+
+- q          : 번개장터 검색어(중복 제거 후 병합)
+- must       : 제목에 모두 있어야 하는 정규식
+- deny       : 제목에 있으면 제외(부품·박스·매입글·다른 모델·PC 완제품)
+- stats_deny : 매물 목록에는 남기되 시세 통계에서는 빼는 조건(상위 구성·한정판)
+- min/max    : 정상 중고 호가 범위(원). 벗어나면 완제품/오입력으로 보고 제외
+- new_query  : 새제품 최저가를 확인할 검색어(다나와)
+"""
+
+MODELS = [
+    {
+        "slug": "rtx-4060",
+        "name": "RTX 4060 8GB",
+        "short": "RTX 4060",
+        "category": "pc-part",
+        "category_name": "PC 부품",
+        "queries": ["RTX 4060", "RTX4060", "지포스 4060", "4060 그래픽카드", "4060 8GB"],
+        "must": [r"4060"],
+        "deny": [r"4060\s*ti", r"4060ti", r"노트북", r"데스크탑", r"데탑", r"고사양", r"본체",
+                 r"컴퓨터", r"컴터", r"조립", r"견적", r"완제품", r"\bpc\b", r"게이밍\s*pc",
+                 r"\b(i3|i5|i7|i9)\b", r"라이젠|ryzen|인텔\s*코어", r"미니\s*pc",
+                 r"쿨러", r"팬", r"써멀", r"수냉", r"브라켓", r"케이스", r"박스만", r"빈박스",
+                 r"설명서", r"케이블", r"어댑터", r"파워", r"리퍼", r"벌크", r"판매완료", r"거래완료"],
+        "min": 150000, "max": 700000,
+        "new_query": "지포스 RTX 4060 8GB",
+    },
+    {
+        "slug": "rtx-4070-super",
+        "name": "RTX 4070 SUPER 12GB",
+        "short": "RTX 4070 SUPER",
+        "category": "pc-part",
+        "category_name": "PC 부품",
+        "queries": ["RTX 4070 SUPER", "RTX 4070 슈퍼", "4070 SUPER", "4070 슈퍼 그래픽카드"],
+        "must": [r"4070", r"super|슈퍼"],
+        "deny": [r"4070\s*ti", r"4070ti", r"\bti\b", r"노트북", r"데스크탑", r"데탑", r"고사양",
+                 r"본체", r"컴퓨터", r"컴터", r"조립", r"견적", r"완제품", r"\bpc\b",
+                 r"게이밍\s*pc", r"\b(i3|i5|i7|i9)\b", r"라이젠|ryzen|인텔\s*코어",
+                 r"쿨러", r"팬", r"써멀", r"수냉", r"브라켓", r"케이스", r"박스만", r"빈박스",
+                 r"설명서", r"케이블", r"어댑터", r"파워", r"리퍼", r"벌크", r"판매완료", r"거래완료"],
+        "min": 500000, "max": 1400000,
+        "new_query": "지포스 RTX 4070 SUPER",
+    },
+    {
+        "slug": "macbook-air-m2",
+        "name": "맥북 에어 M2 13인치 (8GB/256GB)",
+        "short": "맥북 에어 M2",
+        "category": "apple",
+        "category_name": "애플 기기",
+        "queries": ["맥북 에어 M2", "맥북에어 M2"],
+        "must": [r"에어|air", r"m2"],
+        "deny": [r"맥북\s*프로", r"macbook\s*pro", r"15\s*인치", r"15\.6", r"16\s*인치", r"14\s*인치",
+                 r"아이맥", r"맥\s*미니", r"케이스", r"파우치", r"거치대", r"어댑터", r"충전기",
+                 r"도킹", r"부품", r"팜", r"고장", r"파손", r"액정", r"박스만", r"빈박스", r"상판",
+                 r"키캡", r"판매완료", r"거래완료"],
+        "stats_deny": [r"512", r"1tb", r"16gb", r"16g", r"24g", r"24gb"],
+        "min": 400000, "max": 1600000,
+        "new_query": "애플 맥북에어 M2 13 8GB 256GB",
+    },
+    {
+        "slug": "sony-rx10m3",
+        "name": "소니 DSC-RX10M3",
+        "short": "소니 RX10M3",
+        "category": "camera",
+        "category_name": "카메라",
+        "queries": ["RX10M3", "RX10 3", "DSC RX10 3", "소니 RX10 3", "RX10 III"],
+        "must": [r"rx10\s*[-ㅡ]?\s*(m3|iii)\b|rx10\s*3"],
+        "deny": [r"rx10\s*m4", r"rx10m4", r"rx10\s*iv", r"rx10\s*m2", r"rx10m2", r"rx10\s*ii",
+                 r"rx100", r"렌즈만", r"배터리", r"충전기", r"케이스", r"스트랩", r"액세서리",
+                 r"삼각대", r"부품", r"고장", r"수리",
+                 r"휠|타이어|PCD|\d+인치\s*(휠|타이어)|블랙폴리쉬"],
+        "min": 300000, "max": 1600000,
+        "new_query": "소니 DSC-RX10M3",
+    },
+    {
+        "slug": "sony-a7m3",
+        "name": "소니 A7 III (A7M3) 바디",
+        "short": "소니 A7M3",
+        "category": "camera",
+        "category_name": "카메라",
+        "queries": ["A7M3", "소니 A7M3", "A7 III"],
+        "must": [r"a7\s*[-\s]?(m3|iii)\b|a7\s*3\b"],
+        "deny": [r"a7\s*m4", r"a7m4", r"a7\s*iv", r"a7\s*m2", r"a7m2", r"a7\s*c\b", r"a7c",
+                 r"a7r", r"a7s", r"렌즈만", r"렌즈\s*킷", r"배터리", r"충전기", r"케이스",
+                 r"스트랩", r"삼각대", r"리그", r"부품", r"고장", r"수리",
+                 r"휠|타이어|PCD"],
+        "min": 500000, "max": 2500000,
+        "new_query": "소니 A7M3 바디",
+    },
+    {
+        "slug": "ipad-air-5",
+        "name": "아이패드 에어 5세대 (64GB Wi-Fi)",
+        "short": "아이패드 에어 5",
+        "category": "apple",
+        "category_name": "애플 기기",
+        "queries": ["아이패드 에어 5", "아이패드 에어5", "아이패드 에어 5세대"],
+        "must": [r"에어|air", r"5|5세대"],
+        "deny": [r"에어\s*6", r"에어6", r"air\s*6", r"아이패드\s*프로", r"아이패드\s*미니", r"미니\s*6",
+                 r"케이스", r"커버", r"필름", r"펜슬", r"팬슬", r"키보드", r"어프", r"파우치",
+                 r"거치대", r"보호", r"그립", r"셀룰러", r"부품", r"고장", r"파손", r"액정",
+                 r"판매완료", r"거래완료"],
+        "stats_deny": [r"256", r"256g", r"512"],
+        "min": 200000, "max": 900000,
+        "new_query": "애플 아이패드 에어 5세대 64GB Wi-Fi",
+    },
+    {
+        "slug": "apple-watch-ultra-2",
+        "name": "애플워치 울트라 2 (49mm)",
+        "short": "애플워치 울트라 2",
+        "category": "apple",
+        "category_name": "애플 기기",
+        "queries": ["애플워치 울트라 2", "애플워치 울트라2", "애플 워치 울트라 2"],
+        "must": [r"울트라|ultra", r"울트라\s*2|ultra\s*2|울트라2|ultra2"],
+        "deny": [r"갤럭시|삼성|galaxy", r"울트라\s*[34]", r"울트라\s*1|울트라1", r"\bse\b",
+                 r"시리즈\s*\d+", r"스트랩만", r"밴드만", r"케이스", r"보호\s*필름", r"충전기",
+                 r"거치대", r"부품", r"고장", r"판매완료", r"거래완료"],
+        "min": 300000, "max": 1200000,
+        "new_query": "애플워치 울트라 2 49mm",
+    },
+    {
+        "slug": "ps5-slim",
+        "name": "PS5 슬림 디스크 에디션",
+        "short": "PS5 슬림",
+        "category": "console",
+        "category_name": "콘솔/게임",
+        "queries": ["PS5 슬림", "플스5 슬림", "PS5 slim"],
+        "must": [r"ps5|플스\s*5|플레이스테이션\s*5", r"슬림|slim"],
+        "deny": [r"프로", r"\bpro\b", r"디지털", r"게임\s*타이틀", r"패드만", r"듀얼센스", r"컨트롤러",
+                 r"거치대", r"케이스", r"쿨러", r"\bssd\b", r"부품", r"고장", r"수리", r"칩",
+                 r"판매완료", r"거래완료"],
+        "stats_deny": [r"30주년", r"한정판", r"스페셜"],
+        "min": 300000, "max": 1000000,
+        "new_query": "플레이스테이션5 슬림 디스크",
+    },
+    {
+        "slug": "switch-oled",
+        "name": "닌텐도 스위치 OLED",
+        "short": "스위치 OLED",
+        "category": "console",
+        "category_name": "콘솔/게임",
+        "queries": ["닌텐도 스위치 OLED", "스위치 OLED"],
+        "must": [r"스위치|switch", r"oled"],
+        "deny": [r"라이트", r"\blite\b", r"스위치\s*2", r"switch\s*2", r"조이콘만", r"게임\s*칩",
+                 r"타이틀", r"소프트", r"칩\s*정식", r"케이스", r"파우치", r"필름", r"거치대",
+                 r"충전기", r"본체", r"부품", r"고장", r"수리", r"판매완료", r"거래완료"],
+        "min": 120000, "max": 450000,
+        "new_query": "닌텐도 스위치 OLED",
+    },
+]
+
+CATEGORY_LABELS = {
+    "pc-part": "PC 부품",
+    "apple": "애플 기기",
+    "camera": "카메라",
+    "console": "콘솔/게임",
+}
+
+# 새제품/미개봉 표기 — 매물 목록에는 남기되 중고 시세 통계에서는 제외한다.
+NEW_WORDS = [r"미개봉", r"새제품", r"새상품", r"신품", r"새삥", r"미사용", r"개봉\s*만"]
+
+# 매입·구매글·렌탈·거래완료 등 '매물이 아닌 글'은 모든 모델에서 제외한다.
+GLOBAL_DENY = [
+    r"매입", r"삽니다", r"삽니당", r"사요", r"구매글", r"구매합니다", r"구매\s*원",
+    r"구매하고", r"구해요", r"구합니다", r"구함", r"대여", r"렌탈", r"임대", r"교환",
+    r"판매완료", r"판완", r"거래완료", r"판매\s*종료", r"나눔",
+]
