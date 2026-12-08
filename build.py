@@ -325,17 +325,18 @@ select.sort:hover{border-color:#C7D6FB}
 .ph .note{margin:0}
 
 /* gauge */
-.gauge{margin-top:24px}
-.gwrap{position:relative;margin-top:22px}
+.gauge{margin-top:16px}
+.gwrap{position:relative;margin-top:36px}
 .gtrack{display:flex;height:12px;border-radius:999px;overflow:hidden;background:#F0F2F5}
 .gseg{height:100%}
 .gseg.a{background:#A9E6C9}
 .gseg.b{background:#C3D6FE}
 .gseg.c{background:#F8D8A4}
-.gmark{position:absolute;top:-7px;bottom:-7px;width:2px;margin-left:-1px;background:var(--ink);
+.gmark{position:absolute;top:-5px;bottom:-5px;width:2px;margin-left:-1px;background:var(--ink);
   border-radius:2px}
-.gmark::before{content:"";position:absolute;left:50%;top:-4px;width:9px;height:9px;margin-left:-4.5px;
-  border-radius:50%;background:var(--ink)}
+.gmark b{position:absolute;left:50%;bottom:calc(100% + 7px);transform:translateX(-50%);
+  padding:2px 8px;border-radius:7px;background:var(--ink);color:#fff;font-size:11.5px;font-weight:700;
+  letter-spacing:-.02em;white-space:nowrap}
 .glabels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:16px}
 .glabels > div:nth-child(2){text-align:center}
 .glabels > div:nth-child(3){text-align:right}
@@ -783,11 +784,11 @@ def gauge_html(m):
   <div class="gtrack"><span class="gseg a" style="width:{a:.1f}%"></span>\
 <span class="gseg b" style="width:{max(b-a,0):.1f}%"></span>\
 <span class="gseg c" style="width:{max(100-b,0):.1f}%"></span></div>
-  <span class="gmark" style="left:{mid:.1f}%"></span>
+  <span class="gmark" style="left:{mid:.1f}%"><b>평균 {man(med)}</b></span>
  </div>
  <div class="glabels">
   <div class="a"><b>{man(p25)} 이하</b><span>급매 · 먼저 연락할 가격</span></div>
-  <div class="b"><b>{man(med)}</b><span>평균 시세 · 표본 {n}건의 가운데 값</span></div>
+  <div class="b"><b>평균 시세</b><span>표본 {n}건의 가운데 값</span></div>
   <div class="c"><b>{man(upper)} 이상</b><span>비쌈 · 새제품이 나은 구간</span></div>
  </div>
 </div>"""
@@ -895,7 +896,7 @@ def render_model(m, models, collected_at):
         table = '<div class="rows">' + "".join(rows) + "</div>"
     else:
         table = '<p class="note" style="margin-top:10px">최근 매물 표본이 없습니다.</p>'
-    listings_note = (f"판매 호가 · {len(m['recent'])}건" if not ins
+    listings_note = ("판매 호가" if not ins
                      else f"표본 3건 미만 · 호가만 {len(m['recent'])}건")
 
     faq_html = ""
