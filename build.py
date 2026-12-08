@@ -10,6 +10,7 @@
 원칙: 화면에 넣는 모든 숫자는 수집 원본에서 계산한 값이거나 출처가 적힌 값이다.
 가짜 방문자 수·가짜 리뷰·가짜 매물은 만들지 않는다.
 """
+import hashlib
 import json
 import math
 import os
@@ -691,6 +692,9 @@ APP_JS = r"""
 })();
 """
 
+CSS_VER = hashlib.md5(STYLE.encode("utf-8")).hexdigest()[:8]
+JS_VER = hashlib.md5(APP_JS.encode("utf-8")).hexdigest()[:8]
+
 BRAND_MARK = """<svg class="mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#mg)"/><path d="M7.2 21.6l5.3-6.3 4.1 3.1 6.8-9.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23.4" cy="9" r="1.9" fill="#fff" opacity=".92"/></svg>"""
 
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
@@ -741,7 +745,7 @@ def head(title, desc, canonical, extra_jsonld=None, P="", active=""):
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="stylesheet" href="{P}style.css">{ld}
+<link rel="stylesheet" href="{P}style.css?v={CSS_VER}">{ld}
 </head>
 <body>
 <header class="site"><div class="wrap hd">
@@ -782,6 +786,7 @@ def footer(P, cats=None):
  <p>© {SITE_NAME} · 번개장터·다나와 공개 정보 기준 · 방문자 수·리뷰·매물을 지어내지 않습니다.</p>
 </div>
 </div></footer>
+<script src="{P}app.js?v={JS_VER}"></script>
 </body>
 </html>
 """
