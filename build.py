@@ -241,7 +241,9 @@ nav.top a.on{color:var(--ink);font-weight:700}
   -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar-in{display:flex;align-items:center;gap:12px;height:54px}
 .chips{display:flex;flex:1 1 auto;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0;
-  padding:2px;margin:-2px}
+  padding:2px;margin:-2px;
+  -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 24px),transparent 100%);
+  mask-image:linear-gradient(to right,#000 calc(100% - 24px),transparent 100%)}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;height:32px;padding:0 13px;border:1px solid var(--line2);border-radius:999px;
   background:#fff;font-family:inherit;font-size:13px;font-weight:600;color:var(--sub);cursor:pointer;
@@ -724,7 +726,7 @@ def render_index(models, collected_at):
  <h1>중고 시세, 한눈에 비교</h1>
  <p class="sub">번개장터 매물 {len(models)}종 실측 · {collected_at.strftime('%m/%d')} 갱신 · 분석 표본 {total_used:,}건</p>
  <div class="search">{SEARCH_ICO}
-  <input id="q" type="search" placeholder="기기 이름으로 검색 — RTX 4060, 맥북 에어, 아이폰" aria-label="기기 검색" autocomplete="off">
+  <input id="q" type="search" placeholder="기기 이름으로 검색 — RTX 4060, 맥북" aria-label="기기 검색" autocomplete="off">
   <kbd>/</kbd>
  </div>
  <div class="quick">
