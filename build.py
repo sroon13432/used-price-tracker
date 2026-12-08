@@ -270,8 +270,8 @@ select.sort:hover{border-color:#C7D6FB}
   text-overflow:ellipsis;letter-spacing:-.005em}
 .c-badge{flex:0 0 auto;font-size:11px;font-weight:800;border-radius:6px;padding:2px 6px;
   letter-spacing:-.02em;line-height:1.5}
-.c-badge.save{background:var(--green-soft);color:var(--green-700)}
-.c-badge.hot{background:var(--red-soft);color:#C02626}
+.c-badge.good{background:var(--green-soft);color:var(--green-700)}
+.c-badge.bad{background:var(--red-soft);color:#C02626}
 .c-name{margin-top:8px;font-size:15px;font-weight:700;letter-spacing:-.025em;line-height:1.35;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:39px}
 .c-price{margin-top:5px;font-size:clamp(20px,5.6vw,28px);font-weight:800;letter-spacing:-.05em;
@@ -662,9 +662,9 @@ def render_card(m):
     badge = ""
     if not ins and d is not None:
         if d >= 5:
-            badge = f'<span class="c-badge save">{d}% 저렴</span>'
+            badge = f'<span class="c-badge good">{d}% 저렴</span>'
         elif d <= 0:
-            badge = '<span class="c-badge hot">새제품보다 비쌈</span>'
+            badge = '<span class="c-badge bad">새제품보다 비쌈</span>'
 
     if ins:
         cls = "card dim"
