@@ -11,7 +11,10 @@
   cards.forEach(function(c,i){ c.dataset.idx=i; });
 
   function label(c){
-    var el=document.querySelector('.chip[data-cat="'+c+'"]');
+    var el=null;
+    chips.forEach(function(x){
+      if(!el && (x.dataset.cat||'').split(',').indexOf(c)>=0) el=x;
+    });
     return el&&el.dataset.label?el.dataset.label:'전체';
   }
   function num(c,key,missing){
@@ -32,7 +35,7 @@
   function apply(){
     var v=(q&&q.value||'').trim().toLowerCase(), n=0;
     cards.forEach(function(c){
-      var okCat = cat==='all' || c.dataset.cat===cat;
+      var okCat = cat==='all' || cat.split(',').indexOf(c.dataset.cat)>=0;
       var okQ = !v || (c.dataset.key||'').toLowerCase().indexOf(v)>=0;
       var ok = okCat && okQ;
       c.style.display = ok?'':'none';
@@ -80,7 +83,10 @@
   if(sort) sort.addEventListener('change', apply);
   var m=(location.hash||'').match(/^#cat=([a-z-]+)$/);
   if(m){
-    var found=document.querySelector('.chip[data-cat="'+m[1]+'"]');
+    var found=null;
+    chips.forEach(function(x){
+      if(!found && (x.dataset.cat||'').split(',').indexOf(m[1])>=0) found=x;
+    });
     if(found){ found.click(); }
   }
   apply();
