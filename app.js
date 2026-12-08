@@ -10,9 +10,24 @@
   var cat='all';
   cards.forEach(function(c,i){ c.dataset.idx=i; });
 
-  function chipLabel(c){
+  function label(c){
     var el=document.querySelector('.chip[data-cat="'+c+'"]');
     return el&&el.dataset.label?el.dataset.label:'전체';
+  }
+  function num(c,key,missing){
+    var v=parseFloat(c.dataset[key]);
+    return isNaN(v)?missing:v;
+  }
+  function sortList(){
+    if(!sort||!grid) return;
+    var mode=sort.value, arr=cards.slice();
+    arr.sort(function(a,b){
+      if(mode==='price') return num(a,'price',Infinity)-num(b,'price',Infinity);
+      if(mode==='discount') return num(b,'discount',-Infinity)-num(a,'discount',-Infinity);
+      if(mode==='name') return (a.dataset.name||'').localeCompare(b.dataset.name||'','ko');
+      return num(a,'idx',0)-num(b,'idx',0);
+    });
+    arr.forEach(function(c){ grid.appendChild(c); });
   }
   function apply(){
     var v=(q&&q.value||'').trim().toLowerCase(), n=0;
@@ -25,21 +40,8 @@
     });
     if(empty) empty.style.display = n?'none':'block';
     if(shown) shown.textContent = n;
-    if(activecat) activecat.textContent = cat==='all'?'전체 기기':chipLabel(cat);
-    if(sort) sortList();
-  }
-  function sortList(){
-    if(!sort||!grid) return;
-    var mode=sort.value;
-    var arr=cards.slice();
-    arr.sort(function(a,b){
-      if(mode==='discount') return (parseFloat(b.dataset.discount||'-999'))-(parseFloat(a.dataset.discount||'-999'));
-      if(mode==='price') return (parseFloat(a.dataset.price||'0'))-(parseFloat(b.dataset.price||'0'));
-      if(mode==='sample') return (parseFloat(b.dataset.sample||'0'))-(parseFloat(a.dataset.sample||'0'));
-      if(mode==='name') return (a.dataset.name||'').localeCompare(b.dataset.name||'','ko');
-      return (parseFloat(a.dataset.idx||'0'))-(parseFloat(b.dataset.idx||'0'));
-    });
-    arr.forEach(function(c){ grid.appendChild(c); });
+    if(activecat) activecat.textContent = cat==='all'?'전체':label(cat);
+    sortList();
   }
   chips.forEach(function(ch){
     ch.setAttribute('aria-pressed', ch.classList.contains('on')?'true':'false');
