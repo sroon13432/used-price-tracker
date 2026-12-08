@@ -586,7 +586,7 @@ def footer(P, cats=None):
 <div class="foot">
  <div>
   <a class="brand" href="{P}index.html">{BRAND_MARK}<span>중고시세<span class="brand-strong">랩</span></span></a>
-  <p>번개장터 공개 매물로 계산한 중고 시세입니다. 중앙값·범위·표본을 원본에서 계산하고, 새제품 최저가는 다나와 통합검색 기준으로 확인 시각과 함께 표시합니다.</p>
+  <p>최근 등록된 중고 매물로 계산한 시세입니다. 중앙값·범위·표본을 직접 집계하고, 새제품 최저가는 확인 시각과 함께 표시합니다.</p>
  </div>
  <div class="foot-links">
   <a href="{P}index.html#models">기기별 시세</a>
@@ -696,11 +696,11 @@ def render_index(models, collected_at):
     }
 
     html = head(f"{SITE_NAME} — 기기별 중고 시세와 새제품 최저가 비교",
-                "번개장터 실제 매물로 계산한 PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향 중고 시세(중앙값·범위·표본)와 다나와 새제품 최저가를 한눈에 비교합니다.",
+                "최근 중고 매물로 계산한 PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향 중고 시세(중앙값·범위·표본)와 새제품 최저가를 한눈에 비교합니다.",
                 BASE_URL, jsonld)
     html += f"""<section class="hero"><div class="wrap">
  <h1>중고 시세, 한눈에 비교</h1>
- <p class="sub">번개장터 매물 {len(models)}종 실측 · {collected_at.strftime('%m/%d')} 갱신 · 분석 표본 {total_used:,}건</p>
+ <p class="sub">{len(models)}개 기기 실측 시세 · {collected_at.strftime('%m/%d')} 갱신 · 분석 표본 {total_used:,}건</p>
  <div class="search">{SEARCH_ICO}
   <input id="q" type="search" placeholder="기기 이름으로 검색 — RTX 4060, 맥북" aria-label="기기 검색" autocomplete="off">
   <kbd>/</kbd>
@@ -732,7 +732,7 @@ def render_index(models, collected_at):
 {cards}
  </div>
  <p id="empty">조건에 맞는 기기가 없습니다. 다른 검색어를 입력해 보세요.</p>
-  <p class="endnote">표시 가격은 번개장터 판매 호가이며 실제 거래 체결가가 아닙니다. 중앙값·사분위는 번개장터 공개 매물만으로 계산합니다.
+  <p class="endnote">표시 가격은 판매 호가(등록가)이며 실제 거래 체결가가 아닙니다. 중앙값·사분위는 최근 등록된 중고 매물만으로 계산합니다.
   본 페이지는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다.</p>
 </div></main>
 """
@@ -798,7 +798,7 @@ def render_model(m, models, collected_at):
     faq = []
     if med and not ins:
         faq.append((f"{name} 중고 시세는 얼마인가요?",
-                    f"최근 번개장터 매물 {n}건 기준 중앙값 {won(med)}, 평균 {won(st.get('mean'))}입니다. "
+                    f"최근 시세 {n}건 기준 중앙값 {won(med)}, 평균 {won(st.get('mean'))}입니다. "
                     f"하위 25%는 {won(r1k(p25))} 선, 상위 75%는 {won(r1k(p75))} 선입니다."))
     if new_price and not ins and m.get("verdict"):
         faq.append((f"{name} 중고를 사는 게 나을까요, 새제품을 사는 게 나을까요?",
@@ -820,7 +820,7 @@ def render_model(m, models, collected_at):
         graph[0]["offers"] = {"@type": "AggregateOffer", "priceCurrency": "KRW",
                               "lowPrice": r1k(p25), "highPrice": r1k(p75), "offerCount": n,
                               "availability": "https://schema.org/InStock",
-                              "seller": {"@type": "Organization", "name": "번개장터 개인 판매자"}}
+                              "seller": {"@type": "Organization", "name": "개인 판매자"}}
     if faq:
         graph.append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
@@ -835,7 +835,7 @@ def render_model(m, models, collected_at):
     else:
         lowconf = " · 표본이 적어 참고용" if m["low_confidence"] else ""
         price_block = (f'<div class="price num">{med:,}<small>원</small></div>'
-                       f'<div class="plab">중고 시세 중앙값 · 번개장터 매물 {n}건{lowconf}</div>')
+                       f'<div class="plab">중고 시세 중앙값 · 표본 {n}건{lowconf}</div>')
         if new_price and d is not None and d > 0:
             save_html = f'<div class="save">새제품 {new_price:,}원 대비 {d}% 저렴</div>'
         elif new_price and d is not None:
@@ -846,7 +846,7 @@ def render_model(m, models, collected_at):
             save_html = '<div class="save none">새제품 최저가 미확인 · 중고 호가 기준</div>'
 
     if new_price:
-        side_note = f"다나와 최저가 {new_price:,}원 · {m['new'].get('malls') or 0}몰 · {checked_md} 확인"
+        side_note = f"새제품 최저가 {new_price:,}원 · {m['new'].get('malls') or 0}몰 · {checked_md} 확인"
     else:
         side_note = "새제품 판매처 미확인 · 쿠팡 검색으로 연결"
     cta = (f'<a class="btn" href="{coupang_url(m["name"])}" target="_blank" '
@@ -857,7 +857,7 @@ def render_model(m, models, collected_at):
     gauge = "" if ins else gauge_html(m)
     if gauge:
         baseline = f"""<section class="panel">
- <div class="ph"><h2>가격 기준선</h2><span class="note">번개장터 호가 {n}건 기준</span></div>
+ <div class="ph"><h2>가격 기준선</h2><span class="note">최근 시세 {n}건 기준</span></div>
  {gauge}
 </section>"""
     else:
@@ -913,7 +913,7 @@ def render_model(m, models, collected_at):
 
 {faq_html}
 {rel_html}
-<p class="stamp">번개장터 {m['fetched']}건 수집 → 필터 후 {m['kept']}건 · 갱신 {collected_at.strftime('%Y-%m-%d %H:%M')} KST ·
+<p class="stamp">최근 매물 {m['fetched']}건 수집 → 필터 후 {m['kept']}건 · 갱신 {collected_at.strftime('%Y-%m-%d %H:%M')} KST ·
  중앙값·사분위는 필터를 통과한 중고 매물로만 계산합니다.</p>
 </main>
 """
