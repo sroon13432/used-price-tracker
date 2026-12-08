@@ -6,26 +6,26 @@
   "5700 x3d"
  ],
  "search_totals": {
-  "5700X3D": 61,
-  "라이젠 5700X3D": 24,
-  "5700 x3d": 60
+  "5700X3D": 60,
+  "라이젠 5700X3D": 23,
+  "5700 x3d": 59
  },
- "fetched": 130,
+ "fetched": 129,
  "unique": 57,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 51,
+ "dropped": 52,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 5,
   "median": 410000,
-  "mean": 456667,
+  "mean": 468000,
   "p25": 400000,
-  "p75": 550000,
+  "p75": 580000,
   "min": 400000,
-  "max": 580000
+  "max": 580000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -35,18 +35,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T13:29:26Z",
    "url": "https://m.bunjang.co.kr/products/458393120",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458282716,
-   "title": "라이젠7 5700X3D (5700x3d) CPU 단품 팝니다!",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T08:13:04Z",
-   "url": "https://m.bunjang.co.kr/products/458282716",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T11:47:21Z",
    "url": "https://m.bunjang.co.kr/products/456572065",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:19:38+09:00"
+ "collected_at": "2026-12-08T16:32:58+09:00"
 }

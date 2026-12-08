@@ -6,28 +6,39 @@
   "인텔 14700K"
  ],
  "search_totals": {
-  "14700K": 112,
-  "i7 14700K": 35,
-  "인텔 14700K": 84
+  "14700K": 157,
+  "i7 14700K": 34,
+  "인텔 14700K": 130
  },
- "fetched": 235,
- "unique": 112,
- "kept": 13,
- "used_for_stats": 10,
+ "fetched": 140,
+ "unique": 94,
+ "kept": 12,
+ "used_for_stats": 9,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 99,
+ "dropped": 82,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 478750,
-  "mean": 509430,
-  "p25": 437725,
-  "p75": 605000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 457500,
+  "mean": 492622,
+  "p25": 433550,
+  "p75": 575000,
   "min": 399000,
-  "max": 650000
+  "max": 620000
  },
  "listings": [
+  {
+   "pid": 439635918,
+   "title": "인텔 코어 i7 14세대 14700KF 인텍엔 컴퍼니",
+   "price": 436200,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T23:51:16Z",
+   "url": "https://m.bunjang.co.kr/products/439635918",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457230558,
    "title": "[코잇 정품] 인텔 코어 i7-14700K 판매합니다 (2028년까지 A/S)",
@@ -99,17 +110,6 @@
    "condition": "중고"
   },
   {
-   "pid": 439635918,
-   "title": "인텔 코어 i7 14세대 14700KF 인텍엔 컴퍼니",
-   "price": 446900,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T01:42:15Z",
-   "url": "https://m.bunjang.co.kr/products/439635918",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 453599086,
    "title": "i7-14700KF + Z790 토마호크 맥스 wifi (tomahawk max wifi)",
    "price": 600000,
@@ -158,17 +158,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 405560125,
-   "title": "cpu : 14700k ROG STRIX Z790-H GAMING WII",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-09-26T17:05:23Z",
-   "url": "https://m.bunjang.co.kr/products/405560125",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 419242298,
    "title": "인텔 코어 i7 14700K CPU",
    "price": 500000,
@@ -180,5 +169,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:05:44+09:00"
+ "collected_at": "2026-12-08T16:32:58+09:00"
 }

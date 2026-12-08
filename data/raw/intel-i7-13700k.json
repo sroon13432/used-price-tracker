@@ -6,28 +6,39 @@
   "인텔 13700K"
  ],
  "search_totals": {
-  "13700K": 106,
-  "i7 13700K": 28,
-  "인텔 13700K": 80
+  "13700K": 151,
+  "i7 13700K": 27,
+  "인텔 13700K": 126
  },
- "fetched": 207,
- "unique": 105,
- "kept": 13,
- "used_for_stats": 12,
+ "fetched": 133,
+ "unique": 116,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 92,
+ "dropped": 104,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 335000,
-  "mean": 351167,
-  "p25": 301250,
-  "p75": 417500,
-  "min": 190000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 350000,
+  "mean": 364455,
+  "p25": 305000,
+  "p75": 430000,
+  "min": 299000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 457760193,
+   "title": "인텔 코어 i7 13세대 13700k",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T07:06:30Z",
+   "url": "https://m.bunjang.co.kr/products/457760193",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 444315786,
    "title": "정품 28년 5월 보증 인텔 코어 i7-13700K CPU 피시디렉트",
@@ -48,29 +59,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T09:51:08Z",
    "url": "https://m.bunjang.co.kr/products/456574083",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 457781886,
    "title": "인텔 코어 i7-13700KF CPU 판매합니다",
-   "price": 320000,
+   "price": 315000,
    "status": "SELLING",
    "updated_at": "2026-12-06T05:03:39Z",
    "url": "https://m.bunjang.co.kr/products/457781886",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457760193,
-   "title": "인텔 코어 i7 13세대 13700k",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T04:11:32Z",
-   "url": "https://m.bunjang.co.kr/products/457760193",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -156,17 +156,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 402309136,
-   "title": "웰치 전기레인지 KR-C13700N 블랙",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-04-17T19:04:19Z",
-   "url": "https://m.bunjang.co.kr/products/402309136",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 396515387,
    "title": "i7 13700k / z790 ud(기가바이트)/ 수냉쿨러는 써비스 무료",
    "price": 500000,
@@ -178,5 +167,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:05:44+09:00"
+ "collected_at": "2026-12-08T16:32:58+09:00"
 }

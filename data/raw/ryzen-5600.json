@@ -6,28 +6,39 @@
   "5600 CPU"
  ],
  "search_totals": {
-  "라이젠 5600": 448,
-  "Ryzen 5600": 448,
-  "5600 CPU": 32
+  "라이젠 5600": 455,
+  "Ryzen 5600": 455,
+  "5600 CPU": 33
  },
- "fetched": 138,
- "unique": 75,
- "kept": 3,
- "used_for_stats": 2,
+ "fetched": 139,
+ "unique": 80,
+ "kept": 4,
+ "used_for_stats": 3,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 72,
+ "dropped": 76,
  "stats": {
-  "count": 2,
-  "median": 142500,
-  "mean": 142500,
+  "count": 3,
+  "median": 165000,
+  "mean": 166000,
   "p25": 120000,
-  "p75": 165000,
+  "p75": 213000,
   "min": 120000,
-  "max": 165000,
+  "max": 213000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 455803232,
+   "title": "Ryzen 5600 b450m 보드셋",
+   "price": 213000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T01:19:04Z",
+   "url": "https://m.bunjang.co.kr/products/455803232",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 190393648,
    "title": "라이젠 5600 미개봉 새제품 팝니다.",
@@ -64,5 +75,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:19:38+09:00"
+ "collected_at": "2026-12-08T16:32:58+09:00"
 }

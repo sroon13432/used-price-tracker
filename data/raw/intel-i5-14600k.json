@@ -6,26 +6,26 @@
   "인텔 14600K"
  ],
  "search_totals": {
-  "14600K": 90,
+  "14600K": 158,
   "i5 14600K": 22,
-  "인텔 14600K": 56
+  "인텔 14600K": 124
  },
- "fetched": 168,
- "unique": 90,
- "kept": 13,
- "used_for_stats": 12,
+ "fetched": 128,
+ "unique": 89,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 77,
+ "dropped": 80,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 313950,
-  "mean": 360658,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 291450,
+  "mean": 321612,
   "p25": 280000,
-  "p75": 465000,
+  "p75": 365000,
   "min": 250000,
-  "max": 550000
+  "max": 480000
  },
  "listings": [
   {
@@ -75,7 +75,7 @@
   {
    "pid": 450999208,
    "title": "i5-14600K + 기가바이트 Z790 AORUS ELITE",
-   "price": 330000,
+   "price": 320000,
    "status": "SELLING",
    "updated_at": "2026-12-02T23:18:03Z",
    "url": "https://m.bunjang.co.kr/products/450999208",
@@ -109,17 +109,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 451883538,
-   "title": "14600KF 팝니다.",
-   "price": 255000,
-   "status": "SELLING",
-   "updated_at": "2026-11-24T10:15:38Z",
-   "url": "https://m.bunjang.co.kr/products/451883538",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 448350548,
    "title": "i5-14600kf",
    "price": 280000,
@@ -127,39 +116,6 @@
    "updated_at": "2026-11-20T01:07:54Z",
    "url": "https://m.bunjang.co.kr/products/448350548",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436500765,
-   "title": "14600kf + b760m 박격포2 d5",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-10-02T00:33:52Z",
-   "url": "https://m.bunjang.co.kr/products/436500765",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423967585,
-   "title": "z790어마+14600kf(정발)팝니다",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-08-12T01:41:23Z",
-   "url": "https://m.bunjang.co.kr/products/423967585",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 406147865,
-   "title": "14600KF+ ROG MAXIMUS(막시무스) Z690 Apex 세트",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-05-05T09:20:02Z",
-   "url": "https://m.bunjang.co.kr/products/406147865",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -175,5 +131,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:05:44+09:00"
+ "collected_at": "2026-12-08T16:32:58+09:00"
 }

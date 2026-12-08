@@ -93,6 +93,28 @@ EXTRA_DENY = {
     "macbook-pro-14-m3": [r"프로\s*16|프로16|16\s*인치"],
     "macbook-pro-14-m4": [r"프로\s*16|프로16|16\s*인치"],
     "rx-7600": [r"7600\s*s\b|7600s"],
+    # ---- 2026-12 비전자 카테고리: 본품이 아닌 액세서리·다른 모델 상품 제외
+    "balmuda-range": [r"트레이|보트|전용"],
+    "stokke-triptrap": [r"쿠션|베이비세트|트레이|하네스|나사"],
+    "stokke-yoyo": [r"뉴본|배시넷|커버|범퍼|요요\s*6"],
+    "helinox-cot-one": [r"패드|인슐레이티드|커버"],
+    "babybjorn-bouncer": [r"토이|장난감|커버"],
+    "the-north-face-nuptse": [r"뮬|슬리퍼|샌들|모자|장갑|양말|가방|반팔|티셔츠|하프집"],
+    "nb-327": [r"하프집|맨투맨|티셔츠|후드|자켓|조끼|양말|모자|가방"],
+    "nb-990v6": [r"balancegs|gc990|990\s*gs"],
+    "ping-g425-driver": [r"샤프트|슬리브|어댑터|그립"],
+    "taylormade-stealth2-driver": [r"커스텀|디아마나|샤프트"],
+    "titleist-tsr2-driver": [r"샤프트|슬리브"],
+    "titleist-tsr3-driver": [r"샤프트|슬리브"],
+    "yamaha-f310": [r"이너튜브|부품|오토바이|스쿠터|xmax"],
+    "giant-tcr": [r"시트포스트|싯포스트|핸들바|스템|휠셋|부품"],
+    "arcteryx-atom": [r"베스트|조끼"],
+    "arcteryx-beta-lt": [r"베스트|조끼|팬츠"],
+    "montblanc-meisterstuck": [r"미니\s*백|가방|파우치"],
+    "gshock-ga2100": [r"refit|베젤|크리스탈|스트랩"],
+    "air-max-97": [r"키즈|아동"],
+    "breville-870": [r"bmo|콤비|오븐|에어프라이"],
+    "lg-standbyme": [r"max|맥스", r"oled|올레드|번들|패키지"],
 }
 
 # CPU 검색에 섞이는 완제품·미니PC·베어본
@@ -126,11 +148,25 @@ EXTRA_MUST = {
     "xiaomi-pad-7": [r"샤오미\s*패드\s*7|xiaomi\s*pad\s*7"],
     "galaxy-buds-fe": [r"버즈\s*fe(?!\s*3)"],
     "bose-qc-ultra": [r"qc\s*울트라|quietcomfort\s*ultra|qc울트라"],
+    "yamaha-f310": [r"기타|guitar"],
 }
 
 
 def is_lens(m):
     return "mm" in m["name"] and "f" in m["name"].lower()
+
+
+# 중고 중앙값(교차 검증용) — main()에서 채운다.
+USED_MED = {}
+
+
+# 신발 모델: 상품명에 의류·용품이 섞이는 것을 따로 막는다.
+SHOE_SLUGS = {
+    "jordan-1-low", "jordan-1-high", "jordan-3", "jordan-4", "dunk-low-panda",
+    "air-force-1", "air-max-90", "air-max-97", "adidas-samba", "nb-992", "nb-993",
+    "nb-990v6", "nb-990v4", "nb-2002r", "nb-574", "nb-327", "asics-gel-kayano-14",
+    "salomon-xt-6", "salomon-speedcross", "hoka-clifton-9",
+}
 
 
 def price_query(m):
@@ -170,6 +206,27 @@ def matched(m, title, strict_vram=True):
                 return False
     if m["category"] == "console":
         for pat in CONSOLE_DENY:
+            if re.search(pat, low):
+                return False
+    if m["category"] == "sports":
+        # 골프 클럽은 '헤드/샤프트 단품'이 본품보다 비싼 경우가 많아 제외한다.
+        for pat in (r"헤드$", r"헤드\s*단품", r"헤드만", r"샤프트만", r"그립만", r"리샤프트"):
+            if re.search(pat, low):
+                return False
+    if m["category"] == "fashion" and re.search(
+            r"조던|jordan|덩크|dunk|에어포스|에어맥스|삼바|samba|뉴발|호카|살로몬|카야노",
+            m["name"], re.I):
+        if re.search("골프|golf", low):
+            return False
+    if m["category"] == "home":
+        # 본품이 아닌 소모품·부속품
+        for pat in (r"트레이$", r"보트\s*트레이", r"필터", r"브러시", r"노즐", r"거치대",
+                    r"커버$", r"패드$", r"시트$", r"소모품"):
+            if re.search(pat, low):
+                return False
+    if m["slug"] in SHOE_SLUGS:
+        for pat in (r"뮬$|뮬\s", r"하프집|맨투맨|티셔츠|후드|자켓|조끼|양말|모자",
+                    r"인솔|깔창|신발끈", r"클리너|발수|스프레이", r"가방"):
             if re.search(pat, low):
                 return False
     if m["category"] == "camera":
@@ -291,7 +348,9 @@ def collect(m, checked_at):
     if hits:
         prices = [h["price"] for h in hits]
         med = int(statistics.median(prices))
-        floor = max(med * 0.5, m["min"] * 0.6)
+        # 생활·패션·스포츠·취미는 다른 모델·사이즈가 섞이기 쉬워 하한을 높게 잡는다.
+        ratio = 0.75 if m["category"] in ("home", "fashion", "sports", "hobby") else 0.5
+        floor = max(med * ratio, m["min"] * 0.6)
         cand = [h for h in hits if h["price"] >= floor]
         if cand and (cand[0]["offers"] or 0) <= 1 and m["min"] and cand[0]["price"] > m["min"] * 6:
             cand = []  # 판매처 1곳뿐이고 중고 하한의 6배를 넘는 게시가는 신뢰하지 않는다
@@ -304,6 +363,12 @@ def collect(m, checked_at):
         else:
             note = "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용)"
         note = (note + " " if note else "") + f"일치 {len(hits)}건/중앙값 {med:,}원"
+        um = USED_MED.get(m["slug"])
+        if chosen and um and m["category"] in ("home", "fashion", "sports", "hobby") \
+                and chosen["price"] < um * 0.7:
+            note = (f"새제품 최저가가 중고 중앙값({um:,}원)의 70% 미만 — 다른 모델·사이즈로 보고 제외 "
+                    + note)
+            chosen = None
     else:
         note = f"새제품 판매처 확인 안 됨(검색 {len(uniq)}건)"
 
@@ -347,6 +412,15 @@ def main(argv):
         del args[i:i + 2]
     only = {a for a in args if not a.startswith("--")}
     checked_at = datetime.now(KST).isoformat(timespec="seconds")
+
+    try:
+        raw_used = json.loads((ROOT / "data" / "models_raw.json").read_text(encoding="utf-8"))
+        for mm in raw_used["models"]:
+            med = (mm.get("stats") or {}).get("median")
+            if med:
+                USED_MED[mm["slug"]] = med
+    except Exception:  # noqa: BLE001
+        pass
 
     prev = {}
     if OUT.exists():

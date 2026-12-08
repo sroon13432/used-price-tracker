@@ -25,11 +25,30 @@ BASE_URL = os.environ.get("SITE_BASE_URL", "https://sroon13432.github.io/used-pr
 SITE_NAME = "중고시세 랩"
 PARTNERS_ID = "AF8120266"
 
-CATEGORY_ORDER = ["pc-part", "apple", "phone", "laptop", "tablet", "camera", "console", "audio"]
+CATEGORY_ORDER = ["pc-part", "apple", "phone", "laptop", "tablet", "camera", "console", "audio",
+                  "home", "fashion", "sports", "hobby"]
 CATEGORY_ICON = {"pc-part": "🧩", "apple": "🍎", "phone": "📱", "laptop": "💻",
-                 "tablet": "📲", "camera": "📷", "console": "🎮", "audio": "🎧"}
+                 "tablet": "📲", "camera": "📷", "console": "🎮", "audio": "🎧",
+                 "home": "🏠", "fashion": "👟", "sports": "⛺", "hobby": "🎹"}
 CATEGORY_SLUG = {"pc-part": "pc-parts", "apple": "apple", "phone": "phones", "laptop": "laptops",
-                 "tablet": "tablets", "camera": "cameras", "console": "consoles", "audio": "audio"}
+                 "tablet": "tablets", "camera": "cameras", "console": "consoles", "audio": "audio",
+                 "home": "home", "fashion": "fashion", "sports": "sports", "hobby": "hobby"}
+
+# 카테고리 칩은 실제 필터 단위보다 묶어서 보여준다(칩이 너무 많아지지 않게).
+# (data-cat, 칩 라벨, 포함 카테고리) — data-cat 은 필터 키(여러 개면 콤마)
+CHIP_GROUPS = [
+    ("all", "전체", []),
+    ("pc-part", "PC 부품", ["pc-part"]),
+    ("apple", "애플", ["apple"]),
+    ("phone,tablet", "스마트폰·태블릿", ["phone", "tablet"]),
+    ("laptop", "노트북", ["laptop"]),
+    ("camera", "카메라", ["camera"]),
+    ("console,audio", "콘솔·음향", ["console", "audio"]),
+    ("home", "생활가전", ["home"]),
+    ("fashion", "패션·시계", ["fashion"]),
+    ("sports", "스포츠·캠핑", ["sports"]),
+    ("hobby", "취미·육아", ["hobby"]),
+]
 
 
 # ---------------------------------------------------------------- helpers
@@ -140,8 +159,8 @@ def load_data():
     for m in raw["models"]:
         np_ = new_prices.get(m["slug"], {})
         st = m["stats"]
-        if not (st.get("count") or 0):
-            continue  # 표본 0건 모델은 시세 페이지를 만들지 않는다
+        if (st.get("count") or 0) < 3:
+            continue  # 표본 3건 미만은 시세 페이지를 만들지 않는다(요강: 최소 3건)
         prices = [x["price"] for x in m["listings"] if x["condition"] == "중고"]
         entry = dict(m)
         entry["new"] = np_
@@ -453,7 +472,10 @@ APP_JS = r"""
   cards.forEach(function(c,i){ c.dataset.idx=i; });
 
   function label(c){
-    var el=document.querySelector('.chip[data-cat="'+c+'"]');
+    var el=null;
+    chips.forEach(function(x){
+      if(!el && (x.dataset.cat||'').split(',').indexOf(c)>=0) el=x;
+    });
     return el&&el.dataset.label?el.dataset.label:'전체';
   }
   function num(c,key,missing){
@@ -474,7 +496,7 @@ APP_JS = r"""
   function apply(){
     var v=(q&&q.value||'').trim().toLowerCase(), n=0;
     cards.forEach(function(c){
-      var okCat = cat==='all' || c.dataset.cat===cat;
+      var okCat = cat==='all' || cat.split(',').indexOf(c.dataset.cat)>=0;
       var okQ = !v || (c.dataset.key||'').toLowerCase().indexOf(v)>=0;
       var ok = okCat && okQ;
       c.style.display = ok?'':'none';
@@ -522,7 +544,10 @@ APP_JS = r"""
   if(sort) sort.addEventListener('change', apply);
   var m=(location.hash||'').match(/^#cat=([a-z-]+)$/);
   if(m){
-    var found=document.querySelector('.chip[data-cat="'+m[1]+'"]');
+    var found=null;
+    chips.forEach(function(x){
+      if(!found && (x.dataset.cat||'').split(',').indexOf(m[1])>=0) found=x;
+    });
     if(found){ found.click(); }
   }
   apply();
@@ -681,9 +706,12 @@ def render_index(models, collected_at):
     cats = [c for c in CATEGORY_ORDER if any(m["category"] == c for m in models)]
     cat_names = {c: next(m["category_name"] for m in models if m["category"] == c) for c in cats}
 
+    present = set(cats)
     chips = "\n   ".join(
-        f'<button class="chip" data-cat="{c}" data-label="{esc(cat_names[c])}" '
-        f'aria-pressed="false">{esc(cat_names[c])}</button>' for c in cats)
+        f'<button class="chip" data-cat="{key}" data-label="{esc(name)}" '
+        f'aria-pressed="false">{esc(name)}</button>'
+        for key, name, group in CHIP_GROUPS
+        if key != "all" and any(c in present for c in group))
 
     # 실측 표본이 있는 기기를 먼저, 표본 3건 미만은 뒤로.
     ordered = sorted(models, key=lambda x: (x["insufficient"], -(x["stats"].get("count") or 0),
@@ -695,7 +723,7 @@ def render_index(models, collected_at):
         "@context": "https://schema.org",
         "@graph": [
             {"@type": "WebSite", "name": SITE_NAME, "url": BASE_URL, "inLanguage": "ko-KR",
-             "description": "PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향 중고 시세와 새제품 최저가를 함께 보여주는 페이지"},
+             "description": "PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향·생활가전·패션·스포츠·취미 중고 시세와 새제품 최저가를 함께 보여주는 페이지"},
             {"@type": "ItemList", "name": "기기별 중고 시세", "numberOfItems": len(models),
              "itemListElement": [
                  {"@type": "ListItem", "position": i + 1, "name": m["short"] + " 중고 시세",
@@ -704,7 +732,7 @@ def render_index(models, collected_at):
     }
 
     html = head(f"{SITE_NAME} — 기기별 중고 시세와 새제품 최저가 비교",
-                "최근 중고 매물로 계산한 PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향 중고 시세(중앙값·범위·표본)와 새제품 최저가를 한눈에 비교합니다.",
+                "최근 중고 매물로 계산한 PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향·생활가전·패션·스포츠·취미 중고 시세(중앙값·범위·표본)와 새제품 최저가를 한눈에 비교합니다.",
                 BASE_URL, jsonld)
     html += f"""<section class="hero"><div class="wrap">
  <h1>중고 시세, 한눈에 비교</h1>
@@ -718,8 +746,9 @@ def render_index(models, collected_at):
   <button class="qtag" type="button" data-q="4060">RTX 4060</button>
   <button class="qtag" type="button" data-q="맥북">맥북</button>
   <button class="qtag" type="button" data-q="아이폰">아이폰</button>
-  <button class="qtag" type="button" data-q="스위치">스위치</button>
-  <button class="qtag" type="button" data-q="에어팟">에어팟</button>
+  <button class="qtag" type="button" data-q="에어랩">에어랩</button>
+  <button class="qtag" type="button" data-q="조던">조던</button>
+  <button class="qtag" type="button" data-q="골프">골프</button>
  </div>
 </div></section>
 <div class="bar"><div class="wrap bar-in">
@@ -875,9 +904,9 @@ def render_model(m, models, collected_at):
     rows = []
     for x in m["recent"]:
         rows.append(
-            f'<a class="row" href="{x["url"]}" target="_blank" rel="noopener nofollow" '
-            f'title="{esc(x["title"])}"><span class="rt">{esc(x["title"][:64])}</span>'
-            f'<b>{x["price"]:,}원</b><span class="rd">{rel_time(x["updated_at"], collected_at)}</span></a>')
+            f'<div class="row" title="{esc(x["title"])}">'
+            f'<span class="rt">{esc(x["title"][:64])}</span>'
+            f'<b>{x["price"]:,}원</b><span class="rd">{rel_time(x["updated_at"], collected_at)}</span></div>')
     if rows:
         table = '<div class="rows">' + "".join(rows) + "</div>"
     else:
@@ -932,6 +961,8 @@ def main():
     models, collected_at, _ = load_data()
     DOCS.mkdir(parents=True, exist_ok=True)
     (DOCS / "models").mkdir(exist_ok=True)
+    for old in (DOCS / "models").glob("*.html"):
+        old.unlink()  # 표본 부족으로 빠진 모델의 예전 페이지가 남지 않게 한다
 
     (DOCS / "style.css").write_text(STYLE.strip(), encoding="utf-8")
     (DOCS / "app.js").write_text(APP_JS.strip(), encoding="utf-8")

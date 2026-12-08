@@ -6,28 +6,39 @@
   "Ryzen 7500F"
  ],
  "search_totals": {
-  "7500F": 370,
-  "라이젠 7500F": 137,
-  "Ryzen 7500F": 137
+  "7500F": 464,
+  "라이젠 7500F": 136,
+  "Ryzen 7500F": 136
  },
- "fetched": 226,
- "unique": 54,
- "kept": 10,
- "used_for_stats": 9,
+ "fetched": 159,
+ "unique": 45,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 44,
+ "dropped": 40,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 100000,
-  "mean": 123778,
-  "p25": 95000,
-  "p75": 159500,
-  "min": 90000,
-  "max": 205000
+  "count": 4,
+  "median": 105000,
+  "mean": 126500,
+  "p25": 96000,
+  "p75": 200000,
+  "min": 96000,
+  "max": 200000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458413460,
+   "title": "AMD 라이젠5 7500F",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T00:14:28Z",
+   "url": "https://m.bunjang.co.kr/products/458413460",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 241206091,
    "title": "라이젠 7500f 미개봉 새제품 판매합니다.",
@@ -42,17 +53,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458413460,
-   "title": "AMD 라이젠5 7500F",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T14:28:29Z",
-   "url": "https://m.bunjang.co.kr/products/458413460",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457078911,
    "title": "AMD 7500f",
    "price": 110000,
@@ -64,20 +64,9 @@
    "condition": "중고"
   },
   {
-   "pid": 455460670,
-   "title": "AMD 라이젠 7500F + 기가바이트 B650M D3HP 세트 판매 (A/S 28년까지)",
-   "price": 205000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T05:35:39Z",
-   "url": "https://m.bunjang.co.kr/products/455460670",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458230714,
    "title": "라이젠 5 라파엘 7500f",
-   "price": 100000,
+   "price": 96000,
    "status": "SELLING",
    "updated_at": "2026-12-07T05:14:52Z",
    "url": "https://m.bunjang.co.kr/products/458230714",
@@ -95,51 +84,7 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 450467299,
-   "title": "라이젠 5 7500f",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T19:37:57Z",
-   "url": "https://m.bunjang.co.kr/products/450467299",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457246541,
-   "title": "라이젠 7500f",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T02:03:59Z",
-   "url": "https://m.bunjang.co.kr/products/457246541",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456417749,
-   "title": "AMD 라이젠 5 7500F (소켓 AM5)",
-   "price": 119000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T23:27:56Z",
-   "url": "https://m.bunjang.co.kr/products/456417749",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455769933,
-   "title": "AMD 라이젠5 7500F CPU",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T06:51:05Z",
-   "url": "https://m.bunjang.co.kr/products/455769933",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:19:38+09:00"
+ "collected_at": "2026-12-08T16:32:58+09:00"
 }
