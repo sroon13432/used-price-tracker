@@ -4,7 +4,6 @@
 출력: docs/  (GitHub Pages 소스로 그대로 올릴 수 있는 형태)
 - docs/index.html          메인(카테고리·검색·정렬)
 - docs/models/{slug}.html  모델별 시세 페이지
-- docs/about.html          데이터 출처·수집 방법·한계
 - docs/sitemap.xml, robots.txt, style.css, app.js, .nojekyll
 
 원칙: 화면에 넣는 모든 숫자는 수집 원본에서 계산한 값이거나 출처가 적힌 값이다.
@@ -208,11 +207,6 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);
 .brand .mark{border-radius:8px;flex:0 0 auto;box-shadow:0 2px 6px rgba(37,99,235,.25)}
 .brand-strong{color:var(--brand)}
 .brand-pill{display:none}
-nav.top{margin-left:auto;display:flex;align-items:center;gap:2px}
-nav.top a{color:var(--sub);font-size:13.5px;font-weight:600;padding:7px 10px;border-radius:8px;
-  letter-spacing:-.01em}
-nav.top a:hover{background:#F4F5F7;color:var(--ink)}
-nav.top a.on{color:var(--ink);font-weight:700}
 
 /* ---------------- hero (compact) ---------------- */
 .hero{padding:22px 0 0}
@@ -376,17 +370,8 @@ select.sort:hover{border-color:#C7D6FB}
   font-weight:600;letter-spacing:-.01em}
 .related a:hover{background:var(--brand-soft);color:var(--brand)}
 .stamp{margin-top:18px;font-size:11px;color:var(--muted);line-height:1.7}
-.stamp a{text-decoration:underline;text-underline-offset:2px}
 
-/* ---------------- about / doc ---------------- */
-.doc{padding:24px 0 8px;max-width:880px}
-.doc h1{font-size:clamp(23px,3vw,30px);font-weight:800;letter-spacing:-.045em;margin-bottom:8px}
-.doc-lead{font-size:14.5px;color:var(--sub);margin:0 0 4px;line-height:1.7}
-.doc h2{font-size:16px;font-weight:750;letter-spacing:-.03em;margin-bottom:10px}
-.doc p,.doc li{font-size:13.5px;color:var(--sub);line-height:1.75}
-.doc ul{margin-top:6px}
-.doc code{font-family:"SFMono-Regular",Consolas,monospace;font-size:12px;background:#F3F4F6;
-  border-radius:5px;padding:1px 5px;color:var(--ink2)}
+/* ---------------- table ---------------- */
 .tablewrap{margin-top:6px;border:1px solid var(--line);border-radius:12px;overflow:auto;background:#fff}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th{background:#FAFBFC;font-size:11.5px;font-weight:650;color:var(--sub);text-align:left;
@@ -440,7 +425,6 @@ footer.site{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 34px
   .row{gap:10px;font-size:13px}
   .row .rd{min-width:38px}
   .hd{height:56px}
-  nav.top a{padding:7px 8px;font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -562,12 +546,10 @@ CART_ICO = ('<svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true">
             '<circle cx="10.4" cy="11.7" r="1" fill="currentColor"/></svg>')
 
 
-def head(title, desc, canonical, extra_jsonld=None, P="", active=""):
+def head(title, desc, canonical, extra_jsonld=None, P=""):
     ld = ""
     if extra_jsonld:
         ld = "\n<script type=\"application/ld+json\">\n" + json.dumps(extra_jsonld, ensure_ascii=False, indent=1) + "\n</script>"
-    nav_models = ' class="on"' if active == "models" else ""
-    nav_about = ' class="on"' if active == "about" else ""
     return f"""<!doctype html>
 <html lang="ko">
 <head>
@@ -595,10 +577,6 @@ def head(title, desc, canonical, extra_jsonld=None, P="", active=""):
 <body>
 <header class="site"><div class="wrap hd">
 <a class="brand" href="{P}index.html" aria-label="{SITE_NAME} 홈">{BRAND_MARK}<span>중고시세<span class="brand-strong">랩</span></span></a>
-<nav class="top">
-<a href="{P}index.html#models"{nav_models}>기기별 시세</a>
-<a href="{P}about.html"{nav_about}>데이터 안내</a>
-</nav>
 </div></header>
 """
 
@@ -612,8 +590,6 @@ def footer(P, cats=None):
  </div>
  <div class="foot-links">
   <a href="{P}index.html#models">기기별 시세</a>
-  <a href="{P}about.html">데이터 수집 방법</a>
-  <a href="{P}about.html#limits">한계와 주의사항</a>
  </div>
 </div>
 <div class="foot-legal">
@@ -721,7 +697,7 @@ def render_index(models, collected_at):
 
     html = head(f"{SITE_NAME} — 기기별 중고 시세와 새제품 최저가 비교",
                 "번개장터 실제 매물로 계산한 PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향 중고 시세(중앙값·범위·표본)와 다나와 새제품 최저가를 한눈에 비교합니다.",
-                BASE_URL, jsonld, active="models")
+                BASE_URL, jsonld)
     html += f"""<section class="hero"><div class="wrap">
  <h1>중고 시세, 한눈에 비교</h1>
  <p class="sub">번개장터 매물 {len(models)}종 실측 · {collected_at.strftime('%m/%d')} 갱신 · 분석 표본 {total_used:,}건</p>
@@ -756,8 +732,8 @@ def render_index(models, collected_at):
 {cards}
  </div>
  <p id="empty">조건에 맞는 기기가 없습니다. 다른 검색어를 입력해 보세요.</p>
- <p class="endnote">표시 가격은 번개장터 판매 호가이며 실제 거래 체결가가 아닙니다. 중앙값·사분위 계산과 제외 기준은
-  <a href="about.html">데이터 수집 방법</a>에서 확인할 수 있습니다. 본 페이지는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다.</p>
+  <p class="endnote">표시 가격은 번개장터 판매 호가이며 실제 거래 체결가가 아닙니다. 중앙값·사분위는 번개장터 공개 매물만으로 계산합니다.
+  본 페이지는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다.</p>
 </div></main>
 """
     return html + footer("", cat_pairs(models))
@@ -913,7 +889,7 @@ def render_model(m, models, collected_at):
         rel_html = ('<div class="related"><span>비슷한 기기</span>' + "".join(
             f'<a href="{x["slug"]}.html">{esc(x["short"])}</a>' for x in related) + "</div>")
 
-    html = head(title, desc, canonical, jsonld, P="../", active="")
+    html = head(title, desc, canonical, jsonld, P="../")
     html += f"""<main class="wrap detail">
 <nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a><span>›</span>
 <a href="../index.html#cat={m['category']}">{esc(m['category_name'])}</a><span>›</span><span>{esc(name)}</span></nav>
@@ -938,83 +914,14 @@ def render_model(m, models, collected_at):
 {faq_html}
 {rel_html}
 <p class="stamp">번개장터 {m['fetched']}건 수집 → 필터 후 {m['kept']}건 · 갱신 {collected_at.strftime('%Y-%m-%d %H:%M')} KST ·
- <a href="../about.html">계산 방법과 한계</a></p>
+ 중앙값·사분위는 필터를 통과한 중고 매물로만 계산합니다.</p>
 </main>
 """
     return html + footer("../", cat_pairs(models))
 
 
-def render_about(models, collected_at, np_raw):
-    rows = "".join(
-        f"<tr><td>{esc(m['short'])}</td><td class='n'>{m['fetched']}건</td>"
-        f"<td class='n'>{m['unique']}건</td><td class='n'>{m['kept']}건</td>"
-        f"<td class='n'>{m['stats'].get('count') or 0}건</td>"
-        f"<td class='n'>{won(m['new_price'])}</td></tr>" for m in models)
-    html = head("데이터 수집 방법과 한계 — 중고시세 랩",
-                "번개장터 매물 수집 방식, 이상치 필터 기준, 다나와 새제품 최저가 확인 방식과 이 사이트가 하지 않는 것.",
-                f"{BASE_URL}about.html", P="", active="about")
-    html += f"""<main class="wrap doc">
-<nav class="crumbs"><a href="index.html">홈</a><span>›</span><span>데이터 안내</span></nav>
-<h1>데이터 수집 방법과 한계</h1>
-<p class="doc-lead">이 사이트의 숫자는 실제 공개 매물에서 계산합니다. 방문자 수, 리뷰, 매물을 지어내지 않습니다.</p>
-
-<section class="panel">
- <h2>1. 무엇을 모으나</h2>
- <p>번개장터 공개 검색 결과에서 <strong>제목·가격·판매상태·등록시각·원문 링크</strong>를 수집합니다.
- 모델별 검색어당 최대 2페이지(60건×2), 요청 사이 0.3~0.5초 간격을 두고 순차로 가져옵니다(한 번에 몰아치지 않습니다).</p>
-</section>
-
-<section class="panel" id="limits">
- <h2>2. 무엇을 빼나</h2>
- <ul>
-  <li><strong>부품·주변기기 글</strong>: 쿨러, 케이스, 박스만, 빈박스, 설명서, 케이블, 스트랩, 필름 등</li>
-  <li><strong>매입·구매 글</strong>: 매입, 삽니다, 구합니다, 구매글, 렌탈·대여</li>
-  <li><strong>다른 모델·묶음</strong>: 예) RTX 4060 검색에서 4060 Ti, PC 본체·노트북, 게이밍 PC</li>
-  <li><strong>정상 범위를 벗어난 호가</strong>: 모델별 허용 범위(예: 4060 그래픽카드 9만~70만원) 밖</li>
- </ul>
- <p>미개봉·새제품 표기 매물과 상위 구성(512GB·16GB 등) 매물은 목록에는 남기지만 <strong>중고 시세 통계에서는 제외</strong>합니다.
- 중앙값·평균·사분위는 남은 중고 매물로만 계산하고, 사분위에서 1.5 IQR을 벗어난 극단값은 통계에서 한 번 더 제외합니다.</p>
-</section>
-
-<section class="panel">
- <h2>3. 새제품 최저가는 어떻게 확인하나</h2>
- <p>다나와 통합검색 인기상품순 결과에서 해당 모델의 새제품 최저가와 판매 몰 수를 확인해 기록합니다(확인 시각 표기).
- 단종·재고 없음으로 판매처가 확인되지 않으면 <strong>가격을 비워 둡니다</strong>. 추정값을 넣지 않습니다.</p>
-</section>
-
-<section class="panel">
- <h2>4. 이 사이트가 하지 않는 것</h2>
- <ul>
-  <li>방문자 수·리뷰·별점을 만들지 않습니다.</li>
-  <li>체결가를 아는 것처럼 쓰지 않습니다. 표시 가격은 모두 <strong>판매 호가</strong>입니다.</li>
-  <li>확인하지 않은 새제품 가격을 표시하지 않습니다.</li>
- </ul>
-</section>
-
-<section class="panel">
- <h2>5. 이번 수집 요약</h2>
- <p class="note">{collected_at.strftime('%Y-%m-%d %H:%M')} KST 기준</p>
- <div class="tablewrap"><table><thead><tr><th>모델</th><th style="text-align:right">수집</th>
- <th style="text-align:right">중복 제거</th><th style="text-align:right">필터 후</th>
- <th style="text-align:right">통계 표본</th><th style="text-align:right">새제품 최저가</th></tr></thead>
- <tbody>{rows}</tbody></table></div>
- <p class="note">누적 수집 {sum(m['fetched'] for m in models):,}건 · 필터 후 {sum(m['kept'] for m in models):,}건 ·
- 통계 사용 {sum((m['stats'].get('count') or 0) for m in models):,}건</p>
-</section>
-
-<section class="panel">
- <h2>6. 수집 도구</h2>
- <p>Python(<code>requests</code>) 수집 스크립트와 정적 사이트 빌더로 만들어졌습니다. 원본 응답은 <code>data/raw/</code>에 그대로 보관해,
- 필터 기준을 바꾸면 언제든 같은 원본에서 통계를 다시 계산할 수 있습니다.</p>
- <p class="note">문의·정정 요청은 저장소 이슈로 남겨 주세요. 잘못된 가격을 발견하면 근거 링크와 함께 알려주시면 고칩니다.</p>
-</section>
-</main>
-"""
-    return html + footer("", cat_pairs(models))
-
-
 def main():
-    models, collected_at, np_raw = load_data()
+    models, collected_at, _ = load_data()
     DOCS.mkdir(parents=True, exist_ok=True)
     (DOCS / "models").mkdir(exist_ok=True)
 
@@ -1022,11 +929,10 @@ def main():
     (DOCS / "app.js").write_text(APP_JS.strip(), encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
     (DOCS / "index.html").write_text(render_index(models, collected_at), encoding="utf-8")
-    (DOCS / "about.html").write_text(render_about(models, collected_at, np_raw), encoding="utf-8")
     for m in models:
         (DOCS / "models" / f"{m['slug']}.html").write_text(render_model(m, models, collected_at), encoding="utf-8")
 
-    urls = [BASE_URL, BASE_URL + "about.html"] + [f"{BASE_URL}models/{m['slug']}.html" for m in models]
+    urls = [BASE_URL] + [f"{BASE_URL}models/{m['slug']}.html" for m in models]
     today = collected_at.strftime("%Y-%m-%d")
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

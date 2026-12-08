@@ -44,11 +44,6 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);
 .brand .mark{border-radius:8px;flex:0 0 auto;box-shadow:0 2px 6px rgba(37,99,235,.25)}
 .brand-strong{color:var(--brand)}
 .brand-pill{display:none}
-nav.top{margin-left:auto;display:flex;align-items:center;gap:2px}
-nav.top a{color:var(--sub);font-size:13.5px;font-weight:600;padding:7px 10px;border-radius:8px;
-  letter-spacing:-.01em}
-nav.top a:hover{background:#F4F5F7;color:var(--ink)}
-nav.top a.on{color:var(--ink);font-weight:700}
 
 /* ---------------- hero (compact) ---------------- */
 .hero{padding:22px 0 0}
@@ -212,17 +207,8 @@ select.sort:hover{border-color:#C7D6FB}
   font-weight:600;letter-spacing:-.01em}
 .related a:hover{background:var(--brand-soft);color:var(--brand)}
 .stamp{margin-top:18px;font-size:11px;color:var(--muted);line-height:1.7}
-.stamp a{text-decoration:underline;text-underline-offset:2px}
 
-/* ---------------- about / doc ---------------- */
-.doc{padding:24px 0 8px;max-width:880px}
-.doc h1{font-size:clamp(23px,3vw,30px);font-weight:800;letter-spacing:-.045em;margin-bottom:8px}
-.doc-lead{font-size:14.5px;color:var(--sub);margin:0 0 4px;line-height:1.7}
-.doc h2{font-size:16px;font-weight:750;letter-spacing:-.03em;margin-bottom:10px}
-.doc p,.doc li{font-size:13.5px;color:var(--sub);line-height:1.75}
-.doc ul{margin-top:6px}
-.doc code{font-family:"SFMono-Regular",Consolas,monospace;font-size:12px;background:#F3F4F6;
-  border-radius:5px;padding:1px 5px;color:var(--ink2)}
+/* ---------------- table ---------------- */
 .tablewrap{margin-top:6px;border:1px solid var(--line);border-radius:12px;overflow:auto;background:#fff}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th{background:#FAFBFC;font-size:11.5px;font-weight:650;color:var(--sub);text-align:left;
@@ -276,7 +262,6 @@ footer.site{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 34px
   .row{gap:10px;font-size:13px}
   .row .rd{min-width:38px}
   .hd{height:56px}
-  nav.top a{padding:7px 8px;font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}

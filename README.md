@@ -12,7 +12,7 @@ PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향 
 ```
 collect.py        번개장터 수집 (requests, 순차 요청·0.3~0.5초 간격, 모델당 2페이지, 체크포인트)
 spec.py           추적 모델·필터 규칙(필수어/제외어/가격범위/통계 제외 조건)
-build.py          정적 사이트 빌더 (index, models/{slug}.html, about, sitemap, robots)
+build.py          정적 사이트 빌더 (index, models/{slug}.html, sitemap, robots)
 data/raw/*.json   모델별 수집 원본 + 필터 결과 + 제외 사유 샘플 (근거 보존)
 data/models_raw.json  전 모델 통합본 (빌드 입력)
 data/new_prices.json  새제품 최저가 (다나와, 확인 시각·제품명·몰 수 기록)
