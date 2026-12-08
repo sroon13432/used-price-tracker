@@ -8,6 +8,7 @@
   var shown=document.getElementById('shown');
   var activecat=document.getElementById('activecat');
   var cat='all';
+  cards.forEach(function(c,i){ c.dataset.idx=i; });
 
   function chipLabel(c){
     var el=document.querySelector('.chip[data-cat="'+c+'"]');
@@ -35,7 +36,8 @@
       if(mode==='discount') return (parseFloat(b.dataset.discount||'-999'))-(parseFloat(a.dataset.discount||'-999'));
       if(mode==='price') return (parseFloat(a.dataset.price||'0'))-(parseFloat(b.dataset.price||'0'));
       if(mode==='sample') return (parseFloat(b.dataset.sample||'0'))-(parseFloat(a.dataset.sample||'0'));
-      return (a.dataset.name||'').localeCompare(b.dataset.name||'','ko');
+      if(mode==='name') return (a.dataset.name||'').localeCompare(b.dataset.name||'','ko');
+      return (parseFloat(a.dataset.idx||'0'))-(parseFloat(b.dataset.idx||'0'));
     });
     arr.forEach(function(c){ grid.appendChild(c); });
   }
@@ -80,5 +82,4 @@
     if(found){ found.click(); }
   }
   apply();
-  sortList();
 })();

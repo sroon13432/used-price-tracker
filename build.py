@@ -236,17 +236,16 @@ nav.top a.on::after{content:"";display:block;height:2px;border-radius:2px;backgr
   -webkit-mask-image:radial-gradient(62% 62% at 50% 0%,#000 0%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 50% 0%,#000 0%,transparent 78%)}
 .hero .wrap{position:relative;z-index:1}
-.hero-in{display:grid;grid-template-columns:1.06fr .94fr;gap:46px;align-items:center;
-  padding-bottom:38px}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,.8fr);gap:44px;
+  align-items:center;padding-bottom:38px}
 .eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;
   color:var(--brand-700);background:#fff;border:1px solid var(--brand-line);border-radius:999px;
   padding:6px 12px;box-shadow:var(--sh-xs);letter-spacing:-.01em}
 .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(5,150,105,.14)}
-h1.hero-h{font-size:clamp(30px,3.9vw,50px);font-weight:800;letter-spacing:-.038em;line-height:1.17;
-  margin:18px 0 14px}
-h1.hero-h .hl{position:relative;color:var(--brand);white-space:nowrap}
-h1.hero-h .hl::after{content:"";position:absolute;left:-1%;right:-1%;bottom:4px;height:9px;
-  background:linear-gradient(90deg,#DCE8FF,#EAF6FF);border-radius:4px;z-index:-1}
+h1.hero-h{font-size:clamp(27px,3.2vw,42px);font-weight:800;letter-spacing:-.038em;line-height:1.22;
+  margin:16px 0 14px;word-break:keep-all}
+h1.hero-h .hl{color:var(--brand);background:linear-gradient(180deg,transparent 60%,#DCE8FF 60%,#DCE8FF 92%,transparent 92%);
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}
 .hero-lead{font-size:16.5px;color:var(--sub);max-width:540px;line-height:1.68;margin:0}
 .hero-points{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
 .hero-points li{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;
@@ -300,7 +299,7 @@ h1.hero-h .hl::after{content:"";position:absolute;left:-1%;right:-1%;bottom:4px;
 .stickybar{position:sticky;top:64px;z-index:45;background:rgba(247,248,250,.86);
   -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(232,235,241,.9)}
 .sb-in{display:flex;align-items:center;gap:12px;padding-top:11px;padding-bottom:11px}
-.chips{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+.chips{display:flex;flex:1 1 auto;gap:7px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
   padding:2px;margin:-2px;min-width:0}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 13px;
@@ -313,8 +312,8 @@ h1.hero-h .hl::after{content:"";position:absolute;left:-1%;right:-1%;bottom:4px;
 .chip .cnt{font-size:11px;font-weight:800;background:#F1F4F9;color:var(--sub);border-radius:999px;
   padding:1px 6px;min-width:21px;text-align:center;font-variant-numeric:tabular-nums}
 .chip.on .cnt{background:rgba(255,255,255,.18);color:#fff}
-.sb-right{display:flex;align-items:center;gap:8px;flex:0 0 auto;margin-left:auto}
-.sb-count{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.sb-right{display:flex;align-items:center;gap:10px;flex:0 0 auto;margin-left:2px}
+.sb-count{font-size:12.5px;color:var(--muted);white-space:nowrap;padding-right:2px}
 .sb-count b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
 select.sort{appearance:none;-webkit-appearance:none;height:38px;padding:0 34px 0 12px;
   border:1px solid var(--line-2);border-radius:10px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5L6 8l3.5-3.5' fill='none' stroke='%2364748B' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center;
@@ -497,6 +496,9 @@ th{background:var(--surface);font-size:11.5px;font-weight:700;color:var(--sub);t
 td{padding:12px 15px;border-bottom:1px solid #F1F4F8;font-size:13.5px;vertical-align:middle}
 tbody tr:last-child td{border-bottom:0}
 tbody tr:hover{background:#FAFBFF}
+table.list{table-layout:fixed}
+table.list th:nth-child(2){width:112px}
+table.list th:nth-child(3){width:88px}
 td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:800;white-space:nowrap}
 td.t{text-align:right;color:var(--muted);font-size:12px;white-space:nowrap}
 .ltitle{display:block;max-width:560px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
@@ -541,7 +543,7 @@ td.t{text-align:right;color:var(--muted);font-size:12px;white-space:nowrap}
 .cta .micro{color:#8FA0B8;margin-top:9px}
 
 /* ============ about ============ */
-.doc{padding:26px 0 20px}
+.doc{padding:26px 0 20px;max-width:940px}
 .doc-lead{font-size:16px;color:var(--sub);margin:8px 0 0;max-width:760px}
 .doc h1{font-size:clamp(26px,3.2vw,36px);font-weight:800;letter-spacing:-.04em;margin-top:14px}
 .doc h2{font-size:19px;font-weight:800;margin:0 0 8px;letter-spacing:-.025em}
@@ -565,6 +567,7 @@ footer.site{background:#fff;border-top:1px solid var(--line);margin-top:56px;pad
 /* ============ responsive ============ */
 @media (max-width:1024px){
   .hero-in{grid-template-columns:1fr;gap:26px;padding-bottom:30px}
+  .doc{max-width:none}
   .hero-lead{max-width:none}
   .search-card{max-width:640px}
   .dgrid{grid-template-columns:1fr}
@@ -616,6 +619,7 @@ APP_JS = r"""
   var shown=document.getElementById('shown');
   var activecat=document.getElementById('activecat');
   var cat='all';
+  cards.forEach(function(c,i){ c.dataset.idx=i; });
 
   function chipLabel(c){
     var el=document.querySelector('.chip[data-cat="'+c+'"]');
@@ -643,7 +647,8 @@ APP_JS = r"""
       if(mode==='discount') return (parseFloat(b.dataset.discount||'-999'))-(parseFloat(a.dataset.discount||'-999'));
       if(mode==='price') return (parseFloat(a.dataset.price||'0'))-(parseFloat(b.dataset.price||'0'));
       if(mode==='sample') return (parseFloat(b.dataset.sample||'0'))-(parseFloat(a.dataset.sample||'0'));
-      return (a.dataset.name||'').localeCompare(b.dataset.name||'','ko');
+      if(mode==='name') return (a.dataset.name||'').localeCompare(b.dataset.name||'','ko');
+      return (parseFloat(a.dataset.idx||'0'))-(parseFloat(b.dataset.idx||'0'));
     });
     arr.forEach(function(c){ grid.appendChild(c); });
   }
@@ -688,7 +693,6 @@ APP_JS = r"""
     if(found){ found.click(); }
   }
   apply();
-  sortList();
 })();
 """
 
@@ -792,6 +796,11 @@ def footer(P, cats=None):
 """
 
 
+def cat_pairs(models):
+    cats = [c for c in CATEGORY_ORDER if any(m["category"] == c for m in models)]
+    return [(c, next(m["category_name"] for m in models if m["category"] == c)) for c in cats]
+
+
 def chart_svg(m, W=840, H=300):
     """가격 분포를 CSS/SVG 바 차트로 그린다. 값은 모두 실제 표본에서 나온 구간·개수."""
     hist = m.get("hist") or []
@@ -802,7 +811,7 @@ def chart_svg(m, W=840, H=300):
     hi = max(h["hi"] for h in hist)
     if hi <= lo:
         hi = lo + max(1, int(lo * 0.06))
-    pad_l, pad_r, pad_t, pad_b = 18, 18, 48, 44
+    pad_l, pad_r, pad_t, pad_b = 18, 18, 56, 44
     iw = W - pad_l - pad_r
     ih = H - pad_t - pad_b
     mx = max((h["n"] for h in hist), default=1) or 1
@@ -850,8 +859,8 @@ def chart_svg(m, W=840, H=300):
         lab = f"중위가 {man(med)}"
         tw = len(lab) * 12.0 + 20
         bx = min(max(xm - tw / 2, pad_l), W - pad_r - tw)
-        out.append(f'<rect x="{bx:.1f}" y="8" width="{tw:.1f}" height="27" rx="9" fill="#0F172A"/>')
-        out.append(f'<text x="{bx + tw/2:.1f}" y="26.5" text-anchor="middle" class="c-lab">{lab}</text>')
+        out.append(f'<rect x="{bx:.1f}" y="4" width="{tw:.1f}" height="26" rx="9" fill="#0F172A"/>')
+        out.append(f'<text x="{bx + tw/2:.1f}" y="21.5" text-anchor="middle" class="c-lab">{lab}</text>')
         out.append(f'<circle cx="{xm:.1f}" cy="{pad_t + ih:.1f}" r="4.2" fill="#0F172A"/>')
     return (f'<svg class="chart" viewBox="0 0 {W} {H}" role="img" '
             f'aria-label="중고 호가 가격 분포 막대 차트">' + "".join(out) + "</svg>")
@@ -871,7 +880,7 @@ def render_card(m):
         price = f'<strong class="pval">{num(st.get("median"))}<span>원</span></strong>'
         plabel = "중고 중앙값"
         if d is None:
-            pill = '<span class="pill mute">새제품가 미확인</span>'
+            pill = ""
         elif d >= 5:
             pill = f'<span class="pill save">{d}% 저렴</span>'
         elif d > 0:
@@ -881,14 +890,14 @@ def render_card(m):
 
     p25, p75 = st.get("p25"), st.get("p75")
     mn, mxp, med = st.get("min"), st.get("max"), st.get("median")
-    if not ins and p25 and p75 and mxp:
-        top = float(m["new_price"] or mxp * 1.08) or 1.0
+    if not ins and p25 and p75 and mxp is not None and mn is not None and mxp > mn:
+        span = float(mxp - mn)
 
         def pos(v):
-            return max(0.0, min(100.0, v / top * 100))
+            return max(0.0, min(100.0, (v - mn) / span * 100))
 
         left, right = pos(p25), pos(p75)
-        band_w = max(4.0, right - left)
+        band_w = max(6.0, right - left)
         bar = (f'<div class="rbar"><span class="rband" style="left:{left:.1f}%;width:{band_w:.1f}%"></span>'
                f'<b class="rdot" style="left:{pos(med or p25):.1f}%"></b></div>')
         labels = (f'<div class="rlabels"><span>최저 {man(mn)}</span><span>최고 {man(mxp)}</span></div>'
@@ -1020,10 +1029,11 @@ def render_index(models, collected_at):
   <div class="sb-right">
    <span class="sb-count"><b id="shown">{len(models)}</b>개 · <span id="activecat">전체 기기</span></span>
    <select class="sort" id="sort" aria-label="정렬">
-    <option value="name">이름순</option>
+    <option value="default">카테고리순</option>
     <option value="discount">할인 많은 순</option>
     <option value="price">중고가 낮은 순</option>
     <option value="sample">매물 많은 순</option>
+    <option value="name">이름순</option>
    </select>
   </div>
  </div></div>
@@ -1216,7 +1226,7 @@ def render_model(m, models, collected_at):
    <p>표본 {n}건 중 하위 25%에 드는 가격입니다. 상태·구성만 확인되면 가장 먼저 연락할 만한 구간입니다.</p>
   </div>
   <div class="tier mid">
-   <div class="tier-head"><span class="tlabel">시세 구간</span><span class="trange">~ {won(r1k(upper))}</span></div>
+   <div class="tier-head"><span class="tlabel">시세 구간</span><span class="trange">{won(r1k(p25))} ~<br>{won(r1k(upper))}</span></div>
    <p>대부분의 거래가 이 안에서 이뤄집니다. 중위가는 {won(r1k(med))}이고, 이 범위 안이면 시세에 맞는 가격입니다.</p>
   </div>
   <div class="tier warn">
@@ -1236,7 +1246,7 @@ def render_model(m, models, collected_at):
                     f'<td class="n">{x["price"]:,}원</td>'
                     f'<td class="t">{rel_time(x["updated_at"], collected_at)}</td></tr>')
     if rows:
-        table = ('<div class="tablewrap"><table><thead><tr><th>매물</th>'
+        table = ('<div class="tablewrap"><table class="list"><thead><tr><th>매물</th>'
                  '<th style="text-align:right">호가</th><th style="text-align:right">등록</th>'
                  "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>")
     else:
@@ -1279,8 +1289,12 @@ def render_model(m, models, collected_at):
     else:
         disc_lead = f"중고 호가가 새제품 최저가({won(new_price)})보다 오히려 높습니다."
 
-    lead = (f"번개장터 매물 {m['kept']}건을 모아 필터링했습니다." if ins else
-            f"번개장터 매물 {m['kept']}건 중 조건에 맞는 중고 호가 {n}건으로 계산했습니다.")
+    if ins:
+        lead = f"번개장터 매물 {m['kept']}건을 모아 필터링했습니다."
+    elif m['kept'] == n:
+        lead = f"번개장터 매물 {m['kept']}건을 모아 계산했습니다."
+    else:
+        lead = f"번개장터 매물 {m['kept']}건 중 조건에 맞는 중고 호가 {n}건으로 계산했습니다."
 
     pills = f'<span class="catpill">{CATEGORY_ICON[m["category"]]} {esc(m["category_name"])}</span>'
     pills += f'<span class="pill mute">표본 {n}건</span>'
@@ -1356,7 +1370,7 @@ def render_model(m, models, collected_at):
 </div>
 </main>
 """
-    return html + footer("../", None)
+    return html + footer("../", cat_pairs(models))
 
 
 def render_about(models, collected_at, np_raw):
@@ -1425,7 +1439,7 @@ def render_about(models, collected_at, np_raw):
 </section>
 </main>
 """
-    return html + footer("", None)
+    return html + footer("", cat_pairs(models))
 
 
 def main():
