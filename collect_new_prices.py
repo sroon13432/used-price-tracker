@@ -369,6 +369,12 @@ def collect(m, checked_at):
             note = (f"새제품 최저가가 중고 중앙값({um:,}원)의 70% 미만 — 다른 모델·사이즈로 보고 제외 "
                     + note)
             chosen = None
+        # 모든 카테고리 공통: 새제품 최저가가 중고 중앙값의 절반도 안 되면
+        # 본품이 아니라 부속품(S펜·케이스·필터 등)을 집은 것으로 본다.
+        if chosen and um and chosen["price"] < um * 0.5:
+            note = (f"새제품 최저가가 중고 중앙값({um:,}원)의 50% 미만 — 부속품·다른 제품으로 보고 제외 "
+                    + note)
+            chosen = None
     else:
         note = f"새제품 판매처 확인 안 됨(검색 {len(uniq)}건)"
 
