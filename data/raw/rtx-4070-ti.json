@@ -6,36 +6,47 @@
   "4070ti"
  ],
  "search_totals": {
-  "RTX 4070 Ti": 298,
+  "RTX 4070 Ti": 493,
   "4070 Ti 그래픽카드": 12,
-  "4070ti": 362
+  "4070ti": 557
  },
- "fetched": 252,
- "unique": 153,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 118,
+ "unique": 72,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 144,
+ "dropped": 64,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 1000000,
-  "mean": 1010221,
-  "p25": 935000,
-  "p75": 1080000,
-  "min": 860000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 1010995,
+  "mean": 1028999,
+  "p25": 972500,
+  "p75": 1090000,
+  "min": 900000,
   "max": 1200000
  },
  "listings": [
   {
-   "pid": 458446568,
-   "title": "MSI RTX 4070 Ti 게이밍 X 트리오",
-   "price": 860000,
+   "pid": 458220966,
+   "title": "갤럭시(GALAX) 지포스 RTX 4070 Ti",
+   "price": 900000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T16:08:12Z",
-   "url": "https://m.bunjang.co.kr/products/458446568",
-   "favorites": 1,
+   "updated_at": "2026-12-08T05:37:08Z",
+   "url": "https://m.bunjang.co.kr/products/458220966",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457431539,
+   "title": "Rtx4070ti OC",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:35:44Z",
+   "url": "https://m.bunjang.co.kr/products/457431539",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -62,35 +73,13 @@
    "condition": "중고"
   },
   {
-   "pid": 457431539,
-   "title": "Rtx4070ti OC",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T07:02:32Z",
-   "url": "https://m.bunjang.co.kr/products/457431539",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458220966,
-   "title": "갤럭시(GALAX) 지포스 RTX 4070 Ti",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T04:36:39Z",
-   "url": "https://m.bunjang.co.kr/products/458220966",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 433889054,
    "title": "컬러풀 iGame RTX 4070ti  Vulcan oc-v(s급)",
    "price": 1100000,
    "status": "SELLING",
    "updated_at": "2026-12-05T14:01:17Z",
    "url": "https://m.bunjang.co.kr/products/433889054",
-   "favorites": 22,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -101,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T08:48:20Z",
    "url": "https://m.bunjang.co.kr/products/456960914",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -128,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:05:44+09:00"
+ "collected_at": "2026-12-08T15:59:55+09:00"
 }

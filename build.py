@@ -140,6 +140,8 @@ def load_data():
     for m in raw["models"]:
         np_ = new_prices.get(m["slug"], {})
         st = m["stats"]
+        if not (st.get("count") or 0):
+            continue  # 표본 0건 모델은 시세 페이지를 만들지 않는다
         prices = [x["price"] for x in m["listings"] if x["condition"] == "중고"]
         entry = dict(m)
         entry["new"] = np_

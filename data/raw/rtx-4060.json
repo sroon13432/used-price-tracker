@@ -8,41 +8,50 @@
   "4060 8GB"
  ],
  "search_totals": {
-  "RTX 4060": 336,
-  "RTX4060": 347,
-  "지포스 4060": 10,
-  "4060 그래픽카드": 21,
-  "4060 8GB": 21
+  "RTX 4060": 448,
+  "RTX4060": 459,
+  "지포스 4060": 11,
+  "4060 그래픽카드": 22,
+  "4060 8GB": 23
  },
- "fetched": 292,
- "unique": 107,
+ "fetched": 162,
+ "unique": 75,
  "kept": 11,
  "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 96,
+ "dropped": 64,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 450000,
-  "mean": 458957,
-  "p25": 440000,
+  "mean": 458048,
+  "p25": 430000,
   "p75": 480000,
   "min": 425530,
   "max": 500000
  },
  "listings": [
   {
-   "pid": 451159833,
-   "title": "rtx4060 as 28년 4월",
-   "price": 440000,
+   "pid": 458602424,
+   "title": "기가 RTX 4060 8g",
+   "price": 480000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T04:31:51Z",
-   "url": "https://m.bunjang.co.kr/products/451159833",
-   "favorites": 23,
-   "tags": [
-    "AS/보증"
-   ],
+   "updated_at": "2026-12-08T06:53:31Z",
+   "url": "https://m.bunjang.co.kr/products/458602424",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458500086,
+   "title": "ASUS RTX4060 OC V2",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T23:37:43Z",
+   "url": "https://m.bunjang.co.kr/products/458500086",
+   "favorites": 1,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -98,24 +107,13 @@
    "condition": "중고"
   },
   {
-   "pid": 455552393,
-   "title": "이엠텍 RTX4060 STORM DUAL OC",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T02:07:49Z",
-   "url": "https://m.bunjang.co.kr/products/455552393",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456374794,
    "title": "[보증O] MANLI 지포스 RTX 4060 Polar Fox D6 8GB TWIN FAN White 대원씨티에스",
    "price": 458000,
    "status": "SELLING",
    "updated_at": "2026-12-04T16:03:57Z",
    "url": "https://m.bunjang.co.kr/products/456374794",
-   "favorites": 10,
+   "favorites": 9,
    "tags": [
     "AS/보증"
    ],
@@ -166,5 +164,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:05:44+09:00"
+ "collected_at": "2026-12-08T15:59:55+09:00"
 }

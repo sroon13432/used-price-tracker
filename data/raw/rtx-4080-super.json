@@ -6,26 +6,26 @@
   "4080 super 그래픽카드"
  ],
  "search_totals": {
-  "RTX 4080 SUPER": 116,
+  "RTX 4080 SUPER": 212,
   "RTX 4080 슈퍼": 11,
   "4080 super 그래픽카드": 2
  },
- "fetched": 130,
- "unique": 122,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 66,
+ "unique": 63,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 115,
+ "dropped": 58,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 5,
   "median": 1760000,
-  "mean": 1715414,
-  "p25": 1400000,
-  "p75": 1946900,
+  "mean": 1761580,
+  "p25": 1150000,
+  "p75": 2201000,
   "min": 1150000,
-  "max": 2201000
+  "max": 2201000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -33,9 +33,9 @@
    "title": "조탁 ZOTAC GAMING GeForce RTX 4080 SUPER Trinity Black Edition D6X 16GB",
    "price": 1946900,
    "status": "SELLING",
-   "updated_at": "2026-12-07T17:00:00Z",
+   "updated_at": "2026-12-08T05:00:00Z",
    "url": "https://m.bunjang.co.kr/products/448099302",
-   "favorites": 20,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -73,17 +73,6 @@
    "condition": "중고"
   },
   {
-   "pid": 323334918,
-   "title": "갤럭시 rtx4080 super 팝니다 사용안한 개봉상품",
-   "price": 1800000,
-   "status": "SELLING",
-   "updated_at": "2026-10-07T04:55:04Z",
-   "url": "https://m.bunjang.co.kr/products/323334918",
-   "favorites": 51,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 413938308,
    "title": "조탁 RTX 4080 SUPER 그래픽카드",
    "price": 1150000,
@@ -93,18 +82,7 @@
    "favorites": 65,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 396434736,
-   "title": "RTX 4080 Super 블랙스톰 팔거나 5080 추가금 내고 구해여",
-   "price": 1400000,
-   "status": "SELLING",
-   "updated_at": "2026-03-21T01:53:00Z",
-   "url": "https://m.bunjang.co.kr/products/396434736",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:05:44+09:00"
+ "collected_at": "2026-12-08T15:59:55+09:00"
 }
