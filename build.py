@@ -272,9 +272,9 @@ select.sort:hover{border-color:#C7D6FB}
   letter-spacing:-.02em;line-height:1.5}
 .c-badge.save{background:var(--green-soft);color:var(--green-700)}
 .c-badge.hot{background:var(--red-soft);color:#C02626}
-.c-name{margin-top:8px;font-size:14.5px;font-weight:700;letter-spacing:-.025em;line-height:1.35;
+.c-name{margin-top:8px;font-size:15px;font-weight:700;letter-spacing:-.025em;line-height:1.35;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:39px}
-.c-price{margin-top:5px;font-size:clamp(20px,5.4vw,26px);font-weight:800;letter-spacing:-.05em;
+.c-price{margin-top:5px;font-size:clamp(20px,5.6vw,28px);font-weight:800;letter-spacing:-.05em;
   line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap}
 .c-price small{font-size:13.5px;font-weight:700;color:var(--sub);letter-spacing:-.02em;margin-left:1px}
 .c-bar{position:relative;height:4px;border-radius:999px;background:#F0F2F5;margin-top:auto;overflow:hidden}
