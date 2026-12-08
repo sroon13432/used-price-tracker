@@ -186,7 +186,7 @@ body{
   margin:0;background:var(--bg);color:var(--ink);
   font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",
     "Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
-  font-size:16px;line-height:1.6;letter-spacing:-.005em;
+  font-size:16px;line-height:1.6;letter-spacing:-.005em;word-break:keep-all;overflow-wrap:break-word;
   -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
 }
 a{color:var(--brand);text-decoration:none}
@@ -315,10 +315,9 @@ h1.hero-h .hl{color:var(--brand);background:linear-gradient(180deg,transparent 6
   padding:1px 6px;min-width:21px;text-align:center;font-variant-numeric:tabular-nums}
 .chip.on .cnt{background:rgba(255,255,255,.18);color:#fff}
 .sb-right{display:flex;align-items:center;gap:10px;flex:0 0 auto;margin-left:2px}
-.resultline{display:flex;align-items:center;gap:6px;margin:16px 0 0;font-size:13px;color:var(--sub);
-  font-weight:600}
+.resultline{margin:16px 0 0;font-size:13px;color:var(--sub);font-weight:600}
 .resultline b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums;font-size:14px}
-.resultline .sep{color:var(--line-2)}
+.resultline .sep{color:var(--line-2);margin:0 5px}
 select.sort{appearance:none;-webkit-appearance:none;height:38px;padding:0 34px 0 12px;
   border:1px solid var(--line-2);border-radius:10px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5L6 8l3.5-3.5' fill='none' stroke='%2364748B' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center;
   font-family:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer;
@@ -820,7 +819,7 @@ def chart_svg(m, W=840, H=310):
     upper = m.get("upper")
     if upper and upper > hi:
         hi = int(upper * 1.02)
-    pad_l, pad_r, pad_t, pad_b = 18, 18, 56, 54
+    pad_l, pad_r, pad_t, pad_b = 18, 18, 68, 54
     iw = W - pad_l - pad_r
     ih = H - pad_t - pad_b
     mx = max((h["n"] for h in hist), default=1) or 1
@@ -1088,6 +1087,8 @@ def render_model(m, models, collected_at):
     new_price = m["new_price"]
     upper = m["upper"]
     d = m["discount"]
+    checked = (m.get("new_checked_at") or "")[:16].replace("T", " ")
+    checked_md = (checked[5:7] + "/" + checked[8:10]) if len(checked) >= 10 else ""
 
     if ins:
         title = f"{name} 중고 매물 {n}건 — 시세 통계 대신 실제 호가만"
@@ -1155,17 +1156,16 @@ def render_model(m, models, collected_at):
         kpi_new = f'<span class="v">{num(new_price)}<span>원</span></span>'
         if d is None:
             kpi_new_s = "다나와 기준"
-        elif d > 0:
-            kpi_new_s = f"다나와 {m['new'].get('malls') or 0}몰 · 중고보다 {d}% 비쌈"
         else:
-            kpi_new_s = f"다나와 {m['new'].get('malls') or 0}몰 · 중고가 더 비쌈"
+            kpi_new_s = f"다나와 {m['new'].get('malls') or 0}몰 · {checked_md} 확인"
     else:
         kpi_new = '<span class="v dim">미확인</span>'
         kpi_new_s = "판매처 확인 안 됨 · 가격 비움"
 
-    # ---- callout
-    checked = (m.get("new_checked_at") or "")[:16].replace("T", " ")
-    if new_price and m["verdict"] and not ins:
+    # ---- callout (표본이 3건 미만이면 아래 표본 부족 안내로 갈음한다)
+    if ins:
+        callout = ""
+    elif new_price and m["verdict"]:
         vclass = {"new": "bad", "check": "warn", "used": "good"}[m["verdict"]["level"]]
         callout = f"""<section class="callout {vclass}">
  <div class="cal-body">
@@ -1234,7 +1234,7 @@ def render_model(m, models, collected_at):
         timing = ""
     else:
         if new_price:
-            tier3_body = (f"새제품 최저가 {won(new_price)}와의 차액이 작아집니다. 보증·반품·초기 불량 대응이 붙은 "
+            tier3_body = (f"새제품 최저가 {won(new_price)}과의 차액이 작아집니다. 보증·반품·초기 불량 대응이 붙은 "
                           f"새제품이 더 나은 구간입니다.")
         else:
             tier3_body = ("중위가보다 10% 이상 비싼 호가입니다. 급하지 않다면 더 나은 매물을 기다리는 편이 좋습니다.")
@@ -1376,7 +1376,7 @@ def render_model(m, models, collected_at):
    <dl class="kv">
     <dt>수집 시각</dt><dd>{collected_at.strftime('%Y-%m-%d %H:%M')} KST</dd>
     <dt>수집 건수</dt><dd>{m['fetched']}건 (중복 제거 {m['unique']}건)</dd>
-    <dt>필터 후</dt><dd>{m['kept']}건 · 중고 {n}건으로 통계</dd>
+    <dt>필터 후</dt><dd>{m['kept']}건 · 통계 표본 {n}건</dd>
     <dt>제외</dt><dd>미개봉·새제품 {m['excluded_new']}건, 상위 구성 {m['excluded_variant']}건, 부품·매입글·PC 묶음 등</dd>
     <dt>출처</dt><dd>번개장터 공개 검색 결과 · 새제품은 다나와 통합검색</dd>
    </dl>
