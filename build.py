@@ -877,8 +877,8 @@ def render_model(m, models, collected_at):
            f'rel="noopener sponsored nofollow" data-partners="{PARTNERS_ID}">쿠팡에서 새제품 보기</a>'
            f'<span class="micro">{esc(side_note)}<br>쿠팡파트너스 수수료가 발생할 수 있습니다</span>')
 
-    # ---- 2단: 가격 기준선
-    gauge = gauge_html(m)
+    # ---- 2단: 가격 기준선 (표본 3건 미만은 통계를 주장하지 않는다)
+    gauge = "" if ins else gauge_html(m)
     if gauge:
         baseline = f"""<section class="panel">
  <div class="ph"><h2>가격 기준선</h2><span class="note">번개장터 호가 {n}건 기준</span></div>
