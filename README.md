@@ -3,7 +3,7 @@
 PC부품·애플·스마트폰·노트북·태블릿·카메라·콘솔·음향 **202개 모델**의 중고 시세와 새제품 최저가를 한 화면에서 비교하는 정적 pSEO 사이트입니다.
 번개장터 공개 검색 결과에서 실제 매물을 수집해 중앙값·분포·표본을 계산하고, 다나와 통합검색으로 새제품 최저가를 확인합니다.
 
-- 사이트: `docs/` (GitHub Pages 소스 — 저장소 Settings → Pages → Branch `main` / folder `/docs`)
+- 사이트: **https://sroon13432.github.io/used-price-tracker/** (빌드 산출물 `docs/` → `./deploy.sh`로 `gh-pages` 브랜치에 배포)
 - 데이터 갱신: `python3 collect.py` → `python3 build.py`
 - 가짜 데이터 없음: 방문자 수, 리뷰, 매물, 새제품 가격을 지어내지 않습니다.
 
