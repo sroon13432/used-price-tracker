@@ -1,0 +1,890 @@
+{
+ "slug": "bianchi-road",
+ "queries": [
+  "비앙키",
+  "비앙키 로드바이크"
+ ],
+ "search_totals": {
+  "비앙키": 346,
+  "비앙키 로드바이크": 3
+ },
+ "fetched": 123,
+ "unique": 123,
+ "kept": 77,
+ "used_for_stats": 75,
+ "excluded_new": 2,
+ "excluded_variant": 0,
+ "dropped": 46,
+ "stats": {
+  "count": 75,
+  "count_before_iqr": 75,
+  "median": 1191000,
+  "mean": 1301480,
+  "p25": 700000,
+  "p75": 1800000,
+  "min": 360000,
+  "max": 3000000
+ },
+ "listings": [
+  {
+   "pid": 458790615,
+   "title": "비앙키 올트레 XR1 울테그라 50사이즈 로드자전거",
+   "price": 790000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T15:50:26Z",
+   "url": "https://m.bunjang.co.kr/products/458790615",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383226989,
+   "title": "비앙키 셈프레 캄파놀로 아테나 완차",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T14:05:00Z",
+   "url": "https://m.bunjang.co.kr/products/383226989",
+   "favorites": 73,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453476337,
+   "title": "비앙키 올트레 XR1 130주년 모델 풀카본 로드 반차",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T11:20:19Z",
+   "url": "https://m.bunjang.co.kr/products/453476337",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458666668,
+   "title": "비앙키 올트레 xr4",
+   "price": 2800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T10:16:36Z",
+   "url": "https://m.bunjang.co.kr/products/458666668",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456746553,
+   "title": "비앙키 슈퍼 피스타 130주년 반차",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T07:15:33Z",
+   "url": "https://m.bunjang.co.kr/products/456746553",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456190517,
+   "title": "[판매] 2023년 비앙키 스프린트 풀 울테그라 디스크 카본 로드자전거 53사이즈",
+   "price": 1550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T06:58:25Z",
+   "url": "https://m.bunjang.co.kr/products/456190517",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 411790274,
+   "title": "2023 비앙키 비아 니로네7 로드자전거 M사이즈",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T06:38:04Z",
+   "url": "https://m.bunjang.co.kr/products/411790274",
+   "favorites": 58,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382361093,
+   "title": "루이지 비앙키 만토바 [Luigi Bianchi Mantova] 싱글코트",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T04:36:01Z",
+   "url": "https://m.bunjang.co.kr/products/382361093",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444079489,
+   "title": "상태S급 23년 비앙키 스프린트 울테그라 카본 로드자전거 47사이즈 팔아요.",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T04:23:03Z",
+   "url": "https://m.bunjang.co.kr/products/444079489",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436559155,
+   "title": "상태A급 23년 비앙키 스프린트 풀 울테그라 디스크 카본 로드자전거 50사이즈 팔아요.",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T03:17:01Z",
+   "url": "https://m.bunjang.co.kr/products/436559155",
+   "favorites": 38,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 327383585,
+   "title": "비앙키 니로네7 105",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T03:13:06Z",
+   "url": "https://m.bunjang.co.kr/products/327383585",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443579669,
+   "title": "상태최상 21년 비앙키 아리아 e-Road 울테그라 디스크 전기 카본 로드자전거 47사이즈 팔아요.",
+   "price": 2300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:55:27Z",
+   "url": "https://m.bunjang.co.kr/products/443579669",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456194705,
+   "title": "이탈리아 브랜드 20년 비앙키 샘프레 프로 풀 센타우르 카본 로드자전거 50사이즈 팔아요.",
+   "price": 780000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:46:04Z",
+   "url": "https://m.bunjang.co.kr/products/456194705",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423528975,
+   "title": "비앙키 Campione Ditalia 84 체레스테 완차",
+   "price": 2500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:43:42Z",
+   "url": "https://m.bunjang.co.kr/products/423528975",
+   "favorites": 33,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419408503,
+   "title": "극희소, 이탈리아 오리지널 명품 빈티지 크로몰리 로드 - 비앙키 909 (전체 울테그라) 가을  특별가",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:23:50Z",
+   "url": "https://m.bunjang.co.kr/products/419408503",
+   "favorites": 28,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 393309952,
+   "title": "비앙키 슈퍼피스타 픽시 급처",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:22:46Z",
+   "url": "https://m.bunjang.co.kr/products/393309952",
+   "favorites": 31,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 442133754,
+   "title": "한정판 상태A급 21년 비앙키 아리아 비앙코 이탈리아 리미티드 에디션 카본 로드자전거 53사이즈 팔아요.",
+   "price": 1700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:12:21Z",
+   "url": "https://m.bunjang.co.kr/products/442133754",
+   "favorites": 36,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439652984,
+   "title": "급처 비앙키 커스텀 카본삼발 픽시",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T23:28:38Z",
+   "url": "https://m.bunjang.co.kr/products/439652984",
+   "favorites": 10,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 440035707,
+   "title": "비앙키 스프린트105 57사이즈",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T14:05:00Z",
+   "url": "https://m.bunjang.co.kr/products/440035707",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458404304,
+   "title": "비앙키 자전거",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T14:01:07Z",
+   "url": "https://m.bunjang.co.kr/products/458404304",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448227894,
+   "title": "**12월 안에 구매 확정 시 99만원** 비앙키 셈프레 프로 센타우르 53사이즈 (카본 프레임, 캄파놀로 칼리마 휠,비앙키 물통 및 기타 용품들)",
+   "price": 990000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T04:43:58Z",
+   "url": "https://m.bunjang.co.kr/products/448227894",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448625249,
+   "title": "1999 비앙키 메가프로 - L",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T00:25:03Z",
+   "url": "https://m.bunjang.co.kr/products/448625249",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456961552,
+   "title": "비앙키 올트레 XR4 로드 자전거 타볼로짜 블랙/민트",
+   "price": 3000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T23:12:28Z",
+   "url": "https://m.bunjang.co.kr/products/456961552",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446388646,
+   "title": "로드자전거 비앙키 니로네7 시마노 105 R7000 완차 53사이즈",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T13:57:43Z",
+   "url": "https://m.bunjang.co.kr/products/446388646",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444159731,
+   "title": "비앙키 올트레xr4 57사이즈",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T11:06:32Z",
+   "url": "https://m.bunjang.co.kr/products/444159731",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450579158,
+   "title": "*급처* 판매/대차 비앙키 니로네7 2023년식 클라리스 (아직 안팔림!!)",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T05:40:12Z",
+   "url": "https://m.bunjang.co.kr/products/450579158",
+   "favorites": 10,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 457591455,
+   "title": "비앙키 아리아 판매/대차",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T14:36:23Z",
+   "url": "https://m.bunjang.co.kr/products/457591455",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451526065,
+   "title": "**카본로드 12월에만 이 가격으로 팝니다** 비앙키 셈프레 센타우르 53사이즈 (카본 프레임, 캄파놀로 칼리마 휠)",
+   "price": 990000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T12:48:40Z",
+   "url": "https://m.bunjang.co.kr/products/451526065",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457460512,
+   "title": "비앙키 campione d'italia 1989년식 판매합니다",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T10:16:53Z",
+   "url": "https://m.bunjang.co.kr/products/457460512",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442968339,
+   "title": "비앙키 아리아 50 사이즈 프레임셋 팝니다",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T05:56:42Z",
+   "url": "https://m.bunjang.co.kr/products/442968339",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443314003,
+   "title": "비앙키 니로네7 105 24단 디스크 로드 1회 주행",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T08:13:19Z",
+   "url": "https://m.bunjang.co.kr/products/443314003",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437622099,
+   "title": "비앙키 임풀소 로드 자전거",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T06:57:06Z",
+   "url": "https://m.bunjang.co.kr/products/437622099",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456838507,
+   "title": "비앙키 - 스프린트 울테그라 림브레이크 57",
+   "price": 1600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T01:19:24Z",
+   "url": "https://m.bunjang.co.kr/products/456838507",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456600300,
+   "title": "비앙키 스프린트 급처",
+   "price": 1800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T10:22:26Z",
+   "url": "https://m.bunjang.co.kr/products/456600300",
+   "favorites": 2,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 453037119,
+   "title": "비앙키 아리아 로드",
+   "price": 1800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T06:39:35Z",
+   "url": "https://m.bunjang.co.kr/products/453037119",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456495093,
+   "title": "비앙키 스프린트 53사이즈 신품 프레임",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T04:49:48Z",
+   "url": "https://m.bunjang.co.kr/products/456495093",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 448099172,
+   "title": "비앙키 올트레 xr4",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T13:03:54Z",
+   "url": "https://m.bunjang.co.kr/products/448099172",
+   "favorites": 22,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455676108,
+   "title": "비앙키 스프린트 2022",
+   "price": 1600000,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T19:00:19Z",
+   "url": "https://m.bunjang.co.kr/products/455676108",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455628421,
+   "title": "비앙키 니로네 클라리스 55",
+   "price": 690000,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T13:37:11Z",
+   "url": "https://m.bunjang.co.kr/products/455628421",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441323229,
+   "title": "비앙키 니로네 로드 자전거 54싸이즈 팔아요",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T08:58:29Z",
+   "url": "https://m.bunjang.co.kr/products/441323229",
+   "favorites": 32,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 360100076,
+   "title": "비앙키 로마 3 로드바이크(품절 상품)",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T04:43:51Z",
+   "url": "https://m.bunjang.co.kr/products/360100076",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455386654,
+   "title": "비앙키 피스타 d2 생활차 커스텀",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T15:31:53Z",
+   "url": "https://m.bunjang.co.kr/products/455386654",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455346286,
+   "title": "비앙키 피스타 판매",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T14:27:35Z",
+   "url": "https://m.bunjang.co.kr/products/455346286",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448928404,
+   "title": "비앙키 니로네  7 판매합니다",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T05:56:58Z",
+   "url": "https://m.bunjang.co.kr/products/448928404",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451793696,
+   "title": "비앙키 로드 자전거 판매 대차",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-11-24T04:16:28Z",
+   "url": "https://m.bunjang.co.kr/products/451793696",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440267934,
+   "title": "[미사용 새상품] 비앙키 니로네7 클라리스",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T09:07:10Z",
+   "url": "https://m.bunjang.co.kr/products/440267934",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451556739,
+   "title": "비앙키 스프린트",
+   "price": 1650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T06:53:57Z",
+   "url": "https://m.bunjang.co.kr/products/451556739",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446542264,
+   "title": "비앙키 올트레xr4",
+   "price": 1850000,
+   "status": "SELLING",
+   "updated_at": "2026-11-22T12:16:53Z",
+   "url": "https://m.bunjang.co.kr/products/446542264",
+   "favorites": 35,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439531073,
+   "title": "비앙키 스프린트 105di2 55사이즈",
+   "price": 2500000,
+   "status": "SELLING",
+   "updated_at": "2026-11-18T10:27:32Z",
+   "url": "https://m.bunjang.co.kr/products/439531073",
+   "favorites": 40,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450030719,
+   "title": "루이지 비앙키 만토바 체스터필드 코트 남성100",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-11-17T11:50:20Z",
+   "url": "https://m.bunjang.co.kr/products/450030719",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441048609,
+   "title": "비앙키 OLTRE XR3민트 색상 로드 자전거",
+   "price": 2550000,
+   "status": "SELLING",
+   "updated_at": "2026-11-16T13:45:27Z",
+   "url": "https://m.bunjang.co.kr/products/441048609",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436519311,
+   "title": "비앙키 아리아 울테그라 림브레이크",
+   "price": 1800000,
+   "status": "SELLING",
+   "updated_at": "2026-11-15T09:34:50Z",
+   "url": "https://m.bunjang.co.kr/products/436519311",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448980411,
+   "title": "비앙키 아리아 비앙코에디션",
+   "price": 2200000,
+   "status": "SELLING",
+   "updated_at": "2026-11-15T03:29:55Z",
+   "url": "https://m.bunjang.co.kr/products/448980411",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448969721,
+   "title": "비앙키 니로네 7 디스크 105",
+   "price": 1800000,
+   "status": "SELLING",
+   "updated_at": "2026-11-15T02:51:47Z",
+   "url": "https://m.bunjang.co.kr/products/448969721",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448377150,
+   "title": "비앙키 니로네7 105구동계 10회 주행 무하자급",
+   "price": 1191000,
+   "status": "SELLING",
+   "updated_at": "2026-11-13T14:50:27Z",
+   "url": "https://m.bunjang.co.kr/products/448377150",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448235601,
+   "title": "비앙키 아리아 E로드",
+   "price": 2500000,
+   "status": "SELLING",
+   "updated_at": "2026-11-13T07:17:54Z",
+   "url": "https://m.bunjang.co.kr/products/448235601",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447715992,
+   "title": "루이지 비앙키 만토바 [Luigi Bianchi Mantova] 루비암 피아첸자 브라운 헤링본 울 체스터필드 코트",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-11-11T08:26:35Z",
+   "url": "https://m.bunjang.co.kr/products/447715992",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 227219735,
+   "title": "비앙키 카본자전거 진열제품",
+   "price": 790000,
+   "status": "SELLING",
+   "updated_at": "2026-11-10T23:39:07Z",
+   "url": "https://m.bunjang.co.kr/products/227219735",
+   "favorites": 51,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443099169,
+   "title": "WIAWIS TXT sd 화이트 반차          검색:3t,써벨로,룩,리파인드,라피에르,카베자메리다,리더,언노운,콘스탄틴,벨로모빌,리컴번트,비앙키,짚,앙카,도스노벤타 스컬트라",
+   "price": 2700000,
+   "status": "SELLING",
+   "updated_at": "2026-11-09T13:26:48Z",
+   "url": "https://m.bunjang.co.kr/products/443099169",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443040645,
+   "title": "WIAWIS TXT sd 화이트         검색:3t,써벨로,룩,리파인드,라피에르,카베자메리다,리더,언노운,콘스탄틴,벨로모빌,리컴번트,비앙키,짚,앙카,도스노벤타 스컬트라,리엑토",
+   "price": 2300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-09T11:17:24Z",
+   "url": "https://m.bunjang.co.kr/products/443040645",
+   "favorites": 22,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446634400,
+   "title": "비앙키니로네7 중급구성",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-11-07T12:06:53Z",
+   "url": "https://m.bunjang.co.kr/products/446634400",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438673783,
+   "title": "비앙키 슈퍼피스타 130주년 53cm 팔아요",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-11-07T00:59:18Z",
+   "url": "https://m.bunjang.co.kr/products/438673783",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446053000,
+   "title": "루이지 비앙키 만토바 로로피아나원단 코트 남성100",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-11-05T11:10:20Z",
+   "url": "https://m.bunjang.co.kr/products/446053000",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444998002,
+   "title": "비앙키 피스타 스틸",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-11-01T13:44:57Z",
+   "url": "https://m.bunjang.co.kr/products/444998002",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444848652,
+   "title": "비앙키 판매",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-11-01T05:57:41Z",
+   "url": "https://m.bunjang.co.kr/products/444848652",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444660267,
+   "title": "비앙키 21년식 산마르코",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-10-31T11:32:35Z",
+   "url": "https://m.bunjang.co.kr/products/444660267",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444178584,
+   "title": "비앙키 셈프레 프로 아묻따",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-10-29T12:54:22Z",
+   "url": "https://m.bunjang.co.kr/products/444178584",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442145508,
+   "title": "비앙키 스프린트",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-10-22T07:44:58Z",
+   "url": "https://m.bunjang.co.kr/products/442145508",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441889989,
+   "title": "비앙키 스프린트",
+   "price": 1550000,
+   "status": "SELLING",
+   "updated_at": "2026-10-21T07:39:44Z",
+   "url": "https://m.bunjang.co.kr/products/441889989",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439632228,
+   "title": "2025 비앙키 니로네7 클라리스 러드바이크",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-10-12T17:30:52Z",
+   "url": "https://m.bunjang.co.kr/products/439632228",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437745473,
+   "title": "비앙키 셈프레 프로",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-10-06T06:01:24Z",
+   "url": "https://m.bunjang.co.kr/products/437745473",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436815925,
+   "title": "비앙키 사이즈 47 sprint 2023",
+   "price": 1600000,
+   "status": "SELLING",
+   "updated_at": "2026-10-03T03:42:43Z",
+   "url": "https://m.bunjang.co.kr/products/436815925",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436766861,
+   "title": "비앙키 스프린트 판매/대차",
+   "price": 1070000,
+   "status": "SELLING",
+   "updated_at": "2026-10-03T00:16:38Z",
+   "url": "https://m.bunjang.co.kr/products/436766861",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436566314,
+   "title": "비앙키 슈퍼피스타 130주년",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-10-02T06:03:40Z",
+   "url": "https://m.bunjang.co.kr/products/436566314",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434235684,
+   "title": "비앙키 임폴소47사이즈",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-09-23T12:18:49Z",
+   "url": "https://m.bunjang.co.kr/products/434235684",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433661494,
+   "title": "비앙키 아리아 디스크 브레이크 47",
+   "price": 3000000,
+   "status": "SELLING",
+   "updated_at": "2026-09-21T10:35:09Z",
+   "url": "https://m.bunjang.co.kr/products/433661494",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 304412170,
+   "title": "메뉴얼바이크랑 대차함 비앙키 인트레피다 카본  105   로드 자전거",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-08-25T06:16:28Z",
+   "url": "https://m.bunjang.co.kr/products/304412170",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-09T02:03:30+09:00"
+}

@@ -6,36 +6,49 @@
   "하이닉스 플래티넘 P41"
  ],
  "search_totals": {
-  "P41 2TB": 21,
-  "SK하이닉스 P41": 33,
-  "하이닉스 플래티넘 P41": 5
+  "P41 2TB": 20,
+  "SK하이닉스 P41": 31,
+  "하이닉스 플래티넘 P41": 4
  },
- "fetched": 59,
- "unique": 40,
+ "fetched": 55,
+ "unique": 38,
  "kept": 9,
  "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 31,
+ "dropped": 29,
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
   "median": 500000,
-  "mean": 497111,
-  "p25": 435000,
+  "mean": 500333,
+  "p25": 445000,
   "p75": 565000,
   "min": 365000,
-  "max": 639000
+  "max": 619000
  },
  "listings": [
   {
-   "pid": 457955788,
-   "title": "SK하이닉스 Platinum P41 SSD 2TB PCIe NVMe M.2",
-   "price": 430000,
+   "pid": 458757086,
+   "title": "[급처] SK하이닉스 SSD P41 2TB",
+   "price": 619000,
    "status": "SELLING",
-   "updated_at": "2026-12-06T11:04:51Z",
-   "url": "https://m.bunjang.co.kr/products/457955788",
-   "favorites": 5,
+   "updated_at": "2026-12-08T14:01:56Z",
+   "url": "https://m.bunjang.co.kr/products/458757086",
+   "favorites": 0,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 458583908,
+   "title": "SK하이닉스 P41 Nvme 2TB 정품 사용시간 짧음",
+   "price": 479000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T05:47:28Z",
+   "url": "https://m.bunjang.co.kr/products/458583908",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -46,17 +59,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T01:47:39Z",
    "url": "https://m.bunjang.co.kr/products/456844531",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455842856,
-   "title": "SK하이닉스 Platinum P41 SSD 2TB",
-   "price": 639000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T01:49:30Z",
-   "url": "https://m.bunjang.co.kr/products/455842856",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -79,7 +81,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T07:44:55Z",
    "url": "https://m.bunjang.co.kr/products/453844656",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "AS/보증"
    ],
@@ -132,5 +134,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:05:44+09:00"
+ "collected_at": "2026-12-09T01:24:56+09:00"
 }

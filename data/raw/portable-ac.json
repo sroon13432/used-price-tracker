@@ -1,0 +1,934 @@
+{
+ "slug": "portable-ac",
+ "queries": [
+  "이동식 에어컨"
+ ],
+ "search_totals": {
+  "이동식 에어컨": 276
+ },
+ "fetched": 120,
+ "unique": 120,
+ "kept": 81,
+ "used_for_stats": 76,
+ "excluded_new": 5,
+ "excluded_variant": 0,
+ "dropped": 39,
+ "stats": {
+  "count": 76,
+  "count_before_iqr": 76,
+  "median": 300000,
+  "mean": 322401,
+  "p25": 192250,
+  "p75": 437500,
+  "min": 120000,
+  "max": 700000
+ },
+ "listings": [
+  {
+   "pid": 458739766,
+   "title": "LG 이동식 에어컨",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T13:16:39Z",
+   "url": "https://m.bunjang.co.kr/products/458739766",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457081518,
+   "title": "한빛 이동식 에어컨 10평형/ HV-12000BTU",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T10:38:44Z",
+   "url": "https://m.bunjang.co.kr/products/457081518",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 284185731,
+   "title": "파세코 이동식 에어컨.",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T07:13:58Z",
+   "url": "https://m.bunjang.co.kr/products/284185731",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435538852,
+   "title": "롯데이동식에어컨 ,이동식에어컨,롯데이동식에어컨 LPA-7000",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T06:21:09Z",
+   "url": "https://m.bunjang.co.kr/products/435538852",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 317592152,
+   "title": "이동식에어컨",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T05:41:44Z",
+   "url": "https://m.bunjang.co.kr/products/317592152",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423869577,
+   "title": "누비아 이동식 에어컨 NPA-T10000W",
+   "price": 127500,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:29:12Z",
+   "url": "https://m.bunjang.co.kr/products/423869577",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436627235,
+   "title": "(창원직거래)LG 휘센 이동식 에어컨",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T14:55:12Z",
+   "url": "https://m.bunjang.co.kr/products/436627235",
+   "favorites": 3,
+   "tags": [
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 458419287,
+   "title": "신일 이동식 에어컨/리모컨 SMA-D9000K",
+   "price": 189000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T14:47:59Z",
+   "url": "https://m.bunjang.co.kr/products/458419287",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458302935,
+   "title": "신일 이동식 에어컨 SMA-TS900",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T09:17:05Z",
+   "url": "https://m.bunjang.co.kr/products/458302935",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458240871,
+   "title": "LG 이동식 에어컨 듀얼코어 이동식 에어컨",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T05:52:48Z",
+   "url": "https://m.bunjang.co.kr/products/458240871",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430148189,
+   "title": "캐리어 이동식 에어컨",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T03:58:03Z",
+   "url": "https://m.bunjang.co.kr/products/430148189",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424919408,
+   "title": "이파람 PA-M085CP 이동식 에어컨",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T02:47:32Z",
+   "url": "https://m.bunjang.co.kr/products/424919408",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441115255,
+   "title": "LG 인버터 이동식 에어컨 팝니다. 흡입배관 하나더 추가해서 듀얼 방식으로 이용..직거래만 가능..",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T13:49:47Z",
+   "url": "https://m.bunjang.co.kr/products/441115255",
+   "favorites": 1,
+   "tags": [
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 457911490,
+   "title": "루컴즈 이동식 에어컨 팝니다 리모컨 호스포함",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T09:32:02Z",
+   "url": "https://m.bunjang.co.kr/products/457911490",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433807487,
+   "title": "캐리어 이동식 에어컨 apa07jk 실사용 2계절",
+   "price": 137000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T01:31:15Z",
+   "url": "https://m.bunjang.co.kr/products/433807487",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430728618,
+   "title": "한솔 이동식 에어컨 판매합니다.",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T00:59:50Z",
+   "url": "https://m.bunjang.co.kr/products/430728618",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457641463,
+   "title": "루컴즈 이동식 에어컨 리모컨 포함",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T18:43:04Z",
+   "url": "https://m.bunjang.co.kr/products/457641463",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425009799,
+   "title": "고요아 냉풍기 에어쿨러 이동식 에어컨 팝니다",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T18:27:49Z",
+   "url": "https://m.bunjang.co.kr/products/425009799",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456894213,
+   "title": "LG휘센 듀얼 인버터 창문형 이동식  에어컨  2023년구입재품  모델명 PQ08CWBN",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T05:00:24Z",
+   "url": "https://m.bunjang.co.kr/products/456894213",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456088495,
+   "title": "LG 휘센 PQ08FDWAS 이동식 에어컨",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T04:22:08Z",
+   "url": "https://m.bunjang.co.kr/products/456088495",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441846515,
+   "title": "LG 이동식 에어컨 PQ08DCWBN",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T11:16:23Z",
+   "url": "https://m.bunjang.co.kr/products/441846515",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447867540,
+   "title": "LG 이동식 에어컨",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-26T21:42:16Z",
+   "url": "https://m.bunjang.co.kr/products/447867540",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446661036,
+   "title": "딜랙토리 이동식 에어컨 df-air12000 미개봉 새상품",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-25T11:22:22Z",
+   "url": "https://m.bunjang.co.kr/products/446661036",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 425527498,
+   "title": "LG휘센오브제컬렉션 이동식에어컨 PQ07DDBCN",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-11-25T06:29:07Z",
+   "url": "https://m.bunjang.co.kr/products/425527498",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445821717,
+   "title": "에어렉스 이동식에어컨",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T04:48:41Z",
+   "url": "https://m.bunjang.co.kr/products/445821717",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450982802,
+   "title": "쿠잉 3in1 이동식 에어컨 화이트 ACP-S9000W 미개봉",
+   "price": 237500,
+   "status": "SELLING",
+   "updated_at": "2026-11-22T06:52:12Z",
+   "url": "https://m.bunjang.co.kr/products/450982802",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451027849,
+   "title": "위니아 이동식 에어컨",
+   "price": 199000,
+   "status": "SELLING",
+   "updated_at": "2026-11-21T08:05:37Z",
+   "url": "https://m.bunjang.co.kr/products/451027849",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443525734,
+   "title": "(거의새거)3개상품 세트판매- 미니건조기4.5kg & 이동식 에어컨 7~9평형 &미니제빙기 실버색",
+   "price": 398000,
+   "status": "SELLING",
+   "updated_at": "2026-11-19T06:27:07Z",
+   "url": "https://m.bunjang.co.kr/products/443525734",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450442752,
+   "title": "BRIZL 브리즐 이동식 에어컨",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-11-19T02:35:49Z",
+   "url": "https://m.bunjang.co.kr/products/450442752",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449395644,
+   "title": "한솔 산업용 이동식 에어컨 HEC-5500K판매합니다.",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-16T06:40:38Z",
+   "url": "https://m.bunjang.co.kr/products/449395644",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447200121,
+   "title": "LG 이동식 에어컨 슈프림 스티커 풀 부착",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-16T00:07:24Z",
+   "url": "https://m.bunjang.co.kr/products/447200121",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449085996,
+   "title": "이동식 에어컨",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-11-15T08:57:23Z",
+   "url": "https://m.bunjang.co.kr/products/449085996",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449019760,
+   "title": "LG이동식 에어컨",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-11-15T05:41:26Z",
+   "url": "https://m.bunjang.co.kr/products/449019760",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442145167,
+   "title": "LG 이동식 에어컨 PQ08DBWAN",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-13T13:34:23Z",
+   "url": "https://m.bunjang.co.kr/products/442145167",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447965610,
+   "title": "LG 듀얼호스 이동식 에어컨 화이트",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-12T07:14:37Z",
+   "url": "https://m.bunjang.co.kr/products/447965610",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444563273,
+   "title": "LG 이동식 에어컨",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-11-10T10:54:08Z",
+   "url": "https://m.bunjang.co.kr/products/444563273",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438741507,
+   "title": "LG 이동식 에어컨 듀얼 인버터 PQ08DDBAN",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-11-10T08:28:01Z",
+   "url": "https://m.bunjang.co.kr/products/438741507",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446863998,
+   "title": "화레이 실외기 없는 이동식 에어컨 새상품",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-11-08T08:24:43Z",
+   "url": "https://m.bunjang.co.kr/products/446863998",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 444821241,
+   "title": "플랜잇 이동식에어컨 9000BTU 원룸 자취방 오피스텔 소형에어컨 PAC-9000W",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-11-01T04:18:39Z",
+   "url": "https://m.bunjang.co.kr/products/444821241",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444504098,
+   "title": "한일전기 이동식에어컨",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-10-31T01:13:24Z",
+   "url": "https://m.bunjang.co.kr/products/444504098",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441885854,
+   "title": "흥신 이동식 에어컨",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-10-28T08:05:05Z",
+   "url": "https://m.bunjang.co.kr/products/441885854",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431096582,
+   "title": "쿠잉 3in1 이동식 에어컨 ACP-S9000W 미개봉",
+   "price": 222910,
+   "status": "SELLING",
+   "updated_at": "2026-10-25T04:45:54Z",
+   "url": "https://m.bunjang.co.kr/products/431096582",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 428687434,
+   "title": "LG PQO7FDWDN 이동식에어컨 듀얼호스 2개월 사용 극미중고",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-10-25T02:00:11Z",
+   "url": "https://m.bunjang.co.kr/products/428687434",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442711388,
+   "title": "위니아 이동식 에어컨",
+   "price": 225000,
+   "status": "SELLING",
+   "updated_at": "2026-10-24T09:57:30Z",
+   "url": "https://m.bunjang.co.kr/products/442711388",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442225424,
+   "title": "캠핑콘 이동식 에어컨 CPC-3050팝니다",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-10-22T12:41:21Z",
+   "url": "https://m.bunjang.co.kr/products/442225424",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441097541,
+   "title": "이동식 에어컨 화이트",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-10-18T11:03:46Z",
+   "url": "https://m.bunjang.co.kr/products/441097541",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440735035,
+   "title": "(거의새거)두제품 세트판매- 미니건조기4.5kg & 이동식 에어컨 7~9평형",
+   "price": 377000,
+   "status": "SELLING",
+   "updated_at": "2026-10-17T03:29:23Z",
+   "url": "https://m.bunjang.co.kr/products/440735035",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440423256,
+   "title": "신일 이동식에어컨 판매합니다.(SMA-S9000)",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-10-15T22:13:30Z",
+   "url": "https://m.bunjang.co.kr/products/440423256",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440268825,
+   "title": "LG전자 휘센 이동식 에어컨 PQ08DCWBN",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-10-15T07:51:37Z",
+   "url": "https://m.bunjang.co.kr/products/440268825",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438964863,
+   "title": "파세코 이동식 에어컨 PWA-2100WN 판매",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-10-10T12:28:21Z",
+   "url": "https://m.bunjang.co.kr/products/438964863",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438534830,
+   "title": "지구촌명품 추워질늦가을겨울대비 삼성 이동식 에어컨 (금색/그레이)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-10-09T04:38:41Z",
+   "url": "https://m.bunjang.co.kr/products/438534830",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438373291,
+   "title": "이동식 에어컨 (yzen-k3200)",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-10-08T13:12:20Z",
+   "url": "https://m.bunjang.co.kr/products/438373291",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438127729,
+   "title": "카로스 스팟쿨러 이동식 에어컨3구",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-10-07T13:39:45Z",
+   "url": "https://m.bunjang.co.kr/products/438127729",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437846784,
+   "title": "이파람 이동식에어컨 제습기 온풍기",
+   "price": 510000,
+   "status": "SELLING",
+   "updated_at": "2026-10-06T12:39:14Z",
+   "url": "https://m.bunjang.co.kr/products/437846784",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424675965,
+   "title": "캐리어 이동식 에어컨 19년도형",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-10-05T08:32:31Z",
+   "url": "https://m.bunjang.co.kr/products/424675965",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435641193,
+   "title": "보아르 에어로센 이동식 에어컨",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-09-29T00:09:36Z",
+   "url": "https://m.bunjang.co.kr/products/435641193",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424785301,
+   "title": "LG 이동식 에어컨",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-09-27T04:46:11Z",
+   "url": "https://m.bunjang.co.kr/products/424785301",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435000539,
+   "title": "휴고스 캠핑용 이동식 에어컨",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-09-26T14:48:15Z",
+   "url": "https://m.bunjang.co.kr/products/435000539",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434183338,
+   "title": "캐로스 이동식 에어컨 CPC-F2200S",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-09-23T08:56:58Z",
+   "url": "https://m.bunjang.co.kr/products/434183338",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425524300,
+   "title": "이파람 이동식에어컨 EPA-MH10W",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-09-23T01:18:43Z",
+   "url": "https://m.bunjang.co.kr/products/425524300",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434019773,
+   "title": "이동식 에어컨",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-09-22T15:51:50Z",
+   "url": "https://m.bunjang.co.kr/products/434019773",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433921225,
+   "title": "LG 휘센 듀얼 인버터 이동식 에어컨 PQ07FDWCS",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-09-22T09:21:05Z",
+   "url": "https://m.bunjang.co.kr/products/433921225",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427673347,
+   "title": "TCL 이동식 에어컨 화이트",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-09-18T04:13:53Z",
+   "url": "https://m.bunjang.co.kr/products/427673347",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429650812,
+   "title": "파센느 이동식에어컨",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-09-14T02:32:57Z",
+   "url": "https://m.bunjang.co.kr/products/429650812",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430736467,
+   "title": "LG 이동식 에어컨 듀얼덕트 판매",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-09-11T03:58:53Z",
+   "url": "https://m.bunjang.co.kr/products/430736467",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 346045486,
+   "title": "2023구매 2019 캐리어 이동식에어컨.냉난방기 냉9평 난7평 자가설치",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-09-10T23:57:50Z",
+   "url": "https://m.bunjang.co.kr/products/346045486",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 280762102,
+   "title": "1인용 코끼리 에어컨 이동식에어컨 새제품",
+   "price": 410000,
+   "status": "SELLING",
+   "updated_at": "2026-09-08T23:24:00Z",
+   "url": "https://m.bunjang.co.kr/products/280762102",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 429959027,
+   "title": "LG 휘센 오브제 이동식 에어컨",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-09-08T07:46:52Z",
+   "url": "https://m.bunjang.co.kr/products/429959027",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429932271,
+   "title": "에어렉스 이동식 에어컨 HSC-2150A 2구용",
+   "price": 620000,
+   "status": "SELLING",
+   "updated_at": "2026-09-08T05:54:59Z",
+   "url": "https://m.bunjang.co.kr/products/429932271",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425297234,
+   "title": "한일 이동식 에어컨(26년 신제품)",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-09-06T03:34:26Z",
+   "url": "https://m.bunjang.co.kr/products/425297234",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428681157,
+   "title": "인디콘 이동식에어컨",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-09-04T10:12:01Z",
+   "url": "https://m.bunjang.co.kr/products/428681157",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427730891,
+   "title": "미홀 이동식 에어컨",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-08-31T14:27:23Z",
+   "url": "https://m.bunjang.co.kr/products/427730891",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424994124,
+   "title": "LG 이동식에어컨",
+   "price": 530000,
+   "status": "SELLING",
+   "updated_at": "2026-08-31T04:39:38Z",
+   "url": "https://m.bunjang.co.kr/products/424994124",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 426407773,
+   "title": "에어렉스 산업용 이동식 에어컨 상태상급굿굿",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-08-27T16:53:51Z",
+   "url": "https://m.bunjang.co.kr/products/426407773",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425880159,
+   "title": "휴고스 이동식 에어컨 BCA-2000",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-08-26T12:18:21Z",
+   "url": "https://m.bunjang.co.kr/products/425880159",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425219650,
+   "title": "LG 인버터 이동식 에어컨 8평형",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-08-22T13:17:45Z",
+   "url": "https://m.bunjang.co.kr/products/425219650",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424995124,
+   "title": "드림쿨 이동식 에어컨",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-08-20T14:27:00Z",
+   "url": "https://m.bunjang.co.kr/products/424995124",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424803989,
+   "title": "대성쎌틱 이동식 에어컨 DSA-6170G",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-08-19T05:13:53Z",
+   "url": "https://m.bunjang.co.kr/products/424803989",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424803882,
+   "title": "GI-KO 이동식 에어컨 9000BTU 최신형 ik0-15",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-08-19T05:12:43Z",
+   "url": "https://m.bunjang.co.kr/products/424803882",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424485925,
+   "title": "브리즈 이동식 에어컨 팝니다.",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-08-18T13:18:34Z",
+   "url": "https://m.bunjang.co.kr/products/424485925",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424320488,
+   "title": "신일 이동식 에어컨 SMA-TS900",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-08-15T02:27:05Z",
+   "url": "https://m.bunjang.co.kr/products/424320488",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-09T02:22:37+09:00"
+}

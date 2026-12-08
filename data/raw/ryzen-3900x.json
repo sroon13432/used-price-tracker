@@ -1,0 +1,53 @@
+{
+ "slug": "ryzen-3900x",
+ "queries": [
+  "라이젠 3900X",
+  "라이젠 9 3900X"
+ ],
+ "search_totals": {
+  "라이젠 3900X": 5,
+  "라이젠 9 3900X": 5
+ },
+ "fetched": 10,
+ "unique": 5,
+ "kept": 2,
+ "used_for_stats": 2,
+ "excluded_new": 0,
+ "excluded_variant": 0,
+ "dropped": 3,
+ "stats": {
+  "count": 2,
+  "median": 192500,
+  "mean": 192500,
+  "p25": 185000,
+  "p75": 200000,
+  "min": 185000,
+  "max": 200000,
+  "small_sample": true
+ },
+ "listings": [
+  {
+   "pid": 455655532,
+   "title": "AMD 라이젠 9 3900X CPU",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T07:39:22Z",
+   "url": "https://m.bunjang.co.kr/products/455655532",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447877954,
+   "title": "AMD 라이젠 9 3900X CPU",
+   "price": 185000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T04:53:35Z",
+   "url": "https://m.bunjang.co.kr/products/447877954",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-09T02:08:17+09:00"
+}

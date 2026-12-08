@@ -6,39 +6,28 @@
   "TUF 게이밍 A15"
  ],
  "search_totals": {
-  "ASUS TUF A15": 23,
-  "에이수스 TUF A15": 23,
-  "TUF 게이밍 A15": 18
+  "ASUS TUF A15": 20,
+  "에이수스 TUF A15": 20,
+  "TUF 게이밍 A15": 15
  },
- "fetched": 64,
- "unique": 24,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 55,
+ "unique": 21,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 13,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 1300000,
-  "mean": 1202667,
-  "p25": 947500,
-  "p75": 1350000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 1250000,
+  "mean": 1184250,
+  "p25": 871250,
+  "p75": 1345000,
   "min": 600000,
   "max": 1799000
  },
  "listings": [
-  {
-   "pid": 450870490,
-   "title": "ASUS TUF A15  RTX4060 램32GB SSD1TB 게이밍 노트북",
-   "price": 1350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T10:25:21Z",
-   "url": "https://m.bunjang.co.kr/products/450870490",
-   "favorites": 28,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 443054360,
    "title": "ASUS TUF A15 게이밍 노트북 (AMD 5800H / RTX3070 / 램 64GB / 1TB)",
@@ -46,7 +35,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T09:46:11Z",
    "url": "https://m.bunjang.co.kr/products/443054360",
-   "favorites": 18,
+   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -128,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T03:13:29+09:00"
+ "collected_at": "2026-12-09T01:30:00+09:00"
 }

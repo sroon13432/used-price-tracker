@@ -34,11 +34,14 @@ RAW = ROOT / "data" / "raw"
 KST = timezone(timedelta(hours=9))
 
 API = "https://api.bunjang.co.kr/api/search/v8/web/search"
+# 2026-12: 데스크톱 UA로는 api 호스트가 CloudFront 403을 돌려준다. 모바일 UA만 통과한다.
 HEADERS = {
-    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                   "(KHTML, like Gecko) Chrome/120.0 Safari/537.36"),
+    "User-Agent": ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+                   "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 "
+                   "Mobile/15E148 Safari/604.1"),
     "Referer": "https://m.bunjang.co.kr/",
     "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "ko-KR,ko;q=0.9",
 }
 PAGES = int(os.environ.get("BUNJANG_PAGES", "2"))
 SIZE = 60

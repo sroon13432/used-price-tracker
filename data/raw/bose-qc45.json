@@ -6,22 +6,22 @@
   "qc45"
  ],
  "search_totals": {
-  "보스 QC45": 96,
-  "Bose QC45": 96,
+  "보스 QC45": 95,
+  "Bose QC45": 95,
   "qc45": 119
  },
  "fetched": 311,
  "unique": 119,
- "kept": 89,
- "used_for_stats": 83,
+ "kept": 88,
+ "used_for_stats": 82,
  "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 30,
+ "dropped": 31,
  "stats": {
-  "count": 79,
-  "count_before_iqr": 83,
+  "count": 78,
+  "count_before_iqr": 82,
   "median": 140000,
-  "mean": 147177,
+  "mean": 147500,
   "p25": 120000,
   "p75": 180000,
   "min": 70000,
@@ -29,11 +29,22 @@
  },
  "listings": [
   {
+   "pid": 454440906,
+   "title": "BOSE QC45 헤드폰 팝니다.",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T16:10:53Z",
+   "url": "https://m.bunjang.co.kr/products/454440906",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 429798436,
    "title": "(풀박스)보스 qc45 헤드폰 화이트스모크",
    "price": 108000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T16:24:56Z",
+   "updated_at": "2026-12-08T15:04:42Z",
    "url": "https://m.bunjang.co.kr/products/429798436",
    "favorites": 9,
    "tags": [
@@ -43,25 +54,16 @@
    "condition": "중고"
   },
   {
-   "pid": 458431836,
-   "title": "보스 qc45 헤드폰 2세대",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T15:26:24Z",
-   "url": "https://m.bunjang.co.kr/products/458431836",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458413456,
-   "title": "보스 블루투스 헤드폰 QC45",
+   "pid": 453825695,
+   "title": "보스 qc45 박스제외 풀구성 블루투스 헤드셋 노이즈캔슬링",
    "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T14:28:28Z",
-   "url": "https://m.bunjang.co.kr/products/458413456",
-   "favorites": 0,
-   "tags": [],
+   "updated_at": "2026-12-08T12:27:35Z",
+   "url": "https://m.bunjang.co.kr/products/453825695",
+   "favorites": 5,
+   "tags": [
+    "박스있음"
+   ],
    "condition": "중고"
   },
   {
@@ -69,7 +71,7 @@
    "title": "보스 qc45 박스제외 풀구성 블루투스 헤드셋 노이즈캔슬링",
    "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T13:48:44Z",
+   "updated_at": "2026-12-08T12:27:33Z",
    "url": "https://m.bunjang.co.kr/products/456288856",
    "favorites": 0,
    "tags": [
@@ -78,16 +80,61 @@
    "condition": "중고"
   },
   {
-   "pid": 453825695,
-   "title": "보스 qc45 박스제외 풀구성 블루투스 헤드셋 노이즈캔슬링",
-   "price": 140000,
+   "pid": 431413527,
+   "title": "보스 QC45 헤드폰 스모크화이트 풀박스",
+   "price": 127650,
    "status": "SELLING",
-   "updated_at": "2026-12-07T13:48:30Z",
-   "url": "https://m.bunjang.co.kr/products/453825695",
-   "favorites": 5,
+   "updated_at": "2026-12-08T03:10:40Z",
+   "url": "https://m.bunjang.co.kr/products/431413527",
+   "favorites": 13,
    "tags": [
+    "풀박스",
     "박스있음"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 421440095,
+   "title": "보스 QC45 컴포트 헤드폰",
+   "price": 187000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:28:01Z",
+   "url": "https://m.bunjang.co.kr/products/421440095",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454129249,
+   "title": "보스 bose QC45 헤드폰  블랙",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:25:01Z",
+   "url": "https://m.bunjang.co.kr/products/454129249",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458431836,
+   "title": "보스 qc45 헤드폰 2세대",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T15:26:24Z",
+   "url": "https://m.bunjang.co.kr/products/458431836",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458413456,
+   "title": "보스 블루투스 헤드폰 QC45",
+   "price": 128000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T14:28:28Z",
+   "url": "https://m.bunjang.co.kr/products/458413456",
+   "favorites": 0,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -98,17 +145,6 @@
    "updated_at": "2026-12-07T13:44:49Z",
    "url": "https://m.bunjang.co.kr/products/458398705",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454440906,
-   "title": "BOSE QC45 헤드폰 팝니다.",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T10:50:03Z",
-   "url": "https://m.bunjang.co.kr/products/454440906",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -133,33 +169,19 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T08:54:47Z",
    "url": "https://m.bunjang.co.kr/products/448694039",
-   "favorites": 17,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 458248469,
    "title": "보스 노이즈캔슬링 헤드폰qc45 블랙 + 케이스",
-   "price": 90000,
+   "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-07T06:18:34Z",
    "url": "https://m.bunjang.co.kr/products/458248469",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431413527,
-   "title": "보스 QC45 헤드폰 스모크화이트 풀박스",
-   "price": 127650,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T05:09:33Z",
-   "url": "https://m.bunjang.co.kr/products/431413527",
-   "favorites": 13,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -242,17 +264,6 @@
    "condition": "중고"
   },
   {
-   "pid": 421440095,
-   "title": "보스 QC45 컴포트 헤드폰",
-   "price": 187000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T07:53:43Z",
-   "url": "https://m.bunjang.co.kr/products/421440095",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 452747185,
    "title": "보스 QC45 화이트 헤드폰",
    "price": 80000,
@@ -270,7 +281,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T22:49:01Z",
    "url": "https://m.bunjang.co.kr/products/456813509",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -347,7 +358,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T11:04:44Z",
    "url": "https://m.bunjang.co.kr/products/455838741",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "풀박스",
     "박스있음"
@@ -362,17 +373,6 @@
    "updated_at": "2026-11-30T03:56:59Z",
    "url": "https://m.bunjang.co.kr/products/455482570",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455419561,
-   "title": "보스 노이즈캔슬링 헤드폰 QC45",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T16:31:28Z",
-   "url": "https://m.bunjang.co.kr/products/455419561",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -399,17 +399,6 @@
    "condition": "중고"
   },
   {
-   "pid": 454129249,
-   "title": "보스 bose QC45 헤드폰  블랙",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T12:44:13Z",
-   "url": "https://m.bunjang.co.kr/products/454129249",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 445454663,
    "title": "보스qc45헤드셋 블랙",
    "price": 140000,
@@ -427,7 +416,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T05:56:14Z",
    "url": "https://m.bunjang.co.kr/products/452361351",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1055,5 +1044,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-08T03:17:00+09:00"
+ "collected_at": "2026-12-09T01:30:45+09:00"
 }
