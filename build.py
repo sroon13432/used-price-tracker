@@ -299,10 +299,12 @@ h1.hero-h .hl{color:var(--brand);background:linear-gradient(180deg,transparent 6
 .stickybar{position:sticky;top:64px;z-index:45;background:rgba(247,248,250,.86);
   -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(232,235,241,.9)}
 .sb-in{display:flex;align-items:center;gap:12px;padding-top:11px;padding-bottom:11px}
-.chips{display:flex;flex:1 1 auto;gap:7px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
-  padding:2px;margin:-2px;min-width:0}
+.chips{display:flex;flex:1 1 auto;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  padding:2px;margin:-2px;min-width:0;
+  -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent 100%);
+  mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent 100%)}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 13px;
+.chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;
   border:1px solid var(--line-2);background:#fff;border-radius:999px;font-family:inherit;
   font-size:13px;font-weight:700;color:var(--sub);cursor:pointer;white-space:nowrap;
   transition:background .15s,border-color .15s,color .15s,box-shadow .15s;letter-spacing:-.01em}
@@ -313,8 +315,10 @@ h1.hero-h .hl{color:var(--brand);background:linear-gradient(180deg,transparent 6
   padding:1px 6px;min-width:21px;text-align:center;font-variant-numeric:tabular-nums}
 .chip.on .cnt{background:rgba(255,255,255,.18);color:#fff}
 .sb-right{display:flex;align-items:center;gap:10px;flex:0 0 auto;margin-left:2px}
-.sb-count{font-size:12.5px;color:var(--muted);white-space:nowrap;padding-right:2px}
-.sb-count b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.resultline{display:flex;align-items:center;gap:6px;margin:16px 0 0;font-size:13px;color:var(--sub);
+  font-weight:600}
+.resultline b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums;font-size:14px}
+.resultline .sep{color:var(--line-2)}
 select.sort{appearance:none;-webkit-appearance:none;height:38px;padding:0 34px 0 12px;
   border:1px solid var(--line-2);border-radius:10px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5L6 8l3.5-3.5' fill='none' stroke='%2364748B' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center;
   font-family:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer;
@@ -323,7 +327,7 @@ select.sort:hover{border-color:var(--brand-line)}
 
 /* ============ cards ============ */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(316px,1fr));gap:16px;
-  margin:20px 0 10px}
+  margin:14px 0 10px}
 .card{position:relative;display:flex;flex-direction:column;background:var(--card);
   border:1px solid var(--line);border-radius:18px;padding:17px 17px 15px;box-shadow:var(--sh-xs);
   transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
@@ -459,12 +463,14 @@ select.sort:hover{border-color:var(--brand-line)}
 .sw.bar{background:linear-gradient(180deg,#60A5FA,#2563EB)}
 .sw.band{background:#EFF4FF;border:1px solid #D8E5FF}
 .sw.line{width:2px;height:12px;border-radius:1px;background:var(--ink)}
+.sw.up{width:2px;height:12px;border-radius:1px;background:var(--green)}
 
 .chart-wrap{width:100%;overflow:hidden;margin:2px 0 0}
 .chart{width:100%;height:auto}
 .chart .c-n{font-size:11px;font-weight:800;fill:var(--sub);font-variant-numeric:tabular-nums}
 .chart .c-x{font-size:10.5px;font-weight:600;fill:var(--faint);font-variant-numeric:tabular-nums}
 .chart .c-lab{font-size:12px;font-weight:800;fill:#fff}
+.chart .c-up{font-size:10.5px;font-weight:800;fill:#047857}
 
 .qs{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}
 .qs > div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
@@ -590,8 +596,8 @@ footer.site{background:#fff;border-top:1px solid var(--line);margin-top:56px;pad
   .brand-pill{display:none}
   nav.top a{padding:8px;font-size:13px}
   .stickybar{top:58px}
-  .sb-in{flex-wrap:wrap;gap:8px}
-  .sb-right{width:100%;justify-content:space-between;margin-left:0}
+  .sb-in{gap:8px}
+  .sb-right{margin-left:0}
   .grid{grid-template-columns:1fr;gap:12px}
   .kpis{grid-template-columns:1fr 1fr;gap:8px}
   .kpi .v{font-size:19px}
@@ -801,7 +807,7 @@ def cat_pairs(models):
     return [(c, next(m["category_name"] for m in models if m["category"] == c)) for c in cats]
 
 
-def chart_svg(m, W=840, H=300):
+def chart_svg(m, W=840, H=310):
     """가격 분포를 CSS/SVG 바 차트로 그린다. 값은 모두 실제 표본에서 나온 구간·개수."""
     hist = m.get("hist") or []
     st = m.get("stats") or {}
@@ -811,7 +817,10 @@ def chart_svg(m, W=840, H=300):
     hi = max(h["hi"] for h in hist)
     if hi <= lo:
         hi = lo + max(1, int(lo * 0.06))
-    pad_l, pad_r, pad_t, pad_b = 18, 18, 56, 44
+    upper = m.get("upper")
+    if upper and upper > hi:
+        hi = int(upper * 1.02)
+    pad_l, pad_r, pad_t, pad_b = 18, 18, 56, 54
     iw = W - pad_l - pad_r
     ih = H - pad_t - pad_b
     mx = max((h["n"] for h in hist), default=1) or 1
@@ -846,10 +855,10 @@ def chart_svg(m, W=840, H=300):
         if h["n"]:
             out.append(f'<text x="{cx:.1f}" y="{y - 9:.1f}" text-anchor="middle" class="c-n">{h["n"]}</text>')
         if single:
-            out.append(f'<text x="{cx:.1f}" y="{pad_t + ih + 26:.1f}" text-anchor="middle" class="c-x">'
+            out.append(f'<text x="{cx:.1f}" y="{pad_t + ih + 32:.1f}" text-anchor="middle" class="c-x">'
                        f'모든 매물 {man(h["lo"])}</text>')
         else:
-            out.append(f'<text x="{cx:.1f}" y="{pad_t + ih + 26:.1f}" text-anchor="middle" class="c-x">'
+            out.append(f'<text x="{cx:.1f}" y="{pad_t + ih + 32:.1f}" text-anchor="middle" class="c-x">'
                        f'{man(h["lo"])}</text>')
 
     if med and hi > lo:
@@ -862,6 +871,17 @@ def chart_svg(m, W=840, H=300):
         out.append(f'<rect x="{bx:.1f}" y="4" width="{tw:.1f}" height="26" rx="9" fill="#0F172A"/>')
         out.append(f'<text x="{bx + tw/2:.1f}" y="21.5" text-anchor="middle" class="c-lab">{lab}</text>')
         out.append(f'<circle cx="{xm:.1f}" cy="{pad_t + ih:.1f}" r="4.2" fill="#0F172A"/>')
+
+    # 적정 구매 상한(이 가격 위면 새제품 권장) 마커
+    if upper and lo < upper <= hi:
+        xu = X(upper)
+        out.append(f'<line x1="{xu:.1f}" y1="{pad_t - 4:.1f}" x2="{xu:.1f}" y2="{pad_t + ih:.1f}" '
+                   f'stroke="#059669" stroke-width="1.6" stroke-dasharray="2 4" opacity=".9"/>')
+        out.append(f'<circle cx="{xu:.1f}" cy="{pad_t + ih:.1f}" r="4" fill="#059669"/>')
+        ulab = f"적정 상한 {man(upper)}"
+        anchor = "end" if xu > W - 80 else "middle"
+        out.append(f'<text x="{xu:.1f}" y="{pad_t + ih + 19:.1f}" text-anchor="{anchor}" class="c-up">{ulab}</text>')
+
     return (f'<svg class="chart" viewBox="0 0 {W} {H}" role="img" '
             f'aria-label="중고 호가 가격 분포 막대 차트">' + "".join(out) + "</svg>")
 
@@ -1027,7 +1047,6 @@ def render_index(models, collected_at):
    {chips}
   </div>
   <div class="sb-right">
-   <span class="sb-count"><b id="shown">{len(models)}</b>개 · <span id="activecat">전체 기기</span></span>
    <select class="sort" id="sort" aria-label="정렬">
     <option value="default">카테고리순</option>
     <option value="discount">할인 많은 순</option>
@@ -1038,6 +1057,7 @@ def render_index(models, collected_at):
   </div>
  </div></div>
  <div class="wrap">
+  <p class="resultline"><b id="shown">{len(models)}</b>개 기기 <span class="sep">·</span> <span id="activecat">전체 기기</span></p>
   <div class="grid">
 {cards}
   </div>
@@ -1199,7 +1219,7 @@ def render_model(m, models, collected_at):
         dist = f"""<section class="panel">
  <div class="phead">
   <div><h2>가격 분포</h2><p class="note">조건에 맞는 중고 호가를 {len(m['hist'])}개 구간으로 나눈 매물 수입니다.</p></div>
-  <div class="legend"><span class="lg"><i class="sw bar"></i>매물 수</span><span class="lg"><i class="sw band"></i>사분위 범위</span><span class="lg"><i class="sw line"></i>중위가</span></div>
+  <div class="legend"><span class="lg"><i class="sw bar"></i>매물 수</span><span class="lg"><i class="sw band"></i>사분위 범위</span><span class="lg"><i class="sw line"></i>중위가</span><span class="lg"><i class="sw up"></i>적정 상한</span></div>
  </div>
  <div class="chart-wrap">{chart_svg(m)}</div>
  <div class="qs">
