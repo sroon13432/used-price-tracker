@@ -72,3 +72,31 @@ python3 -m http.server 8000 --directory docs
 - `build.py`는 `links[slug]`가 있으면 그 링크를, 없으면 `https://www.coupang.com/np/search?q=<모델명>`을 CTA에 쓴다.
 - **`?lptag=AF8120266`만 붙인 URL은 추적되지 않는다.** 실제 착지 URL에 클릭마다 `traceid`·`mcid`·`sig`가 붙고 추적 쿠키(`trac_lptag`)는 `link.coupang.com` 리다이렉트에서만 발급되기 때문. 반드시 간편 링크 만들기로 생성한 `link.coupang.com/a/…` 링크만 쓸 것.
 - `collect.py`·`collect_new_prices.py`는 이 파일을 건드리지 않으므로 매일 05:30 자동 갱신에서도 유지된다.
+- 진행 상황(2026-12-09): 1,349 라이브 모델 중 **156종** 공식 링크 완료 / 1,193종 남음.
+
+### 남은 링크를 이어서 만들 때 (1건씩 생성 파이프라인)
+
+```bash
+# 1) 대기열 생성 — 아직 링크 없는 모델을 매물 수 많은 순으로
+cd projects/used-price-tracker
+python3 - <<'PY'
+import json, urllib.parse
+s = json.load(open('data/summary.json'))
+links = json.load(open('data/coupang_links.json'))
+done = set(links['links'])
+ms = [m for m in s['models'] if m['slug'] not in done]
+ms.sort(key=lambda m: (-(m.get('listings_after_filter') or 0), -(m.get('samples') or 0)))
+with open('data/gen_queue.tsv','w') as f:
+    for m in ms:
+        f.write(f"{m['slug']}\t{m['name']}\thttps://www.coupang.com/np/search?q={urllib.parse.quote(m['name'])}\n")
+print(len(ms))
+PY
+# 2) 브라우저로 partners.coupang.com/#affiliate/ws/link-to-any-page 에서 gen_queue.tsv의 URL을
+#    한 건씩 입력 → 링크 생성 → 나온 link.coupang.com/a/<code>를 data/gen_new.tsv에 "slug<TAB>code"로 적는다.
+#    (한 탭에서 순차적으로, 10~20건마다 저장)
+# 3) 병합 → 검증(착지 URL의 q= 와 lptag=AF8120266 확인) → 재빌드 → 배포
+python3 merge_links.py && python3 verify_links.py && python3 build.py && git add -A && git commit -m "v10.x: 쿠팡 링크 +N" && ./deploy.sh
+```
+
+- `verify_links.py`는 `link.coupang.com`이 이 환경 IP를 403으로 막아 `r.jina.ai` 경유로 착지 URL을 읽는다. `BAD`가 나오면 그 코드를 옮겨 적다 틀린 것이므로 해당 모델만 다시 생성해 `data/gen_new.tsv`에 넣으면 된다(참고: `rtx-4060`은 기존 링크의 착지 검색어가 `RTX 4060`으로 target 메타의 `RTX 4060 8GB`와 달라 매번 BAD로 표시되지만 정상 동작).
+- `data/coupang_codes.tsv`(slug↔코드 원장), `data/gen_archive.tsv`(생성 이력), `data/verify_report.json`(검증 결과)은 재개용 기록이다.
