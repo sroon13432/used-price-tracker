@@ -64,3 +64,11 @@ python3 -m http.server 8000 --directory docs
 ```
 
 `docs/`는 외부 의존성 없는 정적 파일이라 S3·Netlify·Cloudflare Pages에도 그대로 올릴 수 있습니다.
+
+## 쿠팡파트너스 링크 (`data/coupang_links.json`)
+
+- 형식: `{"partner_id":"AF8120266","links":{"<slug>":"https://link.coupang.com/a/<code>"},"targets":{...}}`
+- 생성 경로: 파트너스 로그인 → 링크 생성 → **간편 링크 만들기**에 `https://www.coupang.com/np/search?q=<모델명>`을 넣고 `링크 생성`(1건씩만 가능, 오픈 API는 최종 승인=누적 15만원 이후).
+- `build.py`는 `links[slug]`가 있으면 그 링크를, 없으면 `https://www.coupang.com/np/search?q=<모델명>`을 CTA에 쓴다.
+- **`?lptag=AF8120266`만 붙인 URL은 추적되지 않는다.** 실제 착지 URL에 클릭마다 `traceid`·`mcid`·`sig`가 붙고 추적 쿠키(`trac_lptag`)는 `link.coupang.com` 리다이렉트에서만 발급되기 때문. 반드시 간편 링크 만들기로 생성한 `link.coupang.com/a/…` 링크만 쓸 것.
+- `collect.py`·`collect_new_prices.py`는 이 파일을 건드리지 않으므로 매일 05:30 자동 갱신에서도 유지된다.
