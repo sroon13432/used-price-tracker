@@ -8,18 +8,18 @@
  },
  "fetched": 13,
  "unique": 13,
- "kept": 9,
- "used_for_stats": 9,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 3,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 700000,
-  "mean": 637222,
-  "p25": 500000,
-  "p75": 765000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 725000,
+  "mean": 653500,
+  "p25": 575000,
+  "p75": 785000,
   "min": 270000,
   "max": 835000
  },
@@ -29,9 +29,20 @@
    "title": "[판매] 티쏘(TISSOT) 젠틀맨 파워매틱 80 실리시움 청판 (T127.407.11.041.00)",
    "price": 750000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T15:12:15Z",
+   "updated_at": "2026-12-09T15:54:16Z",
    "url": "https://m.bunjang.co.kr/products/435868010",
    "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458740313,
+   "title": "티쏘 prx젠틀맨 파워매틱 80 오픈하트 계열",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T13:18:02Z",
+   "url": "https://m.bunjang.co.kr/products/458740313",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T09:49:17Z",
    "url": "https://m.bunjang.co.kr/products/426593703",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -53,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-15T02:00:10Z",
    "url": "https://m.bunjang.co.kr/products/448957355",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -75,7 +86,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-31T04:32:00Z",
    "url": "https://m.bunjang.co.kr/products/443937407",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -108,7 +119,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-25T10:03:30Z",
    "url": "https://m.bunjang.co.kr/products/421852068",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -124,5 +135,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:17:50+09:00"
+ "collected_at": "2026-12-10T07:30:43+09:00"
 }

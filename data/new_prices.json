@@ -1,6 +1,6 @@
 {
  "source": "국내 가격비교 검색 결과 최저가",
- "checked_at": "2026-12-09T05:06:53+09:00",
+ "checked_at": "2026-12-10T05:40:21+09:00",
  "method": "각 모델 검색 결과의 새제품 최저가(판매처 수 병기). 중고·리퍼·해외·벌크·대여·부품·본품 아닌 액세서리는 제외하고, 일치 항목 중 가장 싼 상품을 쓴다. 확인되지 않으면 null 로 두고 임의 가격을 만들지 않는다.",
  "items": {
   "rtx-4060": {
@@ -15,7 +15,7 @@
    ],
    "product_url": null,
    "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 3건/중앙값 998,990원",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "갤럭시 GALAZ 지포스 RTX 4060 EX WHITE OC V2 D6 8GB",
@@ -52,7 +52,7 @@
    ],
    "product_url": "https://mobile.enuri.com/catalog/118588501",
    "note": "일치 2건/중앙값 3,967,900원",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "MSI 지포스 RTX 4070 SUPER 게이밍 X 슬림 D6X 12GB 트라이프로져3",
@@ -277,8 +277,8 @@
     "https://m.enuri.com/search.jsp?keyword=%EC%A7%80%ED%8F%AC%EC%8A%A4%20RTX%205090%20%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C"
    ],
    "product_url": "https://mobile.enuri.com/catalog/135802265",
-   "note": "일치 32건/중앙값 11,817,465원",
-   "checked_at": "2026-12-09T04:13:43+09:00",
+   "note": "일치 32건/중앙값 11,886,890원",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "ASUS ROG Astral 지포스 RTX 5090 WHITE OC D7 32GB 대원씨티에스",
@@ -304,7 +304,7 @@
     {
      "name": "GIGABYTE AORUS 지포스 RTX 5090 MASTER D7 32GB 제이씨현",
      "price": 8627330,
-     "offers": 17,
+     "offers": 15,
      "sku": "131604259",
      "url": "https://mobile.enuri.com/catalog/131604259"
     },
@@ -323,23 +323,23 @@
      "url": "https://mobile.enuri.com/catalog/136561054"
     },
     {
-     "name": "PALIT 지포스 RTX 5090 GAMEROCK D7 32GB 이엠텍",
-     "price": 10864290,
-     "offers": 40,
-     "sku": "131695974",
-     "url": "https://mobile.enuri.com/catalog/131695974"
-    },
-    {
      "name": "GIGABYTE 지포스 RTX 5090 WINDFORCE OC D7 32GB 제이씨현",
-     "price": 10986970,
-     "offers": 80,
+     "price": 10986990,
+     "offers": 76,
      "sku": "131604261",
      "url": "https://mobile.enuri.com/catalog/131604261"
     },
     {
+     "name": "ZOTAC GAMING 지포스 RTX 5090 SOLID OC D7 32GB",
+     "price": 10999940,
+     "offers": 33,
+     "sku": "131545017",
+     "url": "https://mobile.enuri.com/catalog/131545017"
+    },
+    {
      "name": "MSI 지포스 RTX 5090 슈프림 SOC D7 32GB 하이퍼프로져",
      "price": 11000000,
-     "offers": 38,
+     "offers": 39,
      "sku": "132240108",
      "url": "https://mobile.enuri.com/catalog/132240108"
     },
@@ -351,16 +351,16 @@
      "url": "https://mobile.enuri.com/catalog/133168883"
     },
     {
-     "name": "ZOTAC GAMING 지포스 RTX 5090 SOLID OC D7 32GB",
-     "price": 11089790,
-     "offers": 34,
-     "sku": "131545017",
-     "url": "https://mobile.enuri.com/catalog/131545017"
+     "name": "PALIT 지포스 RTX 5090 GAMEROCK D7 32GB 이엠텍",
+     "price": 11064190,
+     "offers": 33,
+     "sku": "131695974",
+     "url": "https://mobile.enuri.com/catalog/131695974"
     },
     {
      "name": "GIGABYTE 지포스 RTX 5090 GAMING OC D7 32GB 제이씨현",
-     "price": 11279980,
-     "offers": 64,
+     "price": 11279940,
+     "offers": 62,
      "sku": "131604260",
      "url": "https://mobile.enuri.com/catalog/131604260"
     }
@@ -379,7 +379,7 @@
    ],
    "product_url": null,
    "note": "새제품 판매처 확인 안 됨(검색 80건)",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": []
   },
   "macbook-air-m1": {
@@ -599,7 +599,7 @@
    ]
   },
   "rtx-3070": {
-   "price": 425700,
+   "price": 425690,
    "product": "ZOTAC GAMING 지포스 RTX 3070 TWIN Edge OC D6 8GB LHR",
    "malls": 3,
    "kind": "가격비교 최저가",
@@ -610,11 +610,11 @@
    ],
    "product_url": "https://mobile.enuri.com/catalog/70898754",
    "note": "일치 3건/중앙값 600,000원",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "ZOTAC GAMING 지포스 RTX 3070 TWIN Edge OC D6 8GB LHR",
-     "price": 425700,
+     "price": 425690,
      "offers": 3,
      "sku": "70898754",
      "url": "https://mobile.enuri.com/catalog/70898754"
@@ -1116,8 +1116,8 @@
     "https://m.enuri.com/search.jsp?keyword=%EC%A7%80%ED%8F%AC%EC%8A%A4%20RTX%205080%20%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C"
    ],
    "product_url": "https://mobile.enuri.com/catalog/131932269",
-   "note": "일치 32건/중앙값 3,405,865원",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "note": "일치 32건/중앙값 3,405,850원",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "PNY 지포스 RTX 5080 OC D7 16GB Triple Fan 제이씨현",
@@ -1216,8 +1216,8 @@
     "https://m.enuri.com/search.jsp?keyword=%EC%A7%80%ED%8F%AC%EC%8A%A4%20RTX%205070%20Ti%20%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C"
    ],
    "product_url": "https://mobile.enuri.com/catalog/132407268",
-   "note": "일치 28건/중앙값 2,249,000원",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "note": "일치 29건/중앙값 2,250,000원",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "MANLI 지포스 RTX 5070 Ti Nebula D7 16GB 대원씨티에스",
@@ -1236,7 +1236,7 @@
     {
      "name": "GIGABYTE 지포스 RTX 5070 Ti WINDFORCE OC SFF D7 16GB 제이씨현",
      "price": 2004750,
-     "offers": 35,
+     "offers": 98,
      "sku": "132240157",
      "url": "https://mobile.enuri.com/catalog/132240157"
     },
@@ -1257,7 +1257,7 @@
     {
      "name": "PNY 지포스 RTX 5070 Ti OC D7 16GB Triple Fan 제이씨현",
      "price": 2048900,
-     "offers": 61,
+     "offers": 63,
      "sku": "139307566",
      "url": "https://mobile.enuri.com/catalog/139307566"
     },
@@ -1267,13 +1267,6 @@
      "offers": 138,
      "sku": "135330384",
      "url": "https://mobile.enuri.com/catalog/135330384"
-    },
-    {
-     "name": "갤럭시 GALAX 지포스 RTX 5070 Ti BLACK 2X OC D7 16GB",
-     "price": 2119490,
-     "offers": 18,
-     "sku": "139288944",
-     "url": "https://mobile.enuri.com/catalog/139288944"
     },
     {
      "name": "MANLI 지포스 RTX 5070 Ti Gallardo OC D7 16GB White 인텍앤컴퍼니",
@@ -1288,6 +1281,13 @@
      "offers": 129,
      "sku": "142935469",
      "url": "https://mobile.enuri.com/catalog/142935469"
+    },
+    {
+     "name": "갤럭시 GALAX 지포스 RTX 5070 Ti BLACK 2X OC D7 16GB",
+     "price": 2166000,
+     "offers": 13,
+     "sku": "139288944",
+     "url": "https://mobile.enuri.com/catalog/139288944"
     },
     {
      "name": "MANLI 지포스 RTX 5070 Ti Gallardo OC D7 16GB 인텍앤컴퍼니",
@@ -1316,8 +1316,8 @@
     "https://m.enuri.com/search.jsp?keyword=%EC%A7%80%ED%8F%AC%EC%8A%A4%20RTX%205070%20%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C"
    ],
    "product_url": "https://mobile.enuri.com/catalog/132588302",
-   "note": "일치 21건/중앙값 1,350,000원",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "note": "일치 22건/중앙값 1,350,000원",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "GAINWARD 지포스 RTX 5070 피닉스 D7 12GB",
@@ -1336,7 +1336,7 @@
     {
      "name": "ASUS DUAL 지포스 RTX 5070 OC D7 12GB 인텍앤컴퍼니",
      "price": 1024100,
-     "offers": 81,
+     "offers": 75,
      "sku": "135713365",
      "url": "https://mobile.enuri.com/catalog/135713365"
     },
@@ -1346,6 +1346,13 @@
      "offers": 97,
      "sku": "132577649",
      "url": "https://mobile.enuri.com/catalog/132577649"
+    },
+    {
+     "name": "MANLI 지포스 RTX 5070 Nebula D7 12GB 인텍앤컴퍼니",
+     "price": 1071420,
+     "offers": 8,
+     "sku": "132585576",
+     "url": "https://mobile.enuri.com/catalog/132585576"
     },
     {
      "name": "INNO3D 지포스 RTX 5070 OC D7 12GB X3",
@@ -1378,7 +1385,7 @@
     {
      "name": "GIGABYTE 지포스 RTX 5070 GAMING OC D7 12GB 제이씨현",
      "price": 1329000,
-     "offers": 138,
+     "offers": 137,
      "sku": "132551050",
      "url": "https://mobile.enuri.com/catalog/132551050"
     },
@@ -1395,13 +1402,6 @@
      "offers": 101,
      "sku": "133366780",
      "url": "https://mobile.enuri.com/catalog/133366780"
-    },
-    {
-     "name": "MSI 지포스 RTX 5070 벤투스 2X OC D7 12GB",
-     "price": 1367360,
-     "offers": 24,
-     "sku": "132577599",
-     "url": "https://mobile.enuri.com/catalog/132577599"
     }
    ]
   },
@@ -1417,7 +1417,7 @@
    ],
    "product_url": "https://mobile.enuri.com/catalog/134022166",
    "note": "일치 15건/중앙값 1,200,000원",
-   "checked_at": "2026-12-09T03:42:46+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "MANLI 지포스 RTX 5060 Ti Nebula D7 16GB 인텍앤컴퍼니",
@@ -1457,14 +1457,14 @@
     {
      "name": "GIGABYTE 지포스 RTX 5060 Ti WINDFORCE OC D7 16GB 제이씨현",
      "price": 1200000,
-     "offers": 73,
+     "offers": 72,
      "sku": "133982994",
      "url": "https://mobile.enuri.com/catalog/133982994"
     },
     {
      "name": "이엠텍 지포스 RTX 5060 Ti MIRACLE WHITE D7 16GB",
      "price": 1200000,
-     "offers": 87,
+     "offers": 86,
      "sku": "135083877",
      "url": "https://mobile.enuri.com/catalog/135083877"
     },
@@ -1498,7 +1498,7 @@
     },
     {
      "name": "PALIT 지포스 RTX 5060 Ti WHITE OC D7 16GB 이엠텍",
-     "price": 1273490,
+     "price": 1273360,
      "offers": 26,
      "sku": "137352012",
      "url": "https://mobile.enuri.com/catalog/137352012"
@@ -1517,7 +1517,7 @@
    ],
    "product_url": "https://mobile.enuri.com/catalog/134973078",
    "note": "일치 16건/중앙값 667,000원",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "INNO3D 지포스 RTX 5060 OC D7 8GB TWIN X2",
@@ -1557,51 +1557,51 @@
     {
      "name": "GIGABYTE 지포스 RTX 5060 EAGLE MAX OC D7 8GB 제이씨현",
      "price": 646000,
-     "offers": 104,
+     "offers": 102,
      "sku": "136560530",
      "url": "https://mobile.enuri.com/catalog/136560530"
     },
     {
      "name": "GIGABYTE 지포스 RTX 5060 WINDFORCE MAX OC V2 D7 8GB 제이씨현",
      "price": 655000,
-     "offers": 88,
+     "offers": 85,
      "sku": "147108625",
      "url": "https://mobile.enuri.com/catalog/147108625"
     },
     {
      "name": "갤럭시 GALAX 지포스 RTX 5060 EX WHITE OC D7 8GB",
      "price": 664000,
-     "offers": 137,
+     "offers": 142,
      "sku": "134969872",
      "url": "https://mobile.enuri.com/catalog/134969872"
     },
     {
      "name": "GIGABYTE 지포스 RTX 5060 WINDFORCE MAX OC D7 8GB 제이씨현",
      "price": 670000,
-     "offers": 45,
+     "offers": 44,
      "sku": "136306575",
      "url": "https://mobile.enuri.com/catalog/136306575"
     },
     {
      "name": "PALIT 지포스 RTX 5060 DUAL D7 8GB 이엠텍",
      "price": 670000,
-     "offers": 142,
+     "offers": 141,
      "sku": "134966467",
      "url": "https://mobile.enuri.com/catalog/134966467"
     },
     {
      "name": "갤럭시 GALAX 지포스 RTX 5060 BLACK OC V2 D7 8GB",
      "price": 675000,
-     "offers": 122,
+     "offers": 127,
      "sku": "139307650",
      "url": "https://mobile.enuri.com/catalog/139307650"
     },
     {
-     "name": "MSI 지포스 RTX 5060 벤투스 2X OC V1 D7 8GB",
-     "price": 686500,
-     "offers": 40,
-     "sku": "147056669",
-     "url": "https://mobile.enuri.com/catalog/147056669"
+     "name": "MSI 지포스 RTX 5060 벤투스 2X OC D7 8GB",
+     "price": 697960,
+     "offers": 41,
+     "sku": "134969830",
+     "url": "https://mobile.enuri.com/catalog/134969830"
     }
    ]
   },
@@ -1618,7 +1618,7 @@
    ],
    "product_url": null,
    "note": "새제품 판매처 확인 안 됨(검색 81건)",
-   "checked_at": "2026-12-09T04:13:43+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": []
   },
   "rtx-4080-super": {
@@ -1633,7 +1633,7 @@
    ],
    "product_url": "https://mobile.enuri.com/catalog/119114925",
    "note": "일치 2건/중앙값 4,379,300원",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "이엠텍 지포스 RTX 4080 SUPER BLACK STORM OC D6X 16GB",
@@ -1664,7 +1664,7 @@
    ],
    "product_url": null,
    "note": "새제품 판매처 확인 안 됨(검색 80건)",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": []
   },
   "rtx-4070-ti-super": {
@@ -1680,7 +1680,7 @@
    ],
    "product_url": null,
    "note": "새제품 판매처 확인 안 됨(검색 2건)",
-   "checked_at": "2026-12-09T03:42:46+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": []
   },
   "rtx-4070-ti": {
@@ -1696,7 +1696,7 @@
    ],
    "product_url": null,
    "note": "새제품 판매처 확인 안 됨(검색 80건)",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": []
   },
   "rtx-4060-ti": {
@@ -1710,8 +1710,8 @@
     "https://m.enuri.com/search.jsp?keyword=%EC%A7%80%ED%8F%AC%EC%8A%A4%20RTX%204060%20Ti%20%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C"
    ],
    "product_url": "https://mobile.enuri.com/catalog/121552553",
-   "note": "일치 5건/중앙값 976,299원",
-   "checked_at": "2026-12-09T03:38:07+09:00",
+   "note": "일치 5건/중앙값 970,200원",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "MANLI 지포스 RTX 4060 Ti Rush D6 8GB 대원씨티에스",
@@ -1729,7 +1729,7 @@
     },
     {
      "name": "ZOTAC GAMING 지포스 RTX 4060 Ti TWIN Edge D6 8GB",
-     "price": 976299,
+     "price": 970200,
      "offers": 1,
      "sku": "104839379",
      "url": "https://mobile.enuri.com/catalog/104839379"
@@ -1762,7 +1762,7 @@
    ],
    "product_url": null,
    "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 2건/중앙값 3,188,240원",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "AFOX 지포스 RTX 3090 D6 24GB 대원씨티에스",
@@ -1793,7 +1793,7 @@
    ],
    "product_url": null,
    "note": "새제품 판매처 확인 안 됨(검색 64건)",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": []
   },
   "rtx-3070-ti": {
@@ -1808,7 +1808,7 @@
    ],
    "product_url": "https://mobile.enuri.com/catalog/78969975",
    "note": "일치 1건/중앙값 1,626,650원",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "MANLI 지포스 RTX 3070 Ti Rush D6X 8GB LHR",
@@ -1831,7 +1831,7 @@
    ],
    "product_url": "https://mobile.enuri.com/catalog/120292430",
    "note": "일치 3건/중앙값 719,570원",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "액슬 지포스 RTX 3060 Ti D6 8GB White 에즈윈",
@@ -1868,7 +1868,7 @@
    ],
    "product_url": "https://mobile.enuri.com/catalog/63773596",
    "note": "일치 7건/중앙값 550,000원",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "MSI 지포스 RTX 3060 벤투스 2X OC D6 12GB",
@@ -1880,14 +1880,14 @@
     {
      "name": "GIGABYTE 지포스 RTX 3060 WINDFORCE OC D6 12GB 제이씨현",
      "price": 505000,
-     "offers": 101,
+     "offers": 102,
      "sku": "99342595",
      "url": "https://mobile.enuri.com/catalog/99342595"
     },
     {
      "name": "액슬 지포스 RTX 3060 D6 12GB 에즈윈",
      "price": 527670,
-     "offers": 43,
+     "offers": 42,
      "sku": "123712044",
      "url": "https://mobile.enuri.com/catalog/123712044"
     },
@@ -1924,7 +1924,7 @@
   "rtx-2060-super": {
    "price": 395000,
    "product": "액슬 지포스 RTX 2060 SUPER D6 8GB 에즈윈",
-   "malls": 95,
+   "malls": 94,
    "kind": "가격비교 최저가",
    "query": "지포스 RTX 2060 SUPER",
    "query_urls": [
@@ -1933,12 +1933,12 @@
    ],
    "product_url": "https://mobile.enuri.com/catalog/126144211",
    "note": "일치 1건/중앙값 395,000원",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "액슬 지포스 RTX 2060 SUPER D6 8GB 에즈윈",
      "price": 395000,
-     "offers": 95,
+     "offers": 94,
      "sku": "126144211",
      "url": "https://mobile.enuri.com/catalog/126144211"
     }
@@ -1955,8 +1955,8 @@
     "https://m.enuri.com/search.jsp?keyword=%EC%A7%80%ED%8F%AC%EC%8A%A4%20GTX%201660%20SUPER%20%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C"
    ],
    "product_url": "https://mobile.enuri.com/catalog/128749477",
-   "note": "일치 10건/중앙값 292,415원",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "note": "일치 10건/중앙값 292,530원",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "액슬 지포스 GTX 1660 SUPER 38mm D6 6GB 에즈윈",
@@ -1982,13 +1982,13 @@
     {
      "name": "이도디스플레이 지포스 GTX 1660 SUPER RAGE-X II D6 6GB DUAL",
      "price": 285000,
-     "offers": 58,
+     "offers": 57,
      "sku": "114565398",
      "url": "https://mobile.enuri.com/catalog/114565398"
     },
     {
      "name": "FORSA 지포스 GTX 1660 SUPER X D6 6GB",
-     "price": 292260,
+     "price": 292490,
      "offers": 55,
      "sku": "101693624",
      "url": "https://mobile.enuri.com/catalog/101693624"
@@ -1996,7 +1996,7 @@
     {
      "name": "스타링스 지포스 GTX1660 SUPER D6 6GB NV",
      "price": 292570,
-     "offers": 67,
+     "offers": 68,
      "sku": "147037958",
      "url": "https://mobile.enuri.com/catalog/147037958"
     },
@@ -2023,7 +2023,7 @@
     },
     {
      "name": "FORSA 지포스 GTX 1660 SUPER K D6 6GB",
-     "price": 321790,
+     "price": 319540,
      "offers": 2,
      "sku": "101789555",
      "url": "https://mobile.enuri.com/catalog/101789555"
@@ -2041,8 +2041,8 @@
     "https://m.enuri.com/search.jsp?keyword=RX%209070%20XT%20%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C"
    ],
    "product_url": "https://mobile.enuri.com/catalog/134132898",
-   "note": "일치 25건/중앙값 1,430,000원",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "note": "일치 24건/중앙값 1,412,500원",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": [
     {
      "name": "ASUS PRIME 라데온 RX 9070 XT OC D6 16GB 인텍앤컴퍼니",
@@ -2110,7 +2110,7 @@
     {
      "name": "PowerColor 라데온 RX 9070 XT Reaper D6 16GB 대원씨티에스",
      "price": 1380000,
-     "offers": 18,
+     "offers": 19,
      "sku": "132587697",
      "url": "https://mobile.enuri.com/catalog/132587697"
     },
@@ -2142,7 +2142,7 @@
    ],
    "product_url": null,
    "note": "새제품 판매처 확인 안 됨(검색 0건)",
-   "checked_at": "2026-12-09T03:39:39+09:00",
+   "checked_at": "2026-12-10T05:40:21+09:00",
    "candidates": []
   },
   "rx-7900-xtx": {

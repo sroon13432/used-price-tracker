@@ -6,25 +6,25 @@
   "히어로11"
  ],
  "search_totals": {
-  "고프로 히어로 11": 28,
+  "고프로 히어로 11": 30,
   "GoPro Hero 11": 2,
-  "히어로11": 222
+  "히어로11": 225
  },
- "fetched": 150,
+ "fetched": 152,
  "unique": 121,
- "kept": 20,
- "used_for_stats": 20,
+ "kept": 21,
+ "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 101,
+ "dropped": 100,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 342500,
-  "mean": 350227,
-  "p25": 302500,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 350000,
+  "mean": 348965,
+  "p25": 305000,
   "p75": 400000,
-  "min": 234040,
+  "min": 212760,
   "max": 450000
  },
  "listings": [
@@ -33,9 +33,20 @@
    "title": "고프로 히어로 11 블랙 펌웨어 수정판 S급 팝니다",
    "price": 330000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T02:00:55Z",
+   "updated_at": "2026-12-09T09:39:08Z",
    "url": "https://m.bunjang.co.kr/products/413425045",
    "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455735275,
+   "title": "고프로 히어로 11 블랙 미니 액션캠 과 방수 다이브 케이스 (둘다 새거에요)",
+   "price": 212760,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T07:20:35Z",
+   "url": "https://m.bunjang.co.kr/products/455735275",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -44,9 +55,20 @@
    "title": "고프로 히어로11",
    "price": 298000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T21:58:29Z",
+   "updated_at": "2026-12-08T22:17:29Z",
    "url": "https://m.bunjang.co.kr/products/455873762",
-   "favorites": 4,
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458675487,
+   "title": "고프로 히어로 11 블랙 + 볼타 + 쇼티",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T10:38:52Z",
+   "url": "https://m.bunjang.co.kr/products/458675487",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -64,22 +86,11 @@
   {
    "pid": 450347482,
    "title": "고프로 히어로 11 블랙 크리에이터 에디션",
-   "price": 335000,
+   "price": 330000,
    "status": "SELLING",
    "updated_at": "2026-12-03T10:25:50Z",
    "url": "https://m.bunjang.co.kr/products/450347482",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455735275,
-   "title": "고프로 히어로 11 블랙 미니 액션캠 과 방수 다이브 케이스 (둘다 새거에요)",
-   "price": 234040,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T23:46:53Z",
-   "url": "https://m.bunjang.co.kr/products/455735275",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -251,5 +262,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:04:43+09:00"
+ "collected_at": "2026-12-10T06:01:22+09:00"
 }

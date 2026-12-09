@@ -13,14 +13,14 @@
  "fetched": 10,
  "unique": 5,
  "kept": 4,
- "used_for_stats": 2,
- "excluded_new": 2,
+ "used_for_stats": 3,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 2,
-  "median": 205000,
-  "mean": 205000,
+  "count": 3,
+  "median": 190000,
+  "mean": 200000,
   "p25": 160000,
   "p75": 250000,
   "min": 160000,
@@ -29,17 +29,15 @@
  },
  "listings": [
   {
-   "pid": 458556603,
-   "title": "발뮤다 스피커 화이트 새상품",
-   "price": 250000,
+   "pid": 458769380,
+   "title": "발뮤다 스피커",
+   "price": 190000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T04:06:37Z",
-   "url": "https://m.bunjang.co.kr/products/458556603",
+   "updated_at": "2026-12-08T14:39:46Z",
+   "url": "https://m.bunjang.co.kr/products/458769380",
    "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 456831493,
@@ -77,5 +75,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-08T16:39:47+09:00"
+ "collected_at": "2026-12-10T06:10:18+09:00"
 }

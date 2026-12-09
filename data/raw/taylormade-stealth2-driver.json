@@ -6,8 +6,8 @@
   "stealth 2 driver"
  ],
  "search_totals": {
-  "테일러메이드 스텔스2": 346,
-  "스텔스2 드라이버": 169,
+  "테일러메이드 스텔스2": 350,
+  "스텔스2 드라이버": 171,
   "stealth 2 driver": 0
  },
  "fetched": 240,
@@ -18,16 +18,27 @@
  "excluded_variant": 0,
  "dropped": 124,
  "stats": {
-  "count": 45,
+  "count": 46,
   "count_before_iqr": 52,
-  "median": 260000,
-  "mean": 270600,
+  "median": 262000,
+  "mean": 273522,
   "p25": 249000,
-  "p75": 295000,
+  "p75": 300000,
   "min": 210000,
-  "max": 377000
+  "max": 380000
  },
  "listings": [
+  {
+   "pid": 357683968,
+   "title": "A+급)테일러메이드 스텔스2 드라이버 10.5도_5S",
+   "price": 305000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T02:54:08Z",
+   "url": "https://m.bunjang.co.kr/products/357683968",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449972799,
    "title": "테일러메이드드라이버헤드 스텔스2, 9도/10.5도(2종)",
@@ -588,18 +599,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 392930678,
-   "title": "테일러메이드 스텔스2 10.5도 중고 드라이버 헤드A260302",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-03-03T09:06:25Z",
-   "url": "https://m.bunjang.co.kr/products/392930678",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:36:17+09:00"
+ "collected_at": "2026-12-10T06:05:37+09:00"
 }

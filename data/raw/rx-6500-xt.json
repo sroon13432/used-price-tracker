@@ -5,68 +5,46 @@
   "RX 6500 XT 4GB"
  ],
  "search_totals": {
-  "RX 6500 XT": 11,
+  "RX 6500 XT": 9,
   "RX 6500 XT 4GB": 1
  },
- "fetched": 12,
- "unique": 11,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 10,
+ "unique": 9,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 107500,
-  "mean": 108150,
-  "p25": 77750,
-  "p75": 137175,
-  "min": 41000,
-  "max": 180000
+  "count": 4,
+  "median": 116450,
+  "mean": 125725,
+  "p25": 90000,
+  "p75": 180000,
+  "min": 90000,
+  "max": 180000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 458712294,
-   "title": "기가바이트 RX 6500 XT EAGLE",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T12:10:36Z",
-   "url": "https://m.bunjang.co.kr/products/458712294",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 446720573,
    "title": "라데온 RX6500XT 4G입니다",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T19:16:48Z",
+   "updated_at": "2026-12-09T17:02:41Z",
    "url": "https://m.bunjang.co.kr/products/446720573",
    "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 458384937,
-   "title": "ASUS RX 6500XT 하자",
-   "price": 41000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T13:07:34Z",
-   "url": "https://m.bunjang.co.kr/products/458384937",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456887594,
    "title": "라데온 rx6500xt 4g",
-   "price": 115000,
+   "price": 110000,
    "status": "SELLING",
    "updated_at": "2026-12-04T04:35:52Z",
    "url": "https://m.bunjang.co.kr/products/456887594",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:36:46+09:00"
+ "collected_at": "2026-12-10T06:17:00+09:00"
 }

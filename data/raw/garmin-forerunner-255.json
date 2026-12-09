@@ -5,35 +5,35 @@
   "가민 포러너 255"
  ],
  "search_totals": {
-  "가민 255": 6,
-  "가민 포러너 255": 2
+  "가민 255": 7,
+  "가민 포러너 255": 3
  },
- "fetched": 8,
- "unique": 6,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 10,
+ "unique": 7,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 5,
-  "median": 275000,
-  "mean": 255600,
-  "p25": 200000,
-  "p75": 310000,
-  "min": 200000,
-  "max": 310000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 244000,
+  "mean": 243000,
+  "p25": 195000,
+  "p75": 287500,
+  "min": 180000,
+  "max": 310000
  },
  "listings": [
   {
-   "pid": 457346288,
-   "title": "가민255  판매",
-   "price": 200000,
+   "pid": 458907012,
+   "title": "가민 포러너 255 블랙",
+   "price": 180000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T06:53:31Z",
-   "url": "https://m.bunjang.co.kr/products/457346288",
-   "favorites": 1,
+   "updated_at": "2026-12-09T05:58:34Z",
+   "url": "https://m.bunjang.co.kr/products/458907012",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,9 +42,20 @@
    "title": "가민 포러너 255",
    "price": 275000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T05:04:55Z",
+   "updated_at": "2026-12-09T05:05:32Z",
    "url": "https://m.bunjang.co.kr/products/435236748",
    "favorites": 30,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457346288,
+   "title": "가민255  판매",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T06:53:31Z",
+   "url": "https://m.bunjang.co.kr/products/457346288",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -85,5 +96,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:32:58+09:00"
+ "collected_at": "2026-12-10T08:00:58+09:00"
 }

@@ -4,34 +4,34 @@
   "다이치 카시트"
  ],
  "search_totals": {
-  "다이치 카시트": 32
+  "다이치 카시트": 33
  },
- "fetched": 32,
- "unique": 32,
- "kept": 9,
- "used_for_stats": 8,
+ "fetched": 33,
+ "unique": 33,
+ "kept": 10,
+ "used_for_stats": 9,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 23,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 190000,
-  "mean": 209750,
-  "p25": 145000,
-  "p75": 265000,
-  "min": 95000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 180000,
+  "mean": 195333,
+  "p25": 117500,
+  "p75": 260000,
+  "min": 80000,
   "max": 383000
  },
  "listings": [
   {
-   "pid": 350947860,
-   "title": "다이치 퍼스트 세븐 카시트",
-   "price": 200000,
+   "pid": 459012418,
+   "title": "다이치 블리바 바구니 카시트",
+   "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-06T02:48:23Z",
-   "url": "https://m.bunjang.co.kr/products/350947860",
-   "favorites": 2,
+   "updated_at": "2026-12-09T11:50:28Z",
+   "url": "https://m.bunjang.co.kr/products/459012418",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -40,9 +40,20 @@
    "title": "다이치 주니어 카시트 블랙",
    "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-04T01:10:54Z",
+   "updated_at": "2026-12-09T04:12:12Z",
    "url": "https://m.bunjang.co.kr/products/432465542",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 350947860,
+   "title": "다이치 퍼스트 세븐 카시트",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T02:48:23Z",
+   "url": "https://m.bunjang.co.kr/products/350947860",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -126,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:52:21+09:00"
 }

@@ -4,26 +4,81 @@
   "와인셀러"
  ],
  "search_totals": {
-  "와인셀러": 54
+  "와인셀러": 57
  },
- "fetched": 54,
- "unique": 53,
- "kept": 24,
- "used_for_stats": 15,
+ "fetched": 57,
+ "unique": 56,
+ "kept": 27,
+ "used_for_stats": 18,
  "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 29,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
-  "median": 150000,
-  "mean": 317267,
-  "p25": 108000,
-  "p75": 700000,
+  "count": 18,
+  "count_before_iqr": 18,
+  "median": 180500,
+  "mean": 368833,
+  "p25": 109500,
+  "p75": 725000,
   "min": 90000,
   "max": 800000
  },
  "listings": [
+  {
+   "pid": 458927468,
+   "title": "빈디스 플러스 M 와인셀러 200구",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T07:12:15Z",
+   "url": "https://m.bunjang.co.kr/products/458927468",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458927050,
+   "title": "비노케이브 와인셀러 200구",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T07:10:44Z",
+   "url": "https://m.bunjang.co.kr/products/458927050",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458926364,
+   "title": "빈디스 와인셀러 120구",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T07:08:23Z",
+   "url": "https://m.bunjang.co.kr/products/458926364",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 416848982,
+   "title": "와인 셀러 보관 인테리어",
+   "price": 171000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T01:04:49Z",
+   "url": "https://m.bunjang.co.kr/products/416848982",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446516871,
+   "title": "LG DIOS 와인셀러",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:24:33Z",
+   "url": "https://m.bunjang.co.kr/products/446516871",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 300796227,
    "title": "캐리어 와인셀러 10구 부산직거래",
@@ -35,17 +90,6 @@
    "tags": [
     "직거래"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 446516871,
-   "title": "LG DIOS 와인셀러",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T00:48:34Z",
-   "url": "https://m.bunjang.co.kr/products/446516871",
-   "favorites": 0,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -77,17 +121,6 @@
    "status": "SELLING",
    "updated_at": "2026-11-19T14:54:49Z",
    "url": "https://m.bunjang.co.kr/products/450624733",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416848982,
-   "title": "와인 셀러 보관 인테리어",
-   "price": 171000,
-   "status": "SELLING",
-   "updated_at": "2026-11-19T00:16:51Z",
-   "url": "https://m.bunjang.co.kr/products/416848982",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -309,5 +342,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:17:50+09:00"
+ "collected_at": "2026-12-10T07:41:50+09:00"
 }

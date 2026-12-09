@@ -5,27 +5,38 @@
   "플레이스테이션 5 슬림 디지털"
  ],
  "search_totals": {
-  "PS5 슬림 디지털": 13,
-  "플레이스테이션 5 슬림 디지털": 18
+  "PS5 슬림 디지털": 19,
+  "플레이스테이션 5 슬림 디지털": 21
  },
- "fetched": 31,
- "unique": 23,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 40,
+ "unique": 28,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 26,
  "stats": {
-  "count": 1,
-  "median": 850000,
-  "mean": 850000,
-  "p25": 850000,
+  "count": 2,
+  "median": 800000,
+  "mean": 800000,
+  "p25": 750000,
   "p75": 850000,
-  "min": 850000,
+  "min": 750000,
   "max": 850000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458817872,
+   "title": "ps5슬림 디지털 팝니다",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:21:35Z",
+   "url": "https://m.bunjang.co.kr/products/458817872",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 431694794,
    "title": "PS5 슬림 디지털에디션 1TB",
@@ -38,5 +49,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:37:44+09:00"
+ "collected_at": "2026-12-10T08:00:58+09:00"
 }

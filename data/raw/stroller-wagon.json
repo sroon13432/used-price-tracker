@@ -4,24 +4,24 @@
   "유아 웨건"
  ],
  "search_totals": {
-  "유아 웨건": 8
+  "유아 웨건": 7
  },
- "fetched": 8,
- "unique": 8,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 7,
+ "unique": 7,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 384500,
-  "mean": 361833,
-  "p25": 127500,
-  "p75": 513000,
+  "count": 5,
+  "median": 340000,
+  "mean": 293800,
+  "p25": 120000,
+  "p75": 450000,
   "min": 120000,
-  "max": 702000
+  "max": 450000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -58,17 +58,6 @@
    "condition": "중고"
   },
   {
-   "pid": 408578967,
-   "title": "폼포라 플레런 F2 플렉시블 유아웨건 (1인용<-> 2인용 조절 가능)",
-   "price": 702000,
-   "status": "SELLING",
-   "updated_at": "2026-05-17T05:23:29Z",
-   "url": "https://m.bunjang.co.kr/products/408578967",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 399422348,
    "title": "웨건원더폴드유아웨건유치원장난감유모차카트짐차핸드카트리어카캠핑카자동차피서용품",
    "price": 120000,
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:52:21+09:00"
 }

@@ -4,32 +4,56 @@
   "핑 웨지"
  ],
  "search_totals": {
-  "핑 웨지": 263
+  "핑 웨지": 264
  },
  "fetched": 120,
- "unique": 120,
- "kept": 89,
- "used_for_stats": 85,
+ "unique": 119,
+ "kept": 90,
+ "used_for_stats": 86,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 31,
+ "dropped": 29,
  "stats": {
-  "count": 84,
-  "count_before_iqr": 85,
+  "count": 85,
+  "count_before_iqr": 86,
   "median": 80000,
-  "mean": 90185,
+  "mean": 90182,
   "p25": 70000,
-  "p75": 113750,
+  "p75": 112500,
   "min": 40000,
   "max": 180000
  },
  "listings": [
   {
+   "pid": 432775487,
+   "title": "(새상품) 핑 GLIDE 4.0 56도 웨지",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T03:41:57Z",
+   "url": "https://m.bunjang.co.kr/products/432775487",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 458871624,
+   "title": "핑 글라이드 30 56도 웨지 제로스 8 R",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T03:35:26Z",
+   "url": "https://m.bunjang.co.kr/products/458871624",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455760543,
    "title": "핑 GLIDE 2.0 56도 웨지 골프채 아이언",
    "price": 40000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T02:01:17Z",
+   "updated_at": "2026-12-09T01:17:36Z",
    "url": "https://m.bunjang.co.kr/products/455760543",
    "favorites": 0,
    "tags": [],
@@ -78,19 +102,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 432775487,
-   "title": "(새상품) 핑 GLIDE 4.0 56도 웨지",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T11:42:59Z",
-   "url": "https://m.bunjang.co.kr/products/432775487",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 456013726,
@@ -1012,5 +1023,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:37:44+09:00"
+ "collected_at": "2026-12-10T08:03:49+09:00"
 }

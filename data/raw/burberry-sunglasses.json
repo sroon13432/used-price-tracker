@@ -6,24 +6,37 @@
  "search_totals": {
   "버버리 선글라스": 90
  },
- "fetched": 91,
+ "fetched": 90,
  "unique": 89,
- "kept": 77,
- "used_for_stats": 50,
+ "kept": 76,
+ "used_for_stats": 49,
  "excluded_new": 27,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 13,
  "stats": {
-  "count": 50,
-  "count_before_iqr": 50,
+  "count": 49,
+  "count_before_iqr": 49,
   "median": 150000,
-  "mean": 148060,
-  "p25": 96500,
+  "mean": 150045,
+  "p25": 98000,
   "p75": 210000,
   "min": 44000,
   "max": 280000
  },
  "listings": [
+  {
+   "pid": 394650774,
+   "title": "새상품급 버버리 Burberry 정품 선글라스 자외선 차단 안경",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T00:12:24Z",
+   "url": "https://m.bunjang.co.kr/products/394650774",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 411094402,
    "title": "[OS] 버버리 메탈로고 스퀘어 보잉 선글라스 실버 판매합니다",
@@ -42,17 +55,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T15:00:41Z",
    "url": "https://m.bunjang.co.kr/products/457348471",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458760464,
-   "title": "버버리(BURBERRY) 체크 템플 무테 보잉 선글라스 실버",
-   "price": 49800,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T14:11:34Z",
-   "url": "https://m.bunjang.co.kr/products/458760464",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -311,19 +313,6 @@
    "condition": "중고"
   },
   {
-   "pid": 394650774,
-   "title": "새상품급 버버리 Burberry 정품 선글라스 자외선 차단 안경",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-11-21T00:18:14Z",
-   "url": "https://m.bunjang.co.kr/products/394650774",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 450732628,
    "title": "[새상품] 버버리 라운드 뿔테 체크무늬 선글라스 B4464D 4161/87 56사이즈",
    "price": 270000,
@@ -535,7 +524,7 @@
   {
    "pid": 429401875,
    "title": "버버리 골드 보잉 선글라스",
-   "price": 72000,
+   "price": 71000,
    "status": "SELLING",
    "updated_at": "2026-10-10T14:00:42Z",
    "url": "https://m.bunjang.co.kr/products/429401875",
@@ -932,5 +921,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:17:50+09:00"
+ "collected_at": "2026-12-10T07:35:57+09:00"
 }

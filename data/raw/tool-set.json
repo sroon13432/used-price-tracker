@@ -5,27 +5,38 @@
   "전동공구 세트"
  ],
  "search_totals": {
-  "공구세트": 1277,
-  "전동공구 세트": 72
+  "공구세트": 1280,
+  "전동공구 세트": 73
  },
- "fetched": 193,
- "unique": 185,
- "kept": 31,
- "used_for_stats": 27,
+ "fetched": 194,
+ "unique": 184,
+ "kept": 32,
+ "used_for_stats": 28,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 154,
+ "dropped": 152,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 27,
-  "median": 105000,
-  "mean": 133031,
-  "p25": 68750,
-  "p75": 185000,
+  "count": 27,
+  "count_before_iqr": 28,
+  "median": 120000,
+  "mean": 133659,
+  "p25": 70000,
+  "p75": 180000,
   "min": 40000,
   "max": 350000
  },
  "listings": [
+  {
+   "pid": 458819507,
+   "title": "디월트 전동 공구 세트 (임팩트 렌치, 드릴)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:37:15Z",
+   "url": "https://m.bunjang.co.kr/products/458819507",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458491593,
    "title": "전자1. 미국 정품 SK 40953 1/4 드라이브 인치 소켓 9종 스피너 핸들 연장대 조인트 13종 수공구 세트",
@@ -40,7 +51,7 @@
   {
    "pid": 450635466,
    "title": "밀워키 M12 전동공구 세트",
-   "price": 490000,
+   "price": 420000,
    "status": "SELLING",
    "updated_at": "2026-12-07T11:20:29Z",
    "url": "https://m.bunjang.co.kr/products/450635466",
@@ -180,7 +191,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-22T11:51:25Z",
    "url": "https://m.bunjang.co.kr/products/451359409",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -379,5 +390,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:08:17+09:00"
+ "collected_at": "2026-12-10T06:57:12+09:00"
 }

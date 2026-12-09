@@ -5,34 +5,45 @@
   "GTX 1080 8GB"
  ],
  "search_totals": {
-  "GTX 1080": 82,
+  "GTX 1080": 92,
   "GTX 1080 8GB": 5
  },
- "fetched": 87,
- "unique": 61,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 97,
+ "unique": 65,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 55,
+ "dropped": 58,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 168000,
-  "mean": 168833,
-  "p25": 158000,
-  "p75": 181250,
-  "min": 152000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 166000,
+  "mean": 165429,
+  "p25": 152000,
+  "p75": 180000,
+  "min": 149000,
   "max": 185000
  },
  "listings": [
   {
-   "pid": 458741319,
+   "pid": 458936441,
+   "title": "gtx1080 그래픽카드 (서멀재도포&점검완료) 작동잘됨",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T07:44:06Z",
+   "url": "https://m.bunjang.co.kr/products/458936441",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458904520,
    "title": "gtx1080 그래픽카드 (서멀재도포&점검완료) 작동잘됨",
    "price": 152000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T13:19:53Z",
-   "url": "https://m.bunjang.co.kr/products/458741319",
+   "updated_at": "2026-12-09T05:49:12Z",
+   "url": "https://m.bunjang.co.kr/products/458904520",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -51,7 +62,7 @@
   {
    "pid": 452282289,
    "title": "조탁 GTX1080 8GB DDR5 그래픽카드",
-   "price": 170000,
+   "price": 166000,
    "status": "SELLING",
    "updated_at": "2026-11-26T01:16:47Z",
    "url": "https://m.bunjang.co.kr/products/452282289",
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:08:17+09:00"
+ "collected_at": "2026-12-10T07:04:56+09:00"
 }

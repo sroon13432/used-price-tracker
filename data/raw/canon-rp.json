@@ -6,28 +6,39 @@
   "Canon RP"
  ],
  "search_totals": {
-  "캐논 RP": 25,
-  "EOS RP": 22,
-  "Canon RP": 25
+  "캐논 RP": 23,
+  "EOS RP": 20,
+  "Canon RP": 23
  },
- "fetched": 72,
- "unique": 28,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 66,
+ "unique": 26,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 18,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 1000000,
-  "mean": 991429,
-  "p25": 930000,
-  "p75": 1050000,
-  "min": 900000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 970000,
+  "mean": 972500,
+  "p25": 907500,
+  "p75": 1037500,
+  "min": 860000,
   "max": 1100000
  },
  "listings": [
+  {
+   "pid": 458936447,
+   "title": "캐논eos rp",
+   "price": 860000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T07:44:07Z",
+   "url": "https://m.bunjang.co.kr/products/458936447",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443853057,
    "title": "캐논 EOS RP 카메라 + 정품베터리2개 +충전기+캐논가방",
@@ -42,7 +53,7 @@
   {
    "pid": 446476528,
    "title": "캐논 EOS RP + RF 50mm F1.8 STM 렌즈 및 촬영용품",
-   "price": 960000,
+   "price": 940000,
    "status": "SELLING",
    "updated_at": "2026-11-26T00:30:11Z",
    "url": "https://m.bunjang.co.kr/products/446476528",
@@ -106,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:04:43+09:00"
+ "collected_at": "2026-12-10T06:01:22+09:00"
 }

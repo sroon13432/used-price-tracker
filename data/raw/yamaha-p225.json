@@ -6,28 +6,39 @@
   "yamaha p-225"
  ],
  "search_totals": {
-  "야마하 P-225": 2,
-  "야마하 P225": 2,
-  "yamaha p-225": 2
+  "야마하 P-225": 3,
+  "야마하 P225": 3,
+  "yamaha p-225": 3
  },
- "fetched": 6,
- "unique": 2,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 9,
+ "unique": 3,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 2,
-  "median": 700000,
-  "mean": 700000,
-  "p25": 650000,
+  "count": 3,
+  "median": 650000,
+  "mean": 666667,
+  "p25": 600000,
   "p75": 750000,
-  "min": 650000,
+  "min": 600000,
   "max": 750000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458394328,
+   "title": "야마하 P225 전자피아노",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T13:32:44Z",
+   "url": "https://m.bunjang.co.kr/products/458394328",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456163287,
    "title": "야마하 p-225 전자피아노팝니다!",
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:37:31+09:00"
+ "collected_at": "2026-12-10T06:10:18+09:00"
 }

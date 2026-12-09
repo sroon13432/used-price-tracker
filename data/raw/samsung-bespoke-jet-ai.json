@@ -5,27 +5,51 @@
   "삼성 비스포크 제트 AI"
  ],
  "search_totals": {
-  "비스포크 제트 AI": 10,
-  "삼성 비스포크 제트 AI": 9
+  "비스포크 제트 AI": 12,
+  "삼성 비스포크 제트 AI": 11
  },
- "fetched": 19,
- "unique": 10,
- "kept": 9,
- "used_for_stats": 6,
- "excluded_new": 3,
+ "fetched": 23,
+ "unique": 12,
+ "kept": 11,
+ "used_for_stats": 7,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 520000,
-  "mean": 595000,
-  "p25": 367500,
-  "p75": 895000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 590000,
+  "mean": 662857,
+  "p25": 400000,
+  "p75": 1000000,
   "min": 270000,
-  "max": 1000000
+  "max": 1070000
  },
  "listings": [
+  {
+   "pid": 458817041,
+   "title": "삼성 비스포크 AI 제트 400W 무선청소기",
+   "price": 1070000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:15:05Z",
+   "url": "https://m.bunjang.co.kr/products/458817041",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458343150,
+   "title": "<판매> 삼성 비스포크 제트봇 AI 로봇청소기 미개봉 VR50T95935W 미스티 화이트",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T11:21:17Z",
+   "url": "https://m.bunjang.co.kr/products/458343150",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 452128075,
    "title": "삼성 비스포크 AI 제트 400W 무선청소기 펫브러시 세트",
@@ -132,5 +156,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-09T01:46:02+09:00"
+ "collected_at": "2026-12-10T06:27:33+09:00"
 }

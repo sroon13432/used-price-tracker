@@ -5,27 +5,38 @@
   "캐논 G7X Mark III"
  ],
  "search_totals": {
-  "캐논 G7X Mark3": 19,
-  "캐논 G7X Mark III": 11
+  "캐논 G7X Mark3": 17,
+  "캐논 G7X Mark III": 10
  },
- "fetched": 30,
- "unique": 26,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 27,
+ "unique": 24,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 19,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1190000,
-  "mean": 1175000,
-  "p25": 1112500,
-  "p75": 1255000,
+  "count": 5,
+  "median": 1200000,
+  "mean": 1174000,
+  "p25": 1000000,
+  "p75": 1270000,
   "min": 1000000,
-  "max": 1270000
+  "max": 1270000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 453673664,
+   "title": "캐논 G7X mark 3 카메라",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T08:50:35Z",
+   "url": "https://m.bunjang.co.kr/products/453673664",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442347966,
    "title": "캐논 G7X Mark III 카메라",
@@ -38,35 +49,13 @@
    "condition": "중고"
   },
   {
-   "pid": 453673664,
-   "title": "캐논 G7X mark 3 카메라",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T09:41:17Z",
-   "url": "https://m.bunjang.co.kr/products/453673664",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 444180342,
    "title": "캐논 파워샷 G7X Mark II 카메라캐논 g7xmark3",
    "price": 1250000,
    "status": "SELLING",
    "updated_at": "2026-11-27T11:53:45Z",
    "url": "https://m.bunjang.co.kr/products/444180342",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446521049,
-   "title": "캐논 g7x mark3 글 안내리면 판매중",
-   "price": 1180000,
-   "status": "SELLING",
-   "updated_at": "2026-11-07T05:48:08Z",
-   "url": "https://m.bunjang.co.kr/products/446521049",
-   "favorites": 15,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -77,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T06:31:22Z",
    "url": "https://m.bunjang.co.kr/products/439990584",
-   "favorites": 32,
+   "favorites": 36,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:41:33+09:00"
+ "collected_at": "2026-12-10T06:22:15+09:00"
 }

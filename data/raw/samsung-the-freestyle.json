@@ -13,25 +13,39 @@
  "fetched": 37,
  "unique": 28,
  "kept": 18,
- "used_for_stats": 14,
- "excluded_new": 4,
+ "used_for_stats": 13,
+ "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 14,
-  "median": 390000,
-  "mean": 394154,
-  "p25": 325000,
-  "p75": 475000,
+  "count": 12,
+  "count_before_iqr": 13,
+  "median": 374500,
+  "mean": 387000,
+  "p25": 312500,
+  "p75": 465000,
   "min": 270000,
   "max": 530000
  },
  "listings": [
   {
+   "pid": 458896355,
+   "title": "삼성 더 프리스타일 포터블 배터리 팝니다.(새상품)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T05:17:28Z",
+   "url": "https://m.bunjang.co.kr/products/458896355",
+   "favorites": 0,
+   "tags": [
+    "배터리효율",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 458282498,
    "title": "삼성 더 프리스타일2 미개봉 팝니다",
-   "price": 690000,
+   "price": 650000,
    "status": "SELLING",
    "updated_at": "2026-12-07T08:12:23Z",
    "url": "https://m.bunjang.co.kr/products/458282498",
@@ -48,24 +62,13 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T23:09:57Z",
    "url": "https://m.bunjang.co.kr/products/451109796",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456987212,
-   "title": "삼성 더 프리스타일2 빔 프로젝터 팝니다",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T10:07:35Z",
-   "url": "https://m.bunjang.co.kr/products/456987212",
-   "favorites": 7,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 442209534,
-   "title": "삼성 더 프리스타일(미개봉 새상품)",
+   "title": "삼성 더 프리스타일 빔 프로젝터 (미개봉 새상품)",
    "price": 650000,
    "status": "SELLING",
    "updated_at": "2026-12-03T19:02:20Z",
@@ -83,7 +86,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T13:14:32Z",
    "url": "https://m.bunjang.co.kr/products/456673213",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -94,7 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T03:32:07Z",
    "url": "https://m.bunjang.co.kr/products/456473364",
-   "favorites": 8,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -116,7 +119,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T04:55:28Z",
    "url": "https://m.bunjang.co.kr/products/454890392",
-   "favorites": 4,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -140,7 +143,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T21:55:26Z",
    "url": "https://m.bunjang.co.kr/products/442571603",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -241,5 +244,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:33:55+09:00"
+ "collected_at": "2026-12-10T06:05:37+09:00"
 }

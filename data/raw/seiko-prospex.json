@@ -21,7 +21,7 @@
   "count": 25,
   "count_before_iqr": 25,
   "median": 900000,
-  "mean": 987582,
+  "mean": 983582,
   "p25": 700000,
   "p75": 1400000,
   "min": 115000,
@@ -31,11 +31,46 @@
   {
    "pid": 456999378,
    "title": "세이코 프로스펙스 1968 다이버 GMT 세이브 디 오션",
+   "price": 1700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T15:33:32Z",
+   "url": "https://m.bunjang.co.kr/products/456999378",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448841606,
+   "title": "세이코 프로스펙스 SPB385J1 110주년 한정판 GMT 빙하판 미착용 새상품 SBEJ013",
    "price": 1800000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T06:00:18Z",
-   "url": "https://m.bunjang.co.kr/products/456999378",
-   "favorites": 3,
+   "updated_at": "2026-12-09T07:36:15Z",
+   "url": "https://m.bunjang.co.kr/products/448841606",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451597026,
+   "title": "세이코 프로스펙스 SPB147J1 자동 다이버 시계",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:37:58Z",
+   "url": "https://m.bunjang.co.kr/products/451597026",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446641273,
+   "title": "세이코 다이버 프로스펙스 140주년 한정판",
+   "price": 1542550,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T09:59:32Z",
+   "url": "https://m.bunjang.co.kr/products/446641273",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +103,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T14:55:45Z",
    "url": "https://m.bunjang.co.kr/products/431959087",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -84,30 +119,6 @@
    "condition": "중고"
   },
   {
-   "pid": 448841606,
-   "title": "세이코 프로스펙스 SPB385J1 110주년 한정판 GMT 빙하판 미착용 새상품 SBEJ013",
-   "price": 1800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T12:08:27Z",
-   "url": "https://m.bunjang.co.kr/products/448841606",
-   "favorites": 6,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 446641273,
-   "title": "세이코 다이버 프로스펙스 140주년 한정판",
-   "price": 1542550,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T00:43:20Z",
-   "url": "https://m.bunjang.co.kr/products/446641273",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 444932991,
    "title": "세이코 프로스펙스 SPB183 캡틴 윌라드 블루 한정판",
    "price": 1400000,
@@ -115,17 +126,6 @@
    "updated_at": "2026-12-03T06:17:05Z",
    "url": "https://m.bunjang.co.kr/products/444932991",
    "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451597026,
-   "title": "세이코 프로스펙스 SPB147J1 자동 다이버 시계",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T06:20:37Z",
-   "url": "https://m.bunjang.co.kr/products/451597026",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -185,7 +185,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T21:09:46Z",
    "url": "https://m.bunjang.co.kr/products/452763429",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -218,7 +218,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-14T02:52:25Z",
    "url": "https://m.bunjang.co.kr/products/448674154",
-   "favorites": 21,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -229,7 +229,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-07T13:11:12Z",
    "url": "https://m.bunjang.co.kr/products/446656028",
-   "favorites": 18,
+   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -286,7 +286,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-16T14:08:06Z",
    "url": "https://m.bunjang.co.kr/products/412437185",
-   "favorites": 47,
+   "favorites": 46,
    "tags": [],
    "condition": "중고"
   },
@@ -359,5 +359,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:34:53+09:00"
+ "collected_at": "2026-12-10T06:05:37+09:00"
 }

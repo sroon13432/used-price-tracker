@@ -8,33 +8,22 @@
  },
  "fetched": 26,
  "unique": 26,
- "kept": 25,
- "used_for_stats": 24,
+ "kept": 24,
+ "used_for_stats": 23,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 1,
+ "dropped": 2,
  "stats": {
-  "count": 24,
-  "count_before_iqr": 24,
-  "median": 88000,
-  "mean": 92390,
+  "count": 23,
+  "count_before_iqr": 23,
+  "median": 90000,
+  "mean": 94668,
   "p25": 60000,
-  "p75": 117225,
+  "p75": 120000,
   "min": 40000,
   "max": 170000
  },
  "listings": [
-  {
-   "pid": 413440204,
-   "title": "레오폴드 FC900RS 키보드",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:36:32Z",
-   "url": "https://m.bunjang.co.kr/products/413440204",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 423931762,
    "title": "한정판 레오폴드 fc900r 갈축 영문 측각",
@@ -302,5 +291,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:41:33+09:00"
+ "collected_at": "2026-12-10T06:19:37+09:00"
 }

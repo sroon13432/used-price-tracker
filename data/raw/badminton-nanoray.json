@@ -9,17 +9,17 @@
   "요넥스 나노레이 배드민턴": 8
  },
  "fetched": 128,
- "unique": 120,
+ "unique": 119,
  "kept": 11,
  "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 109,
+ "dropped": 108,
  "stats": {
   "count": 10,
   "count_before_iqr": 10,
   "median": 120000,
-  "mean": 115000,
+  "mean": 114000,
   "p25": 72500,
   "p75": 152500,
   "min": 50000,
@@ -39,13 +39,15 @@
   },
   {
    "pid": 452184836,
-   "title": "요넥스 나노레이 800",
-   "price": 90000,
+   "title": "요넥스 나노레이 800(급처)",
+   "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-11-25T12:41:57Z",
    "url": "https://m.bunjang.co.kr/products/452184836",
    "favorites": 0,
-   "tags": [],
+   "tags": [
+    "급처"
+   ],
    "condition": "중고"
   },
   {
@@ -152,5 +154,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:49:30+09:00"
 }

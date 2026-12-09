@@ -6,24 +6,50 @@
   "샤오미패드7"
  ],
  "search_totals": {
-  "샤오미 패드 7": 4,
+  "샤오미 패드 7": 7,
   "Xiaomi Pad 7": 0,
-  "샤오미패드7": 4
+  "샤오미패드7": 7
  },
- "fetched": 8,
- "unique": 4,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 14,
+ "unique": 7,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 2,
+  "median": 325000,
+  "mean": 325000,
+  "p25": 320000,
+  "p75": 330000,
+  "min": 320000,
+  "max": 330000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-08T16:03:15+09:00"
+ "listings": [
+  {
+   "pid": 458789421,
+   "title": "샤오미패드7 256 정발",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T06:54:41Z",
+   "url": "https://m.bunjang.co.kr/products/458789421",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458645437,
+   "title": "샤오미 패드7 8GB/128GB 팝니다",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T09:11:38Z",
+   "url": "https://m.bunjang.co.kr/products/458645437",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-10T06:01:22+09:00"
 }

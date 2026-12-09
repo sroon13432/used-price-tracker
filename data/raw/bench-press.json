@@ -4,26 +4,37 @@
   "벤치프레스"
  ],
  "search_totals": {
-  "벤치프레스": 73
+  "벤치프레스": 72
  },
- "fetched": 74,
- "unique": 72,
- "kept": 36,
- "used_for_stats": 35,
+ "fetched": 73,
+ "unique": 71,
+ "kept": 35,
+ "used_for_stats": 34,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 36,
  "stats": {
-  "count": 35,
-  "count_before_iqr": 35,
+  "count": 34,
+  "count_before_iqr": 34,
   "median": 100000,
-  "mean": 117800,
-  "p25": 66000,
-  "p75": 160000,
+  "mean": 119500,
+  "p25": 69000,
+  "p75": 162500,
   "min": 45000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 319505639,
+   "title": "인클라인벤치프레스 바벨봉 일괄 홈짐 밴치프레스 프리웨이트",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:34:24Z",
+   "url": "https://m.bunjang.co.kr/products/319505639",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455564786,
    "title": "비스펙 헬스 기구 벤치프레스 치닝디핑",
@@ -32,28 +43,6 @@
    "updated_at": "2026-11-30T10:03:36Z",
    "url": "https://m.bunjang.co.kr/products/455564786",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 318980424,
-   "title": "플러그피트니스 티바로우 frog 홈짐 바벨로우 벤치프레스 스쿼트",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T01:02:09Z",
-   "url": "https://m.bunjang.co.kr/products/318980424",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 319505639,
-   "title": "인클라인벤치프레스 바벨봉 일괄 홈짐 밴치프레스 프리웨이트",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-11-26T23:24:57Z",
-   "url": "https://m.bunjang.co.kr/products/319505639",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -121,7 +110,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-29T12:56:45Z",
    "url": "https://m.bunjang.co.kr/products/435811061",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -423,5 +412,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:22:37+09:00"
+ "collected_at": "2026-12-10T07:54:29+09:00"
 }

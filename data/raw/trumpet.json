@@ -4,26 +4,61 @@
   "트럼펫"
  ],
  "search_totals": {
-  "트럼펫": 278
+  "트럼펫": 281
  },
- "fetched": 53,
- "unique": 53,
- "kept": 19,
- "used_for_stats": 18,
- "excluded_new": 1,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 37,
+ "used_for_stats": 33,
+ "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 34,
+ "dropped": 83,
  "stats": {
-  "count": 18,
-  "count_before_iqr": 18,
-  "median": 375000,
-  "mean": 337778,
-  "p25": 160000,
-  "p75": 500000,
-  "min": 70000,
-  "max": 700000
+  "count": 33,
+  "count_before_iqr": 33,
+  "median": 330000,
+  "mean": 334364,
+  "p25": 140000,
+  "p75": 495000,
+  "min": 64000,
+  "max": 760000
  },
  "listings": [
+  {
+   "pid": 459098112,
+   "title": "Besson 트럼펫",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T16:47:41Z",
+   "url": "https://m.bunjang.co.kr/products/459098112",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455355799,
+   "title": "Bach 바흐 바하 트럼펫 tr300",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T05:09:06Z",
+   "url": "https://m.bunjang.co.kr/products/455355799",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458885209,
+   "title": "A.MARTIN 트럼펫 신품급",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T04:32:10Z",
+   "url": "https://m.bunjang.co.kr/products/458885209",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 458763769,
    "title": "트럼펫 피스 브레슬마이어 팝니다",
@@ -36,17 +71,6 @@
    "condition": "중고"
   },
   {
-   "pid": 229932428,
-   "title": "로저비비에 벨르 비비에 트럼펫 미들굽 37",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T12:48:56Z",
-   "url": "https://m.bunjang.co.kr/products/229932428",
-   "favorites": 29,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 444701170,
    "title": "<이슈품>웨지우드 퀸즈웨어 라벤더온크림 자이언트 트럼펫 화병 베이스",
    "price": 70000,
@@ -54,28 +78,6 @@
    "updated_at": "2026-12-08T02:42:26Z",
    "url": "https://m.bunjang.co.kr/products/444701170",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 337357682,
-   "title": "루에브르 Sac de Trompette Small 삭드트럼펫 스몰 블랙",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:30:01Z",
-   "url": "https://m.bunjang.co.kr/products/337357682",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455703911,
-   "title": "트럼펫 마우스피스 BACH  바하 5c 정품 made in usa",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T06:19:15Z",
-   "url": "https://m.bunjang.co.kr/products/455703911",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -110,7 +112,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T07:18:37Z",
    "url": "https://m.bunjang.co.kr/products/457845965",
-   "favorites": 0,
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418637617,
+   "title": "야마하 트럼펫 YTR-333",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T05:45:01Z",
+   "url": "https://m.bunjang.co.kr/products/418637617",
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -121,9 +134,22 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T04:13:51Z",
    "url": "https://m.bunjang.co.kr/products/457761064",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 424195389,
+   "title": "A.MARTIN 트럼펫 슈퍼사운드 골드 거의 신품수준",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T00:27:08Z",
+   "url": "https://m.bunjang.co.kr/products/424195389",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 444773199,
@@ -137,15 +163,17 @@
    "condition": "중고"
   },
   {
-   "pid": 455355799,
-   "title": "Bach 바흐 바하 트럼펫 tr300",
-   "price": 430000,
+   "pid": 440540634,
+   "title": "로저비비에 트럼펫 펌프스 36.5 새상품",
+   "price": 767000,
    "status": "SELLING",
-   "updated_at": "2026-12-02T18:12:51Z",
-   "url": "https://m.bunjang.co.kr/products/455355799",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
+   "updated_at": "2026-12-03T12:11:22Z",
+   "url": "https://m.bunjang.co.kr/products/440540634",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 456127522,
@@ -170,6 +198,17 @@
    "condition": "중고"
   },
   {
+   "pid": 417856039,
+   "title": "트럼펫 야마히로 팝니다",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T01:49:13Z",
+   "url": "https://m.bunjang.co.kr/products/417856039",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 450766680,
    "title": "로얄 코펜하겐 헨리에트 트럼펫 금장 초대형 화병 엔틴 빈티지 레어",
    "price": 490000,
@@ -182,7 +221,7 @@
   },
   {
    "pid": 447885173,
-   "title": "[정품/35.5] 로저비비에 트럼펫 체크 발레리나 플랫슈즈",
+   "title": "[정품/35.5] [12월 10일 압구정]로저비비에 트럼펫 체크 발레리나 플랫슈즈",
    "price": 190000,
    "status": "SELLING",
    "updated_at": "2026-11-12T01:01:18Z",
@@ -199,6 +238,17 @@
    "updated_at": "2026-11-11T02:24:04Z",
    "url": "https://m.bunjang.co.kr/products/447625494",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431562531,
+   "title": "JTR600M 쥬피터 트럼펫",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-11-04T01:56:58Z",
+   "url": "https://m.bunjang.co.kr/products/431562531",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -234,7 +284,161 @@
    "favorites": 4,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 439773371,
+   "title": "로저비비에 트럼펫 발레리나 블랙 금장 플랫 36.5",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-10-13T09:17:02Z",
+   "url": "https://m.bunjang.co.kr/products/439773371",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439333023,
+   "title": "트럼펫 입문용 초보자 전용 관악기",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-10-11T15:38:26Z",
+   "url": "https://m.bunjang.co.kr/products/439333023",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438871251,
+   "title": "트럼펫 입문용 초보자 전용 관악기 블랙   내림B   1개",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-10-10T07:14:35Z",
+   "url": "https://m.bunjang.co.kr/products/438871251",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427532323,
+   "title": "로저비비에 버클 트럼펫 펌프스 블랙 페이던트 구두 RVW40015280",
+   "price": 760000,
+   "status": "SELLING",
+   "updated_at": "2026-08-31T01:55:56Z",
+   "url": "https://m.bunjang.co.kr/products/427532323",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425027867,
+   "title": "Roger Vivier(로저비비에) RVW34311905 핑크 페이던트 트럼펫 펌프스 여성구두 38 MGD35233ETC",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-08-21T02:40:59Z",
+   "url": "https://m.bunjang.co.kr/products/425027867",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 365256847,
+   "title": "TIME 타임 퍼플 레이스 롱 트럼펫스커트 치마",
+   "price": 64000,
+   "status": "SELLING",
+   "updated_at": "2026-08-12T06:48:47Z",
+   "url": "https://m.bunjang.co.kr/products/365256847",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422062072,
+   "title": "로저비비에 트럼펫 미들굽 페이던트 블랙 36",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-07-27T07:53:52Z",
+   "url": "https://m.bunjang.co.kr/products/422062072",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421290366,
+   "title": "롤랜드 마이널  디럭스  뉴콘스틸 레이션 트럼펫",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-07-21T10:05:23Z",
+   "url": "https://m.bunjang.co.kr/products/421290366",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421288871,
+   "title": "아마티 트럼펫",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-07-21T09:57:01Z",
+   "url": "https://m.bunjang.co.kr/products/421288871",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418535866,
+   "title": "빈티지 황금의 트럼펫 유니버셜 오리지널 희귀 올드 LP 팝니다",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-07-07T11:38:01Z",
+   "url": "https://m.bunjang.co.kr/products/418535866",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414460946,
+   "title": "야마하 트럼펫--마우스 피스없음",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-06-19T21:07:08Z",
+   "url": "https://m.bunjang.co.kr/products/414460946",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414647671,
+   "title": "CONN USA트럼펫 + 케이스",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-06-17T11:49:47Z",
+   "url": "https://m.bunjang.co.kr/products/414647671",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413083729,
+   "title": "야마하 트럼펫 입문용 커스텀",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-06-07T15:46:54Z",
+   "url": "https://m.bunjang.co.kr/products/413083729",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413004067,
+   "title": "와코마리아 하드 밥 트럼펫 그래픽 롱슬리브",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-06-07T08:08:25Z",
+   "url": "https://m.bunjang.co.kr/products/413004067",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:27:23+09:00"
+ "collected_at": "2026-12-10T07:57:49+09:00"
 }

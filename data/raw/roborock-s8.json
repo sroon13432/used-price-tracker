@@ -4,33 +4,44 @@
   "로보락 S8"
  ],
  "search_totals": {
-  "로보락 S8": 49
+  "로보락 S8": 50
  },
- "fetched": 49,
- "unique": 49,
- "kept": 8,
- "used_for_stats": 7,
+ "fetched": 50,
+ "unique": 50,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 41,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 650000,
-  "mean": 600000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 535000,
+  "mean": 562500,
   "p25": 400000,
   "p75": 750000,
-  "min": 400000,
+  "min": 330000,
   "max": 800000
  },
  "listings": [
   {
    "pid": 444845333,
    "title": "로보락 로봇청소기 화이트S8",
-   "price": 650000,
+   "price": 620000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T01:11:52Z",
+   "updated_at": "2026-12-09T19:54:13Z",
    "url": "https://m.bunjang.co.kr/products/444845333",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459009907,
+   "title": "로보락 S8 PLUS",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T11:43:35Z",
+   "url": "https://m.bunjang.co.kr/products/459009907",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -115,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:46:02+09:00"
+ "collected_at": "2026-12-10T06:27:33+09:00"
 }

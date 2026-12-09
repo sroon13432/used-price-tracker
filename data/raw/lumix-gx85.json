@@ -5,23 +5,38 @@
   "파나소닉 GX85"
  ],
  "search_totals": {
-  "루믹스 GX85": 2,
+  "루믹스 GX85": 3,
   "파나소닉 GX85": 4
  },
- "fetched": 6,
- "unique": 4,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 7,
+ "unique": 5,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 512000,
+  "mean": 512000,
+  "p25": 512000,
+  "p75": 512000,
+  "min": 512000,
+  "max": 512000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-09T02:13:04+09:00"
+ "listings": [
+  {
+   "pid": 458830163,
+   "title": "루믹스 GX85",
+   "price": 512000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T00:05:30Z",
+   "url": "https://m.bunjang.co.kr/products/458830163",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-10T07:09:55+09:00"
 }

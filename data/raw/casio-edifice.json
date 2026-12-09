@@ -4,24 +4,24 @@
   "카시오 에디피스"
  ],
  "search_totals": {
-  "카시오 에디피스": 170
+  "카시오 에디피스": 172
  },
- "fetched": 53,
- "unique": 52,
- "kept": 30,
- "used_for_stats": 29,
- "excluded_new": 1,
+ "fetched": 120,
+ "unique": 118,
+ "kept": 77,
+ "used_for_stats": 77,
+ "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 41,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 29,
-  "median": 99000,
-  "mean": 90734,
-  "p25": 54500,
-  "p75": 119950,
+  "count": 72,
+  "count_before_iqr": 77,
+  "median": 80000,
+  "mean": 85949,
+  "p25": 70000,
+  "p75": 100000,
   "min": 42000,
-  "max": 150000
+  "max": 140000
  },
  "listings": [
   {
@@ -29,10 +29,59 @@
    "title": "카시오 에디피스 남성 시계 100M 방수",
    "price": 42000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T15:17:00Z",
+   "updated_at": "2026-12-09T15:51:16Z",
    "url": "https://m.bunjang.co.kr/products/443663797",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459064521,
+   "title": "카시오 에디피스 남자메탈 손목시계 EF-547D-7A2VDF",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T14:09:27Z",
+   "url": "https://m.bunjang.co.kr/products/459064521",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430214244,
+   "title": "카시오 에디피스 시계 풀박스",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T02:56:08Z",
+   "url": "https://m.bunjang.co.kr/products/430214244",
+   "favorites": 6,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 458367462,
+   "title": "카시오 에디피스 efb-730d (실버)",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T02:32:15Z",
+   "url": "https://m.bunjang.co.kr/products/458367462",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458822055,
+   "title": "(급처) 카시오 에디피스 EFR-S108D 청판",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:02:58Z",
+   "url": "https://m.bunjang.co.kr/products/458822055",
+   "favorites": 2,
+   "tags": [
+    "급처"
+   ],
    "condition": "중고"
   },
   {
@@ -43,17 +92,6 @@
    "updated_at": "2026-12-08T13:00:59Z",
    "url": "https://m.bunjang.co.kr/products/424909562",
    "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458367462,
-   "title": "카시오 에디피스 efb-730d (실버)",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T06:27:36Z",
-   "url": "https://m.bunjang.co.kr/products/458367462",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -97,22 +135,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T08:30:11Z",
    "url": "https://m.bunjang.co.kr/products/455251241",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 430214244,
-   "title": "카시오 에디피스 시계 풀박스",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T07:57:37Z",
-   "url": "https://m.bunjang.co.kr/products/430214244",
-   "favorites": 7,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -122,7 +146,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T07:50:04Z",
    "url": "https://m.bunjang.co.kr/products/457861215",
-   "favorites": 1,
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 409229243,
+   "title": "카시오 에디피스 EF-503 크로노그래프 메탈 시계",
+   "price": 82000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T02:26:07Z",
+   "url": "https://m.bunjang.co.kr/products/409229243",
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -138,6 +173,17 @@
    "condition": "중고"
   },
   {
+   "pid": 376227423,
+   "title": "[카시오] ESK-300L-7A 에디피스 아날로그 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T04:29:11Z",
+   "url": "https://m.bunjang.co.kr/products/376227423",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 439567810,
    "title": "카시오 에디피스 109d 검판 쿼츠",
    "price": 99000,
@@ -145,6 +191,17 @@
    "updated_at": "2026-12-04T16:24:17Z",
    "url": "https://m.bunjang.co.kr/products/439567810",
    "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 411881225,
+   "title": "00s10s 빈티지 카시오 에디피스 레드 스포츠 워치",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T08:35:51Z",
+   "url": "https://m.bunjang.co.kr/products/411881225",
+   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -160,17 +217,26 @@
    "condition": "중고"
   },
   {
-   "pid": 455992851,
-   "title": "(거의새상품)카시오 에디피스 ecb-s10d",
-   "price": 125000,
+   "pid": 344931493,
+   "title": "카시오 에디피스 CASIO EF-S10",
+   "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-02T00:50:29Z",
-   "url": "https://m.bunjang.co.kr/products/455992851",
+   "updated_at": "2026-12-03T00:43:39Z",
+   "url": "https://m.bunjang.co.kr/products/344931493",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376846786,
+   "title": "[카시오] EFR-533L-8A 에디피스 크로노그래프 가죽 손목시계",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T14:44:42Z",
+   "url": "https://m.bunjang.co.kr/products/376846786",
    "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 455710792,
@@ -195,13 +261,13 @@
    "condition": "중고"
   },
   {
-   "pid": 424551870,
-   "title": "[정품] 카시오 에디피스 레트로 메탈 여성용/공용 손목시계 (EFW-100)",
-   "price": 55000,
+   "pid": 395402700,
+   "title": "카시오 에디피스 EFR-550D-1A",
+   "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-11-27T11:52:12Z",
-   "url": "https://m.bunjang.co.kr/products/424551870",
-   "favorites": 22,
+   "updated_at": "2026-11-26T03:32:29Z",
+   "url": "https://m.bunjang.co.kr/products/395402700",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -239,6 +305,17 @@
    "condition": "중고"
   },
   {
+   "pid": 400884591,
+   "title": "카시오 에디피스 블루 메탈 시계",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-11-22T05:48:11Z",
+   "url": "https://m.bunjang.co.kr/products/400884591",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 450852197,
    "title": "카시오 에디피스 에얄오크 흰판 (EFR-S108D) A급 단품",
    "price": 130000,
@@ -256,7 +333,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-20T02:50:32Z",
    "url": "https://m.bunjang.co.kr/products/450690382",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -272,12 +349,81 @@
    "condition": "중고"
   },
   {
+   "pid": 376374052,
+   "title": "[카시오] EF-328D-1A 에디피스 메탈 쿼츠 손목시계",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-11-01T09:01:31Z",
+   "url": "https://m.bunjang.co.kr/products/376374052",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 384609474,
+   "title": "카시오 에디피스 EF-558D-2AV 풀박스 팔아요.",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-10-28T10:34:48Z",
+   "url": "https://m.bunjang.co.kr/products/384609474",
+   "favorites": 5,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 443157080,
    "title": "카시오 에디피스 ECB-10D",
    "price": 130000,
    "status": "SELLING",
    "updated_at": "2026-10-25T16:54:04Z",
    "url": "https://m.bunjang.co.kr/products/443157080",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376880602,
+   "title": "[카시오] EFR-552D-1A 에디피스 크로노그래프 손목시계",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-10-21T16:43:55Z",
+   "url": "https://m.bunjang.co.kr/products/376880602",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376834973,
+   "title": "[카시오] EF-563D-2A 에디피스 크로노그래프 손목시계",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-10-11T14:43:07Z",
+   "url": "https://m.bunjang.co.kr/products/376834973",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 379002772,
+   "title": "카시오 에디피스 메탈시계",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-10-10T08:25:39Z",
+   "url": "https://m.bunjang.co.kr/products/379002772",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376424772,
+   "title": "[카시오] EFE-505D-7A 에디피스 메탈 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-10-07T07:03:37Z",
+   "url": "https://m.bunjang.co.kr/products/376424772",
    "favorites": 9,
    "tags": [],
    "condition": "중고"
@@ -360,7 +506,381 @@
    "favorites": 4,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 377865331,
+   "title": "[카시오] EF-317D-7A 에디피스 메탈 손목시계",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-07-08T08:20:04Z",
+   "url": "https://m.bunjang.co.kr/products/377865331",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 377967711,
+   "title": "[카시오] EF-540D-1A 에디피스 메탈 손목시계",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-07-08T08:20:04Z",
+   "url": "https://m.bunjang.co.kr/products/377967711",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383352488,
+   "title": "[카시오] EFR-546D-1A 에디피스 메탈 손목시계",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-07-06T15:16:50Z",
+   "url": "https://m.bunjang.co.kr/products/383352488",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 342961753,
+   "title": "[CASIO EDIFICE] EFE-301SB-1A 남성메탈시계",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-07-06T01:56:59Z",
+   "url": "https://m.bunjang.co.kr/products/342961753",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 373396235,
+   "title": "[카시오에디피스] EF-328SG-1A 남성메탈 손목시계",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-06-04T03:32:26Z",
+   "url": "https://m.bunjang.co.kr/products/373396235",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376879576,
+   "title": "[카시오] EF-546D-1A 에디피스 크로노그래프 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-06-01T01:06:27Z",
+   "url": "https://m.bunjang.co.kr/products/376879576",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 411061184,
+   "title": "카시오 에디피스 EF-305 메탈시계 팝니다",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-05-29T16:27:52Z",
+   "url": "https://m.bunjang.co.kr/products/411061184",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376843886,
+   "title": "[카시오] EF-501D-7A 에디피스 크로노그래프 메탈 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-05-20T23:24:18Z",
+   "url": "https://m.bunjang.co.kr/products/376843886",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408831119,
+   "title": "카시오 에디피스 메탈 손목시계 터프솔라",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-05-18T09:40:15Z",
+   "url": "https://m.bunjang.co.kr/products/408831119",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 345487748,
+   "title": "카시오 EDIFICE EFA-133 메탈시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-04-19T00:31:43Z",
+   "url": "https://m.bunjang.co.kr/products/345487748",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401739974,
+   "title": "카시오 에디피스 메탈 손목시계",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-04-15T05:12:23Z",
+   "url": "https://m.bunjang.co.kr/products/401739974",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376233944,
+   "title": "[카시오] EFR-539BK-1A 에디피스 크로노그래프 손목시계",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-04-12T23:35:07Z",
+   "url": "https://m.bunjang.co.kr/products/376233944",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400815311,
+   "title": "카시오 에디피스 메탈 손목시계",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-04-11T03:38:29Z",
+   "url": "https://m.bunjang.co.kr/products/400815311",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376832515,
+   "title": "[카시오] EFR-539D-1A 에디피스 빅페이스 메탈 손목시계",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-04-06T10:49:00Z",
+   "url": "https://m.bunjang.co.kr/products/376832515",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 399586877,
+   "title": "카시오 에디피스 메탈 시계/casio",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-04-05T05:16:12Z",
+   "url": "https://m.bunjang.co.kr/products/399586877",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 373746805,
+   "title": "[ 카시오 에디피스] EFR-539D-1A2  아날로그 남성메탈시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-03-30T16:44:00Z",
+   "url": "https://m.bunjang.co.kr/products/373746805",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 325175053,
+   "title": "[CASIO EDIFICE] EF-525D-1A 남성 크로노그래프 ",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-03-30T16:44:00Z",
+   "url": "https://m.bunjang.co.kr/products/325175053",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376845075,
+   "title": "[카시오] EFR-544D-1A 에디피스 빅페이스 메탈손목시계",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-03-27T00:05:34Z",
+   "url": "https://m.bunjang.co.kr/products/376845075",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376161209,
+   "title": "[카시오] EF-544D-1A 에디피스 아날로그 메탈 손목시계",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-03-25T01:36:08Z",
+   "url": "https://m.bunjang.co.kr/products/376161209",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376426091,
+   "title": "[카시오] EF-515D-7A 에디피스 쿼츠 메탈 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-03-14T05:57:56Z",
+   "url": "https://m.bunjang.co.kr/products/376426091",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376841611,
+   "title": "[카시오] EF-566D-1A 에디피스 크로노그래프 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-03-03T14:19:44Z",
+   "url": "https://m.bunjang.co.kr/products/376841611",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 391739159,
+   "title": "카시오 에디피스 사파이어(실착0회)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-02-26T06:35:07Z",
+   "url": "https://m.bunjang.co.kr/products/391739159",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 386399706,
+   "title": "카시오 에디피스 아날로그 디지털 콤비 메탈 시계",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-02-01T13:43:07Z",
+   "url": "https://m.bunjang.co.kr/products/386399706",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383355879,
+   "title": "[카시오] EF-535BK-1A 에디피스 메탈 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-01-19T00:57:16Z",
+   "url": "https://m.bunjang.co.kr/products/383355879",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 364089422,
+   "title": "카시오 에디피스EF-316 멀티 핸즈 메탈 시계 판매합니다  CASIO",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-01-01T23:52:28Z",
+   "url": "https://m.bunjang.co.kr/products/364089422",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 342643230,
+   "title": "[CASIO EDIFICE]EF-132D-1A 남성메탈시계",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2025-12-21T09:58:26Z",
+   "url": "https://m.bunjang.co.kr/products/342643230",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376878609,
+   "title": "[카시오] EF-566SG-9A 에디피스 크로노그래프 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2025-12-18T10:15:18Z",
+   "url": "https://m.bunjang.co.kr/products/376878609",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376838507,
+   "title": "[카시오] EF-343BK-1A 에디피스 메탈 손목시계",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2025-12-18T06:47:17Z",
+   "url": "https://m.bunjang.co.kr/products/376838507",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376810842,
+   "title": "[카시오] EF-558D-1A 에디피스 메탈 손목시계",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2025-12-18T04:11:15Z",
+   "url": "https://m.bunjang.co.kr/products/376810842",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376810100,
+   "title": "[카시오] EFR-304D-1A 에디피스 메탈 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2025-12-18T04:06:24Z",
+   "url": "https://m.bunjang.co.kr/products/376810100",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376461897,
+   "title": "[카시오] EFR-534SG-7A 에디피스 메탈 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2025-12-16T08:31:31Z",
+   "url": "https://m.bunjang.co.kr/products/376461897",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376431262,
+   "title": "[카시오] EF-327D-1A 에디피스 쿼츠 손목시계",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2025-12-16T06:04:45Z",
+   "url": "https://m.bunjang.co.kr/products/376431262",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376427951,
+   "title": "[카시오] EFR-510D-1A 에디피스 메탈 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2025-12-16T05:48:04Z",
+   "url": "https://m.bunjang.co.kr/products/376427951",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376387923,
+   "title": "[카시오] EFR-523BK-1A 에디피스 메탈 손목시계",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2025-12-16T02:09:52Z",
+   "url": "https://m.bunjang.co.kr/products/376387923",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:17:50+09:00"
+ "collected_at": "2026-12-10T07:30:43+09:00"
 }

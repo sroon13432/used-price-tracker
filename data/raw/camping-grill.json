@@ -5,27 +5,49 @@
   "캠핑 그릴·바베큐"
  ],
  "search_totals": {
-  "캠핑 그릴": 195,
-  "캠핑 그릴·바베큐": 76
+  "캠핑 그릴": 194,
+  "캠핑 그릴·바베큐": 75
  },
- "fetched": 196,
- "unique": 145,
+ "fetched": 195,
+ "unique": 144,
  "kept": 49,
- "used_for_stats": 41,
- "excluded_new": 8,
+ "used_for_stats": 42,
+ "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 96,
+ "dropped": 95,
  "stats": {
-  "count": 36,
-  "count_before_iqr": 41,
-  "median": 57400,
-  "mean": 64131,
+  "count": 39,
+  "count_before_iqr": 42,
+  "median": 60000,
+  "mean": 69941,
   "p25": 48000,
-  "p75": 77250,
+  "p75": 90000,
   "min": 40000,
-  "max": 122000
+  "max": 160000
  },
  "listings": [
+  {
+   "pid": 352330735,
+   "title": "러빙홈 전기 그릴 프라이팬 후라이팬 캠핑 취사",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T04:54:47Z",
+   "url": "https://m.bunjang.co.kr/products/352330735",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 249232608,
+   "title": "셰퍼 리코 그릴드 전기팬",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T04:00:33Z",
+   "url": "https://m.bunjang.co.kr/products/249232608",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449290997,
    "title": "로티캠프 아이언 메쉬 그릴 캠핑테이블 1200",
@@ -89,17 +111,6 @@
    "updated_at": "2026-12-05T15:16:49Z",
    "url": "https://m.bunjang.co.kr/products/322095346",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 352330735,
-   "title": "러빙홈 전기 그릴 프라이팬 후라이팬 캠핑 취사",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T03:08:21Z",
-   "url": "https://m.bunjang.co.kr/products/352330735",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -525,19 +536,6 @@
    "condition": "중고"
   },
   {
-   "pid": 166065259,
-   "title": "[새상품+택포] 첫사랑화로 접이식 캠핑화로대 숏다리 바베큐화로",
-   "price": 46500,
-   "status": "SELLING",
-   "updated_at": "2026-03-30T15:04:50Z",
-   "url": "https://m.bunjang.co.kr/products/166065259",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 392947933,
    "title": "테팔 엑셀리오 전기그릴 캠핑그릴",
    "price": 48000,
@@ -584,5 +582,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:37:44+09:00"
+ "collected_at": "2026-12-10T08:03:49+09:00"
 }

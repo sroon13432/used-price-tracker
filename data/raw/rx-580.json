@@ -5,23 +5,23 @@
   "RX 580 8GB"
  ],
  "search_totals": {
-  "RX 580": 40,
+  "RX 580": 41,
   "RX 580 8GB": 9
  },
- "fetched": 49,
- "unique": 39,
- "kept": 11,
- "used_for_stats": 10,
+ "fetched": 50,
+ "unique": 40,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 28,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 82500,
-  "mean": 81690,
-  "p25": 68975,
-  "p75": 92500,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 80000,
+  "mean": 80809,
+  "p25": 70000,
+  "p75": 90000,
   "min": 60000,
   "max": 100000
  },
@@ -31,13 +31,24 @@
    "title": "Asus 듀얼 RX580 8GB O.C 신품급",
    "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T05:05:22Z",
+   "updated_at": "2026-12-09T12:20:56Z",
    "url": "https://m.bunjang.co.kr/products/381472579",
    "favorites": 14,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 458969098,
+   "title": "Radeon RX580 4GB Asus",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T09:36:01Z",
+   "url": "https://m.bunjang.co.kr/products/458969098",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 437306011,
@@ -47,17 +58,6 @@
    "updated_at": "2026-12-08T00:07:58Z",
    "url": "https://m.bunjang.co.kr/products/437306011",
    "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452293806,
-   "title": "라데온 RX580 4GB 그래픽카드 팝니다",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T00:31:12Z",
-   "url": "https://m.bunjang.co.kr/products/452293806",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -91,6 +91,17 @@
    "updated_at": "2026-12-05T12:35:07Z",
    "url": "https://m.bunjang.co.kr/products/382557419",
    "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452297781,
+   "title": "라데온 RX580 4GB 그래픽카드 팝니다",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T01:33:33Z",
+   "url": "https://m.bunjang.co.kr/products/452297781",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -150,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:08:17+09:00"
+ "collected_at": "2026-12-10T07:04:56+09:00"
 }

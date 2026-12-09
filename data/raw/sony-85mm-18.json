@@ -5,33 +5,44 @@
   "소니 FE 85mm F1.8"
  ],
  "search_totals": {
-  "소니 85mm 1.8": 31,
-  "소니 FE 85mm F1.8": 20
+  "소니 85mm 1.8": 33,
+  "소니 FE 85mm F1.8": 18
  },
  "fetched": 51,
- "unique": 31,
- "kept": 7,
- "used_for_stats": 6,
+ "unique": 33,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 24,
+ "dropped": 27,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 459500,
-  "mean": 453500,
-  "p25": 426250,
-  "p75": 477750,
-  "min": 415000,
-  "max": 480000
+  "count": 5,
+  "median": 459000,
+  "mean": 446200,
+  "p25": 400000,
+  "p75": 480000,
+  "min": 400000,
+  "max": 480000,
+  "small_sample": true
  },
  "listings": [
   {
+   "pid": 436212009,
+   "title": "삼양 AF 85mm F1.8 P FE 소니용",
+   "price": 415000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T08:23:11Z",
+   "url": "https://m.bunjang.co.kr/products/436212009",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458553861,
    "title": "소니 FE 85mm F1.8 렌즈 S급",
-   "price": 430000,
+   "price": 400000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T10:22:03Z",
+   "updated_at": "2026-12-09T05:38:14Z",
    "url": "https://m.bunjang.co.kr/products/458553861",
    "favorites": 0,
    "tags": [],
@@ -49,17 +60,6 @@
    "condition": "중고"
   },
   {
-   "pid": 436212009,
-   "title": "삼양 AF 85mm F1.8 P FE 소니용",
-   "price": 415000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T01:38:54Z",
-   "url": "https://m.bunjang.co.kr/products/436212009",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 172336847,
    "title": "소니 fe 85mm f1.8 sel85f18 85.8 토키나",
    "price": 477000,
@@ -67,17 +67,6 @@
    "updated_at": "2026-11-01T10:44:35Z",
    "url": "https://m.bunjang.co.kr/products/172336847",
    "favorites": 133,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 324950275,
-   "title": "A급SONY 알파FE 85mm F1.8 여친렌즈 85.8 SEL85F18",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-10-19T14:32:07Z",
-   "url": "https://m.bunjang.co.kr/products/324950275",
-   "favorites": 48,
    "tags": [],
    "condition": "중고"
   },
@@ -106,5 +95,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-09T01:41:33+09:00"
+ "collected_at": "2026-12-10T06:22:15+09:00"
 }

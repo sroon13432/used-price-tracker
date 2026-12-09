@@ -8,26 +8,48 @@
  "search_totals": {
   "RTX 2080 Ti": 22,
   "2080ti": 37,
-  "지포스 2080 Ti": 5
+  "지포스 2080 Ti": 6
  },
- "fetched": 64,
+ "fetched": 65,
  "unique": 46,
- "kept": 9,
- "used_for_stats": 9,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 35,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
+  "count": 11,
+  "count_before_iqr": 11,
   "median": 360000,
-  "mean": 359466,
-  "p25": 335000,
-  "p75": 383050,
+  "mean": 361381,
+  "p25": 340000,
+  "p75": 380000,
   "min": 320000,
   "max": 399090
  },
  "listings": [
+  {
+   "pid": 458954027,
+   "title": "조텍 RTX 2080 Ti 11GB 그래픽카드",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T08:43:28Z",
+   "url": "https://m.bunjang.co.kr/products/458954027",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458722096,
+   "title": "EVGA RTX 2080Ti 11GB",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T12:33:08Z",
+   "url": "https://m.bunjang.co.kr/products/458722096",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457146785,
    "title": "Palit RTX 2080 Ti GamingPro 11GB",
@@ -35,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T17:26:16Z",
    "url": "https://m.bunjang.co.kr/products/457146785",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T02:42:40Z",
    "url": "https://m.bunjang.co.kr/products/447443296",
-   "favorites": 13,
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -128,5 +150,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:01:59+09:00"
+ "collected_at": "2026-12-10T05:57:37+09:00"
 }

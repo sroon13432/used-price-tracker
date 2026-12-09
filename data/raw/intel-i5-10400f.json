@@ -5,27 +5,49 @@
   "i5 10400F"
  ],
  "search_totals": {
-  "10400F": 493,
-  "i5 10400F": 248
+  "10400F": 510,
+  "i5 10400F": 261
  },
  "fetched": 240,
- "unique": 126,
- "kept": 6,
- "used_for_stats": 6,
+ "unique": 117,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 120,
+ "dropped": 110,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 142500,
-  "mean": 157333,
-  "p25": 127500,
-  "p75": 201750,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 140000,
+  "mean": 154857,
+  "p25": 130000,
+  "p75": 199000,
   "min": 120000,
   "max": 210000
  },
  "listings": [
+  {
+   "pid": 456174334,
+   "title": "i5-10400F + MSI B460M 박격포 WIFI + 쿨러 세트",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T06:39:27Z",
+   "url": "https://m.bunjang.co.kr/products/456174334",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458684346,
+   "title": "i5 10400f h510m 보드셋",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T02:51:48Z",
+   "url": "https://m.bunjang.co.kr/products/458684346",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 430491726,
    "title": "인텔 10세대 i5-10400F 벌크 / 6코어 12스레드 CPU",
@@ -34,17 +56,6 @@
    "updated_at": "2026-12-07T09:24:14Z",
    "url": "https://m.bunjang.co.kr/products/430491726",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456174334,
-   "title": "i5-10400F + MSI B460M 박격포 WIFI + 쿨러 세트",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T10:02:09Z",
-   "url": "https://m.bunjang.co.kr/products/456174334",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:01:59+09:00"
+ "collected_at": "2026-12-10T05:57:37+09:00"
 }

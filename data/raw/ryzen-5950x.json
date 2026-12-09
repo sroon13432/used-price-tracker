@@ -5,23 +5,38 @@
   "라이젠 9 5950X"
  ],
  "search_totals": {
-  "라이젠 5950X": 6,
-  "라이젠 9 5950X": 6
+  "라이젠 5950X": 7,
+  "라이젠 9 5950X": 7
  },
- "fetched": 12,
- "unique": 6,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 14,
+ "unique": 7,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 480000,
+  "mean": 480000,
+  "p25": 480000,
+  "p75": 480000,
+  "min": 480000,
+  "max": 480000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-09T01:36:46+09:00"
+ "listings": [
+  {
+   "pid": 459099795,
+   "title": "AMD 라이젠 9 5950X CPU",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T17:05:24Z",
+   "url": "https://m.bunjang.co.kr/products/459099795",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-10T06:17:00+09:00"
 }

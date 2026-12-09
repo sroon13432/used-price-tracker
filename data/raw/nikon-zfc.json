@@ -6,28 +6,39 @@
   "Zfc"
  ],
  "search_totals": {
-  "니콘 Z fc": 32,
-  "Nikon Z fc": 32,
-  "Zfc": 23
+  "니콘 Z fc": 33,
+  "Nikon Z fc": 33,
+  "Zfc": 25
  },
- "fetched": 87,
- "unique": 37,
- "kept": 26,
- "used_for_stats": 26,
+ "fetched": 91,
+ "unique": 39,
+ "kept": 27,
+ "used_for_stats": 27,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 12,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 26,
+  "count": 26,
+  "count_before_iqr": 27,
   "median": 850000,
-  "mean": 878480,
+  "mean": 870846,
   "p25": 800000,
-  "p75": 940000,
-  "min": 700000,
+  "p75": 930000,
+  "min": 680000,
   "max": 1100000
  },
  "listings": [
+  {
+   "pid": 458870996,
+   "title": "니콘 zfc 블랙 16-50kit",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T03:32:51Z",
+   "url": "https://m.bunjang.co.kr/products/458870996",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 426978766,
    "title": "ZFC 28mm 렌즈키트",
@@ -79,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-30T11:59:33Z",
    "url": "https://m.bunjang.co.kr/products/455596225",
-   "favorites": 5,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -320,5 +331,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:30:45+09:00"
+ "collected_at": "2026-12-10T05:52:57+09:00"
 }

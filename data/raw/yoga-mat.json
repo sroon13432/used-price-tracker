@@ -5,27 +5,38 @@
   "요가 매트"
  ],
  "search_totals": {
-  "요가매트": 141,
+  "요가매트": 142,
   "요가 매트": 131
  },
  "fetched": 240,
  "unique": 120,
- "kept": 15,
- "used_for_stats": 11,
+ "kept": 16,
+ "used_for_stats": 12,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 105,
+ "dropped": 104,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 65000,
-  "mean": 63182,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 62500,
+  "mean": 61917,
   "p25": 50000,
-  "p75": 80000,
+  "p75": 77500,
   "min": 40000,
   "max": 80000
  },
  "listings": [
+  {
+   "pid": 458918728,
+   "title": "멜킨 NBR 바드라 프리미엄 요가매트 20mm",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T06:41:39Z",
+   "url": "https://m.bunjang.co.kr/products/458918728",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458691845,
    "title": "알로 요가매트",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T11:22:28Z",
    "url": "https://m.bunjang.co.kr/products/458691845",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T12:05:14Z",
    "url": "https://m.bunjang.co.kr/products/455279703",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [
     "미개봉/새것"
    ],
@@ -127,7 +138,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-26T07:54:04Z",
    "url": "https://m.bunjang.co.kr/products/425747465",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -200,5 +211,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:52:15+09:00"
+ "collected_at": "2026-12-10T08:10:33+09:00"
 }

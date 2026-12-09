@@ -7,24 +7,24 @@
  ],
  "search_totals": {
   "나인봇 맥스 G30": 19,
-  "나인봇 G30": 21,
+  "나인봇 G30": 20,
   "ninebot max g30": 19
  },
- "fetched": 59,
- "unique": 21,
+ "fetched": 58,
+ "unique": 20,
  "kept": 13,
  "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 8,
+ "dropped": 7,
  "stats": {
   "count": 13,
   "count_before_iqr": 13,
   "median": 400000,
-  "mean": 369231,
+  "mean": 370000,
   "p25": 305000,
   "p75": 450000,
-  "min": 100000,
+  "min": 110000,
   "max": 600000
  },
  "listings": [
@@ -35,7 +35,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T12:33:56Z",
    "url": "https://m.bunjang.co.kr/products/458371833",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -53,7 +53,7 @@
   {
    "pid": 457940659,
    "title": "나인봇 맥스g30",
-   "price": 100000,
+   "price": 110000,
    "status": "SELLING",
    "updated_at": "2026-12-06T10:33:49Z",
    "url": "https://m.bunjang.co.kr/products/457940659",
@@ -68,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T17:33:13Z",
    "url": "https://m.bunjang.co.kr/products/457147598",
-   "favorites": 6,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -172,5 +172,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:37:31+09:00"
+ "collected_at": "2026-12-10T06:10:18+09:00"
 }

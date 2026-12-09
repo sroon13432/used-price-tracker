@@ -4,23 +4,23 @@
   "캠핑 버너"
  ],
  "search_totals": {
-  "캠핑 버너": 238
+  "캠핑 버너": 234
  },
  "fetched": 120,
- "unique": 119,
- "kept": 33,
+ "unique": 117,
+ "kept": 32,
  "used_for_stats": 19,
- "excluded_new": 14,
+ "excluded_new": 13,
  "excluded_variant": 0,
- "dropped": 86,
+ "dropped": 85,
  "stats": {
   "count": 19,
   "count_before_iqr": 19,
-  "median": 70000,
-  "mean": 80326,
-  "p25": 58000,
+  "median": 68000,
+  "mean": 78221,
+  "p25": 45000,
   "p75": 100000,
-  "min": 42500,
+  "min": 40000,
   "max": 160000
  },
  "listings": [
@@ -44,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T02:51:08Z",
    "url": "https://m.bunjang.co.kr/products/458195400",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -126,6 +126,17 @@
    "updated_at": "2026-11-28T15:08:21Z",
    "url": "https://m.bunjang.co.kr/products/313859254",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451444923,
+   "title": "버팔로 멀티 트윈 버너 캠핑 버너",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-11-22T20:10:08Z",
+   "url": "https://m.bunjang.co.kr/products/451444923",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -229,19 +240,6 @@
    "updated_at": "2026-09-14T14:20:24Z",
    "url": "https://m.bunjang.co.kr/products/348260019",
    "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 402643214,
-   "title": "데코라인 클래식 2구 휴대용 캠핑 가스버너 (레드)_미사용",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-09-13T06:54:32Z",
-   "url": "https://m.bunjang.co.kr/products/402643214",
-   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -403,18 +401,7 @@
    "favorites": 3,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 401773614,
-   "title": "벨락 캠핑 테이블 버너",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-05-06T12:59:47Z",
-   "url": "https://m.bunjang.co.kr/products/401773614",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:22:37+09:00"
+ "collected_at": "2026-12-10T07:54:29+09:00"
 }

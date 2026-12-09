@@ -9,33 +9,31 @@
  "fetched": 8,
  "unique": 8,
  "kept": 7,
- "used_for_stats": 6,
- "excluded_new": 1,
+ "used_for_stats": 7,
+ "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 500000,
-  "mean": 506667,
-  "p25": 472500,
-  "p75": 552500,
-  "min": 450000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 480000,
+  "mean": 497143,
+  "p25": 450000,
+  "p75": 550000,
+  "min": 440000,
   "max": 560000
  },
  "listings": [
   {
-   "pid": 458718087,
-   "title": "(정가66만 새상품) 카시오 PX-S1100 피아노 + 스탠드 일괄가격",
-   "price": 400000,
+   "pid": 458885308,
+   "title": "카시오 px-s1100 88건반 풀옵션",
+   "price": 440000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T12:23:26Z",
-   "url": "https://m.bunjang.co.kr/products/458718087",
+   "updated_at": "2026-12-09T04:32:35Z",
+   "url": "https://m.bunjang.co.kr/products/458885308",
    "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 457688508,
@@ -104,5 +102,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:52:21+09:00"
 }

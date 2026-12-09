@@ -4,22 +4,22 @@
   "러닝머신"
  ],
  "search_totals": {
-  "러닝머신": 135
+  "러닝머신": 137
  },
  "fetched": 120,
  "unique": 120,
- "kept": 28,
- "used_for_stats": 26,
+ "kept": 27,
+ "used_for_stats": 25,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 92,
+ "dropped": 93,
  "stats": {
-  "count": 24,
-  "count_before_iqr": 26,
+  "count": 23,
+  "count_before_iqr": 25,
   "median": 350000,
-  "mean": 393750,
+  "mean": 400000,
   "p25": 250000,
-  "p75": 487500,
+  "p75": 500000,
   "min": 130000,
   "max": 800000
  },
@@ -106,17 +106,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 449291261,
-   "title": "무동력 트레드밀",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-11-15T19:43:04Z",
-   "url": "https://m.bunjang.co.kr/products/449291261",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 447989198,
@@ -339,5 +328,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:46:51+09:00"
 }

@@ -5,25 +5,25 @@
   "반스 Knu Skool"
  ],
  "search_totals": {
-  "Knu Skool": 13,
-  "반스 Knu Skool": 13
+  "Knu Skool": 12,
+  "반스 Knu Skool": 12
  },
- "fetched": 26,
- "unique": 13,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 24,
+ "unique": 12,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 63250,
-  "mean": 69417,
-  "p25": 43750,
-  "p75": 101250,
-  "min": 40000,
-  "max": 105000
+  "count": 5,
+  "median": 65000,
+  "mean": 73300,
+  "p25": 45000,
+  "p75": 105000,
+  "min": 45000,
+  "max": 105000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -31,7 +31,7 @@
    "title": "반스 Lx knu skool mte-1 tdc brown 285",
    "price": 51500,
    "status": "SELLING",
-   "updated_at": "2026-12-05T21:09:25Z",
+   "updated_at": "2026-12-09T21:04:33Z",
    "url": "https://m.bunjang.co.kr/products/402272238",
    "favorites": 30,
    "tags": [],
@@ -40,7 +40,7 @@
   {
    "pid": 456604616,
    "title": "VANS 반스 knu skool 스니커즈 250",
-   "price": 75000,
+   "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-05T04:55:45Z",
    "url": "https://m.bunjang.co.kr/products/456604616",
@@ -93,18 +93,7 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 359092548,
-   "title": "반스 Knu Skool 뉴 스쿨",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-03-18T08:45:45Z",
-   "url": "https://m.bunjang.co.kr/products/359092548",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:47:08+09:00"
+ "collected_at": "2026-12-10T08:07:07+09:00"
 }

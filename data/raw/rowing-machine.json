@@ -4,26 +4,37 @@
   "로잉머신"
  ],
  "search_totals": {
-  "로잉머신": 105
+  "로잉머신": 102
  },
- "fetched": 105,
- "unique": 105,
+ "fetched": 103,
+ "unique": 102,
  "kept": 50,
  "used_for_stats": 48,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 55,
+ "dropped": 52,
  "stats": {
   "count": 48,
   "count_before_iqr": 48,
   "median": 500000,
-  "mean": 542419,
+  "mean": 542002,
   "p25": 202500,
-  "p75": 797500,
+  "p75": 787500,
   "min": 140000,
   "max": 1360000
  },
  "listings": [
+  {
+   "pid": 457794735,
+   "title": "컨셉2 pm5로잉머신(25년 구입, 146km탑승), 전용 매트포함",
+   "price": 780000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T14:57:18Z",
+   "url": "https://m.bunjang.co.kr/products/457794735",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458604996,
    "title": "[접이식] FANZO 원목 워터 로잉머신 (계기판 정상, 상태 좋음)",
@@ -49,17 +60,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457794735,
-   "title": "컨셉2 pm5로잉머신(25년 구입, 146km탑승), 전용 매트포함",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:24:29Z",
-   "url": "https://m.bunjang.co.kr/products/457794735",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 179818713,
    "title": "은성헬스빌 가정용 로잉머신 조정 노젓기 근력 운동 헬스 기구 로윙머신",
    "price": 178300,
@@ -77,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T09:01:01Z",
    "url": "https://m.bunjang.co.kr/products/456700426",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -581,5 +581,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:46:51+09:00"
 }

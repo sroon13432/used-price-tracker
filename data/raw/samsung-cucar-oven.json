@@ -10,11 +10,11 @@
  },
  "fetched": 8,
  "unique": 6,
- "kept": 4,
+ "kept": 5,
  "used_for_stats": 3,
- "excluded_new": 1,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 1,
  "stats": {
   "count": 3,
   "median": 300000,
@@ -26,6 +26,19 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 432148306,
+   "title": "[새제품]삼성전자 비스포크 큐커 오븐 32L 글램 베이지",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T20:48:25Z",
+   "url": "https://m.bunjang.co.kr/products/432148306",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 451912629,
    "title": "삼성전자 비스포크 큐커",
@@ -73,5 +86,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:46:02+09:00"
+ "collected_at": "2026-12-10T06:30:01+09:00"
 }

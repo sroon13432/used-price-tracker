@@ -5,27 +5,484 @@
   "바다 낚시대"
  ],
  "search_totals": {
-  "낚시대": 2800,
-  "바다 낚시대": 199
+  "낚시대": 2826,
+  "바다 낚시대": 202
  },
  "fetched": 240,
- "unique": 225,
- "kept": 144,
- "used_for_stats": 133,
- "excluded_new": 11,
+ "unique": 224,
+ "kept": 145,
+ "used_for_stats": 135,
+ "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 81,
+ "dropped": 79,
  "stats": {
-  "count": 116,
-  "count_before_iqr": 133,
-  "median": 78000,
-  "mean": 89957,
+  "count": 119,
+  "count_before_iqr": 135,
+  "median": 76000,
+  "mean": 87769,
   "p25": 50000,
-  "p75": 109250,
+  "p75": 110000,
   "min": 40000,
-  "max": 260000
+  "max": 240000
  },
  "listings": [
+  {
+   "pid": 324162930,
+   "title": "민물낚시대",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T21:37:09Z",
+   "url": "https://m.bunjang.co.kr/products/324162930",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 248130106,
+   "title": "민물낚시대",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T21:37:09Z",
+   "url": "https://m.bunjang.co.kr/products/248130106",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 275523170,
+   "title": "민물낚시대1+1",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T21:37:09Z",
+   "url": "https://m.bunjang.co.kr/products/275523170",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459110849,
+   "title": "FST 얼음낚시대 아이스로드 송어 산천어 빙어 연질대",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T20:49:40Z",
+   "url": "https://m.bunjang.co.kr/products/459110849",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455888847,
+   "title": "낚시 신수향2 낚시대",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T16:27:41Z",
+   "url": "https://m.bunjang.co.kr/products/455888847",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459086988,
+   "title": "낚시대 3개 세트 + 루어 박스",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T15:32:17Z",
+   "url": "https://m.bunjang.co.kr/products/459086988",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459051272,
+   "title": "Js닉스팝3 낚시대 케이스루어 웜 낚시바늘 세트 보증카드",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T13:41:18Z",
+   "url": "https://m.bunjang.co.kr/products/459051272",
+   "favorites": 0,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 201403299,
+   "title": "저렴한초보카본낚시대",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T13:10:18Z",
+   "url": "https://m.bunjang.co.kr/products/201403299",
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 350261153,
+   "title": "초 미품 HZ 인터라인 ISO 2-52 원투 낚시대",
+   "price": 257000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T11:58:20Z",
+   "url": "https://m.bunjang.co.kr/products/350261153",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450188447,
+   "title": "바다낚시 낚시대/민장대(바낙스 하이퍼 파문 71 경조)#볼락#시마노#학꽁치",
+   "price": 94000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T11:27:53Z",
+   "url": "https://m.bunjang.co.kr/products/450188447",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 369962786,
+   "title": "은성 다이아플렉스 신수향 낚시대 (17-40까지 )",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T10:57:42Z",
+   "url": "https://m.bunjang.co.kr/products/369962786",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451133633,
+   "title": "가마가츠 낚시대(석래방2 원투M-450cm)",
+   "price": 255000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T08:32:21Z",
+   "url": "https://m.bunjang.co.kr/products/451133633",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458941898,
+   "title": "바낙스 파워레이온 2-530 낚시대",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T08:03:09Z",
+   "url": "https://m.bunjang.co.kr/products/458941898",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458924545,
+   "title": "N-S 다크호스 팝핑 794 낚시대",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T07:01:49Z",
+   "url": "https://m.bunjang.co.kr/products/458924545",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419622030,
+   "title": "문어 전용 루어낚시대 190(스파이럴 가이드)우럭,광어겸용",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T05:00:51Z",
+   "url": "https://m.bunjang.co.kr/products/419622030",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423610349,
+   "title": "텐빈로드 준내만갈치카본낚시대,티타늄팁,보관가방포함,한치,쭈갑겸용",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T05:00:51Z",
+   "url": "https://m.bunjang.co.kr/products/423610349",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421704094,
+   "title": "문어카본낚시대165H 들어뽕,빡대+6볼베이트릴+합사+전용보관가방",
+   "price": 102000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T05:00:51Z",
+   "url": "https://m.bunjang.co.kr/products/421704094",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 396443376,
+   "title": "열기,우럭,볼락 인터라인 외줄선상낚시대 150호-330/360 초릿대2개",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T05:00:51Z",
+   "url": "https://m.bunjang.co.kr/products/396443376",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 392720183,
+   "title": "다이와   세이하 F-53  갯바위낚시대",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T04:20:44Z",
+   "url": "https://m.bunjang.co.kr/products/392720183",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454055105,
+   "title": "JS컴퍼니 빅소드 엔 AJ3 볼락 아징 전갱이 루어낚시대 S582UL-CST 팔아요",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T04:09:56Z",
+   "url": "https://m.bunjang.co.kr/products/454055105",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443305408,
+   "title": "아파스 OSCAR S702L-S 쭈꾸미 낚시대 루어낚시 선상낚시 도보낚시",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T03:44:04Z",
+   "url": "https://m.bunjang.co.kr/products/443305408",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450350839,
+   "title": "낚시대 거치 테이블 좌대",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T03:14:15Z",
+   "url": "https://m.bunjang.co.kr/products/450350839",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428678069,
+   "title": "낚시대.낚시도구. 의자 판매",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T02:21:54Z",
+   "url": "https://m.bunjang.co.kr/products/428678069",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 57093681,
+   "title": "(135번) 바낙스 메바루 42(뽈락 전용대)민장대낚시대",
+   "price": 58000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:40:22Z",
+   "url": "https://m.bunjang.co.kr/products/57093681",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435872900,
+   "title": "낚시대",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:37:06Z",
+   "url": "https://m.bunjang.co.kr/products/435872900",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445577586,
+   "title": "사쿠라로드 벌조 강호천 춘추 주단 16척 낚싯대 낚시대 사쿠라",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:13:09Z",
+   "url": "https://m.bunjang.co.kr/products/445577586",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455750969,
+   "title": "3호대530 카고&원투낚시대+시마노세도나4000번릴+릴줄",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:09:35Z",
+   "url": "https://m.bunjang.co.kr/products/455750969",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448161731,
+   "title": "문어.우럭,광어,농어카본루어낚시대180+5000번릴+릴줄",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:09:35Z",
+   "url": "https://m.bunjang.co.kr/products/448161731",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419587543,
+   "title": "(2대가격)문어선상낚시대 B155MH 우럭,광어겸용",
+   "price": 52000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:09:35Z",
+   "url": "https://m.bunjang.co.kr/products/419587543",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436895961,
+   "title": "(2세트) 쭈꾸미,갑오징어선상낚시대 C155+베이트릴+합사",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:59:48Z",
+   "url": "https://m.bunjang.co.kr/products/436895961",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382682681,
+   "title": "해우기2호대,3호대450릴낚시대,카고대, 4000번릴과 릴줄",
+   "price": 83000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:59:48Z",
+   "url": "https://m.bunjang.co.kr/products/382682681",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424537248,
+   "title": "원투낚시대2.7m 5대+릴 5대+받침대+테클박스,소품",
+   "price": 83000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:59:48Z",
+   "url": "https://m.bunjang.co.kr/products/424537248",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 329752373,
+   "title": "카본원투낚시대450 2대, 6000번릴2대, 합사, 중대형낚시가방",
+   "price": 136000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:59:48Z",
+   "url": "https://m.bunjang.co.kr/products/329752373",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 402118169,
+   "title": "록시블루 장대 42~ 44민물낚시대 경질대",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:15:56Z",
+   "url": "https://m.bunjang.co.kr/products/402118169",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451459872,
+   "title": "은성 수파플렉스 수파노랭이 장대44칸 수파받침대 고급민물낚시대",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:15:56Z",
+   "url": "https://m.bunjang.co.kr/products/451459872",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431885265,
+   "title": "클라우드운 28~32 클운 고탄성경질대 고급민물낚시대 민물대 붕어대",
+   "price": 540000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:15:56Z",
+   "url": "https://m.bunjang.co.kr/products/431885265",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457744908,
+   "title": "은성 수파골드@ 낚시대",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:11:25Z",
+   "url": "https://m.bunjang.co.kr/products/457744908",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443047427,
+   "title": "은성 수파플렉스 수향경조 낚시대",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:11:25Z",
+   "url": "https://m.bunjang.co.kr/products/443047427",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 162044472,
+   "title": "낚시대 낚시 민물낚시대 붕어낚시대 바다낚시대 민물대 루어낚시대",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:10:03Z",
+   "url": "https://m.bunjang.co.kr/products/162044472",
+   "favorites": 67,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 227311207,
+   "title": "루어낚시대 낚시대 루어대  바다낚시대  원투낚시대 베이트 릴 낚시 민물대",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:10:03Z",
+   "url": "https://m.bunjang.co.kr/products/227311207",
+   "favorites": 214,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 162433988,
+   "title": "루어낚시대 낚시대 2대6만 새것 원투낚시대 루어대 민물낚시대 바다낚시대",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T22:10:03Z",
+   "url": "https://m.bunjang.co.kr/products/162433988",
+   "favorites": 164,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458795846,
    "title": "NS 씨존 카고 낚시대 2호 360.400",
@@ -104,31 +561,9 @@
    "condition": "중고"
   },
   {
-   "pid": 450188447,
-   "title": "바다낚시 낚시대/민장대(바낙스 하이퍼 파문 71 경조)#볼락#시마노#학꽁치",
-   "price": 94000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T14:52:04Z",
-   "url": "https://m.bunjang.co.kr/products/450188447",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447013547,
-   "title": "가마우지 특 5단 낚시가방 낚시대",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T13:19:30Z",
-   "url": "https://m.bunjang.co.kr/products/447013547",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458736315,
    "title": "낚시대 세트 (POWER 339 포함)",
-   "price": 70000,
+   "price": 75000,
    "status": "SELLING",
    "updated_at": "2026-12-08T13:07:37Z",
    "url": "https://m.bunjang.co.kr/products/458736315",
@@ -148,35 +583,13 @@
    "condition": "중고"
   },
   {
-   "pid": 455748151,
-   "title": "NS. 퓨리오스보론   티블랙타이라바602RRL 낚시대",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T09:46:51Z",
-   "url": "https://m.bunjang.co.kr/products/455748151",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451133633,
-   "title": "가마가츠 낚시대(석래방2 원투M-450cm)",
-   "price": 255000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T08:59:58Z",
-   "url": "https://m.bunjang.co.kr/products/451133633",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458640603,
    "title": "독야 24~36 민물낚시대 민물대 붕어대 경질대",
    "price": 315000,
    "status": "SELLING",
    "updated_at": "2026-12-08T08:56:02Z",
    "url": "https://m.bunjang.co.kr/products/458640603",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -214,39 +627,15 @@
    "condition": "중고"
   },
   {
-   "pid": 449489445,
-   "title": "염월리미티드 타이라바 낚시대 판매합니다",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T07:26:54Z",
-   "url": "https://m.bunjang.co.kr/products/449489445",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458611022,
    "title": "다이와 월광 13척 낚시대",
    "price": 160000,
    "status": "SELLING",
    "updated_at": "2026-12-08T07:22:59Z",
    "url": "https://m.bunjang.co.kr/products/458611022",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 445193636,
-   "title": "민물낚시대  체어맨야수(새상품)",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T05:37:01Z",
-   "url": "https://m.bunjang.co.kr/products/445193636",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 458554273,
@@ -255,189 +644,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T03:57:11Z",
    "url": "https://m.bunjang.co.kr/products/458554273",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450350839,
-   "title": "낚시대 거치 테이블 좌대",
-   "price": 54000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:42:00Z",
-   "url": "https://m.bunjang.co.kr/products/450350839",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427828300,
-   "title": "쭈꾸미, 갑오징어 한치낚시대 B155ML 쭈갑선상대 2대",
-   "price": 44000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T01:57:39Z",
-   "url": "https://m.bunjang.co.kr/products/427828300",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416228268,
-   "title": "문어,우럭,농어,광어,베스낚시대와 베이트릴(보증서제공)과 합사",
-   "price": 87000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T01:57:39Z",
-   "url": "https://m.bunjang.co.kr/products/416228268",
-   "favorites": 0,
-   "tags": [
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 421192070,
-   "title": "(찌 및 채비포함) 소양강 20~26 민물낚시대 민물대 붕어대",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T01:54:04Z",
-   "url": "https://m.bunjang.co.kr/products/421192070",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 233948178,
-   "title": "JS610H 루어낚시대",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T01:43:13Z",
-   "url": "https://m.bunjang.co.kr/products/233948178",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418605427,
-   "title": "[새상품]초경량 민물낚시대 7.2M/접었을때 64cm 잉어, 붕어/ 장대",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T01:07:24Z",
-   "url": "https://m.bunjang.co.kr/products/418605427",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 448654624,
-   "title": "카고 카본낚시대3호대450+5000번릴+릴줄",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:05:46Z",
-   "url": "https://m.bunjang.co.kr/products/448654624",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436548420,
-   "title": "(454)2세트 쭈꾸미,갑오징어선상낚시대 C155+베이트릴+합사",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:05:46Z",
-   "url": "https://m.bunjang.co.kr/products/436548420",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437420738,
-   "title": "(506)원투낚시대3.3m3대+3볼4000번릴3대+릴줄+낚시대가방+소품세트",
-   "price": 72000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:05:46Z",
-   "url": "https://m.bunjang.co.kr/products/437420738",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421580940,
-   "title": "(149)문어카본낚시대165H 들어뽕,빡대+6볼베이트릴+합사+전용보관가방",
-   "price": 102000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:05:46Z",
-   "url": "https://m.bunjang.co.kr/products/421580940",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 326607815,
-   "title": "바다뜰채540,스텐프레임,망55cm+하드케이스낚시대가방",
-   "price": 77000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:04:10Z",
-   "url": "https://m.bunjang.co.kr/products/326607815",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 387605410,
-   "title": "문어,우럭,광어,농어,베스루어낚시대와 베이트릴(보증서)과 합사",
-   "price": 87000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:04:10Z",
-   "url": "https://m.bunjang.co.kr/products/387605410",
-   "favorites": 1,
-   "tags": [
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 352144173,
-   "title": "바낙스 원투대,카본카고낚시대4.3m, 시마노세도나5000번릴과 릴줄",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:04:10Z",
-   "url": "https://m.bunjang.co.kr/products/352144173",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443305408,
-   "title": "아파스 OSCAR S702L-S 쭈꾸미 낚시대 루어낚시 선상낚시 도보낚시",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T23:28:27Z",
-   "url": "https://m.bunjang.co.kr/products/443305408",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452766210,
-   "title": "모짜르트   MKII 낚시대 480/550  블랙 케이스 포함",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T23:15:03Z",
-   "url": "https://m.bunjang.co.kr/products/452766210",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451665260,
-   "title": "모짜르트 MK6 낚시대 세트",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T23:14:57Z",
-   "url": "https://m.bunjang.co.kr/products/451665260",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -453,53 +660,9 @@
    "condition": "중고"
   },
   {
-   "pid": 454055105,
-   "title": "JS컴퍼니 빅소드 엔 AJ3 볼락 아징 전갱이 루어낚시대 S582UL-CST 팔아요",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T23:04:18Z",
-   "url": "https://m.bunjang.co.kr/products/454055105",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 324162930,
-   "title": "민물낚시대",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T22:41:10Z",
-   "url": "https://m.bunjang.co.kr/products/324162930",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 248130106,
-   "title": "민물낚시대",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T22:41:10Z",
-   "url": "https://m.bunjang.co.kr/products/248130106",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 275523170,
-   "title": "민물낚시대1+1",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T22:41:10Z",
-   "url": "https://m.bunjang.co.kr/products/275523170",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458488870,
    "title": "낚시대 일괄 판매",
-   "price": 107000,
+   "price": 97000,
    "status": "SELLING",
    "updated_at": "2026-12-07T22:05:45Z",
    "url": "https://m.bunjang.co.kr/products/458488870",
@@ -510,33 +673,11 @@
   {
    "pid": 458488702,
    "title": "낚시대 일괄 판매",
-   "price": 120000,
+   "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-07T22:04:07Z",
    "url": "https://m.bunjang.co.kr/products/458488702",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457744908,
-   "title": "은성 수파골드@ 낚시대",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T21:31:42Z",
-   "url": "https://m.bunjang.co.kr/products/457744908",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443047427,
-   "title": "은성 수파플렉스 수향경조 낚시대",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T21:31:42Z",
-   "url": "https://m.bunjang.co.kr/products/443047427",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -552,26 +693,13 @@
    "condition": "중고"
   },
   {
-   "pid": 457903867,
-   "title": "JS닉스핍3낚시대 케이스 웜 바늘 루어 세트(직거래만)",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T12:44:28Z",
-   "url": "https://m.bunjang.co.kr/products/457903867",
-   "favorites": 0,
-   "tags": [
-    "직거래"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 458366264,
    "title": "조이스틱 낚시대, 도요 우라노 G4 인쇼어 일괄 판매",
-   "price": 150000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-12-07T12:19:31Z",
    "url": "https://m.bunjang.co.kr/products/458366264",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -583,17 +711,6 @@
    "updated_at": "2026-12-07T11:33:17Z",
    "url": "https://m.bunjang.co.kr/products/458347599",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456295749,
-   "title": "감성돔 카고낚시대  2대팝니다 (신처지카고2.5호)",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T08:55:32Z",
-   "url": "https://m.bunjang.co.kr/products/456295749",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -611,34 +728,12 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 455888847,
-   "title": "낚시 신수향2 낚시대",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T06:20:03Z",
-   "url": "https://m.bunjang.co.kr/products/455888847",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458246856,
    "title": "민물낚시대 4.5칸 금양환파",
    "price": 45000,
    "status": "SELLING",
    "updated_at": "2026-12-07T06:12:49Z",
    "url": "https://m.bunjang.co.kr/products/458246856",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456192418,
-   "title": "JS 컴퍼니 낚시대 MIXX POP3 판매합니다~",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T04:34:55Z",
-   "url": "https://m.bunjang.co.kr/products/456192418",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -694,7 +789,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T09:25:43Z",
    "url": "https://m.bunjang.co.kr/products/422129033",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -752,17 +847,6 @@
    "updated_at": "2026-12-04T13:53:15Z",
    "url": "https://m.bunjang.co.kr/products/457075066",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 327668823,
-   "title": "(475)고급 바다낚시대가방 135cm 방수형",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T00:31:23Z",
-   "url": "https://m.bunjang.co.kr/products/327668823",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -872,17 +956,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T10:59:17Z",
    "url": "https://m.bunjang.co.kr/products/455837616",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455821985,
-   "title": "카본원투낚시대450+6000번릴+릴줄",
-   "price": 47000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T09:53:04Z",
-   "url": "https://m.bunjang.co.kr/products/455821985",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -899,45 +972,12 @@
    "condition": "중고"
   },
   {
-   "pid": 455505634,
-   "title": "갈치낚시대 해동 갈치올킬",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T05:48:41Z",
-   "url": "https://m.bunjang.co.kr/products/455505634",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454310654,
-   "title": "한치 이카메탈 오모리 낚시대 ns 크라켄",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T15:57:11Z",
-   "url": "https://m.bunjang.co.kr/products/454310654",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 454266591,
    "title": "바다선상 낚시대 우럭등 ns 드래그아웃2",
    "price": 130000,
    "status": "SELLING",
    "updated_at": "2026-11-28T15:18:37Z",
    "url": "https://m.bunjang.co.kr/products/454266591",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454263334,
-   "title": "하백도3 갈치 돌돔 낚시대",
-   "price": 560000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T15:15:28Z",
-   "url": "https://m.bunjang.co.kr/products/454263334",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -950,17 +990,6 @@
    "updated_at": "2026-11-28T15:00:48Z",
    "url": "https://m.bunjang.co.kr/products/454251210",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454146133,
-   "title": "산수유초경28 비상32 낚시대",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T13:02:29Z",
-   "url": "https://m.bunjang.co.kr/products/454146133",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1123,17 +1152,6 @@
    "condition": "중고"
   },
   {
-   "pid": 329637301,
-   "title": "바낙스 IZ천명 47-52줌  바다찌낚시대",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-11-06T04:15:09Z",
-   "url": "https://m.bunjang.co.kr/products/329637301",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 446219392,
    "title": "비앤케이 블랙ss 1-43 바다찌낚시대",
    "price": 65000,
@@ -1167,6 +1185,30 @@
    "favorites": 3,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 428238562,
+   "title": "반값판매 오사카 교구 원투낚시대 바다 민물 원투 최고급낚시대 서프 스트라이커 브로드 나게 총 300대",
+   "price": 123456,
+   "status": "SELLING",
+   "updated_at": "2026-10-09T09:08:14Z",
+   "url": "https://m.bunjang.co.kr/products/428238562",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428239044,
+   "title": "반값 판매 바낙스 군도기 new SX 1호대ㅡ3호대 갯바위  찌낚시 바다 낚시대 총 4종 새제품 매장이전특가",
+   "price": 123456,
+   "status": "SELLING",
+   "updated_at": "2026-10-09T09:08:08Z",
+   "url": "https://m.bunjang.co.kr/products/428239044",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 332765955,
@@ -1294,6 +1336,19 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 428238046,
+   "title": "반값판매 바낙스 씨 루어 2 바다루어 낚시대 새제품 S802ml S832ml S862ml 스피닝 바다워킹대  60대 한정",
+   "price": 123456,
+   "status": "SELLING",
+   "updated_at": "2026-09-04T00:35:16Z",
+   "url": "https://m.bunjang.co.kr/products/428238046",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 428581785,
    "title": "바다낚시대 1호450 3호630 두대일괄",
    "price": 50000,
@@ -1382,17 +1437,6 @@
    "condition": "중고"
   },
   {
-   "pid": 327666506,
-   "title": "고급 바다낚시대가방 135cm 방수형",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-08-08T00:47:50Z",
-   "url": "https://m.bunjang.co.kr/products/327666506",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 336305006,
    "title": "(691번)원투낚시대2.7m 4대+릴 4대+릴줄 민물,바다겸용",
    "price": 52000,
@@ -1415,17 +1459,6 @@
    "condition": "중고"
   },
   {
-   "pid": 330453862,
-   "title": "먼바다갈치낚시대 해우파이터4.8m 후지가이드 초릿대2개 하드가방",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-08-03T00:42:28Z",
-   "url": "https://m.bunjang.co.kr/products/330453862",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 338528024,
    "title": "(707)원투낚시대2.7m2대+루어대180M2대+릴4대 민물,바다겸용",
    "price": 56000,
@@ -1444,17 +1477,6 @@
    "updated_at": "2026-07-15T00:42:52Z",
    "url": "https://m.bunjang.co.kr/products/336263403",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 330458044,
-   "title": "먼바다심해갈치낚시대 해우인터라인540, 410 초릿대2개 하드가방",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-07-09T01:27:39Z",
-   "url": "https://m.bunjang.co.kr/products/330458044",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -1571,19 +1593,6 @@
    "condition": "중고"
   },
   {
-   "pid": 328667278,
-   "title": "바다 갈치낚시대 킹덤 150-360미사용 새상품",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-02-16T04:34:20Z",
-   "url": "https://m.bunjang.co.kr/products/328667278",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 389248192,
    "title": "바다 찌낚시대 동와 속공기1.75-530",
    "price": 90000,
@@ -1634,10 +1643,10 @@
    "status": "SELLING",
    "updated_at": "2025-12-22T14:14:42Z",
    "url": "https://m.bunjang.co.kr/products/377743312",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:49:30+09:00"
 }

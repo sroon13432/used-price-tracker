@@ -5,46 +5,35 @@
   "마샬 액톤 3"
  ],
  "search_totals": {
-  "마샬 액톤3": 20,
-  "마샬 액톤 3": 19
+  "마샬 액톤3": 21,
+  "마샬 액톤 3": 20
  },
- "fetched": 39,
- "unique": 20,
- "kept": 18,
- "used_for_stats": 9,
+ "fetched": 41,
+ "unique": 21,
+ "kept": 19,
+ "used_for_stats": 10,
  "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
+  "count": 10,
+  "count_before_iqr": 10,
   "median": 300000,
-  "mean": 302222,
-  "p25": 267500,
-  "p75": 340000,
+  "mean": 296300,
+  "p25": 244500,
+  "p75": 335000,
   "min": 240000,
   "max": 350000
  },
  "listings": [
   {
-   "pid": 434353508,
-   "title": "마샬 액톤 3 스피커 버건디",
-   "price": 290000,
+   "pid": 459006808,
+   "title": "마샬 액톤3 블랙",
+   "price": 243000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T02:35:51Z",
-   "url": "https://m.bunjang.co.kr/products/434353508",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447591748,
-   "title": "마샬 액톤3 크림 소비코 국내정품",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:44:15Z",
-   "url": "https://m.bunjang.co.kr/products/447591748",
-   "favorites": 10,
+   "updated_at": "2026-12-09T14:57:50Z",
+   "url": "https://m.bunjang.co.kr/products/459006808",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -53,13 +42,35 @@
    "title": "새상품 액톤 3 크림색 미사용 미개봉",
    "price": 290000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T08:49:03Z",
+   "updated_at": "2026-12-09T10:49:01Z",
    "url": "https://m.bunjang.co.kr/products/457009610",
-   "favorites": 1,
+   "favorites": 4,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 447591748,
+   "title": "마샬 액톤3 크림 소비코 국내정품",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T06:24:44Z",
+   "url": "https://m.bunjang.co.kr/products/447591748",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434353508,
+   "title": "마샬 액톤 3 스피커 버건디",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:35:51Z",
+   "url": "https://m.bunjang.co.kr/products/434353508",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 457592559,
@@ -244,5 +255,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:46:02+09:00"
+ "collected_at": "2026-12-10T06:24:43+09:00"
 }

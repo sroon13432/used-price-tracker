@@ -10,33 +10,22 @@
  },
  "fetched": 96,
  "unique": 46,
- "kept": 6,
- "used_for_stats": 4,
+ "kept": 5,
+ "used_for_stats": 3,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 40,
+ "dropped": 41,
  "stats": {
-  "count": 4,
-  "median": 175000,
-  "mean": 171250,
-  "p25": 135000,
+  "count": 3,
+  "median": 180000,
+  "mean": 183333,
+  "p25": 170000,
   "p75": 200000,
-  "min": 135000,
+  "min": 170000,
   "max": 200000,
   "small_sample": true
  },
  "listings": [
-  {
-   "pid": 458557195,
-   "title": "(704)갤럭시탭a9 lte+와이파이 판매",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T04:09:04Z",
-   "url": "https://m.bunjang.co.kr/products/458557195",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 452827792,
    "title": "삼성전자 갤럭시탭 A9 SM-X110 WiFi전용",
@@ -66,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-11T10:35:04Z",
    "url": "https://m.bunjang.co.kr/products/447509743",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -97,5 +86,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-09T01:36:46+09:00"
+ "collected_at": "2026-12-10T06:13:53+09:00"
 }

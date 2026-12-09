@@ -6,28 +6,39 @@
   "AM5 9700X"
  ],
  "search_totals": {
-  "9700X": 87,
-  "라이젠 9700X": 13,
+  "9700X": 89,
+  "라이젠 9700X": 14,
   "AM5 9700X": 1
  },
- "fetched": 102,
- "unique": 86,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 104,
+ "unique": 88,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 84,
+ "dropped": 85,
  "stats": {
-  "count": 2,
-  "median": 350000,
-  "mean": 350000,
+  "count": 3,
+  "median": 360000,
+  "mean": 383333,
   "p25": 340000,
-  "p75": 360000,
+  "p75": 450000,
   "min": 340000,
-  "max": 360000,
+  "max": 450000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458744957,
+   "title": "Ryzen 7 9700x & Gigabyte B850M AORUS PRO WIFI7",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T13:29:46Z",
+   "url": "https://m.bunjang.co.kr/products/458744957",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 384152958,
    "title": "라이젠 9700x 새것",
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T15:59:55+09:00"
+ "collected_at": "2026-12-10T05:47:55+09:00"
 }

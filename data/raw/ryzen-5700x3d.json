@@ -6,28 +6,41 @@
   "5700 x3d"
  ],
  "search_totals": {
-  "5700X3D": 60,
-  "라이젠 5700X3D": 23,
-  "5700 x3d": 59
+  "5700X3D": 62,
+  "라이젠 5700X3D": 24,
+  "5700 x3d": 60
  },
- "fetched": 129,
- "unique": 57,
- "kept": 5,
- "used_for_stats": 5,
- "excluded_new": 0,
+ "fetched": 147,
+ "unique": 62,
+ "kept": 4,
+ "used_for_stats": 3,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 58,
  "stats": {
-  "count": 5,
+  "count": 3,
   "median": 410000,
-  "mean": 468000,
-  "p25": 400000,
+  "mean": 466667,
+  "p25": 410000,
   "p75": 580000,
-  "min": 400000,
+  "min": 410000,
   "max": 580000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458807167,
+   "title": "[미개봉] AMD 라이젠7 5700X3D 제이씨현 정품",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T18:49:21Z",
+   "url": "https://m.bunjang.co.kr/products/458807167",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 458393120,
    "title": "AMD 라이젠7 5700X3D CPU",
@@ -35,28 +48,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T13:29:26Z",
    "url": "https://m.bunjang.co.kr/products/458393120",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458208502,
-   "title": "AMD 라이젠 7 5700X3D CPU팝니다",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T03:46:40Z",
-   "url": "https://m.bunjang.co.kr/products/458208502",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456572065,
-   "title": "5700X3D B550 게이밍 카본 WIFI",
-   "price": 540000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T11:47:21Z",
-   "url": "https://m.bunjang.co.kr/products/456572065",
    "favorites": 4,
    "tags": [],
    "condition": "중고"
@@ -68,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-15T06:35:11Z",
    "url": "https://m.bunjang.co.kr/products/449037380",
-   "favorites": 13,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -84,5 +75,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:32:58+09:00"
+ "collected_at": "2026-12-10T05:47:55+09:00"
 }

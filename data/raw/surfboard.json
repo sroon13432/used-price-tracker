@@ -4,30 +4,41 @@
   "서프보드"
  ],
  "search_totals": {
-  "서프보드": 69
+  "서프보드": 68
  },
- "fetched": 70,
- "unique": 69,
+ "fetched": 69,
+ "unique": 68,
  "kept": 24,
  "used_for_stats": 20,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 45,
+ "dropped": 44,
  "stats": {
   "count": 19,
   "count_before_iqr": 20,
   "median": 149000,
-  "mean": 170000,
+  "mean": 169474,
   "p25": 110000,
-  "p75": 200000,
+  "p75": 199000,
   "min": 90000,
   "max": 350000
  },
  "listings": [
   {
+   "pid": 450089280,
+   "title": "스톡홀름서프보드클럽 자켓 50사이즈",
+   "price": 153000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T03:42:06Z",
+   "url": "https://m.bunjang.co.kr/products/450089280",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458441550,
    "title": "[XL] 스톡홀름서프보드클럽 니트",
-   "price": 200000,
+   "price": 190000,
    "status": "SELLING",
    "updated_at": "2026-12-08T16:09:51Z",
    "url": "https://m.bunjang.co.kr/products/458441550",
@@ -69,17 +80,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 450089280,
-   "title": "스톡홀름서프보드클럽 자켓 50사이즈",
-   "price": 153000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T01:45:13Z",
-   "url": "https://m.bunjang.co.kr/products/450089280",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 394185257,
@@ -297,5 +297,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:52:15+09:00"
+ "collected_at": "2026-12-10T08:10:33+09:00"
 }

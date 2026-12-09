@@ -5,31 +5,64 @@
   "Z690 메인보드"
  ],
  "search_totals": {
-  "Z690": 100,
-  "Z690 메인보드": 15
+  "Z690": 99,
+  "Z690 메인보드": 16
  },
- "fetched": 116,
- "unique": 98,
- "kept": 20,
- "used_for_stats": 18,
+ "fetched": 115,
+ "unique": 97,
+ "kept": 21,
+ "used_for_stats": 19,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 78,
+ "dropped": 76,
  "stats": {
   "count": 18,
-  "count_before_iqr": 18,
-  "median": 175000,
-  "mean": 193056,
+  "count_before_iqr": 19,
+  "median": 172500,
+  "mean": 182278,
   "p25": 146500,
-  "p75": 230000,
-  "min": 105000,
-  "max": 349000
+  "p75": 205000,
+  "min": 100000,
+  "max": 300000
  },
  "listings": [
   {
+   "pid": 443779361,
+   "title": "i5 13500+Z690+SSD NVME 256G",
+   "price": 349000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T06:13:19Z",
+   "url": "https://m.bunjang.co.kr/products/443779361",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458853161,
+   "title": "MSI MEG Z690 UNIFY 메인보드 팝니다",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T02:13:34Z",
+   "url": "https://m.bunjang.co.kr/products/458853161",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450720302,
+   "title": "기가바이트 z690 팝니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:08:12Z",
+   "url": "https://m.bunjang.co.kr/products/450720302",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458758544,
    "title": "MSI MAG Z690 TORPEDO DDR5 메인보드 신품",
-   "price": 150000,
+   "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-08T14:06:01Z",
    "url": "https://m.bunjang.co.kr/products/458758544",
@@ -38,28 +71,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 443779361,
-   "title": "i5 13500+Z690+SSD NVME 256G",
-   "price": 349000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T09:06:39Z",
-   "url": "https://m.bunjang.co.kr/products/443779361",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450720302,
-   "title": "기가바이트 z690 팝니다",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T23:15:10Z",
-   "url": "https://m.bunjang.co.kr/products/450720302",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 385292463,
@@ -101,7 +112,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T03:04:16Z",
    "url": "https://m.bunjang.co.kr/products/455717689",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [
     "풀박스",
     "박스있음"
@@ -126,7 +137,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T06:37:39Z",
    "url": "https://m.bunjang.co.kr/products/455767012",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -254,5 +265,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:08:17+09:00"
+ "collected_at": "2026-12-10T07:02:22+09:00"
 }

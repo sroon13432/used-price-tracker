@@ -4,26 +4,37 @@
   "프라다 카메라백"
  ],
  "search_totals": {
-  "프라다 카메라백": 75
+  "프라다 카메라백": 73
  },
- "fetched": 76,
- "unique": 75,
- "kept": 30,
- "used_for_stats": 29,
+ "fetched": 53,
+ "unique": 53,
+ "kept": 29,
+ "used_for_stats": 28,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 45,
+ "dropped": 24,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 29,
-  "median": 700000,
-  "mean": 687069,
-  "p25": 555000,
+  "count": 28,
+  "count_before_iqr": 28,
+  "median": 675000,
+  "mean": 684821,
+  "p25": 552500,
   "p75": 800000,
   "min": 320000,
   "max": 1050000
  },
  "listings": [
+  {
+   "pid": 439543713,
+   "title": "프라다 다이아그램 카메라백 핑크베이",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T21:50:03Z",
+   "url": "https://m.bunjang.co.kr/products/439543713",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443892016,
    "title": "프라다 나일론 카메라백",
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-07T11:18:16Z",
    "url": "https://m.bunjang.co.kr/products/443892016",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 361537558,
-   "title": "프라다 다이어그램 카메라백",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T11:00:16Z",
-   "url": "https://m.bunjang.co.kr/products/361537558",
-   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -65,17 +65,6 @@
    "updated_at": "2026-12-06T03:22:54Z",
    "url": "https://m.bunjang.co.kr/products/454088281",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439543713,
-   "title": "프라다 다이아그램 카메라백 핑크베이",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T01:55:21Z",
-   "url": "https://m.bunjang.co.kr/products/439543713",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -357,5 +346,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:52:15+09:00"
+ "collected_at": "2026-12-10T08:10:33+09:00"
 }

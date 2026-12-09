@@ -34,11 +34,14 @@ RAW = ROOT / "data" / "raw"
 KST = timezone(timedelta(hours=9))
 
 API = "https://api.bunjang.co.kr/api/search/v8/web/search"
-# 2026-12: 데스크톱 UA로는 api 호스트가 CloudFront 403을 돌려준다. 모바일 UA만 통과한다.
+# 2026-12: api 호스트는 CloudFront가 UA를 보고 403을 돌려준다. 통과하는 UA가 시기에 따라
+# 바뀌므로(12-09까지 모바일 UA → 12-10부터 일반 UA) 403이면 두 UA를 번갈아 시도한다.
+UA_MAIN = os.environ.get("BUNJANG_UA", "Mozilla/5.0")
+UA_ALT = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+          "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 "
+          "Mobile/15E148 Safari/604.1")
 HEADERS = {
-    "User-Agent": ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
-                   "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 "
-                   "Mobile/15E148 Safari/604.1"),
+    "User-Agent": UA_MAIN,
     "Referer": "https://m.bunjang.co.kr/",
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "ko-KR,ko;q=0.9",
@@ -78,7 +81,11 @@ def fetch_page(q, cursor=None, tries=3):
                 _state["consecutive_fail"] = 0
                 return r.json()["data"]["responses"]["mainGrid"]["searchResponse"]
             print(f"  ! HTTP {r.status_code} {q!r} (attempt {attempt+1})")
-            if r.status_code in (403, 429):
+            if r.status_code == 403:  # UA 판정이면 다음 시도에서 다른 UA로
+                HEADERS["User-Agent"] = (UA_ALT if HEADERS["User-Agent"] == UA_MAIN
+                                         else UA_MAIN)
+                time.sleep(3.0 * (attempt + 1))
+            elif r.status_code == 429:
                 time.sleep(20.0 * (attempt + 1))
             else:
                 time.sleep(3.0)
@@ -255,7 +262,10 @@ def is_fresh(path):
         if t.tzinfo is None:
             t = t.replace(tzinfo=KST)
         age_h = (datetime.now(KST) - t).total_seconds() / 3600
-        return age_h <= SKIP_HOURS and d.get("fetched", 0) > 0
+        # 표본 0건이어도 검색 자체가 0건이면(진짜 매물 없음) 최근 수집분을 재사용한다.
+        # 그렇지 않으면 그런 모델을 매 실행마다 다시 긁어 수집 예산을 낭비한다.
+        empty_search = not any((d.get("search_totals") or {}).values())
+        return age_h <= SKIP_HOURS and (d.get("fetched", 0) > 0 or empty_search)
     except Exception:  # noqa: BLE001
         return False
 

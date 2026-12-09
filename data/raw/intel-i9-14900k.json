@@ -6,17 +6,17 @@
   "인텔 14900K"
  ],
  "search_totals": {
-  "14900K": 198,
-  "i9 14900K": 84,
-  "인텔 14900K": 167
+  "14900K": 200,
+  "i9 14900K": 86,
+  "인텔 14900K": 166
  },
- "fetched": 159,
- "unique": 92,
- "kept": 7,
+ "fetched": 324,
+ "unique": 180,
+ "kept": 8,
  "used_for_stats": 4,
- "excluded_new": 3,
+ "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 85,
+ "dropped": 172,
  "stats": {
   "count": 4,
   "median": 660000,
@@ -28,6 +28,19 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458918304,
+   "title": "[미개봉세제품]  CPU. 14세대 코어 i9-14900K.",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T06:39:58Z",
+   "url": "https://m.bunjang.co.kr/products/458918304",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 453288949,
    "title": "인텔 코어 i9-14900k 14세대 CPU",
@@ -46,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T14:42:56Z",
    "url": "https://m.bunjang.co.kr/products/456706768",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -57,7 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T06:46:18Z",
    "url": "https://m.bunjang.co.kr/products/456160038",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -112,5 +125,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:32:58+09:00"
+ "collected_at": "2026-12-10T05:47:55+09:00"
 }

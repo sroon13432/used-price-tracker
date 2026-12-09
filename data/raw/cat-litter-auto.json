@@ -5,33 +5,44 @@
   "고양이 자동 화장실"
  ],
  "search_totals": {
-  "자동 화장실": 24,
-  "고양이 자동 화장실": 16
+  "자동 화장실": 25,
+  "고양이 자동 화장실": 17
  },
- "fetched": 40,
- "unique": 24,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 42,
+ "unique": 25,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 265000,
-  "mean": 345556,
-  "p25": 200000,
-  "p75": 550000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 257500,
+  "mean": 321000,
+  "p25": 175000,
+  "p75": 475000,
   "min": 95000,
   "max": 700000
  },
  "listings": [
   {
+   "pid": 459070903,
+   "title": "고양이 자동 화장실",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T14:29:30Z",
+   "url": "https://m.bunjang.co.kr/products/459070903",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 451155159,
    "title": "고양이 모래 자동화장실 및 급수기 세트",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T13:41:42Z",
+   "updated_at": "2026-12-08T23:37:30Z",
    "url": "https://m.bunjang.co.kr/products/451155159",
    "favorites": 0,
    "tags": [],
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-10T03:17:19Z",
    "url": "https://m.bunjang.co.kr/products/438806875",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -126,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:27:23+09:00"
+ "collected_at": "2026-12-10T07:57:49+09:00"
 }

@@ -5,27 +5,41 @@
   "라이젠 5 5600G"
  ],
  "search_totals": {
-  "라이젠 5600G": 245,
-  "라이젠 5 5600G": 243
+  "라이젠 5600G": 255,
+  "라이젠 5 5600G": 253
  },
- "fetched": 106,
- "unique": 42,
- "kept": 3,
- "used_for_stats": 2,
+ "fetched": 240,
+ "unique": 45,
+ "kept": 4,
+ "used_for_stats": 3,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 39,
+ "dropped": 41,
  "stats": {
-  "count": 2,
-  "median": 190000,
-  "mean": 190000,
-  "p25": 180000,
+  "count": 3,
+  "median": 180000,
+  "mean": 183333,
+  "p25": 170000,
   "p75": 200000,
-  "min": 180000,
+  "min": 170000,
   "max": 200000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458990801,
+   "title": "부산직 AMD 라이젠 5 5600G CPU 풀박스",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T10:49:05Z",
+   "url": "https://m.bunjang.co.kr/products/458990801",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 234859050,
    "title": "라이젠 2200G,2400G,4600G,5500GT,5600G 그래픽본체",
@@ -62,5 +76,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-09T01:36:46+09:00"
+ "collected_at": "2026-12-10T06:17:00+09:00"
 }

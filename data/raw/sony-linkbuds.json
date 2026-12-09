@@ -5,27 +5,38 @@
   "소니 링크버즈"
  ],
  "search_totals": {
-  "링크버즈": 15,
-  "소니 링크버즈": 14
+  "링크버즈": 16,
+  "소니 링크버즈": 15
  },
- "fetched": 29,
- "unique": 15,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 31,
+ "unique": 16,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
+  "count": 10,
+  "count_before_iqr": 10,
   "median": 140000,
-  "mean": 114562,
-  "p25": 85000,
-  "p75": 140000,
+  "mean": 118106,
+  "p25": 87500,
+  "p75": 142500,
   "min": 50000,
   "max": 150000
  },
  "listings": [
+  {
+   "pid": 452090144,
+   "title": "소니 링크버즈 클립 베이지",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T14:15:43Z",
+   "url": "https://m.bunjang.co.kr/products/452090144",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457977617,
    "title": "소니 링크버즈 핏",
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-19T13:31:01Z",
    "url": "https://m.bunjang.co.kr/products/450604607",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -126,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:42:31+09:00"
+ "collected_at": "2026-12-10T08:07:07+09:00"
 }

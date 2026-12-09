@@ -4,26 +4,37 @@
   "덤벨 세트"
  ],
  "search_totals": {
-  "덤벨 세트": 64
+  "덤벨 세트": 65
  },
- "fetched": 65,
- "unique": 64,
- "kept": 23,
- "used_for_stats": 23,
+ "fetched": 53,
+ "unique": 53,
+ "kept": 21,
+ "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 41,
+ "dropped": 32,
  "stats": {
   "count": 21,
-  "count_before_iqr": 23,
-  "median": 99000,
-  "mean": 101652,
+  "count_before_iqr": 21,
+  "median": 100000,
+  "mean": 125338,
   "p25": 50000,
-  "p75": 130000,
+  "p75": 182500,
   "min": 40000,
-  "max": 230000
+  "max": 300000
  },
  "listings": [
+  {
+   "pid": 458370793,
+   "title": "프로그 피트니스 조절 덤벨 세트24키로",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T11:42:41Z",
+   "url": "https://m.bunjang.co.kr/products/458370793",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456580479,
    "title": "각도조절 벤치+멜킨 무게조절 덤벨 24kg 블랙 2개 인클라인 각도조절 벤치 세트",
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-08T03:18:11Z",
    "url": "https://m.bunjang.co.kr/products/456580479",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458370793,
-   "title": "프로그 피트니스 조절 덤벨 세트24키로",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T12:31:18Z",
-   "url": "https://m.bunjang.co.kr/products/458370793",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -75,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T12:59:22Z",
    "url": "https://m.bunjang.co.kr/products/455305689",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -142,17 +142,6 @@
    "updated_at": "2026-11-11T04:59:07Z",
    "url": "https://m.bunjang.co.kr/products/391608553",
    "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 183902089,
-   "title": "덤벨 바벨 세트 무게조절 30kg  무료배송",
-   "price": 57800,
-   "status": "SELLING",
-   "updated_at": "2026-11-09T23:31:35Z",
-   "url": "https://m.bunjang.co.kr/products/183902089",
-   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -245,17 +234,6 @@
    "condition": "중고"
   },
   {
-   "pid": 183903566,
-   "title": "덤벨 바벨 세트 20kg  무게조절 무료배송",
-   "price": 44800,
-   "status": "SELLING",
-   "updated_at": "2026-05-31T07:03:29Z",
-   "url": "https://m.bunjang.co.kr/products/183903566",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 397486755,
    "title": "애플 덤벨 세트 1kg 2kg 3kg 블랙 거치대 포함",
    "price": 99000,
@@ -278,5 +256,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:49:30+09:00"
 }

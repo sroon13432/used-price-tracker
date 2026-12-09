@@ -8,29 +8,40 @@
  },
  "fetched": 120,
  "unique": 117,
- "kept": 58,
- "used_for_stats": 57,
- "excluded_new": 1,
+ "kept": 57,
+ "used_for_stats": 54,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 60,
  "stats": {
-  "count": 55,
-  "count_before_iqr": 57,
-  "median": 60000,
-  "mean": 72900,
-  "p25": 50000,
-  "p75": 90000,
+  "count": 52,
+  "count_before_iqr": 54,
+  "median": 59450,
+  "mean": 70644,
+  "p25": 49925,
+  "p75": 88750,
   "min": 40000,
   "max": 150000
  },
  "listings": [
   {
-   "pid": 389508871,
-   "title": "285아디다스 x 송 포 더 뮤트 캠퍼스 80s 코어 블랙 크림 화이트",
-   "price": 90000,
+   "pid": 393733513,
+   "title": "아디다스 휴먼메이드 캠퍼스 285",
+   "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T15:28:27Z",
-   "url": "https://m.bunjang.co.kr/products/389508871",
+   "updated_at": "2026-12-09T15:29:49Z",
+   "url": "https://m.bunjang.co.kr/products/393733513",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 292560359,
+   "title": "아디다스 캠퍼스 00s 펄스 민트",
+   "price": 62000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T15:08:47Z",
+   "url": "https://m.bunjang.co.kr/products/292560359",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -40,53 +51,134 @@
    "title": "[270] 아디다스 캠퍼스 80s 블랙 화이트",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T14:23:57Z",
+   "updated_at": "2026-12-09T13:47:30Z",
    "url": "https://m.bunjang.co.kr/products/457466647",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 347667166,
-   "title": "히카리시바타 아디다스 캠퍼스 00s",
-   "price": 90000,
+   "pid": 233747431,
+   "title": "280) 아디다스 가젤 스니커즈 캠퍼스 레더 운동화 가젤 삼바",
+   "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T14:17:27Z",
-   "url": "https://m.bunjang.co.kr/products/347667166",
+   "updated_at": "2026-12-09T13:03:21Z",
+   "url": "https://m.bunjang.co.kr/products/233747431",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 342268107,
-   "title": "adidas 아디다스 캠퍼스 80s FX5440 네이비 색상 265사이즈",
-   "price": 60000,
+   "pid": 445053482,
+   "title": "[265]아디다스 캠퍼스 80 유틸리티 그레이",
+   "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T14:06:59Z",
-   "url": "https://m.bunjang.co.kr/products/342268107",
-   "favorites": 8,
+   "updated_at": "2026-12-09T11:45:00Z",
+   "url": "https://m.bunjang.co.kr/products/445053482",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 301899687,
+   "title": "새상품) 아디다스 225 캠퍼스 ADV 화이트 네이비",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T11:40:07Z",
+   "url": "https://m.bunjang.co.kr/products/301899687",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 374069043,
+   "title": "아디다스 휴먼메이드 캠퍼스 275",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T09:23:00Z",
+   "url": "https://m.bunjang.co.kr/products/374069043",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 285185961,
+   "title": "(255) 아디다스 캠퍼스 80s 블랙 화이트",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T09:10:22Z",
+   "url": "https://m.bunjang.co.kr/products/285185961",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440945259,
+   "title": "[255]아디다스 캠퍼스 80s 블랙 화이트 FX5438",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T09:10:22Z",
+   "url": "https://m.bunjang.co.kr/products/440945259",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 299318782,
+   "title": "카시나 x 김정기 x 아디다스 캠퍼스 헤이지 옐로우 240",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T03:35:45Z",
+   "url": "https://m.bunjang.co.kr/products/299318782",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419967247,
+   "title": "아디다스 캠퍼스 80s 다크 블루 화이트 235사이즈 새제품",
+   "price": 73000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T03:16:24Z",
+   "url": "https://m.bunjang.co.kr/products/419967247",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 445005128,
    "title": "아디다스 캠퍼스 코듀로이 버건디 270-275",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T13:08:10Z",
+   "updated_at": "2026-12-09T02:22:50Z",
    "url": "https://m.bunjang.co.kr/products/445005128",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 430604138,
-   "title": "아디다스 x 베이프 캠퍼스 00s 코어 블랙 오프 화이트",
-   "price": 146000,
+   "pid": 457468090,
+   "title": "아디다스 캠퍼스 80s 블랙 화이트 270",
+   "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T11:50:14Z",
-   "url": "https://m.bunjang.co.kr/products/430604138",
-   "favorites": 1,
+   "updated_at": "2026-12-08T23:51:46Z",
+   "url": "https://m.bunjang.co.kr/products/457468090",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 406745985,
+   "title": "아디다스 캠퍼스(campus) 80",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:30:30Z",
+   "url": "https://m.bunjang.co.kr/products/406745985",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -98,28 +190,6 @@
    "updated_at": "2026-12-08T09:32:17Z",
    "url": "https://m.bunjang.co.kr/products/452097677",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 390145690,
-   "title": "아디다스 x 휴먼 메이드 캠퍼스 라이트 블루",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T08:26:45Z",
-   "url": "https://m.bunjang.co.kr/products/390145690",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 299318782,
-   "title": "카시나 x 김정기 x 아디다스 캠퍼스 헤이지 옐로우 240",
-   "price": 145000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T08:05:32Z",
-   "url": "https://m.bunjang.co.kr/products/299318782",
-   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -142,72 +212,6 @@
    "updated_at": "2026-12-08T04:56:38Z",
    "url": "https://m.bunjang.co.kr/products/447674325",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457468090,
-   "title": "아디다스 캠퍼스 80s 블랙 화이트 270",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T03:30:08Z",
-   "url": "https://m.bunjang.co.kr/products/457468090",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392013186,
-   "title": "[250] 아디다스/캠퍼스00s 차콜 코어 블랙",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T01:38:47Z",
-   "url": "https://m.bunjang.co.kr/products/392013186",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 310199450,
-   "title": "[270] 아디다스 / 캠퍼스 00s 코어블랙 클라우드화이트",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T01:38:47Z",
-   "url": "https://m.bunjang.co.kr/products/310199450",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413376717,
-   "title": "배드버니x아디다스 캠퍼스 (285)",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:30:54Z",
-   "url": "https://m.bunjang.co.kr/products/413376717",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445053482,
-   "title": "[265]아디다스 캠퍼스 80 유틸리티 그레이",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:08:57Z",
-   "url": "https://m.bunjang.co.kr/products/445053482",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437138029,
-   "title": "[마지막가격][275]아디다스 x 휴먼 메이드 캠퍼스 그린",
-   "price": 74000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T23:04:51Z",
-   "url": "https://m.bunjang.co.kr/products/437138029",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -282,7 +286,7 @@
   {
    "pid": 450659212,
    "title": "아디다스 휴먼메이드 캠퍼스 라이트 블루280",
-   "price": 51900,
+   "price": 49900,
    "status": "SELLING",
    "updated_at": "2026-12-04T18:08:41Z",
    "url": "https://m.bunjang.co.kr/products/450659212",
@@ -423,17 +427,6 @@
    "condition": "중고"
   },
   {
-   "pid": 393733513,
-   "title": "아디다스 휴먼메이드 캠퍼스 285",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T09:26:00Z",
-   "url": "https://m.bunjang.co.kr/products/393733513",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 431657870,
    "title": "아디다스 캠퍼스 00S 스니커즈 운동화 260 [2344]",
    "price": 42000,
@@ -447,7 +440,7 @@
   {
    "pid": 453522870,
    "title": "아디다스 ADIDAS 캠퍼스 80s 295",
-   "price": 129000,
+   "price": 116000,
    "status": "SELLING",
    "updated_at": "2026-11-30T15:58:57Z",
    "url": "https://m.bunjang.co.kr/products/453522870",
@@ -612,7 +605,7 @@
   {
    "pid": 445319979,
    "title": "아디다스 x 칼리 드윗 캠퍼스 80s 컬리지에이트 버건디",
-   "price": 60000,
+   "price": 40000,
    "status": "SELLING",
    "updated_at": "2026-11-02T23:41:00Z",
    "url": "https://m.bunjang.co.kr/products/445319979",
@@ -665,5 +658,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:13:04+09:00"
+ "collected_at": "2026-12-10T07:20:11+09:00"
 }

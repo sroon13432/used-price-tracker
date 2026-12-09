@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 114,
- "kept": 90,
- "used_for_stats": 83,
+ "kept": 91,
+ "used_for_stats": 84,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 24,
+ "dropped": 23,
  "stats": {
-  "count": 83,
-  "count_before_iqr": 83,
+  "count": 84,
+  "count_before_iqr": 84,
   "median": 95000,
-  "mean": 105559,
-  "p25": 68000,
+  "mean": 104897,
+  "p25": 65750,
   "p75": 140000,
   "min": 40000,
   "max": 220000
  },
  "listings": [
+  {
+   "pid": 458861934,
+   "title": "쏘일x토포 콜라보 암벽화",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T02:53:39Z",
+   "url": "https://m.bunjang.co.kr/products/458861934",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458572179,
    "title": "암벽화 라스포르티바 솔루션콤프 41.5 클라이밍화 10회착용",
@@ -479,7 +490,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-30T04:25:52Z",
    "url": "https://m.bunjang.co.kr/products/427248033",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1029,5 +1040,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:49:30+09:00"
 }

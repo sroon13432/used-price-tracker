@@ -4,26 +4,70 @@
   "벤큐 프로젝터"
  ],
  "search_totals": {
-  "벤큐 프로젝터": 162
+  "벤큐 프로젝터": 143
  },
- "fetched": 53,
- "unique": 5,
- "kept": 3,
- "used_for_stats": 3,
- "excluded_new": 0,
+ "fetched": 120,
+ "unique": 16,
+ "kept": 12,
+ "used_for_stats": 11,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 4,
  "stats": {
-  "count": 3,
-  "median": 450000,
-  "mean": 435667,
-  "p25": 287000,
-  "p75": 570000,
-  "min": 287000,
-  "max": 570000,
-  "small_sample": true
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 370000,
+  "mean": 364273,
+  "p25": 190000,
+  "p75": 480000,
+  "min": 150000,
+  "max": 570000
  },
  "listings": [
+  {
+   "pid": 416754878,
+   "title": "BenQ RX401C 프로젝터",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T16:51:45Z",
+   "url": "https://m.bunjang.co.kr/products/416754878",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444150959,
+   "title": "(실사용 65시간) BenQ 레이저 단초점 빔프로젝터 LW820ST",
+   "price": 570000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T12:40:37Z",
+   "url": "https://m.bunjang.co.kr/products/444150959",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447132197,
+   "title": "벤큐 풀hd 최고급 4000안시 빔프로젝터",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T08:49:20Z",
+   "url": "https://m.bunjang.co.kr/products/447132197",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 396673127,
+   "title": "벤큐 MS500P 2700안시 SVGA 빔프로젝터 가정용 영화용 회의용",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T02:54:48Z",
+   "url": "https://m.bunjang.co.kr/products/396673127",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 440433518,
    "title": "(실사용 65시간) BenQ 3600안시 단초점 레이저 빔프로젝터 LW820ST",
@@ -36,13 +80,13 @@
    "condition": "중고"
   },
   {
-   "pid": 447132197,
-   "title": "벤큐 풀hd 최고급 4000안시 빔프로젝터",
-   "price": 450000,
+   "pid": 421697677,
+   "title": "벤큐 MX507 빔프로젝터 (화이트)",
+   "price": 170000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T06:30:34Z",
-   "url": "https://m.bunjang.co.kr/products/447132197",
-   "favorites": 2,
+   "updated_at": "2026-11-30T03:43:11Z",
+   "url": "https://m.bunjang.co.kr/products/421697677",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -58,7 +102,64 @@
     "AS/보증"
    ],
    "condition": "중고"
+  },
+  {
+   "pid": 445130092,
+   "title": "벤큐 휴대용 빔프로젝터 GV50 (미개봉)",
+   "price": 670000,
+   "status": "SELLING",
+   "updated_at": "2026-11-21T00:23:07Z",
+   "url": "https://m.bunjang.co.kr/products/445130092",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 439451225,
+   "title": "벤큐 GV32 구글TV 빔프로젝터",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-10-12T05:28:11Z",
+   "url": "https://m.bunjang.co.kr/products/439451225",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430786815,
+   "title": "벤큐 빔프로젝터 MX560",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-09-11T07:22:47Z",
+   "url": "https://m.bunjang.co.kr/products/430786815",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420107894,
+   "title": "벤큐 MW612 빔프로젝터",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-07-19T09:03:08Z",
+   "url": "https://m.bunjang.co.kr/products/420107894",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418242669,
+   "title": "벤큐 중고빔프로젝터 MW843UST 3000안시 WXGA 초단초점",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-07-06T01:44:24Z",
+   "url": "https://m.bunjang.co.kr/products/418242669",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:46:02+09:00"
+ "collected_at": "2026-12-10T06:30:01+09:00"
 }

@@ -10,22 +10,33 @@
  },
  "fetched": 72,
  "unique": 44,
- "kept": 29,
- "used_for_stats": 27,
+ "kept": 30,
+ "used_for_stats": 28,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 14,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 27,
-  "median": 155000,
-  "mean": 195778,
-  "p25": 120000,
-  "p75": 290000,
+  "count": 28,
+  "count_before_iqr": 28,
+  "median": 157500,
+  "mean": 199500,
+  "p25": 122500,
+  "p75": 297500,
   "min": 68000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 459041378,
+   "title": "마샬avt 100W 앰프 팔아요",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T13:06:08Z",
+   "url": "https://m.bunjang.co.kr/products/459041378",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457743953,
    "title": "마샬기타앰프",
@@ -112,7 +123,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T04:29:05Z",
    "url": "https://m.bunjang.co.kr/products/452325489",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -352,5 +363,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:27:23+09:00"
+ "collected_at": "2026-12-10T07:57:49+09:00"
 }

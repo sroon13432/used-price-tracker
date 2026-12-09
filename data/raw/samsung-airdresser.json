@@ -6,28 +6,61 @@
   "비스포크 에어드레서"
  ],
  "search_totals": {
-  "삼성 에어드레서": 43,
-  "에어드레서": 55,
-  "비스포크 에어드레서": 13
+  "삼성 에어드레서": 45,
+  "에어드레서": 57,
+  "비스포크 에어드레서": 14
  },
- "fetched": 111,
- "unique": 55,
- "kept": 35,
- "used_for_stats": 32,
+ "fetched": 116,
+ "unique": 57,
+ "kept": 36,
+ "used_for_stats": 33,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 21,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 32,
-  "median": 580000,
-  "mean": 562500,
+  "count": 31,
+  "count_before_iqr": 33,
+  "median": 600000,
+  "mean": 592339,
   "p25": 450000,
-  "p75": 665000,
+  "p75": 700000,
   "min": 220000,
-  "max": 1025000
+  "max": 1200000
  },
  "listings": [
+  {
+   "pid": 443698267,
+   "title": "삼성 비스포크 에어드레서 DF60A8100HG",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T16:34:46Z",
+   "url": "https://m.bunjang.co.kr/products/443698267",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458995657,
+   "title": "삼성전자 비스포크 AI 에어드레서 일반용량 3~5벌",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T11:03:11Z",
+   "url": "https://m.bunjang.co.kr/products/458995657",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421527621,
+   "title": "삼성 에어드레서 블랙",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:53:57Z",
+   "url": "https://m.bunjang.co.kr/products/421527621",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 231252775,
    "title": "삼성 에어드레서",
@@ -69,17 +102,6 @@
    "updated_at": "2026-12-05T11:08:34Z",
    "url": "https://m.bunjang.co.kr/products/448726835",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443698267,
-   "title": "삼성 비스포크 에어드레서 DF60A8100HG",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T15:05:27Z",
-   "url": "https://m.bunjang.co.kr/products/443698267",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -181,17 +203,6 @@
    "updated_at": "2026-09-12T11:01:26Z",
    "url": "https://m.bunjang.co.kr/products/425555248",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421527621,
-   "title": "삼성 에어드레서 블랙",
-   "price": 580000,
-   "status": "SELLING",
-   "updated_at": "2026-07-23T00:27:58Z",
-   "url": "https://m.bunjang.co.kr/products/421527621",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -420,5 +431,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-08T16:33:55+09:00"
+ "collected_at": "2026-12-10T06:01:22+09:00"
 }

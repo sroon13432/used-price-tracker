@@ -5,34 +5,45 @@
   "알파스캔 AOC 27G2"
  ],
  "search_totals": {
-  "AOC 27G2": 15,
+  "AOC 27G2": 16,
   "알파스캔 AOC 27G2": 12
  },
- "fetched": 27,
- "unique": 15,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 28,
+ "unique": 16,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 5,
-  "median": 150000,
-  "mean": 142860,
-  "p25": 100000,
-  "p75": 164300,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 153000,
+  "mean": 144262,
+  "p25": 130000,
+  "p75": 159677,
   "min": 100000,
-  "max": 164300,
-  "small_sample": true
+  "max": 160000
  },
  "listings": [
   {
    "pid": 452336544,
    "title": "AOC 27G4XE 게이밍 IPS 180 프리싱크 HDR [무결점]",
-   "price": 164300,
+   "price": 156000,
    "status": "SELLING",
-   "updated_at": "2026-12-06T05:24:03Z",
+   "updated_at": "2026-12-09T10:59:06Z",
    "url": "https://m.bunjang.co.kr/products/452336544",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458823598,
+   "title": "AOC 27G2 게이밍 모니터",
+   "price": 159570,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T23:21:37Z",
+   "url": "https://m.bunjang.co.kr/products/458823598",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:41:33+09:00"
+ "collected_at": "2026-12-10T06:19:37+09:00"
 }

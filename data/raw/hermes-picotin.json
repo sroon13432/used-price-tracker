@@ -8,32 +8,47 @@
  },
  "fetched": 53,
  "unique": 53,
- "kept": 33,
- "used_for_stats": 25,
- "excluded_new": 8,
+ "kept": 32,
+ "used_for_stats": 23,
+ "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 21,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 25,
+  "count": 23,
+  "count_before_iqr": 23,
   "median": 5150000,
-  "mean": 4950000,
-  "p25": 4110000,
+  "mean": 4876087,
+  "p25": 3950000,
   "p75": 5800000,
   "min": 2400000,
-  "max": 6000000
+  "max": 5990000
  },
  "listings": [
   {
-   "pid": 458709898,
-   "title": "에르메스 피코탄 22 누아 금장",
-   "price": 3900000,
+   "pid": 458876949,
+   "title": "에르메스 피코탄 베르로덴 금장 미개봉 새상품(26.12 구입)",
+   "price": 6000000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T12:05:42Z",
-   "url": "https://m.bunjang.co.kr/products/458709898",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
+   "updated_at": "2026-12-09T03:57:24Z",
+   "url": "https://m.bunjang.co.kr/products/458876949",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 422926312,
+   "title": "에르메스 피코탄 죤밀턴 18사이즈 새상품",
+   "price": 5250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T02:02:27Z",
+   "url": "https://m.bunjang.co.kr/products/422926312",
+   "favorites": 18,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 439721622,
@@ -43,41 +58,6 @@
    "updated_at": "2026-12-08T10:24:20Z",
    "url": "https://m.bunjang.co.kr/products/439721622",
    "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422926312,
-   "title": "에르메스 피코탄 죤밀턴 18사이즈 새상품",
-   "price": 5250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:27:12Z",
-   "url": "https://m.bunjang.co.kr/products/422926312",
-   "favorites": 19,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 390793837,
-   "title": "에르메스 피코탄 22 끌레르망 에토프 실버",
-   "price": 4500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:07:58Z",
-   "url": "https://m.bunjang.co.kr/products/390793837",
-   "favorites": 49,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424002301,
-   "title": "에르메스 피코탄 18 크레 끄레 금장 풀구성",
-   "price": 6000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:07:48Z",
-   "url": "https://m.bunjang.co.kr/products/424002301",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -406,7 +386,18 @@
    "favorites": 5,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 440518010,
+   "title": "[착한중고명품해운대점] 에르메스 피코탄 22 X각인 상태 A",
+   "price": 2800000,
+   "status": "SELLING",
+   "updated_at": "2026-10-16T06:58:47Z",
+   "url": "https://m.bunjang.co.kr/products/440518010",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:17:50+09:00"
+ "collected_at": "2026-12-10T07:28:15+09:00"
 }

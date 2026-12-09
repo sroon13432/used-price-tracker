@@ -5,35 +5,68 @@
   "애플워치 시리즈 6"
  ],
  "search_totals": {
-  "애플워치 6": 681,
+  "애플워치 6": 684,
   "애플워치 시리즈 6": 54
  },
  "fetched": 174,
- "unique": 156,
- "kept": 13,
- "used_for_stats": 13,
+ "unique": 155,
+ "kept": 15,
+ "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 143,
+ "dropped": 140,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 13,
+  "count": 14,
+  "count_before_iqr": 15,
   "median": 100000,
-  "mean": 97909,
-  "p25": 87000,
-  "p75": 100000,
+  "mean": 111929,
+  "p25": 89250,
+  "p75": 112500,
   "min": 70000,
-  "max": 150000
+  "max": 200000
  },
  "listings": [
+  {
+   "pid": 459062129,
+   "title": "애플워치 시리즈 6 44mm",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T14:02:44Z",
+   "url": "https://m.bunjang.co.kr/products/459062129",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 432847738,
    "title": "Apple Watch Series 6(애플워치 6세대)/GPS+셀룰러 가능/40mm 케이스 - 알루미늄",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T23:16:50Z",
+   "updated_at": "2026-12-09T13:24:28Z",
    "url": "https://m.bunjang.co.kr/products/432847738",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450167156,
+   "title": "애플워치 시리즈6 40mm 스페이스그레이 나이키버전",
+   "price": 87000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T10:56:09Z",
+   "url": "https://m.bunjang.co.kr/products/450167156",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458850431,
+   "title": "애플워치 시리즈 6 40mm",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T01:59:07Z",
+   "url": "https://m.bunjang.co.kr/products/458850431",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +78,6 @@
    "updated_at": "2026-12-07T14:36:08Z",
    "url": "https://m.bunjang.co.kr/products/458415810",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450167156,
-   "title": "애플워치 시리즈6 40mm 스페이스그레이 나이키버전",
-   "price": 87000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T09:26:01Z",
-   "url": "https://m.bunjang.co.kr/products/450167156",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -170,5 +192,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:36:46+09:00"
+ "collected_at": "2026-12-10T06:13:53+09:00"
 }

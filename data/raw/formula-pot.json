@@ -4,45 +4,47 @@
   "분유포트"
  ],
  "search_totals": {
-  "분유포트": 90
+  "분유포트": 87
  },
- "fetched": 91,
- "unique": 90,
- "kept": 41,
- "used_for_stats": 30,
- "excluded_new": 11,
+ "fetched": 88,
+ "unique": 87,
+ "kept": 38,
+ "used_for_stats": 28,
+ "excluded_new": 10,
  "excluded_variant": 0,
  "dropped": 49,
  "stats": {
-  "count": 30,
-  "count_before_iqr": 30,
+  "count": 28,
+  "count_before_iqr": 28,
   "median": 66500,
-  "mean": 71138,
-  "p25": 49500,
-  "p75": 87000,
+  "mean": 71214,
+  "p25": 48500,
+  "p75": 86000,
   "min": 40000,
   "max": 130000
  },
  "listings": [
   {
-   "pid": 445401157,
-   "title": "보르르 분유포트 본품만 판매",
-   "price": 50150,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:33:58Z",
-   "url": "https://m.bunjang.co.kr/products/445401157",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451738467,
    "title": "새상품) 신일 가열 텀블러 휴대용 분유포트",
    "price": 160000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T00:09:06Z",
+   "updated_at": "2026-12-09T08:45:34Z",
    "url": "https://m.bunjang.co.kr/products/451738467",
    "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 245428848,
+   "title": "필립스분유포트기 HD9355/90 보온전용(항상뜨거운물)새상품",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T01:03:05Z",
+   "url": "https://m.bunjang.co.kr/products/245428848",
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -53,7 +55,7 @@
    "title": "[베이비부스트] 스마트 분유포트 새제품",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T01:24:28Z",
+   "updated_at": "2026-12-09T00:09:02Z",
    "url": "https://m.bunjang.co.kr/products/451647671",
    "favorites": 0,
    "tags": [
@@ -126,30 +128,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 452783481,
-   "title": "단순개봉) 에디슨 플러스 자동출수 분유포트 팔아요",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T00:38:06Z",
-   "url": "https://m.bunjang.co.kr/products/452783481",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444074080,
-   "title": "꿈비 100도 휴대용 분유포트 미개봉 새상품 슬리브형",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-11-22T12:26:31Z",
-   "url": "https://m.bunjang.co.kr/products/444074080",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 450869738,
@@ -375,19 +353,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 245428848,
-   "title": "필립스분유포트기 HD9355/90 보온전용(항상뜨거운물)새상품",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-03-17T01:56:09Z",
-   "url": "https://m.bunjang.co.kr/products/245428848",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 276636169,
    "title": "브레짜 분유포트기 23년5월제조",
    "price": 100000,
@@ -500,5 +465,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:03:30+09:00"
+ "collected_at": "2026-12-10T06:52:21+09:00"
 }

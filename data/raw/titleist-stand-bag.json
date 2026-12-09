@@ -4,26 +4,37 @@
   "타이틀리스트 스탠드백"
  ],
  "search_totals": {
-  "타이틀리스트 스탠드백": 76
+  "타이틀리스트 스탠드백": 79
  },
- "fetched": 76,
- "unique": 74,
- "kept": 14,
- "used_for_stats": 13,
+ "fetched": 79,
+ "unique": 77,
+ "kept": 15,
+ "used_for_stats": 14,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 60,
+ "dropped": 62,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 14,
+  "count_before_iqr": 14,
   "median": 250000,
-  "mean": 216454,
+  "mean": 219564,
   "p25": 150000,
-  "p75": 292500,
+  "p75": 288750,
   "min": 59999,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 459042737,
+   "title": "타이틀리스트 경량 스탠드백 정품 판매해요",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T13:09:25Z",
+   "url": "https://m.bunjang.co.kr/products/459042737",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 429851786,
    "title": "타이틀리스트 Titleist 14웨이 골프백 캐디백 라운딩백 GOLF 스탠드백 하이브리드",
@@ -181,5 +192,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-09T01:58:42+09:00"
+ "collected_at": "2026-12-10T06:44:14+09:00"
 }

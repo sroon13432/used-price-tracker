@@ -5,25 +5,25 @@
   "삼성 970 EVO 1TB"
  ],
  "search_totals": {
-  "970 EVO 1TB": 12,
-  "삼성 970 EVO 1TB": 12
+  "970 EVO 1TB": 10,
+  "삼성 970 EVO 1TB": 10
  },
- "fetched": 24,
- "unique": 12,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 20,
+ "unique": 10,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 5,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 199000,
-  "mean": 201333,
+  "count": 5,
+  "median": 198000,
+  "mean": 201600,
   "p25": 180000,
-  "p75": 222500,
+  "p75": 230000,
   "min": 180000,
-  "max": 230000
+  "max": 230000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -60,17 +60,6 @@
    "condition": "중고"
   },
   {
-   "pid": 362760938,
-   "title": "삼성 970 EVO 1TB M.2 Nvme SSD 판매합니다.",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-11-23T07:31:20Z",
-   "url": "https://m.bunjang.co.kr/products/362760938",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451037824,
    "title": "삼성 970 EVO NVMe M.2 SSD 1TB",
    "price": 198000,
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T02:32:35+09:00"
+ "collected_at": "2026-12-10T06:19:37+09:00"
 }

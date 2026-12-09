@@ -5,25 +5,25 @@
   "소니 FE 70-200mm F2.8 GM II"
  ],
  "search_totals": {
-  "소니 70-200 GM2": 34,
+  "소니 70-200 GM2": 32,
   "소니 FE 70-200mm F2.8 GM II": 7
  },
- "fetched": 41,
- "unique": 32,
- "kept": 7,
- "used_for_stats": 6,
- "excluded_new": 1,
+ "fetched": 39,
+ "unique": 30,
+ "kept": 5,
+ "used_for_stats": 5,
+ "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 25,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 2360000,
-  "mean": 2366667,
-  "p25": 2237500,
-  "p75": 2507500,
+  "count": 5,
+  "median": 2250000,
+  "mean": 2340000,
+  "p25": 2200000,
+  "p75": 2530000,
   "min": 2200000,
-  "max": 2530000
+  "max": 2530000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -36,19 +36,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 402087243,
-   "title": "신품급>소니 70-200GM2 금령2 70-200mm F2.8 GM2 SEL70200GM2",
-   "price": 2500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T13:58:57Z",
-   "url": "https://m.bunjang.co.kr/products/402087243",
-   "favorites": 17,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 272737345,
@@ -68,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T02:27:38Z",
    "url": "https://m.bunjang.co.kr/products/453575871",
-   "favorites": 9,
+   "favorites": 11,
    "tags": [
     "풀박스",
     "박스있음",
@@ -83,18 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-23T01:57:34Z",
    "url": "https://m.bunjang.co.kr/products/451483019",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402301912,
-   "title": "A급>소니 70-200GM2 70-200mm F2.8 GM OSS 금령2 SEL70200GM2",
-   "price": 2500000,
-   "status": "SELLING",
-   "updated_at": "2026-11-12T14:37:17Z",
-   "url": "https://m.bunjang.co.kr/products/402301912",
-   "favorites": 13,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -112,5 +88,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-09T01:41:33+09:00"
+ "collected_at": "2026-12-10T06:22:15+09:00"
 }
