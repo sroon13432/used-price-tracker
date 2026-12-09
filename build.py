@@ -111,8 +111,27 @@ def histogram(prices, bins=7):
     return out
 
 
-def coupang_url(query):
-    return f"https://www.coupang.com/np/search?q={quote(query)}&channel=user"
+# 쿠팡파트너스 공식 링크(간편 링크 만들기로 1건씩 생성) — data/coupang_links.json
+# 링크가 없는 모델은 같은 검색어의 쿠팡 검색 URL로 보낸다(수익 추적 없음).
+def load_partner_links():
+    p = ROOT / "data" / "coupang_links.json"
+    if not p.exists():
+        return {}
+    try:
+        return json.loads(p.read_text(encoding="utf-8")).get("links", {})
+    except (ValueError, OSError):
+        return {}
+
+
+PARTNER_LINKS = load_partner_links()
+
+
+def coupang_url(slug, query):
+    return PARTNER_LINKS.get(slug) or f"https://www.coupang.com/np/search?q={quote(query)}"
+
+
+def has_partner_link(slug):
+    return slug in PARTNER_LINKS
 
 
 def price_verdict(used_median, new_price):
@@ -627,7 +646,7 @@ def footer(P, cats=None):
 </div>
 <div class="foot-legal">
  <p><strong>가격은 매물 호가(판매 등록가)이며 실제 거래 체결가가 아닙니다.</strong> 상품 상태·구성·지역에 따라 달라질 수 있습니다.</p>
- <p>본 페이지는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다. © {SITE_NAME} · 방문자 수·리뷰·매물을 지어내지 않습니다.</p>
+ <p>이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. © {SITE_NAME} · 방문자 수·리뷰·매물을 지어내지 않습니다.</p>
 </div>
 </div></footer>
 <script src="{P}app.js?v={JS_VER}"></script>
@@ -770,7 +789,7 @@ def render_index(models, collected_at):
  </div>
  <p id="empty">조건에 맞는 기기가 없습니다. 다른 검색어를 입력해 보세요.</p>
   <p class="endnote">표시 가격은 판매 호가(등록가)이며 실제 거래 체결가가 아닙니다. 중앙값·사분위는 최근 등록된 중고 매물만으로 계산합니다.
-  본 페이지는 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다.</p>
+  이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 </div></main>
 """
     return html + footer("", cat_pairs(models))
@@ -882,13 +901,16 @@ def render_model(m, models, collected_at):
         else:
             save_html = '<div class="save none">새제품 최저가 미확인 · 중고 호가 기준</div>'
 
+    partner = has_partner_link(m["slug"])
     if new_price:
         side_note = f"새제품 최저가 {new_price:,}원 · {m['new'].get('malls') or 0}몰 · {checked_md} 확인"
     else:
         side_note = "새제품 판매처 미확인 · 쿠팡 검색으로 연결"
-    cta = (f'<a class="btn" href="{coupang_url(m["name"])}" target="_blank" '
+    disclosure = ("이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+                  if partner else "쿠팡 검색 결과 페이지로 연결됩니다.")
+    cta = (f'<a class="btn" href="{coupang_url(m["slug"], m["name"])}" target="_blank" '
            f'rel="noopener sponsored nofollow" data-partners="{PARTNERS_ID}">쿠팡에서 새제품 보기</a>'
-           f'<span class="micro">{esc(side_note)}<br>쿠팡파트너스 수수료가 발생할 수 있습니다</span>')
+           f'<span class="micro">{esc(side_note)}<br>{esc(disclosure)}</span>')
 
     # ---- 2단: 가격 기준선 (표본 3건 미만은 통계를 주장하지 않는다)
     gauge = "" if ins else gauge_html(m)
