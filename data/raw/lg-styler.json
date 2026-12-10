@@ -6,36 +6,58 @@
   "스타일러 의류관리기"
  ],
  "search_totals": {
-  "LG 스타일러": 113,
-  "엘지 스타일러": 113,
+  "LG 스타일러": 117,
+  "엘지 스타일러": 117,
   "스타일러 의류관리기": 18
  },
- "fetched": 244,
- "unique": 124,
- "kept": 78,
- "used_for_stats": 71,
+ "fetched": 254,
+ "unique": 128,
+ "kept": 81,
+ "used_for_stats": 74,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 46,
+ "dropped": 47,
  "stats": {
   "count": 70,
-  "count_before_iqr": 71,
-  "median": 700000,
-  "mean": 736414,
+  "count_before_iqr": 74,
+  "median": 670000,
+  "mean": 703271,
   "p25": 500000,
-  "p75": 900000,
+  "p75": 862500,
   "min": 200000,
-  "max": 1500000
+  "max": 1450000
  },
  "listings": [
   {
-   "pid": 458840996,
-   "title": "LG 스타일러",
-   "price": 350000,
+   "pid": 459269280,
+   "title": "LG 스타일러 오브제컬렉션",
+   "price": 900000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T01:13:17Z",
-   "url": "https://m.bunjang.co.kr/products/458840996",
-   "favorites": 1,
+   "updated_at": "2026-12-10T09:44:09Z",
+   "url": "https://m.bunjang.co.kr/products/459269280",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448134732,
+   "title": "LG 스타일러 S58BPUA s급",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T09:19:31Z",
+   "url": "https://m.bunjang.co.kr/products/448134732",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459260852,
+   "title": "LG오브제컬렉션 올 뉴 스타일러 -기사방문설치",
+   "price": 980000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T09:14:29Z",
+   "url": "https://m.bunjang.co.kr/products/459260852",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -44,8 +66,30 @@
    "title": "LG 오브제 스타일러 슈스케어",
    "price": 600000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T09:04:50Z",
+   "updated_at": "2026-12-10T06:05:07Z",
    "url": "https://m.bunjang.co.kr/products/439167536",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459166493,
+   "title": "LG 트롬 스타일러 5구",
+   "price": 590000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T03:17:37Z",
+   "url": "https://m.bunjang.co.kr/products/459166493",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458840996,
+   "title": "LG 스타일러",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T01:13:17Z",
+   "url": "https://m.bunjang.co.kr/products/458840996",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -130,28 +174,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 448134732,
-   "title": "LG 스타일러 S58BPUA s급",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T14:03:01Z",
-   "url": "https://m.bunjang.co.kr/products/448134732",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456883032,
-   "title": "LG 스타일러 오브제컬렉션 + 스티머",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T04:19:51Z",
-   "url": "https://m.bunjang.co.kr/products/456883032",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 423855286,
    "title": "중고2017 엘지 스타일러 3벌",
    "price": 330000,
@@ -231,11 +253,22 @@
   {
    "pid": 450883638,
    "title": "LG 트롬 스타일러 블랙에디션 (LG TROMM Styler)",
-   "price": 570000,
+   "price": 550000,
    "status": "SELLING",
    "updated_at": "2026-11-21T23:58:14Z",
    "url": "https://m.bunjang.co.kr/products/450883638",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451160894,
+   "title": "LG 스타일러 오브제컬렉션 슈케어 SS4RWS60E",
+   "price": 630000,
+   "status": "SELLING",
+   "updated_at": "2026-11-21T16:58:27Z",
+   "url": "https://m.bunjang.co.kr/products/451160894",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -903,5 +936,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:01:22+09:00"
+ "collected_at": "2026-12-11T06:09:41+09:00"
 }

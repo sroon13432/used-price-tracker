@@ -8,60 +8,69 @@
  "search_totals": {
   "13600K": 126,
   "i5 13600K": 15,
-  "인텔 13600K": 97
+  "인텔 13600K": 98
  },
- "fetched": 222,
+ "fetched": 231,
  "unique": 124,
- "kept": 8,
- "used_for_stats": 7,
- "excluded_new": 1,
+ "kept": 9,
+ "used_for_stats": 9,
+ "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 116,
+ "dropped": 115,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 9,
+  "count_before_iqr": 9,
   "median": 260000,
-  "mean": 299571,
-  "p25": 240000,
-  "p75": 400000,
-  "min": 235000,
+  "mean": 294667,
+  "p25": 235000,
+  "p75": 375000,
+  "min": 210000,
   "max": 432000
  },
  "listings": [
-  {
-   "pid": 457868074,
-   "title": "신품급) DDR4! 13600K + B660M박격포 WIFI D4 + 3RSYS 듀얼쿨러 화이트 + 윈도우11",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:12:15Z",
-   "url": "https://m.bunjang.co.kr/products/457868074",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
   {
    "pid": 458126756,
    "title": "보증 28.6) i5 13600K 민트급 CPU 팝니다",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T09:12:08Z",
+   "updated_at": "2026-12-10T11:21:12Z",
    "url": "https://m.bunjang.co.kr/products/458126756",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "AS/보증"
    ],
    "condition": "중고"
   },
   {
+   "pid": 459228673,
+   "title": "i5-13600K + mag b760m",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:24:13Z",
+   "url": "https://m.bunjang.co.kr/products/459228673",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459173460,
+   "title": "인텔CPU 13600KF",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T03:48:03Z",
+   "url": "https://m.bunjang.co.kr/products/459173460",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458030147,
    "title": "인텔 코어 i5-13600KF CPU",
-   "price": 235000,
+   "price": 230000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T06:07:02Z",
+   "updated_at": "2026-12-10T02:16:32Z",
    "url": "https://m.bunjang.co.kr/products/458030147",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -121,5 +130,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:47:55+09:00"
+ "collected_at": "2026-12-11T05:40:09+09:00"
 }

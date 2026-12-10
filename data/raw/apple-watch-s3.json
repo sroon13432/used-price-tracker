@@ -5,10 +5,10 @@
   "애플워치 시리즈 3"
  ],
  "search_totals": {
-  "애플워치 3": 967,
-  "애플워치 시리즈 3": 48
+  "애플워치 3": 961,
+  "애플워치 시리즈 3": 52
  },
- "fetched": 168,
+ "fetched": 172,
  "unique": 161,
  "kept": 23,
  "used_for_stats": 23,
@@ -16,14 +16,14 @@
  "excluded_variant": 0,
  "dropped": 138,
  "stats": {
-  "count": 22,
+  "count": 23,
   "count_before_iqr": 23,
   "median": 60000,
-  "mean": 64000,
-  "p25": 49500,
-  "p75": 70750,
+  "mean": 65783,
+  "p25": 48000,
+  "p75": 73000,
   "min": 40000,
-  "max": 100000
+  "max": 110000
  },
  "listings": [
   {
@@ -66,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-27T06:50:11Z",
    "url": "https://m.bunjang.co.kr/products/453066502",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "배터리효율"
    ],
@@ -75,7 +75,7 @@
   {
    "pid": 443634258,
    "title": "애플워치 시리즈3 38mm 실버 풀박스",
-   "price": 50000,
+   "price": 45000,
    "status": "SELLING",
    "updated_at": "2026-11-14T08:34:01Z",
    "url": "https://m.bunjang.co.kr/products/443634258",
@@ -291,5 +291,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:14:59+09:00"
+ "collected_at": "2026-12-11T07:28:07+09:00"
 }

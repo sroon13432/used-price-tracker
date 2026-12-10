@@ -8,19 +8,19 @@
  },
  "fetched": 35,
  "unique": 35,
- "kept": 15,
- "used_for_stats": 14,
+ "kept": 14,
+ "used_for_stats": 13,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 21,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
-  "median": 1850000,
-  "mean": 2071429,
-  "p25": 1400000,
-  "p75": 2650000,
-  "min": 900000,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 1800000,
+  "mean": 2146154,
+  "p25": 1450000,
+  "p75": 2800000,
+  "min": 1150000,
   "max": 3950000
  },
  "listings": [
@@ -29,9 +29,20 @@
    "title": "깁슨 레스폴 BFG P-90 2018년식",
    "price": 1400000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T21:58:19Z",
+   "updated_at": "2026-12-10T01:45:51Z",
    "url": "https://m.bunjang.co.kr/products/456964917",
-   "favorites": 4,
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450420699,
+   "title": "깁슨 레스폴 스튜디오 일렉기타 와인레드",
+   "price": 1800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:45:00Z",
+   "url": "https://m.bunjang.co.kr/products/450420699",
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -47,17 +58,6 @@
    "condition": "중고"
   },
   {
-   "pid": 433282931,
-   "title": "깁슨 레스폴 트리뷰트 일렉기타",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T04:40:10Z",
-   "url": "https://m.bunjang.co.kr/products/433282931",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 446962987,
    "title": "25년형 깁슨 레스폴 스튜디오 오션 블루 레스폴 일렉트릭 기타",
    "price": 1700000,
@@ -65,17 +65,6 @@
    "updated_at": "2026-12-02T00:22:24Z",
    "url": "https://m.bunjang.co.kr/products/446962987",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450420699,
-   "title": "깁슨 레스폴 스튜디오 일렉기타 와인레드",
-   "price": 2000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T05:16:18Z",
-   "url": "https://m.bunjang.co.kr/products/450420699",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -108,7 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-06T08:32:49Z",
    "url": "https://m.bunjang.co.kr/products/444998041",
-   "favorites": 19,
+   "favorites": 20,
    "tags": [
     "급처"
    ],
@@ -189,10 +178,10 @@
    "status": "SELLING",
    "updated_at": "2025-12-23T01:44:18Z",
    "url": "https://m.bunjang.co.kr/products/377792165",
-   "favorites": 37,
+   "favorites": 38,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:52:21+09:00"
+ "collected_at": "2026-12-11T07:18:21+09:00"
 }

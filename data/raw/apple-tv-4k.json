@@ -5,55 +5,33 @@
   "애플 TV 4K"
  ],
  "search_totals": {
-  "애플 TV": 25,
-  "애플 TV 4K": 11
+  "애플 TV": 26,
+  "애플 TV 4K": 12
  },
- "fetched": 36,
- "unique": 25,
- "kept": 9,
- "used_for_stats": 8,
+ "fetched": 38,
+ "unique": 26,
+ "kept": 10,
+ "used_for_stats": 9,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 16,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 8,
+  "count": 8,
+  "count_before_iqr": 9,
   "median": 150000,
-  "mean": 154714,
-  "p25": 150000,
-  "p75": 159000,
+  "mean": 151625,
+  "p25": 149000,
+  "p75": 150000,
   "min": 145000,
   "max": 170000
  },
  "listings": [
   {
-   "pid": 451028358,
-   "title": "Apple TV 4K 애플티비 2세대 32GB A2169 17만에 팝니다",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:08:17Z",
-   "url": "https://m.bunjang.co.kr/products/451028358",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450224767,
-   "title": "애플 tv 4k 3세대 이더넷 128",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:07:10Z",
-   "url": "https://m.bunjang.co.kr/products/450224767",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458895309,
    "title": "애플TV 4K 2세대 A2169 FXYH",
-   "price": 159000,
+   "price": 149000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T05:13:21Z",
+   "updated_at": "2026-12-10T14:24:41Z",
    "url": "https://m.bunjang.co.kr/products/458895309",
    "favorites": 0,
    "tags": [],
@@ -62,11 +40,44 @@
   {
    "pid": 458894201,
    "title": "애플TV 4K 2세대 A2169 GYC5",
-   "price": 159000,
+   "price": 149000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T05:08:54Z",
+   "updated_at": "2026-12-10T14:24:34Z",
    "url": "https://m.bunjang.co.kr/products/458894201",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444414358,
+   "title": "애플 TV 4K 2세대 32g",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T01:22:54Z",
+   "url": "https://m.bunjang.co.kr/products/444414358",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450224767,
+   "title": "애플 tv 4k 3세대 이더넷 128",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T23:52:39Z",
+   "url": "https://m.bunjang.co.kr/products/450224767",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451028358,
+   "title": "Apple TV 4K 애플티비 2세대 32GB A2169 17만에 팝니다",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T07:08:17Z",
+   "url": "https://m.bunjang.co.kr/products/451028358",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -134,5 +145,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T08:07:07+09:00"
+ "collected_at": "2026-12-11T08:07:12+09:00"
 }

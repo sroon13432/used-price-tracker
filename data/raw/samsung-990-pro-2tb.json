@@ -6,25 +6,25 @@
   "990 pro 2tb nvme"
  ],
  "search_totals": {
-  "990 PRO 2TB": 32,
+  "990 PRO 2TB": 29,
   "삼성 990프로 2테라": 0,
-  "990 pro 2tb nvme": 19
+  "990 pro 2tb nvme": 16
  },
- "fetched": 51,
- "unique": 32,
- "kept": 14,
- "used_for_stats": 10,
+ "fetched": 45,
+ "unique": 29,
+ "kept": 13,
+ "used_for_stats": 9,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 16,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 10,
-  "median": 480000,
-  "mean": 508333,
-  "p25": 460000,
+  "count": 8,
+  "count_before_iqr": 9,
+  "median": 512500,
+  "mean": 515500,
+  "p25": 455000,
   "p75": 550000,
-  "min": 420000,
+  "min": 449000,
   "max": 630000
  },
  "listings": [
@@ -33,7 +33,7 @@
    "title": "(새제품) 삼성 990PRO 2TB 판매합니다",
    "price": 680000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T11:59:30Z",
+   "updated_at": "2026-12-10T20:35:38Z",
    "url": "https://m.bunjang.co.kr/products/448068537",
    "favorites": 3,
    "tags": [
@@ -42,35 +42,24 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458827811,
-   "title": "삼성 990 PRO with Heatsink M.2 SSD 2TB",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T23:47:37Z",
-   "url": "https://m.bunjang.co.kr/products/458827811",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456991151,
-   "title": "삼성 990 PRO 2TB M.2 NVMe SSD",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T10:09:46Z",
-   "url": "https://m.bunjang.co.kr/products/456991151",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457209238,
    "title": "삼성 990 pro m2 nvme 2tb 팝니다",
    "price": 475000,
    "status": "SELLING",
-   "updated_at": "2026-12-06T23:16:04Z",
+   "updated_at": "2026-12-10T00:36:29Z",
    "url": "https://m.bunjang.co.kr/products/457209238",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459132547,
+   "title": "990pro ssd 2tb 크리스탈디스크 92%",
+   "price": 449000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:21:15Z",
+   "url": "https://m.bunjang.co.kr/products/459132547",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -138,7 +127,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T00:59:00Z",
    "url": "https://m.bunjang.co.kr/products/455994293",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
@@ -191,5 +180,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:47:55+09:00"
+ "collected_at": "2026-12-11T05:40:09+09:00"
 }

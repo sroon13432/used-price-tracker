@@ -6,22 +6,22 @@
   "액션5프로"
  ],
  "search_totals": {
-  "오즈모 액션 5 프로": 22,
+  "오즈모 액션 5 프로": 21,
   "DJI Action 5 Pro": 1,
-  "액션5프로": 43
+  "액션5프로": 42
  },
- "fetched": 66,
- "unique": 43,
+ "fetched": 64,
+ "unique": 42,
  "kept": 20,
  "used_for_stats": 20,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 22,
  "stats": {
   "count": 20,
   "count_before_iqr": 20,
   "median": 465000,
-  "mean": 477100,
+  "mean": 476100,
   "p25": 405000,
   "p75": 550000,
   "min": 342000,
@@ -29,13 +29,35 @@
  },
  "listings": [
   {
+   "pid": 459397932,
+   "title": "DJI 오즈모 액션 5 프로 어드벤처 콤보 판매합니다.",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T17:54:43Z",
+   "url": "https://m.bunjang.co.kr/products/459397932",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459313742,
+   "title": "오즈모 액션 5 프로 본체 + 각종 액세사리",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T12:07:02Z",
+   "url": "https://m.bunjang.co.kr/products/459313742",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458302639,
    "title": "케어 28년 DJI 오즈모 액션 5 프로 어드벤처 콤보",
    "price": 490000,
    "status": "SELLING",
    "updated_at": "2026-12-09T09:26:47Z",
    "url": "https://m.bunjang.co.kr/products/458302639",
-   "favorites": 3,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -55,35 +77,13 @@
    "condition": "중고"
   },
   {
-   "pid": 457409429,
-   "title": "DJI 오즈모 액션 5 프로",
-   "price": 399999,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T08:18:47Z",
-   "url": "https://m.bunjang.co.kr/products/457409429",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456913928,
    "title": "오즈모액션5프로+보조베터리거치대 s급",
    "price": 460000,
    "status": "SELLING",
    "updated_at": "2026-12-04T06:12:35Z",
    "url": "https://m.bunjang.co.kr/products/456913928",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451593237,
-   "title": "DJI 오즈모 액션 5 Pro 판매합니다.",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T15:47:14Z",
-   "url": "https://m.bunjang.co.kr/products/451593237",
-   "favorites": 20,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -94,7 +94,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-07T18:11:22Z",
    "url": "https://m.bunjang.co.kr/products/446711043",
-   "favorites": 6,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -256,5 +256,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:57:37+09:00"
+ "collected_at": "2026-12-11T05:49:43+09:00"
 }

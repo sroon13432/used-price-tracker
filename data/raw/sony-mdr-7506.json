@@ -5,25 +5,25 @@
   "소니 MDR-7506"
  ],
  "search_totals": {
-  "소니 7506": 11,
-  "소니 MDR-7506": 11
+  "소니 7506": 10,
+  "소니 MDR-7506": 10
  },
- "fetched": 22,
- "unique": 11,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 20,
+ "unique": 10,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 95000,
-  "mean": 89167,
-  "p25": 71250,
-  "p75": 102500,
+  "count": 5,
+  "median": 90000,
+  "mean": 85000,
+  "p25": 60000,
+  "p75": 100000,
   "min": 60000,
-  "max": 110000
+  "max": 100000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -57,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T09:38:03Z",
    "url": "https://m.bunjang.co.kr/products/455162109",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -69,17 +69,6 @@
    "updated_at": "2026-11-28T21:05:07Z",
    "url": "https://m.bunjang.co.kr/products/454511969",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451781990,
-   "title": "소니 mdr-7506",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-11-24T03:14:21Z",
-   "url": "https://m.bunjang.co.kr/products/451781990",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -106,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:27:33+09:00"
+ "collected_at": "2026-12-11T06:48:49+09:00"
 }

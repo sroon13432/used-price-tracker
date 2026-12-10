@@ -4,20 +4,20 @@
   "차박 매트"
  ],
  "search_totals": {
-  "차박 매트": 102
+  "차박 매트": 100
  },
- "fetched": 103,
- "unique": 102,
+ "fetched": 100,
+ "unique": 100,
  "kept": 56,
  "used_for_stats": 50,
  "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 46,
+ "dropped": 44,
  "stats": {
   "count": 50,
   "count_before_iqr": 50,
   "median": 82500,
-  "mean": 118946,
+  "mean": 118846,
   "p25": 55925,
   "p75": 200000,
   "min": 40000,
@@ -25,14 +25,38 @@
  },
  "listings": [
   {
+   "pid": 414467662,
+   "title": "차박 평탄화 매트",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:25:23Z",
+   "url": "https://m.bunjang.co.kr/products/414467662",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 237718254,
    "title": "차박매트 카라반 평탄화매트",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T04:17:10Z",
+   "updated_at": "2026-12-10T06:28:24Z",
    "url": "https://m.bunjang.co.kr/products/237718254",
    "favorites": 4,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443361825,
+   "title": "에어박스 차박매트",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T04:32:09Z",
+   "url": "https://m.bunjang.co.kr/products/443361825",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
    "condition": "중고"
   },
   {
@@ -84,30 +108,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 414467662,
-   "title": "차박 평탄화 매트",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T07:46:51Z",
-   "url": "https://m.bunjang.co.kr/products/414467662",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443361825,
-   "title": "에어박스 차박매트",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T03:29:20Z",
-   "url": "https://m.bunjang.co.kr/products/443361825",
-   "favorites": 0,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
   },
   {
    "pid": 410062151,
@@ -657,5 +657,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:54:29+09:00"
+ "collected_at": "2026-12-11T07:47:39+09:00"
 }

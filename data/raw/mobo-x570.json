@@ -5,35 +5,46 @@
   "X570 메인보드"
  ],
  "search_totals": {
-  "X570": 444,
-  "X570 메인보드": 9
+  "X570": 445,
+  "X570 메인보드": 8
  },
- "fetched": 129,
+ "fetched": 128,
  "unique": 118,
- "kept": 15,
- "used_for_stats": 15,
+ "kept": 14,
+ "used_for_stats": 14,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 103,
+ "dropped": 104,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
-  "median": 150000,
-  "mean": 197033,
-  "p25": 125000,
-  "p75": 275000,
-  "min": 70000,
+  "count": 14,
+  "count_before_iqr": 14,
+  "median": 200000,
+  "mean": 206107,
+  "p25": 135500,
+  "p75": 281250,
+  "min": 79500,
   "max": 328000
  },
  "listings": [
   {
-   "pid": 441270133,
-   "title": "ASUS RX570 8G입니다",
-   "price": 70000,
+   "pid": 457198446,
+   "title": "amd 5600g cpu + 긱바 x570 aorus elite m/b + 커세어 수냉쿨러",
+   "price": 275000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T17:12:32Z",
-   "url": "https://m.bunjang.co.kr/products/441270133",
-   "favorites": 8,
+   "updated_at": "2026-12-10T10:03:15Z",
+   "url": "https://m.bunjang.co.kr/products/457198446",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408109564,
+   "title": "ASUS.RX570.4gb 팜",
+   "price": 79500,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T03:38:19Z",
+   "url": "https://m.bunjang.co.kr/products/408109564",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -45,28 +56,6 @@
    "updated_at": "2026-12-09T13:37:52Z",
    "url": "https://m.bunjang.co.kr/products/459053198",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457198446,
-   "title": "amd 5600g cpu + 긱바 x570 aorus elite m/b + 커세어 수냉쿨러",
-   "price": 275000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:31:29Z",
-   "url": "https://m.bunjang.co.kr/products/457198446",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408109564,
-   "title": "ASUS.RX570.4gb 팜",
-   "price": 79500,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:39:16Z",
-   "url": "https://m.bunjang.co.kr/products/408109564",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -110,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-25T13:01:24Z",
    "url": "https://m.bunjang.co.kr/products/355131713",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -192,5 +181,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:02:22+09:00"
+ "collected_at": "2026-12-11T07:28:07+09:00"
 }

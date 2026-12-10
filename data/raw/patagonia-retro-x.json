@@ -5,45 +5,355 @@
   "파타고니아 레트로 X 플리스"
  ],
  "search_totals": {
-  "파타고니아 레트로X": 526,
-  "파타고니아 레트로 X 플리스": 438
+  "파타고니아 레트로X": 528,
+  "파타고니아 레트로 X 플리스": 444
  },
- "fetched": 106,
- "unique": 106,
- "kept": 65,
- "used_for_stats": 62,
- "excluded_new": 3,
+ "fetched": 240,
+ "unique": 239,
+ "kept": 143,
+ "used_for_stats": 138,
+ "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 41,
+ "dropped": 96,
  "stats": {
-  "count": 60,
-  "count_before_iqr": 62,
-  "median": 150000,
-  "mean": 182483,
-  "p25": 121750,
-  "p75": 247500,
-  "min": 95000,
-  "max": 409000
+  "count": 135,
+  "count_before_iqr": 138,
+  "median": 160000,
+  "mean": 180792,
+  "p25": 127000,
+  "p75": 230000,
+  "min": 90000,
+  "max": 400000
  },
  "listings": [
   {
-   "pid": 432676059,
-   "title": "파타고니아 레트로X 베이비 3T + 소장용 파타고니아스티커2장(문의X)",
-   "price": 120000,
+   "pid": 396664442,
+   "title": "파타고니아 클래식 레트로X 자켓 내츄럴 L",
+   "price": 159000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T21:06:20Z",
-   "url": "https://m.bunjang.co.kr/products/432676059",
+   "updated_at": "2026-12-10T17:31:15Z",
+   "url": "https://m.bunjang.co.kr/products/396664442",
+   "favorites": 36,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445616262,
+   "title": "파타고니아 레트로x 클래식 L사이즈",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T16:46:23Z",
+   "url": "https://m.bunjang.co.kr/products/445616262",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458887794,
+   "title": "파타고니아 레트로 x 플리스 자켓",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T16:40:22Z",
+   "url": "https://m.bunjang.co.kr/products/458887794",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 451984107,
-   "title": "(새상품) 파타고니아 레트로X 후리스",
-   "price": 139000,
+   "pid": 459388056,
+   "title": "파타고니아 레트로x 레드",
+   "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T19:36:27Z",
-   "url": "https://m.bunjang.co.kr/products/451984107",
+   "updated_at": "2026-12-10T16:15:37Z",
+   "url": "https://m.bunjang.co.kr/products/459388056",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452221579,
+   "title": "새상품급) 파타고니아 레트로X 후리스M",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T15:17:05Z",
+   "url": "https://m.bunjang.co.kr/products/452221579",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 445920384,
+   "title": "L)빈티지 파타고니아 파일플리스 레트로x 99년도",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T14:37:30Z",
+   "url": "https://m.bunjang.co.kr/products/445920384",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459363552,
+   "title": "파타고니아 레트로 X 플리스 자켓",
+   "price": 148000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T14:30:57Z",
+   "url": "https://m.bunjang.co.kr/products/459363552",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459356511,
+   "title": "파타고니아 정품 레트로x 플리스 블랙 자켓 xs",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T14:07:24Z",
+   "url": "https://m.bunjang.co.kr/products/459356511",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413603403,
+   "title": "파타고니아 레트로x 밀리터리 카모 후리스 s",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T13:36:30Z",
+   "url": "https://m.bunjang.co.kr/products/413603403",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459191380,
+   "title": "파타고니아 맨즈 클래식 레트로X 후리스 베스트 조끼 내추럴 L",
+   "price": 98000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T13:30:59Z",
+   "url": "https://m.bunjang.co.kr/products/459191380",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437534522,
+   "title": "파타고니아 클래식 레트로X 자켓 뉴 네이비 왁스 레드",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T13:30:55Z",
+   "url": "https://m.bunjang.co.kr/products/437534522",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442428554,
+   "title": "파타고니아 레트로x L",
+   "price": 189000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T13:21:14Z",
+   "url": "https://m.bunjang.co.kr/products/442428554",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444812195,
+   "title": "파타고니아 클래식 레트로X 카디건 FA13 이단아스팔트 M사이즈",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T13:15:17Z",
+   "url": "https://m.bunjang.co.kr/products/444812195",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457092552,
+   "title": "파타고니아 클래식 레트로X 플리스 자켓 다크 내츄럴 W 베이슨 그린",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T12:54:43Z",
+   "url": "https://m.bunjang.co.kr/products/457092552",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452841706,
+   "title": "파타고니아 클래식 레트로X 플리스 자켓 S",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T12:34:44Z",
+   "url": "https://m.bunjang.co.kr/products/452841706",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 388991127,
+   "title": "[XL]파타고니아 레트로x 파일플리스 99년도 빈티지",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:42:16Z",
+   "url": "https://m.bunjang.co.kr/products/388991127",
+   "favorites": 27,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446300390,
+   "title": "XL)파타고니아 레트로x 테디베어 브라운 플리스",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:42:14Z",
+   "url": "https://m.bunjang.co.kr/products/446300390",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 378024223,
+   "title": "파타고니아 레트로X 플리스 집업",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:41:47Z",
+   "url": "https://m.bunjang.co.kr/products/378024223",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450091542,
+   "title": "XL) 파타고니아 레트로X 모하비카키",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:15:28Z",
+   "url": "https://m.bunjang.co.kr/products/450091542",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 399921032,
+   "title": "[M]파타고니아 클래식 레트로 X 플리스 베스트",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:05:33Z",
+   "url": "https://m.bunjang.co.kr/products/399921032",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444291908,
+   "title": "파타고니아 레트로 X 파일 플리스 자켓 (105-110)",
+   "price": 168000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T10:14:20Z",
+   "url": "https://m.bunjang.co.kr/products/444291908",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455806135,
+   "title": "파타고니아 클래식 레트로X 자켓 씨버드 그레이",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T10:08:12Z",
+   "url": "https://m.bunjang.co.kr/products/455806135",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455819515,
+   "title": "파타고니아 레트로X 베스트 카모",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T10:01:30Z",
+   "url": "https://m.bunjang.co.kr/products/455819515",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448276830,
+   "title": "파타고니아 레트로x 플리스",
+   "price": 153000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T09:48:57Z",
+   "url": "https://m.bunjang.co.kr/products/448276830",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459252880,
+   "title": "파타고니아) XL 남자 레트로X 플리스베스트 / 왕눈이샵",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:46:50Z",
+   "url": "https://m.bunjang.co.kr/products/459252880",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459252700,
+   "title": "[S] 파타고니아 레트로X 플리스 자켓 블랙",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:46:12Z",
+   "url": "https://m.bunjang.co.kr/products/459252700",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442212377,
+   "title": "파타고니아 레트로x 누보그린 L사이즈 플리스 후리스",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:38:52Z",
+   "url": "https://m.bunjang.co.kr/products/442212377",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454943745,
+   "title": "[GD 착용] 파타고니아 클래식 레트로X 후리스 자켓 L",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:14:13Z",
+   "url": "https://m.bunjang.co.kr/products/454943745",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 398198603,
+   "title": "파타고니아 레트로X 플리스 후리스 여성",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:27:14Z",
+   "url": "https://m.bunjang.co.kr/products/398198603",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459223048,
+   "title": "[새상품] 2015FW 파타고니아 레트로X 자켓 맨즈 S사이즈(95~100) made in colombia",
+   "price": 159000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:04:53Z",
+   "url": "https://m.bunjang.co.kr/products/459223048",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
@@ -51,24 +361,200 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 439886359,
-   "title": "파타고니아 클래식 레트로X 플리스 자켓 포에버 그레이",
-   "price": 270000,
+   "pid": 390180547,
+   "title": "파타고니아 레트로X S사이즈",
+   "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T18:21:37Z",
-   "url": "https://m.bunjang.co.kr/products/439886359",
+   "updated_at": "2026-12-10T06:51:11Z",
+   "url": "https://m.bunjang.co.kr/products/390180547",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445136800,
+   "title": "[2XL]파타고니아 클래식 레트로X 플리스 자켓 파정 DNBG 베이슨 그린(올리브)",
+   "price": 259000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T06:33:44Z",
+   "url": "https://m.bunjang.co.kr/products/445136800",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449157880,
+   "title": "파타고니아 클래식 레트로X 후리스 재킷",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T06:10:37Z",
+   "url": "https://m.bunjang.co.kr/products/449157880",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451066256,
+   "title": "파타고니아 여성 클래식 레트로x 펀델 풀집업 자켓/xs 한정판",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T05:34:53Z",
+   "url": "https://m.bunjang.co.kr/products/451066256",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439875660,
+   "title": "빈티지 파타고니아 신칠라 레트로X retrox 자켓 그레이 XL",
+   "price": 209000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T05:18:25Z",
+   "url": "https://m.bunjang.co.kr/products/439875660",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457414570,
+   "title": "파타고니아 레트로X 모하비 색상 L사이즈",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T04:26:24Z",
+   "url": "https://m.bunjang.co.kr/products/457414570",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458662550,
+   "title": "파타고니아 레트로 X 플리스 자켓 베이지",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T03:15:57Z",
+   "url": "https://m.bunjang.co.kr/products/458662550",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445934801,
+   "title": "파타고니아 클래식 레트로X 자켓 내츄럴 L",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T02:31:05Z",
+   "url": "https://m.bunjang.co.kr/products/445934801",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455503474,
+   "title": "파타고니아 레트로X 플리스 자켓 M사이즈",
+   "price": 126000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T02:20:45Z",
+   "url": "https://m.bunjang.co.kr/products/455503474",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458676158,
+   "title": "파타고니아 루즈핏 클래식 레트로 X 플리스 자켓",
+   "price": 138000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T02:11:51Z",
+   "url": "https://m.bunjang.co.kr/products/458676158",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 324856085,
+   "title": "정품/M) 파타고니아 레트로x 플리스자켓 펠리컨 골드",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T02:09:38Z",
+   "url": "https://m.bunjang.co.kr/products/324856085",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447701792,
+   "title": "파타고니아 레트로X 내츄럴 L",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T01:40:52Z",
+   "url": "https://m.bunjang.co.kr/products/447701792",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451242992,
+   "title": "파타고니아 레트로x",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:54:55Z",
+   "url": "https://m.bunjang.co.kr/products/451242992",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456130645,
+   "title": "파타고니아 플리스 자켓 양털 펠리컨 레트로 x m 100 후리스 신칠라",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:44:59Z",
+   "url": "https://m.bunjang.co.kr/products/456130645",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434364742,
+   "title": "[M] 파타고니아 레트로x 후리스 자켓 누보그린 / 플리스 NUVG 블루",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:38:07Z",
+   "url": "https://m.bunjang.co.kr/products/434364742",
    "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 396664442,
-   "title": "파타고니아 클래식 레트로X 자켓 내츄럴 L",
-   "price": 159000,
+   "pid": 457533091,
+   "title": "파타고니아 클래식 레트로x 플리스 자켓",
+   "price": 160000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T18:09:12Z",
-   "url": "https://m.bunjang.co.kr/products/396664442",
-   "favorites": 36,
+   "updated_at": "2026-12-10T00:25:52Z",
+   "url": "https://m.bunjang.co.kr/products/457533091",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442314509,
+   "title": "00s  파타고니아 구형 Usa 레트로X 딥파일 빈티지 잉크블루 M사이즈(국내100)",
+   "price": 252000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T23:29:32Z",
+   "url": "https://m.bunjang.co.kr/products/442314509",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455849895,
+   "title": "파타고니아 레트로X 조끼 베스트 M사이즈",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T22:28:52Z",
+   "url": "https://m.bunjang.co.kr/products/455849895",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -90,62 +576,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T16:31:49Z",
    "url": "https://m.bunjang.co.kr/products/459096293",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446300390,
-   "title": "XL)파타고니아 레트로x 테디베어 브라운 플리스",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T14:21:17Z",
-   "url": "https://m.bunjang.co.kr/products/446300390",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413603403,
-   "title": "파타고니아 레트로x 밀리터리 카모 후리스 s",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T14:09:43Z",
-   "url": "https://m.bunjang.co.kr/products/413603403",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402568794,
-   "title": "파타고니아 레트로x 정품 네츄럴 s사이즈",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T13:59:06Z",
-   "url": "https://m.bunjang.co.kr/products/402568794",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445616262,
-   "title": "파타고니아 레트로x 클래식 L사이즈",
-   "price": 195000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T13:16:29Z",
-   "url": "https://m.bunjang.co.kr/products/445616262",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445920384,
-   "title": "L)빈티지 파타고니아 파일플리스 레트로x 99년도",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T12:26:36Z",
-   "url": "https://m.bunjang.co.kr/products/445920384",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -161,17 +592,6 @@
    "condition": "중고"
   },
   {
-   "pid": 373475953,
-   "title": "파타고니아 레트로x 퍼플",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T11:44:02Z",
-   "url": "https://m.bunjang.co.kr/products/373475953",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 449944877,
    "title": "[S] Patagonia 파타고니아 페더 그레이 레트로X 플리스 후리스 자켓",
    "price": 120000,
@@ -179,17 +599,6 @@
    "updated_at": "2026-12-09T11:35:22Z",
    "url": "https://m.bunjang.co.kr/products/449944877",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408271750,
-   "title": "파타고니아 레트로x 베스트 m",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T11:28:10Z",
-   "url": "https://m.bunjang.co.kr/products/408271750",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -205,83 +614,6 @@
    "condition": "중고"
   },
   {
-   "pid": 444812195,
-   "title": "파타고니아 클래식 레트로X 카디건 FA13 이단아스팔트 M사이즈",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T10:31:51Z",
-   "url": "https://m.bunjang.co.kr/products/444812195",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457414570,
-   "title": "파타고니아 레트로X 모하비 색상 L사이즈",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T10:28:30Z",
-   "url": "https://m.bunjang.co.kr/products/457414570",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392262540,
-   "title": "파타고니아 레트로x 자켓 블랙 M",
-   "price": 225000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T10:16:12Z",
-   "url": "https://m.bunjang.co.kr/products/392262540",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442314509,
-   "title": "00s  파타고니아 구형 Usa 레트로X 딥파일 빈티지 잉크블루 M사이즈(국내100)",
-   "price": 252000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:55:10Z",
-   "url": "https://m.bunjang.co.kr/products/442314509",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448276830,
-   "title": "파타고니아 레트로x 플리스",
-   "price": 155000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:34:33Z",
-   "url": "https://m.bunjang.co.kr/products/448276830",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449550606,
-   "title": "파타고니아 쉴드 레트로X 풀오버 우먼",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:08:54Z",
-   "url": "https://m.bunjang.co.kr/products/449550606",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 244902598,
-   "title": "파타고니아 레트로X 레전드 그린 S 사이즈 (극미중고)",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:46:56Z",
-   "url": "https://m.bunjang.co.kr/products/244902598",
-   "favorites": 34,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457381243,
    "title": "파타고니아 클래식 레트로X 플리스 자켓 스모더 블루",
    "price": 409000,
@@ -293,28 +625,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458662550,
-   "title": "파타고니아 레트로 X 플리스 자켓 베이지",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:40:45Z",
-   "url": "https://m.bunjang.co.kr/products/458662550",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 388991127,
-   "title": "[XL]파타고니아 레트로x 파일플리스 99년도 빈티지",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:30:29Z",
-   "url": "https://m.bunjang.co.kr/products/388991127",
-   "favorites": 27,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 435591584,
    "title": "파타고니아 레트로 x 펠리컨 그린 플리스 후리스 자켓 신칠라 클래식",
    "price": 200000,
@@ -322,28 +632,6 @@
    "updated_at": "2026-12-09T07:24:34Z",
    "url": "https://m.bunjang.co.kr/products/435591584",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442428554,
-   "title": "파타고니아 레트로x L",
-   "price": 189000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T06:25:06Z",
-   "url": "https://m.bunjang.co.kr/products/442428554",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450091542,
-   "title": "XL) 파타고니아 레트로X 모하비카키",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T06:15:07Z",
-   "url": "https://m.bunjang.co.kr/products/450091542",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -370,74 +658,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458887794,
-   "title": "파타고니아 레트로 x 플리스 자켓",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T04:42:49Z",
-   "url": "https://m.bunjang.co.kr/products/458887794",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 398198603,
-   "title": "파타고니아 레트로X 플리스 후리스 여성",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T04:27:20Z",
-   "url": "https://m.bunjang.co.kr/products/398198603",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454943745,
-   "title": "[GD 착용] 파타고니아 클래식 레트로X 후리스 자켓 L",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T04:04:45Z",
-   "url": "https://m.bunjang.co.kr/products/454943745",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458878680,
-   "title": "[새상품] 2015FW 파타고니아 레트로X 자켓 맨즈 S사이즈(95~100) made in colombia",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T04:04:07Z",
-   "url": "https://m.bunjang.co.kr/products/458878680",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 448379122,
-   "title": "파타고니아 레트로 레트로X 애쉬탄 플리스 M",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T04:02:59Z",
-   "url": "https://m.bunjang.co.kr/products/448379122",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445934801,
-   "title": "파타고니아 클래식 레트로X 자켓 내츄럴 L",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T02:32:12Z",
-   "url": "https://m.bunjang.co.kr/products/445934801",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458168881,
    "title": "파타고니아 레트로 X 후리스 플리스 자켓 블랙 L 업그레이드버전 새상품",
    "price": 325000,
@@ -451,61 +671,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 434364742,
-   "title": "[M] 파타고니아 레트로x 후리스 자켓 누보그린 / 플리스 NUVG 블루",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T00:50:00Z",
-   "url": "https://m.bunjang.co.kr/products/434364742",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433900335,
-   "title": "[XL]파타고니아 클래식 레트로X 후리스 자켓 씨버드 그레이",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T23:56:57Z",
-   "url": "https://m.bunjang.co.kr/products/433900335",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451066256,
-   "title": "파타고니아 여성 클래식 레트로x 펀델 풀집업 자켓/xs 한정판",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T23:36:43Z",
-   "url": "https://m.bunjang.co.kr/products/451066256",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437491943,
-   "title": "[파타고니아] 레트로X 플리스 여성용 S",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T22:41:54Z",
-   "url": "https://m.bunjang.co.kr/products/437491943",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439064025,
-   "title": "파타고니아 클래식 레트로X 베스트 내츄럴",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T21:42:00Z",
-   "url": "https://m.bunjang.co.kr/products/439064025",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458806997,
    "title": "2011 파타고니아 클래식 레트로 X 플리스 자켓 다크 그레이 M",
    "price": 480000,
@@ -517,13 +682,13 @@
    "condition": "중고"
   },
   {
-   "pid": 399921032,
-   "title": "[M]파타고니아 클래식 레트로 X 플리스 베스트",
+   "pid": 452457882,
+   "title": "파타고니아 레트로X 여성 M",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T13:48:38Z",
-   "url": "https://m.bunjang.co.kr/products/399921032",
-   "favorites": 11,
+   "updated_at": "2026-12-08T16:13:33Z",
+   "url": "https://m.bunjang.co.kr/products/452457882",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -539,23 +704,23 @@
    "condition": "중고"
   },
   {
+   "pid": 453462018,
+   "title": "파타고니아 클래식 레트로X 내츄럴 XS",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T12:08:08Z",
+   "url": "https://m.bunjang.co.kr/products/453462018",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458688596,
    "title": "파타고니아 쉘드 레트로X 풀오버 플리스 S",
    "price": 130000,
    "status": "SELLING",
    "updated_at": "2026-12-08T11:13:25Z",
    "url": "https://m.bunjang.co.kr/products/458688596",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458676158,
-   "title": "파타고니아 루즈핏 클래식 레트로 X 플리스 자켓",
-   "price": 138000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T10:40:17Z",
-   "url": "https://m.bunjang.co.kr/products/458676158",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -572,13 +737,46 @@
    "condition": "중고"
   },
   {
+   "pid": 456846772,
+   "title": "파타고니아 레트로X후디 XL 카키",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T06:20:40Z",
+   "url": "https://m.bunjang.co.kr/products/456846772",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448933745,
+   "title": "파타고니아 레트로 X 플리스 자켓 105사이즈",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T02:40:23Z",
+   "url": "https://m.bunjang.co.kr/products/448933745",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458165929,
    "title": "(남자L사이즈) 파타고니아 레트로X 플리스 자켓 XL 그레이",
    "price": 140000,
    "status": "SELLING",
    "updated_at": "2026-12-08T00:05:21Z",
    "url": "https://m.bunjang.co.kr/products/458165929",
-   "favorites": 2,
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455569857,
+   "title": "파타고니아 클래식 레트로X 자켓 펠리컨 다크 보레알리스 그린",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T16:20:46Z",
+   "url": "https://m.bunjang.co.kr/products/455569857",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -594,6 +792,17 @@
    "condition": "중고"
   },
   {
+   "pid": 448127608,
+   "title": "파타고니아 레트로X M/100",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T14:41:11Z",
+   "url": "https://m.bunjang.co.kr/products/448127608",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458382390,
    "title": "파타고니아 루즈핏 클래식 레트로 X 플리스 자켓 뉴 네이비 왁스레드",
    "price": 250000,
@@ -605,13 +814,92 @@
    "condition": "중고"
   },
   {
+   "pid": 457885725,
+   "title": "파타고니아 클래식 레트로X 플리스 자켓 다크 내츄럴 XXL",
+   "price": 235000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T09:00:56Z",
+   "url": "https://m.bunjang.co.kr/products/457885725",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455754896,
+   "title": "파타고니아 레트로X",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T05:57:27Z",
+   "url": "https://m.bunjang.co.kr/products/455754896",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456279497,
+   "title": "파타고니아 클래식 레트로X 플리스 자켓 내츄럴 S",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T03:51:35Z",
+   "url": "https://m.bunjang.co.kr/products/456279497",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458076156,
+   "title": "[새상품급] 파타고니아 레트로X 여성용L",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T14:26:12Z",
+   "url": "https://m.bunjang.co.kr/products/458076156",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 382561827,
+   "title": "파타고니아 클래식 레트로X 플리스 자켓",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T13:52:52Z",
+   "url": "https://m.bunjang.co.kr/products/382561827",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458019624,
    "title": "파타고니아 레트로X 후리스",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-06T12:54:33Z",
    "url": "https://m.bunjang.co.kr/products/458019624",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455085424,
+   "title": "파타고니아 레트로x 씨버드그레이 M",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T11:58:13Z",
+   "url": "https://m.bunjang.co.kr/products/455085424",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 356702530,
+   "title": "파타고니아 레트로x",
+   "price": 108000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T11:23:30Z",
+   "url": "https://m.bunjang.co.kr/products/356702530",
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -627,6 +915,116 @@
    "condition": "중고"
   },
   {
+   "pid": 457905896,
+   "title": "[S](여성용)파타고니아 레트로x 자켓 아이보리&레드",
+   "price": 119900,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T09:20:27Z",
+   "url": "https://m.bunjang.co.kr/products/457905896",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457842130,
+   "title": "00s 파타고니아 레트로x 딥파일 자켓",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T07:10:23Z",
+   "url": "https://m.bunjang.co.kr/products/457842130",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457811659,
+   "title": "파타고니아 레트로X 패턴 플리스 자켓 M",
+   "price": 98000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T06:08:53Z",
+   "url": "https://m.bunjang.co.kr/products/457811659",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446607152,
+   "title": "파타고니아 펠리컨 레트로 x 플리스 양털 신칠라 자켓 점퍼",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T05:37:05Z",
+   "url": "https://m.bunjang.co.kr/products/446607152",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457533444,
+   "title": "파타고니아레트로x자켓",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T02:30:16Z",
+   "url": "https://m.bunjang.co.kr/products/457533444",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456127658,
+   "title": "파타고니아 레트로X 플리스 자켓 베이지",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T10:13:42Z",
+   "url": "https://m.bunjang.co.kr/products/456127658",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436676568,
+   "title": "파타고니아 레트로X 플리스 베스트",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T08:42:07Z",
+   "url": "https://m.bunjang.co.kr/products/436676568",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446211442,
+   "title": "[S] 파타고니아 레트로 X 플리스 자켓 그린",
+   "price": 198000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T03:58:08Z",
+   "url": "https://m.bunjang.co.kr/products/446211442",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457059778,
+   "title": "파타고니아 레트로x m",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T13:11:44Z",
+   "url": "https://m.bunjang.co.kr/products/457059778",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 362460572,
+   "title": "파타고니아 레트로X 플리스 베스트",
+   "price": 127000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T10:26:04Z",
+   "url": "https://m.bunjang.co.kr/products/362460572",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 440597509,
    "title": "파타고니아 레트로 X 플리스 자켓",
    "price": 127000,
@@ -634,6 +1032,61 @@
    "updated_at": "2026-12-04T10:25:45Z",
    "url": "https://m.bunjang.co.kr/products/440597509",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456977748,
+   "title": "파타고니아 클래식 레트로x자켓색상:내추럴사이즈:xl실측사이즈: 어깨 라인없음.가슴66 총장71 팔길이86",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T09:38:02Z",
+   "url": "https://m.bunjang.co.kr/products/456977748",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456901325,
+   "title": "파타고니아 클래식 레트로X 플리스 자켓 S889",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T05:26:54Z",
+   "url": "https://m.bunjang.co.kr/products/456901325",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433712371,
+   "title": "(R3)파타고니아 레트로 X 플리스 자켓 M",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T04:35:36Z",
+   "url": "https://m.bunjang.co.kr/products/433712371",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433247057,
+   "title": "90s 파타고니아 미국 제조 올드 레트로 x 플리스 후리스 양털 자켓 집업 신칠라",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T23:21:34Z",
+   "url": "https://m.bunjang.co.kr/products/433247057",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456664226,
+   "title": "파타고니아 레트로x L사이즈 플리스자켓",
+   "price": 179000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T12:54:26Z",
+   "url": "https://m.bunjang.co.kr/products/456664226",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -649,13 +1102,68 @@
    "condition": "중고"
   },
   {
-   "pid": 456130645,
-   "title": "파타고니아 플리스 자켓 양털 펠리컨 레트로 x m 100 후리스 신칠라",
-   "price": 200000,
+   "pid": 431930265,
+   "title": "파타고니아 여성 클래식 레트로X 플리스 베스트 M",
+   "price": 99000,
    "status": "SELLING",
-   "updated_at": "2026-12-02T05:17:28Z",
-   "url": "https://m.bunjang.co.kr/products/456130645",
+   "updated_at": "2026-12-03T09:19:43Z",
+   "url": "https://m.bunjang.co.kr/products/431930265",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456564598,
+   "title": "파타고니아 클래식 레트로X 자켓",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T08:34:58Z",
+   "url": "https://m.bunjang.co.kr/products/456564598",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450639949,
+   "title": "Patagonia Retro X 파타고니아 레트로x 베스트",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T04:42:32Z",
+   "url": "https://m.bunjang.co.kr/products/450639949",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456393552,
+   "title": "파타고니아 레트로x플리스 자켓",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T18:43:17Z",
+   "url": "https://m.bunjang.co.kr/products/456393552",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456320881,
+   "title": "파타고니아 레트로X 플리스 자켓 펠리컨 펠리칸 카키 L, 105 후리스",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T13:17:19Z",
+   "url": "https://m.bunjang.co.kr/products/456320881",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456220301,
+   "title": "파타고니아 클래식 레트로X 플리스 자켓 S/k8575",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T09:33:46Z",
+   "url": "https://m.bunjang.co.kr/products/456220301",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -666,6 +1174,17 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T21:54:59Z",
    "url": "https://m.bunjang.co.kr/products/442425317",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455841558,
+   "title": "파타고니아 클래식 레트로X 플리스 자켓",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T11:15:32Z",
+   "url": "https://m.bunjang.co.kr/products/455841558",
    "favorites": 4,
    "tags": [],
    "condition": "중고"
@@ -682,12 +1201,45 @@
    "condition": "중고"
   },
   {
+   "pid": 455824982,
+   "title": "파타고니아 24FW 레트로X  플리스 조끼 베스트 베이지 카키",
+   "price": 114000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T10:05:35Z",
+   "url": "https://m.bunjang.co.kr/products/455824982",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455304577,
+   "title": "파타고니아 레트로x 뉴네이비 L",
+   "price": 219000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T08:52:14Z",
+   "url": "https://m.bunjang.co.kr/products/455304577",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455783906,
    "title": "L 파타고니아 클래식 레트로 X플리스 베스트",
    "price": 150000,
    "status": "SELLING",
    "updated_at": "2026-12-01T07:49:53Z",
    "url": "https://m.bunjang.co.kr/products/455783906",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455783733,
+   "title": "XS 파타고니아 레트로X 플리스 자켓",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T07:48:45Z",
+   "url": "https://m.bunjang.co.kr/products/455783733",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -704,6 +1256,17 @@
    "condition": "중고"
   },
   {
+   "pid": 439862506,
+   "title": "GD파타고니아 레트로X",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T01:01:03Z",
+   "url": "https://m.bunjang.co.kr/products/439862506",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455450947,
    "title": "파타고니아 클래식 레트로 X 딥 파일 플리스 집업 후드 점퍼",
    "price": 260000,
@@ -715,13 +1278,136 @@
    "condition": "중고"
   },
   {
-   "pid": 444291908,
-   "title": "파타고니아 레트로 X 파일 플리스 자켓 (105-110)",
-   "price": 168000,
+   "pid": 455292210,
+   "title": "M) 파타고니아 레트로X 노르딕 패턴 후리스 자켓",
+   "price": 189000,
    "status": "SELLING",
-   "updated_at": "2026-11-20T02:37:48Z",
-   "url": "https://m.bunjang.co.kr/products/444291908",
+   "updated_at": "2026-11-29T12:31:13Z",
+   "url": "https://m.bunjang.co.kr/products/455292210",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454685788,
+   "title": "파타고니아 레트로X 탄(카모) M",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T01:14:44Z",
+   "url": "https://m.bunjang.co.kr/products/454685788",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454248663,
+   "title": "파타고니아 클래식 레트로X 베스트 누보 그린 L",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T14:54:53Z",
+   "url": "https://m.bunjang.co.kr/products/454248663",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439233189,
+   "title": "파타고니아 레트로X 파일 플리스 자켓",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T14:35:26Z",
+   "url": "https://m.bunjang.co.kr/products/439233189",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439232232,
+   "title": "파타고니아 클래식 레트로X 플리스 자켓",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T14:35:24Z",
+   "url": "https://m.bunjang.co.kr/products/439232232",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454219872,
+   "title": "파타고니아 레트로x 블랙 m사이즈 새상품",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T14:23:15Z",
+   "url": "https://m.bunjang.co.kr/products/454219872",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 400674512,
+   "title": "파타고니아레트로X재킷",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T13:06:23Z",
+   "url": "https://m.bunjang.co.kr/products/400674512",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453747017,
+   "title": "파타고니아 레트로X",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T06:10:01Z",
+   "url": "https://m.bunjang.co.kr/products/453747017",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453011253,
+   "title": "파타고니아 클래식 레트로X 플리스 재킷",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T05:45:08Z",
+   "url": "https://m.bunjang.co.kr/products/453011253",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452104778,
+   "title": "[M]파타고니아 레트로x 자켓",
+   "price": 315000,
+   "status": "SELLING",
+   "updated_at": "2026-11-25T08:08:49Z",
+   "url": "https://m.bunjang.co.kr/products/452104778",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449410326,
+   "title": "파타고니아 레트로X 클래식",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-25T06:57:39Z",
+   "url": "https://m.bunjang.co.kr/products/449410326",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444938842,
+   "title": "파타고니아 레트로 X 플리스 자켓",
+   "price": 158000,
+   "status": "SELLING",
+   "updated_at": "2026-11-21T10:04:37Z",
+   "url": "https://m.bunjang.co.kr/products/444938842",
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -746,7 +1432,183 @@
    "favorites": 4,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 444939553,
+   "title": "파타고니아 레트로 X 플리스 자켓",
+   "price": 178000,
+   "status": "SELLING",
+   "updated_at": "2026-11-01T10:50:35Z",
+   "url": "https://m.bunjang.co.kr/products/444939553",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444127183,
+   "title": "파타고니아 레트로 X 플리스 타크 내츄럴",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-10-29T09:56:06Z",
+   "url": "https://m.bunjang.co.kr/products/444127183",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443835093,
+   "title": "파타고니아 레트로 X 플리스 베스트 네츄럴 아이보리",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-10-28T07:25:24Z",
+   "url": "https://m.bunjang.co.kr/products/443835093",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443033207,
+   "title": "파타고니아 레트로 x 플리스자켓",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-10-25T11:07:07Z",
+   "url": "https://m.bunjang.co.kr/products/443033207",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441381345,
+   "title": "M 파타고니아 레트로 X 플리스 베스트",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-10-19T08:42:27Z",
+   "url": "https://m.bunjang.co.kr/products/441381345",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440261408,
+   "title": "파타고니아 레트로 x 쉐르파 플리스 자켓 6180",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-10-15T07:21:57Z",
+   "url": "https://m.bunjang.co.kr/products/440261408",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437733043,
+   "title": "S 파타고니아 클래식 레트로 X 플리스 자켓/W3372",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-10-06T05:07:06Z",
+   "url": "https://m.bunjang.co.kr/products/437733043",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432550196,
+   "title": "파타고니아 클래식 레트로 X 파일 플리스 자켓 5834",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-09-17T11:42:16Z",
+   "url": "https://m.bunjang.co.kr/products/432550196",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432305222,
+   "title": "10s 파타고니아 클래식 레트로 X 플리스 자켓 네이비",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T12:42:17Z",
+   "url": "https://m.bunjang.co.kr/products/432305222",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432304189,
+   "title": "10s 파타고니아 클래식 레트로 X 플리스 자켓 그레이",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T12:38:55Z",
+   "url": "https://m.bunjang.co.kr/products/432304189",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432303591,
+   "title": "10s 파타고니아 클래식 레트로 X 플리스 자켓 네이비",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T12:36:24Z",
+   "url": "https://m.bunjang.co.kr/products/432303591",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432302846,
+   "title": "00s 파타고니아 클래식 레트로 X 플리스 자켓 올리브",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T12:33:17Z",
+   "url": "https://m.bunjang.co.kr/products/432302846",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432302302,
+   "title": "00s 파타고니아 클래식 레트로 X 플리스 자켓 블랙",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T12:31:11Z",
+   "url": "https://m.bunjang.co.kr/products/432302302",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432276091,
+   "title": "파타고니아 클래식 레트로 X 플리스 자켓 내츄럴",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T10:50:02Z",
+   "url": "https://m.bunjang.co.kr/products/432276091",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432250387,
+   "title": "파타고니아 브라운 네이비 클래식 레트로 X 플리스 자켓",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T09:03:41Z",
+   "url": "https://m.bunjang.co.kr/products/432250387",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432250252,
+   "title": "파타고니아 라이트그레이 블루 클래식 레트로 X 플리스 자켓",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T09:03:08Z",
+   "url": "https://m.bunjang.co.kr/products/432250252",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:38:53+09:00"
+ "collected_at": "2026-12-11T06:58:46+09:00"
 }

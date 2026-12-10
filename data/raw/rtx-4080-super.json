@@ -12,20 +12,20 @@
  },
  "fetched": 68,
  "unique": 65,
- "kept": 5,
- "used_for_stats": 5,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 60,
+ "dropped": 59,
  "stats": {
-  "count": 5,
-  "median": 1760000,
-  "mean": 1761580,
-  "p25": 1150000,
-  "p75": 2201000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 1853450,
+  "mean": 1801317,
+  "p25": 1600000,
+  "p75": 2050250,
   "min": 1150000,
-  "max": 2201000,
-  "small_sample": true
+  "max": 2201000
  },
  "listings": [
   {
@@ -33,9 +33,20 @@
    "title": "조탁 ZOTAC GAMING GeForce RTX 4080 SUPER Trinity Black Edition D6X 16GB",
    "price": 1946900,
    "status": "SELLING",
-   "updated_at": "2026-12-09T17:00:00Z",
+   "updated_at": "2026-12-10T17:00:00Z",
    "url": "https://m.bunjang.co.kr/products/448099302",
-   "favorites": 23,
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459372585,
+   "title": "갤럭시 RTX 4080super SG oc 16gb",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T15:06:30Z",
+   "url": "https://m.bunjang.co.kr/products/459372585",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-07T06:19:16Z",
    "url": "https://m.bunjang.co.kr/products/446529678",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -84,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:45:50+09:00"
+ "collected_at": "2026-12-11T05:40:09+09:00"
 }

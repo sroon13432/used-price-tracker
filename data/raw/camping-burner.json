@@ -4,26 +4,52 @@
   "캠핑 버너"
  ],
  "search_totals": {
-  "캠핑 버너": 234
+  "캠핑 버너": 235
  },
  "fetched": 120,
- "unique": 117,
- "kept": 32,
- "used_for_stats": 19,
+ "unique": 119,
+ "kept": 33,
+ "used_for_stats": 20,
  "excluded_new": 13,
  "excluded_variant": 0,
- "dropped": 85,
+ "dropped": 86,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
-  "median": 68000,
-  "mean": 78221,
-  "p25": 45000,
-  "p75": 100000,
+  "count": 20,
+  "count_before_iqr": 20,
+  "median": 65500,
+  "mean": 76310,
+  "p25": 44925,
+  "p75": 95000,
   "min": 40000,
   "max": 160000
  },
  "listings": [
+  {
+   "pid": 377149648,
+   "title": "새상품 제라 오로라 스토프 캠핑버너",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T18:09:28Z",
+   "url": "https://m.bunjang.co.kr/products/377149648",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 173937697,
+   "title": "원버너 다용도캠핑박스",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T04:46:14Z",
+   "url": "https://m.bunjang.co.kr/products/173937697",
+   "favorites": 10,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 444209215,
    "title": "[미사용 새상품] 썬터치 국민강염버너 4구 ST-DS1F 캠핑버너",
@@ -220,19 +246,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 348261208,
-   "title": "[$새제품*7]신형버너 캠핑버너  캠핑가스스토브",
-   "price": 42900,
-   "status": "SELLING",
-   "updated_at": "2026-09-14T15:00:05Z",
-   "url": "https://m.bunjang.co.kr/products/348261208",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 348260019,
    "title": "[새제품*5]캠핑버너2 캠핑가스버너 캠핑가스렌지 캠핑가스스토브",
    "price": 45900,
@@ -403,5 +416,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:54:29+09:00"
+ "collected_at": "2026-12-11T07:47:39+09:00"
 }

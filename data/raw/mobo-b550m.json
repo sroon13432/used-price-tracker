@@ -10,28 +10,39 @@
  },
  "fetched": 153,
  "unique": 121,
- "kept": 21,
- "used_for_stats": 20,
+ "kept": 20,
+ "used_for_stats": 19,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 100,
+ "dropped": 101,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 20,
+  "count": 16,
+  "count_before_iqr": 19,
   "median": 95000,
-  "mean": 93166,
-  "p25": 87000,
-  "p75": 100000,
+  "mean": 92739,
+  "p25": 86000,
+  "p75": 99817,
   "min": 76550,
   "max": 110000
  },
  "listings": [
   {
+   "pid": 459366404,
+   "title": "[AM4소켓] MSI MAG B550M 박격포",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T14:41:38Z",
+   "url": "https://m.bunjang.co.kr/products/459366404",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458309454,
    "title": "기가바이트 b550m 메인보드 보증남음",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T09:31:21Z",
+   "updated_at": "2026-12-10T10:03:10Z",
    "url": "https://m.bunjang.co.kr/products/458309454",
    "favorites": 1,
    "tags": [
@@ -57,29 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T06:47:44Z",
    "url": "https://m.bunjang.co.kr/products/420265979",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443560388,
-   "title": "라이젠5 4600g +아수스B550M-a WIFI 보드팔아요",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:04:15Z",
-   "url": "https://m.bunjang.co.kr/products/443560388",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456184990,
-   "title": "기가바이트 B550M AORUS PRO-P",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T01:18:10Z",
-   "url": "https://m.bunjang.co.kr/products/456184990",
-   "favorites": 10,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T01:18:06Z",
    "url": "https://m.bunjang.co.kr/products/456190570",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -112,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T10:54:58Z",
    "url": "https://m.bunjang.co.kr/products/444260170",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [
     "AS/보증"
    ],
@@ -264,5 +253,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-10T07:02:22+09:00"
+ "collected_at": "2026-12-11T07:28:07+09:00"
 }

@@ -6,47 +6,47 @@
   "지포스 4070"
  ],
  "search_totals": {
-  "RTX 4070": 1004,
+  "RTX 4070": 1011,
   "4070 그래픽카드": 20,
   "지포스 4070": 11
  },
  "fetched": 84,
- "unique": 52,
- "kept": 6,
- "used_for_stats": 6,
+ "unique": 54,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 46,
+ "dropped": 49,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 775000,
-  "mean": 797600,
-  "p25": 745000,
-  "p75": 853900,
+  "count": 5,
+  "median": 780000,
+  "mean": 801120,
+  "p25": 730000,
+  "p75": 925600,
   "min": 730000,
-  "max": 925600
+  "max": 925600,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 459070174,
-   "title": "RTX 4070 기가바이트 12GB 그래픽카드",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T14:26:41Z",
-   "url": "https://m.bunjang.co.kr/products/459070174",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 455652790,
    "title": "갤럭시 rtx4070 화이트 그래픽카드 팝니다",
    "price": 830000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T13:53:17Z",
+   "updated_at": "2026-12-09T23:41:29Z",
    "url": "https://m.bunjang.co.kr/products/455652790",
-   "favorites": 18,
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459070174,
+   "title": "RTX 4070 기가바이트 12GB 그래픽카드",
+   "price": 740000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T14:26:41Z",
+   "url": "https://m.bunjang.co.kr/products/459070174",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -58,17 +58,6 @@
    "updated_at": "2026-12-09T10:49:44Z",
    "url": "https://m.bunjang.co.kr/products/451912659",
    "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457293442,
-   "title": "갤럭시 RTX 4070 화이트 팝니다",
-   "price": 770000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T03:55:34Z",
-   "url": "https://m.bunjang.co.kr/products/457293442",
-   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:45:50+09:00"
+ "collected_at": "2026-12-11T05:40:09+09:00"
 }

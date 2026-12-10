@@ -5,34 +5,45 @@
   "소니 WH-1000XM3"
  ],
  "search_totals": {
-  "소니 XM3": 35,
-  "소니 WH-1000XM3": 13
+  "소니 XM3": 36,
+  "소니 WH-1000XM3": 14
  },
- "fetched": 48,
- "unique": 34,
- "kept": 24,
- "used_for_stats": 24,
+ "fetched": 50,
+ "unique": 35,
+ "kept": 25,
+ "used_for_stats": 25,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 24,
+  "count": 24,
+  "count_before_iqr": 25,
   "median": 80000,
-  "mean": 84609,
+  "mean": 84000,
   "p25": 60000,
-  "p75": 100000,
+  "p75": 98750,
   "min": 50000,
   "max": 159000
  },
  "listings": [
   {
-   "pid": 456922423,
-   "title": "소니 1000XM3 풀박스",
-   "price": 100000,
+   "pid": 439080594,
+   "title": "소니 노이즈캔슬링 헤드폰 WH-1000XM3",
+   "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T11:58:30Z",
-   "url": "https://m.bunjang.co.kr/products/456922423",
+   "updated_at": "2026-12-10T15:41:41Z",
+   "url": "https://m.bunjang.co.kr/products/439080594",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459257606,
+   "title": "소니 WH-1000XM3 블랙 풀박스 (케이스/충전선 포함)",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T09:03:44Z",
+   "url": "https://m.bunjang.co.kr/products/459257606",
    "favorites": 0,
    "tags": [
     "풀박스",
@@ -41,14 +52,17 @@
    "condition": "중고"
   },
   {
-   "pid": 439080594,
-   "title": "소니 노이즈캔슬링 헤드폰 WH-1000XM3",
-   "price": 130000,
+   "pid": 456922423,
+   "title": "소니 1000XM3 풀박스",
+   "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T01:25:35Z",
-   "url": "https://m.bunjang.co.kr/products/439080594",
-   "favorites": 2,
-   "tags": [],
+   "updated_at": "2026-12-10T06:04:18Z",
+   "url": "https://m.bunjang.co.kr/products/456922423",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
    "condition": "중고"
   },
   {
@@ -303,5 +317,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:17:34+09:00"
+ "collected_at": "2026-12-11T07:28:07+09:00"
 }

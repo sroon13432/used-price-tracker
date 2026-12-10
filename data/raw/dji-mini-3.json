@@ -5,27 +5,51 @@
   "DJI 미니 3 드론"
  ],
  "search_totals": {
-  "DJI 미니3": 70,
-  "DJI 미니 3 드론": 24
+  "DJI 미니3": 69,
+  "DJI 미니 3 드론": 25
  },
- "fetched": 95,
- "unique": 70,
- "kept": 11,
- "used_for_stats": 8,
+ "fetched": 94,
+ "unique": 69,
+ "kept": 12,
+ "used_for_stats": 9,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 57,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 540955,
-  "mean": 555239,
-  "p25": 472500,
-  "p75": 632500,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 531910,
+  "mean": 543546,
+  "p25": 455000,
+  "p75": 615000,
   "min": 430000,
   "max": 730000
  },
  "listings": [
+  {
+   "pid": 459400023,
+   "title": "DJI 미니3",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T18:37:52Z",
+   "url": "https://m.bunjang.co.kr/products/459400023",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456502662,
+   "title": "DJI 미니3드론, RC컨트롤러 배터리 포함",
+   "price": 510000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T09:24:40Z",
+   "url": "https://m.bunjang.co.kr/products/456502662",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 456946897,
    "title": "DJI mini 3",
@@ -49,19 +73,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 456502662,
-   "title": "DJI 미니3드론, RC컨트롤러 배터리 포함",
-   "price": 510000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T05:17:00Z",
-   "url": "https://m.bunjang.co.kr/products/456502662",
-   "favorites": 1,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
   },
   {
    "pid": 424365135,
@@ -160,5 +171,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:24:43+09:00"
+ "collected_at": "2026-12-11T06:39:03+09:00"
 }

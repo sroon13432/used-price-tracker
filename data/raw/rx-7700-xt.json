@@ -5,38 +5,49 @@
   "RX 7700 XT 12GB"
  ],
  "search_totals": {
-  "RX 7700 XT": 39,
+  "RX 7700 XT": 40,
   "RX 7700 XT 12GB": 21
  },
- "fetched": 60,
- "unique": 35,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 61,
+ "unique": 36,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 34,
  "stats": {
-  "count": 1,
-  "median": 640000,
-  "mean": 640000,
-  "p25": 640000,
+  "count": 2,
+  "median": 570000,
+  "mean": 570000,
+  "p25": 500000,
   "p75": 640000,
-  "min": 640000,
+  "min": 500000,
   "max": 640000,
   "small_sample": true
  },
  "listings": [
   {
+   "pid": 459311095,
+   "title": "라데온 RX7700XT 파워컬러",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:59:39Z",
+   "url": "https://m.bunjang.co.kr/products/459311095",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 456555129,
    "title": "사파이어 라데온 RX 7700 XT 12GB",
    "price": 640000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T09:44:25Z",
+   "updated_at": "2026-12-10T08:17:32Z",
    "url": "https://m.bunjang.co.kr/products/456555129",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:17:00+09:00"
+ "collected_at": "2026-12-11T06:29:17+09:00"
 }

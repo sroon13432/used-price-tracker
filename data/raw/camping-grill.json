@@ -5,10 +5,10 @@
   "캠핑 그릴·바베큐"
  ],
  "search_totals": {
-  "캠핑 그릴": 194,
-  "캠핑 그릴·바베큐": 75
+  "캠핑 그릴": 195,
+  "캠핑 그릴·바베큐": 76
  },
- "fetched": 195,
+ "fetched": 196,
  "unique": 144,
  "kept": 49,
  "used_for_stats": 42,
@@ -16,16 +16,64 @@
  "excluded_variant": 0,
  "dropped": 95,
  "stats": {
-  "count": 39,
+  "count": 37,
   "count_before_iqr": 42,
-  "median": 60000,
-  "mean": 69941,
-  "p25": 48000,
-  "p75": 90000,
+  "median": 56800,
+  "mean": 64019,
+  "p25": 49000,
+  "p75": 74500,
   "min": 40000,
-  "max": 160000
+  "max": 122000
  },
  "listings": [
+  {
+   "pid": 448718319,
+   "title": "콕스타 이지쿡 무연 숯불그릴 KSOCG-1000 캠핑용",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T14:50:11Z",
+   "url": "https://m.bunjang.co.kr/products/448718319",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459230641,
+   "title": "제드 캠핑 올리브가스 BBQ 그릴팬 구이바다",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:31:42Z",
+   "url": "https://m.bunjang.co.kr/products/459230641",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 187059853,
+   "title": "토마스풀 3in1 멀티와이드 전기 그릴 새제품",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T02:49:43Z",
+   "url": "https://m.bunjang.co.kr/products/187059853",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 245593036,
+   "title": "전기그릴 76cm 독일 초대형 가이타이너 와이드 캠핑그릴 급처",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:44:43Z",
+   "url": "https://m.bunjang.co.kr/products/245593036",
+   "favorites": 5,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 352330735,
    "title": "러빙홈 전기 그릴 프라이팬 후라이팬 캠핑 취사",
@@ -34,17 +82,6 @@
    "updated_at": "2026-12-09T04:54:47Z",
    "url": "https://m.bunjang.co.kr/products/352330735",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 249232608,
-   "title": "셰퍼 리코 그릴드 전기팬",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T04:00:33Z",
-   "url": "https://m.bunjang.co.kr/products/249232608",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -67,28 +104,6 @@
    "updated_at": "2026-12-08T02:35:03Z",
    "url": "https://m.bunjang.co.kr/products/400194242",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452775375,
-   "title": "캠핑 불멍 화로대 철제 그릴",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T09:27:51Z",
-   "url": "https://m.bunjang.co.kr/products/452775375",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448718319,
-   "title": "콕스타 이지쿡 무연 숯불그릴 KSOCG-1000 캠핑용",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T03:25:16Z",
-   "url": "https://m.bunjang.co.kr/products/448718319",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -190,19 +205,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 187059853,
-   "title": "토마스풀 3in1 멀티와이드 전기 그릴 새제품",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T23:17:54Z",
-   "url": "https://m.bunjang.co.kr/products/187059853",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 368927347,
@@ -582,5 +584,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T08:03:49+09:00"
+ "collected_at": "2026-12-11T08:07:12+09:00"
 }

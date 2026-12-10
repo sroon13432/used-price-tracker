@@ -6,20 +6,20 @@
  "search_totals": {
   "로에베 게이트": 56
  },
- "fetched": 53,
- "unique": 52,
- "kept": 36,
- "used_for_stats": 36,
+ "fetched": 56,
+ "unique": 55,
+ "kept": 38,
+ "used_for_stats": 38,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 16,
+ "dropped": 17,
  "stats": {
-  "count": 36,
-  "count_before_iqr": 36,
-  "median": 1050000,
-  "mean": 1073611,
-  "p25": 850000,
-  "p75": 1375000,
+  "count": 38,
+  "count_before_iqr": 38,
+  "median": 1000000,
+  "mean": 1045263,
+  "p25": 772500,
+  "p75": 1325000,
   "min": 480000,
   "max": 1650000
  },
@@ -322,6 +322,17 @@
    "condition": "중고"
   },
   {
+   "pid": 245009464,
+   "title": "로에베 미니게이트 버건디",
+   "price": 590000,
+   "status": "SELLING",
+   "updated_at": "2026-05-23T10:22:23Z",
+   "url": "https://m.bunjang.co.kr/products/245009464",
+   "favorites": 68,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 408587481,
    "title": "로에베 게이트 스몰백 탄컬러",
    "price": 1500000,
@@ -362,6 +373,17 @@
    "updated_at": "2026-05-13T17:04:19Z",
    "url": "https://m.bunjang.co.kr/products/407916651",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 226950208,
+   "title": "로에베 게이트 샌들 슬리퍼",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-05-08T14:56:15Z",
+   "url": "https://m.bunjang.co.kr/products/226950208",
+   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -421,5 +443,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:57:49+09:00"
+ "collected_at": "2026-12-11T07:57:25+09:00"
 }

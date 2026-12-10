@@ -8,30 +8,41 @@
  },
  "fetched": 29,
  "unique": 29,
- "kept": 17,
- "used_for_stats": 17,
+ "kept": 18,
+ "used_for_stats": 18,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 11,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
-  "median": 330000,
-  "mean": 351941,
-  "p25": 302500,
+  "count": 18,
+  "count_before_iqr": 18,
+  "median": 320000,
+  "mean": 344889,
+  "p25": 300000,
   "p75": 440000,
   "min": 200000,
   "max": 463000
  },
  "listings": [
   {
-   "pid": 454074204,
-   "title": "스콰이어 어피니티 재즈 베이스 블랙",
-   "price": 310000,
+   "pid": 459395947,
+   "title": "펜더스콰이어 어피니티 베이스기타",
+   "price": 225000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T12:40:29Z",
-   "url": "https://m.bunjang.co.kr/products/454074204",
-   "favorites": 3,
+   "updated_at": "2026-12-10T17:26:48Z",
+   "url": "https://m.bunjang.co.kr/products/459395947",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445509261,
+   "title": "스콰이어 클래식바이브 50s 프레시전 베이스",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T14:17:32Z",
+   "url": "https://m.bunjang.co.kr/products/445509261",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -40,9 +51,20 @@
    "title": "[택배가능] 스콰이어 어피니티 재즈베이스 (셋업됨)",
    "price": 305000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T10:59:48Z",
+   "updated_at": "2026-12-10T08:59:50Z",
    "url": "https://m.bunjang.co.kr/products/431910212",
    "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454074204,
+   "title": "스콰이어 어피니티 재즈 베이스 블랙",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T12:40:29Z",
+   "url": "https://m.bunjang.co.kr/products/454074204",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -126,17 +148,6 @@
    "condition": "중고"
   },
   {
-   "pid": 445509261,
-   "title": "스콰이어 클래식바이브 50s 프레시전 베이스",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T09:40:24Z",
-   "url": "https://m.bunjang.co.kr/products/445509261",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 422266961,
    "title": "[앰프포함]스콰이어 펜더 어피니티 재즈 베이스 기타 4현 (급처)",
    "price": 463000,
@@ -216,5 +227,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:57:49+09:00"
+ "collected_at": "2026-12-11T07:47:39+09:00"
 }

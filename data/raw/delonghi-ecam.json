@@ -16,22 +16,33 @@
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 14,
+  "count": 13,
   "count_before_iqr": 14,
-  "median": 325000,
-  "mean": 335143,
-  "p25": 227500,
-  "p75": 412500,
+  "median": 300000,
+  "mean": 330154,
+  "p25": 225000,
+  "p75": 407500,
   "min": 200000,
   "max": 639000
  },
  "listings": [
   {
+   "pid": 459280651,
+   "title": "드롱기 리벨리아 전자동 커피머신 블랙",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T10:24:35Z",
+   "url": "https://m.bunjang.co.kr/products/459280651",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 457724976,
    "title": "드롱기 마그니피카s 전자동 커피머신 판매해요",
    "price": 230000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T00:44:41Z",
+   "updated_at": "2026-12-10T03:22:51Z",
    "url": "https://m.bunjang.co.kr/products/457724976",
    "favorites": 0,
    "tags": [],
@@ -44,22 +55,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T00:49:44Z",
    "url": "https://m.bunjang.co.kr/products/458510582",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "풀박스",
     "박스있음"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 458509405,
-   "title": "드롱기(DeLonghi) 전자동 커피머신 마그니피카 스타트 화이트",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:42:47Z",
-   "url": "https://m.bunjang.co.kr/products/458509405",
-   "favorites": 1,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -102,7 +102,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-20T19:51:44Z",
    "url": "https://m.bunjang.co.kr/products/450901375",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -210,5 +210,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:27:33+09:00"
+ "collected_at": "2026-12-11T06:48:49+09:00"
 }

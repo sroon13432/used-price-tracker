@@ -10,18 +10,18 @@
  },
  "fetched": 59,
  "unique": 33,
- "kept": 9,
- "used_for_stats": 9,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 24,
+ "dropped": 23,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
+  "count": 10,
+  "count_before_iqr": 10,
   "median": 150000,
-  "mean": 191778,
-  "p25": 140000,
-  "p75": 273000,
+  "mean": 185600,
+  "p25": 137500,
+  "p75": 269500,
   "min": 125000,
   "max": 290000
  },
@@ -31,9 +31,20 @@
    "title": "라이젠 7600x cpu",
    "price": 125000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T11:26:18Z",
+   "updated_at": "2026-12-10T11:34:28Z",
    "url": "https://m.bunjang.co.kr/products/452820440",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459216417,
+   "title": "AMD 라이젠 5 7600X CPU 팝니다",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T06:40:26Z",
+   "url": "https://m.bunjang.co.kr/products/459216417",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -126,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:17:00+09:00"
+ "collected_at": "2026-12-11T06:29:17+09:00"
 }

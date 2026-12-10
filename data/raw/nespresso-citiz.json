@@ -4,26 +4,48 @@
   "네스프레소 시티즈"
  ],
  "search_totals": {
-  "네스프레소 시티즈": 15
+  "네스프레소 시티즈": 17
  },
- "fetched": 15,
- "unique": 15,
- "kept": 12,
- "used_for_stats": 12,
+ "fetched": 17,
+ "unique": 17,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 3,
+ "dropped": 4,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
+  "count": 13,
+  "count_before_iqr": 13,
   "median": 130000,
-  "mean": 139017,
-  "p25": 116250,
-  "p75": 157500,
-  "min": 99000,
+  "mean": 134469,
+  "p25": 107500,
+  "p75": 155000,
+  "min": 80000,
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 459174605,
+   "title": "네스프레소 시티즈 블랙 캡슐 커피머신",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T03:52:05Z",
+   "url": "https://m.bunjang.co.kr/products/459174605",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 392702766,
+   "title": "네스프레소 커피머신 오리지널 시티즈 D113 화이트",
+   "price": 145100,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T22:20:03Z",
+   "url": "https://m.bunjang.co.kr/products/392702766",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 392996660,
    "title": "네스프레소 시티즈 D113 캡슐커피머신(화이트)&에어로치노 4 우유거품기",
@@ -53,17 +75,6 @@
    "status": "SELLING",
    "updated_at": "2026-11-23T03:09:04Z",
    "url": "https://m.bunjang.co.kr/products/295859595",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392702766,
-   "title": "네스프레소 커피머신 오리지널 시티즈 D113 화이트",
-   "price": 145200,
-   "status": "SELLING",
-   "updated_at": "2026-11-09T21:33:49Z",
-   "url": "https://m.bunjang.co.kr/products/392702766",
    "favorites": 4,
    "tags": [],
    "condition": "중고"
@@ -152,10 +163,10 @@
    "status": "SELLING",
    "updated_at": "2026-06-24T08:40:37Z",
    "url": "https://m.bunjang.co.kr/products/415934640",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:27:33+09:00"
+ "collected_at": "2026-12-11T06:48:49+09:00"
 }

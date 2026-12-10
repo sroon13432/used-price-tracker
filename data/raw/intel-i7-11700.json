@@ -5,35 +5,68 @@
   "인텔 코어 i7-11700"
  ],
  "search_totals": {
-  "i7-11700": 50,
-  "인텔 코어 i7-11700": 6
+  "i7-11700": 52,
+  "인텔 코어 i7-11700": 7
  },
- "fetched": 56,
- "unique": 50,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 59,
+ "unique": 52,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 42,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
+  "count": 10,
+  "count_before_iqr": 10,
   "median": 245000,
-  "mean": 240562,
-  "p25": 218750,
-  "p75": 258875,
-  "min": 210000,
-  "max": 264000
+  "mean": 238450,
+  "p25": 213750,
+  "p75": 261000,
+  "min": 190000,
+  "max": 270000
  },
  "listings": [
+  {
+   "pid": 457552777,
+   "title": "인텔 cpu i7 11700 팝니다",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T21:58:14Z",
+   "url": "https://m.bunjang.co.kr/products/457552777",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420988765,
+   "title": "인텔 코어 i7-11700 CPU(쿨러없슴)",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T12:01:19Z",
+   "url": "https://m.bunjang.co.kr/products/420988765",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458392363,
    "title": "[1200소켓] 인텔 코어i7-11세대 11700 (로켓레이크S)",
    "price": 230000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T11:36:56Z",
+   "updated_at": "2026-12-10T11:56:13Z",
    "url": "https://m.bunjang.co.kr/products/458392363",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448886932,
+   "title": "i7 11700 + h510m-k + 쿨러",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T05:48:59Z",
+   "url": "https://m.bunjang.co.kr/products/448886932",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +78,6 @@
    "updated_at": "2026-12-09T05:06:31Z",
    "url": "https://m.bunjang.co.kr/products/447943660",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457552777,
-   "title": "인텔 cpu i7 11700 팝니다",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T01:28:44Z",
-   "url": "https://m.bunjang.co.kr/products/457552777",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -115,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:04:56+09:00"
+ "collected_at": "2026-12-11T07:28:07+09:00"
 }

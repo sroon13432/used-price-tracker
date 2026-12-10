@@ -4,23 +4,23 @@
   "로잉머신"
  ],
  "search_totals": {
-  "로잉머신": 102
+  "로잉머신": 101
  },
- "fetched": 103,
- "unique": 102,
+ "fetched": 101,
+ "unique": 101,
  "kept": 50,
  "used_for_stats": 48,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 51,
  "stats": {
   "count": 48,
   "count_before_iqr": 48,
   "median": 500000,
-  "mean": 542002,
+  "mean": 541585,
   "p25": 202500,
   "p75": 787500,
-  "min": 140000,
+  "min": 120000,
   "max": 1360000
  },
  "listings": [
@@ -29,8 +29,19 @@
    "title": "컨셉2 pm5로잉머신(25년 구입, 146km탑승), 전용 매트포함",
    "price": 780000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T14:57:18Z",
+   "updated_at": "2026-12-10T04:59:55Z",
    "url": "https://m.bunjang.co.kr/products/457794735",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383632294,
+   "title": "캐틀러 코치2 로잉머신",
+   "price": 990000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T01:23:37Z",
+   "url": "https://m.bunjang.co.kr/products/383632294",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -38,7 +49,7 @@
   {
    "pid": 458604996,
    "title": "[접이식] FANZO 원목 워터 로잉머신 (계기판 정상, 상태 좋음)",
-   "price": 140000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-12-08T07:02:34Z",
    "url": "https://m.bunjang.co.kr/products/458604996",
@@ -133,17 +144,6 @@
    "updated_at": "2026-11-28T07:51:05Z",
    "url": "https://m.bunjang.co.kr/products/452201891",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383632294,
-   "title": "캐틀러 코치2 로잉머신",
-   "price": 990000,
-   "status": "SELLING",
-   "updated_at": "2026-11-24T02:10:55Z",
-   "url": "https://m.bunjang.co.kr/products/383632294",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -581,5 +581,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:46:51+09:00"
+ "collected_at": "2026-12-11T07:08:33+09:00"
 }

@@ -6,28 +6,39 @@
   "ping g425"
  ],
  "search_totals": {
-  "핑 G425": 191,
-  "G425 드라이버": 102,
-  "ping g425": 191
+  "핑 G425": 194,
+  "G425 드라이버": 100,
+  "ping g425": 194
  },
- "fetched": 342,
- "unique": 157,
- "kept": 20,
- "used_for_stats": 20,
+ "fetched": 341,
+ "unique": 161,
+ "kept": 21,
+ "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 137,
+ "dropped": 140,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 270000,
-  "mean": 306700,
-  "p25": 112500,
-  "p75": 532500,
-  "min": 100000,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 260000,
+  "mean": 296619,
+  "p25": 107500,
+  "p75": 515000,
+  "min": 95000,
   "max": 650000
  },
  "listings": [
+  {
+   "pid": 459152261,
+   "title": "핑 G425 ALTA J CB 강도SR 스탁용 드라이버용 샤프트",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T02:16:03Z",
+   "url": "https://m.bunjang.co.kr/products/459152261",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 398336141,
    "title": "PING 드라이버 샤프트 (G425/G430/440 호환)",
@@ -249,5 +260,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:10:18+09:00"
+ "collected_at": "2026-12-11T06:19:30+09:00"
 }

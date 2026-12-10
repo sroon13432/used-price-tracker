@@ -5,27 +5,38 @@
   "캠핑 해먹"
  ],
  "search_totals": {
-  "해먹": 287,
+  "해먹": 286,
   "캠핑 해먹": 55
  },
  "fetched": 175,
  "unique": 153,
- "kept": 29,
- "used_for_stats": 27,
+ "kept": 30,
+ "used_for_stats": 28,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 124,
+ "dropped": 123,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 27,
+  "count": 26,
+  "count_before_iqr": 28,
   "median": 72000,
-  "mean": 66206,
-  "p25": 54500,
-  "p75": 77075,
+  "mean": 67890,
+  "p25": 54750,
+  "p75": 78237,
   "min": 40000,
-  "max": 90000
+  "max": 110000
  },
  "listings": [
+  {
+   "pid": 421502661,
+   "title": "스노우라인 포켓 해먹 풀셋트",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T05:18:10Z",
+   "url": "https://m.bunjang.co.kr/products/421502661",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452698134,
    "title": "스탠드 해먹세트.1회사용.깨끗함",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T21:21:24Z",
    "url": "https://m.bunjang.co.kr/products/452698134",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -49,6 +60,17 @@
    "condition": "중고"
   },
   {
+   "pid": 418231610,
+   "title": "제일복권 포켓몬 히다마리 라이프 라스트원상 이브이 해먹+ A상 피카츄 해먹 인형 세트",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T16:35:52Z",
+   "url": "https://m.bunjang.co.kr/products/418231610",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 434928274,
    "title": "초레어/풀세트] 고전 리락쿠마 스토어 한정 밤하늘의 꿈 해먹 그물 인형 세트",
    "price": 150000,
@@ -56,17 +78,6 @@
    "updated_at": "2026-12-08T07:53:45Z",
    "url": "https://m.bunjang.co.kr/products/434928274",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421502661,
-   "title": "스노우라인 포켓 해먹 풀셋트",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-11-26T23:45:35Z",
-   "url": "https://m.bunjang.co.kr/products/421502661",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -350,5 +361,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:54:29+09:00"
+ "collected_at": "2026-12-11T07:47:39+09:00"
 }

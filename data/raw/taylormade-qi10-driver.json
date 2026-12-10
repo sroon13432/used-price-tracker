@@ -6,20 +6,20 @@
   "taylormade qi10"
  ],
  "search_totals": {
-  "테일러메이드 Qi10": 276,
-  "Qi10 드라이버": 212,
-  "taylormade qi10": 276
+  "테일러메이드 Qi10": 273,
+  "Qi10 드라이버": 207,
+  "taylormade qi10": 273
  },
  "fetched": 360,
- "unique": 149,
+ "unique": 148,
  "kept": 44,
- "used_for_stats": 42,
- "excluded_new": 2,
+ "used_for_stats": 43,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 105,
+ "dropped": 104,
  "stats": {
   "count": 35,
-  "count_before_iqr": 42,
+  "count_before_iqr": 43,
   "median": 295000,
   "mean": 299629,
   "p25": 285000,
@@ -28,6 +28,17 @@
   "max": 353000
  },
  "listings": [
+  {
+   "pid": 459231494,
+   "title": "테일러메이드 Qi10 코어 드라이버 헤드",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:34:46Z",
+   "url": "https://m.bunjang.co.kr/products/459231494",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459097534,
    "title": "테일러메이드 Qi10 드라이버 9도 FLEX S",
@@ -49,19 +60,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 367617061,
-   "title": "(미사용) 테일러메이드 Qi10 10.5도 TM 50S 드라이버",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T23:02:52Z",
-   "url": "https://m.bunjang.co.kr/products/367617061",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 458314475,
@@ -517,5 +515,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:05:37+09:00"
+ "collected_at": "2026-12-11T06:09:41+09:00"
 }

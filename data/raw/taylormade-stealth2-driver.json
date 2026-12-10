@@ -6,36 +6,58 @@
   "stealth 2 driver"
  ],
  "search_totals": {
-  "테일러메이드 스텔스2": 350,
+  "테일러메이드 스텔스2": 352,
   "스텔스2 드라이버": 171,
   "stealth 2 driver": 0
  },
  "fetched": 240,
  "unique": 176,
- "kept": 52,
- "used_for_stats": 52,
+ "kept": 54,
+ "used_for_stats": 54,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 124,
+ "dropped": 122,
  "stats": {
-  "count": 46,
-  "count_before_iqr": 52,
+  "count": 50,
+  "count_before_iqr": 54,
   "median": 262000,
-  "mean": 273522,
-  "p25": 249000,
+  "mean": 274720,
+  "p25": 248000,
   "p75": 300000,
-  "min": 210000,
-  "max": 380000
+  "min": 155000,
+  "max": 390000
  },
  "listings": [
+  {
+   "pid": 459355679,
+   "title": "테일러메이드 스텔스2 드라이버 9.0도/텐세이 50s",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T14:04:21Z",
+   "url": "https://m.bunjang.co.kr/products/459355679",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 357683968,
    "title": "A+급)테일러메이드 스텔스2 드라이버 10.5도_5S",
    "price": 305000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T02:54:08Z",
+   "updated_at": "2026-12-10T08:34:58Z",
    "url": "https://m.bunjang.co.kr/products/357683968",
    "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459151323,
+   "title": "정품 테일러메이드 스텔스2 9도 텐세이 50-S 드라이버",
+   "price": 155000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T02:11:05Z",
+   "url": "https://m.bunjang.co.kr/products/459151323",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -601,5 +623,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:05:37+09:00"
+ "collected_at": "2026-12-11T06:09:41+09:00"
 }

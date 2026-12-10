@@ -4,22 +4,22 @@
   "유아 자전거"
  ],
  "search_totals": {
-  "유아 자전거": 37
+  "유아 자전거": 36
  },
- "fetched": 37,
- "unique": 37,
+ "fetched": 36,
+ "unique": 36,
  "kept": 4,
  "used_for_stats": 2,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 33,
+ "dropped": 32,
  "stats": {
   "count": 2,
-  "median": 85000,
-  "mean": 85000,
-  "p25": 70000,
+  "median": 75000,
+  "mean": 75000,
+  "p25": 50000,
   "p75": 100000,
-  "min": 70000,
+  "min": 50000,
   "max": 100000,
   "small_sample": true
  },
@@ -54,7 +54,7 @@
   {
    "pid": 411637030,
    "title": "유아 자전거",
-   "price": 70000,
+   "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-06-01T00:25:40Z",
    "url": "https://m.bunjang.co.kr/products/411637030",
@@ -74,5 +74,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:54:29+09:00"
+ "collected_at": "2026-12-11T07:47:39+09:00"
 }

@@ -5,57 +5,68 @@
   "맥북 프로 14 M2 Pro"
  ],
  "search_totals": {
-  "맥북 프로 14 M2": 42,
-  "맥북 프로 14 M2 Pro": 42
+  "맥북 프로 14 M2": 40,
+  "맥북 프로 14 M2 Pro": 40
  },
- "fetched": 84,
- "unique": 40,
- "kept": 23,
- "used_for_stats": 7,
+ "fetched": 80,
+ "unique": 38,
+ "kept": 21,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 16,
  "dropped": 17,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 1700000,
-  "mean": 1689286,
-  "p25": 1450000,
-  "p75": 1800000,
+  "count": 5,
+  "median": 1600000,
+  "mean": 1580000,
+  "p25": 1290000,
+  "p75": 1790000,
   "min": 1290000,
-  "max": 2275000
+  "max": 1790000,
+  "small_sample": true
  },
  "listings": [
   {
+   "pid": 458639951,
+   "title": "애플 맥북프로14 A2779 M2Pro 10C/32G/512G/16C GPU",
+   "price": 1699000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:03:46Z",
+   "url": "https://m.bunjang.co.kr/products/458639951",
+   "favorites": 3,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 441193521,
+   "title": "맥북 프로 14인치 M2 Pro 16GB 1TB 스페이스 그레이",
+   "price": 1600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T06:18:01Z",
+   "url": "https://m.bunjang.co.kr/products/441193521",
+   "favorites": 10,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
    "pid": 458769944,
    "title": "Apple MacBook Pro 14형 M2 Pro 풀세트 (네고가능)",
-   "price": 1800000,
+   "price": 1600000,
    "status": "SELLING",
    "updated_at": "2026-12-09T19:53:40Z",
    "url": "https://m.bunjang.co.kr/products/458769944",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 458867672,
    "title": "14인치 맥북프로 M2 Pro 16GB 1TB",
-   "price": 2000000,
+   "price": 1900000,
    "status": "SELLING",
    "updated_at": "2026-12-09T03:19:03Z",
    "url": "https://m.bunjang.co.kr/products/458867672",
    "favorites": 0,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 458639951,
-   "title": "애플 맥북프로14 A2779 M2Pro 10C/32G/512G/16C GPU",
-   "price": 1699000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:09:50Z",
-   "url": "https://m.bunjang.co.kr/products/458639951",
-   "favorites": 3,
    "tags": [],
    "condition": "상위구성"
   },
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T08:51:08Z",
    "url": "https://m.bunjang.co.kr/products/455533074",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "상위구성"
   },
@@ -127,22 +138,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T04:00:02Z",
    "url": "https://m.bunjang.co.kr/products/458212136",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "배터리효율"
    ],
    "condition": "상위구성"
-  },
-  {
-   "pid": 452830664,
-   "title": "애플 맥북 프로 m2 pro14인치 (칩셋 용량업)",
-   "price": 2275000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T14:12:20Z",
-   "url": "https://m.bunjang.co.kr/products/452830664",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 455858665,
@@ -151,7 +151,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T12:27:42Z",
    "url": "https://m.bunjang.co.kr/products/455858665",
-   "favorites": 11,
+   "favorites": 10,
    "tags": [],
    "condition": "상위구성"
   },
@@ -165,17 +165,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 441193521,
-   "title": "맥북 프로 14인치 M2 Pro 16GB 1TB 스페이스 그레이",
-   "price": 1700000,
-   "status": "SELLING",
-   "updated_at": "2026-11-02T23:25:25Z",
-   "url": "https://m.bunjang.co.kr/products/441193521",
-   "favorites": 9,
-   "tags": [],
-   "condition": "상위구성"
   },
   {
    "pid": 444068594,
@@ -195,7 +184,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-23T08:53:00Z",
    "url": "https://m.bunjang.co.kr/products/442417205",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "상위구성"
   },
@@ -207,17 +196,6 @@
    "updated_at": "2026-09-25T12:02:51Z",
    "url": "https://m.bunjang.co.kr/products/434658632",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431427795,
-   "title": "맥북프로 14인치 M2 Pro",
-   "price": 1450000,
-   "status": "SELLING",
-   "updated_at": "2026-09-13T11:25:45Z",
-   "url": "https://m.bunjang.co.kr/products/431427795",
-   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -290,5 +268,5 @@
    "condition": "상위구성"
   }
  ],
- "collected_at": "2026-12-10T08:10:33+09:00"
+ "collected_at": "2026-12-11T08:16:57+09:00"
 }

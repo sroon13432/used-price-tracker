@@ -4,24 +4,24 @@
   "쿠쿠 에어프라이어"
  ],
  "search_totals": {
-  "쿠쿠 에어프라이어": 15
+  "쿠쿠 에어프라이어": 16
  },
- "fetched": 15,
- "unique": 15,
- "kept": 12,
- "used_for_stats": 11,
+ "fetched": 16,
+ "unique": 16,
+ "kept": 13,
+ "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
+  "count": 12,
+  "count_before_iqr": 12,
   "median": 50000,
-  "mean": 54727,
+  "mean": 53083,
   "p25": 40000,
-  "p75": 65000,
+  "p75": 63750,
   "min": 40000,
-  "max": 85000
+  "max": 80000
  },
  "listings": [
   {
@@ -29,8 +29,19 @@
    "title": "쿠쿠 에어프라이어 5.5L",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T04:52:15Z",
+   "updated_at": "2026-12-10T14:58:33Z",
    "url": "https://m.bunjang.co.kr/products/458271018",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459304719,
+   "title": "[쿠쿠] 에어프라이어 CAF-G0510TB 판매합니다",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:41:03Z",
+   "url": "https://m.bunjang.co.kr/products/459304719",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -38,11 +49,11 @@
   {
    "pid": 457992023,
    "title": "쿠쿠 에어프라이어 CAF-EO810TW 8L",
-   "price": 85000,
+   "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-06T12:09:17Z",
    "url": "https://m.bunjang.co.kr/products/457992023",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -159,5 +170,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-10T06:30:01+09:00"
+ "collected_at": "2026-12-11T06:48:49+09:00"
 }

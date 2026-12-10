@@ -4,26 +4,39 @@
   "니콘 Z50"
  ],
  "search_totals": {
-  "니콘 Z50": 85
+  "니콘 Z50": 83
  },
- "fetched": 86,
- "unique": 85,
+ "fetched": 53,
+ "unique": 53,
  "kept": 12,
  "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 73,
+ "dropped": 41,
  "stats": {
   "count": 11,
   "count_before_iqr": 12,
   "median": 500000,
-  "mean": 514909,
-  "p25": 410000,
+  "mean": 517636,
+  "p25": 430000,
   "p75": 590000,
   "min": 370000,
   "max": 777000
  },
  "listings": [
+  {
+   "pid": 443585642,
+   "title": "니콘 NIKKOR Z 50mm f/1.8 S 렌즈 풀박",
+   "price": 590000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T10:23:19Z",
+   "url": "https://m.bunjang.co.kr/products/443585642",
+   "favorites": 5,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 458988083,
    "title": "니콘 Z 50mm F1.4 렌즈",
@@ -31,21 +44,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T10:39:33Z",
    "url": "https://m.bunjang.co.kr/products/458988083",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443585642,
-   "title": "니콘 NIKKOR Z 50mm f/1.8 S 렌즈 풀박",
-   "price": 590000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T10:01:48Z",
-   "url": "https://m.bunjang.co.kr/products/443585642",
-   "favorites": 5,
-   "tags": [
-    "풀박스"
-   ],
    "condition": "중고"
   },
   {
@@ -66,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T05:15:09Z",
    "url": "https://m.bunjang.co.kr/products/218268841",
-   "favorites": 197,
+   "favorites": 199,
    "tags": [],
    "condition": "중고"
   },
@@ -84,7 +84,7 @@
   {
    "pid": 457152020,
    "title": "니콘 z 50mm f1.8 팝니다",
-   "price": 400000,
+   "price": 430000,
    "status": "SELLING",
    "updated_at": "2026-12-06T21:33:33Z",
    "url": "https://m.bunjang.co.kr/products/457152020",
@@ -159,5 +159,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:07:25+09:00"
+ "collected_at": "2026-12-11T07:28:07+09:00"
 }

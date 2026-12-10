@@ -6,25 +6,25 @@
   "다이슨 브이11"
  ],
  "search_totals": {
-  "다이슨 V11": 79,
+  "다이슨 V11": 77,
   "V11 토크드라이브": 0,
   "다이슨 브이11": 0
  },
- "fetched": 80,
- "unique": 78,
+ "fetched": 78,
+ "unique": 76,
  "kept": 13,
  "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 65,
+ "dropped": 63,
  "stats": {
   "count": 12,
   "count_before_iqr": 12,
-  "median": 232000,
-  "mean": 223667,
-  "p25": 184750,
+  "median": 239500,
+  "mean": 237750,
+  "p25": 201750,
   "p75": 267500,
-  "min": 71000,
+  "min": 160000,
   "max": 350000
  },
  "listings": [
@@ -33,9 +33,31 @@
    "title": "다이슨 V11 청소기 풀세트(부산)",
    "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T14:19:52Z",
+   "updated_at": "2026-12-10T14:16:45Z",
    "url": "https://m.bunjang.co.kr/products/443309384",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459222990,
+   "title": "다이슨V11청소기",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:04:38Z",
+   "url": "https://m.bunjang.co.kr/products/459222990",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423851078,
+   "title": "다이슨V11무선청소기",
+   "price": 239000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T23:54:19Z",
+   "url": "https://m.bunjang.co.kr/products/423851078",
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -62,38 +84,16 @@
    "condition": "중고"
   },
   {
-   "pid": 423851078,
-   "title": "다이슨V11무선청소기",
-   "price": 239000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T00:35:35Z",
-   "url": "https://m.bunjang.co.kr/products/423851078",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 394362720,
    "title": "다이슨청소기 v11본체.배터리",
    "price": 160000,
    "status": "SELLING",
    "updated_at": "2026-12-06T07:03:23Z",
    "url": "https://m.bunjang.co.kr/products/394362720",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [
     "배터리효율"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 447924321,
-   "title": "다이슨 V11 중고 모터",
-   "price": 71000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T04:26:47Z",
-   "url": "https://m.bunjang.co.kr/products/447924321",
-   "favorites": 2,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -176,5 +176,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:01:22+09:00"
+ "collected_at": "2026-12-11T05:59:55+09:00"
 }

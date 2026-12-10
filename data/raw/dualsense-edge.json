@@ -5,27 +5,49 @@
   "플레이스테이션 듀얼센스 엣지"
  ],
  "search_totals": {
-  "듀얼센스 엣지": 24,
-  "플레이스테이션 듀얼센스 엣지": 1
+  "듀얼센스 엣지": 26,
+  "플레이스테이션 듀얼센스 엣지": 2
  },
- "fetched": 25,
- "unique": 24,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 28,
+ "unique": 26,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 22,
  "stats": {
-  "count": 2,
-  "median": 155000,
-  "mean": 155000,
+  "count": 4,
+  "median": 210000,
+  "mean": 198750,
   "p25": 110000,
-  "p75": 200000,
+  "p75": 265000,
   "min": 110000,
-  "max": 200000,
+  "max": 265000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459304343,
+   "title": "듀얼센스 엣지 팝니다",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:39:55Z",
+   "url": "https://m.bunjang.co.kr/products/459304343",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459255112,
+   "title": "소니 PS5 듀얼센스 엣지 무선 컨트롤러 화이트",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:55:00Z",
+   "url": "https://m.bunjang.co.kr/products/459255112",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 448782239,
    "title": "소니 듀얼센스 엣지 컨트롤러 스틱 모듈(TMR) 한쌍",
@@ -33,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T15:01:00Z",
    "url": "https://m.bunjang.co.kr/products/448782239",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -49,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:24:43+09:00"
+ "collected_at": "2026-12-11T06:39:03+09:00"
 }

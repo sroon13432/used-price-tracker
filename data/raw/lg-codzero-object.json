@@ -5,24 +5,24 @@
   "LG 코드제로 오브제컬렉션"
  ],
  "search_totals": {
-  "LG 코드제로 오브제": 33,
-  "LG 코드제로 오브제컬렉션": 25
+  "LG 코드제로 오브제": 32,
+  "LG 코드제로 오브제컬렉션": 24
  },
- "fetched": 58,
- "unique": 33,
+ "fetched": 56,
+ "unique": 32,
  "kept": 28,
  "used_for_stats": 24,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 4,
  "stats": {
   "count": 24,
   "count_before_iqr": 24,
-  "median": 410000,
-  "mean": 437329,
-  "p25": 285000,
-  "p75": 562500,
-  "min": 200000,
+  "median": 424950,
+  "mean": 454829,
+  "p25": 302500,
+  "p75": 592500,
+  "min": 230000,
   "max": 899000
  },
  "listings": [
@@ -33,7 +33,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T12:03:39Z",
    "url": "https://m.bunjang.co.kr/products/458708889",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -55,27 +55,16 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T11:01:20Z",
    "url": "https://m.bunjang.co.kr/products/456455546",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458346446,
-   "title": "LG 코드제로 A9s 올인원타워 오브제컬렉션 무선청소기",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T11:30:11Z",
-   "url": "https://m.bunjang.co.kr/products/458346446",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457852360,
    "title": "LG 코드제로 A9s 오브제 컬렉션 무선청소기",
-   "price": 380000,
+   "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-06T07:31:58Z",
    "url": "https://m.bunjang.co.kr/products/457852360",
@@ -155,6 +144,17 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 432436368,
+   "title": "LG코드제로 AI 오브제컬렉션 로보킹 올인원 프리스텐딩 팝니다.",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-09T11:31:36Z",
+   "url": "https://m.bunjang.co.kr/products/432436368",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 444810026,
@@ -344,5 +344,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:27:33+09:00"
+ "collected_at": "2026-12-11T06:48:49+09:00"
 }

@@ -12,40 +12,40 @@
  },
  "fetched": 39,
  "unique": 35,
- "kept": 10,
- "used_for_stats": 8,
+ "kept": 11,
+ "used_for_stats": 9,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 25,
+ "dropped": 24,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 540000,
-  "mean": 551500,
-  "p25": 375000,
-  "p75": 780000,
-  "min": 142000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 520000,
+  "mean": 505444,
+  "p25": 246000,
+  "p75": 770000,
+  "min": 137000,
   "max": 850000
  },
  "listings": [
-  {
-   "pid": 458985588,
-   "title": "깨끗하게 세척한 다이슨 V15 무선 진공 청소기 본체",
-   "price": 142000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T10:31:35Z",
-   "url": "https://m.bunjang.co.kr/products/458985588",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 450585766,
    "title": "다이슨  V15s 디텍트 서브마린",
    "price": 560000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T06:06:25Z",
+   "updated_at": "2026-12-10T18:49:08Z",
    "url": "https://m.bunjang.co.kr/products/450585766",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459184252,
+   "title": "깨끗하게 세척한 다이슨 V15 무선 진공 청소기 본체",
+   "price": 137000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T04:34:11Z",
+   "url": "https://m.bunjang.co.kr/products/459184252",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -55,9 +55,20 @@
    "title": "다이슨 V15(정가 139만원) 서브마린 골드 무선청소기(물걸레 모드 가능)",
    "price": 520000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T00:27:55Z",
+   "updated_at": "2026-12-10T01:06:08Z",
    "url": "https://m.bunjang.co.kr/products/458287719",
-   "favorites": 1,
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458985588,
+   "title": "깨끗하게 세척한 다이슨 V15 무선 진공 청소기 본체",
+   "price": 142000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T10:31:35Z",
+   "url": "https://m.bunjang.co.kr/products/458985588",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-31T00:14:50Z",
    "url": "https://m.bunjang.co.kr/products/444494710",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -146,5 +157,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:01:22+09:00"
+ "collected_at": "2026-12-11T05:59:55+09:00"
 }

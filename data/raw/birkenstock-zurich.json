@@ -6,30 +6,43 @@
  "search_totals": {
   "버켄스탁 취리히": 57
  },
- "fetched": 57,
- "unique": 57,
- "kept": 39,
- "used_for_stats": 37,
+ "fetched": 53,
+ "unique": 53,
+ "kept": 37,
+ "used_for_stats": 35,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 16,
  "stats": {
-  "count": 37,
-  "count_before_iqr": 37,
+  "count": 35,
+  "count_before_iqr": 35,
   "median": 70000,
-  "mean": 79149,
-  "p25": 47500,
-  "p75": 108000,
+  "mean": 81101,
+  "p25": 49000,
+  "p75": 110000,
   "min": 40000,
   "max": 158000
  },
  "listings": [
   {
+   "pid": 444773278,
+   "title": "[새상품] 버켄스탁 취리히 스웨이드 블랙 42",
+   "price": 99700,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T14:28:17Z",
+   "url": "https://m.bunjang.co.kr/products/444773278",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 416527068,
    "title": "버켄스탁 취리히 스웨이드 샌들 EU41 275",
    "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T02:15:15Z",
+   "updated_at": "2026-12-10T06:08:56Z",
    "url": "https://m.bunjang.co.kr/products/416527068",
    "favorites": 2,
    "tags": [],
@@ -40,7 +53,7 @@
    "title": "버켄스탁 취리히 블랙 250 (39)",
    "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T01:25:48Z",
+   "updated_at": "2026-12-10T01:19:34Z",
    "url": "https://m.bunjang.co.kr/products/443108083",
    "favorites": 3,
    "tags": [],
@@ -56,19 +69,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 444773278,
-   "title": "[새상품] 버켄스탁 취리히 스웨이드 블랙 42",
-   "price": 113900,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T06:39:34Z",
-   "url": "https://m.bunjang.co.kr/products/444773278",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 421478573,
@@ -89,17 +89,6 @@
    "updated_at": "2026-12-02T23:42:23Z",
    "url": "https://m.bunjang.co.kr/products/431237200",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 233317929,
-   "title": "버켄스탁 취리히 타우페 225mm",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T00:13:17Z",
-   "url": "https://m.bunjang.co.kr/products/233317929",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -436,17 +425,6 @@
    "condition": "중고"
   },
   {
-   "pid": 228160573,
-   "title": "버켄스탁 취리히 타우페 250mm",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-03-25T06:47:54Z",
-   "url": "https://m.bunjang.co.kr/products/228160573",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 387033690,
    "title": "버켄스탁 취리히 토프 250",
    "price": 45000,
@@ -458,5 +436,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T08:07:07+09:00"
+ "collected_at": "2026-12-11T08:07:12+09:00"
 }

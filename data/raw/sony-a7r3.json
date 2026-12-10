@@ -16,24 +16,35 @@
  "excluded_variant": 0,
  "dropped": 27,
  "stats": {
-  "count": 16,
+  "count": 15,
   "count_before_iqr": 17,
   "median": 1200000,
-  "mean": 1274312,
+  "mean": 1199333,
   "p25": 1100000,
-  "p75": 1412500,
+  "p75": 1230000,
   "min": 1000000,
-  "max": 1899000
+  "max": 1500000
  },
  "listings": [
   {
-   "pid": 452178355,
-   "title": "Sony a7r3 gm 24-70mm /소니 a7r3 금계륵 2470",
-   "price": 1700000,
+   "pid": 459389779,
+   "title": "소니 sony a7r3",
+   "price": 1200000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T22:13:57Z",
-   "url": "https://m.bunjang.co.kr/products/452178355",
-   "favorites": 13,
+   "updated_at": "2026-12-10T16:26:32Z",
+   "url": "https://m.bunjang.co.kr/products/459389779",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448784132,
+   "title": "소니 a7r3 바디 + L플레이트",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:04:04Z",
+   "url": "https://m.bunjang.co.kr/products/448784132",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -70,17 +81,6 @@
    "updated_at": "2026-12-05T06:19:10Z",
    "url": "https://m.bunjang.co.kr/products/457354777",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448784132,
-   "title": "소니 a7r3 바디 + L플레이트",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T08:19:40Z",
-   "url": "https://m.bunjang.co.kr/products/448784132",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -124,7 +124,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T11:41:03Z",
    "url": "https://m.bunjang.co.kr/products/451907955",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -146,7 +146,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-19T12:06:00Z",
    "url": "https://m.bunjang.co.kr/products/436844098",
-   "favorites": 11,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -220,5 +220,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:22:15+09:00"
+ "collected_at": "2026-12-11T06:39:03+09:00"
 }

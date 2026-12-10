@@ -10,22 +10,46 @@
  },
  "fetched": 60,
  "unique": 30,
- "kept": 24,
- "used_for_stats": 22,
+ "kept": 23,
+ "used_for_stats": 21,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 7,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
+  "count": 21,
+  "count_before_iqr": 21,
   "median": 150000,
-  "mean": 178980,
-  "p25": 135750,
+  "mean": 176931,
+  "p25": 131500,
   "p75": 240000,
   "min": 95000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 442579118,
+   "title": "뉴발란스 2002R 고어텍스 블랙 실버 메탈릭 290사이즈",
+   "price": 124000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:05:08Z",
+   "url": "https://m.bunjang.co.kr/products/442579118",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 402643293,
+   "title": "뉴발란스 m2002rxc 고어텍스 280 새상품",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:19:14Z",
+   "url": "https://m.bunjang.co.kr/products/402643293",
+   "favorites": 12,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 382334746,
    "title": "뉴발란스 런닝화 운동화 M2002RXT 블랙 270 고어텍스",
@@ -34,17 +58,6 @@
    "updated_at": "2026-12-09T10:22:24Z",
    "url": "https://m.bunjang.co.kr/products/382334746",
    "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442579118,
-   "title": "뉴발란스 2002R 고어텍스 블랙 실버 메탈릭 290사이즈",
-   "price": 126000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T23:48:43Z",
-   "url": "https://m.bunjang.co.kr/products/442579118",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -80,30 +93,6 @@
    "favorites": 28,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 458044826,
-   "title": "뉴발란스 JJJJound x 2002R 고어텍스 그레이 260",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T13:35:07Z",
-   "url": "https://m.bunjang.co.kr/products/458044826",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402643293,
-   "title": "뉴발란스 m2002rxc 고어텍스 280 새상품",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T04:49:50Z",
-   "url": "https://m.bunjang.co.kr/products/402643293",
-   "favorites": 12,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 443552305,
@@ -255,7 +244,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-01T15:26:01Z",
    "url": "https://m.bunjang.co.kr/products/316310104",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -295,5 +284,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-10T08:07:07+09:00"
+ "collected_at": "2026-12-11T08:07:12+09:00"
 }

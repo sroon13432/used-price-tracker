@@ -5,23 +5,23 @@
   "인텔 코어 i7-12700"
  ],
  "search_totals": {
-  "i7-12700": 42,
-  "인텔 코어 i7-12700": 4
+  "i7-12700": 41,
+  "인텔 코어 i7-12700": 5
  },
  "fetched": 46,
- "unique": 42,
- "kept": 7,
- "used_for_stats": 7,
+ "unique": 41,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 35,
+ "dropped": 33,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 270000,
-  "mean": 291700,
-  "p25": 260000,
-  "p75": 320000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 271500,
+  "mean": 289362,
+  "p25": 262500,
+  "p75": 318475,
   "min": 260000,
   "max": 348000
  },
@@ -31,9 +31,31 @@
    "title": "i7 12700 cpu",
    "price": 260000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T15:04:10Z",
+   "updated_at": "2026-12-10T12:16:05Z",
    "url": "https://m.bunjang.co.kr/products/458016392",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459151252,
+   "title": "인텔 코어 i7 12세대 CPU 12700 4.9Ghz (12코어 20쓰레드) 1개 단품",
+   "price": 273000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T02:26:53Z",
+   "url": "https://m.bunjang.co.kr/products/459151252",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439175406,
+   "title": "인텔 코어 i7-12700 CPU",
+   "price": 348000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:27:35Z",
+   "url": "https://m.bunjang.co.kr/products/439175406",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -82,17 +104,6 @@
    "condition": "중고"
   },
   {
-   "pid": 439175406,
-   "title": "인텔 코어 i7-12700 CPU",
-   "price": 348000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T00:18:55Z",
-   "url": "https://m.bunjang.co.kr/products/439175406",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 424387985,
    "title": "인텔 i7 12700 msi b760m 박격포2 판매",
    "price": 320000,
@@ -104,5 +115,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:04:56+09:00"
+ "collected_at": "2026-12-11T07:28:07+09:00"
 }

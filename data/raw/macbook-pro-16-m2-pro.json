@@ -10,32 +10,32 @@
   "맥북프로 16 M2 Pro": 74,
   "MacBook Pro 16 M2": 74
  },
- "fetched": 159,
- "unique": 54,
- "kept": 37,
- "used_for_stats": 7,
- "excluded_new": 0,
- "excluded_variant": 30,
- "dropped": 17,
+ "fetched": 224,
+ "unique": 72,
+ "kept": 46,
+ "used_for_stats": 10,
+ "excluded_new": 2,
+ "excluded_variant": 34,
+ "dropped": 26,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 1850000,
-  "mean": 1592857,
-  "p25": 1000000,
-  "p75": 1950000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 1800000,
+  "mean": 1575900,
+  "p25": 989750,
+  "p75": 1912500,
   "min": 850000,
   "max": 1950000
  },
  "listings": [
   {
-   "pid": 458854784,
-   "title": "맥북 프로 M2 13인치 16gb 512ssd 스그",
-   "price": 1070000,
+   "pid": 459394596,
+   "title": "2023 맥북프로 16인치 m2 pro 16gb 1tb",
+   "price": 1700000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T08:42:38Z",
-   "url": "https://m.bunjang.co.kr/products/458854784",
-   "favorites": 4,
+   "updated_at": "2026-12-10T17:09:56Z",
+   "url": "https://m.bunjang.co.kr/products/459394596",
+   "favorites": 0,
    "tags": [],
    "condition": "상위구성"
   },
@@ -44,9 +44,31 @@
    "title": "애플 맥북프로14 A2779 M2Pro 10C/32G/512G/16C GPU",
    "price": 1699000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T03:09:50Z",
+   "updated_at": "2026-12-10T08:03:46Z",
    "url": "https://m.bunjang.co.kr/products/458639951",
    "favorites": 3,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 459227994,
+   "title": "애플 맥북프로13 A2338 M2 8C/16G/256G/10C GPU",
+   "price": 959000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:21:41Z",
+   "url": "https://m.bunjang.co.kr/products/459227994",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431348586,
+   "title": "맥북 프로 13인치 M2 16G/512G",
+   "price": 1479000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T04:25:27Z",
+   "url": "https://m.bunjang.co.kr/products/431348586",
+   "favorites": 6,
    "tags": [],
    "condition": "상위구성"
   },
@@ -55,13 +77,35 @@
    "title": "맥북프로 16인치 M2 Pro 스페이스 그레이 배터리 94%",
    "price": 1650000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T00:20:08Z",
+   "updated_at": "2026-12-10T03:12:00Z",
    "url": "https://m.bunjang.co.kr/products/447215781",
    "favorites": 14,
    "tags": [
     "배터리효율"
    ],
    "condition": "중고"
+  },
+  {
+   "pid": 450032616,
+   "title": "맥북프로 16 M2Max 32GB 1Tb 고급형",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:25:36Z",
+   "url": "https://m.bunjang.co.kr/products/450032616",
+   "favorites": 43,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 449355239,
+   "title": "맥북프로16인치 m2 max 32/1테라 ..최저가 235만",
+   "price": 2350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T22:08:06Z",
+   "url": "https://m.bunjang.co.kr/products/449355239",
+   "favorites": 17,
+   "tags": [],
+   "condition": "상위구성"
   },
   {
    "pid": 429694544,
@@ -71,17 +115,6 @@
    "updated_at": "2026-12-08T21:24:09Z",
    "url": "https://m.bunjang.co.kr/products/429694544",
    "favorites": 29,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 450032616,
-   "title": "맥북프로 16 M2Max 32GB 1Tb 고급형",
-   "price": 2000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T12:44:50Z",
-   "url": "https://m.bunjang.co.kr/products/450032616",
-   "favorites": 42,
    "tags": [],
    "condition": "상위구성"
   },
@@ -122,6 +155,17 @@
    "condition": "상위구성"
   },
   {
+   "pid": 442891961,
+   "title": "상태좋음!! 맥북프로 M2 16인치 스페이스그레이",
+   "price": 1750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T00:49:41Z",
+   "url": "https://m.bunjang.co.kr/products/442891961",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 430210012,
    "title": "맥북프로 16인치 M2 Pro 32GB / 512GB / A급 풀박스",
    "price": 1820000,
@@ -136,35 +180,13 @@
    "condition": "상위구성"
   },
   {
-   "pid": 458349286,
-   "title": "맥북프로 m2 메모리 16gb, ssd 512gb 팝니다.",
-   "price": 1500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T11:37:52Z",
-   "url": "https://m.bunjang.co.kr/products/458349286",
-   "favorites": 0,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 431348586,
-   "title": "맥북 프로 13인치 M2 16G/512G",
-   "price": 1480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T07:39:46Z",
-   "url": "https://m.bunjang.co.kr/products/431348586",
-   "favorites": 5,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
    "pid": 458215798,
    "title": "(사이클2) 맥북 프로 14 m2 16/512",
    "price": 1550000,
    "status": "SELLING",
    "updated_at": "2026-12-07T04:15:29Z",
    "url": "https://m.bunjang.co.kr/products/458215798",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "상위구성"
   },
@@ -175,7 +197,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T04:00:02Z",
    "url": "https://m.bunjang.co.kr/products/458212136",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [
     "배터리효율"
    ],
@@ -199,7 +221,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T07:40:04Z",
    "url": "https://m.bunjang.co.kr/products/440243309",
-   "favorites": 19,
+   "favorites": 20,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 442667737,
+   "title": "맥북 프로 16인치M2 2TB 32GB",
+   "price": 2450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T07:10:46Z",
+   "url": "https://m.bunjang.co.kr/products/442667737",
+   "favorites": 18,
    "tags": [],
    "condition": "상위구성"
   },
@@ -254,9 +287,24 @@
    "status": "SELLING",
    "updated_at": "2026-11-20T08:47:35Z",
    "url": "https://m.bunjang.co.kr/products/449653449",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 397375093,
+   "title": "Apple MacBook M2 Pro 16인치 (새상품급 풀박스)",
+   "price": 1990000,
+   "status": "SELLING",
+   "updated_at": "2026-11-03T09:32:57Z",
+   "url": "https://m.bunjang.co.kr/products/397375093",
+   "favorites": 5,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 442417205,
@@ -265,7 +313,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-23T08:53:00Z",
    "url": "https://m.bunjang.co.kr/products/442417205",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "상위구성"
   },
@@ -279,6 +327,17 @@
    "favorites": 26,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 430190762,
+   "title": "맥북프로 16인치 m2 max  32기가...최저가 235만",
+   "price": 2350000,
+   "status": "SELLING",
+   "updated_at": "2026-09-11T21:28:24Z",
+   "url": "https://m.bunjang.co.kr/products/430190762",
+   "favorites": 48,
+   "tags": [],
+   "condition": "상위구성"
   },
   {
    "pid": 429328886,
@@ -303,6 +362,32 @@
     "풀박스",
     "박스있음"
    ],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 397393088,
+   "title": "[새상품급 풀박스] Apple MacBook M2 Pro 16인치",
+   "price": 1990000,
+   "status": "SELLING",
+   "updated_at": "2026-08-27T12:15:22Z",
+   "url": "https://m.bunjang.co.kr/products/397393088",
+   "favorites": 12,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 421513678,
+   "title": "Apple MacBook Pro 16인치 M2 Max 실버 2TGB",
+   "price": 2500000,
+   "status": "SELLING",
+   "updated_at": "2026-07-22T16:08:37Z",
+   "url": "https://m.bunjang.co.kr/products/421513678",
+   "favorites": 39,
+   "tags": [],
    "condition": "상위구성"
   },
   {
@@ -380,7 +465,7 @@
    "status": "SELLING",
    "updated_at": "2026-03-21T06:11:05Z",
    "url": "https://m.bunjang.co.kr/products/396485465",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -414,6 +499,28 @@
    "updated_at": "2026-03-07T17:40:12Z",
    "url": "https://m.bunjang.co.kr/products/393835643",
    "favorites": 26,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 349957911,
+   "title": "맥북프로 m2 16인치",
+   "price": 1900000,
+   "status": "SELLING",
+   "updated_at": "2026-02-23T14:51:52Z",
+   "url": "https://m.bunjang.co.kr/products/349957911",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 279001274,
+   "title": "맥북프로 M2 16인치 1TB",
+   "price": 2300000,
+   "status": "SELLING",
+   "updated_at": "2026-02-23T05:47:02Z",
+   "url": "https://m.bunjang.co.kr/products/279001274",
+   "favorites": 10,
    "tags": [],
    "condition": "상위구성"
   },
@@ -454,5 +561,5 @@
    "condition": "상위구성"
   }
  ],
- "collected_at": "2026-12-10T05:47:55+09:00"
+ "collected_at": "2026-12-11T05:40:09+09:00"
 }

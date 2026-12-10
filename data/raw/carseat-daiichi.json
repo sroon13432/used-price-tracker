@@ -4,15 +4,15 @@
   "다이치 카시트"
  ],
  "search_totals": {
-  "다이치 카시트": 33
+  "다이치 카시트": 32
  },
- "fetched": 33,
- "unique": 33,
+ "fetched": 32,
+ "unique": 32,
  "kept": 10,
  "used_for_stats": 9,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 22,
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
@@ -25,11 +25,22 @@
  },
  "listings": [
   {
+   "pid": 350947860,
+   "title": "다이치 퍼스트 세븐 카시트",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:33:40Z",
+   "url": "https://m.bunjang.co.kr/products/350947860",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459012418,
    "title": "다이치 블리바 바구니 카시트",
    "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T11:50:28Z",
+   "updated_at": "2026-12-10T01:38:08Z",
    "url": "https://m.bunjang.co.kr/products/459012418",
    "favorites": 0,
    "tags": [],
@@ -43,17 +54,6 @@
    "updated_at": "2026-12-09T04:12:12Z",
    "url": "https://m.bunjang.co.kr/products/432465542",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 350947860,
-   "title": "다이치 퍼스트 세븐 카시트",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T02:48:23Z",
-   "url": "https://m.bunjang.co.kr/products/350947860",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:52:21+09:00"
+ "collected_at": "2026-12-11T07:18:21+09:00"
 }

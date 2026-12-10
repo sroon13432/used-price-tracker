@@ -5,35 +5,46 @@
   "캐논 G7X Mark III"
  ],
  "search_totals": {
-  "캐논 G7X Mark3": 17,
-  "캐논 G7X Mark III": 10
+  "캐논 G7X Mark3": 19,
+  "캐논 G7X Mark III": 11
  },
- "fetched": 27,
- "unique": 24,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 30,
+ "unique": 27,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 19,
+ "dropped": 21,
  "stats": {
-  "count": 5,
-  "median": 1200000,
-  "mean": 1174000,
-  "p25": 1000000,
-  "p75": 1270000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 1225000,
+  "mean": 1195000,
+  "p25": 1112500,
+  "p75": 1277500,
   "min": 1000000,
-  "max": 1270000,
-  "small_sample": true
+  "max": 1300000
  },
  "listings": [
+  {
+   "pid": 459156287,
+   "title": "캐논 G7X mark3 블랙",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T16:02:14Z",
+   "url": "https://m.bunjang.co.kr/products/459156287",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 453673664,
    "title": "캐논 G7X mark 3 카메라",
    "price": 1200000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T08:50:35Z",
+   "updated_at": "2026-12-10T09:08:53Z",
    "url": "https://m.bunjang.co.kr/products/453673664",
-   "favorites": 19,
+   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T15:41:03Z",
    "url": "https://m.bunjang.co.kr/products/442347966",
-   "favorites": 12,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-27T11:53:45Z",
    "url": "https://m.bunjang.co.kr/products/444180342",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T06:31:22Z",
    "url": "https://m.bunjang.co.kr/products/439990584",
-   "favorites": 36,
+   "favorites": 42,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:22:15+09:00"
+ "collected_at": "2026-12-11T06:39:03+09:00"
 }

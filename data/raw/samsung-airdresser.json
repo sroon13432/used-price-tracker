@@ -6,28 +6,50 @@
   "비스포크 에어드레서"
  ],
  "search_totals": {
-  "삼성 에어드레서": 45,
-  "에어드레서": 57,
-  "비스포크 에어드레서": 14
+  "삼성 에어드레서": 46,
+  "에어드레서": 58,
+  "비스포크 에어드레서": 15
  },
- "fetched": 116,
- "unique": 57,
- "kept": 36,
- "used_for_stats": 33,
+ "fetched": 114,
+ "unique": 55,
+ "kept": 38,
+ "used_for_stats": 35,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 17,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 33,
+  "count": 33,
+  "count_before_iqr": 35,
   "median": 600000,
-  "mean": 592339,
+  "mean": 593712,
   "p25": 450000,
-  "p75": 700000,
+  "p75": 725000,
   "min": 220000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 459369562,
+   "title": "삼성 비스포크 에어드레서 (코타화이트)",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T14:53:28Z",
+   "url": "https://m.bunjang.co.kr/products/459369562",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459226614,
+   "title": "삼성 에어드레서 5벌 대용량 크리스탈 미러",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:16:59Z",
+   "url": "https://m.bunjang.co.kr/products/459226614",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443698267,
    "title": "삼성 비스포크 에어드레서 DF60A8100HG",
@@ -101,7 +123,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T11:08:34Z",
    "url": "https://m.bunjang.co.kr/products/448726835",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -426,10 +448,10 @@
    "status": "SELLING",
    "updated_at": "2026-01-04T00:09:57Z",
    "url": "https://m.bunjang.co.kr/products/378691394",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:01:22+09:00"
+ "collected_at": "2026-12-11T06:09:41+09:00"
 }

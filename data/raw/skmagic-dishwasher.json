@@ -4,26 +4,37 @@
   "SK매직 식기세척기"
  ],
  "search_totals": {
-  "SK매직 식기세척기": 31
+  "SK매직 식기세척기": 32
  },
- "fetched": 31,
- "unique": 31,
- "kept": 15,
- "used_for_stats": 13,
+ "fetched": 32,
+ "unique": 32,
+ "kept": 16,
+ "used_for_stats": 14,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 16,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 14,
+  "count_before_iqr": 14,
   "median": 250000,
-  "mean": 271654,
+  "mean": 298679,
   "p25": 150000,
-  "p75": 360000,
+  "p75": 420000,
   "min": 150000,
-  "max": 600000
+  "max": 650000
  },
  "listings": [
+  {
+   "pid": 443266508,
+   "title": "SK매직 6인용 트리플케어 식기세척기",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T06:49:16Z",
+   "url": "https://m.bunjang.co.kr/products/443266508",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 333453785,
    "title": "Sk 매직 트리플 식기세척기",
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-09T10:56:43Z",
    "url": "https://m.bunjang.co.kr/products/333453785",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443266508,
-   "title": "SK매직 6인용 트리플케어 식기세척기",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T00:48:40Z",
-   "url": "https://m.bunjang.co.kr/products/443266508",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -128,6 +128,17 @@
    "condition": "중고"
   },
   {
+   "pid": 444310679,
+   "title": "SK매직 식기세척기 스테인레스 상태좋아요",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-04T13:01:33Z",
+   "url": "https://m.bunjang.co.kr/products/444310679",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 437413155,
    "title": "sk매직 트리플케어 식기세척기",
    "price": 600000,
@@ -196,5 +207,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:30:01+09:00"
+ "collected_at": "2026-12-11T06:48:49+09:00"
 }

@@ -4,26 +4,37 @@
   "레이저 헌츠맨 V2"
  ],
  "search_totals": {
-  "레이저 헌츠맨 V2": 23
+  "레이저 헌츠맨 V2": 24
  },
- "fetched": 23,
- "unique": 23,
- "kept": 18,
- "used_for_stats": 17,
+ "fetched": 24,
+ "unique": 24,
+ "kept": 19,
+ "used_for_stats": 18,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 17,
+  "count": 18,
+  "count_before_iqr": 18,
   "median": 100000,
-  "mean": 98500,
-  "p25": 72500,
-  "p75": 109250,
+  "mean": 109778,
+  "p25": 77500,
+  "p75": 127500,
   "min": 60000,
-  "max": 150000
+  "max": 200000
  },
  "listings": [
+  {
+   "pid": 459385907,
+   "title": "레이저코리아 헌츠맨 V2 리니어 KR 게이밍 키보드",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T16:04:32Z",
+   "url": "https://m.bunjang.co.kr/products/459385907",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458962631,
    "title": "레이저 헌츠맨 V2 리니어 풀배열",
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T11:01:04Z",
    "url": "https://m.bunjang.co.kr/products/451895410",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -156,7 +167,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-17T04:53:20Z",
    "url": "https://m.bunjang.co.kr/products/414082066",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -227,5 +238,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:19:37+09:00"
+ "collected_at": "2026-12-11T06:29:17+09:00"
 }

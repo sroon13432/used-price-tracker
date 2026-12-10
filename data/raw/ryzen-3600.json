@@ -5,68 +5,35 @@
   "3600 CPU"
  ],
  "search_totals": {
-  "라이젠 3600": 192,
-  "3600 CPU": 17
+  "라이젠 3600": 193,
+  "3600 CPU": 19
  },
- "fetched": 137,
- "unique": 63,
- "kept": 13,
- "used_for_stats": 13,
+ "fetched": 72,
+ "unique": 38,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 50,
+ "dropped": 30,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 80000,
-  "mean": 96846,
-  "p25": 74000,
-  "p75": 117500,
+  "count": 7,
+  "count_before_iqr": 8,
+  "median": 74000,
+  "mean": 79714,
+  "p25": 70000,
+  "p75": 80000,
   "min": 70000,
-  "max": 165000
+  "max": 115000
  },
  "listings": [
-  {
-   "pid": 455723827,
-   "title": "라이젠5 3600 CPU와 ASUS PRIME A320M-K보드와 쿨러 세트",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T17:03:37Z",
-   "url": "https://m.bunjang.co.kr/products/455723827",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458887146,
-   "title": "[반본체] Ryzen 5 3600",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T10:59:06Z",
-   "url": "https://m.bunjang.co.kr/products/458887146",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 450580566,
    "title": "amd 3600 cpu",
    "price": 74000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T09:31:18Z",
+   "updated_at": "2026-12-10T10:03:08Z",
    "url": "https://m.bunjang.co.kr/products/450580566",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414788757,
-   "title": "AMD 라이젠5 3600 (마티스)",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:38:15Z",
-   "url": "https://m.bunjang.co.kr/products/414788757",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -75,9 +42,31 @@
    "title": "Ryzen 3600 a520m 보드셋",
    "price": 115000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T02:51:40Z",
+   "updated_at": "2026-12-10T03:21:29Z",
    "url": "https://m.bunjang.co.kr/products/456130153",
    "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431137502,
+   "title": "라이젠5 3600",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T01:10:39Z",
+   "url": "https://m.bunjang.co.kr/products/431137502",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458887146,
+   "title": "[반본체] Ryzen 5 3600",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T22:29:38Z",
+   "url": "https://m.bunjang.co.kr/products/458887146",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -89,28 +78,6 @@
    "updated_at": "2026-12-08T07:20:07Z",
    "url": "https://m.bunjang.co.kr/products/458610196",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444365910,
-   "title": "라이젠 5 3600 + ASUS EX-A320M GAMING 판매합니다.",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T23:31:53Z",
-   "url": "https://m.bunjang.co.kr/products/444365910",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441838590,
-   "title": "라이젠3600+b450m",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T01:45:34Z",
-   "url": "https://m.bunjang.co.kr/products/441838590",
-   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -149,29 +116,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451970778,
-   "title": "라이젠5 3600",
-   "price": 72000,
-   "status": "SELLING",
-   "updated_at": "2026-11-24T15:13:06Z",
-   "url": "https://m.bunjang.co.kr/products/451970778",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444473457,
-   "title": "라이젠 3600",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-10-30T19:13:37Z",
-   "url": "https://m.bunjang.co.kr/products/444473457",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:57:37+09:00"
+ "collected_at": "2026-12-11T05:59:55+09:00"
 }

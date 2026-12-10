@@ -5,27 +5,38 @@
   "인스타360 원 X2"
  ],
  "search_totals": {
-  "인스타360 X2": 26,
+  "인스타360 X2": 27,
   "인스타360 원 X2": 0
  },
- "fetched": 26,
- "unique": 26,
- "kept": 11,
- "used_for_stats": 11,
+ "fetched": 27,
+ "unique": 27,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 11,
-  "median": 230000,
-  "mean": 221111,
-  "p25": 185000,
+  "count": 10,
+  "count_before_iqr": 12,
+  "median": 225000,
+  "mean": 216000,
+  "p25": 175000,
   "p75": 250000,
   "min": 140000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 459159878,
+   "title": "인스타360 ONE X2 액션캠 풀구성 판매",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:46:22Z",
+   "url": "https://m.bunjang.co.kr/products/459159878",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 421560700,
    "title": "Insta360 X2",
@@ -40,7 +51,7 @@
   {
    "pid": 455887936,
    "title": "Insta360 ONE X2",
-   "price": 170000,
+   "price": 160000,
    "status": "SELLING",
    "updated_at": "2026-12-01T14:21:58Z",
    "url": "https://m.bunjang.co.kr/products/455887936",
@@ -148,5 +159,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:24:43+09:00"
+ "collected_at": "2026-12-11T06:39:03+09:00"
 }

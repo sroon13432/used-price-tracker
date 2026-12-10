@@ -8,22 +8,22 @@
   "디올 몽테뉴": 68,
   "디올 30 몽테뉴": 43
  },
- "fetched": 112,
- "unique": 68,
- "kept": 17,
- "used_for_stats": 15,
- "excluded_new": 2,
+ "fetched": 96,
+ "unique": 60,
+ "kept": 15,
+ "used_for_stats": 14,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 51,
+ "dropped": 45,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
+  "count": 14,
+  "count_before_iqr": 14,
   "median": 1500000,
-  "mean": 1521333,
-  "p25": 900000,
-  "p75": 2200000,
+  "mean": 1483571,
+  "p25": 887500,
+  "p75": 2225000,
   "min": 550000,
-  "max": 2700000
+  "max": 2600000
  },
  "listings": [
   {
@@ -73,25 +73,12 @@
   {
    "pid": 445530215,
    "title": "디올 몽테뉴 이스트웨스트 라떼 카스프킨백",
-   "price": 2700000,
+   "price": 2600000,
    "status": "SELLING",
    "updated_at": "2026-11-27T20:23:44Z",
    "url": "https://m.bunjang.co.kr/products/445530215",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 316037323,
-   "title": "디올 몽테뉴 박스 미니백",
-   "price": 1950000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T06:48:33Z",
-   "url": "https://m.bunjang.co.kr/products/316037323",
-   "favorites": 18,
-   "tags": [
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -209,20 +196,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 361645359,
-   "title": "디올 2024 몽테뉴 어드벤트 캘린더 .새제품 미개봉",
-   "price": 620000,
-   "status": "SELLING",
-   "updated_at": "2026-02-19T09:47:11Z",
-   "url": "https://m.bunjang.co.kr/products/361645359",
-   "favorites": 34,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-10T07:25:39+09:00"
+ "collected_at": "2026-12-11T07:37:53+09:00"
 }

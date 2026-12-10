@@ -5,27 +5,38 @@
   "윌슨 클래시 100 테니스 라켓"
  ],
  "search_totals": {
-  "윌슨 클래시": 8,
+  "윌슨 클래시": 9,
   "윌슨 클래시 100 테니스 라켓": 2
  },
- "fetched": 10,
- "unique": 8,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 11,
+ "unique": 9,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 5,
-  "median": 195000,
-  "mean": 217000,
-  "p25": 157000,
-  "p75": 300000,
-  "min": 157000,
-  "max": 300000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 194000,
+  "mean": 202500,
+  "p25": 150250,
+  "p75": 255000,
+  "min": 130000,
+  "max": 300000
  },
  "listings": [
+  {
+   "pid": 442894639,
+   "title": "윌슨 클래시 v2 us open 테니스 라케",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T03:17:24Z",
+   "url": "https://m.bunjang.co.kr/products/442894639",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 402963213,
    "title": "[윌슨] 클래시 100UL V3_WR173011U2",
@@ -95,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:49:30+09:00"
+ "collected_at": "2026-12-11T07:08:33+09:00"
 }

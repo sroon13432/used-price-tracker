@@ -6,26 +6,26 @@
   "Zfc"
  ],
  "search_totals": {
-  "니콘 Z fc": 33,
-  "Nikon Z fc": 33,
-  "Zfc": 25
+  "니콘 Z fc": 36,
+  "Nikon Z fc": 36,
+  "Zfc": 27
  },
- "fetched": 91,
- "unique": 39,
- "kept": 27,
- "used_for_stats": 27,
- "excluded_new": 0,
+ "fetched": 99,
+ "unique": 42,
+ "kept": 30,
+ "used_for_stats": 29,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
   "count": 26,
-  "count_before_iqr": 27,
-  "median": 850000,
-  "mean": 870846,
-  "p25": 800000,
-  "p75": 930000,
+  "count_before_iqr": 29,
+  "median": 845000,
+  "mean": 847769,
+  "p25": 797500,
+  "p75": 900000,
   "min": 680000,
-  "max": 1100000
+  "max": 1000000
  },
  "listings": [
   {
@@ -33,9 +33,44 @@
    "title": "니콘 zfc 블랙 16-50kit",
    "price": 680000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T03:32:51Z",
+   "updated_at": "2026-12-10T08:18:17Z",
    "url": "https://m.bunjang.co.kr/products/458870996",
-   "favorites": 4,
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459238987,
+   "title": "니콘 ZFC 실버 바디만/신품급/6천컷/저렴",
+   "price": 685000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:01:07Z",
+   "url": "https://m.bunjang.co.kr/products/459238987",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459202013,
+   "title": "니콘 Z fc 28/2.8 SE 키트",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T05:46:00Z",
+   "url": "https://m.bunjang.co.kr/products/459202013",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459162092,
+   "title": "니콘 Zfc+렌즈 2개",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T03:00:03Z",
+   "url": "https://m.bunjang.co.kr/products/459162092",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +81,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T02:01:39Z",
    "url": "https://m.bunjang.co.kr/products/426978766",
-   "favorites": 15,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +125,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-30T11:59:33Z",
    "url": "https://m.bunjang.co.kr/products/455596225",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -331,5 +366,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:52:57+09:00"
+ "collected_at": "2026-12-11T05:49:43+09:00"
 }

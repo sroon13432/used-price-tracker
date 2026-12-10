@@ -4,26 +4,37 @@
   "뉴발란스 990v5"
  ],
  "search_totals": {
-  "뉴발란스 990v5": 80
+  "뉴발란스 990v5": 81
  },
  "fetched": 81,
- "unique": 80,
- "kept": 64,
- "used_for_stats": 61,
+ "unique": 81,
+ "kept": 65,
+ "used_for_stats": 62,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 16,
  "stats": {
-  "count": 61,
-  "count_before_iqr": 61,
-  "median": 100000,
-  "mean": 122135,
-  "p25": 72500,
-  "p75": 159500,
+  "count": 62,
+  "count_before_iqr": 62,
+  "median": 105000,
+  "mean": 123375,
+  "p25": 73750,
+  "p75": 160000,
   "min": 42000,
   "max": 262000
  },
  "listings": [
+  {
+   "pid": 260958074,
+   "title": "뉴발란스 990v5 280 발볼D 그레이",
+   "price": 82000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T09:44:46Z",
+   "url": "https://m.bunjang.co.kr/products/260958074",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 421938429,
    "title": "뉴발란스 990v5 네이비 260",
@@ -64,17 +75,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T22:35:16Z",
    "url": "https://m.bunjang.co.kr/products/334006097",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 260958074,
-   "title": "뉴발란스 990v5 280 발볼D 그레이",
-   "price": 82000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T04:53:44Z",
-   "url": "https://m.bunjang.co.kr/products/260958074",
    "favorites": 10,
    "tags": [],
    "condition": "중고"
@@ -513,6 +513,17 @@
    "condition": "중고"
   },
   {
+   "pid": 422525794,
+   "title": "[250] 뉴발란스 990v5 그레이 M990GL5",
+   "price": 199000,
+   "status": "SELLING",
+   "updated_at": "2026-09-08T23:50:05Z",
+   "url": "https://m.bunjang.co.kr/products/422525794",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 427622036,
    "title": "뉴발란스 990v5 블랙 270",
    "price": 70000,
@@ -735,5 +746,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:20:11+09:00"
+ "collected_at": "2026-12-11T07:37:53+09:00"
 }

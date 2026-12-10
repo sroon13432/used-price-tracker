@@ -5,25 +5,25 @@
   "헤드 스피드 테니스 라켓"
  ],
  "search_totals": {
-  "헤드 스피드": 83,
+  "헤드 스피드": 85,
   "헤드 스피드 테니스 라켓": 10
  },
- "fetched": 63,
- "unique": 57,
- "kept": 4,
- "used_for_stats": 3,
+ "fetched": 96,
+ "unique": 85,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 53,
+ "dropped": 78,
  "stats": {
-  "count": 3,
-  "median": 218500,
-  "mean": 222833,
-  "p25": 170000,
-  "p75": 280000,
-  "min": 170000,
-  "max": 280000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 160000,
+  "mean": 173083,
+  "p25": 110000,
+  "p75": 233875,
+  "min": 110000,
+  "max": 280000
  },
  "listings": [
   {
@@ -49,6 +49,17 @@
    "condition": "중고"
   },
   {
+   "pid": 319887335,
+   "title": "헤드 스피드 mpl 280g",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-04-19T04:40:35Z",
+   "url": "https://m.bunjang.co.kr/products/319887335",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 400598935,
    "title": "2026헤드 테니스라켓 스피드 MP(미개봉 새상품)",
    "price": 270000,
@@ -62,6 +73,17 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 280834900,
+   "title": "헤드 스피드mp 라켓",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-03-13T22:22:35Z",
+   "url": "https://m.bunjang.co.kr/products/280834900",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 390483120,
    "title": "헤드 테니스 라켓 2022 스피드 MP 300g",
    "price": 218500,
@@ -71,7 +93,18 @@
    "favorites": 7,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 380559286,
+   "title": "2024 헤드 스피드mp 3그립",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-01-13T05:48:38Z",
+   "url": "https://m.bunjang.co.kr/products/380559286",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:49:30+09:00"
+ "collected_at": "2026-12-11T07:08:33+09:00"
 }

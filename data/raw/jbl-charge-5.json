@@ -6,32 +6,54 @@
   "차지5"
  ],
  "search_totals": {
-  "JBL 차지 5": 13,
+  "JBL 차지 5": 14,
   "JBL Charge 5": 4,
-  "차지5": 157
+  "차지5": 158
  },
- "fetched": 70,
+ "fetched": 71,
  "unique": 55,
- "kept": 15,
- "used_for_stats": 14,
+ "kept": 16,
+ "used_for_stats": 15,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 40,
+ "dropped": 39,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
+  "count": 15,
+  "count_before_iqr": 15,
   "median": 100000,
-  "mean": 104571,
-  "p25": 78750,
-  "p75": 134750,
+  "mean": 101933,
+  "p25": 80000,
+  "p75": 120000,
   "min": 50000,
   "max": 180000
  },
  "listings": [
   {
+   "pid": 459314025,
+   "title": "JBL 차지 5 팝니다",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T12:07:43Z",
+   "url": "https://m.bunjang.co.kr/products/459314025",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459126532,
+   "title": "jbl 차지5",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T23:34:21Z",
+   "url": "https://m.bunjang.co.kr/products/459126532",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458690435,
    "title": "JBL 차지 5 불루투스 스피커(불랙)",
-   "price": 150000,
+   "price": 110000,
    "status": "SELLING",
    "updated_at": "2026-12-08T11:18:39Z",
    "url": "https://m.bunjang.co.kr/products/458690435",
@@ -47,17 +69,6 @@
    "updated_at": "2026-12-05T17:11:02Z",
    "url": "https://m.bunjang.co.kr/products/457632532",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457096044,
-   "title": "JBL 차지5 블루투스 스피커",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T14:56:42Z",
-   "url": "https://m.bunjang.co.kr/products/457096044",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -116,7 +127,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-20T13:06:11Z",
    "url": "https://m.bunjang.co.kr/products/450848565",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -200,5 +211,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:57:37+09:00"
+ "collected_at": "2026-12-11T05:59:55+09:00"
 }

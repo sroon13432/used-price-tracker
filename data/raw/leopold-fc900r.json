@@ -4,26 +4,37 @@
   "레오폴드 FC900R"
  ],
  "search_totals": {
-  "레오폴드 FC900R": 26
+  "레오폴드 FC900R": 27
  },
- "fetched": 26,
- "unique": 26,
- "kept": 24,
- "used_for_stats": 23,
+ "fetched": 27,
+ "unique": 27,
+ "kept": 25,
+ "used_for_stats": 24,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
-  "median": 90000,
-  "mean": 94668,
+  "count": 24,
+  "count_before_iqr": 24,
+  "median": 88000,
+  "mean": 93224,
   "p25": 60000,
-  "p75": 120000,
+  "p75": 117225,
   "min": 40000,
   "max": 170000
  },
  "listings": [
+  {
+   "pid": 459179155,
+   "title": "레오폴드 FC900RBT 화이트그린 적축",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T04:12:59Z",
+   "url": "https://m.bunjang.co.kr/products/459179155",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 423931762,
    "title": "한정판 레오폴드 fc900r 갈축 영문 측각",
@@ -143,7 +154,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-13T05:03:11Z",
    "url": "https://m.bunjang.co.kr/products/431313303",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -154,7 +165,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-01T11:50:12Z",
    "url": "https://m.bunjang.co.kr/products/427557940",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -291,5 +302,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:19:37+09:00"
+ "collected_at": "2026-12-11T06:29:17+09:00"
 }

@@ -6,28 +6,61 @@
   "지포스 3060"
  ],
  "search_totals": {
-  "RTX 3060": 1616,
-  "3060 그래픽카드": 63,
-  "지포스 3060": 14
+  "RTX 3060": 1661,
+  "3060 그래픽카드": 72,
+  "지포스 3060": 13
  },
- "fetched": 197,
- "unique": 99,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 139,
+ "unique": 83,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 93,
+ "dropped": 74,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 375000,
-  "mean": 355833,
-  "p25": 287500,
-  "p75": 408750,
-  "min": 250000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 370000,
+  "mean": 342778,
+  "p25": 275000,
+  "p75": 390000,
+  "min": 230000,
   "max": 435000
  },
  "listings": [
+  {
+   "pid": 430531725,
+   "title": "RTX2070SUPER ( RTX3060 보다 성능좋음) 그래픽카드 팝니다",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:06:43Z",
+   "url": "https://m.bunjang.co.kr/products/430531725",
+   "favorites": 70,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440626004,
+   "title": "컬러플  RTX3060 12G 3팬 그래픽카드 팝니다",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T23:44:19Z",
+   "url": "https://m.bunjang.co.kr/products/440626004",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437713527,
+   "title": "갤럭시 화이트 RTX3060 12G 그래픽카드 팝니다",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T23:44:12Z",
+   "url": "https://m.bunjang.co.kr/products/437713527",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459093710,
    "title": "기가바이트 RTX 3060 12GB EAGLE OC 그래픽카드 판매합니다 (타스 훌륭 / 12GB AI 게임용 / 상태 최상)",
@@ -35,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T16:11:56Z",
    "url": "https://m.bunjang.co.kr/products/459093710",
-   "favorites": 1,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:45:50+09:00"
+ "collected_at": "2026-12-11T05:40:09+09:00"
 }

@@ -5,23 +5,23 @@
   "요가 매트"
  ],
  "search_totals": {
-  "요가매트": 142,
-  "요가 매트": 131
+  "요가매트": 143,
+  "요가 매트": 132
  },
  "fetched": 240,
  "unique": 120,
- "kept": 16,
- "used_for_stats": 12,
+ "kept": 17,
+ "used_for_stats": 13,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 104,
+ "dropped": 103,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 62500,
-  "mean": 61917,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 60000,
+  "mean": 61000,
   "p25": 50000,
-  "p75": 77500,
+  "p75": 75000,
   "min": 40000,
   "max": 80000
  },
@@ -101,11 +101,22 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T12:05:14Z",
    "url": "https://m.bunjang.co.kr/products/455279703",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451755750,
+   "title": "만두카 휴대용 접이식 요가매트 1.5mm",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-11-24T00:25:53Z",
+   "url": "https://m.bunjang.co.kr/products/451755750",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 332529179,
@@ -211,5 +222,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T08:10:33+09:00"
+ "collected_at": "2026-12-11T08:16:57+09:00"
 }

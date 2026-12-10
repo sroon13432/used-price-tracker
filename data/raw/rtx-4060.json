@@ -8,41 +8,30 @@
   "4060 8GB"
  ],
  "search_totals": {
-  "RTX 4060": 449,
-  "RTX4060": 460,
-  "지포스 4060": 9,
+  "RTX 4060": 454,
+  "RTX4060": 469,
+  "지포스 4060": 10,
   "4060 그래픽카드": 20,
-  "4060 8GB": 19
+  "4060 8GB": 21
  },
- "fetched": 288,
- "unique": 99,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 157,
+ "unique": 69,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 91,
+ "dropped": 63,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
+  "count": 6,
+  "count_before_iqr": 6,
   "median": 477500,
-  "mean": 467566,
-  "p25": 434147,
-  "p75": 495000,
-  "min": 420000,
+  "mean": 473422,
+  "p25": 451382,
+  "p75": 500000,
+  "min": 425530,
   "max": 500000
  },
  "listings": [
-  {
-   "pid": 458935519,
-   "title": "기가바이트 지포스 rtx4060 그래픽카드",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:40:46Z",
-   "url": "https://m.bunjang.co.kr/products/458935519",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 458647364,
    "title": "기가바이트 지포스 RTX 4060 EAGLE OC 8GB 블랙",
@@ -50,7 +39,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T09:18:02Z",
    "url": "https://m.bunjang.co.kr/products/458647364",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -62,17 +51,6 @@
    "updated_at": "2026-12-08T06:53:31Z",
    "url": "https://m.bunjang.co.kr/products/458602424",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455552393,
-   "title": "이엠텍 RTX4060 STORM DUAL OC",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T02:07:49Z",
-   "url": "https://m.bunjang.co.kr/products/455552393",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -121,5 +99,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:45:50+09:00"
+ "collected_at": "2026-12-11T05:40:09+09:00"
 }

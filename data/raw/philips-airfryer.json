@@ -4,24 +4,24 @@
   "필립스 에어프라이어"
  ],
  "search_totals": {
-  "필립스 에어프라이어": 26
+  "필립스 에어프라이어": 27
  },
- "fetched": 26,
- "unique": 26,
- "kept": 13,
- "used_for_stats": 9,
+ "fetched": 27,
+ "unique": 27,
+ "kept": 14,
+ "used_for_stats": 10,
  "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 13,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 9,
-  "median": 45500,
-  "mean": 47500,
-  "p25": 45000,
-  "p75": 49750,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 47500,
+  "mean": 53800,
+  "p25": 44500,
+  "p75": 65000,
   "min": 40000,
-  "max": 60000
+  "max": 80000
  },
  "listings": [
   {
@@ -108,6 +108,17 @@
    "condition": "중고"
   },
   {
+   "pid": 379627130,
+   "title": "필립스 HD9257/80 에어프라이어 블랙",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-10-06T07:50:35Z",
+   "url": "https://m.bunjang.co.kr/products/379627130",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 410023752,
    "title": "필립스 에어프라이어 HD925 대용량 블랙",
    "price": 45000,
@@ -121,7 +132,7 @@
   {
    "pid": 401282134,
    "title": "필립스 에어프라이어 화이트",
-   "price": 45000,
+   "price": 43000,
    "status": "SELLING",
    "updated_at": "2026-05-18T08:46:43Z",
    "url": "https://m.bunjang.co.kr/products/401282134",
@@ -178,5 +189,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:27:33+09:00"
+ "collected_at": "2026-12-11T06:48:49+09:00"
 }

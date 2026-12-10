@@ -5,27 +5,40 @@
   "엑스박스 엘리트 컨트롤러 2세대"
  ],
  "search_totals": {
-  "엑스박스 엘리트2": 8,
+  "엑스박스 엘리트2": 9,
   "엑스박스 엘리트 컨트롤러 2세대": 0
  },
- "fetched": 8,
- "unique": 8,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 9,
+ "unique": 9,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 2,
-  "median": 140000,
-  "mean": 140000,
-  "p25": 130000,
+  "count": 3,
+  "median": 130000,
+  "mean": 120000,
+  "p25": 80000,
   "p75": 150000,
-  "min": 130000,
+  "min": 80000,
   "max": 150000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459235663,
+   "title": "엑스박스 엘리트 2 + 리시버 2세대",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:49:05Z",
+   "url": "https://m.bunjang.co.kr/products/459235663",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 457568599,
    "title": "xbox 컨트롤러 엘리트 2",
@@ -51,5 +64,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:24:43+09:00"
+ "collected_at": "2026-12-11T06:39:03+09:00"
 }

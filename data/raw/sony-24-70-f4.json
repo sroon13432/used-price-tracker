@@ -5,27 +5,38 @@
   "소니 FE 24-70mm F4 ZA"
  ],
  "search_totals": {
-  "소니 24-70 F4": 59,
-  "소니 FE 24-70mm F4 ZA": 2
+  "소니 24-70 F4": 58,
+  "소니 FE 24-70mm F4 ZA": 3
  },
- "fetched": 61,
- "unique": 59,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 56,
+ "unique": 53,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 54,
+ "dropped": 47,
  "stats": {
-  "count": 5,
-  "median": 450000,
-  "mean": 455400,
-  "p25": 370000,
-  "p75": 557000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 425000,
+  "mean": 442833,
+  "p25": 377500,
+  "p75": 514250,
   "min": 370000,
-  "max": 557000,
-  "small_sample": true
+  "max": 557000
  },
  "listings": [
+  {
+   "pid": 459408693,
+   "title": "[소니] SONY FE 24-70mm f4 ZA OSS (sel2470z)",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T22:13:10Z",
+   "url": "https://m.bunjang.co.kr/products/459408693",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 450341770,
    "title": "[소니] SONY FE 24-70mm f4 ZA OSS (sel2470z)",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T22:41:30Z",
    "url": "https://m.bunjang.co.kr/products/450341770",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T05:03:43Z",
    "url": "https://m.bunjang.co.kr/products/451802741",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T08:00:58+09:00"
+ "collected_at": "2026-12-11T07:57:25+09:00"
 }

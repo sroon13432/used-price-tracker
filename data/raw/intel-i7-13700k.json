@@ -6,28 +6,39 @@
   "인텔 13700K"
  ],
  "search_totals": {
-  "13700K": 149,
-  "i7 13700K": 27,
-  "인텔 13700K": 126
+  "13700K": 150,
+  "i7 13700K": 29,
+  "인텔 13700K": 127
  },
- "fetched": 267,
- "unique": 148,
+ "fetched": 258,
+ "unique": 149,
  "kept": 12,
  "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 136,
+ "dropped": 137,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 350000,
-  "mean": 364455,
-  "p25": 305000,
+  "mean": 361727,
+  "p25": 300000,
   "p75": 430000,
-  "min": 299000,
+  "min": 290000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 450909843,
+   "title": "인텔 i7-13700KF",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T06:50:04Z",
+   "url": "https://m.bunjang.co.kr/products/450909843",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457760193,
    "title": "인텔 코어 i7 13세대 13700k",
@@ -66,21 +77,10 @@
   {
    "pid": 457781886,
    "title": "인텔 코어 i7-13700KF CPU 판매합니다",
-   "price": 315000,
+   "price": 290000,
    "status": "SELLING",
    "updated_at": "2026-12-06T05:03:39Z",
    "url": "https://m.bunjang.co.kr/products/457781886",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450909843,
-   "title": "인텔 i7-13700KF",
-   "price": 305000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T03:05:04Z",
-   "url": "https://m.bunjang.co.kr/products/450909843",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -167,5 +167,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:47:55+09:00"
+ "collected_at": "2026-12-11T05:40:09+09:00"
 }

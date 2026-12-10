@@ -6,22 +6,22 @@
   "리전고"
  ],
  "search_totals": {
-  "레노버 리전 고": 15,
+  "레노버 리전 고": 16,
   "Legion Go": 7,
   "리전고": 110
  },
- "fetched": 132,
- "unique": 112,
- "kept": 20,
- "used_for_stats": 20,
+ "fetched": 134,
+ "unique": 113,
+ "kept": 21,
+ "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 92,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 600000,
-  "mean": 628500,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 550000,
+  "mean": 623810,
   "p25": 500000,
   "p75": 750000,
   "min": 250000,
@@ -29,13 +29,24 @@
  },
  "listings": [
   {
+   "pid": 459281782,
+   "title": "리전고 1세대 z1 extreme 프로세서 한국 정발품. umpc",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T10:28:51Z",
+   "url": "https://m.bunjang.co.kr/products/459281782",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458960253,
    "title": "리전고 1 512gb 팝니다",
-   "price": 520000,
+   "price": 500000,
    "status": "SELLING",
    "updated_at": "2026-12-09T09:04:34Z",
    "url": "https://m.bunjang.co.kr/products/458960253",
-   "favorites": 2,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -252,5 +263,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:57:37+09:00"
+ "collected_at": "2026-12-11T05:49:43+09:00"
 }

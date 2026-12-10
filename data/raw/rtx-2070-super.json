@@ -16,16 +16,27 @@
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 13,
+  "count": 14,
   "count_before_iqr": 14,
   "median": 250000,
-  "mean": 271231,
-  "p25": 250000,
-  "p75": 295000,
+  "mean": 275786,
+  "p25": 247500,
+  "p75": 301250,
   "min": 230000,
-  "max": 370000
+  "max": 380000
  },
  "listings": [
+  {
+   "pid": 430531725,
+   "title": "RTX2070SUPER ( RTX3060 보다 성능좋음) 그래픽카드 팝니다",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T00:06:43Z",
+   "url": "https://m.bunjang.co.kr/products/430531725",
+   "favorites": 70,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458954440,
    "title": "컬러풀 iGame RTX 2070 SUPER 8GB 그래픽카드",
@@ -33,18 +44,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T08:44:52Z",
    "url": "https://m.bunjang.co.kr/products/458954440",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 456597197,
-   "title": "갤럭시 rtx 2070super 29에 팝니다(네고,택배가능)",
-   "price": 290000,
+   "title": "갤럭시 rtx 2070super 27에 팝니다(네고,택배가능)",
+   "price": 270000,
    "status": "SELLING",
    "updated_at": "2026-12-03T10:13:48Z",
    "url": "https://m.bunjang.co.kr/products/456597197",
-   "favorites": 5,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -55,18 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T03:25:33Z",
    "url": "https://m.bunjang.co.kr/products/435958459",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454095464,
-   "title": "갤럭시 RTX 2070 SUPER 그래픽카드 팝니다.",
-   "price": 255000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T08:30:17Z",
-   "url": "https://m.bunjang.co.kr/products/454095464",
-   "favorites": 13,
+   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -121,7 +121,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-17T04:47:01Z",
    "url": "https://m.bunjang.co.kr/products/440754694",
-   "favorites": 27,
+   "favorites": 28,
    "tags": [
     "직거래"
    ],
@@ -183,5 +183,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:17:00+09:00"
+ "collected_at": "2026-12-11T06:29:17+09:00"
 }

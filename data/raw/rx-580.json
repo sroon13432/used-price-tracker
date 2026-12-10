@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "RX 580": 41,
-  "RX 580 8GB": 9
+  "RX 580 8GB": 10
  },
- "fetched": 50,
+ "fetched": 51,
  "unique": 40,
  "kept": 12,
  "used_for_stats": 11,
@@ -18,20 +18,31 @@
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
-  "median": 80000,
-  "mean": 80809,
+  "median": 85000,
+  "mean": 84264,
   "p25": 70000,
-  "p75": 90000,
+  "p75": 100000,
   "min": 60000,
-  "max": 100000
+  "max": 110000
  },
  "listings": [
+  {
+   "pid": 459375179,
+   "title": "기가바이트 AORUS RX580 8GB 그래픽카드 판매 (채굴,게임 X, 업무용)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T15:16:46Z",
+   "url": "https://m.bunjang.co.kr/products/459375179",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 381472579,
    "title": "Asus 듀얼 RX580 8GB O.C 신품급",
    "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T12:20:56Z",
+   "updated_at": "2026-12-10T09:07:59Z",
    "url": "https://m.bunjang.co.kr/products/381472579",
    "favorites": 14,
    "tags": [
@@ -40,24 +51,24 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458969098,
-   "title": "Radeon RX580 4GB Asus",
-   "price": 72000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:36:01Z",
-   "url": "https://m.bunjang.co.kr/products/458969098",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 437306011,
    "title": "깔끔한 HIS RX580 4gb IceQ X2 그래픽카드 전주시",
    "price": 65900,
    "status": "SELLING",
-   "updated_at": "2026-12-08T00:07:58Z",
+   "updated_at": "2026-12-10T04:20:39Z",
    "url": "https://m.bunjang.co.kr/products/437306011",
    "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452293806,
+   "title": "라데온 RX580 4GB 그래픽카드 팝니다",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T00:31:12Z",
+   "url": "https://m.bunjang.co.kr/products/452293806",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -91,17 +102,6 @@
    "updated_at": "2026-12-05T12:35:07Z",
    "url": "https://m.bunjang.co.kr/products/382557419",
    "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452297781,
-   "title": "라데온 RX580 4GB 그래픽카드 팝니다",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T01:33:33Z",
-   "url": "https://m.bunjang.co.kr/products/452297781",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -161,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:04:56+09:00"
+ "collected_at": "2026-12-11T07:28:07+09:00"
 }

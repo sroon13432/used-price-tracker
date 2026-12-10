@@ -4,32 +4,43 @@
   "가민 베뉴"
  ],
  "search_totals": {
-  "가민 베뉴": 22
+  "가민 베뉴": 23
  },
- "fetched": 22,
- "unique": 20,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 23,
+ "unique": 21,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 13,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 265000,
-  "mean": 259286,
-  "p25": 181000,
-  "p75": 309000,
-  "min": 160000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 257500,
+  "mean": 239375,
+  "p25": 165250,
+  "p75": 306750,
+  "min": 100000,
   "max": 350000
  },
  "listings": [
+  {
+   "pid": 459220170,
+   "title": "가민  베뉴2",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T11:21:36Z",
+   "url": "https://m.bunjang.co.kr/products/459220170",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 286827466,
    "title": "가민 베뉴 SQ 워치 구매 하실분 박스에 들은거 다 드려요 가격제시 가능",
    "price": 300000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T09:29:43Z",
+   "updated_at": "2026-12-10T09:21:46Z",
    "url": "https://m.bunjang.co.kr/products/286827466",
    "favorites": 10,
    "tags": [
@@ -107,5 +118,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T07:30:43+09:00"
+ "collected_at": "2026-12-11T07:37:53+09:00"
 }

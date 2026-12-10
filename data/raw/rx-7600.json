@@ -10,20 +10,20 @@
   "7600 그래픽카드": 5,
   "라데온 7600": 5
  },
- "fetched": 73,
+ "fetched": 80,
  "unique": 51,
- "kept": 2,
- "used_for_stats": 2,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 49,
+ "dropped": 48,
  "stats": {
-  "count": 2,
-  "median": 380000,
-  "mean": 380000,
-  "p25": 340000,
+  "count": 3,
+  "median": 340000,
+  "mean": 363333,
+  "p25": 330000,
   "p75": 420000,
-  "min": 340000,
+  "min": 330000,
   "max": 420000,
   "small_sample": true
  },
@@ -35,8 +35,21 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T04:28:12Z",
    "url": "https://m.bunjang.co.kr/products/455740015",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456123247,
+   "title": "ASRock RX7600 8G 팝니다. 27년 7월까지 AS",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T04:55:42Z",
+   "url": "https://m.bunjang.co.kr/products/456123247",
+   "favorites": 6,
+   "tags": [
+    "AS/보증"
+   ],
    "condition": "중고"
   },
   {
@@ -46,10 +59,10 @@
    "status": "SELLING",
    "updated_at": "2026-10-01T18:48:32Z",
    "url": "https://m.bunjang.co.kr/products/436473873",
-   "favorites": 29,
+   "favorites": 30,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T05:45:50+09:00"
+ "collected_at": "2026-12-11T05:40:09+09:00"
 }

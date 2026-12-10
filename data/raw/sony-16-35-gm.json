@@ -5,25 +5,25 @@
   "소니 FE 16-35mm F2.8 GM"
  ],
  "search_totals": {
-  "소니 16-35 GM": 23,
-  "소니 FE 16-35mm F2.8 GM": 5
+  "소니 16-35 GM": 24,
+  "소니 FE 16-35mm F2.8 GM": 6
  },
- "fetched": 28,
- "unique": 23,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 30,
+ "unique": 24,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 5,
-  "median": 1600000,
-  "mean": 1620000,
-  "p25": 1100000,
-  "p75": 2100000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 1800000,
+  "mean": 1700000,
+  "p25": 1325000,
+  "p75": 2025000,
   "min": 1100000,
-  "max": 2100000,
-  "small_sample": true
+  "max": 2100000
  },
  "listings": [
   {
@@ -31,9 +31,33 @@
    "title": "소니 최상급 광각 줌렌즈 FE 16-35mm F2.8 GM II (1635GM2) 판매합니다.",
    "price": 2100000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T12:29:31Z",
+   "updated_at": "2026-12-10T19:37:40Z",
    "url": "https://m.bunjang.co.kr/products/457369153",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459253858,
+   "title": "소니 FE 16-35mm F2.8 GM 1세대 (SEL1635GM / 금계륵 광각줌렌즈) + 박스",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T08:50:46Z",
+   "url": "https://m.bunjang.co.kr/products/459253858",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459162424,
+   "title": "소니 FE 16-35mm F2.8 GM II 렌즈",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T03:01:30Z",
+   "url": "https://m.bunjang.co.kr/products/459162424",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -63,17 +87,6 @@
    "condition": "중고"
   },
   {
-   "pid": 422603557,
-   "title": "소니 FE 16-35mm F2.8 GM (1세대)",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-08-01T01:01:16Z",
-   "url": "https://m.bunjang.co.kr/products/422603557",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 411856202,
    "title": "SONY FE 16-35mm F2.8 GM 판매 / 상태우수",
    "price": 1600000,
@@ -85,5 +98,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:22:15+09:00"
+ "collected_at": "2026-12-11T06:39:03+09:00"
 }

@@ -13,33 +13,31 @@
  "fetched": 11,
  "unique": 5,
  "kept": 4,
- "used_for_stats": 3,
- "excluded_new": 1,
+ "used_for_stats": 4,
+ "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 3,
-  "median": 870000,
-  "mean": 923333,
+  "count": 4,
+  "median": 985000,
+  "mean": 1030000,
   "p25": 800000,
-  "p75": 1100000,
+  "p75": 1350000,
   "min": 800000,
-  "max": 1100000,
+  "max": 1350000,
   "small_sample": true
  },
  "listings": [
   {
-   "pid": 455453946,
-   "title": "(신품 급)마지막가격인하. 테일러 50주년 GS미니 로즈우드 선버스트 1974대 한정생산",
-   "price": 1000000,
+   "pid": 459294788,
+   "title": "테일러 GS Mini 어쿠스틱 기타",
+   "price": 1350000,
    "status": "SELLING",
-   "updated_at": "2026-11-30T01:13:29Z",
-   "url": "https://m.bunjang.co.kr/products/455453946",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
+   "updated_at": "2026-12-10T11:11:30Z",
+   "url": "https://m.bunjang.co.kr/products/459294788",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 440980247,
@@ -75,5 +73,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:10:18+09:00"
+ "collected_at": "2026-12-11T06:19:30+09:00"
 }

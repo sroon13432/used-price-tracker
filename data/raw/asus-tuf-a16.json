@@ -10,22 +10,47 @@
  },
  "fetched": 76,
  "unique": 47,
- "kept": 11,
- "used_for_stats": 10,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 36,
+ "dropped": 35,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 705000,
-  "mean": 779900,
-  "p25": 501750,
-  "p75": 1012500,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 660000,
+  "mean": 756273,
+  "p25": 520000,
+  "p75": 950000,
   "min": 370000,
   "max": 1500000
  },
  "listings": [
+  {
+   "pid": 455287208,
+   "title": "ASUS TUF GTX 1660Ti, i5-10300H 게이밍노트북",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T15:54:35Z",
+   "url": "https://m.bunjang.co.kr/products/455287208",
+   "favorites": 27,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459278508,
+   "title": "ASUS TUF Gaming A17 GTX1650Ti 게이밍 노트북 풀박스",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T10:16:43Z",
+   "url": "https://m.bunjang.co.kr/products/459278508",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 459108125,
    "title": "에이수스 TUF 게이밍 노트북 16인치 MechaGray",
@@ -44,18 +69,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T08:39:43Z",
    "url": "https://m.bunjang.co.kr/products/458952907",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455287208,
-   "title": "ASUS TUF 1660Ti, i5-10300H 게이밍노트북",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T06:20:00Z",
-   "url": "https://m.bunjang.co.kr/products/455287208",
-   "favorites": 27,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -150,5 +164,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-10T06:17:00+09:00"
+ "collected_at": "2026-12-11T06:29:17+09:00"
 }
