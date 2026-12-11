@@ -5,25 +5,25 @@
   "소니 FE 16-35mm F2.8 GM"
  ],
  "search_totals": {
-  "소니 16-35 GM": 24,
-  "소니 FE 16-35mm F2.8 GM": 6
+  "소니 16-35 GM": 21,
+  "소니 FE 16-35mm F2.8 GM": 5
  },
- "fetched": 30,
- "unique": 24,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 26,
+ "unique": 21,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 16,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1800000,
-  "mean": 1700000,
-  "p25": 1325000,
-  "p75": 2025000,
+  "count": 5,
+  "median": 1600000,
+  "mean": 1640000,
+  "p25": 1100000,
+  "p75": 2100000,
   "min": 1100000,
-  "max": 2100000
+  "max": 2100000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -31,7 +31,7 @@
    "title": "소니 최상급 광각 줌렌즈 FE 16-35mm F2.8 GM II (1635GM2) 판매합니다.",
    "price": 2100000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T19:37:40Z",
+   "updated_at": "2026-12-11T12:23:36Z",
    "url": "https://m.bunjang.co.kr/products/457369153",
    "favorites": 0,
    "tags": [],
@@ -73,20 +73,6 @@
    "condition": "중고"
   },
   {
-   "pid": 450866830,
-   "title": "소니 FE 16-35mm F2.8 GM II (1635GM2 렌즈) 풀박스",
-   "price": 2000000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T14:18:29Z",
-   "url": "https://m.bunjang.co.kr/products/450866830",
-   "favorites": 5,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 411856202,
    "title": "SONY FE 16-35mm F2.8 GM 판매 / 상태우수",
    "price": 1600000,
@@ -98,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:34:31+09:00"
+ "collected_at": "2026-12-12T06:11:27+09:00"
 }

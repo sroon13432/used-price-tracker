@@ -10,22 +10,33 @@
  },
  "fetched": 240,
  "unique": 120,
- "kept": 23,
- "used_for_stats": 23,
+ "kept": 24,
+ "used_for_stats": 24,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 97,
+ "dropped": 96,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
-  "median": 1000000,
-  "mean": 1020391,
-  "p25": 920000,
-  "p75": 1100000,
-  "min": 800000,
+  "count": 24,
+  "count_before_iqr": 24,
+  "median": 995000,
+  "mean": 1009542,
+  "p25": 912500,
+  "p75": 1094750,
+  "min": 760000,
   "max": 1360000
  },
  "listings": [
+  {
+   "pid": 431408290,
+   "title": "[풀셋] 후지필름 X100F 카메라 블랙",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:40:03Z",
+   "url": "https://m.bunjang.co.kr/products/431408290",
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443349996,
    "title": "후지필름 X100F 실버",
@@ -38,13 +49,13 @@
    "condition": "중고"
   },
   {
-   "pid": 431408290,
-   "title": "[풀셋] 후지필름 X100F 카메라 블랙",
-   "price": 1000000,
+   "pid": 423927620,
+   "title": "후지 Fuji x100f 실버",
+   "price": 760000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T01:56:02Z",
-   "url": "https://m.bunjang.co.kr/products/431408290",
-   "favorites": 25,
+   "updated_at": "2026-12-08T02:10:30Z",
+   "url": "https://m.bunjang.co.kr/products/423927620",
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T13:59:46Z",
    "url": "https://m.bunjang.co.kr/products/450871155",
-   "favorites": 22,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -77,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T13:17:22Z",
    "url": "https://m.bunjang.co.kr/products/453741072",
-   "favorites": 15,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T03:46:07Z",
    "url": "https://m.bunjang.co.kr/products/456477343",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -99,7 +110,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T10:37:45Z",
    "url": "https://m.bunjang.co.kr/products/455273167",
-   "favorites": 8,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -143,7 +154,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-03T11:39:03Z",
    "url": "https://m.bunjang.co.kr/products/445522093",
-   "favorites": 13,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -285,5 +296,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:34:31+09:00"
+ "collected_at": "2026-12-12T06:11:27+09:00"
 }

@@ -4,26 +4,48 @@
   "세이코5 스포츠"
  ],
  "search_totals": {
-  "세이코5 스포츠": 47
+  "세이코5 스포츠": 48
  },
- "fetched": 47,
- "unique": 47,
+ "fetched": 48,
+ "unique": 48,
  "kept": 26,
  "used_for_stats": 26,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 22,
  "stats": {
   "count": 26,
   "count_before_iqr": 26,
   "median": 250000,
-  "mean": 243769,
-  "p25": 207500,
+  "mean": 243385,
+  "p25": 200000,
   "p75": 290000,
   "min": 135000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 437269663,
+   "title": "세이코 5 스포츠 오토매틱 세키필드",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:54:18Z",
+   "url": "https://m.bunjang.co.kr/products/437269663",
+   "favorites": 30,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446087593,
+   "title": "세이코 스포츠5 srpe77k1 오토매틱",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:59:58Z",
+   "url": "https://m.bunjang.co.kr/products/446087593",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459421576,
    "title": "세이코 키네틱 쿼츠 스포츠 150 시계",
@@ -43,28 +65,6 @@
    "updated_at": "2026-12-10T10:31:29Z",
    "url": "https://m.bunjang.co.kr/products/459282484",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446087593,
-   "title": "세이코 스포츠5 srpe77k1 오토매틱",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:57:16Z",
-   "url": "https://m.bunjang.co.kr/products/446087593",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437269663,
-   "title": "세이코 5 스포츠 오토매틱 세키필드",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T01:27:59Z",
-   "url": "https://m.bunjang.co.kr/products/437269663",
-   "favorites": 31,
    "tags": [],
    "condition": "중고"
   },
@@ -311,5 +311,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:18:32+09:00"
+ "collected_at": "2026-12-12T06:52:49+09:00"
 }

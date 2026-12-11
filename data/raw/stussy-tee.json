@@ -4,26 +4,952 @@
   "스투시 티셔츠"
  ],
  "search_totals": {
-  "스투시 티셔츠": 4405
+  "스투시 티셔츠": 4393
  },
  "fetched": 120,
- "unique": 119,
- "kept": 87,
- "used_for_stats": 82,
- "excluded_new": 5,
+ "unique": 118,
+ "kept": 93,
+ "used_for_stats": 79,
+ "excluded_new": 14,
  "excluded_variant": 0,
- "dropped": 32,
+ "dropped": 25,
  "stats": {
-  "count": 82,
-  "count_before_iqr": 82,
-  "median": 78000,
-  "mean": 80885,
-  "p25": 56750,
+  "count": 78,
+  "count_before_iqr": 79,
+  "median": 80000,
+  "mean": 82821,
+  "p25": 60000,
   "p75": 100000,
   "min": 40000,
-  "max": 150000
+  "max": 159000
  },
  "listings": [
+  {
+   "pid": 441969365,
+   "title": "스투시 x 마틴 로즈 콜라주 피그먼트 다이드 티셔츠",
+   "price": 66000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T19:54:07Z",
+   "url": "https://m.bunjang.co.kr/products/441969365",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441969795,
+   "title": "스투시 아워가시 프레임 피그먼트 다이드 티셔츠 내츄럴",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T19:54:07Z",
+   "url": "https://m.bunjang.co.kr/products/441969795",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457836144,
+   "title": "스투시 준야 와타나베 x 스투시 서프맨 티셔츠 블랙 M",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T19:50:00Z",
+   "url": "https://m.bunjang.co.kr/products/457836144",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459707333,
+   "title": "스투시 다이스 티셔츠 반팔티 새상품",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T19:10:51Z",
+   "url": "https://m.bunjang.co.kr/products/459707333",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 388821118,
+   "title": "스투시 블랙 맨투맨 티셔츠",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T18:04:58Z",
+   "url": "https://m.bunjang.co.kr/products/388821118",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 359144564,
+   "title": "[XL] 스투시 아워레가시 티셔츠 블루베리",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:20:03Z",
+   "url": "https://m.bunjang.co.kr/products/359144564",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421598232,
+   "title": "스투시 월드 투어 티셔츠",
+   "price": 64000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:38:14Z",
+   "url": "https://m.bunjang.co.kr/products/421598232",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 337726126,
+   "title": "스투시 서프맨 비치 루트 티셔츠 반팔 블랙 XL 사이즈 Stussy",
+   "price": 159000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:30:47Z",
+   "url": "https://m.bunjang.co.kr/products/337726126",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 318007278,
+   "title": "스투시 트라이브 티셔츠",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:28:55Z",
+   "url": "https://m.bunjang.co.kr/products/318007278",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 318012491,
+   "title": "스투시 베이직 티셔츠",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:28:03Z",
+   "url": "https://m.bunjang.co.kr/products/318012491",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 318006899,
+   "title": "스투시 에잇볼 티셔츠",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:27:59Z",
+   "url": "https://m.bunjang.co.kr/products/318006899",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 318012129,
+   "title": "스투시 부아나 티셔츠",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:27:55Z",
+   "url": "https://m.bunjang.co.kr/products/318012129",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423912145,
+   "title": "[XL]스투시 올웨이즈 티셔츠 옐로우",
+   "price": 127000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:25:53Z",
+   "url": "https://m.bunjang.co.kr/products/423912145",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 318012714,
+   "title": "스투시 썸머 LB 티셔츠",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:09:11Z",
+   "url": "https://m.bunjang.co.kr/products/318012714",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 311612392,
+   "title": "스투시 투어 티셔츠 화이트",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:06:00Z",
+   "url": "https://m.bunjang.co.kr/products/311612392",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425795390,
+   "title": "스투시 서프워크 피그먼트 다이드 티셔츠 코랄",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:56:10Z",
+   "url": "https://m.bunjang.co.kr/products/425795390",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458740945,
+   "title": "스투시 월드투어 롱슬리브 티셔츠 스톰 2023 M",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:56:08Z",
+   "url": "https://m.bunjang.co.kr/products/458740945",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 351317957,
+   "title": "스투시 베이직 반팔티셔츠 그레이 L",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:48:10Z",
+   "url": "https://m.bunjang.co.kr/products/351317957",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 373263324,
+   "title": "스투시 긴팔 티셔츠",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:25:15Z",
+   "url": "https://m.bunjang.co.kr/products/373263324",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 380134089,
+   "title": "스투시 Rollers 롤러스 티셔츠 블랙",
+   "price": 83000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:11:30Z",
+   "url": "https://m.bunjang.co.kr/products/380134089",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 291273087,
+   "title": "(xl)스투시 월드투어 티셔츠 반팔 블랙",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:10:35Z",
+   "url": "https://m.bunjang.co.kr/products/291273087",
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425982848,
+   "title": "스투시 롤러스 화이트 티셔츠 m 새상품",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:05:49Z",
+   "url": "https://m.bunjang.co.kr/products/425982848",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 422248708,
+   "title": "[L] 스투시 ericB. & rakim 티셔츠",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:55:10Z",
+   "url": "https://m.bunjang.co.kr/products/422248708",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451396909,
+   "title": "스투시 8볼 피그번트 다이드 티셔츠 블랙 XL",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:34:13Z",
+   "url": "https://m.bunjang.co.kr/products/451396909",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 389519317,
+   "title": "L 스투시 인터내셔널 후드 티셔츠",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:31:55Z",
+   "url": "https://m.bunjang.co.kr/products/389519317",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440566854,
+   "title": "스투시 마틴로즈 콜라보 반팔 티셔츠",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:15:15Z",
+   "url": "https://m.bunjang.co.kr/products/440566854",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420487784,
+   "title": "XXL)스투시 돌리 피그먼트 티셔츠 블랙 새제품",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:13:27Z",
+   "url": "https://m.bunjang.co.kr/products/420487784",
+   "favorites": 12,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 293252124,
+   "title": "스투시 파타 사운드 커넥션 티셔츠 화이트 XXL",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:01:26Z",
+   "url": "https://m.bunjang.co.kr/products/293252124",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 293251624,
+   "title": "스투시 아워레가시 워크샵 음양 피그먼트 다이드 티셔츠 블랙 XL",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:01:26Z",
+   "url": "https://m.bunjang.co.kr/products/293251624",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444727124,
+   "title": "스투시Stussy 스트라이프 티셔츠",
+   "price": 62000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:56:31Z",
+   "url": "https://m.bunjang.co.kr/products/444727124",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421473054,
+   "title": "스투시 X 어 배싱 에이프 반팔 티셔츠, 사이즈 L",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:54:46Z",
+   "url": "https://m.bunjang.co.kr/products/421473054",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422198657,
+   "title": "[L]스투시 라이센스 플레이트 티셔츠",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:50:02Z",
+   "url": "https://m.bunjang.co.kr/products/422198657",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 327196534,
+   "title": "스투시 x 아워레가시 서프맨 피그먼트 다이드 티셔츠",
+   "price": 138000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:26:42Z",
+   "url": "https://m.bunjang.co.kr/products/327196534",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422806082,
+   "title": "스투시 비너스 반팔 티셔츠",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:03:24Z",
+   "url": "https://m.bunjang.co.kr/products/422806082",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414431317,
+   "title": "스투시티셔츠 L",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:59:13Z",
+   "url": "https://m.bunjang.co.kr/products/414431317",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410513724,
+   "title": "스투시 키튼 티셔츠 블랙 xl",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:57:32Z",
+   "url": "https://m.bunjang.co.kr/products/410513724",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456797121,
+   "title": "스투시 피그먼트 다이드 클래식 기어 티셔츠 블러쉬 s",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:38:27Z",
+   "url": "https://m.bunjang.co.kr/products/456797121",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425561379,
+   "title": "스투시 퍼지다이스 티셔츠 판매합니다",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:35:20Z",
+   "url": "https://m.bunjang.co.kr/products/425561379",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444500636,
+   "title": "90s 올드스투시 스펠아웃 선페이딩 티셔츠",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:14:47Z",
+   "url": "https://m.bunjang.co.kr/products/444500636",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 348209883,
+   "title": "스투시 소다 캔 티셔츠 블랙 m",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:24:57Z",
+   "url": "https://m.bunjang.co.kr/products/348209883",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 405912052,
+   "title": "스투시 핑크 월드 투어 반팔 티셔츠",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:45:53Z",
+   "url": "https://m.bunjang.co.kr/products/405912052",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451783890,
+   "title": "[L]새상품 스투시 란딘 반팔 티셔츠(그린로고)",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:36:15Z",
+   "url": "https://m.bunjang.co.kr/products/451783890",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 455544359,
+   "title": "스투시 헤비 저지 스포츠 링거티 티셔츠 오프 화이트_L",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:20:46Z",
+   "url": "https://m.bunjang.co.kr/products/455544359",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459556209,
+   "title": "(새상품) 스투시 CDG 서프맨 티셔츠 화이트 M",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:54:53Z",
+   "url": "https://m.bunjang.co.kr/products/459556209",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 328283566,
+   "title": "스투시 돌리 피그먼트 티셔츠 L",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:06:45Z",
+   "url": "https://m.bunjang.co.kr/products/328283566",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 334339204,
+   "title": "(M)스투시 비치 하우스 피그먼트 다이드 티셔츠 그레이프",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:58:05Z",
+   "url": "https://m.bunjang.co.kr/products/334339204",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 310365595,
+   "title": "XL 스투시 x 아워레가시 x 데님 티어스 스톡홀름 티셔츠 블랙",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:52:35Z",
+   "url": "https://m.bunjang.co.kr/products/310365595",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459535534,
+   "title": "스투시x카우스 블랙 그래픽 긴팔 티셔츠 M",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:40:31Z",
+   "url": "https://m.bunjang.co.kr/products/459535534",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413113691,
+   "title": "스투시 서프워크 티셔츠 카모 M",
+   "price": 82000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:36:46Z",
+   "url": "https://m.bunjang.co.kr/products/413113691",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 279955917,
+   "title": "스투시 체리 티셔츠 포그색상 XXL 팝니다 !!",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:27:05Z",
+   "url": "https://m.bunjang.co.kr/products/279955917",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438941785,
+   "title": "새상품) 스투시 베이직 스투시 티셔츠 블랙 L",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:22:39Z",
+   "url": "https://m.bunjang.co.kr/products/438941785",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 338245229,
+   "title": "새상품) 스투시 월드투어 티셔츠 블랙 M",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:22:39Z",
+   "url": "https://m.bunjang.co.kr/products/338245229",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 388643890,
+   "title": "스투시 워싱 블랙 반팔 티셔츠",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:01:20Z",
+   "url": "https://m.bunjang.co.kr/products/388643890",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421635462,
+   "title": "[판매](L)스투시 위더드 플라워 티셔츠 - 화이트",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:53:40Z",
+   "url": "https://m.bunjang.co.kr/products/421635462",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 348796133,
+   "title": "스투시 카모 럭비 티셔츠 s",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:32:43Z",
+   "url": "https://m.bunjang.co.kr/products/348796133",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442350994,
+   "title": "스투시 퍼지 다이스 티셔츠 블랙 m",
+   "price": 44000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:19:16Z",
+   "url": "https://m.bunjang.co.kr/products/442350994",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421904307,
+   "title": "[L] 스투시 베이직 스투시 피그먼트 다이드 티셔츠 브라운",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:06:04Z",
+   "url": "https://m.bunjang.co.kr/products/421904307",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433623534,
+   "title": "스투시 레이지 티셔츠 긴팔 화이트 XL",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:49:45Z",
+   "url": "https://m.bunjang.co.kr/products/433623534",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458905626,
+   "title": "[M] 스투시 웨이브 저지 크루 롱슬리브 티셔츠",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:47:12Z",
+   "url": "https://m.bunjang.co.kr/products/458905626",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 426181709,
+   "title": "[L] 스투시 x 아워레가시 서프맨 반팔 티셔츠 내츄럴",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:27:51Z",
+   "url": "https://m.bunjang.co.kr/products/426181709",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453260340,
+   "title": "(정품)나이키 스투시 콜라보 긴팔 티셔츠 블랙 실측참고",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:58:24Z",
+   "url": "https://m.bunjang.co.kr/products/453260340",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420041346,
+   "title": "스투시 반팔 티셔츠",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:53:23Z",
+   "url": "https://m.bunjang.co.kr/products/420041346",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459488772,
+   "title": "스투시 롱하울 반팔티셔츠 피그먼트 다이드 베리(새상품)",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:43:48Z",
+   "url": "https://m.bunjang.co.kr/products/459488772",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459484406,
+   "title": "스투시 롱하울 반팔티셔츠 피그먼트 다이드 내추럴(새상품)",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:30:49Z",
+   "url": "https://m.bunjang.co.kr/products/459484406",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 434064942,
+   "title": "[M] 스투시 립케이지 롱슬리브 티셔츠",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:04:07Z",
+   "url": "https://m.bunjang.co.kr/products/434064942",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381197977,
+   "title": "스투시 런던 스탁 로고 티셔츠 L사이즈",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:22:11Z",
+   "url": "https://m.bunjang.co.kr/products/381197977",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400230134,
+   "title": "(무배)스투시 x 웨일즈 보너 오션 송 티셔츠 아이보리 S",
+   "price": 93000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:21:44Z",
+   "url": "https://m.bunjang.co.kr/products/400230134",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423728805,
+   "title": "(S-XL/해외) 스투시 와플 니트 래글런 롱슬리브 티셔츠",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:13:57Z",
+   "url": "https://m.bunjang.co.kr/products/423728805",
+   "favorites": 99,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451808100,
+   "title": "스투시 헤비 저지 스포츠 반팔 티셔츠 블랙",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:59:34Z",
+   "url": "https://m.bunjang.co.kr/products/451808100",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451103468,
+   "title": "[XL] 스투시 웰더 티셔츠 화이트 반팔",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:30:48Z",
+   "url": "https://m.bunjang.co.kr/products/451103468",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451102068,
+   "title": "[XL] 스투시 모던 에이지 피그먼트 다이드 티셔츠 블랙",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:30:48Z",
+   "url": "https://m.bunjang.co.kr/products/451102068",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414678216,
+   "title": "[스투시 반팔] 돌리 피그먼트 다이드 티셔츠 S",
+   "price": 63000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:27:05Z",
+   "url": "https://m.bunjang.co.kr/products/414678216",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 337853469,
+   "title": "스투시 X 유니온 프린팅 반팔 티셔츠",
+   "price": 98000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:15:14Z",
+   "url": "https://m.bunjang.co.kr/products/337853469",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 326231209,
+   "title": "스투시 체리 티셔츠 새상품 팝니다",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:35:11Z",
+   "url": "https://m.bunjang.co.kr/products/326231209",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 426945614,
+   "title": "준야 와타나베 x 스투시 서프맨 티셔츠 블랙 XL",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:27:05Z",
+   "url": "https://m.bunjang.co.kr/products/426945614",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 399125794,
+   "title": "올드 스투시 티셔츠 Stussy 빈티지",
+   "price": 43000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:26:40Z",
+   "url": "https://m.bunjang.co.kr/products/399125794",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440028508,
+   "title": "(새상품)스투시 괌 챕터 반팔 티셔츠 L (Stussy Guam T-Shirt)",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:21:51Z",
+   "url": "https://m.bunjang.co.kr/products/440028508",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 349905744,
+   "title": "[S] 스투시 피그먼트 다이드 다이스 티셔츠 그레이프",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:11:46Z",
+   "url": "https://m.bunjang.co.kr/products/349905744",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 330514475,
+   "title": "(새상품) 스투시 마운틴하드웨어 티셔츠 L",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:06:45Z",
+   "url": "https://m.bunjang.co.kr/products/330514475",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 414665604,
+   "title": "스투시 cpfm 인터네셔널 티셔츠",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:06:15Z",
+   "url": "https://m.bunjang.co.kr/products/414665604",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414665968,
+   "title": "스투시 cpfm 하트 티셔츠",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:06:15Z",
+   "url": "https://m.bunjang.co.kr/products/414665968",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423628429,
+   "title": "[M] 나이키 x 스투시 월드투어 티셔츠 그린",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:01:59Z",
+   "url": "https://m.bunjang.co.kr/products/423628429",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 441257273,
    "title": "스투시 | DSMLA 월드투어 타이다이 티셔츠 | L",
@@ -86,7 +1012,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T00:35:35Z",
    "url": "https://m.bunjang.co.kr/products/436771239",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -123,7 +1049,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T00:18:45Z",
    "url": "https://m.bunjang.co.kr/products/442333689",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -139,17 +1065,6 @@
    "condition": "중고"
   },
   {
-   "pid": 399605792,
-   "title": "XXL 스투시 x 마틴 로즈 스탠드 펌 피그먼트 다이드 티셔츠 내츄럴",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:59:01Z",
-   "url": "https://m.bunjang.co.kr/products/399605792",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 422191815,
    "title": "[M]스투시 카네이션 반팔 티셔츠",
    "price": 50000,
@@ -159,842 +1074,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 441969365,
-   "title": "스투시 x 마틴 로즈 콜라주 피그먼트 다이드 티셔츠",
-   "price": 66000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:45:06Z",
-   "url": "https://m.bunjang.co.kr/products/441969365",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441969795,
-   "title": "스투시 아워가시 프레임 피그먼트 다이드 티셔츠 내츄럴",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:45:06Z",
-   "url": "https://m.bunjang.co.kr/products/441969795",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423046251,
-   "title": "정품) 스투시 베이직 스투시 티셔츠 화이트 s",
-   "price": 42550,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:22:23Z",
-   "url": "https://m.bunjang.co.kr/products/423046251",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418060916,
-   "title": "스투시 꼼데가르송 서퍼맨 티셔츠",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:03:00Z",
-   "url": "https://m.bunjang.co.kr/products/418060916",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444076889,
-   "title": "스투시 플라워 봄 티셔츠 화이트",
-   "price": 88000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:59:35Z",
-   "url": "https://m.bunjang.co.kr/products/444076889",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457836144,
-   "title": "스투시 준야 와타나베 x 스투시 서프맨 티셔츠 블랙 M",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:50:00Z",
-   "url": "https://m.bunjang.co.kr/products/457836144",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 351317957,
-   "title": "스투시 베이직 반팔티셔츠 그레이 L",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:03:13Z",
-   "url": "https://m.bunjang.co.kr/products/351317957",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443287870,
-   "title": "스투시 베이직 스투시 롱슬리브 티셔츠 블랙 S",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T18:37:37Z",
-   "url": "https://m.bunjang.co.kr/products/443287870",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424061999,
-   "title": "스투시 테디베어 곰돌이 티셔츠 xl",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:38:21Z",
-   "url": "https://m.bunjang.co.kr/products/424061999",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444438696,
-   "title": "스투시 x 마틴 로즈 스탠드 펌 피그먼트 다이드 티셔츠 내츄럴",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:30:54Z",
-   "url": "https://m.bunjang.co.kr/products/444438696",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436073845,
-   "title": "스투시 스네이크바이트 긴팔 티셔츠 롱슬리브 [ 105-110 ]",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:13:11Z",
-   "url": "https://m.bunjang.co.kr/products/436073845",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 357146499,
-   "title": "스투시 마틴로즈 티셔츠 L사이즈",
-   "price": 88000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:02:17Z",
-   "url": "https://m.bunjang.co.kr/products/357146499",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423470119,
-   "title": "스투시 [파리, 런던] 반팔 티셔츠- 매장구입",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:40:01Z",
-   "url": "https://m.bunjang.co.kr/products/423470119",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415142794,
-   "title": "스투시 베이직 기본 반팔 티셔츠 블랙 L",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:08:09Z",
-   "url": "https://m.bunjang.co.kr/products/415142794",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425984440,
-   "title": "스투시 조커 화이트 티셔츠 m 새상품",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:03:41Z",
-   "url": "https://m.bunjang.co.kr/products/425984440",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 406885704,
-   "title": "스투시 30주년 컬렉션 목걸이 프린트 티셔츠 L",
-   "price": 88000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:58:07Z",
-   "url": "https://m.bunjang.co.kr/products/406885704",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 346432761,
-   "title": "(M)스투시 다이스 피그먼트 티셔츠",
-   "price": 63000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:52:03Z",
-   "url": "https://m.bunjang.co.kr/products/346432761",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415752358,
-   "title": "스투시 반팔티셔츠",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:51:20Z",
-   "url": "https://m.bunjang.co.kr/products/415752358",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414341856,
-   "title": "새상품) 스투시 PK 티셔츠 M",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:46:00Z",
-   "url": "https://m.bunjang.co.kr/products/414341856",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 440566854,
-   "title": "스투시 마틴로즈 콜라보 반팔 티셔츠",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:13:28Z",
-   "url": "https://m.bunjang.co.kr/products/440566854",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 342256972,
-   "title": "[M] 스투시 다이스 피그먼트 다이드 티셔츠 내츄럴 화이트",
-   "price": 83000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:08:05Z",
-   "url": "https://m.bunjang.co.kr/products/342256972",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 389815299,
-   "title": "[L] 스투시 퍼지 다이스 주사위 반팔 티셔츠 화이트",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:53:11Z",
-   "url": "https://m.bunjang.co.kr/products/389815299",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410513724,
-   "title": "스투시 키튼 티셔츠 블랙 xl",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:32:10Z",
-   "url": "https://m.bunjang.co.kr/products/410513724",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 389814477,
-   "title": "[L] 스투시 리빈 라지 하마 반팔 티셔츠 화이트",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:31:18Z",
-   "url": "https://m.bunjang.co.kr/products/389814477",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447439678,
-   "title": "[s] 스투시 긴팔 롱슬리브 티셔츠 핑크",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:21:11Z",
-   "url": "https://m.bunjang.co.kr/products/447439678",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432324490,
-   "title": "[L] 스투시 사라 티셔츠 블랙",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:03:49Z",
-   "url": "https://m.bunjang.co.kr/products/432324490",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 343365886,
-   "title": "00s 빈티지 스투시 티셔츠",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:01:15Z",
-   "url": "https://m.bunjang.co.kr/products/343365886",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 233560130,
-   "title": "스투시 에잇볼 티셔츠",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:33:39Z",
-   "url": "https://m.bunjang.co.kr/products/233560130",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 389519317,
-   "title": "L 스투시 인터내셔널 후드 티셔츠",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:31:58Z",
-   "url": "https://m.bunjang.co.kr/products/389519317",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 359331232,
-   "title": "나이키 X 스투시 월드투어 반팔 티셔츠 블랙",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:13:43Z",
-   "url": "https://m.bunjang.co.kr/products/359331232",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 385220730,
-   "title": "나이키 x 스투시 월드투어 티셔츠 그린 - 아시아 (L)",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:07:33Z",
-   "url": "https://m.bunjang.co.kr/products/385220730",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 247039659,
-   "title": "스투시 밥말리 엑소더스 반팔 티셔츠 XL",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:55:33Z",
-   "url": "https://m.bunjang.co.kr/products/247039659",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438102297,
-   "title": "스투시 반팔 티셔츠 브라운 L",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:39:25Z",
-   "url": "https://m.bunjang.co.kr/products/438102297",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422248708,
-   "title": "[L] 스투시 ericB. & rakim 티셔츠",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:37:32Z",
-   "url": "https://m.bunjang.co.kr/products/422248708",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 367006267,
-   "title": "스투시 티셔츠 STUSSY",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:18:34Z",
-   "url": "https://m.bunjang.co.kr/products/367006267",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424680765,
-   "title": "스투시 티셔츠",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:03:44Z",
-   "url": "https://m.bunjang.co.kr/products/424680765",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 335571389,
-   "title": "스투시 폰트티셔츠 (XL)",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:58:47Z",
-   "url": "https://m.bunjang.co.kr/products/335571389",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414431317,
-   "title": "스투시티셔츠 L",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:26:38Z",
-   "url": "https://m.bunjang.co.kr/products/414431317",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428497345,
-   "title": "[XXL] 나이키 x 스투시 월드투어 티셔츠 그린",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:26:15Z",
-   "url": "https://m.bunjang.co.kr/products/428497345",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452613803,
-   "title": "(일본 한정 새상품) 스투시 오사카 티셔츠 올리브 M 새상품",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:25:49Z",
-   "url": "https://m.bunjang.co.kr/products/452613803",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 334339204,
-   "title": "(M)스투시 비치 하우스 피그먼트 다이드 티셔츠 그레이프",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:25:03Z",
-   "url": "https://m.bunjang.co.kr/products/334339204",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435563997,
-   "title": "CDG X STUSSY 마루노우치 컬렉션 티셔츠",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:21:06Z",
-   "url": "https://m.bunjang.co.kr/products/435563997",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 358792497,
-   "title": "[M] 스투시 웨일즈보너 티셔츠",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:43:32Z",
-   "url": "https://m.bunjang.co.kr/products/358792497",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458740945,
-   "title": "스투시 월드투어 롱슬리브 티셔츠 스톰 2023 M",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:22:28Z",
-   "url": "https://m.bunjang.co.kr/products/458740945",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414665968,
-   "title": "스투시 cpfm 하트 티셔츠",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:51:46Z",
-   "url": "https://m.bunjang.co.kr/products/414665968",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455360206,
-   "title": "(XL) 스투시 스트라이프 목폴라 티셔츠",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:43:21Z",
-   "url": "https://m.bunjang.co.kr/products/455360206",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 260179008,
-   "title": "stussy 스투시  월드투어 티셔츠",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:38:52Z",
-   "url": "https://m.bunjang.co.kr/products/260179008",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 357146478,
-   "title": "스투시 마틴로즈 반팔 티셔츠 L사이즈",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:30:15Z",
-   "url": "https://m.bunjang.co.kr/products/357146478",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 357146563,
-   "title": "스투시 CPFM 인터네셔널 티셔츠 화이트 L사이즈",
-   "price": 77000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:30:15Z",
-   "url": "https://m.bunjang.co.kr/products/357146563",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459230113,
-   "title": "스투시 피그먼트 다이드 롱슬리브 티셔츠 브라운 2024",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:29:57Z",
-   "url": "https://m.bunjang.co.kr/products/459230113",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421635462,
-   "title": "[판매](L)스투시 위더드 플라워 티셔츠 - 화이트",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:21:45Z",
-   "url": "https://m.bunjang.co.kr/products/421635462",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 346380122,
-   "title": "올드 빈티지 스투시 CUSTOMADE 반팔 티셔츠",
-   "price": 74000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:20:33Z",
-   "url": "https://m.bunjang.co.kr/products/346380122",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 293732402,
-   "title": "[M] 나이키 x 스투시 월드투어 반팔 티셔츠",
-   "price": 73000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:13:27Z",
-   "url": "https://m.bunjang.co.kr/products/293732402",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436118663,
-   "title": "스투시 S 박스 반팔 티셔츠",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:02:28Z",
-   "url": "https://m.bunjang.co.kr/products/436118663",
-   "favorites": 0,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 433344380,
-   "title": "스투시 스콜피온 티셔츠 블랙m 급처",
-   "price": 46000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:00:19Z",
-   "url": "https://m.bunjang.co.kr/products/433344380",
-   "favorites": 1,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459216475,
-   "title": "스투시 단가라 롱슬리브 티셔츠",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:40:33Z",
-   "url": "https://m.bunjang.co.kr/products/459216475",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421904307,
-   "title": "[L] 스투시 베이직 스투시 피그먼트 다이드 티셔츠 브라운",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:11:30Z",
-   "url": "https://m.bunjang.co.kr/products/421904307",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413113691,
-   "title": "스투시 서프워크 티셔츠 카모 M",
-   "price": 82000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:20:05Z",
-   "url": "https://m.bunjang.co.kr/products/413113691",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 381197977,
-   "title": "스투시 런던 스탁 로고 티셔츠 L사이즈",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:42:26Z",
-   "url": "https://m.bunjang.co.kr/products/381197977",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453260340,
-   "title": "(정품)나이키 스투시 콜라보 긴팔 티셔츠 블랙 실측참고",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:34:04Z",
-   "url": "https://m.bunjang.co.kr/products/453260340",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 349465436,
-   "title": "스투시 x 아워레가시 음양 피그먼트 티셔츠",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:21:47Z",
-   "url": "https://m.bunjang.co.kr/products/349465436",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 426945614,
-   "title": "준야 와타나베 x 스투시 서프맨 티셔츠 블랙 XL",
-   "price": 145000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:21:38Z",
-   "url": "https://m.bunjang.co.kr/products/426945614",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423225772,
-   "title": "[M/정품] 스투시(Stussy) 서프 스팟 백미니로고 블랙 반팔 티셔츠",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:21:21Z",
-   "url": "https://m.bunjang.co.kr/products/423225772",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 409307623,
-   "title": "(XL) 스투시 월드투어 티셔츠 스모크",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:00:22Z",
-   "url": "https://m.bunjang.co.kr/products/409307623",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453138823,
-   "title": "스투시 퍼지 다이트 티셔츠 화이트 L",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:55:03Z",
-   "url": "https://m.bunjang.co.kr/products/453138823",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 386289298,
-   "title": "스투시 반팔티셔츠 L사이즈",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:45:33Z",
-   "url": "https://m.bunjang.co.kr/products/386289298",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417066373,
-   "title": "스투시 머큐리 티셔츠 블랙",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:20:49Z",
-   "url": "https://m.bunjang.co.kr/products/417066373",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 368587549,
-   "title": "스투시 월드투어 롱슬리브 티셔츠 코랄",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:08:46Z",
-   "url": "https://m.bunjang.co.kr/products/368587549",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 349905744,
-   "title": "[S] 스투시 피그먼트 다이드 다이스 티셔츠 그레이프",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:58:19Z",
-   "url": "https://m.bunjang.co.kr/products/349905744",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 405014582,
-   "title": "스투시 로스앤젤레스 퍼프 로고 피그먼트 다이드 티셔츠  XXL",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:51:05Z",
-   "url": "https://m.bunjang.co.kr/products/405014582",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418528827,
-   "title": "스투시 위더드 플라워 티셔츠 (화이트L)",
-   "price": 107000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:46:06Z",
-   "url": "https://m.bunjang.co.kr/products/418528827",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458905626,
-   "title": "[M] 스투시 웨이브 저지 크루 롱슬리브 티셔츠",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:34:56Z",
-   "url": "https://m.bunjang.co.kr/products/458905626",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437475166,
-   "title": "(s)스투시 링거 티셔츠 블랙",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:01:16Z",
-   "url": "https://m.bunjang.co.kr/products/437475166",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420732544,
-   "title": "[L] 스투시 아워레가시 드롭 쉐도우 티셔츠 블루",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:34:56Z",
-   "url": "https://m.bunjang.co.kr/products/420732544",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424958433,
-   "title": "스투시 투칸 반팔티셔츠",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:22:51Z",
-   "url": "https://m.bunjang.co.kr/products/424958433",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:18:32+09:00"
+ "collected_at": "2026-12-12T06:52:49+09:00"
 }

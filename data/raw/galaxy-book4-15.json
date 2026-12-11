@@ -6,36 +6,58 @@
   "Galaxy Book4 15"
  ],
  "search_totals": {
-  "갤럭시북4 15": 24,
-  "갤럭시북 4": 271,
+  "갤럭시북4 15": 25,
+  "갤럭시북 4": 278,
   "Galaxy Book4 15": 0
  },
- "fetched": 131,
- "unique": 116,
- "kept": 10,
- "used_for_stats": 9,
+ "fetched": 145,
+ "unique": 129,
+ "kept": 11,
+ "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 106,
+ "dropped": 118,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 990000,
-  "mean": 982000,
-  "p25": 855000,
-  "p75": 1119500,
-  "min": 750000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 945000,
+  "mean": 942300,
+  "p25": 795000,
+  "p75": 1109250,
+  "min": 585000,
   "max": 1250000
  },
  "listings": [
+  {
+   "pid": 455796734,
+   "title": "삼성전자 갤럭시북4 NT750XGR-A71A 노트북 15.6인치 i7 16GB 512GB",
+   "price": 1250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:05:10Z",
+   "url": "https://m.bunjang.co.kr/products/455796734",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 427554207,
    "title": "삼성 갤럭시북4 인텔i3-1315U 가벼운 사무용 노트북",
    "price": 750000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T09:29:41Z",
+   "updated_at": "2026-12-11T10:08:23Z",
    "url": "https://m.bunjang.co.kr/products/427554207",
    "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459545210,
+   "title": "갤럭시북 4 a31a (NT750XGR-A31A) (15.6인치) i3 16GB램 팝니다.",
+   "price": 585000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:17:09Z",
+   "url": "https://m.bunjang.co.kr/products/459545210",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -47,17 +69,6 @@
    "updated_at": "2026-12-09T01:30:49Z",
    "url": "https://m.bunjang.co.kr/products/456021931",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455796734,
-   "title": "삼성전자 갤럭시북4 NT750XGR-A71A 노트북 15.6인치 i7 16GB 512GB",
-   "price": 1250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:58:40Z",
-   "url": "https://m.bunjang.co.kr/products/455796734",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -141,5 +152,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:09:52+09:00"
+ "collected_at": "2026-12-12T05:43:54+09:00"
 }

@@ -4,26 +4,37 @@
   "차박 매트"
  ],
  "search_totals": {
-  "차박 매트": 100
+  "차박 매트": 102
  },
- "fetched": 100,
- "unique": 100,
- "kept": 56,
+ "fetched": 103,
+ "unique": 102,
+ "kept": 59,
  "used_for_stats": 50,
- "excluded_new": 6,
+ "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 44,
+ "dropped": 43,
  "stats": {
   "count": 50,
   "count_before_iqr": 50,
   "median": 82500,
-  "mean": 118846,
+  "mean": 119016,
   "p25": 55925,
   "p75": 200000,
   "min": 40000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 447391023,
+   "title": "차량용 에어 매트리스 SUV 차박 캠핑 메트리스",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:11:26Z",
+   "url": "https://m.bunjang.co.kr/products/447391023",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 414467662,
    "title": "차박 평탄화 매트",
@@ -132,28 +143,6 @@
    "condition": "중고"
   },
   {
-   "pid": 447391023,
-   "title": "차량용 에어 매트리스 SUV 차박 캠핑 메트리스",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T07:02:08Z",
-   "url": "https://m.bunjang.co.kr/products/447391023",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458197679,
-   "title": "테슬라 모델3 및 모델Y용 차박매트 그레이 벨벳소재 (베개2개포함)",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T03:01:52Z",
-   "url": "https://m.bunjang.co.kr/products/458197679",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 416456344,
    "title": "메이튼 다니고 셀토스 차박매트 블랙",
    "price": 44100,
@@ -198,13 +187,24 @@
    "condition": "중고"
   },
   {
+   "pid": 166307260,
+   "title": "[후기인증] 솜사탕캠핑침대 차박매트 럭셔리 매트 쿠션 침대 여행 캠핑",
+   "price": 68500,
+   "status": "SELLING",
+   "updated_at": "2026-11-22T10:57:27Z",
+   "url": "https://m.bunjang.co.kr/products/166307260",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 451015966,
    "title": "아이두젠 A3 차박 도킹텐트 매트브라운",
    "price": 150000,
    "status": "SELLING",
    "updated_at": "2026-11-21T07:22:17Z",
    "url": "https://m.bunjang.co.kr/products/451015966",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -391,6 +391,32 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 172603330,
+   "title": "[새상품+택포] 첫사랑차박매트 2인용 초스피드 자동충전 캠핑 야외 취침",
+   "price": 89500,
+   "status": "SELLING",
+   "updated_at": "2026-08-10T15:02:09Z",
+   "url": "https://m.bunjang.co.kr/products/172603330",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 172604751,
+   "title": "[새상품+무배] 첫사랑차박매트 1인용 초스피드 자동충전 캠핑 야외 취침",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-08-05T04:21:51Z",
+   "url": "https://m.bunjang.co.kr/products/172604751",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 412740182,
    "title": "캠핑 H2코리아 싼타페 차박매트 팔아요",
    "price": 200000,
@@ -466,6 +492,19 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 205263266,
+   "title": "[새상품+무배] 첫사랑전기장판 캠핑 전기매트 차박 텐트 전기절약",
+   "price": 128000,
+   "status": "SELLING",
+   "updated_at": "2026-05-17T16:10:33Z",
+   "url": "https://m.bunjang.co.kr/products/205263266",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 364399665,
@@ -657,5 +696,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:13:39+09:00"
+ "collected_at": "2026-12-12T06:43:38+09:00"
 }

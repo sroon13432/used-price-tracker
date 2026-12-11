@@ -8,22 +8,44 @@
  },
  "fetched": 76,
  "unique": 76,
- "kept": 34,
- "used_for_stats": 24,
- "excluded_new": 10,
+ "kept": 35,
+ "used_for_stats": 23,
+ "excluded_new": 12,
  "excluded_variant": 0,
- "dropped": 42,
+ "dropped": 41,
  "stats": {
-  "count": 24,
-  "count_before_iqr": 24,
+  "count": 23,
+  "count_before_iqr": 23,
   "median": 110000,
-  "mean": 113125,
-  "p25": 80500,
-  "p75": 155000,
+  "mean": 114130,
+  "p25": 80000,
+  "p75": 160000,
   "min": 50000,
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 447083062,
+   "title": "레이밴 웨이페어러",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:27:46Z",
+   "url": "https://m.bunjang.co.kr/products/447083062",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 398023680,
+   "title": "빈티지 레이벤 바슈롬 USA 웨이페어러 오벌 w1266 레이밴 선글라스",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:52:01Z",
+   "url": "https://m.bunjang.co.kr/products/398023680",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459306068,
    "title": "[50] 레이밴 RB2140-A 웨이페어러",
@@ -49,17 +71,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 447083062,
-   "title": "레이밴 웨이페어러",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:51:17Z",
-   "url": "https://m.bunjang.co.kr/products/447083062",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 447133635,
    "title": "레이밴 뉴 웨이페어러 RB2132 선글라스 (미사용 새제품)",
    "price": 110000,
@@ -71,17 +82,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458661032,
-   "title": "Rayban 웨이페어러 선글라스",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T09:59:04Z",
-   "url": "https://m.bunjang.co.kr/products/458661032",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 430488625,
@@ -169,7 +169,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T03:36:46Z",
    "url": "https://m.bunjang.co.kr/products/453601778",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -191,7 +191,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-27T10:24:55Z",
    "url": "https://m.bunjang.co.kr/products/453223341",
-   "favorites": 10,
+   "favorites": 12,
    "tags": [
     "미개봉/새것"
    ],
@@ -294,17 +294,6 @@
    "condition": "중고"
   },
   {
-   "pid": 398023680,
-   "title": "빈티지 레이벤 바슈롬 USA 웨이페어러 오벌 w1266 레이밴 선글라스",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-11-05T10:40:32Z",
-   "url": "https://m.bunjang.co.kr/products/398023680",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 433513848,
    "title": "레이밴 웨이페어러 선글라스(택스제외 15만 희망)",
    "price": 160000,
@@ -388,6 +377,32 @@
    "condition": "중고"
   },
   {
+   "pid": 408411654,
+   "title": "[정품/새상품]레이밴 웨이페어러 RB2140F (52) 뿔테선글라스",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-08-03T07:37:27Z",
+   "url": "https://m.bunjang.co.kr/products/408411654",
+   "favorites": 16,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 409616172,
+   "title": "[정품/새상품] 레이밴 RB2140F (54) 웨이페어러 아시안핏 선글라",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-08-03T07:37:24Z",
+   "url": "https://m.bunjang.co.kr/products/409616172",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 386492477,
    "title": "레이밴 RB4840S 52mm 선글라스 무광 메가웨이페어러",
    "price": 160500,
@@ -421,5 +436,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:08:45+09:00"
+ "collected_at": "2026-12-12T06:43:38+09:00"
 }

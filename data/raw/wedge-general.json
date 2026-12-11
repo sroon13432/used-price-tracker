@@ -5,79 +5,679 @@
   "골프 웨지"
  ],
  "search_totals": {
-  "웨지": 11027,
-  "골프 웨지": 2076
+  "웨지": 11064,
+  "골프 웨지": 2077
  },
  "fetched": 240,
- "unique": 223,
- "kept": 135,
- "used_for_stats": 129,
- "excluded_new": 6,
+ "unique": 235,
+ "kept": 141,
+ "used_for_stats": 138,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 88,
+ "dropped": 94,
  "stats": {
-  "count": 125,
-  "count_before_iqr": 129,
+  "count": 134,
+  "count_before_iqr": 138,
   "median": 70000,
-  "mean": 86620,
-  "p25": 60000,
-  "p75": 100000,
+  "mean": 82873,
+  "p25": 55000,
+  "p75": 97000,
   "min": 40000,
-  "max": 200000
+  "max": 180000
  },
  "listings": [
   {
-   "pid": 413136635,
-   "title": "포틴 C030 남성용 AW 웨지 51도 MODUS3 TOUR 120 S",
+   "pid": 459724456,
+   "title": "필 플라워 포지드 56도 웨지 새상품.",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:36:23Z",
+   "url": "https://m.bunjang.co.kr/products/459724456",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459723790,
+   "title": "GV투어 정품 블랙엔서 54도 다골 S 중고웨지.",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:30:17Z",
+   "url": "https://m.bunjang.co.kr/products/459723790",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459722839,
+   "title": "류 RYU 정품 PROTO TYPE 포지드 52도 다골 S 웨지.",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:18:21Z",
+   "url": "https://m.bunjang.co.kr/products/459722839",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459722293,
+   "title": "투어스테이지 TW-03 포지드 57도 S300 웨지.",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:12:22Z",
+   "url": "https://m.bunjang.co.kr/products/459722293",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459721098,
+   "title": "테일러메이드 MG HI-TOE 58도 다골 S 중고웨지.",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:54:21Z",
+   "url": "https://m.bunjang.co.kr/products/459721098",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459721093,
+   "title": "테일러메이드 MG HI-TOE 54도 다골 S 중고웨지.",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:54:16Z",
+   "url": "https://m.bunjang.co.kr/products/459721093",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459720758,
+   "title": "테일러메이드 MG2 56도 12바운스 경량스틸950GH S 중고웨지.",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:48:22Z",
+   "url": "https://m.bunjang.co.kr/products/459720758",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459717279,
+   "title": "클리브랜드 CG11 60도 웨지.",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:18:22Z",
+   "url": "https://m.bunjang.co.kr/products/459717279",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459716484,
+   "title": "캘러웨이 맥대디 포지드19 50도 다골 X100 중고웨지.",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:12:20Z",
+   "url": "https://m.bunjang.co.kr/products/459716484",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459716479,
+   "title": "카스코 돌핀 DW-113 50도 다골 S 중고웨지.",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:12:15Z",
+   "url": "https://m.bunjang.co.kr/products/459716479",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459715716,
+   "title": "카스코 돌핀 DW-113 50도 다골 S 중고웨지.",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:06:19Z",
+   "url": "https://m.bunjang.co.kr/products/459715716",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459686768,
+   "title": "클리브랜드 CG11 58도 웨지.",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:42:20Z",
+   "url": "https://m.bunjang.co.kr/products/459686768",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459077432,
+   "title": "이크닉 309 웨지힐 부츠 브라운",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:41:13Z",
+   "url": "https://m.bunjang.co.kr/products/459077432",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459683707,
+   "title": "플로리다 스튜디오 에브리데이 네이븐 웨지 스트링 레더 롱부츠 블랙",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:32:51Z",
+   "url": "https://m.bunjang.co.kr/products/459683707",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459677756,
+   "title": "지브이투어 BLCH ENSER2 58도 웨지.",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:12:22Z",
+   "url": "https://m.bunjang.co.kr/products/459677756",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459677752,
+   "title": "클리브랜드 투어액션 REG588 56도 웨지.",
    "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T00:53:32Z",
-   "url": "https://m.bunjang.co.kr/products/413136635",
+   "updated_at": "2026-12-11T17:12:19Z",
+   "url": "https://m.bunjang.co.kr/products/459677752",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 413130469,
-   "title": "포틴 C030 남성용 샌드 SW 웨지 56도 경량스틸 950 R 강도",
+   "pid": 459675955,
+   "title": "포틴 C-030 포지드 AW 51도 경량950GH S 중고웨지.",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:06:15Z",
+   "url": "https://m.bunjang.co.kr/products/459675955",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459673865,
+   "title": "포틴 C-030 포지드 AW 51도 다골 S 중고웨지.",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:00:24Z",
+   "url": "https://m.bunjang.co.kr/products/459673865",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459669374,
+   "title": "스나이퍼 SNP-1701 CNC스핀밀리드 48도 S 중고웨지.",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:42:15Z",
+   "url": "https://m.bunjang.co.kr/products/459669374",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459661885,
+   "title": "클리브랜드 CG12 52도 웨지 판매.",
    "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T00:53:28Z",
-   "url": "https://m.bunjang.co.kr/products/413130469",
+   "updated_at": "2026-12-11T16:12:15Z",
+   "url": "https://m.bunjang.co.kr/products/459661885",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 417025768,
-   "title": "클리브랜드 CG11 남성용 52도 어프로치 웨지 경량스틸 950 R 강도",
-   "price": 40500,
+   "pid": 459660576,
+   "title": "GMA 해인 핸드메이드 포지드 60도 다골 R 중고웨지.",
+   "price": 75000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T00:53:24Z",
-   "url": "https://m.bunjang.co.kr/products/417025768",
+   "updated_at": "2026-12-11T16:06:21Z",
+   "url": "https://m.bunjang.co.kr/products/459660576",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 413844103,
-   "title": "야마하 RMX 투어모델 52, 56도 웨지세트",
-   "price": 150000,
+   "pid": 431361472,
+   "title": "크록스 프랜시스 웨지 뮬 블랙 W7  240 웨지힐",
+   "price": 49000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T00:50:55Z",
-   "url": "https://m.bunjang.co.kr/products/413844103",
+   "updated_at": "2026-12-11T16:04:29Z",
+   "url": "https://m.bunjang.co.kr/products/431361472",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448985630,
+   "title": "크록스 투스트랩   웨지힐  235  230   w6 샌들 블랙",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:04:29Z",
+   "url": "https://m.bunjang.co.kr/products/448985630",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431725974,
+   "title": "새제품  크록스 하바나  웨지힐 샌들 블랙  통굽 245  w8",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:04:29Z",
+   "url": "https://m.bunjang.co.kr/products/431725974",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459654801,
+   "title": "포틴 MT28 J.SPEC 포지드 56도 경량스틸 S 중고웨지.",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:42:22Z",
+   "url": "https://m.bunjang.co.kr/products/459654801",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459654792,
+   "title": "포틴 MT28 J.SPEC 포지드 52도 경량스틸 S 중고웨지.",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:42:18Z",
+   "url": "https://m.bunjang.co.kr/products/459654792",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459654788,
+   "title": "클리브랜드 투어액션 REG 588 다골 53도 웨지 판매.",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:42:17Z",
+   "url": "https://m.bunjang.co.kr/products/459654788",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459653655,
+   "title": "히메지몬자 포지드 스핀밀리드 52도 다골 S 중고웨지.",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:36:22Z",
+   "url": "https://m.bunjang.co.kr/products/459653655",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459651748,
+   "title": "타이틀리스트 SM8 58도 다골 S 중고웨지.",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:30:23Z",
+   "url": "https://m.bunjang.co.kr/products/459651748",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459648691,
+   "title": "메탈팩토리 S2 포지드 56도 투어AD R 중고웨지.",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:18:17Z",
+   "url": "https://m.bunjang.co.kr/products/459648691",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459646086,
+   "title": "테일러메이드 TP T 56도 12바운스 다골 S 중고웨지.",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:12:24Z",
+   "url": "https://m.bunjang.co.kr/products/459646086",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459646077,
+   "title": "프로기아 PRGR TUNE 다골 57도 S 웨지.",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:12:21Z",
+   "url": "https://m.bunjang.co.kr/products/459646077",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459644344,
+   "title": "PRGR 정품 프로기아 ID NABLA RS 포지드 57도 S 중고웨지.",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:06:18Z",
+   "url": "https://m.bunjang.co.kr/products/459644344",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459642904,
+   "title": "미스테리 MW-006 52도 웨지..",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:00:22Z",
+   "url": "https://m.bunjang.co.kr/products/459642904",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430788355,
+   "title": "테일러메이드 밀드그라인드(MG1) 52 56 웨지",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:50:26Z",
+   "url": "https://m.bunjang.co.kr/products/430788355",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452727270,
+   "title": "테일러메이드 MG3 52도 웨지",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:53:09Z",
+   "url": "https://m.bunjang.co.kr/products/452727270",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454803347,
+   "title": "새상품 제옥스 279,0 여성 천연소가죽 레더 스웨이드 퍼 앵클부츠 키높이 방한부츠 웨지힐  블랙 220~225",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:47:10Z",
+   "url": "https://m.bunjang.co.kr/products/454803347",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 456500116,
+   "title": "코치 (Coach) 에밀리아나(Emilianna) 모노그램 시그니처 리본 슬링백 웨지힐 (블랙/화이트) - US 6.5 B (국내 여성 235mm / 굽 약 9.5cm)",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:44:35Z",
+   "url": "https://m.bunjang.co.kr/products/456500116",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 416077007,
+   "title": "다이닛X윤비누 메쉬 웨지힐 실버 240",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:03:47Z",
+   "url": "https://m.bunjang.co.kr/products/416077007",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395813812,
+   "title": "정품 발렌시아가 웨지 샌들 37사이즈",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:55:44Z",
+   "url": "https://m.bunjang.co.kr/products/395813812",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420918328,
+   "title": "(정품) 펜디 웨지힐 앵클 부츠 여성 구두 35.5",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:27:20Z",
+   "url": "https://m.bunjang.co.kr/products/420918328",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459559023,
+   "title": "아쉬 스네이크 패턴 웨지힐 스니커즈 36(230-235)",
+   "price": 169000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:02:24Z",
+   "url": "https://m.bunjang.co.kr/products/459559023",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456532391,
+   "title": "230mm 에코 펠리샤 스트레치 웨지 슬립온 블랙",
+   "price": 62000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:59:51Z",
+   "url": "https://m.bunjang.co.kr/products/456532391",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 437803215,
-   "title": "테일러메이드 밀드그라인드 MG5 48도 웨지",
-   "price": 190000,
+   "pid": 459547761,
+   "title": "EPON 에폰 TOUR 웨지 50도 웨지",
+   "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T00:49:04Z",
-   "url": "https://m.bunjang.co.kr/products/437803215",
-   "favorites": 4,
+   "updated_at": "2026-12-11T09:26:53Z",
+   "url": "https://m.bunjang.co.kr/products/459547761",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459534809,
+   "title": "클리브랜드웨지54도",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:37:50Z",
+   "url": "https://m.bunjang.co.kr/products/459534809",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450461736,
+   "title": "(민트급) 테일러메이드 밀드 그라인드4 56도 웨지",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:34:00Z",
+   "url": "https://m.bunjang.co.kr/products/450461736",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407678969,
+   "title": "조디아 웨지 56도 커버포함",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:24:50Z",
+   "url": "https://m.bunjang.co.kr/products/407678969",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435026455,
+   "title": "솔트앤초콜릿 케이드 웨지 스니커즈",
+   "price": 92000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:51:37Z",
+   "url": "https://m.bunjang.co.kr/products/435026455",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 405437563,
+   "title": "무배) 올이즈러브 어반 웨지 뮬 230 다크초코",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:11:48Z",
+   "url": "https://m.bunjang.co.kr/products/405437563",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459511528,
+   "title": "로얄콜렉션 RC STAR S번 55도 경량스틸 제로스8 S 단품 웨지 아이언",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:06:47Z",
+   "url": "https://m.bunjang.co.kr/products/459511528",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425359207,
+   "title": "무드나잇 리타 클린실루엣 웨지힐 뮬",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:57:31Z",
+   "url": "https://m.bunjang.co.kr/products/425359207",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404629457,
+   "title": "토즈 웨지힐 그레이",
+   "price": 41600,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:53:24Z",
+   "url": "https://m.bunjang.co.kr/products/404629457",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414289897,
+   "title": "지미추 웨지힐 뮬 37",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:17:36Z",
+   "url": "https://m.bunjang.co.kr/products/414289897",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456905179,
+   "title": "후루룩구제 230 아쉬 텔마 웨지 운동화 신발 261204",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:18:42Z",
+   "url": "https://m.bunjang.co.kr/products/456905179",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456899447,
+   "title": "후루룩구제 240 아쉬 보위 카모 웨지 운동화 신발 261204",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:18:42Z",
+   "url": "https://m.bunjang.co.kr/products/456899447",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456899178,
+   "title": "후루룩구제 240 아쉬 보위 데저트 웨지 운동화 신발 261204",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:18:42Z",
+   "url": "https://m.bunjang.co.kr/products/456899178",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459439124,
+   "title": "남자65도웨지 C3i 로브웨지 중고웨지 골프클럽",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:07:39Z",
+   "url": "https://m.bunjang.co.kr/products/459439124",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459435128,
+   "title": "ash 아쉬 웨지힐 스니커즈 36",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:45:00Z",
+   "url": "https://m.bunjang.co.kr/products/459435128",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 237132955,
+   "title": "테일러메이드 BURNER plus 정품 중고 샌드웨지 S웨지 골프채",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:38:41Z",
+   "url": "https://m.bunjang.co.kr/products/237132955",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -93,20 +693,6 @@
    "condition": "중고"
   },
   {
-   "pid": 380418380,
-   "title": "미사용 힐티 HSL4-SK M10 고하중용웨지앙카 3박스 판매합니다",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:58:33Z",
-   "url": "https://m.bunjang.co.kr/products/380418380",
-   "favorites": 0,
-   "tags": [
-    "박스있음",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 368351114,
    "title": "테일러메이드 XR 포지드 웨지 55도 스틸샤프트 골프채 골프클럽",
    "price": 55000,
@@ -114,17 +700,6 @@
    "updated_at": "2026-12-10T23:25:12Z",
    "url": "https://m.bunjang.co.kr/products/368351114",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 395648093,
-   "title": "Shoebe Co 웨지힐 샌들 신발 230mm",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:24:00Z",
-   "url": "https://m.bunjang.co.kr/products/395648093",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -195,41 +770,6 @@
    "condition": "중고"
   },
   {
-   "pid": 440390146,
-   "title": "크록스 브루클린 슬라이드 225   w5 웨지힐 통굽슬리퍼",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:55:59Z",
-   "url": "https://m.bunjang.co.kr/products/440390146",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448985630,
-   "title": "크록스 투스트랩   웨지힐  235  230   w6 샌들 블랙",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:55:59Z",
-   "url": "https://m.bunjang.co.kr/products/448985630",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431725974,
-   "title": "새제품  크록스 하바나  웨지힐 샌들 블랙  통굽 245  w8",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:55:59Z",
-   "url": "https://m.bunjang.co.kr/products/431725974",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 459407397,
    "title": "클리브랜드 투어액션 REG 588 60도 웨지.",
    "price": 70000,
@@ -252,89 +792,12 @@
    "condition": "중고"
   },
   {
-   "pid": 459406468,
-   "title": "제스타임 정품 히메지 포지드 원피스 50도 08바운스 다골 R 중고웨지.",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:36:17Z",
-   "url": "https://m.bunjang.co.kr/products/459406468",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459405962,
-   "title": "클리브랜드 900 포지드 54도 다골 S200 중고웨지.",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:24:22Z",
-   "url": "https://m.bunjang.co.kr/products/459405962",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459405655,
-   "title": "클리브랜드 스마트솔 58도 경량스틸 R 중고웨지.",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:18:23Z",
-   "url": "https://m.bunjang.co.kr/products/459405655",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459404927,
    "title": "남자60도웨지 클리브랜드CG11 중고웨지 골프클럽11.",
    "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-10T21:00:23Z",
    "url": "https://m.bunjang.co.kr/products/459404927",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459404676,
-   "title": "핑 삼양정품 GLIDE 글라이드 프로 58도 다골 S 중고웨지.",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:54:13Z",
-   "url": "https://m.bunjang.co.kr/products/459404676",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403701,
-   "title": "미즈노 유러스 EURUS 55도 경량스틸 S 중고웨지.",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:24:22Z",
-   "url": "https://m.bunjang.co.kr/products/459403701",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403338,
-   "title": "타이틀리스트 DCI 오버사이즈 56도 다골 R 중고웨지.",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:12:21Z",
-   "url": "https://m.bunjang.co.kr/products/459403338",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403105,
-   "title": "일본빈티지 레이스 하이컷 웨지운동화",
-   "price": 43000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:05:18Z",
-   "url": "https://m.bunjang.co.kr/products/459403105",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -362,67 +825,12 @@
    "condition": "중고"
   },
   {
-   "pid": 459396641,
-   "title": "미스테리 MW-006 52도 웨지.",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:36:27Z",
-   "url": "https://m.bunjang.co.kr/products/459396641",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459395307,
-   "title": "클리브랜드 투어액션 REG 588 다골 53도 웨지.",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:18:24Z",
-   "url": "https://m.bunjang.co.kr/products/459395307",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459395296,
-   "title": "클리브랜드 CG12 52도 웨지.",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:18:17Z",
-   "url": "https://m.bunjang.co.kr/products/459395296",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459395294,
    "title": "52도웨지,캘러웨이X투어,중고웨지,골프클럽.",
    "price": 55000,
    "status": "SELLING",
    "updated_at": "2026-12-10T17:18:16Z",
    "url": "https://m.bunjang.co.kr/products/459395294",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459393098,
-   "title": "클리브랜드 던롭정품 CG ONE 1 52도 다골 S 웨지.",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:54:15Z",
-   "url": "https://m.bunjang.co.kr/products/459393098",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459391887,
-   "title": "클리브랜드 투어액션 REG588 53도 웨지 판매.",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:42:22Z",
-   "url": "https://m.bunjang.co.kr/products/459391887",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -439,272 +847,12 @@
    "condition": "중고"
   },
   {
-   "pid": 459386250,
-   "title": "클리브랜드 투어액션 REG 588 53도 웨지.",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:06:16Z",
-   "url": "https://m.bunjang.co.kr/products/459386250",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450774305,
-   "title": "솔트앤초콜릿 케이드 웨지 스니커즈 웨지힐 230 블랙",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:54:48Z",
-   "url": "https://m.bunjang.co.kr/products/450774305",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459384275,
-   "title": "로얄콜렉션 DB WS 52도 다골 S 중고웨지.",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:54:19Z",
-   "url": "https://m.bunjang.co.kr/products/459384275",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 129840548,
-   "title": "웨지",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:46:11Z",
-   "url": "https://m.bunjang.co.kr/products/129840548",
-   "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459381249,
-   "title": "클리브랜드 CG14 56도 웨지.",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:42:15Z",
-   "url": "https://m.bunjang.co.kr/products/459381249",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447320558,
-   "title": "제옥스(GEOX) 여성 에나멜 웨지힐 로퍼 235",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:30:12Z",
-   "url": "https://m.bunjang.co.kr/products/447320558",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 230242023,
-   "title": "젝시오여성아이언 웨지  a  s",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:25:39Z",
-   "url": "https://m.bunjang.co.kr/products/230242023",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459377393,
-   "title": "미즈노 MP-T4 다골 56도 웨지.",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:24:22Z",
-   "url": "https://m.bunjang.co.kr/products/459377393",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459377372,
-   "title": "클리브랜드 투어액션 REG588 53도 웨지.",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:24:16Z",
-   "url": "https://m.bunjang.co.kr/products/459377372",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452949738,
-   "title": "[박스포함 새상품] 스케쳐스 벨크로 히든 웨지 하이탑 운동화 240 올리브",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:15:42Z",
-   "url": "https://m.bunjang.co.kr/products/452949738",
-   "favorites": 1,
-   "tags": [
-    "박스있음",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 459372530,
    "title": "남자52도웨지 클리브랜드CG14 중고웨지 골프클럽.",
    "price": 55000,
    "status": "SELLING",
    "updated_at": "2026-12-10T15:06:14Z",
    "url": "https://m.bunjang.co.kr/products/459372530",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452041319,
-   "title": "ash 아쉬 퍼 라이닝 레이스업 웨지힐 부츠 진앤쥬스 jeanandjuice",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:03:39Z",
-   "url": "https://m.bunjang.co.kr/products/452041319",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459077432,
-   "title": "이크닉 309 웨지힐 부츠 브라운",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:52:56Z",
-   "url": "https://m.bunjang.co.kr/products/459077432",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459365188,
-   "title": "테일러메이드 하이토우 54도 S200 웨지",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:36:52Z",
-   "url": "https://m.bunjang.co.kr/products/459365188",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 393456877,
-   "title": "라제스타임 La zestaim 웨지 50도 골프채",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:21:09Z",
-   "url": "https://m.bunjang.co.kr/products/393456877",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450460512,
-   "title": "제스타임 iO 그라인드 S 웨지",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:43:42Z",
-   "url": "https://m.bunjang.co.kr/products/450460512",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459303496,
-   "title": "코르베 ALIA 알리아 웨지 부츠 블랙 - 240 새상품",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:37:15Z",
-   "url": "https://m.bunjang.co.kr/products/459303496",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 456595009,
-   "title": "마시모두띠 블랙 웨지힐",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:58:21Z",
-   "url": "https://m.bunjang.co.kr/products/456595009",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434186716,
-   "title": "캘러웨이 MD3 밀드 S-그라인드 골프 웨지 일괄",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:32:36Z",
-   "url": "https://m.bunjang.co.kr/products/434186716",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455730271,
-   "title": "윌슨 Staff Model 52도 단조 웨지(새상품)",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:14:47Z",
-   "url": "https://m.bunjang.co.kr/products/455730271",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458928661,
-   "title": "브리지스톤 TOUR B V300 6세대 50도웨지",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:01:05Z",
-   "url": "https://m.bunjang.co.kr/products/458928661",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459266993,
-   "title": "솔트앤초콜릿 케이드 웨지 스니커즈 / 블랙 230",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:36:02Z",
-   "url": "https://m.bunjang.co.kr/products/459266993",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459255668,
-   "title": "한국미즈노정품 2026 MX포지드 웨지 56도 경량스틸 S강도 커버없음",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:57:05Z",
-   "url": "https://m.bunjang.co.kr/products/459255668",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459255477,
-   "title": "한국미즈노정품 2026 MX포지드 웨지 50도 경량스틸 S강도 커버없음",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:56:15Z",
-   "url": "https://m.bunjang.co.kr/products/459255477",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -717,96 +865,6 @@
    "updated_at": "2026-12-10T07:56:30Z",
    "url": "https://m.bunjang.co.kr/products/459237774",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459232592,
-   "title": "한국정품 ROMARO 로마로 알코바사 스트림 52도 웨지",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:37:57Z",
-   "url": "https://m.bunjang.co.kr/products/459232592",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459230855,
-   "title": "캘러웨이 죠스 로우 RAW 52도,56도 웨지 세트",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:32:28Z",
-   "url": "https://m.bunjang.co.kr/products/459230855",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459226934,
-   "title": "한국정품 캘러웨이 죠스 포지드 48도 웨지",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:17:41Z",
-   "url": "https://m.bunjang.co.kr/products/459226934",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434207752,
-   "title": "멜리사 젤리 웨지힐/ 젤리슈즈",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:55:42Z",
-   "url": "https://m.bunjang.co.kr/products/434207752",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459186609,
-   "title": "브릿지스톤 48도 웨지 8바운스 미사용",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:44:22Z",
-   "url": "https://m.bunjang.co.kr/products/459186609",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459180285,
-   "title": "니하이 오픈토 웨지",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:17:18Z",
-   "url": "https://m.bunjang.co.kr/products/459180285",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404629457,
-   "title": "토즈 웨지힐 그레이",
-   "price": 41600,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:59:05Z",
-   "url": "https://m.bunjang.co.kr/products/404629457",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 344750405,
-   "title": "갤러웨이 56도웨지",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:56:39Z",
-   "url": "https://m.bunjang.co.kr/products/344750405",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1213,7 +1271,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T13:59:13Z",
    "url": "https://m.bunjang.co.kr/products/456691321",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1526,5 +1584,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:13:39+09:00"
+ "collected_at": "2026-12-12T06:43:38+09:00"
 }

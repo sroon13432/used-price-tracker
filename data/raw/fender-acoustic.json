@@ -5,38 +5,27 @@
   "펜더 어쿠스틱기타"
  ],
  "search_totals": {
-  "펜더 어쿠스틱": 7,
-  "펜더 어쿠스틱기타": 8
+  "펜더 어쿠스틱": 6,
+  "펜더 어쿠스틱기타": 7
  },
- "fetched": 15,
- "unique": 8,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 13,
+ "unique": 7,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 185000,
-  "mean": 221667,
-  "p25": 142500,
-  "p75": 277500,
+  "count": 5,
+  "median": 200000,
+  "mean": 232000,
+  "p25": 120000,
+  "p75": 480000,
   "min": 120000,
-  "max": 480000
+  "max": 480000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 458416658,
-   "title": "펜더 어쿠스틱 기타 하드케이스 포함",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T14:38:54Z",
-   "url": "https://m.bunjang.co.kr/products/458416658",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 458331970,
    "title": "펜더 Fender CD-60 어쿠스틱기타 + 고퍼우드 케이스",
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:58:59+09:00"
+ "collected_at": "2026-12-12T06:29:52+09:00"
 }

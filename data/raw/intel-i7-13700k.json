@@ -6,28 +6,50 @@
   "인텔 13700K"
  ],
  "search_totals": {
-  "13700K": 149,
-  "i7 13700K": 28,
+  "13700K": 150,
+  "i7 13700K": 29,
   "인텔 13700K": 127
  },
- "fetched": 268,
- "unique": 142,
- "kept": 12,
- "used_for_stats": 11,
+ "fetched": 269,
+ "unique": 137,
+ "kept": 13,
+ "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 130,
+ "dropped": 124,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 350000,
-  "mean": 361727,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 340000,
+  "mean": 357833,
   "p25": 300000,
-  "p75": 430000,
-  "min": 290000,
+  "p75": 417500,
+  "min": 275000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 439098691,
+   "title": "인텔 코어 i7 13700KF",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:37:04Z",
+   "url": "https://m.bunjang.co.kr/products/439098691",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459515538,
+   "title": "i7-13700kf z790 팝니다.",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:23:06Z",
+   "url": "https://m.bunjang.co.kr/products/459515538",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457760193,
    "title": "보증 28.2)   i7 13세대 13700k",
@@ -78,12 +100,12 @@
   },
   {
    "pid": 457781886,
-   "title": "인텔 코어 i7-13700KF CPU 판매합니다",
-   "price": 290000,
+   "title": "인텔 코어 i7-13700KF 슬림쿨러 배송비포함 판매합니다.",
+   "price": 275000,
    "status": "SELLING",
    "updated_at": "2026-12-06T05:03:39Z",
    "url": "https://m.bunjang.co.kr/products/457781886",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -98,17 +120,6 @@
    "tags": [
     "AS/보증"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 439098691,
-   "title": "인텔 코어 i7 13700KF",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T13:05:58Z",
-   "url": "https://m.bunjang.co.kr/products/439098691",
-   "favorites": 1,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -169,5 +180,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:59:55+09:00"
+ "collected_at": "2026-12-12T05:35:54+09:00"
 }

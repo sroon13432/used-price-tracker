@@ -5,35 +5,584 @@
   "칼하트 디트로이트 자켓"
  ],
  "search_totals": {
-  "칼하트 디트로이트": 1138,
-  "칼하트 디트로이트 자켓": 876
+  "칼하트 디트로이트": 1136,
+  "칼하트 디트로이트 자켓": 875
  },
  "fetched": 240,
  "unique": 155,
- "kept": 95,
- "used_for_stats": 88,
- "excluded_new": 7,
+ "kept": 97,
+ "used_for_stats": 89,
+ "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 60,
+ "dropped": 58,
  "stats": {
-  "count": 88,
-  "count_before_iqr": 88,
-  "median": 255000,
-  "mean": 258774,
-  "p25": 192500,
-  "p75": 340000,
+  "count": 89,
+  "count_before_iqr": 89,
+  "median": 260000,
+  "mean": 269676,
+  "p25": 200000,
+  "p75": 350000,
   "min": 75000,
   "max": 400000
  },
  "listings": [
   {
-   "pid": 456577873,
-   "title": "칼하트 베이프 협업 디트로이트 자켓 2XL 블랙",
-   "price": 135000,
+   "pid": 459567209,
+   "title": "칼하트 IAB 디트로이트 자켓",
+   "price": 190000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T01:08:21Z",
-   "url": "https://m.bunjang.co.kr/products/456577873",
+   "updated_at": "2026-12-11T19:47:55Z",
+   "url": "https://m.bunjang.co.kr/products/459567209",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443956982,
+   "title": "칼하트 디트로이트 자켓 블랙 M",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:54:32Z",
+   "url": "https://m.bunjang.co.kr/products/443956982",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459689040,
+   "title": "칼하트 디트로이트 자켓 J001 XL",
+   "price": 266000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:53:27Z",
+   "url": "https://m.bunjang.co.kr/products/459689040",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395206572,
+   "title": "칼하트 디트로이트 워크 자켓 US 2컬러",
+   "price": 213000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:01:33Z",
+   "url": "https://m.bunjang.co.kr/products/395206572",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451146858,
+   "title": "칼하트 디트로이트 자켓 j97 cht XL사이즈",
+   "price": 365000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:59:13Z",
+   "url": "https://m.bunjang.co.kr/products/451146858",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457840164,
+   "title": "(새상품) 칼하트 wip 디트로이트 자켓 블랙",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:56:45Z",
+   "url": "https://m.bunjang.co.kr/products/457840164",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 447575326,
+   "title": "칼하트 디트로이트 자켓 j97 dkb",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:55:26Z",
+   "url": "https://m.bunjang.co.kr/products/447575326",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447575617,
+   "title": "칼하트 디트로이트 자켓 j97 blk",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:55:26Z",
+   "url": "https://m.bunjang.co.kr/products/447575617",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443368928,
+   "title": "미국 빈티지 칼하트 덕액티브 디트로이트 자켓 후드자켓 패딩자켓",
+   "price": 229000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:53:54Z",
+   "url": "https://m.bunjang.co.kr/products/443368928",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447053635,
+   "title": "칼하트 디트로이트 자켓 J146 wet M",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:01:34Z",
+   "url": "https://m.bunjang.co.kr/products/447053635",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430549629,
+   "title": "(새상품 XL) 칼하트 WIP 디트로이트 자켓 카모",
+   "price": 298000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:55:34Z",
+   "url": "https://m.bunjang.co.kr/products/430549629",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 444887376,
+   "title": "칼하트 WIP OG 디트로이트 자켓 다크 네이비 s",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:55:00Z",
+   "url": "https://m.bunjang.co.kr/products/444887376",
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 291794619,
+   "title": "칼하트 USA  j001 브라운 디트로이트 자켓",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:47:51Z",
+   "url": "https://m.bunjang.co.kr/products/291794619",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459633334,
+   "title": "칼하트 wip 디트로이트 og 토바코 블랙 자켓",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:24:22Z",
+   "url": "https://m.bunjang.co.kr/products/459633334",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444618012,
+   "title": "빈티지 칼하트 디트로이트 자켓",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:11:24Z",
+   "url": "https://m.bunjang.co.kr/products/444618012",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458564731,
+   "title": "칼하트 디트로이트 자켓 xl",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:05:50Z",
+   "url": "https://m.bunjang.co.kr/products/458564731",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459625887,
+   "title": "칼하트 wip 디트로이트 자켓 딥 해밀턴 브라운 L",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:56:36Z",
+   "url": "https://m.bunjang.co.kr/products/459625887",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 389935122,
+   "title": "칼하트 C81 디트로이트 자켓",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:14:09Z",
+   "url": "https://m.bunjang.co.kr/products/389935122",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457603369,
+   "title": "칼하트 워크 자켓 블랙 디트로이트 4포켓",
+   "price": 159000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:13:09Z",
+   "url": "https://m.bunjang.co.kr/products/457603369",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457873539,
+   "title": "[새상품] 26FW 칼하트 wip og 디트로이트 토바코 M 사이즈 (논퀼팅)",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:07:54Z",
+   "url": "https://m.bunjang.co.kr/products/457873539",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 429936471,
+   "title": "칼하트 WIP 디트로이트 자켓 브라운",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:01:01Z",
+   "url": "https://m.bunjang.co.kr/products/429936471",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459601941,
+   "title": "칼하트 디트로이트 자켓 블랙 XL",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:33:46Z",
+   "url": "https://m.bunjang.co.kr/products/459601941",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445009161,
+   "title": "[새상품] 칼하트 디트로이트 청자켓 판매합니다.",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:23:40Z",
+   "url": "https://m.bunjang.co.kr/products/445009161",
    "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 444046999,
+   "title": "칼하트 WIP  디트로이트 자켓 블랙린스드  M",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:04:53Z",
+   "url": "https://m.bunjang.co.kr/products/444046999",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442563802,
+   "title": "칼하트 WIP디트로이트 자켓 블랙린스드 M 오가닉코튼",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:04:53Z",
+   "url": "https://m.bunjang.co.kr/products/442563802",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459593555,
+   "title": "칼하트 디트로이트 자켓",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:01:41Z",
+   "url": "https://m.bunjang.co.kr/products/459593555",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449461695,
+   "title": "미국판 08S carhartt 칼하트 J97 디트로이트 자켓 우먼프리",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:41:09Z",
+   "url": "https://m.bunjang.co.kr/products/449461695",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459573037,
+   "title": "칼하트 디트로이트 og 딥해밀턴브라운 m사이즈",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:51:52Z",
+   "url": "https://m.bunjang.co.kr/products/459573037",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444388797,
+   "title": "칼하트 wip 디트로이트 og 토바코 브라운 L",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:44:53Z",
+   "url": "https://m.bunjang.co.kr/products/444388797",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 394254108,
+   "title": "칼하트 디트로이트 자켓 M",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:31:37Z",
+   "url": "https://m.bunjang.co.kr/products/394254108",
+   "favorites": 31,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452638434,
+   "title": "빈티지 칼하트 J01 BLK 디트로이트 자켓 블랙",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:25:16Z",
+   "url": "https://m.bunjang.co.kr/products/452638434",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459560870,
+   "title": "칼하트 디트로이트 덕 자켓 릴렉스핏 집업 점퍼 OJ3832-M",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:08:03Z",
+   "url": "https://m.bunjang.co.kr/products/459560870",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459559904,
+   "title": "칼하트 WIP OG 디트로이트 자켓 블루 리지드 L (데님)",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:05:41Z",
+   "url": "https://m.bunjang.co.kr/products/459559904",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407725642,
+   "title": "칼하트 WIP 디트로이트 자켓 OG",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:25:31Z",
+   "url": "https://m.bunjang.co.kr/products/407725642",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449197724,
+   "title": "[M]칼하트 x 포드 디트로이트 자켓",
+   "price": 260100,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:05:48Z",
+   "url": "https://m.bunjang.co.kr/products/449197724",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443807731,
+   "title": "칼하트 신사 익스클루시브 디트로이트 자켓 브라운(M)팝니다",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:49:08Z",
+   "url": "https://m.bunjang.co.kr/products/443807731",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381770155,
+   "title": "[L]칼하트 디트로이트 J002",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:43:58Z",
+   "url": "https://m.bunjang.co.kr/products/381770155",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455625790,
+   "title": "칼하트 wip 디트로이트 자켓 브라웅",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:13:34Z",
+   "url": "https://m.bunjang.co.kr/products/455625790",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459505852,
+   "title": "소스쟌 Sauce Zhan J97 딥네이비(페트롤블루)40사이즈 칼하트 디트로이트 복각",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:45:55Z",
+   "url": "https://m.bunjang.co.kr/products/459505852",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442915861,
+   "title": "칼하트 디트로이트 자켓 블랭킷 카멜 J97 (L)",
+   "price": 369000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:16:00Z",
+   "url": "https://m.bunjang.co.kr/products/442915861",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376951951,
+   "title": "칼하트 WIP 노르코 데님 OG 디트로이트 자켓 블루 리지드",
+   "price": 219000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:14:08Z",
+   "url": "https://m.bunjang.co.kr/products/376951951",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448195546,
+   "title": "칼하트 wip 디트로이트 자켓 블랙 L",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:05:01Z",
+   "url": "https://m.bunjang.co.kr/products/448195546",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459483592,
+   "title": "칼하트 WIP OG 디트로이트 자켓 해밀턴 딥 브라운",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:26:49Z",
+   "url": "https://m.bunjang.co.kr/products/459483592",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448787817,
+   "title": "칼하트 디트로이트 j01 블랙",
+   "price": 388070,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:02:24Z",
+   "url": "https://m.bunjang.co.kr/products/448787817",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431549302,
+   "title": "칼하트 WIP OG 디트로이트 자켓 블루 블랙",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:54:19Z",
+   "url": "https://m.bunjang.co.kr/products/431549302",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443302944,
+   "title": "칼하트 디트로이트 올리브 S",
+   "price": 385000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:42:14Z",
+   "url": "https://m.bunjang.co.kr/products/443302944",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 368370197,
+   "title": "칼하트 디트로이트 j97 dkb xl",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:43:05Z",
+   "url": "https://m.bunjang.co.kr/products/368370197",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445283555,
+   "title": "칼하트 wip og 디트로이트 자켓 더스티 해밀턴 토바코 m 새제품",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:35:05Z",
+   "url": "https://m.bunjang.co.kr/products/445283555",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 438761805,
+   "title": "7~80s 칼하트 8LJ 데님 디트로이트 워크 자켓 40 j97",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:22:32Z",
+   "url": "https://m.bunjang.co.kr/products/438761805",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447439297,
+   "title": "칼하트 디트로이트 J01 BRN 50 Size 레귤러",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:04:01Z",
+   "url": "https://m.bunjang.co.kr/products/447439297",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +604,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T00:49:58Z",
    "url": "https://m.bunjang.co.kr/products/459166278",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +615,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T00:49:50Z",
    "url": "https://m.bunjang.co.kr/products/459165388",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -77,7 +626,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T00:42:59Z",
    "url": "https://m.bunjang.co.kr/products/457586759",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +637,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T00:14:02Z",
    "url": "https://m.bunjang.co.kr/products/415604560",
-   "favorites": 13,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -143,7 +692,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T22:04:18Z",
    "url": "https://m.bunjang.co.kr/products/448649606",
-   "favorites": 14,
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -159,156 +708,13 @@
    "condition": "중고"
   },
   {
-   "pid": 451075766,
-   "title": "칼하트디트로이트",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:35:08Z",
-   "url": "https://m.bunjang.co.kr/products/451075766",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448486352,
-   "title": "칼하트 디트로이트 자켓",
-   "price": 229000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T18:20:46Z",
-   "url": "https://m.bunjang.co.kr/products/448486352",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458564731,
-   "title": "칼하트 디트로이트 자켓 xl",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:44:03Z",
-   "url": "https://m.bunjang.co.kr/products/458564731",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451146858,
-   "title": "칼하트 디트로이트 자켓 j97 cht XL사이즈",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:54:04Z",
-   "url": "https://m.bunjang.co.kr/products/451146858",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447575326,
-   "title": "칼하트 디트로이트 자켓 j97 dkb",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:44:44Z",
-   "url": "https://m.bunjang.co.kr/products/447575326",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 368645233,
-   "title": "칼하트 WIP 디트로이트 자켓 브라운 토바코 M",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:25:54Z",
-   "url": "https://m.bunjang.co.kr/products/368645233",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445049034,
-   "title": "빈티지 90s 칼하트 디트로이트 아크틱자켓xl105~107 크롭핏 레어",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:08:40Z",
-   "url": "https://m.bunjang.co.kr/products/445049034",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452280334,
-   "title": "XL) 칼하트 WIP 디트로이트 자켓 더스티 해밀턴 브라운",
-   "price": 275000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:05:51Z",
-   "url": "https://m.bunjang.co.kr/products/452280334",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443368928,
-   "title": "미국 빈티지 칼하트 덕액티브 디트로이트 자켓 후드자켓 패딩자켓",
-   "price": 229000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:58:24Z",
-   "url": "https://m.bunjang.co.kr/products/443368928",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451639493,
    "title": "Carhartt WIP 칼하트 디트로이트 올가닉코튼 자켓 서머 어라인드 초어코트 블랙",
-   "price": 175000,
+   "price": 165000,
    "status": "SELLING",
    "updated_at": "2026-12-10T14:42:34Z",
    "url": "https://m.bunjang.co.kr/products/451639493",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444887376,
-   "title": "칼하트 WIP OG 디트로이트 자켓 다크 네이비 s",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:10:00Z",
-   "url": "https://m.bunjang.co.kr/products/444887376",
-   "favorites": 25,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 395651158,
-   "title": "칼하트 윕 디트로이트 자켓(상태 좋음, M)",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:02:43Z",
-   "url": "https://m.bunjang.co.kr/products/395651158",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444618012,
-   "title": "빈티지 칼하트 디트로이트 자켓",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:53:14Z",
-   "url": "https://m.bunjang.co.kr/products/444618012",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 426492190,
-   "title": "칼하트 네이비 디트로이트 자켓 s",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:41:01Z",
-   "url": "https://m.bunjang.co.kr/products/426492190",
-   "favorites": 19,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -324,206 +730,24 @@
    "condition": "중고"
   },
   {
-   "pid": 443438900,
-   "title": "미국빈티지 칼하트 퀵덕 방수 디트로이트 덕액티브 후드자켓 점퍼 패딩",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:43:49Z",
-   "url": "https://m.bunjang.co.kr/products/443438900",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 306871953,
-   "title": "칼하트 디트로이트 자켓 us 사이즈 L",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:39:28Z",
-   "url": "https://m.bunjang.co.kr/products/306871953",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459321291,
    "title": "칼하트 C26 디트로이트 워크자켓",
    "price": 180000,
    "status": "SELLING",
    "updated_at": "2026-12-10T12:27:39Z",
    "url": "https://m.bunjang.co.kr/products/459321291",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 384595475,
-   "title": "Carhartt X WTAPS  M 디트로이트자켓",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:26:09Z",
-   "url": "https://m.bunjang.co.kr/products/384595475",
-   "favorites": 39,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 459316002,
    "title": "칼하트 블랭킷 라인드 릴렉스드 핏 레귤러 덕 디트로이트 자켓 블랙",
-   "price": 173000,
+   "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-12-10T12:13:15Z",
    "url": "https://m.bunjang.co.kr/products/459316002",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457873539,
-   "title": "[새상품] 26FW 칼하트 wip og 디트로이트 토바코 M 사이즈 (논퀼팅)",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:10:48Z",
-   "url": "https://m.bunjang.co.kr/products/457873539",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 435103231,
-   "title": "칼하트 WIP 디트로이트 자켓 리프 스톤 캔버스 / XL사이즈",
-   "price": 236000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:51:07Z",
-   "url": "https://m.bunjang.co.kr/products/435103231",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445283555,
-   "title": "칼하트 wip og 디트로이트 자켓 더스티 해밀턴 토바코 m 새제품",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:12:25Z",
-   "url": "https://m.bunjang.co.kr/products/445283555",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 407725642,
-   "title": "칼하트 WIP 디트로이트 자켓 OG",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:08:00Z",
-   "url": "https://m.bunjang.co.kr/products/407725642",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451529991,
-   "title": "칼하트 WIP 디트로이트 자켓 해밀턴 브라운 L",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:04:31Z",
-   "url": "https://m.bunjang.co.kr/products/451529991",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444699727,
-   "title": "칼하트 WIP 오가닉 디어본 캔버스 OG 디트로이트 자켓 블랙 에이지드 캔버스 - 윈터",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:46:59Z",
-   "url": "https://m.bunjang.co.kr/products/444699727",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445009161,
-   "title": "[새상품] 칼하트 디트로이트 청자켓 판매합니다.",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:40:56Z",
-   "url": "https://m.bunjang.co.kr/products/445009161",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 443807731,
-   "title": "칼하트 신사 익스클루시브 디트로이트 자켓 브라운(M)팝니다",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:29:52Z",
-   "url": "https://m.bunjang.co.kr/products/443807731",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446604630,
-   "title": "칼하트 WIP OG 디트로이트 자켓 블랙 에이지드 캔버스",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:18:14Z",
-   "url": "https://m.bunjang.co.kr/products/446604630",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 382603210,
-   "title": "[L] 칼하트 WIP OG 디트로이트 자켓",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:18:03Z",
-   "url": "https://m.bunjang.co.kr/products/382603210",
-   "favorites": 54,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443302944,
-   "title": "칼하트 디트로이트 올리브 S",
-   "price": 385000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:04:17Z",
-   "url": "https://m.bunjang.co.kr/products/443302944",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447439297,
-   "title": "칼하트 디트로이트 J01 BRN 50 Size 레귤러",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:13:33Z",
-   "url": "https://m.bunjang.co.kr/products/447439297",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438761805,
-   "title": "7~80s 칼하트 8LJ 데님 디트로이트 워크 자켓 40 j97",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:35:24Z",
-   "url": "https://m.bunjang.co.kr/products/438761805",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -534,7 +758,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T07:20:28Z",
    "url": "https://m.bunjang.co.kr/products/459227624",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -550,39 +774,6 @@
    "condition": "중고"
   },
   {
-   "pid": 354536075,
-   "title": "칼하트 6BLJ 디트로이트 자켓(J001 구형)",
-   "price": 265000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:01:23Z",
-   "url": "https://m.bunjang.co.kr/products/354536075",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416746554,
-   "title": "칼하트 WIP 디트로이트 워크자켓",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:52:56Z",
-   "url": "https://m.bunjang.co.kr/products/416746554",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449197724,
-   "title": "[M]칼하트 x 포드 디트로이트 자켓",
-   "price": 260100,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:46:58Z",
-   "url": "https://m.bunjang.co.kr/products/449197724",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459195225,
    "title": "칼하트 25FW 디트로이트 재킷 해밀턴 브라운 린스드",
    "price": 177000,
@@ -594,146 +785,12 @@
    "condition": "중고"
   },
   {
-   "pid": 442563802,
-   "title": "칼하트 WIP디트로이트 자켓 블랙린스드 M 오가닉코튼",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:06:27Z",
-   "url": "https://m.bunjang.co.kr/products/442563802",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448195546,
-   "title": "칼하트 wip 디트로이트 자켓 블랙 L",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:44:09Z",
-   "url": "https://m.bunjang.co.kr/products/448195546",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452638434,
-   "title": "빈티지 칼하트 J01 BLK 디트로이트 자켓 블랙",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:18:06Z",
-   "url": "https://m.bunjang.co.kr/products/452638434",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459168853,
-   "title": "칼하트 브라운 블랭킷 라인드 펌 덕 디트로이트 자켓",
-   "price": 136000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:28:24Z",
-   "url": "https://m.bunjang.co.kr/products/459168853",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452203857,
-   "title": "[L] 칼하트 아이앱 스튜디오 디트로이트 자켓",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:23:21Z",
-   "url": "https://m.bunjang.co.kr/products/452203857",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445026566,
-   "title": "칼하트 디트로이트 자켓 xl",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:22:35Z",
-   "url": "https://m.bunjang.co.kr/products/445026566",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 318584085,
-   "title": "칼하트 wip 디트로이트 데님자켓",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:57:57Z",
-   "url": "https://m.bunjang.co.kr/products/318584085",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455625790,
-   "title": "칼하트 wip 디트로이트 자켓 브라웅",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:43:47Z",
-   "url": "https://m.bunjang.co.kr/products/455625790",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458291731,
    "title": "칼하트 wip OG 브라운 디트로이트 자켓(새상품) 팝니다",
    "price": 300000,
    "status": "SELLING",
    "updated_at": "2026-12-10T02:24:48Z",
    "url": "https://m.bunjang.co.kr/products/458291731",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 454848381,
-   "title": "칼하트 디트로이트 워크자켓 M",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:01:11Z",
-   "url": "https://m.bunjang.co.kr/products/454848381",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446962520,
-   "title": "칼하트 C00 초어코트 블랭킷 라이닝 워크자켓/디트로이트/11086",
-   "price": 169000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:31:49Z",
-   "url": "https://m.bunjang.co.kr/products/446962520",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440961852,
-   "title": "칼하트 디트로이트 자켓 브라운",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:30:01Z",
-   "url": "https://m.bunjang.co.kr/products/440961852",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458601134,
-   "title": "새상품(S)_칼하트 WIP OG 디트로이트 자켓 블랙 스톤 캔버스",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:31:40Z",
-   "url": "https://m.bunjang.co.kr/products/458601134",
    "favorites": 4,
    "tags": [
     "미개봉/새것"
@@ -747,6 +804,17 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T00:22:27Z",
    "url": "https://m.bunjang.co.kr/products/459132667",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458167127,
+   "title": "[순정] 칼하트 디트로이트 액티브자켓 L BLK",
+   "price": 323000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T22:57:26Z",
+   "url": "https://m.bunjang.co.kr/products/458167127",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -782,18 +850,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T05:39:24Z",
    "url": "https://m.bunjang.co.kr/products/458901934",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458846071,
-   "title": "칼하트 디트로이트 자켓 블랙 XL",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T01:37:17Z",
-   "url": "https://m.bunjang.co.kr/products/458846071",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -815,7 +872,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T13:55:15Z",
    "url": "https://m.bunjang.co.kr/products/458148488",
-   "favorites": 5,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -872,7 +929,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T18:35:40Z",
    "url": "https://m.bunjang.co.kr/products/458472357",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -896,7 +953,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T16:06:09Z",
    "url": "https://m.bunjang.co.kr/products/458445953",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -907,7 +964,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T13:41:58Z",
    "url": "https://m.bunjang.co.kr/products/458397678",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -918,7 +975,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T13:38:50Z",
    "url": "https://m.bunjang.co.kr/products/458396586",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -929,7 +986,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T12:35:36Z",
    "url": "https://m.bunjang.co.kr/products/457599537",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -940,7 +997,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T12:10:06Z",
    "url": "https://m.bunjang.co.kr/products/458362267",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -951,7 +1008,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T11:30:19Z",
    "url": "https://m.bunjang.co.kr/products/457872671",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -1006,7 +1063,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T10:06:34Z",
    "url": "https://m.bunjang.co.kr/products/458318343",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1018,28 +1075,6 @@
    "updated_at": "2026-12-07T09:12:33Z",
    "url": "https://m.bunjang.co.kr/products/458301324",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457004053,
-   "title": "[XL] 00's OG 칼하트 J14 산타페 CHT 칼하트 디트로이트 자켓",
-   "price": 375000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T08:15:28Z",
-   "url": "https://m.bunjang.co.kr/products/457004053",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457004650,
-   "title": "[L] 00's OG 칼하트 J14 산타페 CML 칼하트 디트로이트 자켓",
-   "price": 275000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T08:15:28Z",
-   "url": "https://m.bunjang.co.kr/products/457004650",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1075,18 +1110,7 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 457946441,
-   "title": "칼하트 디트로이트 자켓 VP26243",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T10:45:59Z",
-   "url": "https://m.bunjang.co.kr/products/457946441",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:08:45+09:00"
+ "collected_at": "2026-12-12T06:43:38+09:00"
 }

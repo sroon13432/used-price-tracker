@@ -6,22 +6,22 @@
   "bespoke jet"
  ],
  "search_totals": {
-  "비스포크 제트": 48,
-  "삼성 비스포크 제트": 43,
+  "비스포크 제트": 49,
+  "삼성 비스포크 제트": 44,
   "bespoke jet": 0
  },
- "fetched": 91,
- "unique": 48,
+ "fetched": 93,
+ "unique": 49,
  "kept": 29,
  "used_for_stats": 24,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 19,
+ "dropped": 20,
  "stats": {
   "count": 23,
   "count_before_iqr": 24,
   "median": 270000,
-  "mean": 312337,
+  "mean": 311685,
   "p25": 200000,
   "p75": 410000,
   "min": 120000,
@@ -29,11 +29,22 @@
  },
  "listings": [
   {
+   "pid": 455349830,
+   "title": "삼성 비스포크 제트 청소기 올인원 스테이션",
+   "price": 365000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:09:46Z",
+   "url": "https://m.bunjang.co.kr/products/455349830",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 370331082,
    "title": "삼성 비스포크 제트 무선청소기 (무료배송)",
    "price": 320000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T02:59:16Z",
+   "updated_at": "2026-12-11T00:35:25Z",
    "url": "https://m.bunjang.co.kr/products/370331082",
    "favorites": 5,
    "tags": [],
@@ -114,7 +125,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T16:11:48Z",
    "url": "https://m.bunjang.co.kr/products/458127001",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -125,17 +136,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T11:07:20Z",
    "url": "https://m.bunjang.co.kr/products/456368978",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455349830,
-   "title": "삼성 비스포크 제트 청소기 올인원 스테이션",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T10:54:26Z",
-   "url": "https://m.bunjang.co.kr/products/455349830",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -191,7 +191,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-19T16:46:13Z",
    "url": "https://m.bunjang.co.kr/products/447390007",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -272,7 +272,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-03T05:15:39Z",
    "url": "https://m.bunjang.co.kr/products/428423938",
-   "favorites": 26,
+   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -360,5 +360,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-11T09:19:47+09:00"
+ "collected_at": "2026-12-12T05:53:06+09:00"
 }

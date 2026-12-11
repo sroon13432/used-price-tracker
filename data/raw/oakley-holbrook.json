@@ -8,22 +8,44 @@
  },
  "fetched": 74,
  "unique": 74,
- "kept": 35,
- "used_for_stats": 21,
+ "kept": 36,
+ "used_for_stats": 22,
  "excluded_new": 14,
  "excluded_variant": 0,
- "dropped": 39,
+ "dropped": 38,
  "stats": {
   "count": 21,
-  "count_before_iqr": 21,
-  "median": 132000,
-  "mean": 121952,
-  "p25": 105000,
+  "count_before_iqr": 22,
+  "median": 135000,
+  "mean": 126238,
+  "p25": 114500,
   "p75": 146000,
-  "min": 50000,
+  "min": 60000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 434330899,
+   "title": "오클리 홀브룩(Oakley Holbrook) 선글라스",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:51:58Z",
+   "url": "https://m.bunjang.co.kr/products/434330899",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 342060658,
+   "title": "오클리 홀브룩 편광 선글라스",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:15:31Z",
+   "url": "https://m.bunjang.co.kr/products/342060658",
+   "favorites": 76,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 353943542,
    "title": "오클리 정품 홀브룩 상태 특A급 선글라스 팝니다.",
@@ -53,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T09:44:24Z",
    "url": "https://m.bunjang.co.kr/products/366475879",
-   "favorites": 14,
+   "favorites": 15,
    "tags": [
     "풀박스",
     "박스있음"
@@ -72,17 +94,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 342060658,
-   "title": "오클리 홀브룩 편광 선글라스",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T04:22:38Z",
-   "url": "https://m.bunjang.co.kr/products/342060658",
-   "favorites": 75,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 336681151,
@@ -441,5 +452,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:08:45+09:00"
+ "collected_at": "2026-12-12T06:43:38+09:00"
 }

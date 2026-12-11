@@ -10,22 +10,68 @@
  },
  "fetched": 152,
  "unique": 123,
- "kept": 62,
- "used_for_stats": 55,
+ "kept": 63,
+ "used_for_stats": 56,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 60,
  "stats": {
-  "count": 55,
-  "count_before_iqr": 55,
-  "median": 59000,
-  "mean": 70623,
-  "p25": 45320,
+  "count": 56,
+  "count_before_iqr": 56,
+  "median": 57000,
+  "mean": 70076,
+  "p25": 45233,
   "p75": 90000,
   "min": 40000,
   "max": 150000
  },
  "listings": [
+  {
+   "pid": 408864886,
+   "title": "파리바게트 밤켈 워터저그 2리터",
+   "price": 41000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:58:37Z",
+   "url": "https://m.bunjang.co.kr/products/408864886",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430042553,
+   "title": "스타벅스 스탠리 워터저그 3.8L 미사용 새제품",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:43:50Z",
+   "url": "https://m.bunjang.co.kr/products/430042553",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 449109551,
+   "title": "캠핑 스탠리 워터저그 7.5L , 락필드st 받침대",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:00:49Z",
+   "url": "https://m.bunjang.co.kr/products/449109551",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459468468,
+   "title": "DOD 디오디 캠핑 워터저그 10L 블랙 판매",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:18:12Z",
+   "url": "https://m.bunjang.co.kr/products/459468468",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 446673118,
    "title": "99년도 산리오 레트로 고전 헬로키티 체리 워터저그 5.0L",
@@ -38,36 +84,12 @@
    "condition": "중고"
   },
   {
-   "pid": 430042553,
-   "title": "스타벅스 스탠리 워터저그 3.8L 미사용 새제품",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:38:38Z",
-   "url": "https://m.bunjang.co.kr/products/430042553",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 458108102,
    "title": "예티 워터저그 원갤런 실버",
    "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-10T00:43:11Z",
    "url": "https://m.bunjang.co.kr/products/458108102",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449109551,
-   "title": "캠핑 스탠리 워터저그 7.5L , 락필드st 받침대",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:20:39Z",
-   "url": "https://m.bunjang.co.kr/products/449109551",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -250,7 +272,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-15T08:44:26Z",
    "url": "https://m.bunjang.co.kr/products/449081662",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -308,17 +330,6 @@
    "updated_at": "2026-11-04T00:33:49Z",
    "url": "https://m.bunjang.co.kr/products/445644325",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408864886,
-   "title": "파리바게트 밤켈 워터저그 2리터",
-   "price": 41000,
-   "status": "SELLING",
-   "updated_at": "2026-11-01T13:37:38Z",
-   "url": "https://m.bunjang.co.kr/products/408864886",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -728,5 +739,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:23:26+09:00"
+ "collected_at": "2026-12-12T06:52:49+09:00"
 }

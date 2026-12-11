@@ -1,22 +1,29 @@
 {
- "price": 266210,
- "product": "뉴발란스 998 U998TA",
- "malls": 3,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "뉴발란스 998",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EB%89%B4%EB%B0%9C%EB%9E%80%EC%8A%A4%20998"
  ],
- "product_url": "https://mobile.enuri.com/catalog/104510866",
- "note": "이상치 1건 제외 일치 9건/중앙값 296,923원",
- "checked_at": "2026-12-11T08:31:37+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 8건/중앙값 292,111원",
+ "checked_at": "2026-12-12T07:02:00+09:00",
  "candidates": [
   {
    "name": "뉴발란스 998 운동화 U998OB",
    "price": 148490,
-   "offers": 3,
+   "offers": 2,
    "sku": "119210140",
    "url": "https://mobile.enuri.com/catalog/119210140"
+  },
+  {
+   "name": "뉴발란스 998 운동화 U998TA",
+   "price": 256870,
+   "offers": 1,
+   "sku": "119747900",
+   "url": "https://mobile.enuri.com/catalog/119747900"
   },
   {
    "name": "뉴발란스 998 U998TA",
@@ -24,13 +31,6 @@
    "offers": 3,
    "sku": "104510866",
    "url": "https://mobile.enuri.com/catalog/104510866"
-  },
-  {
-   "name": "뉴발란스 998 운동화 U998TA",
-   "price": 276210,
-   "offers": 1,
-   "sku": "119747900",
-   "url": "https://mobile.enuri.com/catalog/119747900"
   },
   {
    "name": "뉴발란스 국내 판 U998GB GRAY 796749",
@@ -66,13 +66,6 @@
    "offers": 1,
    "sku": "131067630",
    "url": "https://mobile.enuri.com/catalog/131067630"
-  },
-  {
-   "name": "뉴발란스 998 운동화 U998CB",
-   "price": 536740,
-   "offers": 1,
-   "sku": "131067659",
-   "url": "https://mobile.enuri.com/catalog/131067659"
   }
  ]
 }

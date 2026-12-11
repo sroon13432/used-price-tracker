@@ -10,22 +10,33 @@
  },
  "fetched": 24,
  "unique": 15,
- "kept": 1,
- "used_for_stats": 1,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 14,
+ "dropped": 13,
  "stats": {
-  "count": 1,
-  "median": 450000,
-  "mean": 450000,
+  "count": 2,
+  "median": 825000,
+  "mean": 825000,
   "p25": 450000,
-  "p75": 450000,
+  "p75": 1200000,
   "min": 450000,
-  "max": 450000,
+  "max": 1200000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 453154855,
+   "title": "캘러웨이 퀀텀 트리플 맥스 드라이버 9.0 , 에이펙스 프로 아이언세트",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:38:51Z",
+   "url": "https://m.bunjang.co.kr/products/453154855",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 413740874,
    "title": "캘러웨이 2021아펙스 (에이펙스) 모듀스 투어105S 6아이언 5...",
@@ -38,5 +49,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:49:11+09:00"
+ "collected_at": "2026-12-12T06:25:16+09:00"
 }

@@ -6,24 +6,24 @@
   "인텔 13600K"
  ],
  "search_totals": {
-  "13600K": 126,
-  "i5 13600K": 15,
-  "인텔 13600K": 98
+  "13600K": 125,
+  "i5 13600K": 14,
+  "인텔 13600K": 97
  },
- "fetched": 237,
- "unique": 124,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 231,
+ "unique": 123,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 115,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 260000,
-  "mean": 294667,
-  "p25": 235000,
-  "p75": 375000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 270000,
+  "mean": 298875,
+  "p25": 234750,
+  "p75": 382500,
   "min": 210000,
   "max": 432000
  },
@@ -31,20 +31,31 @@
   {
    "pid": 458126756,
    "title": "보증 28.6) i5 13600K 민트급 CPU 팝니다",
-   "price": 250000,
+   "price": 249000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T11:21:12Z",
+   "updated_at": "2026-12-11T14:49:53Z",
    "url": "https://m.bunjang.co.kr/products/458126756",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [
     "AS/보증"
    ],
    "condition": "중고"
   },
   {
+   "pid": 458030147,
+   "title": "인텔 i5-13600KF CPU",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:05:39Z",
+   "url": "https://m.bunjang.co.kr/products/458030147",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459228673,
    "title": "i5-13600K + mag b760m",
-   "price": 350000,
+   "price": 330000,
    "status": "SELLING",
    "updated_at": "2026-12-10T07:24:13Z",
    "url": "https://m.bunjang.co.kr/products/459228673",
@@ -64,35 +75,13 @@
    "condition": "중고"
   },
   {
-   "pid": 458030147,
-   "title": "인텔 코어 i5-13600KF CPU",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:16:32Z",
-   "url": "https://m.bunjang.co.kr/products/458030147",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455442243,
-   "title": "인텔 코어 i5-13600K 정품",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T01:26:34Z",
-   "url": "https://m.bunjang.co.kr/products/455442243",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 385292463,
    "title": "13600KF / Z690 AERO G DDR5 (WI-FI)",
    "price": 260000,
    "status": "SELLING",
    "updated_at": "2026-12-05T15:49:17Z",
    "url": "https://m.bunjang.co.kr/products/385292463",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -130,5 +119,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:59:55+09:00"
+ "collected_at": "2026-12-12T05:35:54+09:00"
 }

@@ -8,28 +8,39 @@
  ],
  "search_totals": {
   "RTX 4070 SUPER": 415,
-  "RTX 4070 슈퍼": 43,
-  "4070 SUPER": 461,
+  "RTX 4070 슈퍼": 49,
+  "4070 SUPER": 457,
   "4070 슈퍼 그래픽카드": 0
  },
- "fetched": 257,
- "unique": 149,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 289,
+ "unique": 159,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 148,
+ "dropped": 157,
  "stats": {
-  "count": 1,
-  "median": 980000,
-  "mean": 980000,
-  "p25": 980000,
+  "count": 2,
+  "median": 930000,
+  "mean": 930000,
+  "p25": 880000,
   "p75": 980000,
-  "min": 980000,
+  "min": 880000,
   "max": 980000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459429087,
+   "title": "RTX4070SUPER",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T18:39:31Z",
+   "url": "https://m.bunjang.co.kr/products/459429087",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452086259,
    "title": "msi 4070super 판매합니다",
@@ -42,5 +53,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:59:55+09:00"
+ "collected_at": "2026-12-12T05:34:52+09:00"
 }

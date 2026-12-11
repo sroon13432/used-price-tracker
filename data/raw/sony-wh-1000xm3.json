@@ -6,22 +6,22 @@
  ],
  "search_totals": {
   "소니 XM3": 36,
-  "소니 WH-1000XM3": 14
+  "소니 WH-1000XM3": 15
  },
- "fetched": 50,
+ "fetched": 51,
  "unique": 35,
- "kept": 25,
- "used_for_stats": 25,
+ "kept": 26,
+ "used_for_stats": 26,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 10,
+ "dropped": 9,
  "stats": {
-  "count": 24,
-  "count_before_iqr": 25,
+  "count": 25,
+  "count_before_iqr": 26,
   "median": 80000,
-  "mean": 84000,
+  "mean": 84640,
   "p25": 60000,
-  "p75": 98750,
+  "p75": 100000,
   "min": 50000,
   "max": 159000
  },
@@ -31,7 +31,7 @@
    "title": "소니 노이즈캔슬링 헤드폰 WH-1000XM3",
    "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T15:41:41Z",
+   "updated_at": "2026-12-11T16:30:35Z",
    "url": "https://m.bunjang.co.kr/products/439080594",
    "favorites": 2,
    "tags": [],
@@ -63,6 +63,17 @@
     "풀박스",
     "박스있음"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 449165765,
+   "title": "소니 헤드폰 WH-1000XM3",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T14:16:49Z",
+   "url": "https://m.bunjang.co.kr/products/449165765",
+   "favorites": 3,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -317,5 +328,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:03:52+09:00"
+ "collected_at": "2026-12-12T06:39:03+09:00"
 }

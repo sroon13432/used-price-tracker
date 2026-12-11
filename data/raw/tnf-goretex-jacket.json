@@ -5,48 +5,388 @@
   "노스페이스 고어텍스 자켓"
  ],
  "search_totals": {
-  "노스페이스 고어텍스": 1803,
-  "노스페이스 고어텍스 자켓": 911
+  "노스페이스 고어텍스": 1796,
+  "노스페이스 고어텍스 자켓": 904
  },
  "fetched": 240,
- "unique": 182,
- "kept": 108,
- "used_for_stats": 105,
- "excluded_new": 3,
+ "unique": 177,
+ "kept": 106,
+ "used_for_stats": 99,
+ "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 74,
+ "dropped": 71,
  "stats": {
-  "count": 102,
-  "count_before_iqr": 105,
-  "median": 119500,
-  "mean": 142727,
+  "count": 96,
+  "count_before_iqr": 99,
+  "median": 116500,
+  "mean": 136043,
   "p25": 80000,
-  "p75": 192450,
+  "p75": 177750,
   "min": 60000,
-  "max": 380000
+  "max": 330000
  },
  "listings": [
   {
-   "pid": 459425949,
-   "title": "[미개봉]노스페이스 고어텍스 자켓 100 L사이즈",
-   "price": 375000,
+   "pid": 458548132,
+   "title": "노스페이스 히말라야 고어텍스 써밋시리즈 M 급처",
+   "price": 330000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T00:44:58Z",
-   "url": "https://m.bunjang.co.kr/products/459425949",
-   "favorites": 0,
+   "updated_at": "2026-12-11T19:05:19Z",
+   "url": "https://m.bunjang.co.kr/products/458548132",
+   "favorites": 1,
    "tags": [
-    "미개봉/새것"
+    "급처"
    ],
-   "condition": "미개봉/새제품"
+   "condition": "중고"
+  },
+  {
+   "pid": 459692472,
+   "title": "90s TNF 올드 노스페이스 고어텍스 이어머프 캡",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T18:05:44Z",
+   "url": "https://m.bunjang.co.kr/products/459692472",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 451644855,
    "title": "노스페이스 빈티지 고어텍스 마운틴 자켓 M",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T00:26:43Z",
+   "updated_at": "2026-12-11T16:44:20Z",
    "url": "https://m.bunjang.co.kr/products/451644855",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446138350,
+   "title": "115 노스페이스 고어텍스 바람막이 자켓",
+   "price": 171000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:47:44Z",
+   "url": "https://m.bunjang.co.kr/products/446138350",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450870595,
+   "title": "<새상품> 노스페이스 그린랜드 고어텍스 윈드스토퍼 자켓 블랙컬러 L(100)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:32:29Z",
+   "url": "https://m.bunjang.co.kr/products/450870595",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 364830893,
+   "title": "[2xl] 노스페이스 노벨티 고어텍스 마운틴 자켓 블랙",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:02:09Z",
+   "url": "https://m.bunjang.co.kr/products/364830893",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459582480,
+   "title": "노스페이스 텔론 1427 고어텍스 구스다운 블랙 파카 패딩 XL",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:21:52Z",
+   "url": "https://m.bunjang.co.kr/products/459582480",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444664125,
+   "title": "노스페이스 고어텍스 자켓 블루",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:16:23Z",
+   "url": "https://m.bunjang.co.kr/products/444664125",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457878358,
+   "title": "노스페이스 고어텍스 가젯 행어 코트 블랙 XL",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:10:58Z",
+   "url": "https://m.bunjang.co.kr/products/457878358",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459425949,
+   "title": "[미개봉]노스페이스 고어텍스 자켓 100 L사이즈",
+   "price": 375000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:06:27Z",
+   "url": "https://m.bunjang.co.kr/products/459425949",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 445469975,
+   "title": "노스페이스 고어텍스 자켓 서밋시리즈  바람막이 빅사이즈 점퍼",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:39:45Z",
+   "url": "https://m.bunjang.co.kr/products/445469975",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457619546,
+   "title": "노스페이스 고어텍스 에코 컬렉션 패딩",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:20:00Z",
+   "url": "https://m.bunjang.co.kr/products/457619546",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459543709,
+   "title": "90s 노스페이스 고어텍스 마운틴 자켓 M(105정도)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:11:44Z",
+   "url": "https://m.bunjang.co.kr/products/459543709",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459543496,
+   "title": "노스페이스 써밋 고어텍스 XCR 바람막이(105)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:10:48Z",
+   "url": "https://m.bunjang.co.kr/products/459543496",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459542478,
+   "title": "XL 노스페이스 텔론 고어텍스 구스다운 파카",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:07:16Z",
+   "url": "https://m.bunjang.co.kr/products/459542478",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 370721590,
+   "title": "노스페이스 고어텍스 XCR 오렌지바람막이 S",
+   "price": 187000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:36:13Z",
+   "url": "https://m.bunjang.co.kr/products/370721590",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441968786,
+   "title": "노스페이스 고어텍스 펠릭스 자켓 110 XXL",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:34:24Z",
+   "url": "https://m.bunjang.co.kr/products/441968786",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432966809,
+   "title": "(새상품) 노스페이스 노벨티 에코 고어텍스 마운틴 자켓 반다나 화이트 105(XL)",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:45:10Z",
+   "url": "https://m.bunjang.co.kr/products/432966809",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 432964020,
+   "title": "(새상품) 노스페이스 노벨티 에코 고어텍스 마운틴 자켓 반다나 블랙 105(XL)",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:45:06Z",
+   "url": "https://m.bunjang.co.kr/products/432964020",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 428607831,
+   "title": "노스페이스 고어텍스 등산화 하이 다이나믹EX 카키 280사이즈",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:43:48Z",
+   "url": "https://m.bunjang.co.kr/products/428607831",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445467029,
+   "title": "노스페이스 써밋 시리즈 고어텍스 자켓 XL(nb159",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:26:06Z",
+   "url": "https://m.bunjang.co.kr/products/445467029",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 204026855,
+   "title": "90s 노스페이스 고어텍스 바람막이",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:18:22Z",
+   "url": "https://m.bunjang.co.kr/products/204026855",
+   "favorites": 29,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423467152,
+   "title": "노스페이스 서밋 시리즈 고어텍스 핑크 마운틴 자켓 M",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:49:47Z",
+   "url": "https://m.bunjang.co.kr/products/423467152",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 393181621,
+   "title": "노스페이스 고어텍스 바람막이",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:25:22Z",
+   "url": "https://m.bunjang.co.kr/products/393181621",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459490361,
+   "title": "남성옷 105 노스페이스 고어텍스",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:50:03Z",
+   "url": "https://m.bunjang.co.kr/products/459490361",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420731291,
+   "title": "노스페이스 1994 마운틴자켓 고어텍스 자켓 블루/블랙 L",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:42:56Z",
+   "url": "https://m.bunjang.co.kr/products/420731291",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 398396451,
+   "title": "[110] 노스페이스 써밋 고어텍스 자켓",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:39:15Z",
+   "url": "https://m.bunjang.co.kr/products/398396451",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447258774,
+   "title": "(할인)노스페이스 남성 고어텍스 마운틴 자켓 BLACK 95팝니다",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:22:48Z",
+   "url": "https://m.bunjang.co.kr/products/447258774",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443503134,
+   "title": "노스페이스 칸테가 고어텍스 자켓 3XL 새제품",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:53:44Z",
+   "url": "https://m.bunjang.co.kr/products/443503134",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 456581095,
+   "title": "노스페이스 오프트레일 하이크 미드 고어텍스",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:12:14Z",
+   "url": "https://m.bunjang.co.kr/products/456581095",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436503783,
+   "title": "노스페이스 고어텍스 운동화 275",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:10:13Z",
+   "url": "https://m.bunjang.co.kr/products/436503783",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440436139,
+   "title": "노스페이스 고어텍스 트래킹화 275",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:10:13Z",
+   "url": "https://m.bunjang.co.kr/products/440436139",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +419,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T23:40:31Z",
    "url": "https://m.bunjang.co.kr/products/408764588",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +430,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T23:40:24Z",
    "url": "https://m.bunjang.co.kr/products/128425491",
-   "favorites": 22,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -113,50 +453,6 @@
    "updated_at": "2026-12-10T22:58:34Z",
    "url": "https://m.bunjang.co.kr/products/453652940",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 332415922,
-   "title": "노스페이스 노벨티 고어텍스 1990 설산",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:02:14Z",
-   "url": "https://m.bunjang.co.kr/products/332415922",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451387924,
-   "title": "ANDZ 앤드지 맥스다운 구스다운 거위털 롱패딩 100 105 거위털파카 경량패딩 경량구스 패딩야상 거위털 후드야상 필파워 고어텍스 퍼텍스 노스페이스 코오롱 k2",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:58:31Z",
-   "url": "https://m.bunjang.co.kr/products/451387924",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448106695,
-   "title": "노스페이스 서밋시리즈 고어텍스 자켓(100)",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:54:42Z",
-   "url": "https://m.bunjang.co.kr/products/448106695",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 382415976,
-   "title": "노스페이스 고어텍스 고프코어 자켓 남성L",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:57:50Z",
-   "url": "https://m.bunjang.co.kr/products/382415976",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -189,29 +485,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T14:08:41Z",
    "url": "https://m.bunjang.co.kr/products/431800732",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 353914282,
-   "title": "노스페이스 이어플랩 모자 고어텍스",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:35:28Z",
-   "url": "https://m.bunjang.co.kr/products/353914282",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 393181621,
-   "title": "노스페이스 고어텍스 바람막이",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:31:21Z",
-   "url": "https://m.bunjang.co.kr/products/393181621",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -222,87 +496,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T12:58:23Z",
    "url": "https://m.bunjang.co.kr/products/459332900",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 313502466,
-   "title": "[M] 노스페이스 퍼플라벨 고어텍스 필드 베스트",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:21:58Z",
-   "url": "https://m.bunjang.co.kr/products/313502466",
-   "favorites": 56,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 370461573,
-   "title": "노스페이스 써미트 고어텍스 이어플랩",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:52:58Z",
-   "url": "https://m.bunjang.co.kr/products/370461573",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444664125,
-   "title": "노스페이스 고어텍스 자켓 블루",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:50:28Z",
-   "url": "https://m.bunjang.co.kr/products/444664125",
    "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422425469,
-   "title": "(바배) 노스페이스 서밋시리즈 블랙 고어텍스 XCR 마운틴 자켓",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:50:17Z",
-   "url": "https://m.bunjang.co.kr/products/422425469",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 177193551,
-   "title": "노스페이스 고어텍스 바람막이 헤비구스다운 써밋 로체800세트 105",
-   "price": 390000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:41:04Z",
-   "url": "https://m.bunjang.co.kr/products/177193551",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 384192600,
-   "title": "노스페이스 고어텍스 바람막이 경량패딩세트 100",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:41:00Z",
-   "url": "https://m.bunjang.co.kr/products/384192600",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458548132,
-   "title": "노스페이스 히말라야 고어텍스 써밋시리즈 M 급처",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:07:17Z",
-   "url": "https://m.bunjang.co.kr/products/458548132",
-   "favorites": 1,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -339,17 +534,6 @@
    "condition": "중고"
   },
   {
-   "pid": 447258774,
-   "title": "(할인)노스페이스 남성 고어텍스 마운틴 자켓 BLACK 95팝니다",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:33:34Z",
-   "url": "https://m.bunjang.co.kr/products/447258774",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459262602,
    "title": "90s 노스페이스 OG 빈티지 써밋시리즈 고어텍스 투웨이 후드 파카 자켓",
    "price": 65000,
@@ -357,17 +541,6 @@
    "updated_at": "2026-12-10T09:20:31Z",
    "url": "https://m.bunjang.co.kr/products/459262602",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444165515,
-   "title": "남녀공용90 노스페이스 맥머도 베이스 다운패딩(고어텍스)",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:51:10Z",
-   "url": "https://m.bunjang.co.kr/products/444165515",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -394,17 +567,6 @@
    "condition": "중고"
   },
   {
-   "pid": 366453652,
-   "title": "노스페이스 고어텍스 다운 105",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:52:02Z",
-   "url": "https://m.bunjang.co.kr/products/366453652",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459214093,
    "title": "노스페이스 고어텍스 마운틴재킷 XL",
    "price": 80000,
@@ -412,28 +574,6 @@
    "updated_at": "2026-12-10T06:32:21Z",
    "url": "https://m.bunjang.co.kr/products/459214093",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451779691,
-   "title": "노스페이스 고어텍스 발트로 패딩 L(실측 95)",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:12:22Z",
-   "url": "https://m.bunjang.co.kr/products/451779691",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 252954523,
-   "title": "노스페이스 고어텍스 자켓 M",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:47:33Z",
-   "url": "https://m.bunjang.co.kr/products/252954523",
-   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -450,7 +590,7 @@
   },
   {
    "pid": 459187539,
-   "title": "여성 XL) 노스페이스 서밋 고어텍스 프로쉘 마운틴 후드 자켓 고프코어 블랙 95",
+   "title": "여성 XL) 노스페이스 서밋 고어텍스 프로쉘 마운틴 후드 자켓 고프코어 블랙",
    "price": 109000,
    "status": "SELLING",
    "updated_at": "2026-12-10T04:47:47Z",
@@ -478,28 +618,6 @@
    "updated_at": "2026-12-10T04:05:47Z",
    "url": "https://m.bunjang.co.kr/products/375609357",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 429881955,
-   "title": "노스페이스 고어텍스 바람막이 포레스트 그린 일판",
-   "price": 235000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:32:02Z",
-   "url": "https://m.bunjang.co.kr/products/429881955",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420731291,
-   "title": "노스페이스 1994 마운틴자켓 고어텍스 자켓 블루/블랙 L",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:29:39Z",
-   "url": "https://m.bunjang.co.kr/products/420731291",
-   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -532,29 +650,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T02:31:51Z",
    "url": "https://m.bunjang.co.kr/products/459056293",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456581095,
-   "title": "노스페이스 오프트레일 하이크 미드 고어텍스",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:23:17Z",
-   "url": "https://m.bunjang.co.kr/products/456581095",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453632725,
-   "title": "00s 노스페이스 고어텍스 점퍼",
-   "price": 104000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:18:10Z",
-   "url": "https://m.bunjang.co.kr/products/453632725",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -565,17 +661,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T01:18:01Z",
    "url": "https://m.bunjang.co.kr/products/459141365",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457619546,
-   "title": "노스페이스 고어텍스 에코 컬렉션 패딩",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:45:45Z",
-   "url": "https://m.bunjang.co.kr/products/457619546",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -675,22 +760,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T02:57:25Z",
    "url": "https://m.bunjang.co.kr/products/453086357",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457878358,
-   "title": "노스페이스 고어텍스 가젯 행어 코트 블랙 XL",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T21:39:29Z",
-   "url": "https://m.bunjang.co.kr/products/457878358",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 458792716,
@@ -710,7 +784,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T14:33:56Z",
    "url": "https://m.bunjang.co.kr/products/458767530",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -777,17 +851,6 @@
    "updated_at": "2026-12-08T06:25:32Z",
    "url": "https://m.bunjang.co.kr/products/458594779",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458585104,
-   "title": "(XL) 노스페이스 마운틴 자켓 고어텍스 등산복 바람막이 점퍼",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T05:51:41Z",
-   "url": "https://m.bunjang.co.kr/products/458585104",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -908,7 +971,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T09:40:50Z",
    "url": "https://m.bunjang.co.kr/products/451640022",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -946,17 +1009,6 @@
    "condition": "중고"
   },
   {
-   "pid": 456973443,
-   "title": "[M] 노스페이스 90s 고어텍스 마운틴 파카 퍼플",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T09:25:15Z",
-   "url": "https://m.bunjang.co.kr/products/456973443",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456932107,
    "title": "노스페이스 고어텍스바람막이 자켓 110",
    "price": 75000,
@@ -974,17 +1026,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T06:30:17Z",
    "url": "https://m.bunjang.co.kr/products/456919059",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456874539,
-   "title": "노스페이스 NJ2GP10A 노벨티 고어텍스 마운틴 자켓 M",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T03:50:02Z",
-   "url": "https://m.bunjang.co.kr/products/456874539",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -1100,39 +1141,6 @@
    "condition": "중고"
   },
   {
-   "pid": 427271582,
-   "title": "90s-00s 빈티지 노스페이스 고어텍스 마운틴자켓 옐로우블랙 M",
-   "price": 224000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T00:22:21Z",
-   "url": "https://m.bunjang.co.kr/products/427271582",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451851640,
-   "title": "노스페이스 고어텍스 에코 하이크 바람막이 자켓 화이트 L 100",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-11-24T08:11:51Z",
-   "url": "https://m.bunjang.co.kr/products/451851640",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451670769,
-   "title": "노스페이스 고어텍스 1985마운틴자켓 100L(105사이즈)",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-11-24T00:14:36Z",
-   "url": "https://m.bunjang.co.kr/products/451670769",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451681248,
    "title": "[정품/95] 노스페이스 고어텍스 자켓 그린 블랙 1123",
    "price": 70000,
@@ -1168,28 +1176,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 451327006,
-   "title": "노스페이스 써밋 시리즈 고어텍스 테크 마운틴 자켓",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-11-22T09:58:03Z",
-   "url": "https://m.bunjang.co.kr/products/451327006",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451144106,
-   "title": "노스페이스 써밋 고어텍스 마운틴자켓(내피포함)",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-11-22T07:36:31Z",
-   "url": "https://m.bunjang.co.kr/products/451144106",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451270688,
    "title": "노스페이스 고어텍스 바람막이 자켓 버건디 s",
    "price": 60000,
@@ -1223,5 +1209,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:49:11+09:00"
+ "collected_at": "2026-12-12T06:25:16+09:00"
 }

@@ -10,39 +10,28 @@
  "search_totals": {
   "RTX 4060": 453,
   "RTX4060": 468,
-  "지포스 4060": 10,
+  "지포스 4060": 9,
   "4060 그래픽카드": 20,
-  "4060 8GB": 21
+  "4060 8GB": 20
  },
- "fetched": 291,
- "unique": 95,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 289,
+ "unique": 91,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 88,
+ "dropped": 85,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 6,
+  "count_before_iqr": 6,
   "median": 480000,
-  "mean": 474361,
-  "p25": 460000,
+  "mean": 476755,
+  "p25": 462632,
   "p75": 500000,
   "min": 425530,
   "max": 500000
  },
  "listings": [
-  {
-   "pid": 458647364,
-   "title": "기가바이트 지포스 RTX 4060 EAGLE OC 8GB 블랙",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T09:18:02Z",
-   "url": "https://m.bunjang.co.kr/products/458647364",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 458602424,
    "title": "기가 RTX 4060 8g",
@@ -50,7 +39,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T06:53:31Z",
    "url": "https://m.bunjang.co.kr/products/458602424",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -110,5 +99,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:59:55+09:00"
+ "collected_at": "2026-12-12T05:35:54+09:00"
 }

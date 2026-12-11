@@ -4,32 +4,43 @@
   "로잉머신"
  ],
  "search_totals": {
-  "로잉머신": 102
+  "로잉머신": 101
  },
  "fetched": 102,
- "unique": 102,
- "kept": 50,
- "used_for_stats": 48,
+ "unique": 101,
+ "kept": 49,
+ "used_for_stats": 47,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 52,
  "stats": {
-  "count": 48,
-  "count_before_iqr": 48,
+  "count": 47,
+  "count_before_iqr": 47,
   "median": 500000,
-  "mean": 541585,
-  "p25": 202500,
-  "p75": 787500,
+  "mean": 547257,
+  "p25": 200000,
+  "p75": 790000,
   "min": 120000,
   "max": 1360000
  },
  "listings": [
   {
+   "pid": 456700426,
+   "title": "워터로워 노르드 오크 로잉머신",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:10:39Z",
+   "url": "https://m.bunjang.co.kr/products/456700426",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 457794735,
    "title": "컨셉2 pm5로잉머신(25년 구입, 146km탑승), 전용 매트포함",
    "price": 780000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T04:59:55Z",
+   "updated_at": "2026-12-11T05:28:16Z",
    "url": "https://m.bunjang.co.kr/products/457794735",
    "favorites": 2,
    "tags": [],
@@ -64,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T03:19:02Z",
    "url": "https://m.bunjang.co.kr/products/457924571",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "직거래"
    ],
@@ -82,20 +93,9 @@
    "condition": "중고"
   },
   {
-   "pid": 456700426,
-   "title": "워터로워 노르드 오크 로잉머신",
-   "price": 665000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T09:01:01Z",
-   "url": "https://m.bunjang.co.kr/products/456700426",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 294812846,
    "title": "로잉머신",
-   "price": 250000,
+   "price": 290000,
    "status": "SELLING",
    "updated_at": "2026-12-03T16:26:15Z",
    "url": "https://m.bunjang.co.kr/products/294812846",
@@ -155,17 +155,6 @@
    "updated_at": "2026-11-21T12:30:14Z",
    "url": "https://m.bunjang.co.kr/products/363503655",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448792915,
-   "title": "HEAD 원목 워터 로잉머신 WR-686",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-11-14T09:39:18Z",
-   "url": "https://m.bunjang.co.kr/products/448792915",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -581,5 +570,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:54:05+09:00"
+ "collected_at": "2026-12-12T06:29:52+09:00"
 }

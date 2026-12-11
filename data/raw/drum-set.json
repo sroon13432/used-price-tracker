@@ -9,21 +9,34 @@
  "fetched": 120,
  "unique": 117,
  "kept": 30,
- "used_for_stats": 29,
- "excluded_new": 1,
+ "used_for_stats": 28,
+ "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 87,
  "stats": {
-  "count": 28,
-  "count_before_iqr": 29,
-  "median": 577250,
-  "mean": 667661,
-  "p25": 385000,
-  "p75": 787500,
+  "count": 27,
+  "count_before_iqr": 28,
+  "median": 580000,
+  "mean": 675722,
+  "p25": 380000,
+  "p75": 800000,
   "min": 200000,
   "max": 1600000
  },
  "listings": [
+  {
+   "pid": 276509138,
+   "title": "[새상품]드럼풀세트, 드럼세트, 라이브카페용, 학원교습용, 가성비최고제품, 중국산",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:51:51Z",
+   "url": "https://m.bunjang.co.kr/products/276509138",
+   "favorites": 51,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 459380048,
    "title": "펄 타켓 드럼세트",
@@ -64,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T10:48:58Z",
    "url": "https://m.bunjang.co.kr/products/457947830",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -174,7 +187,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-12T02:26:15Z",
    "url": "https://m.bunjang.co.kr/products/447900568",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -344,18 +357,7 @@
    "favorites": 14,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 380619825,
-   "title": "Alesis 전자 드럼 세트",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-01-06T09:05:41Z",
-   "url": "https://m.bunjang.co.kr/products/380619825",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:13:39+09:00"
+ "collected_at": "2026-12-12T06:48:14+09:00"
 }

@@ -10,22 +10,33 @@
  },
  "fetched": 31,
  "unique": 16,
- "kept": 10,
- "used_for_stats": 10,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 5,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
+  "count": 11,
+  "count_before_iqr": 11,
   "median": 140000,
-  "mean": 118106,
-  "p25": 87500,
-  "p75": 142500,
+  "mean": 121005,
+  "p25": 90000,
+  "p75": 150000,
   "min": 50000,
   "max": 150000
  },
  "listings": [
+  {
+   "pid": 445655942,
+   "title": "소니 링크버즈 클립 베이지",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:27:32Z",
+   "url": "https://m.bunjang.co.kr/products/445655942",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452090144,
    "title": "소니 링크버즈 클립 베이지",
@@ -38,6 +49,17 @@
    "condition": "중고"
   },
   {
+   "pid": 458830413,
+   "title": "소니 링크버즈 클립 이어폰 블랙",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T00:07:23Z",
+   "url": "https://m.bunjang.co.kr/products/458830413",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 457977617,
    "title": "소니 링크버즈 핏",
    "price": 101060,
@@ -45,17 +67,6 @@
    "updated_at": "2026-12-06T11:44:37Z",
    "url": "https://m.bunjang.co.kr/products/457977617",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445655942,
-   "title": "소니 링크버즈 클립 베이지",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T21:32:16Z",
-   "url": "https://m.bunjang.co.kr/products/445655942",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +148,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:23:26+09:00"
+ "collected_at": "2026-12-12T06:57:24+09:00"
 }

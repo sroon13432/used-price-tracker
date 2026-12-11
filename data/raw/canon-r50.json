@@ -7,27 +7,38 @@
  ],
  "search_totals": {
   "캐논 R50": 338,
-  "EOS R50": 164,
-  "R50 바디": 60
+  "EOS R50": 162,
+  "R50 바디": 58
  },
- "fetched": 300,
- "unique": 208,
- "kept": 24,
- "used_for_stats": 22,
+ "fetched": 298,
+ "unique": 209,
+ "kept": 25,
+ "used_for_stats": 23,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 184,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
+  "count": 23,
+  "count_before_iqr": 23,
   "median": 820000,
-  "mean": 829545,
-  "p25": 742500,
+  "mean": 822609,
+  "p25": 720000,
   "p75": 900000,
-  "min": 680000,
+  "min": 670000,
   "max": 1000000
  },
  "listings": [
+  {
+   "pid": 459706438,
+   "title": "캐논 R50 화이트 (렌즈 제외)",
+   "price": 670000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T19:05:31Z",
+   "url": "https://m.bunjang.co.kr/products/459706438",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459287131,
    "title": "캐논 EOS R50 + 18-45mm",
@@ -82,7 +93,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T22:23:21Z",
    "url": "https://m.bunjang.co.kr/products/456408309",
-   "favorites": 7,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -104,7 +115,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T04:44:20Z",
    "url": "https://m.bunjang.co.kr/products/439692121",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -309,5 +320,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:09:52+09:00"
+ "collected_at": "2026-12-12T05:43:54+09:00"
 }

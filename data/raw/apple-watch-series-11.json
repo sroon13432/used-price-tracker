@@ -11,17 +11,17 @@
   "Apple Watch Series 11": 34
  },
  "fetched": 188,
- "unique": 137,
- "kept": 29,
- "used_for_stats": 27,
+ "unique": 136,
+ "kept": 28,
+ "used_for_stats": 26,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 108,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 27,
+  "count": 26,
+  "count_before_iqr": 26,
   "median": 400000,
-  "mean": 402137,
+  "mean": 404335,
   "p25": 330000,
   "p75": 480000,
   "min": 275000,
@@ -29,13 +29,35 @@
  },
  "listings": [
   {
-   "pid": 432975762,
-   "title": "(시착품) 애플워치 에르메스 골드싱글투어 46mm 11세대",
-   "price": 345000,
+   "pid": 442584011,
+   "title": "애플워치 시리즈11 42미리 와이파이 (베터리97%) (a급)",
+   "price": 290000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T13:41:49Z",
-   "url": "https://m.bunjang.co.kr/products/432975762",
-   "favorites": 0,
+   "updated_at": "2026-12-11T06:36:27Z",
+   "url": "https://m.bunjang.co.kr/products/442584011",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442568296,
+   "title": "애플워치 시리즈11 46미리 와이파이 (베터리97%) (a급)",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:25:12Z",
+   "url": "https://m.bunjang.co.kr/products/442568296",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456013146,
+   "title": "애플워치 시리즈 11 46mm 블랙",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:25:46Z",
+   "url": "https://m.bunjang.co.kr/products/456013146",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -47,28 +69,6 @@
    "updated_at": "2026-12-10T06:57:25Z",
    "url": "https://m.bunjang.co.kr/products/459221002",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442584011,
-   "title": "애플워치 시리즈11 42미리 와이파이 (베터리97%) (a급)",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:12:07Z",
-   "url": "https://m.bunjang.co.kr/products/442584011",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456013146,
-   "title": "애플워치 시리즈 11 46mm 블랙",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:42:27Z",
-   "url": "https://m.bunjang.co.kr/products/456013146",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -95,24 +95,13 @@
    "condition": "중고"
   },
   {
-   "pid": 442568296,
-   "title": "애플워치 시리즈11 46미리 와이파이 (베터리97%) (a급)",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:20:33Z",
-   "url": "https://m.bunjang.co.kr/products/442568296",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 447573221,
    "title": "[미개봉] 애플워치 시리즈 11 42mm GPS 제트블랙 풀세트",
    "price": 450000,
    "status": "SELLING",
    "updated_at": "2026-12-09T00:54:46Z",
    "url": "https://m.bunjang.co.kr/products/447573221",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [
     "미개봉/새것"
    ],
@@ -166,13 +155,15 @@
   },
   {
    "pid": 448750175,
-   "title": "A급외관) 애플워치 Series 11 GPS+cel 42mm (밧데리효율 100%)",
+   "title": "A급외관) 애플워치 Series 11 GPS+cel 42mm (배터리효율 100%)",
    "price": 340000,
    "status": "SELLING",
    "updated_at": "2026-11-23T12:12:00Z",
    "url": "https://m.bunjang.co.kr/products/448750175",
    "favorites": 3,
-   "tags": [],
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -356,5 +347,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:14:52+09:00"
+ "collected_at": "2026-12-12T05:48:30+09:00"
 }

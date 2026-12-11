@@ -6,28 +6,50 @@
   "액션5프로"
  ],
  "search_totals": {
-  "오즈모 액션 5 프로": 20,
+  "오즈모 액션 5 프로": 21,
   "DJI Action 5 Pro": 1,
-  "액션5프로": 41
+  "액션5프로": 44
  },
- "fetched": 62,
- "unique": 41,
- "kept": 19,
- "used_for_stats": 19,
+ "fetched": 66,
+ "unique": 44,
+ "kept": 21,
+ "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 23,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
+  "count": 21,
+  "count_before_iqr": 21,
   "median": 470000,
-  "mean": 480105,
-  "p25": 420000,
+  "mean": 475810,
+  "p25": 410000,
   "p75": 550000,
   "min": 342000,
   "max": 655000
  },
  "listings": [
+  {
+   "pid": 459607058,
+   "title": "DJI 액션 5프로",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:52:17Z",
+   "url": "https://m.bunjang.co.kr/products/459607058",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459435773,
+   "title": "DJI 오즈모 액션 5 프로 액션캠 기본 콤보",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:48:51Z",
+   "url": "https://m.bunjang.co.kr/products/459435773",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459313742,
    "title": "오즈모 액션 5 프로 본체 + 각종 액세사리",
@@ -35,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T12:07:02Z",
    "url": "https://m.bunjang.co.kr/products/459313742",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -72,7 +94,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T06:12:35Z",
    "url": "https://m.bunjang.co.kr/products/456913928",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -245,5 +267,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:09:52+09:00"
+ "collected_at": "2026-12-12T05:48:30+09:00"
 }

@@ -1,20 +1,20 @@
 {
- "price": 349600,
- "product": "시티즌 여성 에코드라이브 EM0973-55A",
- "malls": 62,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "시티즌 에코드라이브",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%8B%9C%ED%8B%B0%EC%A6%8C%20%EC%97%90%EC%BD%94%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C"
  ],
- "product_url": "https://mobile.enuri.com/catalog/80389557",
- "note": "이상치 13건 제외 일치 38건/중앙값 459,600원",
- "checked_at": "2026-12-11T08:02:17+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 38건/중앙값 459,600원",
+ "checked_at": "2026-12-12T06:43:38+09:00",
  "candidates": [
   {
    "name": "시티즌 남성 에코드라이브_BM7620-83A",
-   "price": 183790,
-   "offers": 176,
+   "price": 183760,
+   "offers": 175,
    "sku": "118518695",
    "url": "https://mobile.enuri.com/catalog/118518695"
   },
@@ -75,13 +75,6 @@
    "url": "https://mobile.enuri.com/catalog/126162219"
   },
   {
-   "name": "시티즌 에코드라이브 CA4500-16X",
-   "price": 319200,
-   "offers": 3,
-   "sku": "116540819",
-   "url": "https://mobile.enuri.com/catalog/116540819"
-  },
-  {
    "name": "시티즌 에코드라이브_BM6838-09X",
    "price": 324030,
    "offers": 6,
@@ -94,6 +87,13 @@
    "offers": 22,
    "sku": "116549930",
    "url": "https://mobile.enuri.com/catalog/116549930"
+  },
+  {
+   "name": "시티즌 남성 에코드라이브_AS1060-11A",
+   "price": 334290,
+   "offers": 2,
+   "sku": "55208880",
+   "url": "https://mobile.enuri.com/catalog/55208880"
   }
  ]
 }

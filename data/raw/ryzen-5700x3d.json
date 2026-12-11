@@ -7,23 +7,23 @@
  ],
  "search_totals": {
   "5700X3D": 58,
-  "라이젠 5700X3D": 24,
+  "라이젠 5700X3D": 23,
   "5700 x3d": 56
  },
- "fetched": 138,
+ "fetched": 137,
  "unique": 58,
- "kept": 4,
- "used_for_stats": 3,
+ "kept": 3,
+ "used_for_stats": 2,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 54,
+ "dropped": 55,
  "stats": {
-  "count": 3,
-  "median": 410000,
-  "mean": 463333,
-  "p25": 400000,
+  "count": 2,
+  "median": 495000,
+  "mean": 495000,
+  "p25": 410000,
   "p75": 580000,
-  "min": 400000,
+  "min": 410000,
   "max": 580000,
   "small_sample": true
  },
@@ -40,17 +40,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458393120,
-   "title": "AMD 라이젠7 5700X3D CPU",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T13:29:26Z",
-   "url": "https://m.bunjang.co.kr/products/458393120",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 449037380,
@@ -75,5 +64,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:59:55+09:00"
+ "collected_at": "2026-12-12T05:35:54+09:00"
 }

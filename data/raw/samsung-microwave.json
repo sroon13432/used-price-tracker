@@ -4,26 +4,37 @@
   "삼성 전자레인지"
  ],
  "search_totals": {
-  "삼성 전자레인지": 35
+  "삼성 전자레인지": 33
  },
- "fetched": 35,
- "unique": 35,
+ "fetched": 33,
+ "unique": 33,
  "kept": 23,
  "used_for_stats": 22,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 10,
  "stats": {
-  "count": 20,
+  "count": 19,
   "count_before_iqr": 22,
-  "median": 69950,
-  "mean": 84390,
+  "median": 55000,
+  "mean": 71200,
   "p25": 50000,
-  "p75": 98750,
+  "p75": 90000,
   "min": 49000,
-  "max": 200000
+  "max": 128000
  },
  "listings": [
+  {
+   "pid": 459595374,
+   "title": "[1994년식 레트로] 삼성 바이오 전자레인지 간단큐 RE-410B (촬영소품 빈티지)",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:08:54Z",
+   "url": "https://m.bunjang.co.kr/products/459595374",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 441166631,
    "title": "삼성 옛날 전자렌지 97년 캡틴큐 전자레인지",
@@ -42,17 +53,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T02:29:12Z",
    "url": "https://m.bunjang.co.kr/products/456447158",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456445524,
-   "title": "삼성전자 비스포크 전자레인지 MG23A5378CF",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:23:51Z",
-   "url": "https://m.bunjang.co.kr/products/456445524",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -285,5 +285,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:39:25+09:00"
+ "collected_at": "2026-12-12T06:16:02+09:00"
 }

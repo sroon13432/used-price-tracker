@@ -5,27 +5,38 @@
   "SK하이닉스 P41 1TB"
  ],
  "search_totals": {
-  "하이닉스 P41 1TB": 16,
-  "SK하이닉스 P41 1TB": 12
+  "하이닉스 P41 1TB": 15,
+  "SK하이닉스 P41 1TB": 11
  },
- "fetched": 28,
- "unique": 16,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 26,
+ "unique": 15,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 7,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 266000,
-  "mean": 272222,
-  "p25": 250000,
-  "p75": 290000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 257000,
+  "mean": 268000,
+  "p25": 242500,
+  "p75": 292500,
   "min": 240000,
   "max": 330000
  },
  "listings": [
+  {
+   "pid": 458801496,
+   "title": "SK하이닉스 플래티넘 P41 SSD 1TB PCIe NVMe M.2",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:44:05Z",
+   "url": "https://m.bunjang.co.kr/products/458801496",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458908382,
    "title": "SSD 하이닉스 p41 1tb",
@@ -38,19 +49,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459257142,
-   "title": "[정품] SK하이닉스 Platinum P41 1TB (M.2 NVMe) (보증 29년까지)",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:02:12Z",
-   "url": "https://m.bunjang.co.kr/products/459257142",
-   "favorites": 2,
-   "tags": [
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 456431954,
    "title": "SK하이닉스 Platinum P41 SSD 1TB",
    "price": 330000,
@@ -58,17 +56,6 @@
    "updated_at": "2026-12-10T02:35:58Z",
    "url": "https://m.bunjang.co.kr/products/456431954",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458801496,
-   "title": "SK하이닉스 플래티넘 P41 SSD 1TB PCIe NVMe M.2",
-   "price": 266000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T05:39:34Z",
-   "url": "https://m.bunjang.co.kr/products/458801496",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -130,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:34:31+09:00"
+ "collected_at": "2026-12-12T06:06:52+09:00"
 }

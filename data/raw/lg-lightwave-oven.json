@@ -5,27 +5,38 @@
   "LG 디오스 광파오븐"
  ],
  "search_totals": {
-  "광파오븐": 52,
+  "광파오븐": 53,
   "LG 디오스 광파오븐": 10
  },
- "fetched": 62,
- "unique": 52,
- "kept": 32,
- "used_for_stats": 29,
+ "fetched": 63,
+ "unique": 53,
+ "kept": 33,
+ "used_for_stats": 30,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 20,
  "stats": {
-  "count": 28,
-  "count_before_iqr": 29,
+  "count": 29,
+  "count_before_iqr": 30,
   "median": 90000,
-  "mean": 99737,
+  "mean": 100953,
   "p25": 60000,
-  "p75": 147500,
+  "p75": 145000,
   "min": 45000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 459687547,
+   "title": "매직쉐프 더 매직온 스마트 광파오븐 40L MEO-W40C",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:46:27Z",
+   "url": "https://m.bunjang.co.kr/products/459687547",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 451904527,
    "title": "린나이 올인원 광파오븐 렌지",
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T02:29:27Z",
    "url": "https://m.bunjang.co.kr/products/447644012",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -385,5 +396,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:08:45+09:00"
+ "collected_at": "2026-12-12T06:43:38+09:00"
 }

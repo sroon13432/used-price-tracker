@@ -5,35 +5,795 @@
   "르메르 자켓"
  ],
  "search_totals": {
-  "르메르": 3430,
-  "르메르 자켓": 453
+  "르메르": 3437,
+  "르메르 자켓": 455
  },
  "fetched": 240,
- "unique": 219,
- "kept": 125,
- "used_for_stats": 118,
+ "unique": 231,
+ "kept": 129,
+ "used_for_stats": 122,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 94,
+ "dropped": 102,
  "stats": {
-  "count": 118,
-  "count_before_iqr": 118,
-  "median": 490000,
-  "mean": 484732,
-  "p25": 341250,
+  "count": 122,
+  "count_before_iqr": 122,
+  "median": 465000,
+  "mean": 481607,
+  "p25": 337500,
   "p75": 650000,
-  "min": 145000,
-  "max": 880000
+  "min": 130000,
+  "max": 900000
  },
  "listings": [
   {
-   "pid": 453257873,
-   "title": "22fw)르메르 트위스티드 벨티드 팬츠 블랙 xs 팝니다.",
+   "pid": 449500189,
+   "title": "르메르 릴랙스드 트위스티드 가디건",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:58:15Z",
+   "url": "https://m.bunjang.co.kr/products/449500189",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448364242,
+   "title": "르메르 라지 소프트 크루아상 백 페이퍼 레더 더스티 매스틱",
+   "price": 756000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:31:41Z",
+   "url": "https://m.bunjang.co.kr/products/448364242",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442767499,
+   "title": "르메르 스노우 트위스티드 벨티드 팬츠 문스톤 L 새상품",
+   "price": 620000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:08:01Z",
+   "url": "https://m.bunjang.co.kr/products/442767499",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 446691461,
+   "title": "르메르 웨스턴 셔츠 50 세콰이어",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:07:57Z",
+   "url": "https://m.bunjang.co.kr/products/446691461",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441130077,
+   "title": "[46] 르메르 테크니컬 코튼 워크자켓",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:05:14Z",
+   "url": "https://m.bunjang.co.kr/products/441130077",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458960627,
+   "title": "르메르 실크 바디수트 (36)",
+   "price": 410000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:04:44Z",
+   "url": "https://m.bunjang.co.kr/products/458960627",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458948051,
+   "title": "르메르 자켓 베이지 (34)",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:02:38Z",
+   "url": "https://m.bunjang.co.kr/products/458948051",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 361331178,
+   "title": "르메르 자켓",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:37:34Z",
+   "url": "https://m.bunjang.co.kr/products/361331178",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441289150,
+   "title": "르메르 크루아상 라지 블랙 정품",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:34:34Z",
+   "url": "https://m.bunjang.co.kr/products/441289150",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415392294,
+   "title": "(48)르메르 스트레이트 카라 셔츠 그레이",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:29:21Z",
+   "url": "https://m.bunjang.co.kr/products/415392294",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438171631,
+   "title": "르메르 게임백 미디움 다크 초콜릿",
+   "price": 720000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:03:42Z",
+   "url": "https://m.bunjang.co.kr/products/438171631",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 258583945,
+   "title": "[OS] 17SS 르메르 코튼 블루종 블랙",
+   "price": 570000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:58:09Z",
+   "url": "https://m.bunjang.co.kr/products/258583945",
+   "favorites": 42,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319104969,
+   "title": "[M] 25SS 르메르 트위스티드 벨티드 데님 블루그레이",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:58:09Z",
+   "url": "https://m.bunjang.co.kr/products/319104969",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404827409,
+   "title": "[50] 22SS 르메르 아이보리 벨티드 울 트라우저",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:58:09Z",
+   "url": "https://m.bunjang.co.kr/products/404827409",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459638156,
+   "title": "26FW 르메르 트위스트 벨티드 팬츠 (L) 새상품",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:57:25Z",
+   "url": "https://m.bunjang.co.kr/products/459638156",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 435260668,
+   "title": "르메르 스퀘어토 샌들",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:54:33Z",
+   "url": "https://m.bunjang.co.kr/products/435260668",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 220348091,
+   "title": "LEMAIRE 르메르 스트레이트 팬츠 36사이즈 판매해여",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:29:10Z",
+   "url": "https://m.bunjang.co.kr/products/220348091",
+   "favorites": 27,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450559262,
+   "title": "(르메르맛 가방) christian peau 크리스찬포 레더 숄더백",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:26:54Z",
+   "url": "https://m.bunjang.co.kr/products/450559262",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451533968,
+   "title": "르메르 나일론 네트 라지 크로스바디 쇼핑백 블랙",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:04:02Z",
+   "url": "https://m.bunjang.co.kr/products/451533968",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 343991125,
+   "title": "[새제품]50 르메르 셔츠 블랙 오피서 셔츠 LEMAIRE  투포켓 고급 오피셔 셔츠",
+   "price": 710000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:56:03Z",
+   "url": "https://m.bunjang.co.kr/products/343991125",
+   "favorites": 12,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 443957196,
+   "title": "르메르 터콰이즈 블루종",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:42:55Z",
+   "url": "https://m.bunjang.co.kr/products/443957196",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453749313,
+   "title": "르메르 인도어 슬리퍼 블랙",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:42:14Z",
+   "url": "https://m.bunjang.co.kr/products/453749313",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448786184,
+   "title": "미사용 정품 질샌더 메탈 카드목걸이 목걸이 지갑 카드지갑 미니 크로스백 르메르",
+   "price": 198000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:37:21Z",
+   "url": "https://m.bunjang.co.kr/products/448786184",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 427818725,
+   "title": "르메르 팬츠",
+   "price": 295000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:19:50Z",
+   "url": "https://m.bunjang.co.kr/products/427818725",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410917251,
+   "title": "[M]르메르 트위스티드 벨티드 팬츠 인디고",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:16:18Z",
+   "url": "https://m.bunjang.co.kr/products/410917251",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 391354972,
+   "title": "르메르 코코트 머플러 블랙",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:47:18Z",
+   "url": "https://m.bunjang.co.kr/products/391354972",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459619319,
+   "title": "르메르 트렌치코트 시착 5 회미만",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:34:37Z",
+   "url": "https://m.bunjang.co.kr/products/459619319",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 250778876,
+   "title": "르메르 23fw 봄버 자켓 44사이즈 kobicha brown",
+   "price": 830000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:17:28Z",
+   "url": "https://m.bunjang.co.kr/products/250778876",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448095036,
+   "title": "르메르 데저트부츠 42",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:13:14Z",
+   "url": "https://m.bunjang.co.kr/products/448095036",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439474038,
+   "title": "르메르 드라이실크 셔츠 48 블랙",
+   "price": 780000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:13:14Z",
+   "url": "https://m.bunjang.co.kr/products/439474038",
+   "favorites": 30,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429963150,
+   "title": "르메르 24ss 드라이실크 4포켓 오버셔츠 46",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:50:00Z",
+   "url": "https://m.bunjang.co.kr/products/429963150",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459601530,
+   "title": "르메르 나일론 네트 미니 크로스바디 필드 네트백(라이트베이지)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:32:00Z",
+   "url": "https://m.bunjang.co.kr/products/459601530",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415421301,
+   "title": "[48]르메르 샴브레이 자켓",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:23:34Z",
+   "url": "https://m.bunjang.co.kr/products/415421301",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 389787227,
+   "title": "르메르 드라이실크 하이넥 원피스",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:21:09Z",
+   "url": "https://m.bunjang.co.kr/products/389787227",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448001553,
+   "title": "르메르(LEMAIRE) 브라운 크루넥 니트",
    "price": 300000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T01:26:58Z",
-   "url": "https://m.bunjang.co.kr/products/453257873",
+   "updated_at": "2026-12-11T12:10:18Z",
+   "url": "https://m.bunjang.co.kr/products/448001553",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 169318327,
+   "title": "르메르 카프탄 코트",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:05:30Z",
+   "url": "https://m.bunjang.co.kr/products/169318327",
+   "favorites": 58,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446179425,
+   "title": "르메르 소프트게임백 스몰 아스팔트 (마이테레사 익스클루시브)",
+   "price": 770000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:59:29Z",
+   "url": "https://m.bunjang.co.kr/products/446179425",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 354021594,
+   "title": "Lemaire, 르메르, 란셀백, brown",
+   "price": 675000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:50:13Z",
+   "url": "https://m.bunjang.co.kr/products/354021594",
+   "favorites": 37,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451570187,
+   "title": "르메르 26ss 드라이실크 카라리스 셔츠 48",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:50:00Z",
+   "url": "https://m.bunjang.co.kr/products/451570187",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430231977,
+   "title": "르메르 소프트게임백 라지",
+   "price": 708000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:38:41Z",
+   "url": "https://m.bunjang.co.kr/products/430231977",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419701371,
+   "title": "르메르 일부세토 카드 홀더 베지터블 탠 레더 Chestnut 체스트넛",
+   "price": 575000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:15:04Z",
+   "url": "https://m.bunjang.co.kr/products/419701371",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447978963,
+   "title": "[M] 26ss 르메르 벨티드 트위스티드 팬츠 블랙",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:13:02Z",
+   "url": "https://m.bunjang.co.kr/products/447978963",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448326906,
+   "title": "르메르 25ss 트러커 데님 자켓 [50]",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:09:18Z",
+   "url": "https://m.bunjang.co.kr/products/448326906",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450614881,
+   "title": "르메르 스톤그레이 데님 집업 탑",
+   "price": 385000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:05:34Z",
+   "url": "https://m.bunjang.co.kr/products/450614881",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459575819,
+   "title": "르메르 2022 데님 팬츠",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:00:40Z",
+   "url": "https://m.bunjang.co.kr/products/459575819",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444491657,
+   "title": "르메르 LEMAIRE XL 퀴버 클립 숄더백 멀티",
+   "price": 860000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:58:15Z",
+   "url": "https://m.bunjang.co.kr/products/444491657",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459574860,
+   "title": "르메르 게임백",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:57:20Z",
+   "url": "https://m.bunjang.co.kr/products/459574860",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459573626,
+   "title": "(구매) 르메르 코튼 캔버스 필드 오버셔츠 아스팔트 50",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:53:53Z",
+   "url": "https://m.bunjang.co.kr/products/459573626",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459572268,
+   "title": "(새상품) 르메르 26fw 소프트 플러피 머플러/블랙",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:49:27Z",
+   "url": "https://m.bunjang.co.kr/products/459572268",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459060563,
+   "title": "르메르 드라이실크 랩 오버셔츠 M",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:49:09Z",
+   "url": "https://m.bunjang.co.kr/products/459060563",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 367153254,
+   "title": "르메르 애쉬그레이 셋업 m",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:07:17Z",
+   "url": "https://m.bunjang.co.kr/products/367153254",
+   "favorites": 34,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 368856550,
+   "title": "르메르 친츠 자켓 m",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:07:17Z",
+   "url": "https://m.bunjang.co.kr/products/368856550",
+   "favorites": 42,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 368973317,
+   "title": "르메르 그레이 레드 스트라이프 셋업 46",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:07:17Z",
+   "url": "https://m.bunjang.co.kr/products/368973317",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449143255,
+   "title": "르메르롱원피스",
+   "price": 319000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:03:30Z",
+   "url": "https://m.bunjang.co.kr/products/449143255",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452287821,
+   "title": "25fw 르메르 오버사이즈 숏  레인자켓 44사이즈 판매합니다",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:20:27Z",
+   "url": "https://m.bunjang.co.kr/products/452287821",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458905932,
+   "title": "르메르 웨스턴 셔츠 아이보리",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:08:27Z",
+   "url": "https://m.bunjang.co.kr/products/458905932",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452713363,
+   "title": "(50)르메르 헌팅자켓 블랙",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:53:00Z",
+   "url": "https://m.bunjang.co.kr/products/452713363",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459280607,
+   "title": "르메르 자켓",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:29:49Z",
+   "url": "https://m.bunjang.co.kr/products/459280607",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 201965595,
+   "title": "[46] 르메르 자켓 판매합니다",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:48:47Z",
+   "url": "https://m.bunjang.co.kr/products/201965595",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431696064,
+   "title": "르메르 밀리터리 자켓 50",
+   "price": 435000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:39:29Z",
+   "url": "https://m.bunjang.co.kr/products/431696064",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 402979292,
+   "title": "르메르 26SS 트러커 자켓 블랙 50",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:15:06Z",
+   "url": "https://m.bunjang.co.kr/products/402979292",
+   "favorites": 44,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459459780,
+   "title": "르메르(LEMAIRE) 베이지 랩 스커트 34 (LR3427SK3A)",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:45:05Z",
+   "url": "https://m.bunjang.co.kr/products/459459780",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459458935,
+   "title": "르메르 김고은 플리츠 드레스",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:40:55Z",
+   "url": "https://m.bunjang.co.kr/products/459458935",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 394444398,
+   "title": "르메르 / 23AW 카반 울 헌팅자켓 다크스쿼럴 / 50",
+   "price": 670000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:22:32Z",
+   "url": "https://m.bunjang.co.kr/products/394444398",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383514121,
+   "title": "르메르 헌팅자켓 퓨터그린 48",
+   "price": 720000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:47:58Z",
+   "url": "https://m.bunjang.co.kr/products/383514121",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450343646,
+   "title": "17aw 르메르 자켓 48",
+   "price": 679000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:17:40Z",
+   "url": "https://m.bunjang.co.kr/products/450343646",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457461874,
+   "title": "[S] 24SS 르메르 박시자켓 블랙 새제품",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:16:42Z",
+   "url": "https://m.bunjang.co.kr/products/457461874",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 452155193,
+   "title": "르메르 필드오버 자켓팝니다",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:55:25Z",
+   "url": "https://m.bunjang.co.kr/products/452155193",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458911578,
+   "title": "르메르 lemaire 트위스트 드라이실크 셔츠 아스팔트 그레이",
+   "price": 561000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:36:52Z",
+   "url": "https://m.bunjang.co.kr/products/458911578",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -60,167 +820,13 @@
    "condition": "중고"
   },
   {
-   "pid": 452713363,
-   "title": "(50)르메르 헌팅자켓 블랙",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T01:03:47Z",
-   "url": "https://m.bunjang.co.kr/products/452713363",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457735397,
    "title": "르메르 카반 울 헌팅 자켓 블랙 50",
    "price": 600000,
    "status": "SELLING",
    "updated_at": "2026-12-11T01:02:56Z",
    "url": "https://m.bunjang.co.kr/products/457735397",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451246257,
-   "title": "르메르 카반 코트",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T01:02:43Z",
-   "url": "https://m.bunjang.co.kr/products/451246257",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451971099,
-   "title": "[1회착용A급] 르메르 스니커즈 285",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T01:01:06Z",
-   "url": "https://m.bunjang.co.kr/products/451971099",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446580571,
-   "title": "르메르 스몰 소프트 게임 백 나일론 캔버스 블랙",
-   "price": 870000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:54:30Z",
-   "url": "https://m.bunjang.co.kr/products/446580571",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 429963150,
-   "title": "르메르 24ss 드라이실크 4포켓 오버셔츠 46",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:50:00Z",
-   "url": "https://m.bunjang.co.kr/products/429963150",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456056353,
-   "title": "르메르 26fw 헨리넥 롱슬리브 L",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:45:00Z",
-   "url": "https://m.bunjang.co.kr/products/456056353",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459425529,
-   "title": "르메르 스트레이트 코트 (해리스 트위드) 구매",
-   "price": 555555,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:42:25Z",
-   "url": "https://m.bunjang.co.kr/products/459425529",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446331924,
-   "title": "르메르 소프트 게임백 다크초콜릿 미디움",
-   "price": 710000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:40:08Z",
-   "url": "https://m.bunjang.co.kr/products/446331924",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454951607,
-   "title": "르메르 웨디드 패딩 베스트",
-   "price": 582000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:37:28Z",
-   "url": "https://m.bunjang.co.kr/products/454951607",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 200159911,
-   "title": "르메르 코듀로이 5포켓 팬츠 46(기장만수선)2회착 극미중고 팝니다",
-   "price": 244680,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:36:27Z",
-   "url": "https://m.bunjang.co.kr/products/200159911",
-   "favorites": 47,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448849776,
-   "title": "[48] 르메르(LEMAIRE) 벨티드 플리츠 버뮤다 숏팬츠 카키 베이지",
-   "price": 195000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:34:40Z",
-   "url": "https://m.bunjang.co.kr/products/448849776",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459280607,
-   "title": "르메르 자켓",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:32:25Z",
-   "url": "https://m.bunjang.co.kr/products/459280607",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444677201,
-   "title": "르메르25fw 드라이실크 상의 48",
-   "price": 880000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:21:25Z",
-   "url": "https://m.bunjang.co.kr/products/444677201",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455601538,
-   "title": "르메르 크루아상백(범백) 스몰 다크 초콜릿",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:15:42Z",
-   "url": "https://m.bunjang.co.kr/products/455601538",
-   "favorites": 10,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -247,50 +853,6 @@
    "condition": "중고"
   },
   {
-   "pid": 451570187,
-   "title": "르메르 26ss 드라이실크 카라리스 셔츠 48",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:50:00Z",
-   "url": "https://m.bunjang.co.kr/products/451570187",
-   "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449457454,
-   "title": "르메르 컨버터블 칼라 셔츠 46 오트밀크",
-   "price": 870000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:37:33Z",
-   "url": "https://m.bunjang.co.kr/products/449457454",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458196911,
-   "title": "르메르 24ss 트위스티드 워크웨어 팬츠 48",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:20:29Z",
-   "url": "https://m.bunjang.co.kr/products/458196911",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458197494,
-   "title": "르메르 20ss 벨티드 트위스티드 워크웨어 팬츠 44",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:20:16Z",
-   "url": "https://m.bunjang.co.kr/products/458197494",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 373383008,
    "title": "르메르 라지카라 셔츠 44사이즈 ( A1706 )",
    "price": 490000,
@@ -302,248 +864,13 @@
    "condition": "중고"
   },
   {
-   "pid": 416623741,
-   "title": "르메르 크루아상 범백 코티드 린넨 웜그레이(브라운) 스몰",
-   "price": 596000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:35:55Z",
-   "url": "https://m.bunjang.co.kr/products/416623741",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 378054832,
-   "title": "르메르 푸퍼패딩 질레 베스트",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:05:06Z",
-   "url": "https://m.bunjang.co.kr/products/378054832",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404827409,
-   "title": "[50] 22SS 르메르 아이보리 벨티드 울 트라우저",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:57:45Z",
-   "url": "https://m.bunjang.co.kr/products/404827409",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402979292,
-   "title": "르메르 26SS 트러커 자켓 블랙 50",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:55:43Z",
-   "url": "https://m.bunjang.co.kr/products/402979292",
-   "favorites": 42,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433184968,
-   "title": "르메르 26SS 쇼트 블루종 블랙 48",
-   "price": 710000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:55:40Z",
-   "url": "https://m.bunjang.co.kr/products/433184968",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419800807,
-   "title": "르메르 드라이실크 노티드 원피스",
-   "price": 560000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:40:02Z",
-   "url": "https://m.bunjang.co.kr/products/419800807",
-   "favorites": 30,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 389733550,
-   "title": "르메르 48사이즈 블랙 더블블레이저 자켓",
-   "price": 680000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:42:26Z",
-   "url": "https://m.bunjang.co.kr/products/389733550",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459389392,
-   "title": "남대문 르메르맛 가방 마리오40 예향 구매 포춘백 범백 크루아상백 라지 새상품",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:23:36Z",
-   "url": "https://m.bunjang.co.kr/products/459389392",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 449500189,
-   "title": "르메르 릴랙스드 트위스티드 가디건",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:19:33Z",
-   "url": "https://m.bunjang.co.kr/products/449500189",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455041875,
-   "title": "르메르 Rattle bolo tie",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:15:53Z",
-   "url": "https://m.bunjang.co.kr/products/455041875",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 455042452,
    "title": "르메르 박시 자켓 블랙 M",
    "price": 360000,
    "status": "SELLING",
    "updated_at": "2026-12-10T16:15:53Z",
    "url": "https://m.bunjang.co.kr/products/455042452",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435314657,
-   "title": "르메르 스트레이트 셔츠 연베이지 46사이즈 팝니다.",
-   "price": 191480,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:07:03Z",
-   "url": "https://m.bunjang.co.kr/products/435314657",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 299241345,
-   "title": "르메르 20시즌 스트레이트 레그 치노 46 사이즈 새상품 팝니다",
-   "price": 530000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:07:03Z",
-   "url": "https://m.bunjang.co.kr/products/299241345",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 439843624,
-   "title": "르메르 크루아상 코인 펄스 미니 백",
-   "price": 269000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:49:25Z",
-   "url": "https://m.bunjang.co.kr/products/439843624",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451533968,
-   "title": "르메르 나일론 네트 라지 크로스바디 쇼핑백 블랙",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:47:04Z",
-   "url": "https://m.bunjang.co.kr/products/451533968",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459380479,
-   "title": "르메르 코튼 타이 다이 01/S 벨티드 토트백 사이잘",
-   "price": 854000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:38:41Z",
-   "url": "https://m.bunjang.co.kr/products/459380479",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415188534,
-   "title": "르메르 펄스백 볼백 코티드린넨 아이보리 팝니다",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:28:59Z",
-   "url": "https://m.bunjang.co.kr/products/415188534",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437393443,
-   "title": "르메르 베이지 니트 가디건",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:27:58Z",
-   "url": "https://m.bunjang.co.kr/products/437393443",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439309070,
-   "title": "르메르 다이애그널 니트 브라운 (23SS)",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:26:45Z",
-   "url": "https://m.bunjang.co.kr/products/439309070",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 411986121,
-   "title": "르메르 브라운 주도 팬츠 (마지막 가격)",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:26:45Z",
-   "url": "https://m.bunjang.co.kr/products/411986121",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 365661260,
-   "title": "르메르 Wadded 오버셔츠 자켓 52 LEMAIRE",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:26:37Z",
-   "url": "https://m.bunjang.co.kr/products/365661260",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 365665008,
-   "title": "르메르 랩코트 베이지 소프트 트렌치 코트 XL LEMAIRE",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:26:37Z",
-   "url": "https://m.bunjang.co.kr/products/365665008",
-   "favorites": 24,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -559,131 +886,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459375396,
-   "title": "르메르 이퀘스트리안 벨트 90사이즈 새상품",
-   "price": 429000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:17:43Z",
-   "url": "https://m.bunjang.co.kr/products/459375396",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 425209491,
-   "title": "르메르 필드 오버셔츠 하바나",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:46:48Z",
-   "url": "https://m.bunjang.co.kr/products/425209491",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458960627,
-   "title": "르메르 실크 바디수트 (36)",
-   "price": 410000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:41:16Z",
-   "url": "https://m.bunjang.co.kr/products/458960627",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 354783316,
-   "title": "르메르 리놀륨 복싱 트레이너 부츠",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:30:25Z",
-   "url": "https://m.bunjang.co.kr/products/354783316",
-   "favorites": 35,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451186488,
-   "title": "르메르 비브람 랩 온 스니커즈 아스팔트 43",
-   "price": 720000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:30:18Z",
-   "url": "https://m.bunjang.co.kr/products/451186488",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435818089,
-   "title": "르메르 하모니카 목걸이",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:30:12Z",
-   "url": "https://m.bunjang.co.kr/products/435818089",
-   "favorites": 53,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459358785,
-   "title": "르메르 기어 포켓 오거나이저",
-   "price": 390000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:14:38Z",
-   "url": "https://m.bunjang.co.kr/products/459358785",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459348275,
-   "title": "르메르 란셀 사첼 크로스백",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:42:35Z",
-   "url": "https://m.bunjang.co.kr/products/459348275",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 384879183,
-   "title": "르메르 리놀륨 레이스업 스니커즈 43",
-   "price": 248000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:38:52Z",
-   "url": "https://m.bunjang.co.kr/products/384879183",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459346536,
-   "title": "르메르 커브드 미니 드롭 이어링 귀걸이 새제품",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:37:29Z",
-   "url": "https://m.bunjang.co.kr/products/459346536",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459340802,
-   "title": "르메르 헌팅자켓 코트 블랙 48",
-   "price": 744680,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:20:43Z",
-   "url": "https://m.bunjang.co.kr/products/459340802",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458880770,
    "title": "르메르 박시자켓 베이지",
    "price": 430000,
@@ -695,94 +897,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459328696,
-   "title": "르메르 트위스트 셔츠 원피스",
-   "price": 298000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:48:37Z",
-   "url": "https://m.bunjang.co.kr/products/459328696",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440470314,
-   "title": "르메르 25ss 트러커 자켓",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:43:18Z",
-   "url": "https://m.bunjang.co.kr/products/440470314",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 368856550,
-   "title": "르메르 친츠 자켓 m",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:31:51Z",
-   "url": "https://m.bunjang.co.kr/products/368856550",
-   "favorites": 43,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458939432,
-   "title": "르메르 게임백 다크초콜렛 스몰",
-   "price": 490000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:14:20Z",
-   "url": "https://m.bunjang.co.kr/products/458939432",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448001553,
-   "title": "르메르(LEMAIRE) 브라운 크루넥 니트",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:50:43Z",
-   "url": "https://m.bunjang.co.kr/products/448001553",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456347067,
-   "title": "르메르(LEMAIRE) 블랙 헤비 데님 박시 재킷 S",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:37:32Z",
-   "url": "https://m.bunjang.co.kr/products/456347067",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459302831,
-   "title": "르메르 셔츠 네이비",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:35:30Z",
-   "url": "https://m.bunjang.co.kr/products/459302831",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448326906,
-   "title": "르메르 25ss 트러커 데님 자켓 [50]",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:34:52Z",
-   "url": "https://m.bunjang.co.kr/products/448326906",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458065670,
    "title": "르메르 카반 푸퍼 자켓",
    "price": 700000,
@@ -790,17 +904,6 @@
    "updated_at": "2026-12-10T11:17:28Z",
    "url": "https://m.bunjang.co.kr/products/458065670",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431479773,
-   "title": "르메르 박시자켓 스톤그레이",
-   "price": 535000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:21:31Z",
-   "url": "https://m.bunjang.co.kr/products/431479773",
-   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -827,109 +930,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459215664,
-   "title": "르메르 친츠 자켓",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:43:01Z",
-   "url": "https://m.bunjang.co.kr/products/459215664",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452155193,
-   "title": "르메르 필드오버 자켓팝니다",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:25:13Z",
-   "url": "https://m.bunjang.co.kr/products/452155193",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415421301,
-   "title": "[48]르메르 샴브레이 자켓",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:28:49Z",
-   "url": "https://m.bunjang.co.kr/products/415421301",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 401122975,
-   "title": "르메르 알파카 박시 셔츠 자켓",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:46:17Z",
-   "url": "https://m.bunjang.co.kr/products/401122975",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431696064,
-   "title": "르메르 밀리터리 자켓 50",
-   "price": 435000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:02:32Z",
-   "url": "https://m.bunjang.co.kr/products/431696064",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440439217,
-   "title": "(새상품) 르메르(Lemaire) 하이탑 캔버스 스니커즈 42",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:28:49Z",
-   "url": "https://m.bunjang.co.kr/products/440439217",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459060563,
-   "title": "르메르 드라이실크 랩 오버셔츠 M",
-   "price": 345000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:28:45Z",
-   "url": "https://m.bunjang.co.kr/products/459060563",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 394444398,
-   "title": "르메르 / 23AW 카반 울 헌팅자켓 다크스쿼럴 / 50",
-   "price": 670000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:10:02Z",
-   "url": "https://m.bunjang.co.kr/products/394444398",
-   "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457461874,
-   "title": "[S] 24SS 르메르 박시자켓 블랙 새제품",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:49:02Z",
-   "url": "https://m.bunjang.co.kr/products/457461874",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 449512415,
    "title": "르메르 디스패치 블랙자켓 s",
    "price": 420000,
@@ -937,17 +937,6 @@
    "updated_at": "2026-12-09T09:27:40Z",
    "url": "https://m.bunjang.co.kr/products/449512415",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458948051,
-   "title": "르메르 자켓 베이지 (34)",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:22:36Z",
-   "url": "https://m.bunjang.co.kr/products/458948051",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -980,7 +969,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T13:31:10Z",
    "url": "https://m.bunjang.co.kr/products/458393782",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1015,7 +1004,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T04:37:11Z",
    "url": "https://m.bunjang.co.kr/products/458221107",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1108,17 +1097,6 @@
    "condition": "중고"
   },
   {
-   "pid": 450343646,
-   "title": "17aw 르메르 자켓 48",
-   "price": 679000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T01:48:25Z",
-   "url": "https://m.bunjang.co.kr/products/450343646",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456855973,
    "title": "르메르 박시자켓 데님 스노우그레이 L",
    "price": 700000,
@@ -1163,13 +1141,24 @@
    "condition": "중고"
   },
   {
+   "pid": 325502159,
+   "title": "르메르 - 코튼 워크 데님 오버 셔츠 자켓 46",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T07:17:23Z",
+   "url": "https://m.bunjang.co.kr/products/325502159",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 453903559,
    "title": "르메르 고윤정자켓 그레이",
    "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-11-28T08:46:37Z",
    "url": "https://m.bunjang.co.kr/products/453903559",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -1180,7 +1169,18 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T02:13:28Z",
    "url": "https://m.bunjang.co.kr/products/453570484",
-   "favorites": 4,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434719986,
+   "title": "Lemaire 르메르 자켓",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T14:03:51Z",
+   "url": "https://m.bunjang.co.kr/products/434719986",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -1240,9 +1240,20 @@
    "condition": "중고"
   },
   {
+   "pid": 442965408,
+   "title": "르메르 코튼 워크 자켓 44사이즈(100 느낌)",
+   "price": 293000,
+   "status": "SELLING",
+   "updated_at": "2026-11-21T01:00:46Z",
+   "url": "https://m.bunjang.co.kr/products/442965408",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 450854446,
    "title": "르메르(LEMAIRE) 가먼트 다이드 데님 박시 자켓 다크 브라운 S",
-   "price": 430000,
+   "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-11-20T13:28:58Z",
    "url": "https://m.bunjang.co.kr/products/450854446",
@@ -1280,6 +1291,17 @@
    "updated_at": "2026-11-18T01:22:35Z",
    "url": "https://m.bunjang.co.kr/products/446575569",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419044969,
+   "title": "르메르 데님 자켓",
+   "price": 670000,
+   "status": "SELLING",
+   "updated_at": "2026-11-17T12:52:52Z",
+   "url": "https://m.bunjang.co.kr/products/419044969",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1341,11 +1363,11 @@
   {
    "pid": 447172937,
    "title": "르메르 울 헌팅 자켓",
-   "price": 750000,
+   "price": 700000,
    "status": "SELLING",
    "updated_at": "2026-11-09T08:06:23Z",
    "url": "https://m.bunjang.co.kr/products/447172937",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -1389,7 +1411,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T09:20:44Z",
    "url": "https://m.bunjang.co.kr/products/445180004",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1405,6 +1427,28 @@
    "condition": "중고"
   },
   {
+   "pid": 442504897,
+   "title": "르메르 블랙 후드 자켓",
+   "price": 449000,
+   "status": "SELLING",
+   "updated_at": "2026-10-23T14:11:31Z",
+   "url": "https://m.bunjang.co.kr/products/442504897",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442001053,
+   "title": "르메르 박시 자켓 블랙 25FW M",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-10-21T14:13:47Z",
+   "url": "https://m.bunjang.co.kr/products/442001053",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 439263003,
    "title": "Lemaire 르메르 싱글브레스티드 자켓 (34사이즈)",
    "price": 450000,
@@ -1416,5 +1460,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:23:26+09:00"
+ "collected_at": "2026-12-12T06:57:24+09:00"
 }

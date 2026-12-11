@@ -4,34 +4,570 @@
   "젠틀몬스터 선글라스"
  ],
  "search_totals": {
-  "젠틀몬스터 선글라스": 1339
+  "젠틀몬스터 선글라스": 1338
  },
  "fetched": 120,
- "unique": 120,
- "kept": 109,
- "used_for_stats": 101,
+ "unique": 118,
+ "kept": 108,
+ "used_for_stats": 100,
  "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 10,
  "stats": {
-  "count": 101,
-  "count_before_iqr": 101,
-  "median": 158999,
-  "mean": 169483,
-  "p25": 110000,
-  "p75": 220000,
-  "min": 60000,
+  "count": 100,
+  "count_before_iqr": 100,
+  "median": 157999,
+  "mean": 175610,
+  "p25": 120000,
+  "p75": 227500,
+  "min": 50000,
   "max": 350000
  },
  "listings": [
+  {
+   "pid": 442695472,
+   "title": "[새상품] 젠틀몬스터 펜디 선글라스",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T18:41:59Z",
+   "url": "https://m.bunjang.co.kr/products/442695472",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459312813,
+   "title": "선글라스 3개 세트 젠틀몬스터 생로랑 muzik",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:54:19Z",
+   "url": "https://m.bunjang.co.kr/products/459312813",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441756870,
+   "title": "젠틀몬스터 선글라스(로티)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:03:54Z",
+   "url": "https://m.bunjang.co.kr/products/441756870",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415700956,
+   "title": "젠틀몬스터 뉴본01 블랙 선글라스",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:00:53Z",
+   "url": "https://m.bunjang.co.kr/products/415700956",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431772808,
+   "title": "젠틀몬스터 didiA 선글라스 판매합니다 !",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:49:52Z",
+   "url": "https://m.bunjang.co.kr/products/431772808",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459666624,
+   "title": "젠틀몬스터 젠몬 르01 블랙 선글라스 썬글라스 제니",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:31:30Z",
+   "url": "https://m.bunjang.co.kr/products/459666624",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427690576,
+   "title": "젠틀몬스터 선글라스(BLANC 01)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:30:56Z",
+   "url": "https://m.bunjang.co.kr/products/427690576",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457840750,
+   "title": "젠틀몬스터 선글라스",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:02:06Z",
+   "url": "https://m.bunjang.co.kr/products/457840750",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452775237,
+   "title": "젠틀몬스터 R.E.A.T PC5 선글라스",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:01:07Z",
+   "url": "https://m.bunjang.co.kr/products/452775237",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459636723,
+   "title": "젠틀몬스터 선글라스 반도네온 블랙",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:38:45Z",
+   "url": "https://m.bunjang.co.kr/products/459636723",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451666733,
+   "title": "정품)젠틀몬스터 Flatba Lang 선글라스",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:54:07Z",
+   "url": "https://m.bunjang.co.kr/products/451666733",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459620159,
+   "title": "젠틀몬스터 엘라 01 블루틴트 선글라스",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:37:09Z",
+   "url": "https://m.bunjang.co.kr/products/459620159",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451907484,
+   "title": "젠틀몬스터 27 and z 선글라스 블루",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:13:49Z",
+   "url": "https://m.bunjang.co.kr/products/451907484",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439000415,
+   "title": "젠틀몬스터 우나씨 안경 + 선글라스 클립",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:12:48Z",
+   "url": "https://m.bunjang.co.kr/products/439000415",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415918813,
+   "title": "젠틀몬스터 TOMY 블랙 선글라스",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:04:16Z",
+   "url": "https://m.bunjang.co.kr/products/415918813",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455614975,
+   "title": "젠틀몬스터 블랙 선글라스",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:50:14Z",
+   "url": "https://m.bunjang.co.kr/products/455614975",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 450263017,
    "title": "젠틀몬스터 선글라스",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T00:43:09Z",
+   "updated_at": "2026-12-11T12:36:41Z",
    "url": "https://m.bunjang.co.kr/products/450263017",
    "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459588385,
+   "title": "젠틀몬스터 허쉬 브라운 풀박 (제니 콜라보 선글라스)",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:44:00Z",
+   "url": "https://m.bunjang.co.kr/products/459588385",
+   "favorites": 0,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 423417553,
+   "title": "젠틀몬스터X제니 안경.선글라스, 레이벤, 비비안 선글라",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:06:05Z",
+   "url": "https://m.bunjang.co.kr/products/423417553",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 356420828,
+   "title": "젠틀몬스터 선글라스 제니 콜라보 젠틀가든 라페슈 01",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:53:35Z",
+   "url": "https://m.bunjang.co.kr/products/356420828",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444252046,
+   "title": "젠틀몬스터 메종 마르지엘라 MM007 선글라스",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:34:15Z",
+   "url": "https://m.bunjang.co.kr/products/444252046",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 365587174,
+   "title": "젠틀몬스터 선글라스",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:04:23Z",
+   "url": "https://m.bunjang.co.kr/products/365587174",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 277428279,
+   "title": "(OS) 젠틀몬스터 선글라스 몬드리 Y7",
+   "price": 185000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:50:12Z",
+   "url": "https://m.bunjang.co.kr/products/277428279",
+   "favorites": 28,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 110657583,
+   "title": "푸시버튼 x 젠틀몬스터 선글라스",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:02:57Z",
+   "url": "https://m.bunjang.co.kr/products/110657583",
+   "favorites": 50,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452331055,
+   "title": "Gentle Monster 젠몬 몰토 01 MOLTO 01 선글라스",
+   "price": 107000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:20:19Z",
+   "url": "https://m.bunjang.co.kr/products/452331055",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 399097768,
+   "title": "젠틀몬스터 선글라스 판매",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:07:05Z",
+   "url": "https://m.bunjang.co.kr/products/399097768",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452695592,
+   "title": "젠틀몬스터 미드나잇선 선글라스 (새제품)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:42:27Z",
+   "url": "https://m.bunjang.co.kr/products/452695592",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 429803611,
+   "title": "젠틀몬스터 선글라스 ash",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:57:18Z",
+   "url": "https://m.bunjang.co.kr/products/429803611",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429803958,
+   "title": "젠틀몬스터 선글라스 DUNS 판매",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:57:15Z",
+   "url": "https://m.bunjang.co.kr/products/429803958",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458602080,
+   "title": "젠틀몬스터 BOWLY 선글라스",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:34:10Z",
+   "url": "https://m.bunjang.co.kr/products/458602080",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445115916,
+   "title": "젠틀몬스터 선글라스 바이로우 BY ROW 01(새상품)",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:12:16Z",
+   "url": "https://m.bunjang.co.kr/products/445115916",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 435693848,
+   "title": "[풀구성] 젠틀몬스터 AGAIL 01 아가일 01 선글라스",
+   "price": 157000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:01:47Z",
+   "url": "https://m.bunjang.co.kr/products/435693848",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435695117,
+   "title": "[풀구성] 젠틀몬스터 PIXX-01 픽스 01 선글라스",
+   "price": 127000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:00:37Z",
+   "url": "https://m.bunjang.co.kr/products/435695117",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425279034,
+   "title": "젠틀몬스터 선글라스 블랙 팝니다",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:19:41Z",
+   "url": "https://m.bunjang.co.kr/products/425279034",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417873566,
+   "title": "젠틀몬스터 여성용 선글라스",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:44:40Z",
+   "url": "https://m.bunjang.co.kr/products/417873566",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459445228,
+   "title": "젠틀몬스터 볼드 이브 01 선글라스",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:39:20Z",
+   "url": "https://m.bunjang.co.kr/products/459445228",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459444856,
+   "title": "젠틀몬스터 미드나잇선 02 선글라스",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:39:20Z",
+   "url": "https://m.bunjang.co.kr/products/459444856",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459444811,
+   "title": "젠틀몬스터 로풀 01(BG) 선글라스",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:39:20Z",
+   "url": "https://m.bunjang.co.kr/products/459444811",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459445118,
+   "title": "젠틀몬스터 미모사 NC2 블루/그린 선글라스",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:38:44Z",
+   "url": "https://m.bunjang.co.kr/products/459445118",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459444876,
+   "title": "젠틀몬스터 모니카 01 선글라스",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:37:22Z",
+   "url": "https://m.bunjang.co.kr/products/459444876",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459444743,
+   "title": "젠틀몬스터 볼드 릿 01 블랙 선글라스",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:36:31Z",
+   "url": "https://m.bunjang.co.kr/products/459444743",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459444497,
+   "title": "젠틀몬스터 x 메종 마르지엘라 MM204 선글라스",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:35:40Z",
+   "url": "https://m.bunjang.co.kr/products/459444497",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434663017,
+   "title": "젠틀몬스터 선글라스",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:23:39Z",
+   "url": "https://m.bunjang.co.kr/products/434663017",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459442223,
+   "title": "젠틀몬스터 선글라스 테테01 블랙 남여공용",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:23:12Z",
+   "url": "https://m.bunjang.co.kr/products/459442223",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444166197,
+   "title": "젠틀몬스터 지젤 선글라스",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:12:33Z",
+   "url": "https://m.bunjang.co.kr/products/444166197",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459439316,
+   "title": "젠틀몬스터 썬글라스",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:08:36Z",
+   "url": "https://m.bunjang.co.kr/products/459439316",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448248895,
+   "title": "젠틀몬스터 OBON-KC1 오본 선글라스 팝니다.",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:47:05Z",
+   "url": "https://m.bunjang.co.kr/products/448248895",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458031586,
+   "title": "젠틀몬스터 젤라티 선글라스",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:18:33Z",
+   "url": "https://m.bunjang.co.kr/products/458031586",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424536009,
+   "title": "젠틀몬스터 애쉬 P7 선글라스",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:56:23Z",
+   "url": "https://m.bunjang.co.kr/products/424536009",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +600,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T23:17:01Z",
    "url": "https://m.bunjang.co.kr/products/425404413",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -93,105 +629,6 @@
    "condition": "중고"
   },
   {
-   "pid": 452289892,
-   "title": "젠틀몬스터 오본 선글라스",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T18:57:39Z",
-   "url": "https://m.bunjang.co.kr/products/452289892",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445609529,
-   "title": "젠틀몬스터 Molta 블랙 선글라스",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T18:21:04Z",
-   "url": "https://m.bunjang.co.kr/products/445609529",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453135373,
-   "title": "젠틀몬스터 선글라스 회색  nubo G3",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:05:12Z",
-   "url": "https://m.bunjang.co.kr/products/453135373",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427690576,
-   "title": "젠틀몬스터 선글라스(BLANC 01)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:03:48Z",
-   "url": "https://m.bunjang.co.kr/products/427690576",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459366426,
-   "title": "젠틀몬스터 레인 안경 선글라스",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:41:49Z",
-   "url": "https://m.bunjang.co.kr/products/459366426",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459312813,
-   "title": "선글라스 3개 세트 젠틀몬스터 생로랑 muzik",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:14:58Z",
-   "url": "https://m.bunjang.co.kr/products/459312813",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413663244,
-   "title": "젠틀몬스터 x 메종 마르지엘라 MM004 선글라스",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:12:00Z",
-   "url": "https://m.bunjang.co.kr/products/413663244",
-   "favorites": 38,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418488205,
-   "title": "젠틀몬스터 더스트머스크 01 블랙 선글라스",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:06:07Z",
-   "url": "https://m.bunjang.co.kr/products/418488205",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 399097768,
-   "title": "젠틀몬스터 선글라스 판매",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:37:46Z",
-   "url": "https://m.bunjang.co.kr/products/399097768",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457125571,
    "title": "젠틀몬스터 콤트 선글라스",
    "price": 250000,
@@ -199,17 +636,6 @@
    "updated_at": "2026-12-10T12:33:02Z",
    "url": "https://m.bunjang.co.kr/products/457125571",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420802348,
-   "title": "젠틀몬스터 선글라스 핑크",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:31:30Z",
-   "url": "https://m.bunjang.co.kr/products/420802348",
-   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -259,94 +685,15 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 451666733,
-   "title": "정품)젠틀몬스터 Flatba Lang 선글라스",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:25:29Z",
-   "url": "https://m.bunjang.co.kr/products/451666733",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 189884302,
-   "title": "젠틀몬스터 선글라스",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:13:31Z",
-   "url": "https://m.bunjang.co.kr/products/189884302",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 277428279,
-   "title": "(OS) 젠틀몬스터 선글라스 몬드리 Y7",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:10:41Z",
-   "url": "https://m.bunjang.co.kr/products/277428279",
-   "favorites": 28,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 254272328,
-   "title": "젠틀몬스터 X 메종 마르지엘라 MM 007- W2 선글라스",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:45:22Z",
-   "url": "https://m.bunjang.co.kr/products/254272328",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436841952,
-   "title": "젠틀몬스터 선글라스",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:43:25Z",
-   "url": "https://m.bunjang.co.kr/products/436841952",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 332576834,
-   "title": "젠틀몬스터 선글라스 lang-01",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:38:22Z",
-   "url": "https://m.bunjang.co.kr/products/332576834",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459265499,
    "title": "젠틀몬스터 선글라스 메탈테 골드",
    "price": 77000,
    "status": "SELLING",
    "updated_at": "2026-12-10T09:30:37Z",
    "url": "https://m.bunjang.co.kr/products/459265499",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 308692557,
-   "title": "새상품)젠틀몬스터 선글라스 팝니다",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:27:35Z",
-   "url": "https://m.bunjang.co.kr/products/308692557",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 459258216,
@@ -356,74 +703,6 @@
    "updated_at": "2026-12-10T09:05:29Z",
    "url": "https://m.bunjang.co.kr/products/459258216",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424567160,
-   "title": "젠틀몬스터+V+eL 콜라보 선글라스",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:00:31Z",
-   "url": "https://m.bunjang.co.kr/products/424567160",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 412685003,
-   "title": "젠틀몬스터 쿠바(CUBA) 502 Col.01 선글라스, A-급, 여성용",
-   "price": 62800,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:59:25Z",
-   "url": "https://m.bunjang.co.kr/products/412685003",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427462562,
-   "title": "젠틀몬스터 지젤 레오파드 호피 선글라스",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:39:48Z",
-   "url": "https://m.bunjang.co.kr/products/427462562",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417873566,
-   "title": "젠틀몬스터 여성용 선글라스",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:07:20Z",
-   "url": "https://m.bunjang.co.kr/products/417873566",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431604112,
-   "title": "FILA 정품 선글라스 새상품 풀세트 필라 휠라 젠틀 몬스터 오클리 레이반",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:37:39Z",
-   "url": "https://m.bunjang.co.kr/products/431604112",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 452331055,
-   "title": "Gentle Monster 젠몬 몰토 01 MOLTO 01 선글라스",
-   "price": 107000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:24:24Z",
-   "url": "https://m.bunjang.co.kr/products/452331055",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -439,30 +718,6 @@
    "condition": "중고"
   },
   {
-   "pid": 429738462,
-   "title": "젠틀몬스터 선글라스 블랙",
-   "price": 149999,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:04:37Z",
-   "url": "https://m.bunjang.co.kr/products/429738462",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445115916,
-   "title": "젠틀몬스터 선글라스 바이로우 BY ROW 01(새상품)",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:35:15Z",
-   "url": "https://m.bunjang.co.kr/products/445115916",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 459212896,
    "title": "젠틀몬스터 릴리트 01 블랙 선글라스",
    "price": 162000,
@@ -470,149 +725,6 @@
    "updated_at": "2026-12-10T06:27:49Z",
    "url": "https://m.bunjang.co.kr/products/459212896",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 199169243,
-   "title": "젠틀몬스터 선글라스 디디A",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:24:06Z",
-   "url": "https://m.bunjang.co.kr/products/199169243",
-   "favorites": 47,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452775237,
-   "title": "젠틀몬스터 R.E.A.T PC5 선글라스",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:18:03Z",
-   "url": "https://m.bunjang.co.kr/products/452775237",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451907484,
-   "title": "젠틀몬스터 27 and z 선글라스 블루",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:14:43Z",
-   "url": "https://m.bunjang.co.kr/products/451907484",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459164576,
-   "title": "젠틀몬스터 모니카 01 선글라스",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:35:02Z",
-   "url": "https://m.bunjang.co.kr/products/459164576",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459164614,
-   "title": "젠틀몬스터 미드나잇선 02 선글라스",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:35:02Z",
-   "url": "https://m.bunjang.co.kr/products/459164614",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459164873,
-   "title": "젠틀몬스터 볼드 릿 01 블랙 선글라스",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:35:02Z",
-   "url": "https://m.bunjang.co.kr/products/459164873",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459165040,
-   "title": "젠틀몬스터 로풀 01(BG) 선글라스",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:35:02Z",
-   "url": "https://m.bunjang.co.kr/products/459165040",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 411549043,
-   "title": "젠틀몬스터 마르지엘라 mm005 제니 선글라스",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:23:32Z",
-   "url": "https://m.bunjang.co.kr/products/411549043",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459164816,
-   "title": "젠틀몬스터 미모사 NC2 블루/그린 선글라스",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:09:51Z",
-   "url": "https://m.bunjang.co.kr/products/459164816",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459164445,
-   "title": "젠틀몬스터 볼드 이브 01 선글라스",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:08:03Z",
-   "url": "https://m.bunjang.co.kr/products/459164445",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432355727,
-   "title": "젠틀몬스터 선글라스 검정",
-   "price": 62000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:41:45Z",
-   "url": "https://m.bunjang.co.kr/products/432355727",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444166197,
-   "title": "젠틀몬스터 지젤 선글라스",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:57:26Z",
-   "url": "https://m.bunjang.co.kr/products/444166197",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443372273,
-   "title": "젠틀몬스터 선글라스",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:55:33Z",
-   "url": "https://m.bunjang.co.kr/products/443372273",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -628,17 +740,6 @@
    "condition": "중고"
   },
   {
-   "pid": 444523381,
-   "title": "젠틀몬스터 젠틀살롱 베이비포니 G7 선글라스",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:26:38Z",
-   "url": "https://m.bunjang.co.kr/products/444523381",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458132016,
    "title": "젠틀몬스터) 아토믹 02 블루 선글라스",
    "price": 250000,
@@ -646,17 +747,6 @@
    "updated_at": "2026-12-09T15:13:45Z",
    "url": "https://m.bunjang.co.kr/products/458132016",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458031586,
-   "title": "젠틀몬스터 젤라티 선글라스",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T15:09:13Z",
-   "url": "https://m.bunjang.co.kr/products/458031586",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -705,17 +795,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458610024,
-   "title": "젠틀몬스터 선글라스",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T10:47:34Z",
-   "url": "https://m.bunjang.co.kr/products/458610024",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458929247,
    "title": "젠틀몬스터 탐부(Tambu) 01 블랙 선글라스 (보증서, 박스 풀구성)",
    "price": 200000,
@@ -752,17 +831,6 @@
    "condition": "중고"
   },
   {
-   "pid": 455614975,
-   "title": "젠틀몬스터 블랙 선글라스",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T04:29:08Z",
-   "url": "https://m.bunjang.co.kr/products/455614975",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456516868,
    "title": "젠틀몬스터 Billy 블랙 선글라스",
    "price": 158999,
@@ -770,39 +838,6 @@
    "updated_at": "2026-12-09T03:33:44Z",
    "url": "https://m.bunjang.co.kr/products/456516868",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457840750,
-   "title": "젠틀몬스터 선글라스",
-   "price": 235000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T02:55:19Z",
-   "url": "https://m.bunjang.co.kr/products/457840750",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457427482,
-   "title": "젠틀몬스터 로코1 블랙 선글라스",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T16:23:54Z",
-   "url": "https://m.bunjang.co.kr/products/457427482",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458602080,
-   "title": "젠틀몬스터 BOWLY 선글라스",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T06:52:11Z",
-   "url": "https://m.bunjang.co.kr/products/458602080",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -912,23 +947,9 @@
    "condition": "중고"
   },
   {
-   "pid": 455264151,
-   "title": "젠틀몬스터 선글라스 Jude 01 블랙 (보증서.박스 포함)",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T07:12:54Z",
-   "url": "https://m.bunjang.co.kr/products/455264151",
-   "favorites": 1,
-   "tags": [
-    "박스있음",
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 455506519,
    "title": "젠틀몬스터 크레페 01 블랙 선글라스",
-   "price": 288000,
+   "price": 282000,
    "status": "SELLING",
    "updated_at": "2026-12-06T05:38:53Z",
    "url": "https://m.bunjang.co.kr/products/455506519",
@@ -998,7 +1019,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T23:56:25Z",
    "url": "https://m.bunjang.co.kr/products/457199526",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1023,17 +1044,6 @@
    "updated_at": "2026-12-04T07:31:01Z",
    "url": "https://m.bunjang.co.kr/products/456936590",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455663574,
-   "title": "메종 마르지엘라 x 젠틀몬스터 화이트 선글라스mm105",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T04:11:37Z",
-   "url": "https://m.bunjang.co.kr/products/455663574",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1117,7 +1127,7 @@
   {
    "pid": 455991771,
    "title": "메종 마르지엘라 젠틀몬스터 호피 선글라스mm008",
-   "price": 192000,
+   "price": 240000,
    "status": "SELLING",
    "updated_at": "2026-12-02T00:45:37Z",
    "url": "https://m.bunjang.co.kr/products/455991771",
@@ -1159,20 +1169,6 @@
    "condition": "중고"
   },
   {
-   "pid": 455560950,
-   "title": "젠틀몬스터 릴리트 선글라스 블랙 + 풀박스",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T09:48:22Z",
-   "url": "https://m.bunjang.co.kr/products/455560950",
-   "favorites": 0,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 455448415,
    "title": "젠틀몬스터 릴리트 선글라스",
    "price": 120000,
@@ -1191,17 +1187,6 @@
    "updated_at": "2026-11-29T11:17:49Z",
    "url": "https://m.bunjang.co.kr/products/455250550",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454183003,
-   "title": "젠틀몬스터 파파스 선글라스 A급상태 판매합니다.",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T13:38:51Z",
-   "url": "https://m.bunjang.co.kr/products/454183003",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1264,5 +1249,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:49:11+09:00"
+ "collected_at": "2026-12-12T06:25:16+09:00"
 }

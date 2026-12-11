@@ -4,26 +4,63 @@
   "하모니카"
  ],
  "search_totals": {
-  "하모니카": 171
+  "하모니카": 169
  },
- "fetched": 107,
- "unique": 103,
- "kept": 27,
- "used_for_stats": 23,
- "excluded_new": 4,
+ "fetched": 120,
+ "unique": 117,
+ "kept": 31,
+ "used_for_stats": 25,
+ "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 76,
+ "dropped": 86,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 23,
+  "count": 23,
+  "count_before_iqr": 25,
   "median": 45000,
-  "mean": 49990,
+  "mean": 53035,
   "p25": 40000,
-  "p75": 55000,
+  "p75": 60000,
   "min": 40000,
-  "max": 90000
+  "max": 100000
  },
  "listings": [
+  {
+   "pid": 456451412,
+   "title": "tombo 톰보 트레몰로 하모니카 30홀 (새상품)",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:54:32Z",
+   "url": "https://m.bunjang.co.kr/products/456451412",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 447699678,
+   "title": "산나비 콜라보 카페 하모니카 & 악보 세트",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:32:04Z",
+   "url": "https://m.bunjang.co.kr/products/447699678",
+   "favorites": 29,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 351182941,
+   "title": "산리오 하모니카페 콜라보 미개봉 새상품 마이멜로디&쿠로미 셋트",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:51:09Z",
+   "url": "https://m.bunjang.co.kr/products/351182941",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 459368748,
    "title": "(택포)미화하모니카& 크로매틱 하모니카 총4개",
@@ -32,17 +69,6 @@
    "updated_at": "2026-12-10T14:50:26Z",
    "url": "https://m.bunjang.co.kr/products/459368748",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447699678,
-   "title": "산나비 콜라보 카페 하모니카 & 악보 세트",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:40:00Z",
-   "url": "https://m.bunjang.co.kr/products/447699678",
-   "favorites": 29,
    "tags": [],
    "condition": "중고"
   },
@@ -71,7 +97,7 @@
   {
    "pid": 458426593,
    "title": "프로미스나인 하모니카",
-   "price": 50000,
+   "price": 40000,
    "status": "SELLING",
    "updated_at": "2026-12-07T15:11:13Z",
    "url": "https://m.bunjang.co.kr/products/458426593",
@@ -86,7 +112,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T09:45:15Z",
    "url": "https://m.bunjang.co.kr/products/457917873",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -111,19 +137,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 456451412,
-   "title": "tombo 톰보 트레몰로 하모니카 30홀 (새상품)",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T02:09:36Z",
-   "url": "https://m.bunjang.co.kr/products/456451412",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 454633857,
@@ -328,7 +341,42 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 397948071,
+   "title": "톰보 하모니카 TOMBO 24홀 C키",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-03-28T11:43:39Z",
+   "url": "https://m.bunjang.co.kr/products/397948071",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 394050526,
+   "title": "프로미스나인 러브프롬 하모니카 키링 (미개봉)",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-03-08T14:22:17Z",
+   "url": "https://m.bunjang.co.kr/products/394050526",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 391086793,
+   "title": "프로미스나인 러브프롬 콘서트 티셔츠 + 짐색 + 하모니카 키링",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-02-23T06:39:05Z",
+   "url": "https://m.bunjang.co.kr/products/391086793",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:28:19+09:00"
+ "collected_at": "2026-12-12T06:57:24+09:00"
 }

@@ -4,22 +4,22 @@
   "맥 스튜디오 M2 맥스"
  ],
  "search_totals": {
-  "맥 스튜디오 M2 맥스": 21
+  "맥 스튜디오 M2 맥스": 22
  },
- "fetched": 21,
- "unique": 21,
- "kept": 12,
- "used_for_stats": 12,
+ "fetched": 22,
+ "unique": 22,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 9,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 2635000,
-  "mean": 2708333,
-  "p25": 2412500,
-  "p75": 3082500,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 2680000,
+  "mean": 2738462,
+  "p25": 2425000,
+  "p75": 3150000,
   "min": 2150000,
   "max": 3500000
  },
@@ -27,12 +27,25 @@
   {
    "pid": 427138121,
    "title": "맥스튜디오 M2MAx 2테라 32기가램",
+   "price": 3100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:02:36Z",
+   "url": "https://m.bunjang.co.kr/products/427138121",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459513304,
+   "title": "맥스튜디오 M2MAX 2테라 바이트 - 판매합니다.(부산직거래가능)",
    "price": 3200000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T21:56:41Z",
-   "url": "https://m.bunjang.co.kr/products/427138121",
-   "favorites": 0,
-   "tags": [],
+   "updated_at": "2026-12-11T07:13:45Z",
+   "url": "https://m.bunjang.co.kr/products/459513304",
+   "favorites": 1,
+   "tags": [
+    "직거래"
+   ],
    "condition": "중고"
   },
   {
@@ -157,5 +170,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:29:36+09:00"
+ "collected_at": "2026-12-12T06:06:52+09:00"
 }

@@ -9,23 +9,45 @@
   "카처 스팀청소기": 10
  },
  "fetched": 130,
- "unique": 121,
+ "unique": 120,
  "kept": 21,
  "used_for_stats": 20,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 100,
+ "dropped": 99,
  "stats": {
   "count": 20,
   "count_before_iqr": 20,
-  "median": 121563,
-  "mean": 142053,
+  "median": 128563,
+  "mean": 142753,
   "p25": 71855,
   "p75": 187500,
   "min": 45900,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 451317596,
+   "title": "카처 이지픽스 스팀 청소기",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:44:14Z",
+   "url": "https://m.bunjang.co.kr/products/451317596",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 334344134,
+   "title": "[가전] 카처, KARCHER 이지 픽스 프리미엄 (SC1), 핸디 스팀",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:29:15Z",
+   "url": "https://m.bunjang.co.kr/products/334344134",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449284427,
    "title": "니지산지 켄모치 토우야 체키 체키풍 카드 포카처분",
@@ -51,17 +73,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 451317596,
-   "title": "카처 이지픽스 스팀 청소기",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T11:16:14Z",
-   "url": "https://m.bunjang.co.kr/products/451317596",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456636645,
    "title": "아이브가을포카처분양도",
    "price": 50000,
@@ -80,17 +91,6 @@
    "updated_at": "2026-11-23T00:28:57Z",
    "url": "https://m.bunjang.co.kr/products/435214130",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 334344134,
-   "title": "[가전] 카처, KARCHER 이지 픽스 프리미엄 (SC1), 핸디 스팀",
-   "price": 116000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T22:55:26Z",
-   "url": "https://m.bunjang.co.kr/products/334344134",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -123,7 +123,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-12T05:08:21Z",
    "url": "https://m.bunjang.co.kr/products/447934597",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -260,5 +260,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:44:18+09:00"
+ "collected_at": "2026-12-12T06:16:02+09:00"
 }

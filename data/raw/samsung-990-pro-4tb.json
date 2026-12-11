@@ -10,18 +10,33 @@
  },
  "fetched": 27,
  "unique": 14,
- "kept": 0,
- "used_for_stats": 0,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 14,
+ "dropped": 13,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 350000,
+  "mean": 350000,
+  "p25": 350000,
+  "p75": 350000,
+  "min": 350000,
+  "max": 350000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-11T10:03:52+09:00"
+ "listings": [
+  {
+   "pid": 459479724,
+   "title": "삼성990pro 4tb/씨게이트 530 4tb, 2tb/하이닉스p41 2tb 등 상급 PCIe 4.0 NVMe SSD 판매",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:11:47Z",
+   "url": "https://m.bunjang.co.kr/products/459479724",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-12T06:34:27+09:00"
 }

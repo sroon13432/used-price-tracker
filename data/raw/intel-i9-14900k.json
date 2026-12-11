@@ -6,28 +6,39 @@
   "인텔 14900K"
  ],
  "search_totals": {
-  "14900K": 200,
-  "i9 14900K": 86,
-  "인텔 14900K": 166
+  "14900K": 199,
+  "i9 14900K": 85,
+  "인텔 14900K": 167
  },
- "fetched": 324,
- "unique": 170,
- "kept": 7,
- "used_for_stats": 4,
+ "fetched": 325,
+ "unique": 171,
+ "kept": 8,
+ "used_for_stats": 5,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 163,
  "stats": {
-  "count": 4,
-  "median": 660000,
-  "mean": 690000,
+  "count": 5,
+  "median": 720000,
+  "mean": 742000,
   "p25": 550000,
-  "p75": 890000,
+  "p75": 950000,
   "min": 550000,
-  "max": 890000,
+  "max": 950000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459556694,
+   "title": "인텔 i9-14900KS + ASUS ROG Z790 다크히어로 (일괄/각개)",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:55:59Z",
+   "url": "https://m.bunjang.co.kr/products/459556694",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 453288949,
    "title": "인텔 코어 i9-14900k 14세대 CPU",
@@ -96,7 +107,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-04T02:51:48Z",
    "url": "https://m.bunjang.co.kr/products/431628641",
-   "favorites": 14,
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -112,5 +123,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:59:55+09:00"
+ "collected_at": "2026-12-12T05:35:54+09:00"
 }

@@ -6,22 +6,22 @@
   "A7 IV"
  ],
  "search_totals": {
-  "A7M4": 101,
-  "소니 A7M4": 71,
+  "A7M4": 103,
+  "소니 A7M4": 72,
   "A7 IV": 32
  },
- "fetched": 205,
- "unique": 126,
+ "fetched": 209,
+ "unique": 128,
  "kept": 48,
  "used_for_stats": 46,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 78,
+ "dropped": 80,
  "stats": {
   "count": 40,
   "count_before_iqr": 46,
   "median": 1910000,
-  "mean": 1931100,
+  "mean": 1930600,
   "p25": 1800000,
   "p75": 2022500,
   "min": 1700000,
@@ -33,9 +33,20 @@
    "title": "소니 a7m4",
    "price": 1900000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T12:53:06Z",
+   "updated_at": "2026-12-11T05:20:01Z",
    "url": "https://m.bunjang.co.kr/products/435885580",
-   "favorites": 8,
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459444888,
+   "title": "A7M4소니 카메라",
+   "price": 1800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:37:26Z",
+   "url": "https://m.bunjang.co.kr/products/459444888",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -50,17 +61,6 @@
    "tags": [
     "배터리효율"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 456697951,
-   "title": "소니 A7M4 판매합니다.",
-   "price": 1820000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:36:57Z",
-   "url": "https://m.bunjang.co.kr/products/456697951",
-   "favorites": 11,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -154,7 +154,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T12:51:45Z",
    "url": "https://m.bunjang.co.kr/products/451071676",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -187,7 +187,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-09T08:56:21Z",
    "url": "https://m.bunjang.co.kr/products/447189311",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "배터리효율"
    ],
@@ -429,7 +429,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-29T15:42:40Z",
    "url": "https://m.bunjang.co.kr/products/422356581",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -589,5 +589,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:09:52+09:00"
+ "collected_at": "2026-12-12T05:43:54+09:00"
 }

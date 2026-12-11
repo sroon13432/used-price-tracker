@@ -8,26 +8,37 @@
  "search_totals": {
   "인스타360 X3": 143,
   "Insta360 X3": 143,
-  "X3 액션캠": 75
+  "X3 액션캠": 74
  },
- "fetched": 290,
- "unique": 142,
- "kept": 47,
- "used_for_stats": 42,
+ "fetched": 314,
+ "unique": 152,
+ "kept": 48,
+ "used_for_stats": 43,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 95,
+ "dropped": 104,
  "stats": {
-  "count": 42,
-  "count_before_iqr": 42,
-  "median": 282500,
-  "mean": 302519,
-  "p25": 199950,
-  "p75": 422500,
+  "count": 43,
+  "count_before_iqr": 43,
+  "median": 260000,
+  "mean": 296391,
+  "p25": 199800,
+  "p75": 420000,
   "min": 90000,
   "max": 550000
  },
  "listings": [
+  {
+   "pid": 459601221,
+   "title": "인스타 360 x3 본체+ sd 128gb",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:30:51Z",
+   "url": "https://m.bunjang.co.kr/products/459601221",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459394840,
    "title": "소니 액션캠 4K 화이트fdr-x3000/",
@@ -47,17 +58,6 @@
    "updated_at": "2026-12-10T15:53:06Z",
    "url": "https://m.bunjang.co.kr/products/456458203",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452329902,
-   "title": "인스타360 x3 360도 액션캠 악세사리 풀세트",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:07:17Z",
-   "url": "https://m.bunjang.co.kr/products/452329902",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -130,10 +130,21 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T15:25:15Z",
    "url": "https://m.bunjang.co.kr/products/458431459",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "급처"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 421560700,
+   "title": "Insta360 X2",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T02:22:46Z",
+   "url": "https://m.bunjang.co.kr/products/421560700",
+   "favorites": 9,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -143,7 +154,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T17:26:05Z",
    "url": "https://m.bunjang.co.kr/products/449810293",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -252,7 +263,7 @@
   {
    "pid": 447387649,
    "title": "인스타360 X3 풀세트 판매 (배터리 충전기, 삼각대, 셀카봉 등)",
-   "price": 280000,
+   "price": 259000,
    "status": "SELLING",
    "updated_at": "2026-11-10T04:25:56Z",
    "url": "https://m.bunjang.co.kr/products/447387649",
@@ -570,5 +581,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:19:47+09:00"
+ "collected_at": "2026-12-12T05:53:06+09:00"
 }

@@ -6,25 +6,25 @@
   "s8 maxv ultra"
  ],
  "search_totals": {
-  "로보락 S8 MaxV Ultra": 15,
+  "로보락 S8 MaxV Ultra": 16,
   "S8 맥스브이 울트라": 0,
-  "s8 maxv ultra": 15
+  "s8 maxv ultra": 16
  },
- "fetched": 30,
- "unique": 15,
- "kept": 11,
- "used_for_stats": 10,
+ "fetched": 32,
+ "unique": 16,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 710000,
-  "mean": 766000,
-  "p25": 625000,
-  "p75": 945000,
-  "min": 470000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 700000,
+  "mean": 732727,
+  "p25": 550000,
+  "p75": 900000,
+  "min": 400000,
   "max": 1150000
  },
  "listings": [
@@ -33,9 +33,20 @@
    "title": "로보락 s8 maxv ultra",
    "price": 470000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T01:30:59Z",
+   "updated_at": "2026-12-11T14:10:18Z",
    "url": "https://m.bunjang.co.kr/products/456526669",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459528342,
+   "title": "로보락 S8 maxv ultra 로봇청소기",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:12:41Z",
+   "url": "https://m.bunjang.co.kr/products/459528342",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +55,7 @@
    "title": "로보락 S8 MaxV Ultra 풀구성",
    "price": 690000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T11:31:25Z",
+   "updated_at": "2026-12-11T00:40:13Z",
    "url": "https://m.bunjang.co.kr/products/444918678",
    "favorites": 1,
    "tags": [],
@@ -153,5 +164,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:19:47+09:00"
+ "collected_at": "2026-12-12T05:53:06+09:00"
 }

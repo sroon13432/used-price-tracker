@@ -5,39 +5,802 @@
   "골프 퍼터"
  ],
  "search_totals": {
-  "퍼터": 9396,
-  "골프 퍼터": 2732
+  "퍼터": 9442,
+  "골프 퍼터": 2735
  },
  "fetched": 240,
- "unique": 223,
- "kept": 138,
- "used_for_stats": 129,
- "excluded_new": 9,
+ "unique": 227,
+ "kept": 151,
+ "used_for_stats": 143,
+ "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 85,
+ "dropped": 76,
  "stats": {
-  "count": 129,
-  "count_before_iqr": 129,
-  "median": 109000,
-  "mean": 153298,
+  "count": 143,
+  "count_before_iqr": 143,
+  "median": 100000,
+  "mean": 154070,
   "p25": 70000,
-  "p75": 205000,
+  "p75": 215000,
   "min": 40000,
   "max": 400000
  },
  "listings": [
   {
-   "pid": 340936469,
-   "title": "새상품)제로토크 굴림채 맥스윙 센터퍼터. 33.5\"",
+   "pid": 459725019,
+   "title": "핑 스캇데일 34인치 남성용퍼터.",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:42:20Z",
+   "url": "https://m.bunjang.co.kr/products/459725019",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459725015,
+   "title": "핑 카스텐 ANSER2i 34인치 퍼터.",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:42:15Z",
+   "url": "https://m.bunjang.co.kr/products/459725015",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459723807,
+   "title": "마루망 MP7209 일자형 33인치퍼터.",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:30:24Z",
+   "url": "https://m.bunjang.co.kr/products/459723807",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 226732042,
+   "title": "골프커버세트  스마일 스플레쉬 드라이버 우드 유틸 퍼터  커버 세트 블랙",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:14:57Z",
+   "url": "https://m.bunjang.co.kr/products/226732042",
+   "favorites": 48,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459721541,
+   "title": "오딧세이 화이트 핫 XG 1 33인치 퍼터 판매합니다.",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:00:27Z",
+   "url": "https://m.bunjang.co.kr/products/459721541",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459721095,
+   "title": "오딧세이 화이트 핫 XG 1 33인치 퍼터.",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:54:18Z",
+   "url": "https://m.bunjang.co.kr/products/459721095",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459719505,
+   "title": "테일러메이드 MISCELA 32인치 퍼터 판매.",
+   "price": 68000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:36:20Z",
+   "url": "https://m.bunjang.co.kr/products/459719505",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424216397,
+   "title": "버크 퍼터 팝니다(핑크색)33인치",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:07:13Z",
+   "url": "https://m.bunjang.co.kr/products/424216397",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459715023,
+   "title": "타이거샤크 GREAT WHITE 35인치 퍼터.",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:00:22Z",
+   "url": "https://m.bunjang.co.kr/products/459715023",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408572623,
+   "title": "LYNX 제리바버 빈티지 퍼터",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:52:12Z",
+   "url": "https://m.bunjang.co.kr/products/408572623",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459688131,
+   "title": "미즈노 T-ZOID 34인치 퍼터.",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:48:23Z",
+   "url": "https://m.bunjang.co.kr/products/459688131",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459686760,
+   "title": "오딧세이 듀얼포스 662 34인치 퍼터.",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:42:15Z",
+   "url": "https://m.bunjang.co.kr/products/459686760",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459683179,
+   "title": "E2 정품 이모션 34인치 중고퍼터.",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:30:21Z",
+   "url": "https://m.bunjang.co.kr/products/459683179",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459683178,
+   "title": "테일러메이드 로사 몬자 스파이더 34인치 퍼터.",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:30:20Z",
+   "url": "https://m.bunjang.co.kr/products/459683178",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459681459,
+   "title": "탑스핀 정품 블레이드2 33인치 중고퍼터.",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:24:20Z",
+   "url": "https://m.bunjang.co.kr/products/459681459",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459677755,
+   "title": "테일러메이드 정품 화이트 스모크 34인치 중고퍼터.",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:12:21Z",
+   "url": "https://m.bunjang.co.kr/products/459677755",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459673867,
+   "title": "오딧세이 화이트 핫 XG 1 34인치 퍼터.",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:00:25Z",
+   "url": "https://m.bunjang.co.kr/products/459673867",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459667897,
+   "title": "테일러메이드 로사 데이토나 34인치 퍼터.",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:36:21Z",
+   "url": "https://m.bunjang.co.kr/products/459667897",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459667822,
+   "title": "네버컴프로마이즈 GAMBLER BOAT 34인치 단조 퍼터.",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:36:15Z",
+   "url": "https://m.bunjang.co.kr/products/459667822",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459664662,
+   "title": "핑 B60i 34인치 퍼터 (엉덩이 퍼터 ).",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:24:16Z",
+   "url": "https://m.bunjang.co.kr/products/459664662",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459661938,
+   "title": "오딧세이 듀얼포스 330 34인치 퍼터.",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:12:23Z",
+   "url": "https://m.bunjang.co.kr/products/459661938",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459660545,
+   "title": "PRGR 스위프 M-30 33인치 퍼터.",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:06:14Z",
+   "url": "https://m.bunjang.co.kr/products/459660545",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459659061,
+   "title": "오딧세이 화이트 아이스 33인치 퍼터.",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:00:26Z",
+   "url": "https://m.bunjang.co.kr/products/459659061",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459659039,
+   "title": "캘러웨이 빅버사 블레이드 35인치 퍼터.",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:00:20Z",
+   "url": "https://m.bunjang.co.kr/products/459659039",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459655843,
+   "title": "핑 스캇데일TR 34인치 중고퍼터.",
+   "price": 106000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:48:23Z",
+   "url": "https://m.bunjang.co.kr/products/459655843",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459655710,
+   "title": "미사일골프 2026 제로2 카본 제로토크 퍼터 골드 33인치",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:47:21Z",
+   "url": "https://m.bunjang.co.kr/products/459655710",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 392896818,
+   "title": "오딧세이퍼터 트리플트렉(34)",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:45:24Z",
+   "url": "https://m.bunjang.co.kr/products/392896818",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459651783,
+   "title": "테일러메이드 MISCELA 34인치 퍼터.",
+   "price": 58000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:30:28Z",
+   "url": "https://m.bunjang.co.kr/products/459651783",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459651749,
+   "title": "미사일 BLACK BIRDIE MP-300 33인치 퍼터.",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:30:23Z",
+   "url": "https://m.bunjang.co.kr/products/459651749",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459650068,
+   "title": "기가 정품 XF 33인치 중고퍼터.",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:24:20Z",
+   "url": "https://m.bunjang.co.kr/products/459650068",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459648698,
+   "title": "오딧세이 화이트 핫 XG 4 33인치 퍼터.",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:18:20Z",
+   "url": "https://m.bunjang.co.kr/products/459648698",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 356340199,
+   "title": "GIGA 34인치 일자퍼터",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:08:13Z",
+   "url": "https://m.bunjang.co.kr/products/356340199",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436638342,
+   "title": "베티나르디 이노바이6.5 34인치 퍼터",
    "price": 370000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T01:11:29Z",
-   "url": "https://m.bunjang.co.kr/products/340936469",
-   "favorites": 8,
+   "updated_at": "2026-12-11T14:51:09Z",
+   "url": "https://m.bunjang.co.kr/products/436638342",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458289579,
+   "title": "PXG 블랙호크 34인치 퍼터",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:50:18Z",
+   "url": "https://m.bunjang.co.kr/products/458289579",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 405142974,
+   "title": "핑 PING 퍼터",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:32:25Z",
+   "url": "https://m.bunjang.co.kr/products/405142974",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440518084,
+   "title": "베티나르디퍼터",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:54:11Z",
+   "url": "https://m.bunjang.co.kr/products/440518084",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420487608,
+   "title": "버크 SF#21(Black) 퍼터 33인치",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:48:02Z",
+   "url": "https://m.bunjang.co.kr/products/420487608",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458965607,
+   "title": "캘러웨이 제로토크 퍼터 정품 33",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:11:14Z",
+   "url": "https://m.bunjang.co.kr/products/458965607",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459603693,
+   "title": "익스클루시브 골프 35인치 일자형 퍼터",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:40:28Z",
+   "url": "https://m.bunjang.co.kr/products/459603693",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449708454,
+   "title": "오딧세이 화이트 핫 XG 막스맨퍼터- 33.5\"",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:03:24Z",
+   "url": "https://m.bunjang.co.kr/products/449708454",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447482889,
+   "title": "굴림채. 제로. GLC 골프 퍼터 커버 포함. 34인치. 새거동일",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:25:36Z",
+   "url": "https://m.bunjang.co.kr/products/447482889",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459563269,
+   "title": "HEAD 골프 퍼터 X시리즈  블랙 말렛형 X5S  (34인치)블랙 말렛형 X5S  (34인치)",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:18:16Z",
+   "url": "https://m.bunjang.co.kr/products/459563269",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 304045708,
+   "title": "티피밀스 핸드메이드 수제 퍼터",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:09:56Z",
+   "url": "https://m.bunjang.co.kr/products/304045708",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408123336,
+   "title": "타이틀리스트 클래식 퍼터 커버",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:09:56Z",
+   "url": "https://m.bunjang.co.kr/products/408123336",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459544739,
+   "title": "팀커스텀 제로토크 퍼터 33인치",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:15:31Z",
+   "url": "https://m.bunjang.co.kr/products/459544739",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459543566,
+   "title": "아쿠시네트 볼스아이 황동퍼터",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:11:16Z",
+   "url": "https://m.bunjang.co.kr/products/459543566",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431350869,
+   "title": "오딧세이 투볼퍼터",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:24:07Z",
+   "url": "https://m.bunjang.co.kr/products/431350869",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458952529,
+   "title": "스코티카메론 퍼터 X11.5 34인치 정품",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:01:41Z",
+   "url": "https://m.bunjang.co.kr/products/458952529",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 402374807,
+   "title": "핑 PAL 4 퍼터",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:24:44Z",
+   "url": "https://m.bunjang.co.kr/products/402374807",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 244061130,
+   "title": "그랑프리 칼라미티제인 골프 퍼터 한정판 새상품",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:30:51Z",
+   "url": "https://m.bunjang.co.kr/products/244061130",
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459498262,
+   "title": "남자퍼터 나이키이그나이트001 블레이드퍼터 중고퍼터",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:16:43Z",
+   "url": "https://m.bunjang.co.kr/products/459498262",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459497959,
+   "title": "남자퍼터 YES캘리 블레이드퍼터 중고퍼터",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:15:45Z",
+   "url": "https://m.bunjang.co.kr/products/459497959",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 426548640,
+   "title": "캘러웨이 골프백과 핑 드라이버, 니켄트 유틸리티, 캘러웨이 아이언, 나누크 새퍼터로 구성된 풀세트",
+   "price": 399000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:52:58Z",
+   "url": "https://m.bunjang.co.kr/products/426548640",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 362532903,
+   "title": "정품 제로토크 벤호건 퍼터",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:31:53Z",
+   "url": "https://m.bunjang.co.kr/products/362532903",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415952798,
+   "title": "핑 퍼터",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:31:33Z",
+   "url": "https://m.bunjang.co.kr/products/415952798",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455674596,
+   "title": "EVNROLL ER3 34인치 퍼터",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:17:12Z",
+   "url": "https://m.bunjang.co.kr/products/455674596",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459465997,
+   "title": "명품 카슈 야마모토 Katsu 브랜드의 35인치 모델 퍼터",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:10:09Z",
+   "url": "https://m.bunjang.co.kr/products/459465997",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459456908,
+   "title": "KBS 투어 GPS 120 퍼터 샤프트 34인치",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:32:29Z",
+   "url": "https://m.bunjang.co.kr/products/459456908",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459456873,
+   "title": "예스 그레이하운드 34인치 퍼터",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:32:18Z",
+   "url": "https://m.bunjang.co.kr/products/459456873",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439420200,
+   "title": "새상품 삼점 말렛  퍼터!!",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:23:29Z",
+   "url": "https://m.bunjang.co.kr/products/439420200",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 410074670,
+   "title": "골프 오딧세이 Ai-ONE DW 1/2볼 퍼터 33인치",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:13:02Z",
+   "url": "https://m.bunjang.co.kr/products/410074670",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459446799,
+   "title": "[정품] 핑(PING) 2021 앤서(ANSER) 퍼터 34인치 판매합니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:46:15Z",
+   "url": "https://m.bunjang.co.kr/products/459446799",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453716206,
+   "title": "굴림채 제로토크퍼터 신형 (새상품)",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:32:32Z",
+   "url": "https://m.bunjang.co.kr/products/453716206",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 386155479,
+   "title": "티파니앤코 실버925골프퍼터 클립 스털링실버925 볼펜",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:30:31Z",
+   "url": "https://m.bunjang.co.kr/products/386155479",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459440862,
+   "title": "정품 PXG 블랙잭 33인치 퍼터",
+   "price": 205000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:15:50Z",
+   "url": "https://m.bunjang.co.kr/products/459440862",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459440430,
+   "title": "정품 오딧세이 화이트 핫 OG 7CH 34인치 퍼터",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:14:43Z",
+   "url": "https://m.bunjang.co.kr/products/459440430",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459440146,
+   "title": "정품 TP-MILLS 티피밀스 클럽챔프 비스타 ZT 제로토크 34인치 퍼터",
+   "price": 375000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:13:32Z",
+   "url": "https://m.bunjang.co.kr/products/459440146",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459439476,
+   "title": "남자퍼터 나이키이그나이트001 블레이드퍼터 중고퍼터",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:09:34Z",
+   "url": "https://m.bunjang.co.kr/products/459439476",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 360286794,
+   "title": "오딧세이 MARXMAN 정품 퍼터 34인치 중고 골프채",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:38:41Z",
+   "url": "https://m.bunjang.co.kr/products/360286794",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459431781,
+   "title": "야마모토 퍼터 34인치 (스크린 2회 사용 / 헤드커버 포함)",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:23:16Z",
+   "url": "https://m.bunjang.co.kr/products/459431781",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 457813662,
@@ -46,17 +809,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T01:09:47Z",
    "url": "https://m.bunjang.co.kr/products/457813662",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446896077,
-   "title": "레이쿡퍼터(SS-2)34인치",
-   "price": 238000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T01:09:42Z",
-   "url": "https://m.bunjang.co.kr/products/446896077",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -101,7 +853,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T00:43:08Z",
    "url": "https://m.bunjang.co.kr/products/458731703",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -150,17 +902,6 @@
    "condition": "중고"
   },
   {
-   "pid": 436160068,
-   "title": "혼마 T//WORLD ST-01 퍼터",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:26:47Z",
-   "url": "https://m.bunjang.co.kr/products/436160068",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 448773881,
    "title": "오딧세이 퍼터 33.5인치",
    "price": 45000,
@@ -183,50 +924,6 @@
    "condition": "중고"
   },
   {
-   "pid": 414115771,
-   "title": "SeeMore 시모어퍼터 블랙34인치",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:19:51Z",
-   "url": "https://m.bunjang.co.kr/products/414115771",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414096610,
-   "title": "베티나르디 퍼터 33인치 프리즘헥사 한정판",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:19:16Z",
-   "url": "https://m.bunjang.co.kr/products/414096610",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 334326172,
-   "title": "오딧세이 Ai-ONE 제로토크 스퀘어 맥스 퍼터(황유민 퍼터)",
-   "price": 372500,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:07:46Z",
-   "url": "https://m.bunjang.co.kr/products/334326172",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 403486979,
-   "title": "핑Ca70퍼터 34인치",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:04:57Z",
-   "url": "https://m.bunjang.co.kr/products/403486979",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450526533,
    "title": "베티나르디 스튜디오 리저브 퍼터",
    "price": 120000,
@@ -234,28 +931,6 @@
    "updated_at": "2026-12-10T22:57:04Z",
    "url": "https://m.bunjang.co.kr/products/450526533",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441303099,
-   "title": "핑 시그마G  크레이지 CRAZ-E  34인치 말렛형퍼터",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:18:15Z",
-   "url": "https://m.bunjang.co.kr/products/441303099",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418253050,
-   "title": "Coup de grace 서있는 자립형 32인치퍼터",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:18:15Z",
-   "url": "https://m.bunjang.co.kr/products/418253050",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -304,199 +979,12 @@
    "condition": "중고"
   },
   {
-   "pid": 459406178,
-   "title": "예스 정품 캘리 34인치 중고퍼터.",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:30:20Z",
-   "url": "https://m.bunjang.co.kr/products/459406178",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424216397,
-   "title": "버크 퍼터 팝니다(핑크색)33인치",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:22:31Z",
-   "url": "https://m.bunjang.co.kr/products/424216397",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459405657,
-   "title": "아쿠쉬네트퍼터 BULLSEYE퍼터 타이틀리스트 앤틱퍼터15.",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:18:25Z",
-   "url": "https://m.bunjang.co.kr/products/459405657",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459405652,
-   "title": "핑 JAS CRAZ-E ONE 33인치 말렛형 퍼터.",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:18:19Z",
-   "url": "https://m.bunjang.co.kr/products/459405652",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444840628,
-   "title": "베티나르디 스튜디오 스탁 28 35인치 퍼터",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:18:09Z",
-   "url": "https://m.bunjang.co.kr/products/444840628",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459405457,
-   "title": "오딧세이 정품 크림손시리즈770 34인치 중고퍼터.",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:12:20Z",
-   "url": "https://m.bunjang.co.kr/products/459405457",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459404104,
-   "title": "핑황동퍼터 핑PAL4 황동퍼터 앤틱퍼터5.",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:36:25Z",
-   "url": "https://m.bunjang.co.kr/products/459404104",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459404102,
-   "title": "PRGR SWEEP M-30 33인치 퍼터.",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:36:21Z",
-   "url": "https://m.bunjang.co.kr/products/459404102",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403902,
-   "title": "핑황동퍼터 핑ANSER2 황동퍼터 앤틱퍼터 2.",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:30:26Z",
-   "url": "https://m.bunjang.co.kr/products/459403902",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403898,
-   "title": "한정판퍼터 MFS맞춤피팅클럽 OZIK퍼터 중고퍼터.",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:30:23Z",
-   "url": "https://m.bunjang.co.kr/products/459403898",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459403546,
    "title": "퍼터 쥬얼리골프 비취퍼터 옥퍼터 앤틱퍼터.",
    "price": 150000,
    "status": "SELLING",
    "updated_at": "2026-12-10T20:18:25Z",
    "url": "https://m.bunjang.co.kr/products/459403546",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403545,
-   "title": "피레티 사보나 375G 35인치 퍼터.",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:18:23Z",
-   "url": "https://m.bunjang.co.kr/products/459403545",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403541,
-   "title": "아쿠쉬네트퍼터 BULLSEYE퍼터 타이틀리스트 앤틱퍼터5.",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:18:19Z",
-   "url": "https://m.bunjang.co.kr/products/459403541",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403345,
-   "title": "핑황동퍼터 핑PAL4 황동퍼터 앤틱퍼터5.",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:12:24Z",
-   "url": "https://m.bunjang.co.kr/products/459403345",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403127,
-   "title": "예스 C-GROOVE 빅토리아 35인치 퍼터.",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:06:22Z",
-   "url": "https://m.bunjang.co.kr/products/459403127",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403124,
-   "title": "핑 ANSER 관통형 34인치 중고퍼터.",
-   "price": 94000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:06:18Z",
-   "url": "https://m.bunjang.co.kr/products/459403124",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403123,
-   "title": "캘러웨이 THE TUTTLE2 33인치 퍼터.",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:06:17Z",
-   "url": "https://m.bunjang.co.kr/products/459403123",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459402912,
-   "title": "핑 ANSER3 35인치 중고퍼터.",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:00:33Z",
-   "url": "https://m.bunjang.co.kr/products/459402912",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -513,72 +1001,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459397509,
-   "title": "라이프 CAYMAN 34인치 퍼터.",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:48:21Z",
-   "url": "https://m.bunjang.co.kr/products/459397509",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459397051,
-   "title": "오딧세이 블랙 시리즈2 34인치 퍼터.",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:42:25Z",
-   "url": "https://m.bunjang.co.kr/products/459397051",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420570063,
-   "title": "캘러웨이여성 퍼터",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:40:26Z",
-   "url": "https://m.bunjang.co.kr/products/420570063",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459396221,
-   "title": "나이키 BC-004 33인치 퍼터.",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:30:27Z",
-   "url": "https://m.bunjang.co.kr/products/459396221",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459396218,
-   "title": "핑황동퍼터 핑ANSER 빅카스텐퍼터 관통퍼터8.",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:30:26Z",
-   "url": "https://m.bunjang.co.kr/products/459396218",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459395303,
-   "title": "혼마 HC-7001 34인치 중고퍼터.",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:18:21Z",
-   "url": "https://m.bunjang.co.kr/products/459395303",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459394829,
    "title": "핑황동퍼터 핑PAL 중고퍼터 골프클럽.",
    "price": 60000,
@@ -590,148 +1012,12 @@
    "condition": "중고"
   },
   {
-   "pid": 244405535,
-   "title": "[이사하면서 가격대폭할인] [미사용제품] ONUCA 퍼터",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:05:05Z",
-   "url": "https://m.bunjang.co.kr/products/244405535",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459391870,
-   "title": "PRGR 실버블레이드 07M 34인치 중고퍼터(좌우밸런스).",
-   "price": 145000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:42:19Z",
-   "url": "https://m.bunjang.co.kr/products/459391870",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459391860,
    "title": "남자퍼터 JOE야마모토 중고퍼터 골프클럽.",
    "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-10T16:42:18Z",
    "url": "https://m.bunjang.co.kr/products/459391860",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459391847,
-   "title": "테일러메이드 로사 INZA AGSI 34인치 말렛 퍼터.",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:42:15Z",
-   "url": "https://m.bunjang.co.kr/products/459391847",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459391071,
-   "title": "핑카스텐ZING퍼터 핑퍼터 핑ZING 중고퍼터.",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:36:23Z",
-   "url": "https://m.bunjang.co.kr/products/459391071",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459391067,
-   "title": "테일러메이드 로사 몬자 34인치 퍼터.",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:36:22Z",
-   "url": "https://m.bunjang.co.kr/products/459391067",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459391048,
-   "title": "오딧세이 화이트 핫 XG 1 34인치 퍼터.",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:36:16Z",
-   "url": "https://m.bunjang.co.kr/products/459391048",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459390270,
-   "title": "핑황동퍼터 핑ZING2 황동퍼터 앤틱퍼터.",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:30:18Z",
-   "url": "https://m.bunjang.co.kr/products/459390270",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459388454,
-   "title": "윌슨 DYNA BALANCE 407 34인치 퍼터.",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:18:27Z",
-   "url": "https://m.bunjang.co.kr/products/459388454",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459388422,
-   "title": "캘러웨이 S2H2 1 34인치 중고퍼터.",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:18:19Z",
-   "url": "https://m.bunjang.co.kr/products/459388422",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 406202297,
-   "title": "[커스텀]PRO SELECT 투어밸런스 퍼터 거의새상품",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:51:48Z",
-   "url": "https://m.bunjang.co.kr/products/406202297",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459382397,
-   "title": "핑황동퍼터 핑ANSER4 앤틱퍼터 황동퍼터.",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:48:22Z",
-   "url": "https://m.bunjang.co.kr/products/459382397",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459381277,
-   "title": "남자퍼터 핑카스텐ZING2i 중고퍼터 핑퍼터.",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:42:22Z",
-   "url": "https://m.bunjang.co.kr/products/459381277",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -761,83 +1047,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 449712561,
-   "title": "예스퍼터 c groove 타바타 말렛퍼터 34인치",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:27:13Z",
-   "url": "https://m.bunjang.co.kr/products/449712561",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 348453507,
-   "title": "PXG퍼터",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:21:59Z",
-   "url": "https://m.bunjang.co.kr/products/348453507",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458965607,
-   "title": "캘러웨이 제로토크 퍼터 정품 33",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:07:55Z",
-   "url": "https://m.bunjang.co.kr/products/458965607",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458952529,
-   "title": "스코티카메론 퍼터 X11.5 34인치 정품",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:10:43Z",
-   "url": "https://m.bunjang.co.kr/products/458952529",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459307186,
-   "title": "핑 1-A 퍼터 85068",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:48:30Z",
-   "url": "https://m.bunjang.co.kr/products/459307186",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 307095484,
-   "title": "골프채 골라가세요 드라이버 우드 유틸리티 아이언세트 퍼터 웨찌치퍼 우디아",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:46:21Z",
-   "url": "https://m.bunjang.co.kr/products/307095484",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459272366,
-   "title": "테일러메이드 TP 컬렉션 퍼터",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:55:17Z",
-   "url": "https://m.bunjang.co.kr/products/459272366",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 391319744,
    "title": "골프 예스(YES !) 블레이드 퍼터",
    "price": 50000,
@@ -845,17 +1054,6 @@
    "updated_at": "2026-12-10T07:11:21Z",
    "url": "https://m.bunjang.co.kr/products/391319744",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 262823377,
-   "title": "희귀한 남성용 혼마 정품 퍼터 HC-7001",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:53:21Z",
-   "url": "https://m.bunjang.co.kr/products/262823377",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -877,17 +1075,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T02:25:37Z",
    "url": "https://m.bunjang.co.kr/products/459154480",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459144154,
-   "title": "버크 TM  22 퍼터",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:34:17Z",
-   "url": "https://m.bunjang.co.kr/products/459144154",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -1218,7 +1405,7 @@
   {
    "pid": 457160478,
    "title": "미라이 CNC밀링 스컬 말렛형 여성33인치 민트퍼터 몬스터골프.",
-   "price": 200000,
+   "price": 190000,
    "status": "SELLING",
    "updated_at": "2026-12-04T20:24:21Z",
    "url": "https://m.bunjang.co.kr/products/457160478",
@@ -1493,19 +1680,6 @@
    "condition": "중고"
   },
   {
-   "pid": 453276738,
-   "title": "미사일 골프의 제로2 퍼터 브룸스틱 블랙 모델 새제품",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T03:51:04Z",
-   "url": "https://m.bunjang.co.kr/products/453276738",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 453521323,
    "title": "랩골프 (L.A.B. Golf) MEZZ.1 정품 퍼터 커버 (그린 에디션 / 신품급)",
    "price": 130000,
@@ -1519,49 +1693,16 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 452897813,
-   "title": "핑퍼터 핑G5i앨리 반달퍼터 중고퍼터 골프클럽",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T03:17:22Z",
-   "url": "https://m.bunjang.co.kr/products/452897813",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452897462,
-   "title": "여자퍼터 PRGR(SWEEP) 말렛퍼터 중고퍼터 골프클럽",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T03:16:37Z",
-   "url": "https://m.bunjang.co.kr/products/452897462",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452368737,
-   "title": "GIGA 기가골프 신트라 프리미엄 블레이드 퍼터",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-11-26T06:06:23Z",
-   "url": "https://m.bunjang.co.kr/products/452368737",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451846128,
    "title": "골프 퍼터 33인치",
    "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-11-24T07:50:36Z",
    "url": "https://m.bunjang.co.kr/products/451846128",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:13:39+09:00"
+ "collected_at": "2026-12-12T06:43:38+09:00"
 }

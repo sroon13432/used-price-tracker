@@ -7,27 +7,38 @@
  ],
  "search_totals": {
   "RTX 2060 SUPER": 21,
-  "2060 슈퍼": 2,
+  "2060 슈퍼": 3,
   "2060super": 27
  },
- "fetched": 50,
- "unique": 29,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 51,
+ "unique": 30,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 20,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 229000,
-  "mean": 226867,
-  "p25": 205000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 220900,
+  "mean": 224180,
+  "p25": 200000,
   "p75": 250000,
   "min": 195000,
   "max": 265000
  },
  "listings": [
+  {
+   "pid": 459106738,
+   "title": "GALAX RTX 2060 SUPER 그래픽카드 판매합니다.",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T18:57:09Z",
+   "url": "https://m.bunjang.co.kr/products/459106738",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 439882654,
    "title": "nvidia rtx 2060 super",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-30T12:21:46Z",
    "url": "https://m.bunjang.co.kr/products/439882654",
-   "favorites": 19,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -70,7 +81,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-03T09:33:21Z",
    "url": "https://m.bunjang.co.kr/products/436919760",
-   "favorites": 50,
+   "favorites": 52,
    "tags": [],
    "condition": "중고"
   },
@@ -132,5 +143,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:59:55+09:00"
+ "collected_at": "2026-12-12T05:35:54+09:00"
 }

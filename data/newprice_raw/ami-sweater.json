@@ -1,15 +1,15 @@
 {
- "price": 250170,
- "product": "아미 울 스웨터_HKS111 KN0025 [055, 그레이]",
- "malls": 63,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "아미 스웨터",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%95%84%EB%AF%B8%20%EC%8A%A4%EC%9B%A8%ED%84%B0"
  ],
- "product_url": "https://mobile.enuri.com/catalog/116410316",
- "note": "이상치 6건 제외 일치 40건/중앙값 329,480원",
- "checked_at": "2026-12-11T07:23:13+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 40건/중앙값 329,480원",
+ "checked_at": "2026-12-12T06:25:16+09:00",
  "candidates": [
   {
    "name": "아미 블런트빌 울 폴리 드 크루넥 스웨터 DK0A87OV BLK1",
@@ -28,7 +28,7 @@
   {
    "name": "아미 여성 하트 오가닉 코튼 니트 울 스웨터 UKS046 KN0042 001",
    "price": 201880,
-   "offers": 684,
+   "offers": 696,
    "sku": "122092213",
    "url": "https://mobile.enuri.com/catalog/122092213"
   },
@@ -42,9 +42,16 @@
   {
    "name": "아미 잉글리쉬 리브 스웨터 HKS424 KN0031 185",
    "price": 229550,
-   "offers": 75,
+   "offers": 76,
    "sku": "114847631",
    "url": "https://mobile.enuri.com/catalog/114847631"
+  },
+  {
+   "name": "아미 울 스웨터_HKS111 KN0025 [055, 그레이]",
+   "price": 242100,
+   "offers": 63,
+   "sku": "116410316",
+   "url": "https://mobile.enuri.com/catalog/116410316"
   },
   {
    "name": "아미 스웨터_USW217740185 White",
@@ -52,13 +59,6 @@
    "offers": 27,
    "sku": "112066071",
    "url": "https://mobile.enuri.com/catalog/112066071"
-  },
-  {
-   "name": "아미 울 스웨터_HKS111 KN0025 [055, 그레이]",
-   "price": 250170,
-   "offers": 63,
-   "sku": "116410316",
-   "url": "https://mobile.enuri.com/catalog/116410316"
   },
   {
    "name": "아미 토널 드 꾀흐 터틀넥 스웨터 HKS427 005 430",
@@ -69,7 +69,7 @@
   },
   {
    "name": "아미 스웨터 FTP321SE0008 351 Green",
-   "price": 259000,
+   "price": 262000,
    "offers": 11,
    "sku": "121351436",
    "url": "https://mobile.enuri.com/catalog/121351436"
@@ -91,7 +91,7 @@
   {
    "name": "아미 스웨터 UKS838 018 2988 BROWN",
    "price": 280610,
-   "offers": 725,
+   "offers": 726,
    "sku": "136138124",
    "url": "https://mobile.enuri.com/catalog/136138124"
   }

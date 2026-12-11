@@ -5,23 +5,23 @@
   "아이맥 M4 24인치"
  ],
  "search_totals": {
-  "아이맥 M4": 65,
-  "아이맥 M4 24인치": 25
+  "아이맥 M4": 66,
+  "아이맥 M4 24인치": 26
  },
- "fetched": 91,
- "unique": 50,
+ "fetched": 93,
+ "unique": 51,
  "kept": 25,
  "used_for_stats": 20,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 25,
+ "dropped": 26,
  "stats": {
   "count": 20,
   "count_before_iqr": 20,
-  "median": 1692500,
-  "mean": 1699462,
-  "p25": 1508562,
-  "p75": 1887500,
+  "median": 1775000,
+  "mean": 1724462,
+  "p25": 1538187,
+  "p75": 1900000,
   "min": 1000000,
   "max": 2270000
  },
@@ -31,13 +31,24 @@
    "title": "(미개봉)애플 아이맥 24인치 M4 핑크",
    "price": 2370000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T11:57:52Z",
+   "updated_at": "2026-12-11T12:56:39Z",
    "url": "https://m.bunjang.co.kr/products/458798311",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459432957,
+   "title": "애플 아이맥 24인치 m4 16기가 256GB 상태 SS급",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:31:16Z",
+   "url": "https://m.bunjang.co.kr/products/459432957",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 459226766,
@@ -107,7 +118,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T06:41:09Z",
    "url": "https://m.bunjang.co.kr/products/456527507",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -145,17 +156,6 @@
    "condition": "중고"
   },
   {
-   "pid": 455721468,
-   "title": "아이맥 M4",
-   "price": 1500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T03:05:48Z",
-   "url": "https://m.bunjang.co.kr/products/455721468",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 452510523,
    "title": "Apple 아이맥 24인치 M4 16GB/512GB 실버",
    "price": 1800000,
@@ -173,7 +173,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T17:07:32Z",
    "url": "https://m.bunjang.co.kr/products/335198994",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -314,5 +314,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:29:36+09:00"
+ "collected_at": "2026-12-12T06:02:16+09:00"
 }

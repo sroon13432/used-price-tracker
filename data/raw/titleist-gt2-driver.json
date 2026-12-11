@@ -5,27 +5,38 @@
   "타이틀리스트 GT2 드라이버"
  ],
  "search_totals": {
-  "타이틀리스트 GT2": 135,
-  "타이틀리스트 GT2 드라이버": 68
+  "타이틀리스트 GT2": 137,
+  "타이틀리스트 GT2 드라이버": 70
  },
- "fetched": 189,
- "unique": 126,
- "kept": 65,
- "used_for_stats": 60,
+ "fetched": 190,
+ "unique": 127,
+ "kept": 66,
+ "used_for_stats": 61,
  "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 61,
  "stats": {
-  "count": 59,
-  "count_before_iqr": 60,
+  "count": 60,
+  "count_before_iqr": 61,
   "median": 450000,
-  "mean": 475220,
+  "mean": 475217,
   "p25": 395000,
-  "p75": 590000,
+  "p75": 587500,
   "min": 275000,
   "max": 770000
  },
  "listings": [
+  {
+   "pid": 459562016,
+   "title": "타이틀리스트 GT2 10.0도 드라이버 헤드",
+   "price": 475000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:12:30Z",
+   "url": "https://m.bunjang.co.kr/products/459562016",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459297102,
    "title": "[헤드] 타이틀리스트 GT2 10도 드라이버헤드 정리합니다.",
@@ -752,5 +763,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:49:11+09:00"
+ "collected_at": "2026-12-12T06:25:16+09:00"
 }

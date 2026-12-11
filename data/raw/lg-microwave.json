@@ -4,26 +4,39 @@
   "LG 전자레인지"
  ],
  "search_totals": {
-  "LG 전자레인지": 21
+  "LG 전자레인지": 19
  },
- "fetched": 21,
- "unique": 20,
- "kept": 14,
- "used_for_stats": 12,
+ "fetched": 19,
+ "unique": 18,
+ "kept": 12,
+ "used_for_stats": 10,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 12,
-  "median": 65000,
-  "mean": 71364,
-  "p25": 50000,
-  "p75": 85000,
+  "count": 9,
+  "count_before_iqr": 10,
+  "median": 55000,
+  "mean": 66667,
+  "p25": 47500,
+  "p75": 76000,
   "min": 45000,
   "max": 138000
  },
  "listings": [
+  {
+   "pid": 459444003,
+   "title": "(새상품) (정품) LG 프리미엄 내열유리 다용도 밀폐 용기+진공 펌프 / 오븐 / 전자레인지",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:32:27Z",
+   "url": "https://m.bunjang.co.kr/products/459444003",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 448285339,
    "title": "LG전자레인지 미개봉새상품MW25B 무료배송",
@@ -31,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T13:28:36Z",
    "url": "https://m.bunjang.co.kr/products/448285339",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -49,47 +62,12 @@
    "condition": "중고"
   },
   {
-   "pid": 458522206,
-   "title": "(새상품) (정품) LG 프리미엄 내열유리 다용도 밀폐 용기+진공 펌프 / 오븐 / 전자레인지",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T01:46:17Z",
-   "url": "https://m.bunjang.co.kr/products/458522206",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 290512278,
    "title": "엘지 전자레인지",
    "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-06T03:10:02Z",
    "url": "https://m.bunjang.co.kr/products/290512278",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456862710,
-   "title": "LG전자 전자레인지 디오스 MW23GD 터치식 23L",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T03:08:01Z",
-   "url": "https://m.bunjang.co.kr/products/456862710",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440082729,
-   "title": "LG전자 DIOS 전자레인지 MW23GDI 23L 화이트",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-10-14T12:30:29Z",
-   "url": "https://m.bunjang.co.kr/products/440082729",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -183,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:39:25+09:00"
+ "collected_at": "2026-12-12T06:16:02+09:00"
 }

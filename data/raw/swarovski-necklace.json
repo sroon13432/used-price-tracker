@@ -5,27 +5,635 @@
   "스와로브스키 목걸이"
  ],
  "search_totals": {
-  "스와로브스키": 3553,
-  "스와로브스키 목걸이": 1302
+  "스와로브스키": 3566,
+  "스와로브스키 목걸이": 1306
  },
- "fetched": 240,
- "unique": 187,
- "kept": 94,
- "used_for_stats": 73,
- "excluded_new": 21,
+ "fetched": 217,
+ "unique": 172,
+ "kept": 81,
+ "used_for_stats": 62,
+ "excluded_new": 19,
  "excluded_variant": 0,
- "dropped": 93,
+ "dropped": 91,
  "stats": {
-  "count": 73,
-  "count_before_iqr": 73,
+  "count": 62,
+  "count_before_iqr": 62,
   "median": 80000,
-  "mean": 81420,
+  "mean": 84123,
   "p25": 55000,
-  "p75": 100000,
+  "p75": 111250,
   "min": 40000,
   "max": 150000
  },
  "listings": [
+  {
+   "pid": 429731220,
+   "title": "스와로브스키 테디베어 목걸이 하트 핑크 목걸이",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:57:01Z",
+   "url": "https://m.bunjang.co.kr/products/429731220",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446217289,
+   "title": "캐릭캐릭체인지 스와로브스키(목걸이+귀걸이)",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:29:12Z",
+   "url": "https://m.bunjang.co.kr/products/446217289",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 363225353,
+   "title": "스와로브스키 큐빅 별 목걸이 판매",
+   "price": 47000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:31:15Z",
+   "url": "https://m.bunjang.co.kr/products/363225353",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459388329,
+   "title": "스와로브스키 댄싱 크리스탈 목걸이 실버",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:05:42Z",
+   "url": "https://m.bunjang.co.kr/products/459388329",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458010198,
+   "title": "스와로브스키 스틸라 목걸이",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:52:18Z",
+   "url": "https://m.bunjang.co.kr/products/458010198",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447871418,
+   "title": "스와로브스키 Imber 펜던트 목걸이 IMBER:PEND WHI/RHS 임버",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:38:58Z",
+   "url": "https://m.bunjang.co.kr/products/447871418",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436506129,
+   "title": "스와로브스키 백조 목걸이 및 반지 판매합니다.",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:37:02Z",
+   "url": "https://m.bunjang.co.kr/products/436506129",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459654700,
+   "title": "스와로브스키 백조 목걸이",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:41:31Z",
+   "url": "https://m.bunjang.co.kr/products/459654700",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459650042,
+   "title": "스와로브스키 목걸이",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:25:51Z",
+   "url": "https://m.bunjang.co.kr/products/459650042",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 378859287,
+   "title": "스와로브스키 목걸이",
+   "price": 84000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:18:11Z",
+   "url": "https://m.bunjang.co.kr/products/378859287",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458669766,
+   "title": "스와로브스키 더블 서클 펜던트 목걸이 실버 컬러 예쁜 목걸이 연말룩 추천",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:14:26Z",
+   "url": "https://m.bunjang.co.kr/products/458669766",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 406485400,
+   "title": "스와로브스키 크리에이티비티 화이트 로듐 플래팅 목걸이 5198686",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:49:06Z",
+   "url": "https://m.bunjang.co.kr/products/406485400",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 262276493,
+   "title": "스와로브스키목걸이",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:23:44Z",
+   "url": "https://m.bunjang.co.kr/products/262276493",
+   "favorites": 63,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 378465018,
+   "title": "( 새상품) 스와로브스키  목걸이",
+   "price": 98000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:13:27Z",
+   "url": "https://m.bunjang.co.kr/products/378465018",
+   "favorites": 35,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 430056585,
+   "title": "( 새상품) 스와로브스키  목걸이",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:13:16Z",
+   "url": "https://m.bunjang.co.kr/products/430056585",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 415519053,
+   "title": "(새상품) 스와로브스키  목걸이",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:13:13Z",
+   "url": "https://m.bunjang.co.kr/products/415519053",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 415305203,
+   "title": "(새상품) 스와로브스키 목걸이",
+   "price": 84000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:12:49Z",
+   "url": "https://m.bunjang.co.kr/products/415305203",
+   "favorites": 22,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 445267132,
+   "title": "( 새상품) 스와로브스키 목걸이",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:12:04Z",
+   "url": "https://m.bunjang.co.kr/products/445267132",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 423922991,
+   "title": "( 새상품) 스와로브스키  목걸이",
+   "price": 76000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:11:33Z",
+   "url": "https://m.bunjang.co.kr/products/423922991",
+   "favorites": 11,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 432327349,
+   "title": "스와로브스키 어트랙트 목걸이_로즈골드",
+   "price": 52000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:20:32Z",
+   "url": "https://m.bunjang.co.kr/products/432327349",
+   "favorites": 32,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451909092,
+   "title": "( 새상품)스와로브스키  목걸이",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:16:32Z",
+   "url": "https://m.bunjang.co.kr/products/451909092",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 448997810,
+   "title": "( 새상품) 스와로브스키 목걸이",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:16:28Z",
+   "url": "https://m.bunjang.co.kr/products/448997810",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 441724869,
+   "title": "( 새상품) 주말 세일 스와로브스키  목걸이",
+   "price": 87000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:16:24Z",
+   "url": "https://m.bunjang.co.kr/products/441724869",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451335907,
+   "title": "( 새상품) 스와로브스키 목걸이",
+   "price": 64000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:16:18Z",
+   "url": "https://m.bunjang.co.kr/products/451335907",
+   "favorites": 17,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 449136372,
+   "title": "( 새상품) 스와로브스키 목걸이",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:16:07Z",
+   "url": "https://m.bunjang.co.kr/products/449136372",
+   "favorites": 15,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 446900968,
+   "title": "( 새상품 ) 스와로브스키 목걸이",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:16:05Z",
+   "url": "https://m.bunjang.co.kr/products/446900968",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 419712666,
+   "title": "( 새상품) 스와로브스키  목걸이",
+   "price": 133000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:15:55Z",
+   "url": "https://m.bunjang.co.kr/products/419712666",
+   "favorites": 28,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 445275807,
+   "title": "( 새상품) 스와로브스키  목걸이",
+   "price": 74000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:15:50Z",
+   "url": "https://m.bunjang.co.kr/products/445275807",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 438395797,
+   "title": "( 새상품) 스와로브스키  목걸이",
+   "price": 103000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:11:13Z",
+   "url": "https://m.bunjang.co.kr/products/438395797",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459380053,
+   "title": "스와로브스키 다즐링 로즈골드 목걸이 백조 스완 판매 양도",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:09:10Z",
+   "url": "https://m.bunjang.co.kr/products/459380053",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459118969,
+   "title": "5701903 크리스마스 생일 선물 스와로브스키 목걸이",
+   "price": 117000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:36:19Z",
+   "url": "https://m.bunjang.co.kr/products/459118969",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458845045,
+   "title": "5347330 크리스마스 생일 선물 스와로브스키 블랙스완 목걸이",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:36:19Z",
+   "url": "https://m.bunjang.co.kr/products/458845045",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 403316818,
+   "title": "스와로브스키 목걸이",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:11:36Z",
+   "url": "https://m.bunjang.co.kr/products/403316818",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418877585,
+   "title": "새상품,선물박스포장' 주문제작 376개 스와로브스키스톤 그라데이션 목걸이",
+   "price": 85200,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:12:42Z",
+   "url": "https://m.bunjang.co.kr/products/418877585",
+   "favorites": 1,
+   "tags": [
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 431091742,
+   "title": "'새상품,선물박스포장' 60캐럿 토파즈 스와로브스키스톤 2개 뱅글 목걸이 여자",
+   "price": 106400,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:56:00Z",
+   "url": "https://m.bunjang.co.kr/products/431091742",
+   "favorites": 1,
+   "tags": [
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 449638943,
+   "title": "핸드메이드 스와로브스키 리본 펜던트 & 진주 목걸이 4종세트",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:14:35Z",
+   "url": "https://m.bunjang.co.kr/products/449638943",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 390350285,
+   "title": "스와로브스키 로켓(locket) 오닉스 하트/별  목걸이 팔찌 세트",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:11:11Z",
+   "url": "https://m.bunjang.co.kr/products/390350285",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455846196,
+   "title": "스와로브스키 towards 말발굽 목걸이 화이트",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:00:13Z",
+   "url": "https://m.bunjang.co.kr/products/455846196",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457919865,
+   "title": "스와로브스키 목걸이",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:35:53Z",
+   "url": "https://m.bunjang.co.kr/products/457919865",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 144826176,
+   "title": "스와로브스키 swarovski 목걸이",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:35:03Z",
+   "url": "https://m.bunjang.co.kr/products/144826176",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 138153805,
+   "title": "스와로브스키 목걸이",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:35:03Z",
+   "url": "https://m.bunjang.co.kr/products/138153805",
+   "favorites": 27,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422287807,
+   "title": "스와로브스키 목걸이",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:25:46Z",
+   "url": "https://m.bunjang.co.kr/products/422287807",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459514681,
+   "title": "스와로브스키 네클리스 목걸이",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:19:40Z",
+   "url": "https://m.bunjang.co.kr/products/459514681",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451588300,
+   "title": "스와로브스키 스완 목걸이 (정품)",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:05:36Z",
+   "url": "https://m.bunjang.co.kr/products/451588300",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459192717,
+   "title": "일괄) 캐릭캐릭 체인지 캐캐체 목걸이 귀걸이 세트 스와로브스키",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:34:54Z",
+   "url": "https://m.bunjang.co.kr/products/459192717",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 308707547,
+   "title": "스와로브스키 핑크스완 목걸이",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:16:45Z",
+   "url": "https://m.bunjang.co.kr/products/308707547",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 372913868,
+   "title": "스와로브스키 패션 스톤 목걸이",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:15:27Z",
+   "url": "https://m.bunjang.co.kr/products/372913868",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455584308,
+   "title": "스와로브스키 백조 스완 목걸이(정품)",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:55:30Z",
+   "url": "https://m.bunjang.co.kr/products/455584308",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452142096,
+   "title": "스와로브스키 목걸이 나비 미니 프로방스 라벤더 펜던트",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:48:03Z",
+   "url": "https://m.bunjang.co.kr/products/452142096",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442008009,
+   "title": "스와로브스키 목걸이! 골든듀 시에 던스트 얼바닉30 쿠에른 더바넷 cos 스톤헨지 호와스 아모멘토",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:43:20Z",
+   "url": "https://m.bunjang.co.kr/products/442008009",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459432906,
+   "title": "스와로브스키 목걸이",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:04:34Z",
+   "url": "https://m.bunjang.co.kr/products/459432906",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424688825,
+   "title": "스와로브스키 hollow 목걸이",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:44:33Z",
+   "url": "https://m.bunjang.co.kr/products/424688825",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 163091059,
    "title": "스와로브스키 다이아펜던트 두줄목걸이 판매",
@@ -60,24 +668,13 @@
    "condition": "중고"
   },
   {
-   "pid": 459388329,
-   "title": "스와로브스키 댄싱 크리스탈 목걸이 실버",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:34:30Z",
-   "url": "https://m.bunjang.co.kr/products/459388329",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 428874504,
    "title": "스와로브스키 백조 목걸이",
    "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-11T00:14:04Z",
    "url": "https://m.bunjang.co.kr/products/428874504",
-   "favorites": 48,
+   "favorites": 47,
    "tags": [],
    "condition": "중고"
   },
@@ -110,7 +707,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T23:28:51Z",
    "url": "https://m.bunjang.co.kr/products/442051130",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -121,248 +718,20 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T22:15:22Z",
    "url": "https://m.bunjang.co.kr/products/458826895",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 447864337,
-   "title": "스와로브스키의 하트 큐빅 목걸이반짝이는 큐빅이 세팅된 실버 컬러의 체인 제품이에요. 큐빅 빠진거 없어요몇번 착용하지 않았어서 상태 좋습니다",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:31:27Z",
-   "url": "https://m.bunjang.co.kr/products/447864337",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447863817,
-   "title": "스와로브스키 백조 목걸이",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:31:24Z",
-   "url": "https://m.bunjang.co.kr/products/447863817",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446000991,
-   "title": "정품,새거,착용x)스와로브스키 나비 목걸이 팝니다(선물용 강추)",
+   "pid": 459404250,
+   "title": "스와로브스키백조목걸이",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T21:28:03Z",
-   "url": "https://m.bunjang.co.kr/products/446000991",
+   "updated_at": "2026-12-10T20:47:31Z",
+   "url": "https://m.bunjang.co.kr/products/459404250",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 448091153,
-   "title": "스와로브스키 목걸이 새상품",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:28:01Z",
-   "url": "https://m.bunjang.co.kr/products/448091153",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 429731220,
-   "title": "스와로브스키 테디베어 목걸이 하트 핑크 목걸이",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:29:34Z",
-   "url": "https://m.bunjang.co.kr/products/429731220",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 378465018,
-   "title": "( 새상품) 스와로브스키  목걸이",
-   "price": 98000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:43:30Z",
-   "url": "https://m.bunjang.co.kr/products/378465018",
-   "favorites": 35,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 430056585,
-   "title": "( 새상품) 스와로브스키  목걸이",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:43:23Z",
-   "url": "https://m.bunjang.co.kr/products/430056585",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 415519053,
-   "title": "(새상품) 스와로브스키  목걸이",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:43:20Z",
-   "url": "https://m.bunjang.co.kr/products/415519053",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 415305203,
-   "title": "(새상품) 스와로브스키 목걸이",
-   "price": 84000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:43:03Z",
-   "url": "https://m.bunjang.co.kr/products/415305203",
-   "favorites": 22,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 445267132,
-   "title": "( 새상품) 스와로브스키 목걸이",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:42:42Z",
-   "url": "https://m.bunjang.co.kr/products/445267132",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 423922991,
-   "title": "( 새상품) 스와로브스키  목걸이",
-   "price": 76000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:42:24Z",
-   "url": "https://m.bunjang.co.kr/products/423922991",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451909092,
-   "title": "( 새상품)스와로브스키  목걸이",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:42:06Z",
-   "url": "https://m.bunjang.co.kr/products/451909092",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 448997810,
-   "title": "( 새상품) 스와로브스키 목걸이",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:42:04Z",
-   "url": "https://m.bunjang.co.kr/products/448997810",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 441724869,
-   "title": "( 새상품) 주말 세일 스와로브스키  목걸이",
-   "price": 87000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:42:00Z",
-   "url": "https://m.bunjang.co.kr/products/441724869",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451335907,
-   "title": "( 새상품) 스와로브스키 목걸이",
-   "price": 64000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:41:51Z",
-   "url": "https://m.bunjang.co.kr/products/451335907",
-   "favorites": 17,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 449136372,
-   "title": "( 새상품) 스와로브스키 목걸이",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:41:41Z",
-   "url": "https://m.bunjang.co.kr/products/449136372",
-   "favorites": 14,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 446900968,
-   "title": "( 새상품 ) 스와로브스키 목걸이",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:41:38Z",
-   "url": "https://m.bunjang.co.kr/products/446900968",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 419712666,
-   "title": "( 새상품) 스와로브스키  목걸이",
-   "price": 133000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:41:30Z",
-   "url": "https://m.bunjang.co.kr/products/419712666",
-   "favorites": 28,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 445275807,
-   "title": "( 새상품) 스와로브스키  목걸이",
-   "price": 74000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:41:27Z",
-   "url": "https://m.bunjang.co.kr/products/445275807",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 414892402,
@@ -378,85 +747,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 438395797,
-   "title": "( 새상품) 스와로브스키  목걸이",
-   "price": 103000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:41:00Z",
-   "url": "https://m.bunjang.co.kr/products/438395797",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 448830258,
-   "title": "스와로브스키 목걸이, 팔찌",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:02:31Z",
-   "url": "https://m.bunjang.co.kr/products/448830258",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458117170,
-   "title": "스와로브스키 목걸이 댄싱스완",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:31:46Z",
-   "url": "https://m.bunjang.co.kr/products/458117170",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458669766,
-   "title": "스와로브스키 더블 서클 펜던트 목걸이 실버 컬러 예쁜 목걸이 연말룩 추천",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:44:10Z",
-   "url": "https://m.bunjang.co.kr/products/458669766",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459380053,
-   "title": "스와로브스키 다즐링 로즈골드 목걸이 백조 스완 판매 양도",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:36:56Z",
-   "url": "https://m.bunjang.co.kr/products/459380053",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459059351,
-   "title": "스와로브스키 대즐링 스완 목걸이 로즈골드",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:15:58Z",
-   "url": "https://m.bunjang.co.kr/products/459059351",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 354733430,
-   "title": "스와로브스키 열쇠 목걸이(+스와로브스키 가방 새거)",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:12:03Z",
-   "url": "https://m.bunjang.co.kr/products/354733430",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459373926,
    "title": "SWAROVSKI 스와로브스키 테디 미니 펜던트 목걸이",
    "price": 69000,
@@ -468,252 +758,13 @@
    "condition": "중고"
   },
   {
-   "pid": 451947301,
-   "title": "스와로브스키 백조 목걸이 블루",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:09:39Z",
-   "url": "https://m.bunjang.co.kr/products/451947301",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459372580,
-   "title": "스와로브스키 목걸이 핑크 백조 + 케이스 포함",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:06:27Z",
-   "url": "https://m.bunjang.co.kr/products/459372580",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455811711,
-   "title": "스와로브스키 댄싱 스완 블루 목걸이 풀박스",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:44:33Z",
-   "url": "https://m.bunjang.co.kr/products/455811711",
-   "favorites": 3,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 262276493,
-   "title": "스와로브스키목걸이",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:26:37Z",
-   "url": "https://m.bunjang.co.kr/products/262276493",
-   "favorites": 63,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437039488,
-   "title": "스와로브스키 스완 팬던트 백조 목걸이",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:13:11Z",
-   "url": "https://m.bunjang.co.kr/products/437039488",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459192717,
-   "title": "일괄) 캐릭캐릭 체인지 캐캐체 목걸이 귀걸이 세트 스와로브스키",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:09:05Z",
-   "url": "https://m.bunjang.co.kr/products/459192717",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446217289,
-   "title": "캐릭캐릭체인지 스와로브스키(목걸이+귀걸이)",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:02:04Z",
-   "url": "https://m.bunjang.co.kr/products/446217289",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436590890,
-   "title": "미사용)스와로브스키 귀걸이 목걸이세트",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:26:11Z",
-   "url": "https://m.bunjang.co.kr/products/436590890",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459319287,
-   "title": "스와로브스키 목걸이 댄싱스완",
-   "price": 66000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:21:36Z",
-   "url": "https://m.bunjang.co.kr/products/459319287",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455584308,
-   "title": "스와로브스키 백조 스완 목걸이(정품)",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:16:17Z",
-   "url": "https://m.bunjang.co.kr/products/455584308",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459314896,
    "title": "스와로브스키 로즈골드 스완 목걸이",
    "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-10T12:10:11Z",
    "url": "https://m.bunjang.co.kr/products/459314896",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451458536,
-   "title": "스와로브스키 백조 목걸이",
-   "price": 62000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:06:54Z",
-   "url": "https://m.bunjang.co.kr/products/451458536",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451918835,
-   "title": "스와로브스키 댄싱 스완 블루 목걸이",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:03:36Z",
-   "url": "https://m.bunjang.co.kr/products/451918835",
-   "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436506129,
-   "title": "스와로브스키 백조 목걸이 및 반지 판매합니다.",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:26:19Z",
-   "url": "https://m.bunjang.co.kr/products/436506129",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431091742,
-   "title": "'새상품,선물박스포장' 60캐럿 토파즈 스와로브스키스톤 2개 뱅글 목걸이 여자",
-   "price": 106400,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:23:54Z",
-   "url": "https://m.bunjang.co.kr/products/431091742",
-   "favorites": 1,
-   "tags": [
-    "박스있음",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 385673372,
-   "title": "스와로브스키 목걸이",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:52:30Z",
-   "url": "https://m.bunjang.co.kr/products/385673372",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432327349,
-   "title": "스와로브스키 어트랙트 목걸이_로즈골드",
-   "price": 52000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:40:22Z",
-   "url": "https://m.bunjang.co.kr/products/432327349",
-   "favorites": 32,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457189658,
-   "title": "정품] 스와로브스키 하트 목걸이, 귀걸이 세트 (백금 도금)",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:21:26Z",
-   "url": "https://m.bunjang.co.kr/products/457189658",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452203233,
-   "title": "스와로브스키 다즐링 핑크 스완 목걸이",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:15:55Z",
-   "url": "https://m.bunjang.co.kr/products/452203233",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452281210,
-   "title": "[정품] 스와로브스키 댄싱스톤 클로버 목걸이 블루 크리스탈",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:08:20Z",
-   "url": "https://m.bunjang.co.kr/products/452281210",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434849620,
-   "title": "스와로브스키 목걸이 팔아요",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:31:32Z",
-   "url": "https://m.bunjang.co.kr/products/434849620",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427934232,
-   "title": "스와로브스키 댄싱스완 목걸이",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:08:08Z",
-   "url": "https://m.bunjang.co.kr/products/427934232",
-   "favorites": 17,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -729,28 +780,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458845045,
-   "title": "5347330 크리스마스 생일 선물 스와로브스키 블랙스완 목걸이",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:54:10Z",
-   "url": "https://m.bunjang.co.kr/products/458845045",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457919865,
-   "title": "스와로브스키 목걸이",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:41:04Z",
-   "url": "https://m.bunjang.co.kr/products/457919865",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459208041,
    "title": "스와로브스키 정품 Dextera 로즈골드 목걸이 판매합니다.",
    "price": 139000,
@@ -762,50 +791,6 @@
    "condition": "중고"
   },
   {
-   "pid": 360513964,
-   "title": "스와로브스키 진주 목걸이",
-   "price": 59999,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:54:05Z",
-   "url": "https://m.bunjang.co.kr/products/360513964",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456893728,
-   "title": "[정품/미착용] 스와로브스키 피델리티(Fidelity) 롱 드롭 목걸이 연말룩 선물",
-   "price": 83000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:19:05Z",
-   "url": "https://m.bunjang.co.kr/products/456893728",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424688825,
-   "title": "스와로브스키 hollow 목걸이",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:13:55Z",
-   "url": "https://m.bunjang.co.kr/products/424688825",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452142096,
-   "title": "스와로브스키 목걸이 나비 미니 프로방스 라벤더 펜던트",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:53:34Z",
-   "url": "https://m.bunjang.co.kr/products/452142096",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459119238,
    "title": "5754233 크리스마스 생일 선물 스와로브스키 목걸이",
    "price": 117000,
@@ -813,17 +798,6 @@
    "updated_at": "2026-12-09T22:39:30Z",
    "url": "https://m.bunjang.co.kr/products/459119238",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459118969,
-   "title": "5701903 크리스마스 생일 선물 스와로브스키 목걸이",
-   "price": 117000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T22:36:27Z",
-   "url": "https://m.bunjang.co.kr/products/459118969",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -845,18 +819,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T21:18:50Z",
    "url": "https://m.bunjang.co.kr/products/459112305",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436506316,
-   "title": "스와로브스키 백조 목걸이 로즈골드 판매합니다.",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T19:13:40Z",
-   "url": "https://m.bunjang.co.kr/products/436506316",
-   "favorites": 22,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -990,125 +953,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T23:52:21Z",
    "url": "https://m.bunjang.co.kr/products/458828369",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458790163,
-   "title": "스와로브스키 핑크스완 목걸이(새상품)",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T15:47:58Z",
-   "url": "https://m.bunjang.co.kr/products/458790163",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458789350,
-   "title": "스와로브스키 아리아나 그란데 하트 목걸이",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T15:43:45Z",
-   "url": "https://m.bunjang.co.kr/products/458789350",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458662063,
-   "title": "스와로브스키 로즈골드 백조 목걸이",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T10:02:23Z",
-   "url": "https://m.bunjang.co.kr/products/458662063",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458457202,
-   "title": "스와로브스키 댄싱 스완 로듐 목걸이 실버",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T16:55:54Z",
-   "url": "https://m.bunjang.co.kr/products/458457202",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458282446,
-   "title": "스와로브스키 목걸이 풀박스",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T08:12:11Z",
-   "url": "https://m.bunjang.co.kr/products/458282446",
    "favorites": 5,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 458131820,
-   "title": "스와로브스키 백조 목걸이 골드",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T16:45:06Z",
-   "url": "https://m.bunjang.co.kr/products/458131820",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458010198,
-   "title": "스와로브스키 스틸라 목걸이",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T12:39:16Z",
-   "url": "https://m.bunjang.co.kr/products/458010198",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457974307,
-   "title": "스와로브스키 인피니티 로듐 목걸이",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T11:38:49Z",
-   "url": "https://m.bunjang.co.kr/products/457974307",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457969157,
-   "title": "스와로브스키 백조 펜던트 목걸이",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T11:29:42Z",
-   "url": "https://m.bunjang.co.kr/products/457969157",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457813108,
-   "title": "스와로브스키 백조 목걸이",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T06:11:52Z",
-   "url": "https://m.bunjang.co.kr/products/457813108",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:28:19+09:00"
+ "collected_at": "2026-12-12T06:57:24+09:00"
 }

@@ -8,20 +8,20 @@
  "search_totals": {
   "HP 빅터스 16": 26,
   "빅터스 16": 26,
-  "Victus 16": 5
+  "Victus 16": 6
  },
- "fetched": 57,
- "unique": 29,
- "kept": 21,
+ "fetched": 58,
+ "unique": 30,
+ "kept": 22,
  "used_for_stats": 20,
- "excluded_new": 1,
+ "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 8,
  "stats": {
   "count": 20,
   "count_before_iqr": 20,
   "median": 1000000,
-  "mean": 970250,
+  "mean": 983750,
   "p25": 850000,
   "p75": 1150000,
   "min": 500000,
@@ -29,31 +29,55 @@
  },
  "listings": [
   {
-   "pid": 458649066,
-   "title": "HP 빅터스 게이밍 노트북 15.6인치 16GB RTX 3050",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:30:44Z",
-   "url": "https://m.bunjang.co.kr/products/458649066",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457815943,
    "title": "HP 빅터스 16인치 4060 게이밍 노트북 판매합니다.",
    "price": 1150000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T09:39:27Z",
+   "updated_at": "2026-12-11T11:28:37Z",
    "url": "https://m.bunjang.co.kr/products/457815943",
    "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
   {
+   "pid": 458957211,
+   "title": "HP 빅터스 16 라이젠5 5600 RTX3050TI 게이밍 노트북",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:39:56Z",
+   "url": "https://m.bunjang.co.kr/products/458957211",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459454114,
+   "title": "HP 빅터스16 게이밍노트북 i5-13500HX RTX4060 165Hz 13세대 중고노트북 새상품급 S급",
+   "price": 970000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:18:25Z",
+   "url": "https://m.bunjang.co.kr/products/459454114",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459431553,
+   "title": "HP Victus 16-s1121AX (정발, 세라믹 화이트)",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:22:08Z",
+   "url": "https://m.bunjang.co.kr/products/459431553",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458456960,
    "title": "S급) HP 빅터스16 165HZ i5-13500HX RTX 4060 512GB,16GB 게이밍 노트북",
-   "price": 1200000,
+   "price": 1170000,
    "status": "SELLING",
    "updated_at": "2026-12-10T08:26:48Z",
    "url": "https://m.bunjang.co.kr/products/458456960",
@@ -69,17 +93,6 @@
    "updated_at": "2026-12-09T11:08:40Z",
    "url": "https://m.bunjang.co.kr/products/458997490",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458957211,
-   "title": "HP 빅터스 16 라이젠5 5600 RTX3050TI 게이밍 노트북",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:54:34Z",
-   "url": "https://m.bunjang.co.kr/products/458957211",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -262,5 +275,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-11T09:09:52+09:00"
+ "collected_at": "2026-12-12T05:43:54+09:00"
 }

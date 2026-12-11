@@ -4,26 +4,37 @@
   "원테이블"
  ],
  "search_totals": {
-  "원테이블": 1706
+  "원테이블": 1704
  },
- "fetched": 120,
- "unique": 100,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 107,
+ "unique": 86,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 96,
+ "dropped": 81,
  "stats": {
-  "count": 4,
-  "median": 100000,
-  "mean": 98750,
+  "count": 5,
+  "median": 150000,
+  "mean": 129000,
   "p25": 45000,
-  "p75": 150000,
+  "p75": 250000,
   "min": 45000,
-  "max": 150000,
+  "max": 250000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459458002,
+   "title": "헬리녹스 x 피스마이너스원 테이블 원 하드탑 블랙",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:37:03Z",
+   "url": "https://m.bunjang.co.kr/products/459458002",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 446557454,
    "title": "에보니 반타원 테이블 Ebony",
@@ -69,5 +80,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:28:19+09:00"
+ "collected_at": "2026-12-12T06:57:24+09:00"
 }

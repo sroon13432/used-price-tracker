@@ -5,27 +5,49 @@
   "갤럭시북4 16인치"
  ],
  "search_totals": {
-  "갤럭시북4 16": 70,
+  "갤럭시북4 16": 73,
   "갤럭시북4 16인치": 30
  },
- "fetched": 100,
- "unique": 69,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 103,
+ "unique": 72,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 64,
+ "dropped": 65,
  "stats": {
-  "count": 5,
-  "median": 1099000,
-  "mean": 1043780,
-  "p25": 820000,
-  "p75": 1200000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 1000000,
+  "mean": 994700,
+  "p25": 872000,
+  "p75": 1099900,
   "min": 820000,
-  "max": 1200000,
-  "small_sample": true
+  "max": 1200000
  },
  "listings": [
+  {
+   "pid": 459503664,
+   "title": "삼성 갤럭시북4 엣지 NT750XQB-KC01B 스냅드래곤 X 16GB 256GB 02",
+   "price": 872000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:37:25Z",
+   "url": "https://m.bunjang.co.kr/products/459503664",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459502463,
+   "title": "삼성 갤럭시북4 엣지 NT750XQB-KC01B 스냅드래곤 X 16GB 256GB",
+   "price": 872000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:32:26Z",
+   "url": "https://m.bunjang.co.kr/products/459502463",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 381013279,
    "title": "삼성 노트북 갤럭시북4 엣지 NT940XMA 화면터치 14인치 /램16/SSD512GB",
@@ -33,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T03:43:20Z",
    "url": "https://m.bunjang.co.kr/products/381013279",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -57,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T01:31:56Z",
    "url": "https://m.bunjang.co.kr/products/456538648",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -84,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:29:36+09:00"
+ "collected_at": "2026-12-12T06:06:52+09:00"
 }

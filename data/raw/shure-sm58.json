@@ -19,13 +19,26 @@
   "count": 11,
   "count_before_iqr": 12,
   "median": 100000,
-  "mean": 105000,
-  "p25": 95000,
+  "mean": 103182,
+  "p25": 90000,
   "p75": 120000,
   "min": 80000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 458618696,
+   "title": "급처) 슈어 SM58 다이나믹 마이크 판매합니다",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:22:52Z",
+   "url": "https://m.bunjang.co.kr/products/458618696",
+   "favorites": 0,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 458916734,
    "title": "[중고] 슈어(SHURE) SM58S 보컬용 다이나믹 유선 마이크 (ON/OFF 스위치 모델)",
@@ -38,26 +51,13 @@
    "condition": "중고"
   },
   {
-   "pid": 458618696,
-   "title": "급처) 슈어 SM58 다이나믹 마이크 판매합니다 +스탠드, 케이블",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T15:45:51Z",
-   "url": "https://m.bunjang.co.kr/products/458618696",
-   "favorites": 0,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 458674766,
    "title": "슈어 Shure BLX2 SM58 (x7주파수) 핸드",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-08T10:37:46Z",
    "url": "https://m.bunjang.co.kr/products/458674766",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -116,7 +116,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-12T02:55:06Z",
    "url": "https://m.bunjang.co.kr/products/447906512",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -176,5 +176,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:58:59+09:00"
+ "collected_at": "2026-12-12T06:29:52+09:00"
 }

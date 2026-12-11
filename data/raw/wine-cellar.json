@@ -4,26 +4,37 @@
   "와인셀러"
  ],
  "search_totals": {
-  "와인셀러": 57
+  "와인셀러": 54
  },
- "fetched": 57,
- "unique": 56,
- "kept": 27,
- "used_for_stats": 17,
+ "fetched": 54,
+ "unique": 53,
+ "kept": 25,
+ "used_for_stats": 15,
  "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 28,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
-  "median": 171000,
-  "mean": 343471,
-  "p25": 109000,
-  "p75": 700000,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 150000,
+  "mean": 289267,
+  "p25": 108000,
+  "p75": 400000,
   "min": 90000,
   "max": 800000
  },
  "listings": [
+  {
+   "pid": 449318405,
+   "title": "쿠잉 와인셀러 미니냉장고",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:07:59Z",
+   "url": "https://m.bunjang.co.kr/products/449318405",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 300796227,
    "title": "캐리어 와인셀러 10구 부산직거래",
@@ -63,24 +74,13 @@
    "condition": "중고"
   },
   {
-   "pid": 458927050,
-   "title": "비노케이브 와인셀러 200구",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:10:44Z",
-   "url": "https://m.bunjang.co.kr/products/458927050",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458926364,
    "title": "빈디스 와인셀러 120구",
    "price": 380000,
    "status": "SELLING",
    "updated_at": "2026-12-09T07:08:23Z",
    "url": "https://m.bunjang.co.kr/products/458926364",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -118,17 +118,6 @@
    "condition": "중고"
   },
   {
-   "pid": 449318405,
-   "title": "쿠잉 와인셀러 미니냉장고",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T23:57:57Z",
-   "url": "https://m.bunjang.co.kr/products/449318405",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450624733,
    "title": "엘바 와인셀러 18병 60L EW60T18 블랙",
    "price": 100000,
@@ -146,7 +135,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T22:38:52Z",
    "url": "https://m.bunjang.co.kr/products/431876645",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -332,18 +321,7 @@
    "favorites": 13,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 297967608,
-   "title": "빈디스 와인셀러 yc-188 (80바틀)",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2025-12-11T10:42:05Z",
-   "url": "https://m.bunjang.co.kr/products/297967608",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:08:45+09:00"
+ "collected_at": "2026-12-12T06:43:38+09:00"
 }

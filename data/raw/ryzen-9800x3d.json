@@ -6,32 +6,69 @@
   "9800 x3d"
  ],
  "search_totals": {
-  "9800X3D": 713,
-  "라이젠 9800X3D": 344,
-  "9800 x3d": 690
+  "9800X3D": 715,
+  "라이젠 9800X3D": 345,
+  "9800 x3d": 692
  },
  "fetched": 360,
- "unique": 152,
- "kept": 19,
- "used_for_stats": 7,
- "excluded_new": 12,
+ "unique": 146,
+ "kept": 15,
+ "used_for_stats": 4,
+ "excluded_new": 11,
  "excluded_variant": 0,
- "dropped": 133,
+ "dropped": 131,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 532000,
-  "mean": 588857,
+  "count": 4,
+  "median": 526000,
+  "mean": 603000,
   "p25": 510000,
-  "p75": 660000,
+  "p75": 850000,
   "min": 510000,
-  "max": 850000
+  "max": 850000,
+  "small_sample": true
  },
  "listings": [
   {
+   "pid": 451476958,
+   "title": "AMD 라이젠7-6세대 9800X3D 그래니트릿지 정품(새제품)",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:40:05Z",
+   "url": "https://m.bunjang.co.kr/products/451476958",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 455782081,
+   "title": "라이젠 9800X3D 미개봉 새상품 CPU",
+   "price": 525000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:14:03Z",
+   "url": "https://m.bunjang.co.kr/products/455782081",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 455864127,
+   "title": "9800x3d + x870e보드 + 2열수냉쿨러",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:52:58Z",
+   "url": "https://m.bunjang.co.kr/products/455864127",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 457893915,
    "title": "라이젠 7 9800X3D 미개봉 + 써멀라이트 AM5 프레임 + PA120 SE 세트",
-   "price": 532000,
+   "price": 521500,
    "status": "SELLING",
    "updated_at": "2026-12-10T23:15:35Z",
    "url": "https://m.bunjang.co.kr/products/457893915",
@@ -53,50 +90,13 @@
    "condition": "중고"
   },
   {
-   "pid": 451476958,
-   "title": "AMD 라이젠7-6세대 9800X3D 그래니트릿지 정품(새제품)",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:25:12Z",
-   "url": "https://m.bunjang.co.kr/products/451476958",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 432667618,
-   "title": "9800x3d 고수율 판매합니다",
-   "price": 510000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:07:44Z",
-   "url": "https://m.bunjang.co.kr/products/432667618",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455782081,
-   "title": "라이젠 9800X3D 미개봉 새상품 CPU",
-   "price": 525000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:34:47Z",
-   "url": "https://m.bunjang.co.kr/products/455782081",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 456873258,
    "title": "9800x3d 국내 유통 멀티팩 미개봉",
    "price": 500000,
    "status": "SELLING",
    "updated_at": "2026-12-10T04:37:23Z",
    "url": "https://m.bunjang.co.kr/products/456873258",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [
     "미개봉/새것"
    ],
@@ -109,22 +109,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T04:29:33Z",
    "url": "https://m.bunjang.co.kr/products/459183148",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 455864127,
-   "title": "9800x3d + x870e보드 + 2열수냉쿨러",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:38:13Z",
-   "url": "https://m.bunjang.co.kr/products/455864127",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 443206051,
@@ -151,17 +140,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 449044835,
-   "title": "AMD 라이젠 7 9800X3D 정품",
-   "price": 540000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T08:31:36Z",
-   "url": "https://m.bunjang.co.kr/products/449044835",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 456566743,
@@ -194,20 +172,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T01:33:45Z",
    "url": "https://m.bunjang.co.kr/products/452985679",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 453085543,
-   "title": "AMD  9800X3D CPU  미개봉 신품",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T07:12:28Z",
-   "url": "https://m.bunjang.co.kr/products/453085543",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -220,22 +185,11 @@
    "status": "SELLING",
    "updated_at": "2026-11-15T05:53:16Z",
    "url": "https://m.bunjang.co.kr/products/446527286",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 447243603,
-   "title": "네고O. AMD 라이젠 7 9800X3D(네고가능,수수료포함)",
-   "price": 660000,
-   "status": "SELLING",
-   "updated_at": "2026-11-14T01:36:58Z",
-   "url": "https://m.bunjang.co.kr/products/447243603",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 448581368,
@@ -262,5 +216,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-11T08:59:55+09:00"
+ "collected_at": "2026-12-12T05:35:54+09:00"
 }

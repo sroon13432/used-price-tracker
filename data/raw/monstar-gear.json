@@ -5,27 +5,38 @@
   "몬스타기어 키보드"
  ],
  "search_totals": {
-  "몬스타기어": 51,
-  "몬스타기어 키보드": 36
+  "몬스타기어": 52,
+  "몬스타기어 키보드": 37
  },
- "fetched": 87,
- "unique": 50,
+ "fetched": 89,
+ "unique": 51,
  "kept": 35,
  "used_for_stats": 34,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 16,
  "stats": {
   "count": 34,
   "count_before_iqr": 34,
-  "median": 67500,
-  "mean": 73422,
-  "p25": 50000,
+  "median": 72000,
+  "mean": 74599,
+  "p25": 51500,
   "p75": 90000,
   "min": 40000,
   "max": 140000
  },
  "listings": [
+  {
+   "pid": 459522522,
+   "title": "몬스타기어 GUTS MASTER X1000W GOLD 파워 서플라이",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:49:47Z",
+   "url": "https://m.bunjang.co.kr/products/459522522",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457009654,
    "title": "몬스타기어 닌자 87PRO G 키보드 핑크 키보드",
@@ -161,17 +172,6 @@
    "condition": "중고"
   },
   {
-   "pid": 451635183,
-   "title": "몬스타기어 Stella75 (스텔라75) 판매",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-11-23T11:24:35Z",
-   "url": "https://m.bunjang.co.kr/products/451635183",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451135950,
    "title": "몬스타기어 TS183 키보드 화이트",
    "price": 58510,
@@ -200,7 +200,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-16T07:08:18Z",
    "url": "https://m.bunjang.co.kr/products/449403779",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -417,5 +417,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:58:59+09:00"
+ "collected_at": "2026-12-12T06:34:27+09:00"
 }

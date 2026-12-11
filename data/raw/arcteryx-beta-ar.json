@@ -8,39 +8,50 @@
  },
  "fetched": 94,
  "unique": 92,
- "kept": 53,
- "used_for_stats": 45,
+ "kept": 52,
+ "used_for_stats": 44,
  "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 39,
+ "dropped": 40,
  "stats": {
-  "count": 45,
-  "count_before_iqr": 45,
+  "count": 44,
+  "count_before_iqr": 44,
   "median": 550000,
-  "mean": 546111,
-  "p25": 420000,
-  "p75": 690000,
+  "mean": 552386,
+  "p25": 427000,
+  "p75": 695000,
   "min": 180000,
   "max": 900000
  },
  "listings": [
   {
-   "pid": 448968037,
-   "title": "아크테릭스 베타 AR 자켓",
+   "pid": 397621500,
+   "title": "아크테릭스 베타 ar s사이즈",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:30:30Z",
+   "url": "https://m.bunjang.co.kr/products/397621500",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456685746,
+   "title": "아크테릭스 베타 AR 자켓 블랙 M",
    "price": 750000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T23:32:47Z",
-   "url": "https://m.bunjang.co.kr/products/448968037",
-   "favorites": 2,
+   "updated_at": "2026-12-11T10:28:50Z",
+   "url": "https://m.bunjang.co.kr/products/456685746",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 438921077,
    "title": "아크테릭스 베타 ar 새상품 정품",
-   "price": 820000,
+   "price": 800000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T22:04:39Z",
+   "updated_at": "2026-12-11T07:47:50Z",
    "url": "https://m.bunjang.co.kr/products/438921077",
    "favorites": 6,
    "tags": [
@@ -49,13 +60,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 397621500,
-   "title": "아크테릭스 베타 ar s사이즈",
-   "price": 550000,
+   "pid": 448968037,
+   "title": "아크테릭스 베타 AR 자켓",
+   "price": 750000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T13:36:16Z",
-   "url": "https://m.bunjang.co.kr/products/397621500",
-   "favorites": 13,
+   "updated_at": "2026-12-10T23:32:47Z",
+   "url": "https://m.bunjang.co.kr/products/448968037",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -82,17 +93,6 @@
    "condition": "중고"
   },
   {
-   "pid": 456685746,
-   "title": "아크테릭스 베타 AR 자켓 블랙 M",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:10:08Z",
-   "url": "https://m.bunjang.co.kr/products/456685746",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450173405,
    "title": "아크테릭스 베타 ar 고어텍스 자켓 구형",
    "price": 230000,
@@ -111,17 +111,6 @@
    "updated_at": "2026-12-10T04:03:01Z",
    "url": "https://m.bunjang.co.kr/products/438508972",
    "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459073619,
-   "title": "아크테릭스 베타 AR 자켓 블랙",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T14:38:50Z",
-   "url": "https://m.bunjang.co.kr/products/459073619",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -294,7 +283,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-15T21:48:17Z",
    "url": "https://m.bunjang.co.kr/products/398180044",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -626,5 +615,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:08:45+09:00"
+ "collected_at": "2026-12-12T06:43:38+09:00"
 }

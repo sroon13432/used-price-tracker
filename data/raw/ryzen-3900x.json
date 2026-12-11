@@ -5,27 +5,52 @@
   "라이젠 9 3900X"
  ],
  "search_totals": {
-  "라이젠 3900X": 5,
-  "라이젠 9 3900X": 5
+  "라이젠 3900X": 7,
+  "라이젠 9 3900X": 7
  },
- "fetched": 10,
- "unique": 5,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 14,
+ "unique": 7,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 2,
-  "median": 185000,
-  "mean": 185000,
-  "p25": 185000,
+  "count": 4,
+  "median": 182500,
+  "mean": 181375,
+  "p25": 175500,
   "p75": 185000,
-  "min": 185000,
+  "min": 175500,
   "max": 185000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459520121,
+   "title": "AMD Ryzen9 라이젠9 3900x CPU 팝니다(풀박스)",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:38:59Z",
+   "url": "https://m.bunjang.co.kr/products/459520121",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459613559,
+   "title": "AMD 라이젠 9 3900X",
+   "price": 175500,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:14:28Z",
+   "url": "https://m.bunjang.co.kr/products/459613559",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455655532,
    "title": "AMD 라이젠 9 3900X CPU",
@@ -49,5 +74,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:03:52+09:00"
+ "collected_at": "2026-12-12T06:34:27+09:00"
 }

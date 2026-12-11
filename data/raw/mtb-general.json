@@ -5,27 +5,561 @@
   "MTB 산악자전거"
  ],
  "search_totals": {
-  "MTB": 2757,
-  "MTB 산악자전거": 297
+  "MTB": 2769,
+  "MTB 산악자전거": 300
  },
  "fetched": 240,
- "unique": 231,
- "kept": 118,
- "used_for_stats": 116,
+ "unique": 222,
+ "kept": 119,
+ "used_for_stats": 117,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 113,
+ "dropped": 103,
  "stats": {
-  "count": 115,
-  "count_before_iqr": 116,
-  "median": 300000,
-  "mean": 380496,
-  "p25": 180000,
-  "p75": 525000,
+  "count": 114,
+  "count_before_iqr": 117,
+  "median": 277500,
+  "mean": 359018,
+  "p25": 177500,
+  "p75": 500000,
   "min": 99999,
-  "max": 1100000
+  "max": 1000000
  },
  "listings": [
+  {
+   "pid": 451658699,
+   "title": "29인치 XT 카본 MTB 트위터 워리어 M사이즈",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:58:08Z",
+   "url": "https://m.bunjang.co.kr/products/451658699",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450078570,
+   "title": "후지 mtb 산악자전거 레드 미국판스램 27단 리모트",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:45:47Z",
+   "url": "https://m.bunjang.co.kr/products/450078570",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418553942,
+   "title": "필립스 풀샥 산악 MTB 자전거",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:44:03Z",
+   "url": "https://m.bunjang.co.kr/products/418553942",
+   "favorites": 49,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448744533,
+   "title": "정품 시마노 xt 26인치 휠셋 mtb",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:26:27Z",
+   "url": "https://m.bunjang.co.kr/products/448744533",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451148756,
+   "title": "SIDI 시디 최상급 카본 MTB 클릿슈즈/시마노 XTR 클릿페달",
+   "price": 275000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:41:09Z",
+   "url": "https://m.bunjang.co.kr/products/451148756",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458332196,
+   "title": "S-WORKS 에스웍스 최상급 카본 MTB 클릿슈즈",
+   "price": 248000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:41:01Z",
+   "url": "https://m.bunjang.co.kr/products/458332196",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451148093,
+   "title": "fizik 피직 인피니토 X1 최상급 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:40:53Z",
+   "url": "https://m.bunjang.co.kr/products/451148093",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456286987,
+   "title": "fizik 피직 벤토 x3 카본 MTB 클릿슈즈/시마노 XTR 클릿페달",
+   "price": 268000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:40:35Z",
+   "url": "https://m.bunjang.co.kr/products/456286987",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451146916,
+   "title": "SIDI 시디 최상급 카본 MTB 클릿슈즈/시마노 XTR 클릿페달",
+   "price": 247000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:40:13Z",
+   "url": "https://m.bunjang.co.kr/products/451146916",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459637097,
+   "title": "SIDI 시디 최상급 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:39:58Z",
+   "url": "https://m.bunjang.co.kr/products/459637097",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459636818,
+   "title": "S-WORKS 에스웍스 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
+   "price": 223000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:38:50Z",
+   "url": "https://m.bunjang.co.kr/products/459636818",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459635865,
+   "title": "S-WORKS 에스웍스 최상급 카본 MTB 클릿슈즈",
+   "price": 199000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:35:17Z",
+   "url": "https://m.bunjang.co.kr/products/459635865",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459635166,
+   "title": "Rapha 라파 익스플로어 그래블 카본 MTB 클릿슈즈/LOOK 룩 페달",
+   "price": 275000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:32:33Z",
+   "url": "https://m.bunjang.co.kr/products/459635166",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459634430,
+   "title": "SHIMANO 시마노 XC-702 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
+   "price": 234000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:29:15Z",
+   "url": "https://m.bunjang.co.kr/products/459634430",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459634122,
+   "title": "SHIMANO 시마노 RX8 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
+   "price": 208000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:27:38Z",
+   "url": "https://m.bunjang.co.kr/products/459634122",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 324137376,
+   "title": "promaster mtb 27.5인치",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:40:36Z",
+   "url": "https://m.bunjang.co.kr/products/324137376",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459611671,
+   "title": "mtB",
+   "price": 107000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:07:48Z",
+   "url": "https://m.bunjang.co.kr/products/459611671",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459598724,
+   "title": "코난트 mtb 싸게 팔아요",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:20:24Z",
+   "url": "https://m.bunjang.co.kr/products/459598724",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459591445,
+   "title": "인텐스 m16 m사이즈 프레임셋 풀샥 mtb",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:53:39Z",
+   "url": "https://m.bunjang.co.kr/products/459591445",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445255855,
+   "title": "yt tuse al2017 풀샥 MTB 급처",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:50:54Z",
+   "url": "https://m.bunjang.co.kr/products/445255855",
+   "favorites": 23,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 447170438,
+   "title": "크롬 백팩 가방 자전거 픽시 로드 BMX MTB",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:44:20Z",
+   "url": "https://m.bunjang.co.kr/products/447170438",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459582354,
+   "title": "아메리칸 이글 26인치 MTB 자전거",
+   "price": 169000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:21:33Z",
+   "url": "https://m.bunjang.co.kr/products/459582354",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459564727,
+   "title": "MTB 시마노 XT ST-M775 유압 듀얼 컨트롤 변속레버 3단***미사용품",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:23:23Z",
+   "url": "https://m.bunjang.co.kr/products/459564727",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459562010,
+   "title": "스캇 아스펙트 950  MTB 자전거",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:12:26Z",
+   "url": "https://m.bunjang.co.kr/products/459562010",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437915154,
+   "title": "KHS 1200alite 얼라이트 산악자전거 mtb 판매",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:07:04Z",
+   "url": "https://m.bunjang.co.kr/products/437915154",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444137458,
+   "title": "BMW 데오레30단 화이트 MTB 팔아요~!",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:58:59Z",
+   "url": "https://m.bunjang.co.kr/products/444137458",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445517291,
+   "title": "스캇 SCALE 60  MTB 팔아요~!",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:58:47Z",
+   "url": "https://m.bunjang.co.kr/products/445517291",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459557522,
+   "title": "MTB 시마노 XT SL M8000 3x11단 변속레버 좌우1조 (3)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:57:59Z",
+   "url": "https://m.bunjang.co.kr/products/459557522",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424548454,
+   "title": "엘파마 27.5인치 MTB 자전거",
+   "price": 790000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:15:08Z",
+   "url": "https://m.bunjang.co.kr/products/424548454",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447696299,
+   "title": "트렉 마린6 MTB 자전거 팝니다.",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:21:27Z",
+   "url": "https://m.bunjang.co.kr/products/447696299",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445550266,
+   "title": "트위터 스톰 2.0 카본 MTB 자전거 팝니다.",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:21:27Z",
+   "url": "https://m.bunjang.co.kr/products/445550266",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449418679,
+   "title": "위아위스 엘나스 익스퍼트 카본 MTB 자전거 팝니다.",
+   "price": 1150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:21:27Z",
+   "url": "https://m.bunjang.co.kr/products/449418679",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459524731,
+   "title": "MTB 시마노 XT SL M8000 3x11단 변속레버 좌우1조 (2)",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:57:49Z",
+   "url": "https://m.bunjang.co.kr/products/459524731",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459515260,
+   "title": "probe 600d mtb 산악자전거 판매합니다.",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T07:22:03Z",
+   "url": "https://m.bunjang.co.kr/products/459515260",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459494755,
+   "title": "엘파마 벤토르 mtb 판매",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:03:35Z",
+   "url": "https://m.bunjang.co.kr/products/459494755",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459493818,
+   "title": "SIDI 시디 MTB 클릿슈즈 + 에그비터1 판매합니다.",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:00:32Z",
+   "url": "https://m.bunjang.co.kr/products/459493818",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 391880669,
+   "title": "픽시,MTB",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:41:46Z",
+   "url": "https://m.bunjang.co.kr/products/391880669",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458877322,
+   "title": "피직 최상급  MTB 동계슈즈 41  260",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:10:38Z",
+   "url": "https://m.bunjang.co.kr/products/458877322",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459465661,
+   "title": "SHIMANO 시마노 XTR MTB 클릿페달/클릿",
+   "price": 107000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:09:05Z",
+   "url": "https://m.bunjang.co.kr/products/459465661",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452020117,
+   "title": "스캇 리플렉스 풀샥 MTB 산악자전거",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:05:22Z",
+   "url": "https://m.bunjang.co.kr/products/452020117",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447214888,
+   "title": "[폐업정리] 전시미개봉 새상품 22년 첼로 XC PRO 30 카본 24단 MTB",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:39:35Z",
+   "url": "https://m.bunjang.co.kr/products/447214888",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459456613,
+   "title": "피직(fizi:k)동계용 mtb 클릿슈즈판매(X5아티카)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:30:46Z",
+   "url": "https://m.bunjang.co.kr/products/459456613",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459453370,
+   "title": "트위터 스톰 2.0(TWITTER STORM 2.0) 카본 MTB 자전거.",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T03:14:20Z",
+   "url": "https://m.bunjang.co.kr/products/459453370",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420569703,
+   "title": "트리가(TRIGA) 27.5 카본 MTB (15인치) 가을 특별 할인가",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:17:22Z",
+   "url": "https://m.bunjang.co.kr/products/420569703",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442691841,
+   "title": "바팡 m600 용 풀샥 MTB 프레임(내용필독)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:05:57Z",
+   "url": "https://m.bunjang.co.kr/products/442691841",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456183944,
+   "title": "자이언트 마린8 MTB A급 팔아요 ~!",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:56:49Z",
+   "url": "https://m.bunjang.co.kr/products/456183944",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424143924,
+   "title": "트위터 카본 MTB 29인치 팔아요~!",
+   "price": 570000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:56:49Z",
+   "url": "https://m.bunjang.co.kr/products/424143924",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459430465,
+   "title": "코난트 MTB 자전거",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:16:08Z",
+   "url": "https://m.bunjang.co.kr/products/459430465",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447380445,
    "title": "클레인 만트라 레이스 (Klein Mantra Race) 정품 풀샥 MTB",
@@ -170,241 +704,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458455191,
-   "title": "첼로 MTB XS사이즈 프레임 26인치 휠",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:56:36Z",
-   "url": "https://m.bunjang.co.kr/products/458455191",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457552606,
-   "title": "컨티넨탈 크립토탈 27.5인치 mtb 타이어",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:01:53Z",
-   "url": "https://m.bunjang.co.kr/products/457552606",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455817484,
-   "title": "엘파마 pace p6000 mtb 자전거",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:02:28Z",
-   "url": "https://m.bunjang.co.kr/products/455817484",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445255855,
-   "title": "yt tuse al2017 풀샥 MTB 급처",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:54:46Z",
-   "url": "https://m.bunjang.co.kr/products/445255855",
-   "favorites": 23,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 451148756,
-   "title": "SIDI 시디 최상급 카본 MTB 클릿슈즈/시마노 XTR 클릿페달",
-   "price": 275000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:47:59Z",
-   "url": "https://m.bunjang.co.kr/products/451148756",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458332196,
-   "title": "S-WORKS 에스웍스 최상급 카본 MTB 클릿슈즈",
-   "price": 248000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:47:50Z",
-   "url": "https://m.bunjang.co.kr/products/458332196",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451148093,
-   "title": "fizik 피직 인피니토 X1 최상급 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
-   "price": 215000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:47:42Z",
-   "url": "https://m.bunjang.co.kr/products/451148093",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456286987,
-   "title": "fizik 피직 벤토 x3 카본 MTB 클릿슈즈/시마노 XTR 클릿페달",
-   "price": 268000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:47:18Z",
-   "url": "https://m.bunjang.co.kr/products/456286987",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451146916,
-   "title": "SIDI 시디 최상급 카본 MTB 클릿슈즈/시마노 XTR 클릿페달",
-   "price": 247000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:46:59Z",
-   "url": "https://m.bunjang.co.kr/products/451146916",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459367794,
-   "title": "SIDI 시디 최상급 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:46:50Z",
-   "url": "https://m.bunjang.co.kr/products/459367794",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459367422,
-   "title": "S-WORKS 에스웍스 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
-   "price": 223000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:45:28Z",
-   "url": "https://m.bunjang.co.kr/products/459367422",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416157555,
-   "title": "썬데이 비엠 bmx 픽시 로드 mtb 판/대",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:44:54Z",
-   "url": "https://m.bunjang.co.kr/products/416157555",
-   "favorites": 33,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459366446,
-   "title": "S-WORKS 에스웍스 최상급 카본 MTB 클릿슈즈",
-   "price": 199000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:41:53Z",
-   "url": "https://m.bunjang.co.kr/products/459366446",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459365852,
-   "title": "Rapha 라파 익스플로어 그래블 카본 MTB 클릿슈즈/LOOK 룩 페달",
-   "price": 275000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:39:21Z",
-   "url": "https://m.bunjang.co.kr/products/459365852",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459364891,
-   "title": "SHIMANO 시마노 XC-702 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
-   "price": 234000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:35:47Z",
-   "url": "https://m.bunjang.co.kr/products/459364891",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459364444,
-   "title": "SHIMANO 시마노 RX8 카본 MTB 클릿슈즈/시마노 XT 클릿페달",
-   "price": 208000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:34:13Z",
-   "url": "https://m.bunjang.co.kr/products/459364444",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459362974,
-   "title": "SHIMANO 시마노 XTR MTB 클릿페달/클릿",
-   "price": 107000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:29:04Z",
-   "url": "https://m.bunjang.co.kr/products/459362974",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453966860,
-   "title": "예거 벤츄라8 MTB 풀카본 블랙 레드 27.5인치 자전거 새상품급 싸게 팔아요",
-   "price": 830000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:23:30Z",
-   "url": "https://m.bunjang.co.kr/products/453966860",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 402068497,
-   "title": "첼로 MTB 자전거",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:05:25Z",
-   "url": "https://m.bunjang.co.kr/products/402068497",
-   "favorites": 25,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447170438,
-   "title": "크롬 백팩 가방 자전거 픽시 로드 BMX MTB",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:53:46Z",
-   "url": "https://m.bunjang.co.kr/products/447170438",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444999986,
-   "title": "포커스 카본 MTB S싸이즈",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:46:52Z",
-   "url": "https://m.bunjang.co.kr/products/444999986",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459288691,
    "title": "인피자 mtb 급처",
    "price": 200000,
@@ -418,178 +717,13 @@
    "condition": "중고"
   },
   {
-   "pid": 391880669,
-   "title": "픽시,MTB",
-   "price": 250000,
+   "pid": 459257439,
+   "title": "BMC MTB 자전거",
+   "price": 400000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T11:50:54Z",
-   "url": "https://m.bunjang.co.kr/products/391880669",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447890624,
-   "title": "메리다 mtb 디브 27단",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:27:18Z",
-   "url": "https://m.bunjang.co.kr/products/447890624",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425453966,
-   "title": "트렉 마린 6300 XT MTB 자전거 팔아요~!",
-   "price": 440000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:45:47Z",
-   "url": "https://m.bunjang.co.kr/products/425453966",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424143924,
-   "title": "트위터 카본 MTB 29인치 팔아요~!",
-   "price": 570000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:45:31Z",
-   "url": "https://m.bunjang.co.kr/products/424143924",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459274215,
-   "title": "MTB 시마노 XT SL-M780 2(3)단 x 10단 변속레버 좌우1조 (6)",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:01:49Z",
-   "url": "https://m.bunjang.co.kr/products/459274215",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442497851,
-   "title": "부산 칼라스10 MTB 자전거팝니다(큰사이즈)",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:09:10Z",
-   "url": "https://m.bunjang.co.kr/products/442497851",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458893385,
-   "title": "구스토(GUSTO) MCX 1.1 카본 MTB (16인치)",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:02:40Z",
-   "url": "https://m.bunjang.co.kr/products/458893385",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459239278,
-   "title": "MTB 시마노 XT SL M8000 3x11단 변속레버 좌우1조 (1)",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:02:11Z",
-   "url": "https://m.bunjang.co.kr/products/459239278",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459235265,
-   "title": "MTB 시마노 XT SL-M780 2(3)단 x 10단 변속레버 좌우1조 (5)",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:47:40Z",
-   "url": "https://m.bunjang.co.kr/products/459235265",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 288524908,
-   "title": "독일 haibike freed 7.55 풀카본 MTB 산악자전거",
-   "price": 910000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:31:34Z",
-   "url": "https://m.bunjang.co.kr/products/288524908",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455756255,
-   "title": "블랙 MTB 자전거 세트",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:58:08Z",
-   "url": "https://m.bunjang.co.kr/products/455756255",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459204425,
-   "title": "스페셜라이즈드 mtb",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:55:05Z",
-   "url": "https://m.bunjang.co.kr/products/459204425",
+   "updated_at": "2026-12-10T09:03:18Z",
+   "url": "https://m.bunjang.co.kr/products/459257439",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456921965,
-   "title": "자이언트 XTC 2 MTB 자전거 화이트/블루 S사이즈 싸게 팔아요",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:46:25Z",
-   "url": "https://m.bunjang.co.kr/products/456921965",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451335779,
-   "title": "자이언트 패덤 1 블랙 MTB M사이즈 싸게 팔아요",
-   "price": 720000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:46:25Z",
-   "url": "https://m.bunjang.co.kr/products/451335779",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458877322,
-   "title": "피직 최상급  MTB 동계슈즈 41  260",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:30:02Z",
-   "url": "https://m.bunjang.co.kr/products/458877322",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451658699,
-   "title": "29인치 XT 카본 MTB 트위터 워리어 M사이즈",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:32:01Z",
-   "url": "https://m.bunjang.co.kr/products/451658699",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -605,24 +739,13 @@
    "condition": "중고"
   },
   {
-   "pid": 425512372,
-   "title": "자이언트 XTC MTB 자전거 블랙 블루",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:11:05Z",
-   "url": "https://m.bunjang.co.kr/products/425512372",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450847262,
    "title": "(쿨거시 36) 자바 사비아 풀샥 MTB 산악자전거 가성비 풀샥 판매 (검색어: 로드 픽시)",
    "price": 360000,
    "status": "SELLING",
    "updated_at": "2026-12-10T03:52:12Z",
    "url": "https://m.bunjang.co.kr/products/450847262",
-   "favorites": 35,
+   "favorites": 36,
    "tags": [],
    "condition": "중고"
   },
@@ -633,18 +756,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T03:15:09Z",
    "url": "https://m.bunjang.co.kr/products/459165984",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420569703,
-   "title": "트리가(TRIGA) 27.5 카본 MTB (15인치) 가을 특별 할인가",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:12:21Z",
-   "url": "https://m.bunjang.co.kr/products/420569703",
-   "favorites": 16,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -671,63 +783,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459092699,
-   "title": "스캇 스케일740 mtb m사이즈",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T16:04:46Z",
-   "url": "https://m.bunjang.co.kr/products/459092699",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459055153,
-   "title": "피닉스 풀샥 mtb",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T13:43:26Z",
-   "url": "https://m.bunjang.co.kr/products/459055153",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459006997,
-   "title": "새상품@100% 알텍 MTB 헬멧 그레이",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T11:35:51Z",
-   "url": "https://m.bunjang.co.kr/products/459006997",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458919704,
-   "title": "풀샥 MTB",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T06:45:12Z",
-   "url": "https://m.bunjang.co.kr/products/458919704",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458910665,
-   "title": "첼로 크로노 MTB 자전거 팝니다",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T06:11:42Z",
-   "url": "https://m.bunjang.co.kr/products/458910665",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 452353157,
    "title": "첼로 산악자전거 MTB 블랙/레드 (판매)",
    "price": 100000,
@@ -739,17 +794,6 @@
    "condition": "중고"
   },
   {
-   "pid": 437915154,
-   "title": "KHS 1200alite 얼라이트 산악자전거 mtb 판매",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T21:57:55Z",
-   "url": "https://m.bunjang.co.kr/products/437915154",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 440230450,
    "title": "메리다 빅세븐 800-KR(Merida BIG.SEVEN 800-KR) 산악자전거(MTB)",
    "price": 900000,
@@ -757,17 +801,6 @@
    "updated_at": "2026-12-07T00:14:26Z",
    "url": "https://m.bunjang.co.kr/products/440230450",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418553942,
-   "title": "필립스 풀샥 산악 MTB 자전거",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T08:33:25Z",
-   "url": "https://m.bunjang.co.kr/products/418553942",
-   "favorites": 49,
    "tags": [],
    "condition": "중고"
   },
@@ -808,17 +841,6 @@
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 450078570,
-   "title": "후지 mtb 산악자전거 레드 미국판스램 27단 리모트",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T05:40:31Z",
-   "url": "https://m.bunjang.co.kr/products/450078570",
-   "favorites": 1,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -922,7 +944,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T13:00:00Z",
    "url": "https://m.bunjang.co.kr/products/440494084",
-   "favorites": 37,
+   "favorites": 39,
    "tags": [],
    "condition": "중고"
   },
@@ -934,17 +956,6 @@
    "updated_at": "2026-11-25T01:39:31Z",
    "url": "https://m.bunjang.co.kr/products/452020278",
    "favorites": 25,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452020117,
-   "title": "스캇 리플렉스 풀샥 MTB 산악자전거",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T01:38:21Z",
-   "url": "https://m.bunjang.co.kr/products/452020117",
-   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -966,7 +977,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-15T23:09:40Z",
    "url": "https://m.bunjang.co.kr/products/416222905",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -990,7 +1001,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T13:00:22Z",
    "url": "https://m.bunjang.co.kr/products/393235297",
-   "favorites": 22,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -1023,7 +1034,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-06T16:20:48Z",
    "url": "https://m.bunjang.co.kr/products/446412907",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1144,7 +1155,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-20T23:16:16Z",
    "url": "https://m.bunjang.co.kr/products/397740235",
-   "favorites": 38,
+   "favorites": 39,
    "tags": [],
    "condition": "중고"
   },
@@ -1347,5 +1358,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:13:39+09:00"
+ "collected_at": "2026-12-12T06:48:14+09:00"
 }

@@ -6,25 +6,25 @@
   "지포스 5090"
  ],
  "search_totals": {
-  "RTX 5090": 314,
+  "RTX 5090": 309,
   "5090 그래픽카드": 47,
   "지포스 5090": 11
  },
- "fetched": 178,
- "unique": 126,
- "kept": 54,
- "used_for_stats": 51,
+ "fetched": 167,
+ "unique": 118,
+ "kept": 46,
+ "used_for_stats": 43,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 72,
  "stats": {
-  "count": 45,
-  "count_before_iqr": 51,
+  "count": 39,
+  "count_before_iqr": 43,
   "median": 7895000,
-  "mean": 8082111,
-  "p25": 7695000,
-  "p75": 8415000,
-  "min": 7535000,
+  "mean": 8060128,
+  "p25": 7705000,
+  "p75": 8605000,
+  "min": 6500000,
   "max": 9000000
  },
  "listings": [
@@ -473,17 +473,6 @@
    "condition": "중고"
   },
   {
-   "pid": 410929668,
-   "title": "12600KF/h810/RTX5090/1TB",
-   "price": 7635000,
-   "status": "SELLING",
-   "updated_at": "2026-05-29T05:16:09Z",
-   "url": "https://m.bunjang.co.kr/products/410929668",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 410928187,
    "title": "[MSI] 지포스 RTX 5090 슈프림 SOC D7 32GB 하이퍼프로",
    "price": 6500000,
@@ -506,89 +495,12 @@
    "condition": "중고"
   },
   {
-   "pid": 410908501,
-   "title": "7600X/a620/RTX5090/1TB",
-   "price": 7675000,
-   "status": "SELLING",
-   "updated_at": "2026-05-29T03:05:40Z",
-   "url": "https://m.bunjang.co.kr/products/410908501",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410561933,
-   "title": "13400/h810/RTX5090/1TB",
-   "price": 7745000,
-   "status": "SELLING",
-   "updated_at": "2026-05-27T06:34:38Z",
-   "url": "https://m.bunjang.co.kr/products/410561933",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 410556144,
    "title": "14700/h810/RTX5090/512GB",
    "price": 7895000,
    "status": "SELLING",
    "updated_at": "2026-05-27T06:03:39Z",
    "url": "https://m.bunjang.co.kr/products/410556144",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410541499,
-   "title": "9600X/a620/RTX5090/1TB",
-   "price": 7645000,
-   "status": "SELLING",
-   "updated_at": "2026-05-27T04:39:39Z",
-   "url": "https://m.bunjang.co.kr/products/410541499",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410532902,
-   "title": "9600X/a620/RTX5090/512GB",
-   "price": 7545000,
-   "status": "SELLING",
-   "updated_at": "2026-05-27T03:48:39Z",
-   "url": "https://m.bunjang.co.kr/products/410532902",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410355922,
-   "title": "14700/h810/RTX5090/1TB",
-   "price": 7895000,
-   "status": "SELLING",
-   "updated_at": "2026-05-26T04:48:43Z",
-   "url": "https://m.bunjang.co.kr/products/410355922",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410339399,
-   "title": "7900X3D/a620/RTX5090/1TB",
-   "price": 8105000,
-   "status": "SELLING",
-   "updated_at": "2026-05-26T03:03:51Z",
-   "url": "https://m.bunjang.co.kr/products/410339399",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410337194,
-   "title": "7900X3D/a620/RTX5090/512GB",
-   "price": 8105000,
-   "status": "SELLING",
-   "updated_at": "2026-05-26T02:47:38Z",
-   "url": "https://m.bunjang.co.kr/products/410337194",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -629,5 +541,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-11T08:59:55+09:00"
+ "collected_at": "2026-12-12T05:34:06+09:00"
 }

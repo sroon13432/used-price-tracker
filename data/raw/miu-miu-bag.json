@@ -5,27 +5,475 @@
   "미우미우 가방"
  ],
  "search_totals": {
-  "미우미우": 4872,
-  "미우미우 가방": 239
+  "미우미우": 4887,
+  "미우미우 가방": 241
  },
  "fetched": 240,
- "unique": 229,
- "kept": 80,
- "used_for_stats": 74,
- "excluded_new": 6,
+ "unique": 230,
+ "kept": 76,
+ "used_for_stats": 71,
+ "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 149,
+ "dropped": 154,
  "stats": {
-  "count": 74,
-  "count_before_iqr": 74,
-  "median": 569500,
-  "mean": 659419,
-  "p25": 350000,
-  "p75": 958500,
+  "count": 71,
+  "count_before_iqr": 71,
+  "median": 700000,
+  "mean": 726015,
+  "p25": 370000,
+  "p75": 1000000,
   "min": 250000,
   "max": 1400000
  },
  "listings": [
+  {
+   "pid": 413444382,
+   "title": "미우미우 라피아 우븐 미니백",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T18:52:23Z",
+   "url": "https://m.bunjang.co.kr/products/413444382",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459683554,
+   "title": "미우미우 24SS 컬렉션 런웨이 스퀘어 하금테 안경",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:32:06Z",
+   "url": "https://m.bunjang.co.kr/products/459683554",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458440365,
+   "title": "미우미우 루슈 나파 로퍼 블랙 (38)",
+   "price": 1030000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:05:42Z",
+   "url": "https://m.bunjang.co.kr/products/458440365",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444062365,
+   "title": "(36)미우미우 데님 블루좀 새파이어 자켓",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T17:04:53Z",
+   "url": "https://m.bunjang.co.kr/products/444062365",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450399312,
+   "title": "미우미우 마테라쎄 나파 가죽 미니 호보백",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:37:37Z",
+   "url": "https://m.bunjang.co.kr/products/450399312",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453707758,
+   "title": "미우미우 마크라메 블랙 메리제인 36",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:09:54Z",
+   "url": "https://m.bunjang.co.kr/products/453707758",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452322642,
+   "title": "미우미우 반지",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:40:16Z",
+   "url": "https://m.bunjang.co.kr/products/452322642",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381350364,
+   "title": "미우미우 스니커즈 새상품(240)",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:36:03Z",
+   "url": "https://m.bunjang.co.kr/products/381350364",
+   "favorites": 26,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 325650226,
+   "title": "미우미우 로고 크롭 자켓",
+   "price": 299000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:29:36Z",
+   "url": "https://m.bunjang.co.kr/products/325650226",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424504619,
+   "title": "미우미우 플랫폼샌들",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:25:58Z",
+   "url": "https://m.bunjang.co.kr/products/424504619",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444395603,
+   "title": "미우미우 남녀공용 하금테 안경 런웨이 장원영",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:55:11Z",
+   "url": "https://m.bunjang.co.kr/products/444395603",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452523399,
+   "title": "미우미우 나파 가죽 미니백",
+   "price": 852000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:45:54Z",
+   "url": "https://m.bunjang.co.kr/products/452523399",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 294841296,
+   "title": "미우미우 데님 베이스볼캡 핑크",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:41:09Z",
+   "url": "https://m.bunjang.co.kr/products/294841296",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 360865911,
+   "title": "오늘만 [새상품.정가250이상] miumiu 화사한 니트 미우미우",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:58:12Z",
+   "url": "https://m.bunjang.co.kr/products/360865911",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459624485,
+   "title": "새상품 40 미우미우 에메랄드 셔츠",
+   "price": 890000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:52:12Z",
+   "url": "https://m.bunjang.co.kr/products/459624485",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 373410050,
+   "title": "미우미우 블랙 레더 샌들",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:50:05Z",
+   "url": "https://m.bunjang.co.kr/products/373410050",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422200708,
+   "title": "미우미우 정풍 셔츠 원피스 40",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:18:30Z",
+   "url": "https://m.bunjang.co.kr/products/422200708",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459614331,
+   "title": "미우미우 스트랩 샌들 에나멜큐빅",
+   "price": 457000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:16:47Z",
+   "url": "https://m.bunjang.co.kr/products/459614331",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456898703,
+   "title": "미우미우 26ss 집업 숏슬리브 38 (런웨이피스)",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:15:53Z",
+   "url": "https://m.bunjang.co.kr/products/456898703",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415022951,
+   "title": "미우미우 선글라스 SMU 13ZF",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:39:35Z",
+   "url": "https://m.bunjang.co.kr/products/415022951",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 312852519,
+   "title": "새상품 미우미우 드릴햇 버킷햇 모자 L",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:37:08Z",
+   "url": "https://m.bunjang.co.kr/products/312852519",
+   "favorites": 18,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 447165617,
+   "title": "[25fw] 미우미우 체크 테크니컬 자켓 48사이즈",
+   "price": 1330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:18:44Z",
+   "url": "https://m.bunjang.co.kr/products/447165617",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430235040,
+   "title": "미우미우 정품 2017 빅카라 리본 티셔츠 S / Made in Italy",
+   "price": 295000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:10:13Z",
+   "url": "https://m.bunjang.co.kr/products/430235040",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456932189,
+   "title": "미우미우 2024 SS 투톤 스트라이프 니트",
+   "price": 970000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:07:53Z",
+   "url": "https://m.bunjang.co.kr/products/456932189",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 336082121,
+   "title": "미우미우 마테라쎄",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:02:38Z",
+   "url": "https://m.bunjang.co.kr/products/336082121",
+   "favorites": 36,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459589978,
+   "title": "(정품)미우미우 페이턴트 로퍼 블랙 EU 37",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:48:47Z",
+   "url": "https://m.bunjang.co.kr/products/459589978",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 250440386,
+   "title": "[miumiu] 미우미우 글리터 스니커즈 235",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:10:10Z",
+   "url": "https://m.bunjang.co.kr/products/250440386",
+   "favorites": 32,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459575888,
+   "title": "미우미우 리가드 안경 백화점 정품!",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:01:05Z",
+   "url": "https://m.bunjang.co.kr/products/459575888",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459569483,
+   "title": "미우미우 타이 여성 가디건 36사이즈 26ss",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:38:56Z",
+   "url": "https://m.bunjang.co.kr/products/459569483",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459568990,
+   "title": "미우미우 폴로 티셔츠 26ss 38사이즈 판매합니다",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:37:37Z",
+   "url": "https://m.bunjang.co.kr/products/459568990",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 288019460,
+   "title": "미우미우 슬링백 슈즈",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:20:48Z",
+   "url": "https://m.bunjang.co.kr/products/288019460",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424697860,
+   "title": "[40]미우미우 데님 반팔셔츠",
+   "price": 1250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:09:47Z",
+   "url": "https://m.bunjang.co.kr/products/424697860",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436377775,
+   "title": "정품 미우미우 신발 스니커즈",
+   "price": 440000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:05:22Z",
+   "url": "https://m.bunjang.co.kr/products/436377775",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459548367,
+   "title": "미우미우 완더 호보백 스몰 블랙 완더 마테라쎄 나파 가죽 호보",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:28:57Z",
+   "url": "https://m.bunjang.co.kr/products/459548367",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459539288,
+   "title": "[35] 미우미우 페이턴트 벨벳 블록힐 펌프스 블랙 네이비 5I010A 3AHX F0D9M",
+   "price": 540000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:55:52Z",
+   "url": "https://m.bunjang.co.kr/products/459539288",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459507181,
+   "title": "미우미우 MU 09XV BLACK",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:51:21Z",
+   "url": "https://m.bunjang.co.kr/products/459507181",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459474150,
+   "title": "미우미우 아플리케 데님 오버롤 팬츠 24 SIZE",
+   "price": 1060000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T04:46:39Z",
+   "url": "https://m.bunjang.co.kr/products/459474150",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458482483,
+   "title": "미우미우 샌들 진주 스트랩 구두",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:53:34Z",
+   "url": "https://m.bunjang.co.kr/products/458482483",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459423289,
+   "title": "미우미우 페니 로퍼 36.5",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:30:07Z",
+   "url": "https://m.bunjang.co.kr/products/459423289",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459438706,
+   "title": "38 / 미우미우 캐시미어 베스트 내츄럴 블루 MMV254",
+   "price": 820000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:04:51Z",
+   "url": "https://m.bunjang.co.kr/products/459438706",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458555082,
    "title": "미우미우 스피릿 블랙",
@@ -33,18 +481,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T01:23:26Z",
    "url": "https://m.bunjang.co.kr/products/458555082",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445487302,
-   "title": "미우미우 글림스 선글라스",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:56:23Z",
-   "url": "https://m.bunjang.co.kr/products/445487302",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +492,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T00:55:48Z",
    "url": "https://m.bunjang.co.kr/products/454148542",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -71,17 +508,6 @@
    "condition": "중고"
   },
   {
-   "pid": 427103605,
-   "title": "미우미우 스니커즈 37.5",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:36:37Z",
-   "url": "https://m.bunjang.co.kr/products/427103605",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 452391937,
    "title": "90s miumiu 미우미우 이태리제 로퍼 더비 슬립온 윙팁 드레스 슈즈 265",
    "price": 339000,
@@ -93,30 +519,8 @@
    "condition": "중고"
   },
   {
-   "pid": 451626237,
-   "title": "미우미우 발레리나 플랫",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:25:03Z",
-   "url": "https://m.bunjang.co.kr/products/451626237",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459423289,
-   "title": "미우미우 페니 로퍼 36.5",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:24:41Z",
-   "url": "https://m.bunjang.co.kr/products/459423289",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459420513,
-   "title": "미우미우 볼캡 블랙 XL 사이즈 남성 착용 가능",
+   "title": "미우미우 모자 볼캡 블랙 XL 사이즈 남성 착용 가능 모델",
    "price": 410000,
    "status": "SELLING",
    "updated_at": "2026-12-11T00:01:41Z",
@@ -159,429 +563,12 @@
    "condition": "중고"
   },
   {
-   "pid": 458275892,
-   "title": "오늘만!! 미우미우 코튼 피케 폴로 셔츠 코코아 브라운",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:37:38Z",
-   "url": "https://m.bunjang.co.kr/products/458275892",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446084128,
-   "title": "미우미우 스트라이프 티셔츠 L",
-   "price": 498000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:04:25Z",
-   "url": "https://m.bunjang.co.kr/products/446084128",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457852683,
-   "title": "미우미우 리본 사첼백 _일주일 대폭할인",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:33:28Z",
-   "url": "https://m.bunjang.co.kr/products/457852683",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 367149962,
-   "title": "미우미우 정품 여성 트렌치",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:29:06Z",
-   "url": "https://m.bunjang.co.kr/products/367149962",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441276998,
-   "title": "미우미우 리가드 안경",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:52:07Z",
-   "url": "https://m.bunjang.co.kr/products/441276998",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450399312,
-   "title": "미우미우 마테라쎄 나파 가죽 미니 호보백",
-   "price": 1400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:02:12Z",
-   "url": "https://m.bunjang.co.kr/products/450399312",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414629016,
-   "title": "미우미우 하이웨이스트 와이드 데님 팬츠 GWP39",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:51:52Z",
-   "url": "https://m.bunjang.co.kr/products/414629016",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 375392185,
-   "title": "미우미우 정품 새제품 플랫폼 스니커즈 선물용 추천",
-   "price": 532000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:24:43Z",
-   "url": "https://m.bunjang.co.kr/products/375392185",
-   "favorites": 23,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 452322642,
-   "title": "미우미우 반지",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:07:51Z",
-   "url": "https://m.bunjang.co.kr/products/452322642",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440220070,
-   "title": "(38)미우미우 드릴 발레리나 슈즈",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:42:46Z",
-   "url": "https://m.bunjang.co.kr/products/440220070",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 390307961,
-   "title": "미우미우 리본 로고 미니 원피스 새상품",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:34:06Z",
-   "url": "https://m.bunjang.co.kr/products/390307961",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 433974012,
-   "title": "미우미우 크롭티(새상품,정품)",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:25:21Z",
-   "url": "https://m.bunjang.co.kr/products/433974012",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 442700903,
-   "title": "미우미우 슬리퍼 36size(새상품)",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:25:21Z",
-   "url": "https://m.bunjang.co.kr/products/442700903",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 440965007,
-   "title": "미우미우 울 워머 장갑",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:25:06Z",
-   "url": "https://m.bunjang.co.kr/products/440965007",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424504619,
-   "title": "미우미우 플랫폼샌들",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:21:28Z",
-   "url": "https://m.bunjang.co.kr/products/424504619",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383266525,
-   "title": "미우미우(MIU MIU) 롱부츠 /니 하이 부츠",
-   "price": 490000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:15:02Z",
-   "url": "https://m.bunjang.co.kr/products/383266525",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408817810,
-   "title": "미우미우 스피릿 마테라쎄 시레 미니백 정품",
-   "price": 990000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:46:40Z",
-   "url": "https://m.bunjang.co.kr/products/408817810",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440093799,
-   "title": "23fw 미우미우 가먼트다잉 가디건",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:38:48Z",
-   "url": "https://m.bunjang.co.kr/products/440093799",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445796875,
-   "title": "미우미우 볼캡",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:23:05Z",
-   "url": "https://m.bunjang.co.kr/products/445796875",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 117337219,
-   "title": "미우미우 마테라쎄 토드백",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:11:39Z",
-   "url": "https://m.bunjang.co.kr/products/117337219",
-   "favorites": 82,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459354212,
-   "title": "정품 펜디 벨트 ff 로고 버클 레더 벨트 70사이즈 프라다 미우미우 셀린느",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:00:35Z",
-   "url": "https://m.bunjang.co.kr/products/459354212",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417398696,
-   "title": "미우미우 베이스 볼 캡 (M사이즈)",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:42:35Z",
-   "url": "https://m.bunjang.co.kr/products/417398696",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439953913,
-   "title": "미우미우 정품 블랙 점프수트",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:39:01Z",
-   "url": "https://m.bunjang.co.kr/products/439953913",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459343454,
-   "title": "미우미우 스트라이프 롱슬리브 티 그린 M",
-   "price": 680000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:28:49Z",
-   "url": "https://m.bunjang.co.kr/products/459343454",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457589951,
-   "title": "(새상품) 미우미우 크리스탈 헤어핀 단종",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:17:31Z",
-   "url": "https://m.bunjang.co.kr/products/457589951",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459330206,
-   "title": "38 / 미우미우 캐시미어 베스트 내츄럴 블루 MMV254",
-   "price": 820000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:52:39Z",
-   "url": "https://m.bunjang.co.kr/products/459330206",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459327699,
    "title": "[패피스] 미우미우 마틀라세 나파 가죽 버킷백 블랙",
    "price": 984000,
    "status": "SELLING",
    "updated_at": "2026-12-10T12:45:28Z",
    "url": "https://m.bunjang.co.kr/products/459327699",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455992148,
-   "title": "정품) 미우미우 더블 코트 그레이 55사이즈",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:25:12Z",
-   "url": "https://m.bunjang.co.kr/products/455992148",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456937435,
-   "title": "미우미우 미니백",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:36:04Z",
-   "url": "https://m.bunjang.co.kr/products/456937435",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459276602,
-   "title": "미우미우 화이트 머플러 목도리",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:10:02Z",
-   "url": "https://m.bunjang.co.kr/products/459276602",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458208390,
-   "title": "[정품/실착1회] 미우미우 골드 글리터 스트랩 키튼힐, 37.5/245 (연말파티/하객룩 최고)",
-   "price": 373000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:09:08Z",
-   "url": "https://m.bunjang.co.kr/products/458208390",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459270351,
-   "title": "정품/감별완료] 미우미우(Miu Miu) 24년 버진울 크롭 가디건 다크그레이 (44 사이즈)",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:48:04Z",
-   "url": "https://m.bunjang.co.kr/products/459270351",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459240805,
-   "title": "미우미우 스피릿 네이비 도트",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:07:22Z",
-   "url": "https://m.bunjang.co.kr/products/459240805",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447993554,
-   "title": "MIUMIU 미우미우 ( 스퀘어 / 라운드 )",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:26:31Z",
-   "url": "https://m.bunjang.co.kr/products/447993554",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459200812,
-   "title": "미우미우 정품 패디드 패딩",
-   "price": 1190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:41:49Z",
-   "url": "https://m.bunjang.co.kr/products/459200812",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453707758,
-   "title": "미우미우 마크라메 블랙 메리제인 36",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:49:23Z",
-   "url": "https://m.bunjang.co.kr/products/453707758",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455278887,
-   "title": "미우미우 블리치드 가죽 덱 슈즈 220",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:43:19Z",
-   "url": "https://m.bunjang.co.kr/products/455278887",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459171164,
-   "title": "미우미우 안경",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:38:04Z",
-   "url": "https://m.bunjang.co.kr/products/459171164",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -594,28 +581,6 @@
    "updated_at": "2026-12-10T02:23:09Z",
    "url": "https://m.bunjang.co.kr/products/282333397",
    "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459149301,
-   "title": "미우미우 정품 선글라스 블랙 금장 체인 여성용",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:00:04Z",
-   "url": "https://m.bunjang.co.kr/products/459149301",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452523399,
-   "title": "미우미우 나파 가죽 미니백",
-   "price": 852000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T15:16:36Z",
-   "url": "https://m.bunjang.co.kr/products/452523399",
-   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -688,7 +653,7 @@
   {
    "pid": 451613204,
    "title": "미우미우 마테라쎄",
-   "price": 750000,
+   "price": 700000,
    "status": "SELLING",
    "updated_at": "2026-11-23T10:11:02Z",
    "url": "https://m.bunjang.co.kr/products/451613204",
@@ -726,17 +691,6 @@
    "updated_at": "2026-11-01T10:43:29Z",
    "url": "https://m.bunjang.co.kr/products/444937054",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444321921,
-   "title": "미우미우 스피릿 시레",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-10-30T06:36:59Z",
-   "url": "https://m.bunjang.co.kr/products/444321921",
-   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -919,5 +873,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:23:26+09:00"
+ "collected_at": "2026-12-12T06:57:24+09:00"
 }

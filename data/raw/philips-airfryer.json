@@ -4,26 +4,37 @@
   "필립스 에어프라이어"
  ],
  "search_totals": {
-  "필립스 에어프라이어": 27
+  "필립스 에어프라이어": 29
  },
- "fetched": 27,
- "unique": 27,
- "kept": 14,
- "used_for_stats": 10,
+ "fetched": 29,
+ "unique": 29,
+ "kept": 15,
+ "used_for_stats": 11,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 13,
+ "dropped": 14,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 47500,
-  "mean": 53800,
-  "p25": 44500,
-  "p75": 65000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 49000,
+  "mean": 56182,
+  "p25": 45000,
+  "p75": 80000,
   "min": 40000,
   "max": 80000
  },
  "listings": [
+  {
+   "pid": 459596358,
+   "title": "필립스 에어프라이어 모델명:HD-9743/45",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:11:52Z",
+   "url": "https://m.bunjang.co.kr/products/459596358",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 437878172,
    "title": "[*새상품/무료배송*] 필립스 에어프라이어 4.2L",
@@ -189,5 +200,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:39:25+09:00"
+ "collected_at": "2026-12-12T06:16:02+09:00"
 }

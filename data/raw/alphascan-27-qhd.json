@@ -5,23 +5,38 @@
   "알파스캔 27인치 QHD 모니터"
  ],
  "search_totals": {
-  "알파스캔 27 QHD": 3,
-  "알파스캔 27인치 QHD 모니터": 1
+  "알파스캔 27 QHD": 4,
+  "알파스캔 27인치 QHD 모니터": 2
  },
- "fetched": 4,
- "unique": 3,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 6,
+ "unique": 4,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 150000,
+  "mean": 150000,
+  "p25": 150000,
+  "p75": 150000,
+  "min": 150000,
+  "max": 150000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-11T09:58:59+09:00"
+ "listings": [
+  {
+   "pid": 459530689,
+   "title": "알파스캔 AGON AG271QG 27인치 QHD 165Hz 게이밍 모니터 판매합니다.",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:22:25Z",
+   "url": "https://m.bunjang.co.kr/products/459530689",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-12T06:34:27+09:00"
 }

@@ -5,27 +5,420 @@
   "아디다스 스페지알"
  ],
  "search_totals": {
-  "스페지알": 924,
-  "아디다스 스페지알": 900
+  "스페지알": 927,
+  "아디다스 스페지알": 902
  },
  "fetched": 240,
  "unique": 124,
- "kept": 89,
- "used_for_stats": 82,
- "excluded_new": 7,
+ "kept": 87,
+ "used_for_stats": 81,
+ "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 35,
+ "dropped": 37,
  "stats": {
   "count": 79,
-  "count_before_iqr": 82,
+  "count_before_iqr": 81,
   "median": 60000,
-  "mean": 61845,
+  "mean": 63187,
   "p25": 45000,
-  "p75": 73000,
+  "p75": 75000,
   "min": 40000,
-  "max": 117000
+  "max": 120000
  },
  "listings": [
+  {
+   "pid": 457661327,
+   "title": "아디다스 스페지알 그린 스웨이드 270",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:31:21Z",
+   "url": "https://m.bunjang.co.kr/products/457661327",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381644995,
+   "title": "[255] 아디다스 스페지알 핸드볼 코어 블랙",
+   "price": 109000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:06:00Z",
+   "url": "https://m.bunjang.co.kr/products/381644995",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425434461,
+   "title": "아디다스 스페지알 240",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T20:40:04Z",
+   "url": "https://m.bunjang.co.kr/products/425434461",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459475487,
+   "title": "아디다스 스니커즈 스페지알 나이트인디고 240",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T18:28:53Z",
+   "url": "https://m.bunjang.co.kr/products/459475487",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424761761,
+   "title": "아디다스 스페지알 스카이블루 275",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:05:56Z",
+   "url": "https://m.bunjang.co.kr/products/424761761",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451418540,
+   "title": "아디다스 핸드볼 스페지알 옐로우 280 새상품",
+   "price": 64000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:02:14Z",
+   "url": "https://m.bunjang.co.kr/products/451418540",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 348014200,
+   "title": "아디다스 스페지알 if9014",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:41:02Z",
+   "url": "https://m.bunjang.co.kr/products/348014200",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445304942,
+   "title": "[W 220]아디다스 핸드볼 스페지알 오키드 퓨전 코어 블랙 JQ6299 판매",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T15:11:33Z",
+   "url": "https://m.bunjang.co.kr/products/445304942",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459630132,
+   "title": "(극미중고) 아디다스 핸드볼 스페지알 흰검 ie3403 270",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:11:36Z",
+   "url": "https://m.bunjang.co.kr/products/459630132",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 362108382,
+   "title": "아디다스 스페지알 핸드볼 클리어 핑크235",
+   "price": 58000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:47:15Z",
+   "url": "https://m.bunjang.co.kr/products/362108382",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 370820259,
+   "title": "아디다스 스페지알 핸드볼 나이트 인디고 280",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:46:46Z",
+   "url": "https://m.bunjang.co.kr/products/370820259",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437117364,
+   "title": "아디다스 스페지알 화이트코어블랙 w285",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T13:25:41Z",
+   "url": "https://m.bunjang.co.kr/products/437117364",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 389059856,
+   "title": "[255] 아디다스 스페지알 핸드볼 브라운 컬리지에이트 오렌지",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:54:51Z",
+   "url": "https://m.bunjang.co.kr/products/389059856",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443923865,
+   "title": "아디다스 핸드볼 스페지알 스니커즈(270)",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:34:26Z",
+   "url": "https://m.bunjang.co.kr/products/443923865",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423359585,
+   "title": "(옷장 정리) 아디다스 스페지알 핸드볼 클리어 핑크",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:18:40Z",
+   "url": "https://m.bunjang.co.kr/products/423359585",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455583943,
+   "title": "(250) 스페지알 아디다스 스니커즈  얼스스트라 원더화이트",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:49:10Z",
+   "url": "https://m.bunjang.co.kr/products/455583943",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445678634,
+   "title": "아디다스 핸드볼 스페지알 그레이 스트라타 오프화이트(270)판매",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T11:25:05Z",
+   "url": "https://m.bunjang.co.kr/products/445678634",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407471678,
+   "title": "아디다스 핸드볼 스페지알 알루미늄코어블랙 255",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:52:38Z",
+   "url": "https://m.bunjang.co.kr/products/407471678",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404804115,
+   "title": "아디다스 스페지알 275",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:29:03Z",
+   "url": "https://m.bunjang.co.kr/products/404804115",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319660340,
+   "title": "아디다스 핸드볼 스페지알 라이트 블루 290 판매",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:25:34Z",
+   "url": "https://m.bunjang.co.kr/products/319660340",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456611041,
+   "title": "아디다스 스페지알 240",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T10:07:24Z",
+   "url": "https://m.bunjang.co.kr/products/456611041",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445421673,
+   "title": "아디다스 스페지알 핸드볼 레드 (스칼렛클라우드화이트)265",
+   "price": 68000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:18:57Z",
+   "url": "https://m.bunjang.co.kr/products/445421673",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 364913534,
+   "title": "아디다스 스페지알 블랙( 280)",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:16:26Z",
+   "url": "https://m.bunjang.co.kr/products/364913534",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413740400,
+   "title": "아디다스 핸드볼 스페지알 레오파드",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T09:14:30Z",
+   "url": "https://m.bunjang.co.kr/products/413740400",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420784071,
+   "title": "아디다스(정품)스페지알 핸드볼 컬리지에이트 그린",
+   "price": 82000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:44:40Z",
+   "url": "https://m.bunjang.co.kr/products/420784071",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459224113,
+   "title": "새상품) 아디다스 핸드볼 스페지알 - 알루미나:웜클레이 240",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:29:55Z",
+   "url": "https://m.bunjang.co.kr/products/459224113",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 310690048,
+   "title": "[230 235] 아디다스 x 스포티앤리치 스페지알 핸드볼 크림 화이트",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:12:53Z",
+   "url": "https://m.bunjang.co.kr/products/310690048",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410815801,
+   "title": "아디다스 삼바 데코 스페지알 브라운 클라우드",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:11:34Z",
+   "url": "https://m.bunjang.co.kr/products/410815801",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457417996,
+   "title": "아디다스 스페지알 (265) 핸드볼 컬리지에이트 네이비",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T08:10:39Z",
+   "url": "https://m.bunjang.co.kr/products/457417996",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 321647020,
+   "title": "[220]아디다스 x C.P. 컴퍼니 윔벌리 스페지알 샌드 클라우드 화이",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:41:57Z",
+   "url": "https://m.bunjang.co.kr/products/321647020",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459498614,
+   "title": "> (미착용 새상품) 아디다스 핸드볼 스페지알 ㅡ 아디다스 여성운동화 <",
+   "price": 58000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:18:20Z",
+   "url": "https://m.bunjang.co.kr/products/459498614",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 440629746,
+   "title": "아디다스 핸드볼 스페지알 샌디핑크 오프화이트 운동화 230(235-240에게 추천)",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:33:07Z",
+   "url": "https://m.bunjang.co.kr/products/440629746",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459482772,
+   "title": "아그파 박스 슈페치알 (Agfa Box Spezial) 120 필름",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:22:56Z",
+   "url": "https://m.bunjang.co.kr/products/459482772",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 441290209,
+   "title": "[아디다스]펀스탁 스페지알(270)",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:00:51Z",
+   "url": "https://m.bunjang.co.kr/products/441290209",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455321689,
+   "title": "아디다스 스페지알 핸드볼 핑크 240",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T02:23:59Z",
+   "url": "https://m.bunjang.co.kr/products/455321689",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457609487,
    "title": "아디다스 핸드볼 스페지알 마룬 블랙 (IG6184) 사이즈 265",
@@ -82,50 +475,6 @@
    "condition": "중고"
   },
   {
-   "pid": 364592376,
-   "title": "아디다스 스페지알 핸드볼 IF6491 사이즈 240",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:44:23Z",
-   "url": "https://m.bunjang.co.kr/products/364592376",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425434461,
-   "title": "아디다스 스페지알 240",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:32:03Z",
-   "url": "https://m.bunjang.co.kr/products/425434461",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424041773,
-   "title": "아디다스 운동화 스페지알 핸드볼 네이비 230",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:31:09Z",
-   "url": "https://m.bunjang.co.kr/products/424041773",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404579104,
-   "title": "아디다스 재팬 스웨이드 스니커즈 240 데저트/도쿄 삼바 토바코 가젤 스페지알",
-   "price": 117000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:05:38Z",
-   "url": "https://m.bunjang.co.kr/products/404579104",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459341219,
    "title": "아디다스 핸드볼 스페지알 신발",
    "price": 72390,
@@ -137,237 +486,15 @@
    "condition": "중고"
   },
   {
-   "pid": 435105534,
-   "title": "아디다스 스페지알 핸드볼 네이비 240",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:15:34Z",
-   "url": "https://m.bunjang.co.kr/products/435105534",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 329323920,
-   "title": "아디다스 스페지알 핸드볼 코어 블랙 옐로우 240",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:15:10Z",
-   "url": "https://m.bunjang.co.kr/products/329323920",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 407471678,
-   "title": "아디다스 핸드볼 스페지알 알루미늄코어블랙 255",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:31:28Z",
-   "url": "https://m.bunjang.co.kr/products/407471678",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 319660340,
-   "title": "아디다스 핸드볼 스페지알 라이트 블루 290 판매",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:40:30Z",
-   "url": "https://m.bunjang.co.kr/products/319660340",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439677649,
-   "title": "260] 아디다스 x 스포티 앤 리치 스페지알 핸드볼 팬톤 코어 화이트",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:28:41Z",
-   "url": "https://m.bunjang.co.kr/products/439677649",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413740400,
-   "title": "아디다스 핸드볼 스페지알 레오파드",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:15:33Z",
-   "url": "https://m.bunjang.co.kr/products/413740400",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446941594,
-   "title": "아디다스 스페지알 핸드볼 컬리지에이트 네이비 240사이즈",
-   "price": 66000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:40:46Z",
-   "url": "https://m.bunjang.co.kr/products/446941594",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449156547,
-   "title": "아디다스 스페지알 핸드볼 나이트 인디고 235사이즈",
-   "price": 74000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:40:40Z",
-   "url": "https://m.bunjang.co.kr/products/449156547",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449156438,
-   "title": "아디다스 스페지알 핸드볼 나이트 인디고 230사이즈",
-   "price": 74000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:40:37Z",
-   "url": "https://m.bunjang.co.kr/products/449156438",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 292028719,
-   "title": "아디다스 스페지알 핸드볼 컬리지에이트 네이비230",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:39:31Z",
-   "url": "https://m.bunjang.co.kr/products/292028719",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457200584,
    "title": "아디다스 스페지알 네이비 스웨이드 280 사이즈",
    "price": 40000,
    "status": "SELLING",
    "updated_at": "2026-12-10T10:38:27Z",
    "url": "https://m.bunjang.co.kr/products/457200584",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 255142387,
-   "title": "아디다스 핸드볼 스페지알 라이트블루",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:14:54Z",
-   "url": "https://m.bunjang.co.kr/products/255142387",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423636507,
-   "title": "아디다스 스페지알",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:53:38Z",
-   "url": "https://m.bunjang.co.kr/products/423636507",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457417996,
-   "title": "아디다스 스페지알 (265) 핸드볼 컬리지에이트 네이비",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:28:20Z",
-   "url": "https://m.bunjang.co.kr/products/457417996",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440080664,
-   "title": "아디다스 스페지알 265사이즈",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:18:27Z",
-   "url": "https://m.bunjang.co.kr/products/440080664",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456611041,
-   "title": "아디다스 스페지알 240",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:54:11Z",
-   "url": "https://m.bunjang.co.kr/products/456611041",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 431518824,
-   "title": "아디다스 스페지알 핸드볼 컬리지에이트 네이비",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:42:40Z",
-   "url": "https://m.bunjang.co.kr/products/431518824",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438966444,
-   "title": "아디다스 핸드볼 스페지알 235",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:22:19Z",
-   "url": "https://m.bunjang.co.kr/products/438966444",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 401211703,
-   "title": "[270] 아디다스 스페지알 블루 스웨이드",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:17:05Z",
-   "url": "https://m.bunjang.co.kr/products/401211703",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420784071,
-   "title": "아디다스(정품)스페지알 핸드볼 컬리지에이트 그린",
-   "price": 82000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:35:22Z",
-   "url": "https://m.bunjang.co.kr/products/420784071",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459224113,
-   "title": "새상품) 아디다스 핸드볼 스페지알 - 알루미나:웜클레이 240",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:08:47Z",
-   "url": "https://m.bunjang.co.kr/products/459224113",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 455537569,
@@ -381,19 +508,6 @@
    "condition": "중고"
   },
   {
-   "pid": 281834647,
-   "title": "[아디다스235/새상품/택있음] 스페지알 핸드볼 코어 블랙 화이트",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:38:14Z",
-   "url": "https://m.bunjang.co.kr/products/281834647",
-   "favorites": 6,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 451114752,
    "title": "아디다스 스페지알",
    "price": 60000,
@@ -405,17 +519,6 @@
    "condition": "중고"
   },
   {
-   "pid": 410815801,
-   "title": "아디다스 삼바 데코 스페지알 브라운 클라우드",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:46:30Z",
-   "url": "https://m.bunjang.co.kr/products/410815801",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 452936591,
    "title": "아디다스 핸드볼 스페지알",
    "price": 73000,
@@ -423,85 +526,6 @@
    "updated_at": "2026-12-10T04:38:38Z",
    "url": "https://m.bunjang.co.kr/products/452936591",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 345286603,
-   "title": "아디다스 스페지알 라이트블루 240~45",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:25:28Z",
-   "url": "https://m.bunjang.co.kr/products/345286603",
-   "favorites": 25,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445421673,
-   "title": "아디다스 스페지알 핸드볼 레드 (스칼렛클라우드화이트)265",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:21:01Z",
-   "url": "https://m.bunjang.co.kr/products/445421673",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435426445,
-   "title": "아디다스 x 스포티 앤 리치 스페지알 핸드볼 팬톤 크림 화이트",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:52:47Z",
-   "url": "https://m.bunjang.co.kr/products/435426445",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 299070105,
-   "title": "아디다스 스페지알FC 트랙탑",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:17:58Z",
-   "url": "https://m.bunjang.co.kr/products/299070105",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440629746,
-   "title": "아디다스 핸드볼 스페지알 샌디핑크 오프화이트 운동화 230(235-240에게 추천)",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:14:48Z",
-   "url": "https://m.bunjang.co.kr/products/440629746",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434292454,
-   "title": "아디다스 스페지알 스포티앤리치 275 새상품",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:08:09Z",
-   "url": "https://m.bunjang.co.kr/products/434292454",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457661327,
-   "title": "아디다스 스페지알 그린 스웨이드 270",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:34:03Z",
-   "url": "https://m.bunjang.co.kr/products/457661327",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -539,17 +563,6 @@
    "condition": "중고"
   },
   {
-   "pid": 455321689,
-   "title": "아디다스 스페지알 핸드볼 핑크 240",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T13:22:19Z",
-   "url": "https://m.bunjang.co.kr/products/455321689",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458779273,
    "title": "한번신음)아디다스 스페지알 핸드볼 나이트 인디고 신발 운동화",
    "price": 76000,
@@ -557,17 +570,6 @@
    "updated_at": "2026-12-09T12:54:15Z",
    "url": "https://m.bunjang.co.kr/products/458779273",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455583943,
-   "title": "(250) 스페지알 아디다스 스니커즈  얼스스트라 원더화이트",
-   "price": 83000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:14:11Z",
-   "url": "https://m.bunjang.co.kr/products/455583943",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -603,19 +605,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451418540,
-   "title": "아디다스 핸드볼 스페지알 옐로우 280 새상품",
-   "price": 64000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T15:07:10Z",
-   "url": "https://m.bunjang.co.kr/products/451418540",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 452204585,
@@ -780,7 +769,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T10:24:46Z",
    "url": "https://m.bunjang.co.kr/products/457936462",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -827,17 +816,6 @@
    "updated_at": "2026-12-04T23:58:47Z",
    "url": "https://m.bunjang.co.kr/products/457200202",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443923865,
-   "title": "아디다스 핸드볼 스페지알 스니커즈(270)",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T13:46:51Z",
-   "url": "https://m.bunjang.co.kr/products/443923865",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1020,5 +998,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:03:52+09:00"
+ "collected_at": "2026-12-12T06:39:03+09:00"
 }

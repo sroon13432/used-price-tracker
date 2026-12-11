@@ -4,26 +4,37 @@
   "로에베 게이트"
  ],
  "search_totals": {
-  "로에베 게이트": 56
+  "로에베 게이트": 57
  },
  "fetched": 57,
- "unique": 55,
- "kept": 38,
- "used_for_stats": 38,
+ "unique": 56,
+ "kept": 39,
+ "used_for_stats": 39,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 38,
-  "count_before_iqr": 38,
+  "count": 39,
+  "count_before_iqr": 39,
   "median": 1000000,
-  "mean": 1045263,
-  "p25": 772500,
-  "p75": 1325000,
+  "mean": 1058462,
+  "p25": 800000,
+  "p75": 1400000,
   "min": 480000,
   "max": 1650000
  },
  "listings": [
+  {
+   "pid": 459593196,
+   "title": "[패피스] 로에베 미니 게이트백 탄",
+   "price": 1560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T12:00:31Z",
+   "url": "https://m.bunjang.co.kr/products/459593196",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 419578164,
    "title": "로에베 게이트 듀얼 미니백",
@@ -130,7 +141,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T14:23:05Z",
    "url": "https://m.bunjang.co.kr/products/439699100",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -443,5 +454,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T10:18:32+09:00"
+ "collected_at": "2026-12-12T06:48:14+09:00"
 }

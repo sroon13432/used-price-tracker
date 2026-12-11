@@ -7,35 +7,46 @@
  ],
  "search_totals": {
   "RX 9060 XT": 220,
-  "9060xt": 240,
-  "라데온 9060": 14
+  "9060xt": 242,
+  "라데온 9060": 13
  },
- "fetched": 254,
- "unique": 126,
+ "fetched": 253,
+ "unique": 125,
  "kept": 14,
  "used_for_stats": 11,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 112,
+ "dropped": 111,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
-  "median": 650000,
-  "mean": 625455,
-  "p25": 510000,
+  "median": 700000,
+  "mean": 653636,
+  "p25": 530000,
   "p75": 720000,
-  "min": 400000,
+  "min": 450000,
   "max": 830000
  },
  "listings": [
   {
-   "pid": 396537784,
-   "title": "Sapphire Pure 9060xt 16g",
-   "price": 650000,
+   "pid": 459574313,
+   "title": "9060xt 16g",
+   "price": 660000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T10:30:45Z",
-   "url": "https://m.bunjang.co.kr/products/396537784",
-   "favorites": 7,
+   "updated_at": "2026-12-11T10:55:28Z",
+   "url": "https://m.bunjang.co.kr/products/459574313",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459501914,
+   "title": "기가바이트 AMD 라데온 RX 9060 XT 16GB 화이트 그래픽카드",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T06:30:09Z",
+   "url": "https://m.bunjang.co.kr/products/459501914",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -67,24 +78,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458861622,
-   "title": "SAPPHIRE 라데온 RX 9060 XT PULSE SE D6 8GB",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T02:52:11Z",
-   "url": "https://m.bunjang.co.kr/products/458861622",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457280550,
    "title": "9060xt 8gb",
    "price": 510000,
    "status": "SELLING",
    "updated_at": "2026-12-05T03:24:28Z",
    "url": "https://m.bunjang.co.kr/products/457280550",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -190,5 +190,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T09:14:52+09:00"
+ "collected_at": "2026-12-12T05:48:30+09:00"
 }
