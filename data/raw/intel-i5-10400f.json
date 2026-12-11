@@ -5,25 +5,25 @@
   "i5 10400F"
  ],
  "search_totals": {
-  "10400F": 525,
-  "i5 10400F": 269
+  "10400F": 526,
+  "i5 10400F": 270
  },
- "fetched": 106,
- "unique": 38,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 240,
+ "unique": 113,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 107,
  "stats": {
-  "count": 1,
-  "median": 210000,
-  "mean": 210000,
-  "p25": 210000,
-  "p75": 210000,
-  "min": 210000,
-  "max": 210000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 142500,
+  "mean": 157333,
+  "p25": 127500,
+  "p75": 201750,
+  "min": 120000,
+  "max": 210000
  },
  "listings": [
   {
@@ -36,7 +36,62 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 430491726,
+   "title": "인텔 10세대 i5-10400F 벌크 / 6코어 12스레드 CPU",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T09:24:14Z",
+   "url": "https://m.bunjang.co.kr/products/430491726",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443284898,
+   "title": "i5 10400f + z490",
+   "price": 199000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T06:04:03Z",
+   "url": "https://m.bunjang.co.kr/products/443284898",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415718046,
+   "title": "인텔 코어i5-10400F 2.90GHZ",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-10-03T01:14:58Z",
+   "url": "https://m.bunjang.co.kr/products/415718046",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433865184,
+   "title": "i5-10400F",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-09-22T06:00:12Z",
+   "url": "https://m.bunjang.co.kr/products/433865184",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431447081,
+   "title": "에즈락 B460 PRO4 + i5 10400f(쿨러x)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-09-13T12:23:55Z",
+   "url": "https://m.bunjang.co.kr/products/431447081",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:59:55+09:00"
+ "collected_at": "2026-12-11T09:14:52+09:00"
 }

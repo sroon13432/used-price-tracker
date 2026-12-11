@@ -4,20 +4,20 @@
   "티쏘 PRX"
  ],
  "search_totals": {
-  "티쏘 PRX": 128
+  "티쏘 PRX": 129
  },
  "fetched": 120,
- "unique": 120,
- "kept": 90,
+ "unique": 119,
+ "kept": 89,
  "used_for_stats": 81,
- "excluded_new": 9,
+ "excluded_new": 8,
  "excluded_variant": 0,
  "dropped": 30,
  "stats": {
   "count": 81,
   "count_before_iqr": 81,
   "median": 630000,
-  "mean": 570259,
+  "mean": 570012,
   "p25": 400000,
   "p75": 747500,
   "min": 185000,
@@ -119,7 +119,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T07:46:11Z",
    "url": "https://m.bunjang.co.kr/products/459234832",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -185,7 +185,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T23:29:54Z",
    "url": "https://m.bunjang.co.kr/products/453347608",
-   "favorites": 5,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459121464,
+   "title": "티쏘 prx 40mm 쿼츠 청판",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T23:00:18Z",
+   "url": "https://m.bunjang.co.kr/products/459121464",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -388,19 +399,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 353604161,
-   "title": "티쏘 PRX 오토매틱 청판 시계 40mm 새제품",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T22:49:38Z",
-   "url": "https://m.bunjang.co.kr/products/353604161",
-   "favorites": 33,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 456359365,
    "title": "티쏘 PRX 40mm 청판(+정식 레더스트랩 다크네이비) 팝니다",
    "price": 720000,
@@ -456,17 +454,6 @@
    "updated_at": "2026-11-29T14:42:34Z",
    "url": "https://m.bunjang.co.kr/products/446986145",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 348513949,
-   "title": "티쏘 prx 35 쿼츠",
-   "price": 410000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T13:40:48Z",
-   "url": "https://m.bunjang.co.kr/products/348513949",
-   "favorites": 49,
    "tags": [],
    "condition": "중고"
   },
@@ -1070,5 +1057,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T06:58:46+09:00"
+ "collected_at": "2026-12-11T09:49:11+09:00"
 }

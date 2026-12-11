@@ -10,20 +10,20 @@
   "3070 그래픽카드": 57,
   "지포스 3070": 9
  },
- "fetched": 115,
- "unique": 48,
- "kept": 17,
- "used_for_stats": 17,
+ "fetched": 186,
+ "unique": 59,
+ "kept": 18,
+ "used_for_stats": 18,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 31,
+ "dropped": 41,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 17,
-  "median": 412500,
-  "mean": 409986,
+  "count": 15,
+  "count_before_iqr": 18,
+  "median": 405000,
+  "mean": 407987,
   "p25": 380000,
-  "p75": 427475,
+  "p75": 420000,
   "min": 370000,
   "max": 460000
  },
@@ -133,6 +133,17 @@
    "condition": "중고"
   },
   {
+   "pid": 452713265,
+   "title": "게인워드 RTX3070 8G",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T06:26:02Z",
+   "url": "https://m.bunjang.co.kr/products/452713265",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458119559,
    "title": "GAINWARD 지포스 RTX 3070 피닉스 GS OC D6 8GB",
    "price": 380000,
@@ -221,5 +232,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:40:09+09:00"
+ "collected_at": "2026-12-11T08:59:55+09:00"
 }

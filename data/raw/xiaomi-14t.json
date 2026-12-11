@@ -6,41 +6,28 @@
   "14T 프로"
  ],
  "search_totals": {
-  "샤오미 14T": 2,
+  "샤오미 14T": 1,
   "Xiaomi 14T": 1,
-  "14T 프로": 550
+  "14T 프로": 552
  },
- "fetched": 123,
- "unique": 123,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 122,
+ "unique": 121,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 121,
+ "dropped": 120,
  "stats": {
-  "count": 2,
-  "median": 300000,
-  "mean": 300000,
+  "count": 1,
+  "median": 250000,
+  "mean": 250000,
   "p25": 250000,
-  "p75": 350000,
+  "p75": 250000,
   "min": 250000,
-  "max": 350000,
+  "max": 250000,
   "small_sample": true
  },
  "listings": [
-  {
-   "pid": 457596540,
-   "title": "샤오미 14T 512gb S급 풀박",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T03:01:42Z",
-   "url": "https://m.bunjang.co.kr/products/457596540",
-   "favorites": 10,
-   "tags": [
-    "풀박스"
-   ],
-   "condition": "중고"
-  },
   {
    "pid": 423001983,
    "title": "Xiaomi 14T HyperOS 3.0.302.0",
@@ -53,5 +40,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:59:55+09:00"
+ "collected_at": "2026-12-11T09:14:52+09:00"
 }

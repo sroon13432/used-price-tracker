@@ -4,7 +4,7 @@
   "첼로"
  ],
  "search_totals": {
-  "첼로": 1091
+  "첼로": 1086
  },
  "fetched": 120,
  "unique": 119,
@@ -17,13 +17,26 @@
   "count": 73,
   "count_before_iqr": 73,
   "median": 490000,
-  "mean": 582134,
+  "mean": 581586,
   "p25": 350000,
   "p75": 800000,
   "min": 128000,
   "max": 1400000
  },
  "listings": [
+  {
+   "pid": 457015205,
+   "title": "첼로 엘리엇 급처",
+   "price": 460000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:53:14Z",
+   "url": "https://m.bunjang.co.kr/products/457015205",
+   "favorites": 4,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 441886662,
    "title": "첼로 MTB 2021년식 27.5인치 M사이즈 알로이 XC10 하드테일 자전거 팜",
@@ -269,19 +282,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457015205,
-   "title": "첼로 엘리엇 급처",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T22:57:04Z",
-   "url": "https://m.bunjang.co.kr/products/457015205",
-   "favorites": 4,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 459029087,
    "title": "[필바이크] 첼로 케인 마크2 판매합니다.",
    "price": 400000,
@@ -299,7 +299,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T08:17:17Z",
    "url": "https://m.bunjang.co.kr/products/458946202",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -549,8 +549,8 @@
   },
   {
    "pid": 456930607,
-   "title": "첼로메리디안 자전거 팝니다[쿨커하면 바로 31에 가능]",
-   "price": 330000,
+   "title": "첼로메리디안 자전거 팝니다[쿨커하면 바로 27에 가능]",
+   "price": 290000,
    "status": "SELLING",
    "updated_at": "2026-12-04T07:09:39Z",
    "url": "https://m.bunjang.co.kr/products/456930607",
@@ -719,7 +719,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T04:50:55Z",
    "url": "https://m.bunjang.co.kr/products/454886311",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -834,5 +834,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:07:12+09:00"
+ "collected_at": "2026-12-11T10:23:26+09:00"
 }

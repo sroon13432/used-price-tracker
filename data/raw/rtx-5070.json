@@ -10,24 +10,37 @@
   "5070 그래픽카드": 26,
   "지포스 5070": 27
  },
- "fetched": 106,
- "unique": 92,
- "kept": 16,
- "used_for_stats": 11,
- "excluded_new": 5,
+ "fetched": 160,
+ "unique": 137,
+ "kept": 18,
+ "used_for_stats": 12,
+ "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 76,
+ "dropped": 119,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 11,
-  "median": 1125000,
-  "mean": 1100660,
-  "p25": 992500,
-  "p75": 1212500,
+  "count": 11,
+  "count_before_iqr": 12,
+  "median": 1100000,
+  "mean": 1100600,
+  "p25": 1000000,
+  "p75": 1200000,
   "min": 860000,
   "max": 1276600
  },
  "listings": [
+  {
+   "pid": 451741744,
+   "title": "PNY RTX5070 미개봉",
+   "price": 1270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T22:49:43Z",
+   "url": "https://m.bunjang.co.kr/products/451741744",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 456824580,
    "title": "ASUS RTX 5070 PRIME 12GB",
@@ -46,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T07:50:11Z",
    "url": "https://m.bunjang.co.kr/products/459176877",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -71,19 +84,6 @@
    "favorites": 8,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451741744,
-   "title": "PNY RTX5070 미개봉",
-   "price": 1270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:33:20Z",
-   "url": "https://m.bunjang.co.kr/products/451741744",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 459179074,
@@ -117,6 +117,19 @@
    "favorites": 7,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 449468996,
+   "title": "Colorful RTX 5070 vulcan 12GB 미개봉",
+   "price": 1475000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T05:32:15Z",
+   "url": "https://m.bunjang.co.kr/products/449468996",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 446880937,
@@ -170,6 +183,17 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 447553141,
+   "title": "Msi rtx 5070 5개월 사용",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-11-10T14:33:27Z",
+   "url": "https://m.bunjang.co.kr/products/447553141",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 446821487,
    "title": "rtx 5070 galaxy 12gb",
    "price": 1000000,
@@ -200,7 +224,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-27T12:47:47Z",
    "url": "https://m.bunjang.co.kr/products/422100930",
-   "favorites": 56,
+   "favorites": 55,
    "tags": [],
    "condition": "중고"
   },
@@ -216,5 +240,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:36:40+09:00"
+ "collected_at": "2026-12-11T08:59:55+09:00"
 }

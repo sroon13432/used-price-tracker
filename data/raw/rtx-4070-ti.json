@@ -7,38 +7,27 @@
  ],
  "search_totals": {
   "RTX 4070 Ti": 502,
-  "4070 Ti 그래픽카드": 11,
-  "4070ti": 565
+  "4070 Ti 그래픽카드": 10,
+  "4070ti": 564
  },
- "fetched": 117,
- "unique": 71,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 224,
+ "unique": 137,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 65,
+ "dropped": 132,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1010995,
-  "mean": 1033665,
-  "p25": 960000,
-  "p75": 1125000,
+  "count": 5,
+  "median": 1021990,
+  "mean": 1040398,
+  "p25": 900000,
+  "p75": 1200000,
   "min": 900000,
-  "max": 1200000
+  "max": 1200000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 459140547,
-   "title": "기가바이트 RTX 4070 Ti 게이밍 OC 12G",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:13:28Z",
-   "url": "https://m.bunjang.co.kr/products/459140547",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 456207135,
    "title": "이엠텍 RTX 4070 TI GAMINGPRO D6X 12G",
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:40:09+09:00"
+ "collected_at": "2026-12-11T08:59:55+09:00"
 }

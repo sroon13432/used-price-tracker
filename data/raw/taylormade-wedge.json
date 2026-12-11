@@ -8,22 +8,44 @@
  },
  "fetched": 120,
  "unique": 119,
- "kept": 97,
- "used_for_stats": 95,
+ "kept": 98,
+ "used_for_stats": 96,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 21,
  "stats": {
-  "count": 94,
-  "count_before_iqr": 95,
+  "count": 95,
+  "count_before_iqr": 96,
   "median": 70000,
-  "mean": 80526,
+  "mean": 81797,
   "p25": 50000,
-  "p75": 106325,
+  "p75": 107000,
   "min": 40000,
-  "max": 180000
+  "max": 190000
  },
  "listings": [
+  {
+   "pid": 437803215,
+   "title": "테일러메이드 밀드그라인드 MG5 48도 웨지",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:49:04Z",
+   "url": "https://m.bunjang.co.kr/products/437803215",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 368351114,
+   "title": "테일러메이드 XR 포지드 웨지 55도 스틸샤프트 골프채 골프클럽",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:25:12Z",
+   "url": "https://m.bunjang.co.kr/products/368351114",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459408121,
    "title": "테일러메이드 RAC 52도 다골 S400 웨지.",
@@ -1019,17 +1041,6 @@
    "condition": "중고"
   },
   {
-   "pid": 441767175,
-   "title": "테일러메이드 RAC 다골S200 56도 웨지 (11383) .",
-   "price": 43700,
-   "status": "SELLING",
-   "updated_at": "2026-10-20T16:18:20Z",
-   "url": "https://m.bunjang.co.kr/products/441767175",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 441514885,
    "title": "테일러메이드 MG 58도 850R 중고 웨지 M26100719",
    "price": 110000,
@@ -1096,5 +1107,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:07:12+09:00"
+ "collected_at": "2026-12-11T10:23:26+09:00"
 }

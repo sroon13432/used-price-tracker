@@ -8,24 +8,35 @@
   "보쉬 함마": 137,
   "보쉬 함마드릴": 132
  },
- "fetched": 106,
- "unique": 53,
- "kept": 36,
- "used_for_stats": 35,
+ "fetched": 240,
+ "unique": 123,
+ "kept": 90,
+ "used_for_stats": 89,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 33,
  "stats": {
-  "count": 35,
-  "count_before_iqr": 35,
-  "median": 150000,
-  "mean": 158229,
-  "p25": 100000,
-  "p75": 200000,
+  "count": 89,
+  "count_before_iqr": 89,
+  "median": 160000,
+  "mean": 166034,
+  "p25": 102500,
+  "p75": 205000,
   "min": 40000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 419684150,
+   "title": "보쉬 유선 함마드릴 GBH 5-38 X no.76G",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:15:15Z",
+   "url": "https://m.bunjang.co.kr/products/419684150",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459354660,
    "title": "HILTI, 보쉬 함마드릴 비트",
@@ -34,17 +45,6 @@
    "updated_at": "2026-12-10T14:01:22Z",
    "url": "https://m.bunjang.co.kr/products/459354660",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419684150,
-   "title": "보쉬 유선 함마드릴 GBH 5-38 X no.76G",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:34:51Z",
-   "url": "https://m.bunjang.co.kr/products/419684150",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -68,6 +68,30 @@
    "url": "https://m.bunjang.co.kr/products/431078308",
    "favorites": 1,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 403266823,
+   "title": "보쉬 GBH 2-26 DRE 함마드릴",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T03:36:24Z",
+   "url": "https://m.bunjang.co.kr/products/403266823",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408872666,
+   "title": "보쉬 충전 함마드릴 GBH 18V-18 배터리포함 no.5",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T09:11:11Z",
+   "url": "https://m.bunjang.co.kr/products/408872666",
+   "favorites": 4,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -115,12 +139,45 @@
    "condition": "중고"
   },
   {
+   "pid": 433278943,
+   "title": "보쉬 GBH 2-26 RE 함마드릴",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T04:35:05Z",
+   "url": "https://m.bunjang.co.kr/products/433278943",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 447624282,
    "title": "보쉬 함마드릴 GBH 2-26 RE",
    "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-07T01:53:29Z",
    "url": "https://m.bunjang.co.kr/products/447624282",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 397512678,
+   "title": "보쉬 함마드릴",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T23:07:28Z",
+   "url": "https://m.bunjang.co.kr/products/397512678",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424940272,
+   "title": "보쉬 함마드릴",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T23:07:22Z",
+   "url": "https://m.bunjang.co.kr/products/424940272",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -159,6 +216,17 @@
    "condition": "중고"
   },
   {
+   "pid": 434060963,
+   "title": "보쉬 함마드릴 GBH 2-26 RE 전문가용",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T23:35:51Z",
+   "url": "https://m.bunjang.co.kr/products/434060963",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 449917169,
    "title": "신품급....보쉬 GBH5-38X 함마드릴",
    "price": 300000,
@@ -179,6 +247,17 @@
    "updated_at": "2026-12-03T07:00:40Z",
    "url": "https://m.bunjang.co.kr/products/456533534",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414563663,
+   "title": "보쉬 유선 함마드릴 GBH 5-38 X no.76",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T10:13:47Z",
+   "url": "https://m.bunjang.co.kr/products/414563663",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -238,6 +317,30 @@
    "condition": "중고"
   },
   {
+   "pid": 416038454,
+   "title": "보쉬 유선 함마드릴 GBH 5-38 X no.18",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T04:34:36Z",
+   "url": "https://m.bunjang.co.kr/products/416038454",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429982279,
+   "title": "보쉬 충전 함마드릴 GBH 36V-LI 배터리포함 no.77R",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T10:12:36Z",
+   "url": "https://m.bunjang.co.kr/products/429982279",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 326514379,
    "title": "보쉬함마드릴 GBH2 26RE 로타리함마드릴 앙카드릴",
    "price": 100000,
@@ -260,6 +363,19 @@
    "condition": "중고"
   },
   {
+   "pid": 413511393,
+   "title": "보쉬  함마드릴 GBH36V-LI PLUS 배터리포함 no.50G",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-11-25T11:21:55Z",
+   "url": "https://m.bunjang.co.kr/products/413511393",
+   "favorites": 3,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 452059158,
    "title": "보쉬 GSH 388 X 함마드릴",
    "price": 100000,
@@ -279,6 +395,30 @@
    "url": "https://m.bunjang.co.kr/products/451077541",
    "favorites": 0,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425784183,
+   "title": "보쉬 충전 로타리 함마드릴 GBH 36V",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-11-21T09:51:38Z",
+   "url": "https://m.bunjang.co.kr/products/425784183",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423170507,
+   "title": "보쉬  함마드릴 GBH36V-LI 배터리포함 no.64B",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-11-18T12:05:02Z",
+   "url": "https://m.bunjang.co.kr/products/423170507",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -311,6 +451,17 @@
    "updated_at": "2026-11-09T06:58:38Z",
    "url": "https://m.bunjang.co.kr/products/447153231",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423463951,
+   "title": "보쉬 함마드릴 GBH 11 DE",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-11-03T13:32:48Z",
+   "url": "https://m.bunjang.co.kr/products/423463951",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -426,7 +577,491 @@
     "박스있음"
    ],
    "condition": "중고"
+  },
+  {
+   "pid": 371853409,
+   "title": "보쉬충전함마드릴GSB10.8 2LI 2세대신형 풀박스",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-10-28T07:50:14Z",
+   "url": "https://m.bunjang.co.kr/products/371853409",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 319956047,
+   "title": "[정품]보쉬충전함마드릴GSR 18V 110C 동급최강 최강토크 배터리2개",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-10-20T08:12:22Z",
+   "url": "https://m.bunjang.co.kr/products/319956047",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 403823659,
+   "title": "보쉬 해머드릴 / 함마드릴 / 앙카드릴",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-10-17T03:23:38Z",
+   "url": "https://m.bunjang.co.kr/products/403823659",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400388247,
+   "title": "보쉬 로터리 해머드릴 GBH 5-38D 함마드릴 파괴함마",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-10-13T23:40:58Z",
+   "url": "https://m.bunjang.co.kr/products/400388247",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417091496,
+   "title": "보쉬 충전 함마드릴 GBH 36V-LI PLUS 배터리포함 no.38",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-10-08T13:07:37Z",
+   "url": "https://m.bunjang.co.kr/products/417091496",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 422311656,
+   "title": "보쉬 함마드릴 GBH 18V-EC 배터리포함 no.53B",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-10-07T11:22:42Z",
+   "url": "https://m.bunjang.co.kr/products/422311656",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 437382270,
+   "title": "보쉬 충전 로타리 함마드릴 GBH 36LI 몸체가격",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-10-04T18:49:53Z",
+   "url": "https://m.bunjang.co.kr/products/437382270",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425607809,
+   "title": "보쉬 36V 함마드릴",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-09-28T05:25:14Z",
+   "url": "https://m.bunjang.co.kr/products/425607809",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433563348,
+   "title": "보쉬 GBH 2-26 RE 함마드릴",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-09-21T04:57:37Z",
+   "url": "https://m.bunjang.co.kr/products/433563348",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433551755,
+   "title": "보쉬 함마드릴 GBH 2-26 DRE",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-09-21T04:08:38Z",
+   "url": "https://m.bunjang.co.kr/products/433551755",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432777419,
+   "title": "보쉬 함마드릴 GBH 2-26 RE",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-09-18T08:51:17Z",
+   "url": "https://m.bunjang.co.kr/products/432777419",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432558821,
+   "title": "보쉬 함마드릴 GBH36V-LI Compact Professional 배터리포함 no.69R",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-09-17T12:12:05Z",
+   "url": "https://m.bunjang.co.kr/products/432558821",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 414364596,
+   "title": "보쉬 유선 함마드릴 GBH 2-26 RE no.74",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-09-17T11:48:44Z",
+   "url": "https://m.bunjang.co.kr/products/414364596",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432531741,
+   "title": "보쉬함마드릴",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-09-17T10:24:58Z",
+   "url": "https://m.bunjang.co.kr/products/432531741",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432172416,
+   "title": "보쉬 GBH 36 V-LI 전문가용 함마드릴",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T04:03:04Z",
+   "url": "https://m.bunjang.co.kr/products/432172416",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432171057,
+   "title": "보쉬 GBH 36V-LI 함마드릴",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T03:59:37Z",
+   "url": "https://m.bunjang.co.kr/products/432171057",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413506761,
+   "title": "보쉬 함마드릴 GBH36V-LI PLUS 배터리포함 no.46G",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-09-15T10:40:49Z",
+   "url": "https://m.bunjang.co.kr/products/413506761",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 429980493,
+   "title": "보쉬 충전 함마드릴 GBH 36V-LI 배터리포함 no.77R",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-09-08T09:09:51Z",
+   "url": "https://m.bunjang.co.kr/products/429980493",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 428665556,
+   "title": "보쉬 충전 함마드릴 GBH 36V-LI 배터리포함 no.72R",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-09-04T07:59:35Z",
+   "url": "https://m.bunjang.co.kr/products/428665556",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 427963161,
+   "title": "보쉬 함마드릴 GBH 36 V-LI PLUS 배터리포함 no.91R",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-09-01T12:19:23Z",
+   "url": "https://m.bunjang.co.kr/products/427963161",
+   "favorites": 3,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 427959304,
+   "title": "보쉬 충전 함마드릴 GBH 36VF-LI PLUS 배터리포함 no.94R",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-09-01T12:08:54Z",
+   "url": "https://m.bunjang.co.kr/products/427959304",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 420401624,
+   "title": "보쉬 충전 함마드릴 GBH 36V-LI 배터리포함 no.38G",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-08-24T09:49:43Z",
+   "url": "https://m.bunjang.co.kr/products/420401624",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 425167810,
+   "title": "보쉬 충전 함마드릴 GBH 36V-EC Compact 배터리포함 no.15K",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-08-22T22:48:51Z",
+   "url": "https://m.bunjang.co.kr/products/425167810",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 424909430,
+   "title": "보쉬 함마드릴",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-08-20T02:32:17Z",
+   "url": "https://m.bunjang.co.kr/products/424909430",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424123599,
+   "title": "보쉬앙카함마",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-08-13T06:54:11Z",
+   "url": "https://m.bunjang.co.kr/products/424123599",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421980998,
+   "title": "독일보쉬 GBH-36V LI (베어툴) 충전 함마드릴/로타리해머드릴 중고 본체만 판매",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-07-26T12:26:56Z",
+   "url": "https://m.bunjang.co.kr/products/421980998",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413508885,
+   "title": "보쉬  함마드릴 GBH36V-LI 배터리포함 no.47G",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-07-22T09:40:55Z",
+   "url": "https://m.bunjang.co.kr/products/413508885",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 420381145,
+   "title": "보쉬 유선 함마드릴 GBH 5-38 X no.18G",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-07-19T10:19:08Z",
+   "url": "https://m.bunjang.co.kr/products/420381145",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418505764,
+   "title": "보쉬 함마드릴 GBH 2-26 RE Professional",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-07-07T09:00:27Z",
+   "url": "https://m.bunjang.co.kr/products/418505764",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 416616199,
+   "title": "보쉬커소날22519   하베라9mm함마비트  SBMML200미니레벨",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-06-27T23:30:40Z",
+   "url": "https://m.bunjang.co.kr/products/416616199",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413357625,
+   "title": "보쉬  함마드릴 GBH36V-LI PLUS 배터리포함 no.35G",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-06-09T11:40:36Z",
+   "url": "https://m.bunjang.co.kr/products/413357625",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 412824581,
+   "title": "힐티/보쉬 함마드릴 비트 세트",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-06-06T12:35:29Z",
+   "url": "https://m.bunjang.co.kr/products/412824581",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 411945442,
+   "title": "보쉬 36V 함마드릴 GBH 36 V-LI PLUS 배터리포함 no.7G",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-06-02T12:20:28Z",
+   "url": "https://m.bunjang.co.kr/products/411945442",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 406427546,
+   "title": "보쉬 함마(GSH-388) 팝니다",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-05-06T13:09:42Z",
+   "url": "https://m.bunjang.co.kr/products/406427546",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 403828235,
+   "title": "보쉬함마드릴",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-04-25T01:53:56Z",
+   "url": "https://m.bunjang.co.kr/products/403828235",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 403058395,
+   "title": "보쉬 GBH 3-28E 함마드릴",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-04-21T04:56:57Z",
+   "url": "https://m.bunjang.co.kr/products/403058395",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376979864,
+   "title": "보쉬 함마드릴 GBH 18V-EC  배터리포함 NO.85R",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-04-06T11:01:20Z",
+   "url": "https://m.bunjang.co.kr/products/376979864",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 391170852,
+   "title": "보쉬 함마드릴 공용 GSB-18v LI 팝니다",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-02-23T11:58:06Z",
+   "url": "https://m.bunjang.co.kr/products/391170852",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 374591562,
+   "title": "보쉬36v함마드릴",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-02-22T06:54:56Z",
+   "url": "https://m.bunjang.co.kr/products/374591562",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 378297265,
+   "title": "보쉬 전동 함마드릴과 임펙 드라이버 세트",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-02-02T21:51:15Z",
+   "url": "https://m.bunjang.co.kr/products/378297265",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 385559688,
+   "title": "보쉬 함마 드릴",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-01-29T03:50:44Z",
+   "url": "https://m.bunjang.co.kr/products/385559688",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:07:12+09:00"
+ "collected_at": "2026-12-11T10:23:26+09:00"
 }

@@ -5,27 +5,38 @@
   "살로몬 XA PRO 3D"
  ],
  "search_totals": {
-  "살로몬 XA PRO": 96,
-  "살로몬 XA PRO 3D": 84
+  "살로몬 XA PRO": 95,
+  "살로몬 XA PRO 3D": 83
  },
- "fetched": 180,
- "unique": 96,
+ "fetched": 178,
+ "unique": 95,
  "kept": 30,
  "used_for_stats": 28,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 66,
+ "dropped": 65,
  "stats": {
   "count": 28,
   "count_before_iqr": 28,
-  "median": 120000,
-  "mean": 116143,
+  "median": 110000,
+  "mean": 114893,
   "p25": 87500,
   "p75": 147500,
   "min": 50000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 360409143,
+   "title": "살로몬 XA PRO 1",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:18:24Z",
+   "url": "https://m.bunjang.co.kr/products/360409143",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 374968799,
    "title": "살로몬 XA Pro 3D GTX 등산화 검정",
@@ -62,7 +73,7 @@
   {
    "pid": 459038014,
    "title": "살로몬 XA PRO 3D 실버 280",
-   "price": 60000,
+   "price": 55000,
    "status": "SELLING",
    "updated_at": "2026-12-09T12:56:48Z",
    "url": "https://m.bunjang.co.kr/products/459038014",
@@ -112,17 +123,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T05:16:16Z",
    "url": "https://m.bunjang.co.kr/products/458231108",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 360409143,
-   "title": "살로몬 XA PRO 1",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T11:55:45Z",
-   "url": "https://m.bunjang.co.kr/products/360409143",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -361,5 +361,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:37:53+09:00"
+ "collected_at": "2026-12-11T10:03:52+09:00"
 }

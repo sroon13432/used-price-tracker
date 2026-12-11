@@ -6,28 +6,41 @@
   "iPad 11세대"
  ],
  "search_totals": {
-  "아이패드 11세대": 761,
+  "아이패드 11세대": 762,
   "아이패드 11": 2026,
-  "iPad 11세대": 761
+  "iPad 11세대": 762
  },
  "fetched": 360,
- "unique": 226,
- "kept": 6,
- "used_for_stats": 6,
+ "unique": 227,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 220,
+ "dropped": 222,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 350000,
-  "mean": 380000,
-  "p25": 187500,
-  "p75": 562500,
+  "count": 5,
+  "median": 240000,
+  "mean": 318000,
+  "p25": 180000,
+  "p75": 520000,
   "min": 180000,
-  "max": 690000
+  "max": 520000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458548626,
+   "title": "[배터리 95%] 아이패드11 A16 128gb Wifi SSS급",
+   "price": 460000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T22:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/458548626",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 459351572,
    "title": "아이패드 11인지 10.9인치 매직키보드 급처합니다!",
@@ -66,19 +79,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458548626,
-   "title": "[배터리 95%] 아이패드11 A16 128gb Wifi SSS급",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:51:21Z",
-   "url": "https://m.bunjang.co.kr/products/458548626",
-   "favorites": 2,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 458527074,
    "title": "아이패드 매직키보드 11인치 블랙 A2261",
    "price": 190000,
@@ -88,21 +88,7 @@
    "favorites": 5,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 421053172,
-   "title": "아이패드 11(A16) 10세대 256g 판매합니다 네고 가능합니다. 파우치,케이스,강화필름,풀박스",
-   "price": 690000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:58:07Z",
-   "url": "https://m.bunjang.co.kr/products/421053172",
-   "favorites": 3,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:44:44+09:00"
+ "collected_at": "2026-12-11T09:04:50+09:00"
 }

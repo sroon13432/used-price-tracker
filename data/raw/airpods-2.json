@@ -5,25 +5,25 @@
   "에어팟 2세대"
  ],
  "search_totals": {
-  "에어팟 2": 5829,
-  "에어팟 2세대": 2173
+  "에어팟 2": 5828,
+  "에어팟 2세대": 2168
  },
- "fetched": 106,
- "unique": 103,
- "kept": 4,
- "used_for_stats": 3,
+ "fetched": 240,
+ "unique": 237,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 99,
+ "dropped": 228,
  "stats": {
-  "count": 3,
-  "median": 59000,
-  "mean": 66300,
-  "p25": 45000,
-  "p75": 94900,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 54500,
+  "mean": 61738,
+  "p25": 46250,
+  "p75": 75000,
   "min": 45000,
-  "max": 94900,
-  "small_sample": true
+  "max": 94900
  },
  "listings": [
   {
@@ -76,7 +76,62 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 222463705,
+   "title": "애플 에어팟 2세대",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T06:33:51Z",
+   "url": "https://m.bunjang.co.kr/products/222463705",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459077969,
+   "title": "에어팟 2세대",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T14:54:09Z",
+   "url": "https://m.bunjang.co.kr/products/459077969",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 318673786,
+   "title": "에어팟2세대, 음질A-급, 6F21(FWYY~), A2032, A2031",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T07:35:58Z",
+   "url": "https://m.bunjang.co.kr/products/318673786",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458791093,
+   "title": "애플 에어팟 2세대 본체+좌우 이어폰",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T15:52:40Z",
+   "url": "https://m.bunjang.co.kr/products/458791093",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458548570,
+   "title": "애플 에어팟 2세대",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T03:34:49Z",
+   "url": "https://m.bunjang.co.kr/products/458548570",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T06:29:17+09:00"
+ "collected_at": "2026-12-11T09:29:36+09:00"
 }

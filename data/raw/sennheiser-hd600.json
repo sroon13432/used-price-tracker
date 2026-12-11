@@ -8,26 +8,37 @@
  "search_totals": {
   "젠하이저 HD600": 15,
   "Sennheiser HD600": 15,
-  "HD 600": 94
+  "HD 600": 95
  },
- "fetched": 125,
- "unique": 94,
- "kept": 18,
- "used_for_stats": 15,
+ "fetched": 126,
+ "unique": 95,
+ "kept": 19,
+ "used_for_stats": 16,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 76,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
-  "median": 220000,
-  "mean": 233647,
-  "p25": 200000,
-  "p75": 300000,
+  "count": 16,
+  "count_before_iqr": 16,
+  "median": 215000,
+  "mean": 230856,
+  "p25": 191750,
+  "p75": 295000,
   "min": 105000,
   "max": 359700
  },
  "listings": [
+  {
+   "pid": 427075179,
+   "title": "ASUS 노트북 실버 15인치 hd 600 full hd windows 11탑재",
+   "price": 189000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T21:46:11Z",
+   "url": "https://m.bunjang.co.kr/products/427075179",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458470917,
    "title": "젠하이저 HD 600 헤드폰 민트급",
@@ -241,5 +252,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:59:55+09:00"
+ "collected_at": "2026-12-11T09:19:47+09:00"
 }

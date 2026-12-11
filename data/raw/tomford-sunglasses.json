@@ -9,21 +9,43 @@
  "fetched": 120,
  "unique": 115,
  "kept": 112,
- "used_for_stats": 104,
- "excluded_new": 8,
+ "used_for_stats": 105,
+ "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
   "count": 104,
-  "count_before_iqr": 104,
+  "count_before_iqr": 105,
   "median": 200000,
-  "mean": 207092,
+  "mean": 205938,
   "p25": 130000,
   "p75": 255000,
   "min": 79000,
   "max": 400000
  },
  "listings": [
+  {
+   "pid": 236358666,
+   "title": "톰포드 선글라스",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:13:06Z",
+   "url": "https://m.bunjang.co.kr/products/236358666",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 351369932,
+   "title": "톰포드 선글라스",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:53:03Z",
+   "url": "https://m.bunjang.co.kr/products/351369932",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459380195,
    "title": "톰포드 선글라스",
@@ -360,19 +382,6 @@
    "favorites": 3,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 425168438,
-   "title": "명품톰포드 선글라스 베이지색/정품,미사용",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T22:41:27Z",
-   "url": "https://m.bunjang.co.kr/products/425168438",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 433170032,
@@ -1232,17 +1241,6 @@
    "condition": "중고"
   },
   {
-   "pid": 425331553,
-   "title": "톰포드 TF1051K ECO 01A 선글라스",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-08-23T11:46:24Z",
-   "url": "https://m.bunjang.co.kr/products/425331553",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 424646722,
    "title": "톰포드 선글라스 블랙 (김혜수 선글라스)",
    "price": 118000,
@@ -1287,5 +1285,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:08:33+09:00"
+ "collected_at": "2026-12-11T09:49:11+09:00"
 }

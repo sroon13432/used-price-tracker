@@ -5,27 +5,52 @@
   "레이저 블랙위도우"
  ],
  "search_totals": {
-  "블랙위도우": 605,
+  "블랙위도우": 606,
   "레이저 블랙위도우": 69
  },
- "fetched": 189,
+ "fetched": 190,
  "unique": 176,
- "kept": 97,
- "used_for_stats": 88,
+ "kept": 98,
+ "used_for_stats": 89,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 79,
+ "dropped": 78,
  "stats": {
-  "count": 88,
-  "count_before_iqr": 88,
+  "count": 89,
+  "count_before_iqr": 89,
   "median": 80000,
-  "mean": 82312,
+  "mean": 82329,
   "p25": 55000,
   "p75": 100000,
   "min": 40000,
   "max": 150000
  },
  "listings": [
+  {
+   "pid": 458632961,
+   "title": "블랙 위도우 매니아 15p",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:44:31Z",
+   "url": "https://m.bunjang.co.kr/products/458632961",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455989169,
+   "title": "레이저 블랙위도우 V4 75% 화이트 (한글각인 / 풀박스)",
+   "price": 117320,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:03:59Z",
+   "url": "https://m.bunjang.co.kr/products/455989169",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 457350394,
    "title": "블랙위도우 매니아 햄머 볼링공 판매합니다.",
@@ -103,31 +128,6 @@
    "url": "https://m.bunjang.co.kr/products/456598358",
    "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458632961,
-   "title": "블랙 위도우 매니아 15p",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:42:45Z",
-   "url": "https://m.bunjang.co.kr/products/458632961",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455989169,
-   "title": "레이저 블랙위도우 V4 75% 화이트 (한글각인 / 풀박스)",
-   "price": 123500,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:13:51Z",
-   "url": "https://m.bunjang.co.kr/products/455989169",
-   "favorites": 1,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -723,6 +723,17 @@
    "condition": "중고"
   },
   {
+   "pid": 445691390,
+   "title": "2018년도 햄머 블랙위도우 블랙 오리지널 15파운드",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-11-04T04:47:49Z",
+   "url": "https://m.bunjang.co.kr/products/445691390",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 445530008,
    "title": "블랙 위도우 우레탄 볼 15파운드",
    "price": 85000,
@@ -1120,5 +1131,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:18:21+09:00"
+ "collected_at": "2026-12-11T09:58:59+09:00"
 }

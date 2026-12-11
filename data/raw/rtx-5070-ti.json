@@ -8,24 +8,24 @@
  "search_totals": {
   "RTX 5070 Ti": 352,
   "5070 Ti 그래픽카드": 14,
-  "5070ti": 486
+  "5070ti": 485
  },
- "fetched": 120,
- "unique": 87,
- "kept": 20,
- "used_for_stats": 13,
+ "fetched": 228,
+ "unique": 157,
+ "kept": 24,
+ "used_for_stats": 17,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 67,
+ "dropped": 133,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 13,
-  "median": 2000000,
-  "mean": 1981818,
+  "count": 16,
+  "count_before_iqr": 17,
+  "median": 2025000,
+  "mean": 2111562,
   "p25": 1850000,
-  "p75": 2050000,
+  "p75": 2337500,
   "min": 1800000,
-  "max": 2400000
+  "max": 2785000
  },
  "listings": [
   {
@@ -68,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T07:35:50Z",
    "url": "https://m.bunjang.co.kr/products/455484005",
-   "favorites": 19,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -245,6 +245,50 @@
    "condition": "중고"
   },
   {
+   "pid": 430567359,
+   "title": "갤럭시 지포스 RTX 5070 Ti EX GAMER 16GB 팝니다",
+   "price": 1900000,
+   "status": "SELLING",
+   "updated_at": "2026-11-18T00:33:29Z",
+   "url": "https://m.bunjang.co.kr/products/430567359",
+   "favorites": 78,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440380876,
+   "title": "GIGABYTE 지포스 RTX 5070 Ti GAMING OC D7 16GB 제이씨현",
+   "price": 2100000,
+   "status": "SELLING",
+   "updated_at": "2026-10-15T14:12:18Z",
+   "url": "https://m.bunjang.co.kr/products/440380876",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432355195,
+   "title": "[판매/S급] 에이서 프레데터 헬리오스 네오 16 AI (울트라9 / RTX5070Ti / 3TB SSD / 윈도우 포함)",
+   "price": 2600000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T16:10:49Z",
+   "url": "https://m.bunjang.co.kr/products/432355195",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424031904,
+   "title": "14100F/b760/RTX5070TI/1TB",
+   "price": 2785000,
+   "status": "SELLING",
+   "updated_at": "2026-08-12T10:22:30Z",
+   "url": "https://m.bunjang.co.kr/products/424031904",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 385199829,
    "title": "[새상품] RTX 5070Ti 그래픽카드 엔비디아",
    "price": 1900000,
@@ -269,5 +313,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:36:40+09:00"
+ "collected_at": "2026-12-11T08:59:55+09:00"
 }

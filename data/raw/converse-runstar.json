@@ -5,27 +5,38 @@
   "컨버스 런스타"
  ],
  "search_totals": {
-  "런스타": 1078,
-  "컨버스 런스타": 973
+  "런스타": 1079,
+  "컨버스 런스타": 974
  },
  "fetched": 240,
- "unique": 131,
+ "unique": 133,
  "kept": 49,
  "used_for_stats": 46,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 82,
+ "dropped": 84,
  "stats": {
   "count": 45,
   "count_before_iqr": 46,
   "median": 55000,
-  "mean": 60764,
+  "mean": 61876,
   "p25": 45000,
-  "p75": 75000,
+  "p75": 75500,
   "min": 40000,
-  "max": 100000
+  "max": 120000
  },
  "listings": [
+  {
+   "pid": 422078060,
+   "title": "JW앤더슨 런스타 하이크265",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:11:19Z",
+   "url": "https://m.bunjang.co.kr/products/422078060",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 201671504,
    "title": "jw앤더슨 런스타 하이크 글리터 285",
@@ -82,17 +93,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 395657569,
-   "title": "컨버스 런스타 하이크 카모 하이탑 키높이 220사이즈 225가능",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:07:26Z",
-   "url": "https://m.bunjang.co.kr/products/395657569",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 458984525,
@@ -168,17 +168,6 @@
    "updated_at": "2026-12-09T00:35:40Z",
    "url": "https://m.bunjang.co.kr/products/450400459",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446413907,
-   "title": "컨버스 런스타 하이크 로우 러쉬 블루&그린",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T16:01:19Z",
-   "url": "https://m.bunjang.co.kr/products/446413907",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -311,6 +300,17 @@
    "updated_at": "2026-12-06T05:58:09Z",
    "url": "https://m.bunjang.co.kr/products/414612577",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 354598519,
+   "title": "[290] Converse x JW Anderson 런스타 하이크 OG",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T09:36:27Z",
+   "url": "https://m.bunjang.co.kr/products/354598519",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -575,5 +575,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:57:25+09:00"
+ "collected_at": "2026-12-11T10:18:32+09:00"
 }

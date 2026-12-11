@@ -6,20 +6,20 @@
  "search_totals": {
   "루프박스": 434
  },
- "fetched": 114,
- "unique": 113,
- "kept": 66,
- "used_for_stats": 66,
+ "fetched": 120,
+ "unique": 119,
+ "kept": 67,
+ "used_for_stats": 67,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 47,
+ "dropped": 52,
  "stats": {
-  "count": 66,
-  "count_before_iqr": 66,
-  "median": 470000,
-  "mean": 463053,
+  "count": 67,
+  "count_before_iqr": 67,
+  "median": 450000,
+  "mean": 459127,
   "p25": 250000,
-  "p75": 655000,
+  "p75": 650000,
   "min": 120000,
   "max": 800000
  },
@@ -109,7 +109,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T04:59:35Z",
    "url": "https://m.bunjang.co.kr/products/459190002",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "박스있음"
    ],
@@ -883,7 +883,20 @@
     "박스있음"
    ],
    "condition": "중고"
+  },
+  {
+   "pid": 429626942,
+   "title": "저상형 루프박스 (가로바 포함)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-09-07T03:36:11Z",
+   "url": "https://m.bunjang.co.kr/products/429626942",
+   "favorites": 11,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:47:39+09:00"
+ "collected_at": "2026-12-11T10:13:39+09:00"
 }

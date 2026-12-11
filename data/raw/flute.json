@@ -9,17 +9,17 @@
  "fetched": 120,
  "unique": 118,
  "kept": 39,
- "used_for_stats": 37,
- "excluded_new": 2,
+ "used_for_stats": 36,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 79,
  "stats": {
-  "count": 37,
-  "count_before_iqr": 37,
-  "median": 165000,
-  "mean": 199757,
-  "p25": 97000,
-  "p75": 292500,
+  "count": 36,
+  "count_before_iqr": 36,
+  "median": 157500,
+  "mean": 199750,
+  "p25": 96000,
+  "p75": 296250,
   "min": 60000,
   "max": 500000
  },
@@ -65,17 +65,6 @@
    "updated_at": "2026-12-10T06:17:09Z",
    "url": "https://m.bunjang.co.kr/products/255513223",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 409632656,
-   "title": "바카랏 아코어 플루트 샴페인잔",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:02:20Z",
-   "url": "https://m.bunjang.co.kr/products/409632656",
-   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -419,6 +408,19 @@
    "condition": "중고"
   },
   {
+   "pid": 427282294,
+   "title": "펄플룻 PF505 RE 26년 최신품 오픈키 이메카니즘장착 입문용 플루트",
+   "price": 670000,
+   "status": "SELLING",
+   "updated_at": "2026-08-30T06:17:20Z",
+   "url": "https://m.bunjang.co.kr/products/427282294",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 425213676,
    "title": "야마하 플루트 실버 + 케이스",
    "price": 100000,
@@ -463,5 +465,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:47:39+09:00"
+ "collected_at": "2026-12-11T10:13:39+09:00"
 }

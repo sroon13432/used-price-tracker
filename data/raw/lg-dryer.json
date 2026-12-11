@@ -8,22 +8,44 @@
  },
  "fetched": 120,
  "unique": 118,
- "kept": 60,
- "used_for_stats": 59,
+ "kept": 61,
+ "used_for_stats": 60,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 58,
+ "dropped": 57,
  "stats": {
-  "count": 52,
-  "count_before_iqr": 59,
+  "count": 54,
+  "count_before_iqr": 60,
   "median": 355000,
-  "mean": 377692,
-  "p25": 252500,
-  "p75": 450000,
+  "mean": 379074,
+  "p25": 250000,
+  "p75": 460000,
   "min": 180000,
   "max": 800000
  },
  "listings": [
+  {
+   "pid": 321050390,
+   "title": "엘지 건조기9키로 팝니다.",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T22:53:48Z",
+   "url": "https://m.bunjang.co.kr/products/321050390",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456348281,
+   "title": "LG 트롬 듀얼인버터 히트펌프 건조기 14kg",
+   "price": 440000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T22:32:16Z",
+   "url": "https://m.bunjang.co.kr/products/456348281",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459255310,
    "title": "[무료배송40] 중고건조기 9KG 삼성/LG",
@@ -76,17 +98,6 @@
    "updated_at": "2026-12-10T00:38:50Z",
    "url": "https://m.bunjang.co.kr/products/456834886",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 262317375,
-   "title": "LG 트롬 오브제컬렉션 건조기 22KG 베이지/그린 RD22ESE(RD22GSG)",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:38:50Z",
-   "url": "https://m.bunjang.co.kr/products/262317375",
-   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -175,17 +186,6 @@
    "updated_at": "2026-12-03T08:49:38Z",
    "url": "https://m.bunjang.co.kr/products/450259510",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456348281,
-   "title": "LG 트롬 듀얼인버터 히트펌프 건조기 14kg",
-   "price": 440000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T14:21:33Z",
-   "url": "https://m.bunjang.co.kr/products/456348281",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -318,6 +318,17 @@
    "updated_at": "2026-11-06T03:43:36Z",
    "url": "https://m.bunjang.co.kr/products/421641660",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439257180,
+   "title": "331 LG 16kg 중고건조기 화이트 중고의류건조기 듀얼인버터히트펌프",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-10-31T11:46:57Z",
+   "url": "https://m.bunjang.co.kr/products/439257180",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -687,5 +698,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T06:48:49+09:00"
+ "collected_at": "2026-12-11T09:44:18+09:00"
 }

@@ -11,21 +11,43 @@
  "fetched": 145,
  "unique": 132,
  "kept": 60,
- "used_for_stats": 43,
- "excluded_new": 17,
+ "used_for_stats": 42,
+ "excluded_new": 18,
  "excluded_variant": 0,
  "dropped": 72,
  "stats": {
-  "count": 43,
-  "count_before_iqr": 43,
-  "median": 66000,
-  "mean": 76883,
+  "count": 40,
+  "count_before_iqr": 42,
+  "median": 62500,
+  "mean": 71474,
   "p25": 50000,
-  "p75": 100000,
+  "p75": 89500,
   "min": 40000,
-  "max": 170000
+  "max": 140000
  },
  "listings": [
+  {
+   "pid": 452223060,
+   "title": "루메나 5.1CH MAX 조명",
+   "price": 88000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T22:29:13Z",
+   "url": "https://m.bunjang.co.kr/products/452223060",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452215179,
+   "title": "(사용감 적음) 루메나 더 클래식 차박, 캠핑, 인테리어용 충전식 조명",
+   "price": 92000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T22:29:13Z",
+   "url": "https://m.bunjang.co.kr/products/452215179",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 397119749,
    "title": "디알고 BH10CK 키즈 헤드폰 + 루메나 H3 X 무선 가습기 팝니다.",
@@ -49,17 +71,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 388723177,
-   "title": "루메나 욕실 온풍기, 난로 입니다",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:55:37Z",
-   "url": "https://m.bunjang.co.kr/products/388723177",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 444494019,
@@ -161,28 +172,6 @@
    "updated_at": "2026-12-07T18:25:35Z",
    "url": "https://m.bunjang.co.kr/products/420522855",
    "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452223060,
-   "title": "루메나 5.1CH MAX 조명",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T10:42:32Z",
-   "url": "https://m.bunjang.co.kr/products/452223060",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452215179,
-   "title": "(사용감 적음) 루메나 더 클래식 차박, 캠핑, 인테리어용 충전식 조명",
-   "price": 93000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T10:42:32Z",
-   "url": "https://m.bunjang.co.kr/products/452215179",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -686,6 +675,19 @@
    "condition": "중고"
   },
   {
+   "pid": 357396976,
+   "title": "루메나 THE CLASSIC 새상품",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-04-08T10:34:55Z",
+   "url": "https://m.bunjang.co.kr/products/357396976",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 398744751,
    "title": "(미개봉)맥스 X 루메나 K클래식 랜턴세트 로얄",
    "price": 49000,
@@ -721,5 +723,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:08:33+09:00"
+ "collected_at": "2026-12-11T09:54:05+09:00"
 }

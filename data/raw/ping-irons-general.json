@@ -8,17 +8,17 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 41,
- "used_for_stats": 41,
+ "kept": 40,
+ "used_for_stats": 40,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 79,
+ "dropped": 80,
  "stats": {
-  "count": 41,
-  "count_before_iqr": 41,
-  "median": 460000,
-  "mean": 519863,
-  "p25": 260000,
+  "count": 40,
+  "count_before_iqr": 40,
+  "median": 470000,
+  "mean": 527860,
+  "p25": 274500,
   "p75": 700000,
   "min": 190000,
   "max": 1124000
@@ -89,17 +89,6 @@
    "updated_at": "2026-12-10T01:13:37Z",
    "url": "https://m.bunjang.co.kr/products/459140559",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 238842400,
-   "title": "Ping Zing2 9아이언",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:47:21Z",
-   "url": "https://m.bunjang.co.kr/products/238842400",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -478,5 +467,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:07:12+09:00"
+ "collected_at": "2026-12-11T10:23:26+09:00"
 }

@@ -4,26 +4,37 @@
   "이동식 에어컨"
  ],
  "search_totals": {
-  "이동식 에어컨": 274
+  "이동식 에어컨": 275
  },
  "fetched": 120,
- "unique": 119,
- "kept": 80,
- "used_for_stats": 75,
+ "unique": 117,
+ "kept": 79,
+ "used_for_stats": 74,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 39,
+ "dropped": 38,
  "stats": {
-  "count": 75,
-  "count_before_iqr": 75,
-  "median": 300000,
-  "mean": 318100,
-  "p25": 195000,
-  "p75": 400000,
+  "count": 74,
+  "count_before_iqr": 74,
+  "median": 295000,
+  "mean": 318074,
+  "p25": 193750,
+  "p75": 412500,
   "min": 120000,
   "max": 700000
  },
  "listings": [
+  {
+   "pid": 424919408,
+   "title": "이파람 PA-M085CP 이동식 에어컨",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:28:07Z",
+   "url": "https://m.bunjang.co.kr/products/424919408",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 436627235,
    "title": "(창원직거래)LG 휘센 이동식 에어컨",
@@ -115,17 +126,6 @@
    "updated_at": "2026-12-09T06:32:48Z",
    "url": "https://m.bunjang.co.kr/products/430728618",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424919408,
-   "title": "이파람 PA-M085CP 이동식 에어컨",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T22:56:58Z",
-   "url": "https://m.bunjang.co.kr/products/424919408",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -888,17 +888,6 @@
    "condition": "중고"
   },
   {
-   "pid": 424803882,
-   "title": "GI-KO 이동식 에어컨 9000BTU 최신형 ik0-15",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-08-19T05:12:43Z",
-   "url": "https://m.bunjang.co.kr/products/424803882",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 424485925,
    "title": "브리즈 이동식 에어컨 팝니다.",
    "price": 400000,
@@ -921,5 +910,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:47:39+09:00"
+ "collected_at": "2026-12-11T10:08:45+09:00"
 }

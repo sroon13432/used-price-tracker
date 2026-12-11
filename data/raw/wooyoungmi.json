@@ -5,27 +5,453 @@
   "우영미 맨투맨"
  ],
  "search_totals": {
-  "우영미": 6565,
-  "우영미 맨투맨": 292
+  "우영미": 6560,
+  "우영미 맨투맨": 289
  },
  "fetched": 240,
- "unique": 231,
- "kept": 202,
- "used_for_stats": 189,
- "excluded_new": 13,
+ "unique": 233,
+ "kept": 204,
+ "used_for_stats": 188,
+ "excluded_new": 16,
  "excluded_variant": 0,
  "dropped": 29,
  "stats": {
-  "count": 189,
-  "count_before_iqr": 189,
-  "median": 235000,
-  "mean": 248523,
-  "p25": 179500,
-  "p75": 319500,
+  "count": 185,
+  "count_before_iqr": 188,
+  "median": 220000,
+  "mean": 237383,
+  "p25": 175000,
+  "p75": 300000,
   "min": 63000,
-  "max": 500000
+  "max": 480000
  },
  "listings": [
+  {
+   "pid": 436560380,
+   "title": "우영미 백로고 셔츠 48",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:20:57Z",
+   "url": "https://m.bunjang.co.kr/products/436560380",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443397582,
+   "title": "우영미 26fw 울코튼 체크셔츠",
+   "price": 395000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:19:58Z",
+   "url": "https://m.bunjang.co.kr/products/443397582",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432288316,
+   "title": "(새제품)우영미 데님반팔 오버셔츠 52사이즈",
+   "price": 259920,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:17:55Z",
+   "url": "https://m.bunjang.co.kr/products/432288316",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 439283216,
+   "title": "[48] 우영미 백로고 후드집업",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:17:54Z",
+   "url": "https://m.bunjang.co.kr/products/439283216",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459430081,
+   "title": "우영미 니트",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:13:50Z",
+   "url": "https://m.bunjang.co.kr/products/459430081",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400088770,
+   "title": "우영미 소매 턴업 고리셔츠 52size",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:05:44Z",
+   "url": "https://m.bunjang.co.kr/products/400088770",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459428793,
+   "title": "[새상품급] 우영미 나일론 셔츠 자켓 베이지 [44]",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:05:42Z",
+   "url": "https://m.bunjang.co.kr/products/459428793",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 457059908,
+   "title": "우영미 2021 F/W 봄버 카멜 재킷 (48) 새상품",
+   "price": 342000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:04:46Z",
+   "url": "https://m.bunjang.co.kr/products/457059908",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451234628,
+   "title": "(44) 우영미 백로고 반팔 티셔츠",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:00:23Z",
+   "url": "https://m.bunjang.co.kr/products/451234628",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419659781,
+   "title": "우영미 싱글코트 카멜 46",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:57:30Z",
+   "url": "https://m.bunjang.co.kr/products/419659781",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434265153,
+   "title": "우영미 블루 웨스턴 셔츠",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:46:48Z",
+   "url": "https://m.bunjang.co.kr/products/434265153",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437250677,
+   "title": "우영미 백로고 롱슬리브 48(100)",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:46:48Z",
+   "url": "https://m.bunjang.co.kr/products/437250677",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443870698,
+   "title": "우영미 깃털 백로고 후드티(48)",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:41:25Z",
+   "url": "https://m.bunjang.co.kr/products/443870698",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447657801,
+   "title": "[48] 우영미 23ss 블루 하이넥 점퍼",
+   "price": 399000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:35:55Z",
+   "url": "https://m.bunjang.co.kr/products/447657801",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 399449383,
+   "title": "우영미 네이비 반팔 셔츠 48",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:33:13Z",
+   "url": "https://m.bunjang.co.kr/products/399449383",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436162408,
+   "title": "우영미 파리 깃털 반팔티 블랙 50",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:33:13Z",
+   "url": "https://m.bunjang.co.kr/products/436162408",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455362708,
+   "title": "우영미 셔츠 44",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:31:29Z",
+   "url": "https://m.bunjang.co.kr/products/455362708",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456680682,
+   "title": "[50] 우영미 24FW 오버핏 맨투맨 와인",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:21:08Z",
+   "url": "https://m.bunjang.co.kr/products/456680682",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 386626435,
+   "title": "[52] 우영미 24FW 울 체크 셔츠 블랙",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:20:57Z",
+   "url": "https://m.bunjang.co.kr/products/386626435",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459422489,
+   "title": "우영미/더스티브라운 투턱 슬랙스/48",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:18:46Z",
+   "url": "https://m.bunjang.co.kr/products/459422489",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440183277,
+   "title": "WOOYOUNGMI 맨투맨 네이비 48",
+   "price": 116000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:16:01Z",
+   "url": "https://m.bunjang.co.kr/products/440183277",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 375700659,
+   "title": "우영미 블랙 아노락 티셔츠",
+   "price": 237000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:09:14Z",
+   "url": "https://m.bunjang.co.kr/products/375700659",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457518809,
+   "title": "우영미 롱슬리브[사이즈 48]",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:08:49Z",
+   "url": "https://m.bunjang.co.kr/products/457518809",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415055958,
+   "title": "우영미 백로고 블루 셔츠(44사이즈)",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:08:18Z",
+   "url": "https://m.bunjang.co.kr/products/415055958",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451336787,
+   "title": "우영미 코듀로이 셔츠자켓 50",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:59:32Z",
+   "url": "https://m.bunjang.co.kr/products/451336787",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425473085,
+   "title": "우영미 체크 맥코트 48(105)",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:56:26Z",
+   "url": "https://m.bunjang.co.kr/products/425473085",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439756993,
+   "title": "우영미 울 크롭 니트",
+   "price": 245000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:55:09Z",
+   "url": "https://m.bunjang.co.kr/products/439756993",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448106553,
+   "title": "[50] 23ss 우영미 자수 디테일 셔츠 화이트",
+   "price": 194000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:52:18Z",
+   "url": "https://m.bunjang.co.kr/products/448106553",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 125066112,
+   "title": "[번개페이 가능] 우영미 백로고 반팔 패치로고",
+   "price": 345000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:48:29Z",
+   "url": "https://m.bunjang.co.kr/products/125066112",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442601867,
+   "title": "21ss우영미 숄카라 자켓 46",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:47:28Z",
+   "url": "https://m.bunjang.co.kr/products/442601867",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438597353,
+   "title": "우영미 백로고 셔츠 46 사이즈",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:47:16Z",
+   "url": "https://m.bunjang.co.kr/products/438597353",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456403398,
+   "title": "우영미 22ss 그레이 자켓",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:45:11Z",
+   "url": "https://m.bunjang.co.kr/products/456403398",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436313719,
+   "title": "우영미 문백 M 새상품급",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:43:20Z",
+   "url": "https://m.bunjang.co.kr/products/436313719",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 441482569,
+   "title": "우영미 반팔티셔츠 블랙 플라워 튤립",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:43:08Z",
+   "url": "https://m.bunjang.co.kr/products/441482569",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418298968,
+   "title": "우영미 레드플라워 셔츠 44",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:42:49Z",
+   "url": "https://m.bunjang.co.kr/products/418298968",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418283753,
+   "title": "우영미 백로고 레드플라워 반팔티",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:42:49Z",
+   "url": "https://m.bunjang.co.kr/products/418283753",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443496103,
+   "title": "[48]우영미 체크코트",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:35:04Z",
+   "url": "https://m.bunjang.co.kr/products/443496103",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425336306,
+   "title": "우영미 로고 반팔티",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:22:51Z",
+   "url": "https://m.bunjang.co.kr/products/425336306",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 439451165,
    "title": "[새상품급] 우영미 23SS 백로고 데님 셔츠 자켓 46사이즈",
@@ -103,7 +529,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T22:55:52Z",
    "url": "https://m.bunjang.co.kr/products/448991608",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -400,28 +826,6 @@
    "condition": "중고"
   },
   {
-   "pid": 448470472,
-   "title": "우영미 백로고 데님 팬츠 [52]",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:26:56Z",
-   "url": "https://m.bunjang.co.kr/products/448470472",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449246980,
-   "title": "우영미 백로고 플라워 롱슬리브 티셔츠 [46]",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:26:56Z",
-   "url": "https://m.bunjang.co.kr/products/449246980",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459400766,
    "title": "우영미 바시티 자켓(교신)",
    "price": 450000,
@@ -455,24 +859,13 @@
    "condition": "중고"
   },
   {
-   "pid": 380333364,
-   "title": "(50) 우영미 블랙 트위드 셔츠",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T18:17:15Z",
-   "url": "https://m.bunjang.co.kr/products/380333364",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459080061,
    "title": "우영미 멀티컬러 알파카 모헤어 스트라이프 니트 50",
    "price": 199000,
    "status": "SELLING",
    "updated_at": "2026-12-10T18:15:59Z",
    "url": "https://m.bunjang.co.kr/products/459080061",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -510,28 +903,6 @@
    "condition": "중고"
   },
   {
-   "pid": 382221769,
-   "title": "[44]우영미 백 로고 후드 블랙 - 23FW",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:53:25Z",
-   "url": "https://m.bunjang.co.kr/products/382221769",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454774048,
-   "title": "우영미 백로고 화이트셔츠 48사이즈 정품",
-   "price": 136000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:39:32Z",
-   "url": "https://m.bunjang.co.kr/products/454774048",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459396143,
    "title": "우영미 백로고 후드티",
    "price": 230000,
@@ -539,28 +910,6 @@
    "updated_at": "2026-12-10T17:29:36Z",
    "url": "https://m.bunjang.co.kr/products/459396143",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450865310,
-   "title": "우영미 자수 패치 바시티 자켓 네이비 - 25SS",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:14:11Z",
-   "url": "https://m.bunjang.co.kr/products/450865310",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456789129,
-   "title": "우영미 왁스 코팅 데님 하이넥 아노락 48",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:34:44Z",
-   "url": "https://m.bunjang.co.kr/products/456789129",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -583,17 +932,6 @@
    "updated_at": "2026-12-10T16:24:13Z",
    "url": "https://m.bunjang.co.kr/products/459214957",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456570245,
-   "title": "우영미 24fw 체크 셋업 자켓 판매",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:22:41Z",
-   "url": "https://m.bunjang.co.kr/products/456570245",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -627,17 +965,6 @@
    "updated_at": "2026-12-10T15:31:02Z",
    "url": "https://m.bunjang.co.kr/products/459378882",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451808899,
-   "title": "[44] 우영미 그라데이션 니트",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:30:06Z",
-   "url": "https://m.bunjang.co.kr/products/451808899",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -699,17 +1026,6 @@
    "condition": "중고"
   },
   {
-   "pid": 443015727,
-   "title": "우영미 코듀로이 자켓",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:23:16Z",
-   "url": "https://m.bunjang.co.kr/products/443015727",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457421430,
    "title": "{클로젯}[52][풀구성]우영미 플라워 백로고 아이보리 후드티",
    "price": 320000,
@@ -717,127 +1033,6 @@
    "updated_at": "2026-12-10T14:08:22Z",
    "url": "https://m.bunjang.co.kr/products/457421430",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454218303,
-   "title": "우영미 니티드 그레이 팬츠 50",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:45:22Z",
-   "url": "https://m.bunjang.co.kr/products/454218303",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456082356,
-   "title": "우영미 셔츠",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:38:02Z",
-   "url": "https://m.bunjang.co.kr/products/456082356",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455896795,
-   "title": "우영미 파리 숏 패딩 그린",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:37:31Z",
-   "url": "https://m.bunjang.co.kr/products/455896795",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458450457,
-   "title": "(48) 23fw 우영미 캐시미어 블렌더 스웨터 니트 블루",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:35:36Z",
-   "url": "https://m.bunjang.co.kr/products/458450457",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458451521,
-   "title": "(48) 24fw 우영미 크루넥 가디건 그레이",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:35:24Z",
-   "url": "https://m.bunjang.co.kr/products/458451521",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455895088,
-   "title": "(48) 21fw 우영미 레이어드 니트 그레이",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:35:22Z",
-   "url": "https://m.bunjang.co.kr/products/455895088",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459342647,
-   "title": "[프랑스 감성 브랜드] 우영미(WOOYOUNGMI) 울 캐시미어 블랙 오버핏 터틀넥 니트 | 52",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:26:21Z",
-   "url": "https://m.bunjang.co.kr/products/459342647",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459342363,
-   "title": "우영미(WOOYOUNGMI) 23FW 차콜그레이 헤어리 오버핏 니트 | 52 (110)",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:25:24Z",
-   "url": "https://m.bunjang.co.kr/products/459342363",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459163551,
-   "title": "우영미 블랙 데님 셔츠 남성",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:04:17Z",
-   "url": "https://m.bunjang.co.kr/products/459163551",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457430605,
-   "title": "{클로젯}[52][풀구성]우영미 플라워 백로고 아이보리 후드티",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:58:04Z",
-   "url": "https://m.bunjang.co.kr/products/457430605",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457839811,
-   "title": "25SS 우영미 원턱 테이퍼드핏 데님",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:51:28Z",
-   "url": "https://m.bunjang.co.kr/products/457839811",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -899,61 +1094,6 @@
    "condition": "중고"
   },
   {
-   "pid": 443259061,
-   "title": "우영미 정품 가디건",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:02:40Z",
-   "url": "https://m.bunjang.co.kr/products/443259061",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383162501,
-   "title": "[OS] 우영미 바라클라바 (WOOYOUNGMI)",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:01:40Z",
-   "url": "https://m.bunjang.co.kr/products/383162501",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452670909,
-   "title": "우영미 플라워 후드티 튤립",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:00:34Z",
-   "url": "https://m.bunjang.co.kr/products/452670909",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455101277,
-   "title": "우영미 24ss 블랙 워싱 와이드 셔링 데님 팬츠 44",
-   "price": 245000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:54:51Z",
-   "url": "https://m.bunjang.co.kr/products/455101277",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 315432557,
-   "title": "우영미(wooyoungmi) 22FW 노스텔지아 그래픽 후드티 사이즈52",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:46:11Z",
-   "url": "https://m.bunjang.co.kr/products/315432557",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 455896489,
    "title": "(52) 24fw 우영미 울 체크 셔츠 블랙",
    "price": 400000,
@@ -961,39 +1101,6 @@
    "updated_at": "2026-12-10T11:44:43Z",
    "url": "https://m.bunjang.co.kr/products/455896489",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455895707,
-   "title": "(52) 25fw 우영미 라운드넥 가디건 다크 그레이",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:44:42Z",
-   "url": "https://m.bunjang.co.kr/products/455895707",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425167612,
-   "title": "우영미 후드티 50",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:25:33Z",
-   "url": "https://m.bunjang.co.kr/products/425167612",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459298454,
-   "title": "우영미 청자켓",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:22:44Z",
-   "url": "https://m.bunjang.co.kr/products/459298454",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1016,17 +1123,6 @@
    "updated_at": "2026-12-10T10:36:34Z",
    "url": "https://m.bunjang.co.kr/products/440165632",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459281515,
-   "title": "[46] 우영미 WOOYOUNGMI 울 캐시미어 싱글 체스터 코트 28.9",
-   "price": 289000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:27:41Z",
-   "url": "https://m.bunjang.co.kr/products/459281515",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -1060,17 +1156,6 @@
    "updated_at": "2026-12-10T09:49:53Z",
    "url": "https://m.bunjang.co.kr/products/458450035",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 303684473,
-   "title": "우영미 갤럭시 워치4  44mm",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:18:28Z",
-   "url": "https://m.bunjang.co.kr/products/303684473",
-   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -1187,17 +1272,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458879991,
-   "title": "우영미 블랙 백로고 반팔 티셔츠 44",
-   "price": 179000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:57:22Z",
-   "url": "https://m.bunjang.co.kr/products/458879991",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 441007865,
    "title": "25FW (48) 우영미 맨투맨 네이비",
    "price": 200000,
@@ -1205,41 +1279,6 @@
    "updated_at": "2026-12-09T23:57:43Z",
    "url": "https://m.bunjang.co.kr/products/441007865",
    "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458463013,
-   "title": "[크림판/새상품급] 우영미 26SS 플라워 반팔 티셔츠 화이트 48사이즈",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:50:52Z",
-   "url": "https://m.bunjang.co.kr/products/458463013",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 453295366,
-   "title": "{22ss}우영미 멀티플라워 후드티",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:40:43Z",
-   "url": "https://m.bunjang.co.kr/products/453295366",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440183277,
-   "title": "WOOYOUNGMI 맨투맨 네이비 48",
-   "price": 116000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:37:30Z",
-   "url": "https://m.bunjang.co.kr/products/440183277",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -1316,17 +1355,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T03:46:43Z",
    "url": "https://m.bunjang.co.kr/products/458874280",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458862733,
-   "title": "우영미 파리스 맨투맨 블랙 M",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T02:57:24Z",
-   "url": "https://m.bunjang.co.kr/products/458862733",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -1523,6 +1551,17 @@
    "condition": "중고"
   },
   {
+   "pid": 291037129,
+   "title": "[50] 우영미 22FW 스퀘어 라벨 화이트 맨투맨 스웨트셔츠",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T09:37:14Z",
+   "url": "https://m.bunjang.co.kr/products/291037129",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 440515554,
    "title": "[새상품정품] 26FW 우영미 블랙 백로고 맨투맨 W263TS27741B",
    "price": 450000,
@@ -1554,17 +1593,6 @@
    "updated_at": "2026-12-03T14:13:43Z",
    "url": "https://m.bunjang.co.kr/products/456696701",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456680682,
-   "title": "[50] 우영미 24FW 오버핏 맨투맨 와인",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T13:32:35Z",
-   "url": "https://m.bunjang.co.kr/products/456680682",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -2275,5 +2303,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:07:12+09:00"
+ "collected_at": "2026-12-11T10:28:19+09:00"
 }

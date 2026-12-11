@@ -4,26 +4,37 @@
   "통기타"
  ],
  "search_totals": {
-  "통기타": 922
+  "통기타": 920
  },
  "fetched": 120,
  "unique": 119,
- "kept": 92,
- "used_for_stats": 90,
+ "kept": 91,
+ "used_for_stats": 89,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 27,
+ "dropped": 28,
  "stats": {
-  "count": 81,
-  "count_before_iqr": 90,
+  "count": 79,
+  "count_before_iqr": 89,
   "median": 100000,
-  "mean": 113914,
+  "mean": 112494,
   "p25": 70000,
   "p75": 150000,
   "min": 40000,
   "max": 260000
  },
  "listings": [
+  {
+   "pid": 445630120,
+   "title": "야이리 D-1500 통기타 하드케이스 포함",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:27:52Z",
+   "url": "https://m.bunjang.co.kr/products/445630120",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 394379417,
    "title": "크래프터 통기타",
@@ -417,28 +428,6 @@
    "updated_at": "2026-12-10T01:01:27Z",
    "url": "https://m.bunjang.co.kr/products/459138569",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422051375,
-   "title": "기타 2개 팝니다~ (크래프터 클래식 기타, 고퍼우드 통기타)",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:50:57Z",
-   "url": "https://m.bunjang.co.kr/products/422051375",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 399722784,
-   "title": "[Mantel] 통기타(가방 포함)팝니다.",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:32:26Z",
-   "url": "https://m.bunjang.co.kr/products/399722784",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1046,5 +1035,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:47:39+09:00"
+ "collected_at": "2026-12-11T10:13:39+09:00"
 }

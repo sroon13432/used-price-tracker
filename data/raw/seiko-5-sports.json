@@ -4,26 +4,37 @@
   "세이코5 스포츠"
  ],
  "search_totals": {
-  "세이코5 스포츠": 46
+  "세이코5 스포츠": 47
  },
- "fetched": 46,
- "unique": 46,
- "kept": 25,
- "used_for_stats": 25,
+ "fetched": 47,
+ "unique": 47,
+ "kept": 26,
+ "used_for_stats": 26,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 21,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 25,
+  "count": 26,
+  "count_before_iqr": 26,
   "median": 250000,
-  "mean": 243520,
-  "p25": 205000,
+  "mean": 243769,
+  "p25": 207500,
   "p75": 290000,
   "min": 135000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 459421576,
+   "title": "세이코 키네틱 쿼츠 스포츠 150 시계",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:11:44Z",
+   "url": "https://m.bunjang.co.kr/products/459421576",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459282484,
    "title": "세이코 5 스포츠 구형 희소 모델 레드존 23석 오토매틱 수집용 시계",
@@ -300,5 +311,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:57:25+09:00"
+ "collected_at": "2026-12-11T10:18:32+09:00"
 }

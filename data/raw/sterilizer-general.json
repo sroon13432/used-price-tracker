@@ -6,22 +6,22 @@
  "search_totals": {
   "젖병소독기": 76
  },
- "fetched": 53,
- "unique": 53,
- "kept": 23,
- "used_for_stats": 20,
- "excluded_new": 3,
+ "fetched": 76,
+ "unique": 76,
+ "kept": 32,
+ "used_for_stats": 27,
+ "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 30,
+ "dropped": 44,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 20,
-  "median": 70000,
-  "mean": 79766,
-  "p25": 55000,
-  "p75": 100000,
+  "count": 27,
+  "count_before_iqr": 27,
+  "median": 75000,
+  "mean": 83687,
+  "p25": 48000,
+  "p75": 115000,
   "min": 40000,
-  "max": 160000
+  "max": 190000
  },
  "listings": [
   {
@@ -98,11 +98,22 @@
   {
    "pid": 403007226,
    "title": "레이퀸 젖병 및 다용도  소독기 JHS-400",
-   "price": 59000,
+   "price": 48000,
    "status": "SELLING",
    "updated_at": "2026-12-04T22:07:16Z",
    "url": "https://m.bunjang.co.kr/products/403007226",
    "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 372170431,
+   "title": "해님 젖병 소독기 모델명 HN-04-WM-NB 소독 살균 신생아 젖 분유",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T02:05:17Z",
+   "url": "https://m.bunjang.co.kr/products/372170431",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -118,6 +129,17 @@
     "풀박스",
     "박스있음"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 346385139,
+   "title": "쿠첸프리미엄 젖병소독기",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T08:04:04Z",
+   "url": "https://m.bunjang.co.kr/products/346385139",
+   "favorites": 6,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -164,6 +186,19 @@
    "updated_at": "2026-10-26T04:54:18Z",
    "url": "https://m.bunjang.co.kr/products/439748402",
    "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 388904383,
+   "title": "휴비딕 아기 젖병 소독기 건조기 (거의 새제품 반값에 팔아요)",
+   "price": 155000,
+   "status": "SELLING",
+   "updated_at": "2026-10-23T11:03:34Z",
+   "url": "https://m.bunjang.co.kr/products/388904383",
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -227,6 +262,17 @@
    "condition": "중고"
   },
   {
+   "pid": 302334342,
+   "title": "[무료배송] 쿠첸 젖병 소독기, 장난감 소독기",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-08-08T10:39:04Z",
+   "url": "https://m.bunjang.co.kr/products/302334342",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 417692984,
    "title": "에코맘 젖병소독기",
    "price": 140000,
@@ -271,6 +317,19 @@
    "condition": "중고"
   },
   {
+   "pid": 348274045,
+   "title": "보아르 아가맘마 멀티 젖병소독기 분유포트 새상품",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-03-25T06:40:16Z",
+   "url": "https://m.bunjang.co.kr/products/348274045",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 393406395,
    "title": "닥터에이제이 젖병 소독기",
    "price": 75000,
@@ -291,7 +350,51 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 381490583,
+   "title": "젖병소독기",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-01-10T12:43:41Z",
+   "url": "https://m.bunjang.co.kr/products/381490583",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381298547,
+   "title": "에코맘 소독기",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-01-09T14:36:38Z",
+   "url": "https://m.bunjang.co.kr/products/381298547",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 380090324,
+   "title": "에코맘젖병소독기",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-01-04T00:10:52Z",
+   "url": "https://m.bunjang.co.kr/products/380090324",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376130161,
+   "title": "코넘 젖병소독기&분유포트기 일체형",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2025-12-14T15:27:37Z",
+   "url": "https://m.bunjang.co.kr/products/376130161",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:47:39+09:00"
+ "collected_at": "2026-12-11T10:13:39+09:00"
 }

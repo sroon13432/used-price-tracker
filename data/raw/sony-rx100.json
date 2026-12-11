@@ -6,24 +6,35 @@
  "search_totals": {
   "소니 RX100": 97
  },
- "fetched": 53,
- "unique": 53,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 98,
+ "unique": 97,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 94,
  "stats": {
-  "count": 1,
+  "count": 3,
   "median": 330000,
-  "mean": 330000,
+  "mean": 332000,
   "p25": 330000,
-  "p75": 330000,
+  "p75": 336000,
   "min": 330000,
-  "max": 330000,
+  "max": 336000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 403628437,
+   "title": "소니 DSC RX100 디카",
+   "price": 336000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T09:51:04Z",
+   "url": "https://m.bunjang.co.kr/products/403628437",
+   "favorites": 97,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 441372239,
    "title": "소니 DSC RX100 디카",
@@ -34,7 +45,18 @@
    "favorites": 23,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 412980576,
+   "title": "소니 RX100 1칼자이스 렌즈 블랙 카메라",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-06-07T06:04:30Z",
+   "url": "https://m.bunjang.co.kr/products/412980576",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:57:25+09:00"
+ "collected_at": "2026-12-11T10:18:32+09:00"
 }

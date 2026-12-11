@@ -10,18 +10,18 @@
  },
  "fetched": 196,
  "unique": 144,
- "kept": 49,
- "used_for_stats": 42,
+ "kept": 48,
+ "used_for_stats": 41,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 95,
+ "dropped": 96,
  "stats": {
-  "count": 37,
-  "count_before_iqr": 42,
-  "median": 56800,
-  "mean": 64019,
-  "p25": 49000,
-  "p75": 74500,
+  "count": 36,
+  "count_before_iqr": 41,
+  "median": 57400,
+  "mean": 64408,
+  "p25": 48500,
+  "p75": 77250,
   "min": 40000,
   "max": 122000
  },
@@ -60,19 +60,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 245593036,
-   "title": "전기그릴 76cm 독일 초대형 가이타이너 와이드 캠핑그릴 급처",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:44:43Z",
-   "url": "https://m.bunjang.co.kr/products/245593036",
-   "favorites": 5,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
   },
   {
    "pid": 352330735,
@@ -584,5 +571,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:07:12+09:00"
+ "collected_at": "2026-12-11T10:23:26+09:00"
 }

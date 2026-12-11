@@ -8,22 +8,22 @@
   "5600X": 136,
   "라이젠 5600X": 65
  },
- "fetched": 106,
- "unique": 76,
- "kept": 15,
- "used_for_stats": 11,
+ "fetched": 186,
+ "unique": 131,
+ "kept": 18,
+ "used_for_stats": 14,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 113,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 11,
-  "median": 150000,
-  "mean": 156114,
+  "count": 12,
+  "count_before_iqr": 14,
+  "median": 155000,
+  "mean": 169576,
   "p25": 149182,
-  "p75": 163750,
-  "min": 145000,
-  "max": 180000
+  "p75": 177500,
+  "min": 96000,
+  "max": 270000
  },
  "listings": [
   {
@@ -201,7 +201,40 @@
    "favorites": 10,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 430398798,
+   "title": "5600x",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-09-09T16:13:57Z",
+   "url": "https://m.bunjang.co.kr/products/430398798",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417008835,
+   "title": "기가바이트 X570 AORUS ELITE 5600x",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-07-07T22:07:24Z",
+   "url": "https://m.bunjang.co.kr/products/417008835",
+   "favorites": 27,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 387883710,
+   "title": "nvme ssd 512gb / ddr4 ram 16g / 5600X 정품",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-02-23T01:38:23Z",
+   "url": "https://m.bunjang.co.kr/products/387883710",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:59:55+09:00"
+ "collected_at": "2026-12-11T09:14:52+09:00"
 }

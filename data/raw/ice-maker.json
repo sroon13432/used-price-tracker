@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 118,
- "kept": 39,
- "used_for_stats": 37,
+ "kept": 38,
+ "used_for_stats": 36,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 79,
+ "dropped": 80,
  "stats": {
-  "count": 37,
-  "count_before_iqr": 37,
-  "median": 119000,
-  "mean": 244572,
-  "p25": 85500,
+  "count": 36,
+  "count_before_iqr": 36,
+  "median": 112625,
+  "mean": 240254,
+  "p25": 85250,
   "p75": 450000,
   "min": 68000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 423625475,
+   "title": "스키피오제빙기",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:44:06Z",
+   "url": "https://m.bunjang.co.kr/products/423625475",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 423445553,
    "title": "보아르 미니 제빙기",
@@ -247,17 +258,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 423625475,
-   "title": "스키피오제빙기",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T00:12:20Z",
-   "url": "https://m.bunjang.co.kr/products/423625475",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456319242,
    "title": "새상품급 무료배송 대우 대형 제빙기 DEM-ICY9",
    "price": 220000,
@@ -445,18 +445,7 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 445200060,
-   "title": "제빙기",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-11-02T10:35:40Z",
-   "url": "https://m.bunjang.co.kr/products/445200060",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:47:39+09:00"
+ "collected_at": "2026-12-11T10:08:45+09:00"
 }

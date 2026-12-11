@@ -7,21 +7,21 @@
   "스팀다리미": 469
  },
  "fetched": 120,
- "unique": 119,
+ "unique": 120,
  "kept": 43,
- "used_for_stats": 35,
- "excluded_new": 8,
+ "used_for_stats": 34,
+ "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 76,
+ "dropped": 77,
  "stats": {
   "count": 33,
-  "count_before_iqr": 35,
+  "count_before_iqr": 34,
   "median": 60000,
-  "mean": 63133,
+  "mean": 65406,
   "p25": 49450,
-  "p75": 79500,
+  "p75": 80375,
   "min": 40000,
-  "max": 100000
+  "max": 130000
  },
  "listings": [
   {
@@ -87,17 +87,6 @@
    "updated_at": "2026-12-10T02:28:51Z",
    "url": "https://m.bunjang.co.kr/products/459155114",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 191749197,
-   "title": "한경희 스타일리스트 스팀다리미",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:29:11Z",
-   "url": "https://m.bunjang.co.kr/products/191749197",
-   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -492,6 +481,19 @@
    "condition": "중고"
   },
   {
+   "pid": 444350909,
+   "title": "새상품,미개봉 : 셰퍼 언폴드 흡입 스팀 다리미",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-10-30T08:35:41Z",
+   "url": "https://m.bunjang.co.kr/products/444350909",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 437270723,
    "title": "스탠드 전문가용 스팀다리미 세트 새상품",
    "price": 75000,
@@ -516,5 +518,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:47:39+09:00"
+ "collected_at": "2026-12-11T10:08:45+09:00"
 }

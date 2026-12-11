@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 119,
- "kept": 62,
- "used_for_stats": 61,
+ "kept": 60,
+ "used_for_stats": 59,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 57,
+ "dropped": 59,
  "stats": {
-  "count": 61,
-  "count_before_iqr": 61,
-  "median": 328000,
-  "mean": 331293,
+  "count": 59,
+  "count_before_iqr": 59,
+  "median": 310000,
+  "mean": 327608,
   "p25": 250000,
   "p75": 400000,
   "min": 75000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 459012379,
+   "title": "티파니앤코 리턴투 팔찌 레드",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:00:39Z",
+   "url": "https://m.bunjang.co.kr/products/459012379",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 343254940,
    "title": "티파니 실버 팔찌 하트 체인 브레이슬릿",
@@ -109,17 +120,6 @@
    "updated_at": "2026-12-10T11:41:34Z",
    "url": "https://m.bunjang.co.kr/products/459304889",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459012379,
-   "title": "티파니앤코 리턴투 팔찌 레드",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:40:28Z",
-   "url": "https://m.bunjang.co.kr/products/459012379",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -230,28 +230,6 @@
    "updated_at": "2026-12-10T00:28:48Z",
    "url": "https://m.bunjang.co.kr/products/457126406",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 409006197,
-   "title": "티파니앤코 애로우 실버 하트팔찌",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T22:39:45Z",
-   "url": "https://m.bunjang.co.kr/products/409006197",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432246619,
-   "title": "티파니앤코 베네치안 링크 브레이슬릿 실버 팔찌 16cm",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T22:39:45Z",
-   "url": "https://m.bunjang.co.kr/products/432246619",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -394,7 +372,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T18:08:28Z",
    "url": "https://m.bunjang.co.kr/products/453068036",
-   "favorites": 15,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -482,7 +460,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T09:59:35Z",
    "url": "https://m.bunjang.co.kr/products/455182722",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -709,5 +687,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:08:33+09:00"
+ "collected_at": "2026-12-11T09:49:11+09:00"
 }

@@ -8,25 +8,25 @@
   "4060 8GB"
  ],
  "search_totals": {
-  "RTX 4060": 454,
-  "RTX4060": 469,
+  "RTX 4060": 453,
+  "RTX4060": 468,
   "지포스 4060": 10,
   "4060 그래픽카드": 20,
   "4060 8GB": 21
  },
- "fetched": 157,
- "unique": 69,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 291,
+ "unique": 95,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 63,
+ "dropped": 88,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 477500,
-  "mean": 473422,
-  "p25": 451382,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 480000,
+  "mean": 474361,
+  "p25": 460000,
   "p75": 500000,
   "min": 425530,
   "max": 500000
@@ -51,6 +51,17 @@
    "updated_at": "2026-12-08T06:53:31Z",
    "url": "https://m.bunjang.co.kr/products/458602424",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455552393,
+   "title": "이엠텍 RTX4060 STORM DUAL OC",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T02:07:49Z",
+   "url": "https://m.bunjang.co.kr/products/455552393",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -99,5 +110,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T05:40:09+09:00"
+ "collected_at": "2026-12-11T08:59:55+09:00"
 }

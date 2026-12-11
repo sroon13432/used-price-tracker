@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 119,
- "kept": 9,
- "used_for_stats": 9,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 110,
+ "dropped": 109,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 64000,
-  "mean": 70311,
-  "p25": 44400,
-  "p75": 93500,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 60000,
+  "mean": 67780,
+  "p25": 44500,
+  "p75": 86750,
   "min": 40000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 423184167,
+   "title": "마코토 무라마츠 고양이 직소퍼즐 1000피스 Makoto Muramatsu puzzle",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:04:36Z",
+   "url": "https://m.bunjang.co.kr/products/423184167",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 264022229,
    "title": "웬트워스 직소 퍼즐 : 250피스 퐁파두르부인",
@@ -124,5 +135,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:57:25+09:00"
+ "collected_at": "2026-12-11T10:13:39+09:00"
 }

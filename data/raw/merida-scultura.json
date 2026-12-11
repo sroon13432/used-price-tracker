@@ -8,22 +8,55 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 87,
- "used_for_stats": 84,
+ "kept": 89,
+ "used_for_stats": 86,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 33,
+ "dropped": 31,
  "stats": {
-  "count": 82,
-  "count_before_iqr": 84,
-  "median": 670000,
-  "mean": 730488,
+  "count": 84,
+  "count_before_iqr": 86,
+  "median": 650000,
+  "mean": 721191,
   "p25": 450000,
-  "p75": 942500,
+  "p75": 930000,
   "min": 300000,
   "max": 1650000
  },
  "listings": [
+  {
+   "pid": 425368206,
+   "title": "로드자전거 메리다 스컬트라 풀소라 판매합니다",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:53:22Z",
+   "url": "https://m.bunjang.co.kr/products/425368206",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425241427,
+   "title": "로드자전거 메리다 스컬트라 풀소라 판매합니다",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:53:22Z",
+   "url": "https://m.bunjang.co.kr/products/425241427",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459077865,
+   "title": "23년식 메리다 스컬트라 100",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:14:22Z",
+   "url": "https://m.bunjang.co.kr/products/459077865",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 410956447,
    "title": "2024년식 메리다 스컬트라400 로드바이크 m/l 림",
@@ -89,17 +122,6 @@
    "updated_at": "2026-12-10T12:46:20Z",
    "url": "https://m.bunjang.co.kr/products/458453977",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459077865,
-   "title": "23년식 메리다 스컬트라 100",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:32:40Z",
-   "url": "https://m.bunjang.co.kr/products/459077865",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -211,7 +233,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T07:33:05Z",
    "url": "https://m.bunjang.co.kr/products/452058808",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -233,7 +255,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T07:06:39Z",
    "url": "https://m.bunjang.co.kr/products/458954404",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1012,5 +1034,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:08:33+09:00"
+ "collected_at": "2026-12-11T09:54:05+09:00"
 }

@@ -6,21 +6,21 @@
  "search_totals": {
   "에르메스 가든파티": 178
  },
- "fetched": 53,
- "unique": 53,
- "kept": 31,
- "used_for_stats": 31,
- "excluded_new": 0,
+ "fetched": 107,
+ "unique": 107,
+ "kept": 60,
+ "used_for_stats": 59,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 47,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
-  "median": 3500000,
-  "mean": 4002839,
-  "p25": 2700000,
-  "p75": 5000000,
-  "min": 1590000,
+  "count": 59,
+  "count_before_iqr": 59,
+  "median": 4000000,
+  "mean": 4334000,
+  "p25": 2900000,
+  "p75": 5820000,
+  "min": 1538000,
   "max": 7800000
  },
  "listings": [
@@ -53,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T06:07:38Z",
    "url": "https://m.bunjang.co.kr/products/439890324",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -76,6 +76,17 @@
    "updated_at": "2026-12-10T00:02:58Z",
    "url": "https://m.bunjang.co.kr/products/434103932",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430148155,
+   "title": "네고x)에르메스 가든파티 36 z각인",
+   "price": 5000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T13:33:05Z",
+   "url": "https://m.bunjang.co.kr/products/430148155",
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -135,6 +146,17 @@
    "condition": "중고"
   },
   {
+   "pid": 430479068,
+   "title": "에르메스 가든파티 36 그린",
+   "price": 4000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T23:41:03Z",
+   "url": "https://m.bunjang.co.kr/products/430479068",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 438901240,
    "title": "{정품} 에르메스 가든파티 36 에토프",
    "price": 3000000,
@@ -186,6 +208,28 @@
    "updated_at": "2026-12-02T09:37:01Z",
    "url": "https://m.bunjang.co.kr/products/341436398",
    "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434114672,
+   "title": "에르메스 가든파티36 토드백 가든파티 36",
+   "price": 3590000,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T01:30:59Z",
+   "url": "https://m.bunjang.co.kr/products/434114672",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428526440,
+   "title": "에르메스 가든파티 레드 PM",
+   "price": 1538000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T15:31:17Z",
+   "url": "https://m.bunjang.co.kr/products/428526440",
+   "favorites": 22,
    "tags": [],
    "condition": "중고"
   },
@@ -262,7 +306,18 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T07:48:13Z",
    "url": "https://m.bunjang.co.kr/products/451414362",
-   "favorites": 13,
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 398729688,
+   "title": "에르메스 가든파티 30 토드백",
+   "price": 5690000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T01:23:05Z",
+   "url": "https://m.bunjang.co.kr/products/398729688",
+   "favorites": 41,
    "tags": [],
    "condition": "중고"
   },
@@ -311,6 +366,50 @@
    "condition": "중고"
   },
   {
+   "pid": 432503247,
+   "title": "에르메스 네오 가든파티 23 에크루베이지 골드 3778",
+   "price": 7300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-15T19:56:15Z",
+   "url": "https://m.bunjang.co.kr/products/432503247",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 185787054,
+   "title": "에르메스 가든파티30 정품 스트랩가격만100",
+   "price": 2400000,
+   "status": "SELLING",
+   "updated_at": "2026-11-13T06:08:28Z",
+   "url": "https://m.bunjang.co.kr/products/185787054",
+   "favorites": 45,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424479100,
+   "title": "에르메스 가든파티 36 네곤다",
+   "price": 5300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-12T00:46:24Z",
+   "url": "https://m.bunjang.co.kr/products/424479100",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428420221,
+   "title": "[중고명품] 에르메스 가든파티 36 네곤다 에토프 C각인",
+   "price": 3680000,
+   "status": "SELLING",
+   "updated_at": "2026-11-10T03:18:38Z",
+   "url": "https://m.bunjang.co.kr/products/428420221",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 408786884,
    "title": "에르메스 가든파티 36 로즈사쿠라",
    "price": 5820000,
@@ -355,6 +454,17 @@
    "condition": "중고"
   },
   {
+   "pid": 419514179,
+   "title": "에르메스 가든파티 36 MM 블루 인디고 / 네고다(Negonda) /",
+   "price": 3300000,
+   "status": "SELLING",
+   "updated_at": "2026-10-23T09:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/419514179",
+   "favorites": 29,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 440459008,
    "title": "에르메스 가든파티36",
    "price": 4320000,
@@ -364,7 +474,218 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 440010123,
+   "title": "에르메스 네오 가든 파티 23 백 바이킹 캔버스 네곤다 & 팔라듐 하드웨어 골드 G각인",
+   "price": 7750000,
+   "status": "SELLING",
+   "updated_at": "2026-10-14T07:49:23Z",
+   "url": "https://m.bunjang.co.kr/products/440010123",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435117851,
+   "title": "에르메스 가든 파티 30 누아 k각인",
+   "price": 5800000,
+   "status": "SELLING",
+   "updated_at": "2026-10-07T13:09:18Z",
+   "url": "https://m.bunjang.co.kr/products/435117851",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 375207565,
+   "title": "새상품)에르메스 가든파티36 에크루블루 Z각인",
+   "price": 4400000,
+   "status": "SELLING",
+   "updated_at": "2026-10-07T09:48:27Z",
+   "url": "https://m.bunjang.co.kr/products/375207565",
+   "favorites": 49,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 434198988,
+   "title": "에르메스 가든파티36 베르트 사이프러스 네곤다",
+   "price": 4300000,
+   "status": "SELLING",
+   "updated_at": "2026-10-04T13:19:11Z",
+   "url": "https://m.bunjang.co.kr/products/434198988",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435733818,
+   "title": "에르메스 가든파티 30 캔버스 빠이유/에벤 H069573CKCT",
+   "price": 3570000,
+   "status": "SELLING",
+   "updated_at": "2026-09-29T07:45:54Z",
+   "url": "https://m.bunjang.co.kr/products/435733818",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435724415,
+   "title": "에르메스 가든파티 30 캔버스 빠이유/에벤 H069573CKCT",
+   "price": 3570000,
+   "status": "SELLING",
+   "updated_at": "2026-09-29T07:08:22Z",
+   "url": "https://m.bunjang.co.kr/products/435724415",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435721603,
+   "title": "에르메스 가든파티 30 캔버스 빠이유/에벤 H069573CKCT",
+   "price": 3570000,
+   "status": "SELLING",
+   "updated_at": "2026-09-29T06:57:15Z",
+   "url": "https://m.bunjang.co.kr/products/435721603",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435569548,
+   "title": "에르메스 가든파티 23 골드",
+   "price": 6000000,
+   "status": "SELLING",
+   "updated_at": "2026-09-29T01:26:01Z",
+   "url": "https://m.bunjang.co.kr/products/435569548",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434723596,
+   "title": "에르메스 가든파티41",
+   "price": 7800000,
+   "status": "SELLING",
+   "updated_at": "2026-09-25T13:54:40Z",
+   "url": "https://m.bunjang.co.kr/products/434723596",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424668164,
+   "title": "에르메스 가든파티 36 에토프",
+   "price": 4000000,
+   "status": "SELLING",
+   "updated_at": "2026-09-14T14:40:19Z",
+   "url": "https://m.bunjang.co.kr/products/424668164",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 331154691,
+   "title": "놀로와명품! 박진용쏠로8년차기념 가방할인 에르메스 가든파티30",
+   "price": 2800000,
+   "status": "SELLING",
+   "updated_at": "2026-08-31T13:14:52Z",
+   "url": "https://m.bunjang.co.kr/products/331154691",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 426337044,
+   "title": "에르메스 가든파티 36 트렌치",
+   "price": 6990000,
+   "status": "SELLING",
+   "updated_at": "2026-08-27T13:17:59Z",
+   "url": "https://m.bunjang.co.kr/products/426337044",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425527590,
+   "title": "에르메스 가든파티",
+   "price": 3300000,
+   "status": "SELLING",
+   "updated_at": "2026-08-25T06:47:18Z",
+   "url": "https://m.bunjang.co.kr/products/425527590",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424915277,
+   "title": "정품 에르메스 가든파티",
+   "price": 4880000,
+   "status": "SELLING",
+   "updated_at": "2026-08-20T03:36:00Z",
+   "url": "https://m.bunjang.co.kr/products/424915277",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424725049,
+   "title": "에르메스 가든파티 30 골드 K각인",
+   "price": 6800000,
+   "status": "SELLING",
+   "updated_at": "2026-08-18T10:39:43Z",
+   "url": "https://m.bunjang.co.kr/products/424725049",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424424266,
+   "title": "에르메스 가든파티 36 핑크 (로즈 아잘레)",
+   "price": 3500000,
+   "status": "SELLING",
+   "updated_at": "2026-08-16T01:44:08Z",
+   "url": "https://m.bunjang.co.kr/products/424424266",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424407327,
+   "title": "에르메스 가든파티 30",
+   "price": 6900000,
+   "status": "SELLING",
+   "updated_at": "2026-08-15T16:13:25Z",
+   "url": "https://m.bunjang.co.kr/products/424407327",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424123379,
+   "title": "여성/에르메스 가든 파티 30 네곤다 캔버스 누아 블루마린 팔라듐 은장",
+   "price": 6290000,
+   "status": "SELLING",
+   "updated_at": "2026-08-13T06:52:31Z",
+   "url": "https://m.bunjang.co.kr/products/424123379",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423115446,
+   "title": "에르메스 가든파티 캔버스",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-08-04T23:28:36Z",
+   "url": "https://m.bunjang.co.kr/products/423115446",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T06:58:46+09:00"
+ "collected_at": "2026-12-11T09:49:11+09:00"
 }

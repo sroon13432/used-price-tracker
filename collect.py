@@ -117,7 +117,10 @@ def collect_query(q):
                 "query": q,
             })
         cursor = resp.get("nextCursor")
-        if not cursor or len(batch) < SIZE:
+        # 한 페이지 응답에는 광고·비상품(type != PRODUCT)이 섞여 들어온다. 60건 중 PRODUCT가
+        # 53건인 날에는 len(batch) < SIZE 조건이 참이 되어 2페이지를 못 받고 멈췄다(12-11 확인).
+        # 페이지가 찼는지는 응답 전체 건수로 보고, 다음 페이지는 nextCursor 유무로만 판단한다.
+        if not cursor or not resp.get("data"):
             break
         sleep_a_bit()
     return items, total

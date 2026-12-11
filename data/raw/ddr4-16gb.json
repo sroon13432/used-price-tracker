@@ -5,31 +5,42 @@
   "DDR4 16GB"
  ],
  "search_totals": {
-  "DDR4 16GB 램": 177,
+  "DDR4 16GB 램": 176,
   "DDR4 16GB": 437
  },
  "fetched": 240,
- "unique": 198,
- "kept": 46,
- "used_for_stats": 46,
+ "unique": 203,
+ "kept": 48,
+ "used_for_stats": 48,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 152,
+ "dropped": 155,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 46,
-  "median": 100500,
-  "mean": 103795,
-  "p25": 95000,
-  "p75": 113750,
-  "min": 70000,
+  "count": 45,
+  "count_before_iqr": 48,
+  "median": 101000,
+  "mean": 104622,
+  "p25": 97500,
+  "p75": 112500,
+  "min": 82000,
   "max": 120000
  },
  "listings": [
   {
+   "pid": 459419411,
+   "title": "DDR4 3200 cl16 16GB 세트",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:50:49Z",
+   "url": "https://m.bunjang.co.kr/products/459419411",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 453475431,
    "title": "클레브 ESSENCORE DDR4-3200 16GB 램",
-   "price": 119000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-12-10T15:45:12Z",
    "url": "https://m.bunjang.co.kr/products/453475431",
@@ -199,6 +210,17 @@
    "updated_at": "2026-12-08T02:06:06Z",
    "url": "https://m.bunjang.co.kr/products/455524661",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458430282,
+   "title": "커세어 벤젠스 RGB PRO DDR4 16GB (8GB x 2) 3200MHz",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T15:21:49Z",
+   "url": "https://m.bunjang.co.kr/products/458430282",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -533,5 +555,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T06:29:17+09:00"
+ "collected_at": "2026-12-11T09:34:31+09:00"
 }

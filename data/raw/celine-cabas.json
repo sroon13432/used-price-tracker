@@ -6,24 +6,35 @@
  "search_totals": {
   "셀린느 카바스": 697
  },
- "fetched": 53,
- "unique": 53,
- "kept": 31,
- "used_for_stats": 28,
- "excluded_new": 3,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 71,
+ "used_for_stats": 66,
+ "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 49,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 28,
-  "median": 1000000,
-  "mean": 1016296,
-  "p25": 890000,
-  "p75": 1200000,
+  "count": 64,
+  "count_before_iqr": 66,
+  "median": 925000,
+  "mean": 944250,
+  "p25": 756750,
+  "p75": 1095000,
   "min": 450000,
   "max": 1580000
  },
  "listings": [
+  {
+   "pid": 456238545,
+   "title": "셀린느 카바스 탄 미니백",
+   "price": 576000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T22:40:09Z",
+   "url": "https://m.bunjang.co.kr/products/456238545",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 440669239,
    "title": "[정품] 셀린느 트리옹프 카바스백 미니 탄",
@@ -297,28 +308,6 @@
    "condition": "중고"
   },
   {
-   "pid": 445289697,
-   "title": "셀린느 카바스백 미니",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:18:40Z",
-   "url": "https://m.bunjang.co.kr/products/445289697",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 252745764,
-   "title": "셀린느 트리옴프 스몰 버티컬 카바스백",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:18:11Z",
-   "url": "https://m.bunjang.co.kr/products/252745764",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 441389502,
    "title": "셀린느 카바스백 트리오페 미디엄",
    "price": 700000,
@@ -365,6 +354,17 @@
    "condition": "중고"
   },
   {
+   "pid": 457431222,
+   "title": "셀린느 카바스백 미니",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T00:07:17Z",
+   "url": "https://m.bunjang.co.kr/products/457431222",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 414985041,
    "title": "[정품] 셀린느 트리오페 버티컬 스몰 카바스백",
    "price": 1200000,
@@ -374,7 +374,451 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 421519279,
+   "title": "셀린느 카바스백 미니",
+   "price": 749000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T18:25:06Z",
+   "url": "https://m.bunjang.co.kr/products/421519279",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413570368,
+   "title": "셀린느 카바스백 미니",
+   "price": 789000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T18:25:06Z",
+   "url": "https://m.bunjang.co.kr/products/413570368",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450268005,
+   "title": "셀린느 트리오페 카바스 스몰 115082CAS 키링 포함",
+   "price": 1580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T16:01:32Z",
+   "url": "https://m.bunjang.co.kr/products/450268005",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457031209,
+   "title": "셀린느 스몰 트리옹프 카바스백  191542BZK04LU",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T09:36:58Z",
+   "url": "https://m.bunjang.co.kr/products/457031209",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439047407,
+   "title": "셀린느 호리즌탈 카바스백 캔버스 내추럴 탠",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T07:56:21Z",
+   "url": "https://m.bunjang.co.kr/products/439047407",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442772093,
+   "title": "셀린느 카바스백 스몰",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T07:48:12Z",
+   "url": "https://m.bunjang.co.kr/products/442772093",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 412418049,
+   "title": "[S급/정품] 셀린느 트리오페 카바스백 미디움",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T04:44:20Z",
+   "url": "https://m.bunjang.co.kr/products/412418049",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 351539619,
+   "title": "셀린느 버티컬 카바스 백 미니 194372BZK",
+   "price": 1160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T01:30:50Z",
+   "url": "https://m.bunjang.co.kr/products/351539619",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455672351,
+   "title": "셀린느 트리옹프 카바스백 브라운",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T09:58:20Z",
+   "url": "https://m.bunjang.co.kr/products/455672351",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458257507,
+   "title": "셀린느 트리옹프 캔버스 미니 버티컬 카바스 백 / B-199",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T06:47:23Z",
+   "url": "https://m.bunjang.co.kr/products/458257507",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458209319,
+   "title": "셀린느 트리오페 캔버스 미니 버티컬 카바스백",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T03:49:56Z",
+   "url": "https://m.bunjang.co.kr/products/458209319",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458134976,
+   "title": "셀린느 스몰 트리옹프 카바스백",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T17:13:22Z",
+   "url": "https://m.bunjang.co.kr/products/458134976",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445670748,
+   "title": "셀린느 카바스 팬텀 스몰 189023TNI 10DC",
+   "price": 1030000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T12:01:45Z",
+   "url": "https://m.bunjang.co.kr/products/445670748",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418830909,
+   "title": "셀린느 카바스백 스몰",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T09:41:18Z",
+   "url": "https://m.bunjang.co.kr/products/418830909",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457780496,
+   "title": "셀린느 트리옹프 캔버스 미니 버티컬 카바스 백 / B-199",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T05:00:30Z",
+   "url": "https://m.bunjang.co.kr/products/457780496",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457524569,
+   "title": "[패피스] 셀린느 스몰 버티컬 카바스 캔버스 & 카프스킨 내추럴 탄",
+   "price": 1080000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T12:20:34Z",
+   "url": "https://m.bunjang.co.kr/products/457524569",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457391702,
+   "title": "(신품급)셀린느 카바스 미니백",
+   "price": 791000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T07:39:55Z",
+   "url": "https://m.bunjang.co.kr/products/457391702",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 457389408,
+   "title": "셀린느 스몰 트리옹프 카바스백",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T07:34:36Z",
+   "url": "https://m.bunjang.co.kr/products/457389408",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457302950,
+   "title": "셀린느 카바스 드 프랑스 미디엄 트리옹프백 실착 2회 상태 좋음",
+   "price": 1600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T04:18:22Z",
+   "url": "https://m.bunjang.co.kr/products/457302950",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457083262,
+   "title": "셀린느 스몰 트리옹프 카바스백",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T14:17:15Z",
+   "url": "https://m.bunjang.co.kr/products/457083262",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457056530,
+   "title": "셀린느 스몰 트리옹프 카바스백",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T13:03:14Z",
+   "url": "https://m.bunjang.co.kr/products/457056530",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457043717,
+   "title": "셀린느 카바스백 미니",
+   "price": 1040000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T12:30:36Z",
+   "url": "https://m.bunjang.co.kr/products/457043717",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457031181,
+   "title": "[패피스] 셀린느 미니 버티컬 카바스 캔버스 앤 카프스킨 탠",
+   "price": 780000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T12:01:25Z",
+   "url": "https://m.bunjang.co.kr/products/457031181",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457030993,
+   "title": "셀린느 스몰 트리옹프 카바스백",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T12:00:53Z",
+   "url": "https://m.bunjang.co.kr/products/457030993",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456945788,
+   "title": "[패피스] 셀린느 미니 버티컬 카바스 백 텍스타일 탄",
+   "price": 588000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T08:01:23Z",
+   "url": "https://m.bunjang.co.kr/products/456945788",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427235989,
+   "title": "셀린느 미디움 버티컬 카바스 블랙 토드백",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T06:58:38Z",
+   "url": "https://m.bunjang.co.kr/products/427235989",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455518422,
+   "title": "셀린느 버티컬 카바스백 스몰",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T03:10:42Z",
+   "url": "https://m.bunjang.co.kr/products/455518422",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456221714,
+   "title": "셀린느 트리오페 버티컬 카바스백 스몰 191542BZK",
+   "price": 1280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T09:36:45Z",
+   "url": "https://m.bunjang.co.kr/products/456221714",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455515484,
+   "title": "셀린느 트위스트 카바스백",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T00:48:02Z",
+   "url": "https://m.bunjang.co.kr/products/455515484",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455696728,
+   "title": "셀린느 버티컬 카바스백 스몰",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T00:35:42Z",
+   "url": "https://m.bunjang.co.kr/products/455696728",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455648936,
+   "title": "셀린느 호라이즌 캔버스 카바스백",
+   "price": 990000,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T14:48:18Z",
+   "url": "https://m.bunjang.co.kr/products/455648936",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455505486,
+   "title": "셀린느 버티컬 카바스백",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T05:48:03Z",
+   "url": "https://m.bunjang.co.kr/products/455505486",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455364482,
+   "title": "셀린느 트리오페 버티컬 카바스백 스몰 191542BZK",
+   "price": 1280000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T15:03:21Z",
+   "url": "https://m.bunjang.co.kr/products/455364482",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453821591,
+   "title": "셀린느 버티컬호라이즌캔버스 카바스백 새상품",
+   "price": 1150000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T07:22:34Z",
+   "url": "https://m.bunjang.co.kr/products/453821591",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 453552595,
+   "title": "셀린느 버티컬 카바스백 스몰",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T01:24:29Z",
+   "url": "https://m.bunjang.co.kr/products/453552595",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453504506,
+   "title": "셀린느 버티컬 카바스백 스몰",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T22:32:15Z",
+   "url": "https://m.bunjang.co.kr/products/453504506",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453260330,
+   "title": "셀린느 카바스백 미니",
+   "price": 1040000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T11:13:27Z",
+   "url": "https://m.bunjang.co.kr/products/453260330",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453208822,
+   "title": "셀린느 버티컬 카바스백 스몰",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T10:05:43Z",
+   "url": "https://m.bunjang.co.kr/products/453208822",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453195239,
+   "title": "셀린느 버티컬 카바스백 스몰",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T09:47:12Z",
+   "url": "https://m.bunjang.co.kr/products/453195239",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453152491,
+   "title": "[ 스몰 ] 셀린느 버티컬 카바스백 스몰",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T08:43:33Z",
+   "url": "https://m.bunjang.co.kr/products/453152491",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:37:53+09:00"
+ "collected_at": "2026-12-11T10:08:45+09:00"
 }

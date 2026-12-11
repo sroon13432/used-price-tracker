@@ -5,27 +5,49 @@
   "샤크 무선청소기"
  ],
  "search_totals": {
-  "샤크 청소기": 29,
-  "샤크 무선청소기": 24
+  "샤크 청소기": 30,
+  "샤크 무선청소기": 25
  },
- "fetched": 53,
+ "fetched": 55,
  "unique": 28,
- "kept": 8,
- "used_for_stats": 7,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 19,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 250000,
-  "mean": 246000,
-  "p25": 190000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 247500,
+  "mean": 222750,
+  "p25": 127750,
   "p75": 300000,
-  "min": 107000,
+  "min": 60000,
   "max": 330000
  },
  "listings": [
+  {
+   "pid": 459420846,
+   "title": "샤크 에보파워 무선 핸디 청소기 WV210KR",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:05:20Z",
+   "url": "https://m.bunjang.co.kr/products/459420846",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450971966,
+   "title": "샤크 무선청소기 에보파워시스템 STD+ 자동먼지비움 CS151KR 샌드그레이",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T22:24:06Z",
+   "url": "https://m.bunjang.co.kr/products/450971966",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458512701,
    "title": "샤크닌자 에보파워 시스템 STD+ 무선청소기 (CS151KRGYAE) - 먼지비움 스테이션 포함",
@@ -49,17 +71,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 450971966,
-   "title": "샤크 무선청소기 에보파워시스템 STD+ 자동먼지비움 CS151KR 샌드그레이",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T18:50:18Z",
-   "url": "https://m.bunjang.co.kr/products/450971966",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 449117894,
@@ -117,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T06:48:49+09:00"
+ "collected_at": "2026-12-11T09:44:18+09:00"
 }

@@ -8,20 +8,20 @@
   "캐논 5D Mark4": 59,
   "캐논 EOS 5D Mark IV": 16
  },
- "fetched": 69,
- "unique": 65,
- "kept": 27,
- "used_for_stats": 27,
+ "fetched": 75,
+ "unique": 71,
+ "kept": 28,
+ "used_for_stats": 28,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 38,
+ "dropped": 43,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 27,
-  "median": 1200000,
-  "mean": 1228704,
-  "p25": 1000000,
-  "p75": 1410000,
+  "count": 28,
+  "count_before_iqr": 28,
+  "median": 1225000,
+  "mean": 1231250,
+  "p25": 1017500,
+  "p75": 1407500,
   "min": 849000,
   "max": 1800000
  },
@@ -285,6 +285,17 @@
    "condition": "중고"
   },
   {
+   "pid": 261954579,
+   "title": "캐논 5dmark4",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-07-30T05:10:51Z",
+   "url": "https://m.bunjang.co.kr/products/261954579",
+   "favorites": 22,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 421525088,
    "title": "캐논 EOS 5D MARK IV 본체",
    "price": 1250000,
@@ -331,5 +342,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T06:39:03+09:00"
+ "collected_at": "2026-12-11T09:34:31+09:00"
 }

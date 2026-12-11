@@ -5,27 +5,672 @@
   "준지 자켓"
  ],
  "search_totals": {
-  "준지": 6876,
-  "준지 자켓": 587
+  "준지": 6900,
+  "준지 자켓": 589
  },
  "fetched": 240,
- "unique": 227,
- "kept": 161,
- "used_for_stats": 154,
- "excluded_new": 7,
+ "unique": 220,
+ "kept": 157,
+ "used_for_stats": 147,
+ "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 66,
+ "dropped": 63,
  "stats": {
-  "count": 154,
-  "count_before_iqr": 154,
-  "median": 250000,
-  "mean": 264395,
-  "p25": 160000,
-  "p75": 350000,
-  "min": 65000,
+  "count": 147,
+  "count_before_iqr": 147,
+  "median": 270000,
+  "mean": 277361,
+  "p25": 189000,
+  "p75": 360000,
+  "min": 80000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 447452502,
+   "title": "[48] 준지 26fw 벨벳 오블리크 밴딩 팬츠",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:19:58Z",
+   "url": "https://m.bunjang.co.kr/products/447452502",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459020320,
+   "title": "[44] 26fw 준지 그리드 니들 체크 셔츠 샌드베이지",
+   "price": 495000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:18:24Z",
+   "url": "https://m.bunjang.co.kr/products/459020320",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417427101,
+   "title": "[26ss] 준지 모던 크로셰 숏슬리브 셔츠",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:18:24Z",
+   "url": "https://m.bunjang.co.kr/products/417427101",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408229747,
+   "title": "준지 X 카파 | 3WAY 더플백 | 블랙 | OS",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:17:20Z",
+   "url": "https://m.bunjang.co.kr/products/408229747",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459430516,
+   "title": "[48] 준지 트위드 패디드 셔츠 (로스)",
+   "price": 249000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:16:10Z",
+   "url": "https://m.bunjang.co.kr/products/459430516",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459430466,
+   "title": "준지 퀄팅MA 자켓 팔아요.(50사이즈)",
+   "price": 490000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:16:08Z",
+   "url": "https://m.bunjang.co.kr/products/459430466",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423788734,
+   "title": "48/ 준지 흑청 데님 레이어드 트러커 마원 자켓",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:15:38Z",
+   "url": "https://m.bunjang.co.kr/products/423788734",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 363419834,
+   "title": "준지 자켓 48사이즈 판매합니다",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:12:32Z",
+   "url": "https://m.bunjang.co.kr/products/363419834",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 370230992,
+   "title": "준지 스트링셔츠 애쉬그레이 48",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:12:17Z",
+   "url": "https://m.bunjang.co.kr/products/370230992",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458020644,
+   "title": "준지 헨드메이드 코트 46사이즈",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:12:07Z",
+   "url": "https://m.bunjang.co.kr/products/458020644",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450351053,
+   "title": "준지 데님 후드집업",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:12:05Z",
+   "url": "https://m.bunjang.co.kr/products/450351053",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431026325,
+   "title": "준지 크레이터 데미지 셔츠 48사이즈 새상품",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:07:24Z",
+   "url": "https://m.bunjang.co.kr/products/431026325",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 400091045,
+   "title": "준지 데님후드 L size",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:05:44Z",
+   "url": "https://m.bunjang.co.kr/products/400091045",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458940766,
+   "title": "준지 아카이브 후드 집업",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:02:44Z",
+   "url": "https://m.bunjang.co.kr/products/458940766",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458942177,
+   "title": "준지 스크럭쳐드 팬츠",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:00:13Z",
+   "url": "https://m.bunjang.co.kr/products/458942177",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457042097,
+   "title": "준지 맨투맨",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T01:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/457042097",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459426374,
+   "title": "[구매] 준지 / 25fw 부클 후드 / S",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:48:52Z",
+   "url": "https://m.bunjang.co.kr/products/459426374",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424519809,
+   "title": "준지-새상품46)가먼트다잉 그레이 블루종",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:48:39Z",
+   "url": "https://m.bunjang.co.kr/products/424519809",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 424519021,
+   "title": "준지-새상품44)그레이 가먼트다잉 포켓 자켓",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:48:39Z",
+   "url": "https://m.bunjang.co.kr/products/424519021",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 424516810,
+   "title": "준지-46 가먼트워싱 그레이 카고조거팬츠",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:48:39Z",
+   "url": "https://m.bunjang.co.kr/products/424516810",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424515556,
+   "title": "준지-새상품44)울 코튼 사이드 지퍼 쇼츠 블랙",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:48:39Z",
+   "url": "https://m.bunjang.co.kr/products/424515556",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 391615994,
+   "title": "준지 막심 늑대 티셔츠",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:44:35Z",
+   "url": "https://m.bunjang.co.kr/products/391615994",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 286978442,
+   "title": "준지 가먼트다잉 셔츠",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:43:32Z",
+   "url": "https://m.bunjang.co.kr/products/286978442",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 286977037,
+   "title": "준지 나일론셔츠 48",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:43:32Z",
+   "url": "https://m.bunjang.co.kr/products/286977037",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445484209,
+   "title": "19fw 준지 아수라 트렌치 38(여성용)",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:43:32Z",
+   "url": "https://m.bunjang.co.kr/products/445484209",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439566495,
+   "title": "준지 블루 남성 데님 자켓 44사이즈",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:33:46Z",
+   "url": "https://m.bunjang.co.kr/products/439566495",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439579358,
+   "title": "(새상품) JUUN.J 준지 라이트 데님 하이넥 자켓 블루 48사이즈",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:33:46Z",
+   "url": "https://m.bunjang.co.kr/products/439579358",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 404639087,
+   "title": "준지 마이크로립스탑팬츠 50 새제품",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:33:11Z",
+   "url": "https://m.bunjang.co.kr/products/404639087",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 382803710,
+   "title": "준지 남방 셔츠 46size 새상품",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:29:11Z",
+   "url": "https://m.bunjang.co.kr/products/382803710",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 433304684,
+   "title": "[OS] 준지 립스톱 플립 크로스백 블랙",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:21:34Z",
+   "url": "https://m.bunjang.co.kr/products/433304684",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456683260,
+   "title": "[L] 준지 21FW RENCONTRE 맨투맨 블랙",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:21:12Z",
+   "url": "https://m.bunjang.co.kr/products/456683260",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459422557,
+   "title": "준지 데님 팬츠",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:19:29Z",
+   "url": "https://m.bunjang.co.kr/products/459422557",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459422438,
+   "title": "준지 스웨이드 데님 팬츠",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:18:01Z",
+   "url": "https://m.bunjang.co.kr/products/459422438",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442346568,
+   "title": "(최종급처)준지 25ss 데님 반팔 셔츠 52사이즈 급처합니다!",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:17:03Z",
+   "url": "https://m.bunjang.co.kr/products/442346568",
+   "favorites": 11,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459422258,
+   "title": "준지 데님 팬츠",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:16:01Z",
+   "url": "https://m.bunjang.co.kr/products/459422258",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459422231,
+   "title": "준지/17ss 그린 레터링 롱슬리브/46",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:15:46Z",
+   "url": "https://m.bunjang.co.kr/products/459422231",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459421585,
+   "title": "준지 스웻 카고 팬츠",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:11:50Z",
+   "url": "https://m.bunjang.co.kr/products/459421585",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443652436,
+   "title": "[44] 20fw 준지 흑청 워싱 트러커",
+   "price": 399000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:11:25Z",
+   "url": "https://m.bunjang.co.kr/products/443652436",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459165378,
+   "title": "준지 22FW 리버시블 MA-1 봄버 자켓 44",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:11:05Z",
+   "url": "https://m.bunjang.co.kr/products/459165378",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458502693,
+   "title": "준지 진청 데님 워크팬츠 46",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:09:20Z",
+   "url": "https://m.bunjang.co.kr/products/458502693",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455586432,
+   "title": "준지 블랙 데님 페인터 카펜터 팬츠 46",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:09:20Z",
+   "url": "https://m.bunjang.co.kr/products/455586432",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423652387,
+   "title": "준지 블랙 자수로고 메신저백",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:08:44Z",
+   "url": "https://m.bunjang.co.kr/products/423652387",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 360619367,
+   "title": "[M]준지 두줄 스티치 나일론 후드",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:08:36Z",
+   "url": "https://m.bunjang.co.kr/products/360619367",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422828150,
+   "title": "25SS 준지 블루 블록 티셔츠(XS)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:08:22Z",
+   "url": "https://m.bunjang.co.kr/products/422828150",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455872111,
+   "title": "준지 21ss 컬렉션 마원",
+   "price": 349000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:07:58Z",
+   "url": "https://m.bunjang.co.kr/products/455872111",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455872977,
+   "title": "준지 23fw 컬렉션 디스 집업",
+   "price": 299000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:07:53Z",
+   "url": "https://m.bunjang.co.kr/products/455872977",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455873884,
+   "title": "준지 디스 데님 셔츠",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:07:49Z",
+   "url": "https://m.bunjang.co.kr/products/455873884",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455873258,
+   "title": "준지 데님 후드 트러커",
+   "price": 189000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:07:42Z",
+   "url": "https://m.bunjang.co.kr/products/455873258",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458833590,
+   "title": "준지 MA-1 포켓 하프집업 니트 풀오버 L사이즈 판매",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:05:44Z",
+   "url": "https://m.bunjang.co.kr/products/458833590",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425261534,
+   "title": "준지 아가일 브라운 셔츠 48 사이즈 판매",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:04:21Z",
+   "url": "https://m.bunjang.co.kr/products/425261534",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 389993590,
+   "title": "준지 머에이드 여성 데님스커트 24 청치마 WM09",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/389993590",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459419723,
+   "title": "맵니버스 이토 준지 카드 토미에 HR, UR-P 등 일괄 6종",
+   "price": 187000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:53:42Z",
+   "url": "https://m.bunjang.co.kr/products/459419723",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453555991,
+   "title": "[L] 24fw 준지 컬렉션 데님 후드 집업",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:52:10Z",
+   "url": "https://m.bunjang.co.kr/products/453555991",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 281062993,
+   "title": "준지 여성 맨투맨",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:45:26Z",
+   "url": "https://m.bunjang.co.kr/products/281062993",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 148546687,
+   "title": "준지 juunj / 준지 튜닉 반팔셔츠",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:35:14Z",
+   "url": "https://m.bunjang.co.kr/products/148546687",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442856232,
+   "title": "준지 울 자켓 새상품",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:19:27Z",
+   "url": "https://m.bunjang.co.kr/products/442856232",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 438950676,
+   "title": "준지 울스트레이트  팬츠",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T23:15:58Z",
+   "url": "https://m.bunjang.co.kr/products/438950676",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 454717070,
    "title": "준지리버시블퀄팅셔츠블랙50사이즈",
@@ -159,17 +804,6 @@
    "condition": "중고"
   },
   {
-   "pid": 447522079,
-   "title": "[50] 준지 슬럽 오블리크 데님팬츠 흑청",
-   "price": 379000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:37:47Z",
-   "url": "https://m.bunjang.co.kr/products/447522079",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 424693685,
    "title": "[46] 준지 비스코스 새틴 루즈핏 셔츠 애쉬",
    "price": 410000,
@@ -187,29 +821,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T22:34:08Z",
    "url": "https://m.bunjang.co.kr/products/455273786",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448991772,
-   "title": "준지 나일론 리버서블 패딩셔츠 48사이즈",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:25:17Z",
-   "url": "https://m.bunjang.co.kr/products/448991772",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439319337,
-   "title": "[50] 준지 21FW 가먼트다잉 블루종 블랙",
-   "price": 199000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:24:42Z",
-   "url": "https://m.bunjang.co.kr/products/439319337",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -236,19 +848,6 @@
    "condition": "중고"
   },
   {
-   "pid": 424857670,
-   "title": "[미개봉] 토미에 넨도로이드 굿스마일 이토 준지",
-   "price": 74000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:17:17Z",
-   "url": "https://m.bunjang.co.kr/products/424857670",
-   "favorites": 49,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 446162312,
    "title": "준지 벨벳 롱슬리브 블랙 s",
    "price": 290000,
@@ -256,28 +855,6 @@
    "updated_at": "2026-12-10T22:17:04Z",
    "url": "https://m.bunjang.co.kr/products/446162312",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447103962,
-   "title": "준지 울코튼 슬랙스 블랙 46",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:17:04Z",
-   "url": "https://m.bunjang.co.kr/products/447103962",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446625280,
-   "title": "준지 EQUILIBRE ROCK STAGE 맥스핏 숏슬리브 - 네이비S",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:17:04Z",
-   "url": "https://m.bunjang.co.kr/products/446625280",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -304,83 +881,6 @@
    "condition": "중고"
   },
   {
-   "pid": 437102889,
-   "title": "준지 카고 슬랙스 팬츠 46사이즈 팝니다.",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:08:56Z",
-   "url": "https://m.bunjang.co.kr/products/437102889",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434424651,
-   "title": "준지 네오프렌 맨투맨 46사이즈 팝니다",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:08:56Z",
-   "url": "https://m.bunjang.co.kr/products/434424651",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 364566830,
-   "title": "준지 남성 후드티 44 등판화섬 백나일론 후디 ML97",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/364566830",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433108800,
-   "title": "[마지막가격] 준지 다잉 프린트 쇼츠",
-   "price": 239000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:52:19Z",
-   "url": "https://m.bunjang.co.kr/products/433108800",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396258902,
-   "title": "[마지막가격] 준지 더블 레이어드 후드 집업",
-   "price": 405000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:52:19Z",
-   "url": "https://m.bunjang.co.kr/products/396258902",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383240830,
-   "title": "[마지막가격]  준지 나일론 MA-1 후드 집업",
-   "price": 289000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:52:19Z",
-   "url": "https://m.bunjang.co.kr/products/383240830",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 298409617,
-   "title": "준지 루즈핏 카고팬츠 블랙 46사이즈",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:46:34Z",
-   "url": "https://m.bunjang.co.kr/products/298409617",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 331023482,
    "title": "[XL] 준지 22SS 반팔셔츠 그레이",
    "price": 130000,
@@ -392,50 +892,6 @@
    "condition": "중고"
   },
   {
-   "pid": 331007516,
-   "title": "[48] 준지 19FW 롱 후드 체크 셔츠",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:44:01Z",
-   "url": "https://m.bunjang.co.kr/products/331007516",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 331007355,
-   "title": "[44] 준지 19FW 롱 후드 체크 셔츠",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:44:01Z",
-   "url": "https://m.bunjang.co.kr/products/331007355",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450442517,
-   "title": "준지 핀 스트라이프 유틸리티 라이너 더블 버튼 롱 코트 블랙",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:39:58Z",
-   "url": "https://m.bunjang.co.kr/products/450442517",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459403703,
-   "title": "JUUN.J 준지 시어링 레더 후드 더블 롱코트",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:39:54Z",
-   "url": "https://m.bunjang.co.kr/products/459403703",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 442203649,
    "title": "(48) 24FW 준지 데님 코치 셔츠 자켓 베이지",
    "price": 160000,
@@ -443,39 +899,6 @@
    "updated_at": "2026-12-10T19:57:04Z",
    "url": "https://m.bunjang.co.kr/products/442203649",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451232617,
-   "title": "(S) 26ss 준지 아카이브 ARCHIVE 불꽃 레터링 맥스핏 숏슬리브 - 네이비",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:57:04Z",
-   "url": "https://m.bunjang.co.kr/products/451232617",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451973275,
-   "title": "[L] 준지 블랙앤그레이 스트라이프 니트",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:09:39Z",
-   "url": "https://m.bunjang.co.kr/products/451973275",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459391232,
-   "title": "26ss 준지 연청 데님 부츠컷 (48)",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T19:07:10Z",
-   "url": "https://m.bunjang.co.kr/products/459391232",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -504,72 +927,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 459399503,
-   "title": "황금매물)준지 브로큰 팬츠 디스버전",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T18:25:36Z",
-   "url": "https://m.bunjang.co.kr/products/459399503",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459399412,
-   "title": "황금매물)준지 브로큰 맨투맨",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T18:23:37Z",
-   "url": "https://m.bunjang.co.kr/products/459399412",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459397401,
-   "title": "준지 더블웨이스트 데님 팝니다",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:47:16Z",
-   "url": "https://m.bunjang.co.kr/products/459397401",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457889401,
-   "title": "100 빈폴 준지JUUN.J 후드 더블코트 그레이",
-   "price": 139000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:39:45Z",
-   "url": "https://m.bunjang.co.kr/products/457889401",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452237450,
-   "title": "푸마 x 준지 플렉서스 블랙 270(황금사이즈 2회착용)",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:26:35Z",
-   "url": "https://m.bunjang.co.kr/products/452237450",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459395932,
-   "title": "빈폴 x 준지 블랙 레더 콤비 백팩",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:26:33Z",
-   "url": "https://m.bunjang.co.kr/products/459395932",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457997792,
    "title": "준지 아가일 셔츠 블랙 52사이즈",
    "price": 385000,
@@ -588,28 +945,6 @@
    "updated_at": "2026-12-10T16:34:41Z",
    "url": "https://m.bunjang.co.kr/products/459102827",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457997280,
-   "title": "택배포) 준지 25SS 자카드 데님 버뮤다 팬츠 46",
-   "price": 213000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:32:16Z",
-   "url": "https://m.bunjang.co.kr/products/457997280",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450340322,
-   "title": "[준지 juun.j] 패치체크 레이어드 멜란지 저지 후드",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:17:53Z",
-   "url": "https://m.bunjang.co.kr/products/450340322",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -638,35 +973,11 @@
   {
    "pid": 459383550,
    "title": "준지 23fw 데님 포켓 디테일 집업자켓 중청 46",
-   "price": 230000,
+   "price": 220000,
    "status": "SELLING",
    "updated_at": "2026-12-10T15:51:15Z",
    "url": "https://m.bunjang.co.kr/products/459383550",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451924400,
-   "title": "초급처 26ss 준지 MA-1 포켓 하이넥 조직 변형 배색 디자인 니트집업 가디건 m",
-   "price": 390000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:37:18Z",
-   "url": "https://m.bunjang.co.kr/products/451924400",
-   "favorites": 10,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459377389,
-   "title": "준지 핸드메이드 헤비 맥시 코트 46",
-   "price": 399000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:24:20Z",
-   "url": "https://m.bunjang.co.kr/products/459377389",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -704,17 +1015,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459374617,
-   "title": "이토 준지 카드 컬렉션",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:14:00Z",
-   "url": "https://m.bunjang.co.kr/products/459374617",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459061869,
    "title": "준지 캐시미어 스웨터",
    "price": 150000,
@@ -726,83 +1026,6 @@
    "condition": "중고"
   },
   {
-   "pid": 448402862,
-   "title": "준지 25FW 락스테이지 오버핏 맨투맨 S",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:58:03Z",
-   "url": "https://m.bunjang.co.kr/products/448402862",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448394753,
-   "title": "준지 24SS 지퍼 디테일 나일론 레이어드 롱슬리브 S",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:58:01Z",
-   "url": "https://m.bunjang.co.kr/products/448394753",
-   "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446861418,
-   "title": "준지 24SS 나일론 밀리터리 셔츠 46(오버핏)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:57:59Z",
-   "url": "https://m.bunjang.co.kr/products/446861418",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445622827,
-   "title": "준지 24FW Firework 그래픽 롱슬리브 L",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:57:56Z",
-   "url": "https://m.bunjang.co.kr/products/445622827",
-   "favorites": 29,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450801356,
-   "title": "준지 x 라피도 후드 티셔츠 100",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:49:08Z",
-   "url": "https://m.bunjang.co.kr/products/450801356",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450800739,
-   "title": "준지 x 라피도 마원 맨투맨 105",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:49:05Z",
-   "url": "https://m.bunjang.co.kr/products/450800739",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457042097,
-   "title": "준지 맨투맨",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/457042097",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 430908359,
    "title": "준지 바람막이 자켓",
    "price": 200000,
@@ -810,28 +1033,6 @@
    "updated_at": "2026-12-10T13:58:22Z",
    "url": "https://m.bunjang.co.kr/products/430908359",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459353317,
-   "title": "준지 블랙 후드 집업 재킷",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:57:19Z",
-   "url": "https://m.bunjang.co.kr/products/459353317",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459351725,
-   "title": "2025 준지 바람막이",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:52:17Z",
-   "url": "https://m.bunjang.co.kr/products/459351725",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -858,47 +1059,12 @@
    "condition": "중고"
   },
   {
-   "pid": 457828155,
-   "title": "[S] 준지 26fw 클래식 후드집업 블랙 새상품",
-   "price": 465000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:20:48Z",
-   "url": "https://m.bunjang.co.kr/products/457828155",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457715351,
-   "title": "준지 26fw 더티 커브드 데님 팬츠 44",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:12:44Z",
-   "url": "https://m.bunjang.co.kr/products/457715351",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459336249,
    "title": "[46]24FW 준지 패디드 자켓",
    "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-12-10T13:08:05Z",
    "url": "https://m.bunjang.co.kr/products/459336249",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459335654,
-   "title": "준지 셔츠 레이어드 울 니트 블랙",
-   "price": 98000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:06:17Z",
-   "url": "https://m.bunjang.co.kr/products/459335654",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -915,17 +1081,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459290197,
-   "title": "준지 스니커즈 레드 37싸이즈",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:46:42Z",
-   "url": "https://m.bunjang.co.kr/products/459290197",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 396675603,
    "title": "준지 25ss 블렌디드 코튼 스트라이프 자켓 준므플리세 48",
    "price": 390000,
@@ -937,69 +1092,12 @@
    "condition": "중고"
   },
   {
-   "pid": 380723905,
-   "title": "준지스트레이트울 패딩코트 100-105",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:27:54Z",
-   "url": "https://m.bunjang.co.kr/products/380723905",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459110363,
    "title": "준지 25ss 다잉 맥 데님 팬츠 46",
    "price": 130000,
    "status": "SELLING",
    "updated_at": "2026-12-10T12:11:15Z",
    "url": "https://m.bunjang.co.kr/products/459110363",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459078372,
-   "title": "준지(JUUN.J) 21SS 탄창 마원 블랙 50사이즈 (정품택 보유, 최저가)",
-   "price": 495000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:06:29Z",
-   "url": "https://m.bunjang.co.kr/products/459078372",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457102637,
-   "title": "(새상품) 준지 25fw 페인트 스프레드 오버핏 셔츠 50",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:57:01Z",
-   "url": "https://m.bunjang.co.kr/products/457102637",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457968779,
-   "title": "준지 트랙 바지 46 판매",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:54:39Z",
-   "url": "https://m.bunjang.co.kr/products/457968779",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458770172,
-   "title": "준지 DELICAT 파란색 반팔티",
-   "price": 76000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:49:27Z",
-   "url": "https://m.bunjang.co.kr/products/458770172",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -1093,28 +1191,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458764421,
-   "title": "준지 / 26fw 아크슈즈 스웨이드 네이비 / 43",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:05:21Z",
-   "url": "https://m.bunjang.co.kr/products/458764421",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458833590,
-   "title": "준지 MA-1 포켓 하프집업 니트 풀오버 L사이즈 판매",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:58:21Z",
-   "url": "https://m.bunjang.co.kr/products/458833590",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 434199047,
    "title": "준지 링클 폴리울 하이넥 자켓",
    "price": 400000,
@@ -1133,17 +1209,6 @@
    "updated_at": "2026-12-10T07:16:56Z",
    "url": "https://m.bunjang.co.kr/products/407866096",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459165378,
-   "title": "준지 22FW 리버시블 MA-1 봄버 자켓 44",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:27:02Z",
-   "url": "https://m.bunjang.co.kr/products/459165378",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1181,17 +1246,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458593718,
-   "title": "준지24fw 울트윌헤링턴재킷 52",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:29:36Z",
-   "url": "https://m.bunjang.co.kr/products/458593718",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 455885664,
@@ -1249,98 +1303,6 @@
    "condition": "중고"
   },
   {
-   "pid": 442856232,
-   "title": "준지 울 자켓 새상품",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:22:46Z",
-   "url": "https://m.bunjang.co.kr/products/442856232",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 439566495,
-   "title": "준지 블루 남성 데님 자켓 44사이즈",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:19:20Z",
-   "url": "https://m.bunjang.co.kr/products/439566495",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439579358,
-   "title": "(새상품) JUUN.J 준지 라이트 데님 하이넥 자켓 블루 48사이즈",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:19:20Z",
-   "url": "https://m.bunjang.co.kr/products/439579358",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 388305780,
-   "title": "준지 데님 크롭 자켓",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:53:45Z",
-   "url": "https://m.bunjang.co.kr/products/388305780",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 213883194,
-   "title": "준지 그레이컬러 세미오버 자켓",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:40:41Z",
-   "url": "https://m.bunjang.co.kr/products/213883194",
-   "favorites": 33,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458502693,
-   "title": "준지 진청 데님 워크팬츠 46",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:23:31Z",
-   "url": "https://m.bunjang.co.kr/products/458502693",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446805858,
-   "title": "[44] 준지 오버사이즈 피크드 자켓 블랙",
-   "price": 279800,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:44:14Z",
-   "url": "https://m.bunjang.co.kr/products/446805858",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423788734,
-   "title": "48/ 준지 흑청 데님 레이어드 트러커 마원 자켓",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:12:54Z",
-   "url": "https://m.bunjang.co.kr/products/423788734",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450785344,
    "title": "준지 데님자켓",
    "price": 250000,
@@ -1391,7 +1353,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T06:30:34Z",
    "url": "https://m.bunjang.co.kr/products/453878874",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1508,7 +1470,7 @@
   {
    "pid": 458503425,
    "title": "정품 준지 루즈핏다이드 셔츠 자켓 그레이 46 판메합니다",
-   "price": 150000,
+   "price": 140000,
    "status": "SELLING",
    "updated_at": "2026-12-08T00:01:04Z",
    "url": "https://m.bunjang.co.kr/products/458503425",
@@ -1814,5 +1776,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:07:12+09:00"
+ "collected_at": "2026-12-11T10:28:19+09:00"
 }

@@ -4,26 +4,39 @@
   "유모차"
  ],
  "search_totals": {
-  "유모차": 1545
+  "유모차": 1546
  },
- "fetched": 53,
- "unique": 53,
- "kept": 15,
- "used_for_stats": 11,
- "excluded_new": 4,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 46,
+ "used_for_stats": 37,
+ "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 38,
+ "dropped": 74,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 11,
+  "count": 36,
+  "count_before_iqr": 37,
   "median": 210000,
-  "mean": 212000,
-  "p25": 130500,
-  "p75": 247500,
-  "min": 66000,
-  "max": 500000
+  "mean": 219556,
+  "p25": 89500,
+  "p75": 300000,
+  "min": 65000,
+  "max": 550000
  },
  "listings": [
+  {
+   "pid": 456976606,
+   "title": "(새상품)리틀타익스 유모차",
+   "price": 85500,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:39:45Z",
+   "url": "https://m.bunjang.co.kr/products/456976606",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 285124336,
    "title": "브라운포 새상품 반값 강아지 유모차 스코비",
@@ -167,28 +180,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 414647249,
-   "title": "두잇 시티로버 강아지 유모차 개모차 블랙",
-   "price": 149000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T01:04:45Z",
-   "url": "https://m.bunjang.co.kr/products/414647249",
-   "favorites": 54,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 324825123,
-   "title": "루나 양대면 절충형 유모차",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T23:58:53Z",
-   "url": "https://m.bunjang.co.kr/products/324825123",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459076304,
    "title": "낫쏘빅 도로시 강아지 유모차",
    "price": 220000,
@@ -198,7 +189,371 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 456154824,
+   "title": "푸키 스마트 포시즌 펫 쿨링팩&전기장판장착 유모차",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T17:10:50Z",
+   "url": "https://m.bunjang.co.kr/products/456154824",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 384187856,
+   "title": "삼천리 쥬시 유모차겸 세발자전거",
+   "price": 68000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T15:38:00Z",
+   "url": "https://m.bunjang.co.kr/products/384187856",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457798803,
+   "title": "뉴나 절충형 유모차 판매합니다.",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T01:09:47Z",
+   "url": "https://m.bunjang.co.kr/products/457798803",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458352802,
+   "title": "퍼피와건 럭셔리 펫 유모차 베이지",
+   "price": 68000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T11:47:14Z",
+   "url": "https://m.bunjang.co.kr/products/458352802",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452386357,
+   "title": "오토폴딩 휴대용 유모차",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T22:52:39Z",
+   "url": "https://m.bunjang.co.kr/products/452386357",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457897278,
+   "title": "낫쏘빅 파트라슈 강아지 유모차 베이지색상팝니다.",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T09:02:22Z",
+   "url": "https://m.bunjang.co.kr/products/457897278",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413184879,
+   "title": "강아지 유모차 반려동물 프리미엄 피카노리 개",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T15:22:58Z",
+   "url": "https://m.bunjang.co.kr/products/413184879",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457448290,
+   "title": "새상품 에그 스카이2 유모차 풀세트",
+   "price": 635000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T09:48:22Z",
+   "url": "https://m.bunjang.co.kr/products/457448290",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 457058221,
+   "title": "줄즈 데이플러스 디럭스 유모차 베이지",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T13:07:40Z",
+   "url": "https://m.bunjang.co.kr/products/457058221",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455737371,
+   "title": "오파프 유모차가드, 쿠션",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T03:18:33Z",
+   "url": "https://m.bunjang.co.kr/products/455737371",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 304261640,
+   "title": "앤틱 우드프레임  인형  유모차",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T09:52:09Z",
+   "url": "https://m.bunjang.co.kr/products/304261640",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455933961,
+   "title": "마이멜로디 베이비 2017 산리오 유모차",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T09:46:20Z",
+   "url": "https://m.bunjang.co.kr/products/455933961",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456538965,
+   "title": "[직거래만] 타보 마룬 양대면 절충형 유모차 (구성품 포함)",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T07:18:19Z",
+   "url": "https://m.bunjang.co.kr/products/456538965",
+   "favorites": 0,
+   "tags": [
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456320418,
+   "title": "미마 밀리 휴대용 유모차 안전바 포함 미사용 새제품 (12월까지 판매)",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T13:16:20Z",
+   "url": "https://m.bunjang.co.kr/products/456320418",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 362362243,
+   "title": "낫쏘빅 파트라슈 디럭스 강아지 유모차",
+   "price": 319000,
+   "status": "SELLING",
+   "updated_at": "2026-12-02T10:53:59Z",
+   "url": "https://m.bunjang.co.kr/products/362362243",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455791270,
+   "title": "에어버기 강아지 유모차",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T08:19:56Z",
+   "url": "https://m.bunjang.co.kr/products/455791270",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455221288,
+   "title": "캐빈 휴대용 유모차",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T10:49:25Z",
+   "url": "https://m.bunjang.co.kr/products/455221288",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451447764,
+   "title": "실바니안 오리 유모차 세트",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T07:06:54Z",
+   "url": "https://m.bunjang.co.kr/products/451447764",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454680571,
+   "title": "강아지 유모차 개모차 일체형 접이식",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T01:09:08Z",
+   "url": "https://m.bunjang.co.kr/products/454680571",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454678536,
+   "title": "(1회 사용) 강아지 유모차 개모차 바구니 분리형 접이식 이동 캐리어",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T01:06:06Z",
+   "url": "https://m.bunjang.co.kr/products/454678536",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454672304,
+   "title": "미사용 새상품) 강아지 유모차 개모차 일체형 접이식 블랙",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T00:57:25Z",
+   "url": "https://m.bunjang.co.kr/products/454672304",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 454499034,
+   "title": "멀리 유모차 개모차 MWX AIR 베이지 판매합니다",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T20:36:46Z",
+   "url": "https://m.bunjang.co.kr/products/454499034",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454256038,
+   "title": "실바니안 아기오리 세쌍둥이 유모차 미개봉 새상품",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T15:07:08Z",
+   "url": "https://m.bunjang.co.kr/products/454256038",
+   "favorites": 14,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 453678586,
+   "title": "브램블리 헷지 유모차(유아차)를 미는 더스티 피겨린",
+   "price": 144000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T05:07:50Z",
+   "url": "https://m.bunjang.co.kr/products/453678586",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453477342,
+   "title": "에어버기 l 강아지유모차",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T17:49:30Z",
+   "url": "https://m.bunjang.co.kr/products/453477342",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453070946,
+   "title": "노르웨이산 최고급 럭셔리 럭셔리 디럭스 유모차",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-11-27T06:55:57Z",
+   "url": "https://m.bunjang.co.kr/products/453070946",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452775851,
+   "title": "아웃 강아지 유모차 팔아요",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-11-26T23:39:18Z",
+   "url": "https://m.bunjang.co.kr/products/452775851",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452388136,
+   "title": "에어보스 휴대용 유모차 기내반입 가능",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-11-26T06:26:23Z",
+   "url": "https://m.bunjang.co.kr/products/452388136",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452232737,
+   "title": "크로노 대형 애견 유모차입니다ㅡ직거래만가능",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-11-25T15:54:03Z",
+   "url": "https://m.bunjang.co.kr/products/452232737",
+   "favorites": 0,
+   "tags": [
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 451915516,
+   "title": "마마루 에일린 휴대용유모차",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-11-24T12:04:55Z",
+   "url": "https://m.bunjang.co.kr/products/451915516",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451479304,
+   "title": "피카노리 강아지 유모차 팔아요",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T01:40:12Z",
+   "url": "https://m.bunjang.co.kr/products/451479304",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451139825,
+   "title": "오르빗 유모차 블랙에디션",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-11-21T14:52:46Z",
+   "url": "https://m.bunjang.co.kr/products/451139825",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T07:47:39+09:00"
+ "collected_at": "2026-12-11T10:13:39+09:00"
 }

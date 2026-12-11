@@ -4,26 +4,37 @@
   "코치 백팩"
  ],
  "search_totals": {
-  "코치 백팩": 208
+  "코치 백팩": 207
  },
  "fetched": 120,
- "unique": 119,
- "kept": 93,
- "used_for_stats": 86,
+ "unique": 120,
+ "kept": 94,
+ "used_for_stats": 87,
  "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 26,
  "stats": {
-  "count": 85,
-  "count_before_iqr": 86,
+  "count": 86,
+  "count_before_iqr": 87,
   "median": 120000,
-  "mean": 136540,
-  "p25": 93000,
+  "mean": 136336,
+  "p25": 94500,
   "p75": 174000,
   "min": 45000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 453856596,
+   "title": "코치 가죽 네이비 백팩",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T00:14:32Z",
+   "url": "https://m.bunjang.co.kr/products/453856596",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 415000329,
    "title": "코치백팩새상품",
@@ -194,6 +205,17 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 404674024,
+   "title": "코치 핑크 가죽 백팩 가방",
+   "price": 119000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T13:19:31Z",
+   "url": "https://m.bunjang.co.kr/products/404674024",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458688620,
    "title": "코치 가죽 백팩(무료배송)",
    "price": 90000,
@@ -302,17 +324,6 @@
    "updated_at": "2026-12-05T19:41:43Z",
    "url": "https://m.bunjang.co.kr/products/447168542",
    "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453856596,
-   "title": "코치 가죽 네이비 백팩",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T15:36:25Z",
-   "url": "https://m.bunjang.co.kr/products/453856596",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -1062,5 +1073,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-11T08:16:57+09:00"
+ "collected_at": "2026-12-11T10:28:19+09:00"
 }
