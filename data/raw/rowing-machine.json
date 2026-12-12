@@ -4,22 +4,22 @@
   "로잉머신"
  ],
  "search_totals": {
-  "로잉머신": 101
+  "로잉머신": 102
  },
- "fetched": 102,
- "unique": 101,
- "kept": 49,
- "used_for_stats": 47,
+ "fetched": 103,
+ "unique": 102,
+ "kept": 50,
+ "used_for_stats": 48,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 52,
  "stats": {
-  "count": 47,
-  "count_before_iqr": 47,
+  "count": 48,
+  "count_before_iqr": 48,
   "median": 500000,
-  "mean": 547257,
+  "mean": 537940,
   "p25": 200000,
-  "p75": 790000,
+  "p75": 787500,
   "min": 120000,
   "max": 1360000
  },
@@ -27,11 +27,22 @@
   {
    "pid": 456700426,
    "title": "워터로워 노르드 오크 로잉머신",
-   "price": 650000,
+   "price": 620000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T12:10:39Z",
+   "updated_at": "2026-12-12T12:59:35Z",
    "url": "https://m.bunjang.co.kr/products/456700426",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459806121,
+   "title": "스포틀러 로잉머신 에이트 BGB322 조정 스윙 노젓기 로잉",
+   "price": 159999,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T03:40:49Z",
+   "url": "https://m.bunjang.co.kr/products/459806121",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T05:28:16Z",
    "url": "https://m.bunjang.co.kr/products/457794735",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -71,7 +82,7 @@
   {
    "pid": 457924571,
    "title": "[직거래] 컨셉2(Concept2) 로잉머신 RowErg PM5 정품 (최상급, 정품 고무안장 포함)",
-   "price": 650000,
+   "price": 620000,
    "status": "SELLING",
    "updated_at": "2026-12-08T03:19:02Z",
    "url": "https://m.bunjang.co.kr/products/457924571",
@@ -444,7 +455,7 @@
    "status": "SELLING",
    "updated_at": "2026-04-21T03:24:45Z",
    "url": "https://m.bunjang.co.kr/products/402198298",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -510,7 +521,7 @@
    "status": "SELLING",
    "updated_at": "2026-02-23T11:33:10Z",
    "url": "https://m.bunjang.co.kr/products/391164281",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -570,5 +581,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:29:52+09:00"
+ "collected_at": "2026-12-13T06:27:47+09:00"
 }

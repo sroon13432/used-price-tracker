@@ -5,27 +5,38 @@
   "소니 WH-CH720N"
  ],
  "search_totals": {
-  "소니 CH720N": 76,
-  "소니 WH-CH720N": 74
+  "소니 CH720N": 75,
+  "소니 WH-CH720N": 73
  },
  "fetched": 150,
- "unique": 76,
- "kept": 71,
- "used_for_stats": 66,
+ "unique": 75,
+ "kept": 70,
+ "used_for_stats": 65,
  "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 66,
-  "count_before_iqr": 66,
+  "count": 65,
+  "count_before_iqr": 65,
   "median": 90000,
-  "mean": 92644,
+  "mean": 92608,
   "p25": 70000,
   "p75": 110000,
   "min": 48000,
   "max": 153000
  },
  "listings": [
+  {
+   "pid": 457314439,
+   "title": "소니 WH-CH720N 노이즈캔슬링 블랙",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T00:18:07Z",
+   "url": "https://m.bunjang.co.kr/products/457314439",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458262807,
    "title": "소니 WH-CH720N 화이트",
@@ -60,17 +71,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457314439,
-   "title": "소니 WH-CH720N 노이즈캔슬링 블랙",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T20:35:50Z",
-   "url": "https://m.bunjang.co.kr/products/457314439",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 439495859,
    "title": "소니 WH-CH720N",
    "price": 85000,
@@ -95,7 +95,7 @@
   {
    "pid": 458586043,
    "title": "소니 헤드셋 화이트 노이즈 캔슬링 WH-CH720N",
-   "price": 93000,
+   "price": 88000,
    "status": "SELLING",
    "updated_at": "2026-12-08T05:55:16Z",
    "url": "https://m.bunjang.co.kr/products/458586043",
@@ -224,17 +224,6 @@
    "updated_at": "2026-11-26T12:40:28Z",
    "url": "https://m.bunjang.co.kr/products/452694316",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440409784,
-   "title": "소니 헤드셋 WH-CH720N",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T04:36:33Z",
-   "url": "https://m.bunjang.co.kr/products/440409784",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -441,7 +430,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-15T09:14:42Z",
    "url": "https://m.bunjang.co.kr/products/440290744",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -827,5 +816,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:11:27+09:00"
+ "collected_at": "2026-12-13T06:13:27+09:00"
 }

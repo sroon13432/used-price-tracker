@@ -5,27 +5,38 @@
   "보스 사운드링크 플렉스 2"
  ],
  "search_totals": {
-  "보스 플렉스2": 8,
-  "보스 사운드링크 플렉스 2": 5
+  "보스 플렉스2": 9,
+  "보스 사운드링크 플렉스 2": 6
  },
- "fetched": 13,
- "unique": 8,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 15,
+ "unique": 9,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 2,
-  "median": 109500,
-  "mean": 109500,
-  "p25": 109000,
+  "count": 3,
+  "median": 109000,
+  "mean": 106333,
+  "p25": 100000,
   "p75": 110000,
-  "min": 109000,
+  "min": 100000,
   "max": 110000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459998580,
+   "title": "보스 사운드링크 플렉스 2 블랙",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T14:03:13Z",
+   "url": "https://m.bunjang.co.kr/products/459998580",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458893102,
    "title": "보스 사운드링크 플렉스 2 스피커 블랙 블루투스 스피커",
@@ -52,5 +63,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:11:27+09:00"
+ "collected_at": "2026-12-13T06:13:27+09:00"
 }

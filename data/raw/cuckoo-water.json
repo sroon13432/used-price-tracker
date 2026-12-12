@@ -6,41 +6,30 @@
  "search_totals": {
   "쿠쿠 정수기": 91
  },
- "fetched": 92,
- "unique": 91,
+ "fetched": 90,
+ "unique": 90,
  "kept": 56,
  "used_for_stats": 54,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 35,
+ "dropped": 34,
  "stats": {
   "count": 54,
   "count_before_iqr": 54,
   "median": 150000,
-  "mean": 182852,
+  "mean": 181000,
   "p25": 94250,
-  "p75": 280000,
+  "p75": 272500,
   "min": 40000,
   "max": 400000
  },
  "listings": [
   {
-   "pid": 458942762,
-   "title": "쿠쿠끓는물 정수기(필터교체완료)24년",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T10:28:03Z",
-   "url": "https://m.bunjang.co.kr/products/458942762",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 436268731,
    "title": "쿠쿠무전원 직수정수기",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T09:33:05Z",
+   "updated_at": "2026-12-12T14:02:08Z",
    "url": "https://m.bunjang.co.kr/products/436268731",
    "favorites": 1,
    "tags": [],
@@ -51,9 +40,53 @@
    "title": "쿠쿠끓는물 (100도) 냉온정수기",
    "price": 145000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T09:33:00Z",
+   "updated_at": "2026-12-12T14:02:02Z",
    "url": "https://m.bunjang.co.kr/products/354425052",
    "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430748359,
+   "title": "쿠쿠 정수기 필터 3종 세트 (19cm)",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T12:47:09Z",
+   "url": "https://m.bunjang.co.kr/products/430748359",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458942762,
+   "title": "쿠쿠끓는물 정수기(필터교체완료)24년",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T10:34:29Z",
+   "url": "https://m.bunjang.co.kr/products/458942762",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431585221,
+   "title": "쿠쿠 인스퓨어 얼음정수기",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T03:58:47Z",
+   "url": "https://m.bunjang.co.kr/products/431585221",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418937830,
+   "title": "쿠쿠 인스퓨어 정수기  얼음 직수정수기",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T03:58:47Z",
+   "url": "https://m.bunjang.co.kr/products/418937830",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -65,28 +98,6 @@
    "updated_at": "2026-12-11T09:32:57Z",
    "url": "https://m.bunjang.co.kr/products/361663066",
    "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 430748359,
-   "title": "쿠쿠 정수기 필터 3종 세트 (19cm)",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:14:30Z",
-   "url": "https://m.bunjang.co.kr/products/430748359",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431585221,
-   "title": "쿠쿠 인스퓨어 얼음정수기",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T17:28:15Z",
-   "url": "https://m.bunjang.co.kr/products/431585221",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -168,17 +179,6 @@
    "condition": "중고"
   },
   {
-   "pid": 418937830,
-   "title": "쿠쿠 인스퓨어 정수기  얼음 직수정수기",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T15:17:11Z",
-   "url": "https://m.bunjang.co.kr/products/418937830",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456560825,
    "title": "쿠쿠 인스퓨어 정수기",
    "price": 270000,
@@ -218,7 +218,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T08:45:47Z",
    "url": "https://m.bunjang.co.kr/products/352177566",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -273,7 +273,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-17T01:33:01Z",
    "url": "https://m.bunjang.co.kr/products/440707893",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -647,5 +647,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:43:38+09:00"
+ "collected_at": "2026-12-13T06:42:08+09:00"
 }

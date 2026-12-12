@@ -6,39 +6,28 @@
   "4070ti"
  ],
  "search_totals": {
-  "RTX 4070 Ti": 507,
-  "4070 Ti 그래픽카드": 11,
-  "4070ti": 568
+  "RTX 4070 Ti": 508,
+  "4070 Ti 그래픽카드": 10,
+  "4070ti": 570
  },
- "fetched": 251,
- "unique": 153,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 243,
+ "unique": 147,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 147,
+ "dropped": 142,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1060995,
-  "mean": 1079765,
-  "p25": 960000,
-  "p75": 1219150,
+  "count": 5,
+  "median": 1021990,
+  "mean": 1040398,
+  "p25": 900000,
+  "p75": 1200000,
   "min": 900000,
-  "max": 1276600
+  "max": 1200000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 459695169,
-   "title": "MSI 지포스 RTX 4070 Ti 벤투스 3X OC D6X 12GB",
-   "price": 1276600,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T18:17:00Z",
-   "url": "https://m.bunjang.co.kr/products/459695169",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 456207135,
    "title": "이엠텍 RTX 4070 TI GAMINGPRO D6X 12G",
@@ -68,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T05:37:08Z",
    "url": "https://m.bunjang.co.kr/products/458220966",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T10:25:50Z",
    "url": "https://m.bunjang.co.kr/products/451986073",
-   "favorites": 33,
+   "favorites": 34,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:34:52+09:00"
+ "collected_at": "2026-12-13T05:36:55+09:00"
 }

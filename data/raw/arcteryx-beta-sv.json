@@ -4,24 +4,24 @@
   "아크테릭스 베타 SV"
  ],
  "search_totals": {
-  "아크테릭스 베타 SV": 11
+  "아크테릭스 베타 SV": 10
  },
- "fetched": 11,
- "unique": 11,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 10,
+ "unique": 10,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 560075,
-  "mean": 589858,
-  "p25": 524250,
-  "p75": 665000,
+  "count": 5,
+  "median": 550000,
+  "mean": 593800,
+  "p25": 450000,
+  "p75": 800000,
   "min": 450000,
-  "max": 800000
+  "max": 800000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -32,17 +32,6 @@
    "updated_at": "2026-12-10T14:30:08Z",
    "url": "https://m.bunjang.co.kr/products/350687420",
    "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419648629,
-   "title": "아크테릭스 베타 sv",
-   "price": 570150,
-   "status": "SELLING",
-   "updated_at": "2026-11-16T01:39:14Z",
-   "url": "https://m.bunjang.co.kr/products/419648629",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -91,5 +80,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T07:02:00+09:00"
+ "collected_at": "2026-12-13T07:01:16+09:00"
 }

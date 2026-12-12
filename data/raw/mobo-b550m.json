@@ -5,19 +5,19 @@
   "B550M 메인보드"
  ],
  "search_totals": {
-  "B550M": 269,
-  "B550M 메인보드": 32
+  "B550M": 268,
+  "B550M 메인보드": 33
  },
- "fetched": 152,
- "unique": 121,
+ "fetched": 153,
+ "unique": 122,
  "kept": 20,
- "used_for_stats": 19,
- "excluded_new": 1,
+ "used_for_stats": 18,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 101,
+ "dropped": 102,
  "stats": {
   "count": 16,
-  "count_before_iqr": 19,
+  "count_before_iqr": 18,
   "median": 95000,
   "mean": 92739,
   "p25": 86000,
@@ -27,13 +27,26 @@
  },
  "listings": [
   {
+   "pid": 460040130,
+   "title": "[10만] [미사용] 기가바이트 B550M 어로스 엘리트 메인보드",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T16:36:09Z",
+   "url": "https://m.bunjang.co.kr/products/460040130",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 458309454,
    "title": "기가바이트 b550m 메인보드 보증남음",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T10:28:39Z",
+   "updated_at": "2026-12-12T10:07:57Z",
    "url": "https://m.bunjang.co.kr/products/458309454",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "AS/보증"
    ],
@@ -62,24 +75,13 @@
    "condition": "중고"
   },
   {
-   "pid": 459366404,
-   "title": "[AM4소켓] MSI MAG B550M 박격포",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T03:15:12Z",
-   "url": "https://m.bunjang.co.kr/products/459366404",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456190570,
    "title": "ASUS TUF GAMING B550M-PLUS 메인보드",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-11T02:32:58Z",
    "url": "https://m.bunjang.co.kr/products/456190570",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -101,7 +103,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T12:31:31Z",
    "url": "https://m.bunjang.co.kr/products/458721371",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -169,7 +171,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-19T07:53:53Z",
    "url": "https://m.bunjang.co.kr/products/438290879",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -253,5 +255,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-12T06:34:27+09:00"
+ "collected_at": "2026-12-13T06:32:35+09:00"
 }

@@ -8,25 +8,25 @@
   "4060 8GB"
  ],
  "search_totals": {
-  "RTX 4060": 453,
-  "RTX4060": 468,
-  "지포스 4060": 9,
+  "RTX 4060": 459,
+  "RTX4060": 474,
+  "지포스 4060": 10,
   "4060 그래픽카드": 20,
-  "4060 8GB": 20
+  "4060 8GB": 18
  },
- "fetched": 289,
- "unique": 91,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 288,
+ "unique": 92,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 85,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 7,
+  "count_before_iqr": 7,
   "median": 480000,
-  "mean": 476755,
-  "p25": 462632,
+  "mean": 471504,
+  "p25": 440000,
   "p75": 500000,
   "min": 425530,
   "max": 500000
@@ -39,8 +39,23 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T06:53:31Z",
    "url": "https://m.bunjang.co.kr/products/458602424",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457841934,
+   "title": "[풀박스/보증 27년 12월] ASUS DUAL 지포스 RTX 4060 O8G OC D6 8GB (V2)",
+   "price": 440000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T07:09:57Z",
+   "url": "https://m.bunjang.co.kr/products/457841934",
+   "favorites": 4,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "AS/보증"
+   ],
    "condition": "중고"
   },
   {
@@ -61,7 +76,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-27T16:04:04Z",
    "url": "https://m.bunjang.co.kr/products/453458843",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -72,7 +87,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-13T13:39:50Z",
    "url": "https://m.bunjang.co.kr/products/439842664",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -99,5 +114,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:35:54+09:00"
+ "collected_at": "2026-12-13T05:36:55+09:00"
 }

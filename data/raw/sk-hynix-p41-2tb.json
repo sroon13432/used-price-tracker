@@ -7,21 +7,21 @@
  ],
  "search_totals": {
   "P41 2TB": 24,
-  "SK하이닉스 P41": 34,
+  "SK하이닉스 P41": 33,
   "하이닉스 플래티넘 P41": 4
  },
- "fetched": 62,
- "unique": 41,
+ "fetched": 61,
+ "unique": 40,
  "kept": 11,
  "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 30,
+ "dropped": 29,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 500000,
-  "mean": 502455,
+  "mean": 499727,
   "p25": 440000,
   "p75": 600000,
   "min": 350000,
@@ -29,13 +29,26 @@
  },
  "listings": [
   {
-   "pid": 459050159,
-   "title": "SK하이닉스 P41 SSD PCIe NVMe M.2 2TB",
-   "price": 430000,
+   "pid": 460012350,
+   "title": "[풀박]SK하이닉스 Platinum P41 SSD 2TB M.2 NVMe",
+   "price": 400000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T07:03:42Z",
-   "url": "https://m.bunjang.co.kr/products/459050159",
-   "favorites": 4,
+   "updated_at": "2026-12-12T14:49:33Z",
+   "url": "https://m.bunjang.co.kr/products/460012350",
+   "favorites": 1,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456844531,
+   "title": "[정품] 솔리다임 P44 Pro 2TB (M.2 NVMe) (SK하이닉스 P41 동일 / 99%)",
+   "price": 440000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T04:56:03Z",
+   "url": "https://m.bunjang.co.kr/products/456844531",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -57,7 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T04:01:07Z",
    "url": "https://m.bunjang.co.kr/products/458757086",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [
     "급처"
    ],
@@ -70,7 +83,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T12:42:06Z",
    "url": "https://m.bunjang.co.kr/products/458804994",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -82,17 +95,6 @@
    "updated_at": "2026-12-08T05:47:28Z",
    "url": "https://m.bunjang.co.kr/products/458583908",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456844531,
-   "title": "[정품] 솔리다임 P44 Pro 2TB (M.2 NVMe) (SK하이닉스 P41 동일 / 99%)",
-   "price": 440000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T01:47:39Z",
-   "url": "https://m.bunjang.co.kr/products/456844531",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -114,7 +116,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T07:44:55Z",
    "url": "https://m.bunjang.co.kr/products/453844656",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [
     "AS/보증"
    ],
@@ -156,5 +158,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:35:54+09:00"
+ "collected_at": "2026-12-13T05:39:51+09:00"
 }

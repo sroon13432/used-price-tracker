@@ -6,25 +6,25 @@
   "XT3"
  ],
  "search_totals": {
-  "후지 X-T3": 154,
-  "Fujifilm X-T3": 154,
-  "XT3": 1594
+  "후지 X-T3": 148,
+  "Fujifilm X-T3": 148,
+  "XT3": 1587
  },
  "fetched": 360,
  "unique": 228,
- "kept": 10,
- "used_for_stats": 10,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 218,
+ "dropped": 217,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 1085000,
-  "mean": 1077900,
-  "p25": 945000,
-  "p75": 1225000,
-  "min": 859000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 1070000,
+  "mean": 1048091,
+  "p25": 900000,
+  "p75": 1200000,
+  "min": 750000,
   "max": 1300000
  },
  "listings": [
@@ -33,9 +33,20 @@
    "title": "후지 미러리스 xt3 최상급 컨디션",
    "price": 1300000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T12:33:45Z",
+   "updated_at": "2026-12-12T16:10:31Z",
    "url": "https://m.bunjang.co.kr/products/437815952",
    "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459815704,
+   "title": "후지필름 X-T3 A급 + XF60 f2.4, 올드렌즈 3종",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T04:12:04Z",
+   "url": "https://m.bunjang.co.kr/products/459815704",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -142,5 +153,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:53:06+09:00"
+ "collected_at": "2026-12-13T05:54:19+09:00"
 }

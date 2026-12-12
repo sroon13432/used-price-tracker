@@ -5,23 +5,38 @@
   "구찌 토트백"
  ],
  "search_totals": {
-  "구찌 토트": 1551,
-  "구찌 토트백": 1573
+  "구찌 토트": 1552,
+  "구찌 토트백": 1574
  },
- "fetched": 240,
- "unique": 133,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 226,
+ "unique": 117,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 133,
+ "dropped": 116,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 500000,
+  "mean": 500000,
+  "p25": 500000,
+  "p75": 500000,
+  "min": 500000,
+  "max": 500000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-12T07:02:00+09:00"
+ "listings": [
+  {
+   "pid": 286736213,
+   "title": "구찌 오프더그리드 미니 토트앤 크로스 정품",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T22:17:42Z",
+   "url": "https://m.bunjang.co.kr/products/286736213",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-13T06:56:30+09:00"
 }

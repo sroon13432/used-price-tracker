@@ -6,24 +6,39 @@
   "라데온 9070"
  ],
  "search_totals": {
-  "RX 9070": 444,
-  "9070 그래픽카드": 8,
-  "라데온 9070": 19
+  "RX 9070": 445,
+  "9070 그래픽카드": 9,
+  "라데온 9070": 18
  },
  "fetched": 147,
- "unique": 127,
- "kept": 0,
- "used_for_stats": 0,
+ "unique": 126,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 127,
+ "dropped": 125,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 872900,
+  "mean": 872900,
+  "p25": 872900,
+  "p75": 872900,
+  "min": 872900,
+  "max": 872900,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-12T05:48:30+09:00"
+ "listings": [
+  {
+   "pid": 445716428,
+   "title": "사파이어 PULSE 라데온 RX 9070 GRE D6 12GB",
+   "price": 872900,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T18:35:12Z",
+   "url": "https://m.bunjang.co.kr/products/445716428",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-13T05:49:32+09:00"
 }

@@ -6,47 +6,58 @@
   "제피러스 G14"
  ],
  "search_totals": {
-  "ROG 제피러스 G14": 2,
-  "ASUS G14": 50,
-  "제피러스 G14": 10
+  "ROG 제피러스 G14": 3,
+  "ASUS G14": 56,
+  "제피러스 G14": 11
  },
- "fetched": 62,
- "unique": 54,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 70,
+ "unique": 60,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 49,
+ "dropped": 54,
  "stats": {
-  "count": 5,
-  "median": 900000,
-  "mean": 1134000,
-  "p25": 830000,
-  "p75": 1900000,
-  "min": 830000,
-  "max": 1900000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 875000,
+  "mean": 1061667,
+  "p25": 797500,
+  "p75": 1367500,
+  "min": 700000,
+  "max": 1900000
  },
  "listings": [
-  {
-   "pid": 412395829,
-   "title": "아수스 노트북  제피러스 G14 RTX 3060",
-   "price": 1190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T11:22:58Z",
-   "url": "https://m.bunjang.co.kr/products/412395829",
-   "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 439709284,
    "title": "아수스 제피러스 G14 초고성능 게이밍/사무용 노트북",
    "price": 1900000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T08:36:55Z",
+   "updated_at": "2026-12-12T13:33:27Z",
    "url": "https://m.bunjang.co.kr/products/439709284",
-   "favorites": 6,
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459976610,
+   "title": "ASUS ROG 제피러스 G14 게이밍 노트북",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T12:50:58Z",
+   "url": "https://m.bunjang.co.kr/products/459976610",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 412395829,
+   "title": "아수스 노트북  제피러스 G14 RTX 3060",
+   "price": 1190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T09:28:30Z",
+   "url": "https://m.bunjang.co.kr/products/412395829",
+   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T11:36:27Z",
    "url": "https://m.bunjang.co.kr/products/438042946",
-   "favorites": 10,
+   "favorites": 9,
    "tags": [
     "급처"
    ],
@@ -86,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:43:54+09:00"
+ "collected_at": "2026-12-13T05:44:43+09:00"
 }

@@ -4,48 +4,23 @@
   "맥 미니 M1"
  ],
  "search_totals": {
-  "맥 미니 M1": 142
+  "맥 미니 M1": 141
  },
  "fetched": 120,
- "unique": 119,
- "kept": 4,
- "used_for_stats": 2,
+ "unique": 120,
+ "kept": 2,
+ "used_for_stats": 0,
  "excluded_new": 0,
  "excluded_variant": 2,
- "dropped": 115,
+ "dropped": 118,
  "stats": {
-  "count": 2,
-  "median": 592500,
-  "mean": 592500,
-  "p25": 585000,
-  "p75": 600000,
-  "min": 585000,
-  "max": 600000,
-  "small_sample": true
+  "count": 0,
+  "median": null,
+  "mean": null,
+  "p25": null,
+  "p75": null
  },
  "listings": [
-  {
-   "pid": 459473304,
-   "title": "맥미니 m1 16/256",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:44:31Z",
-   "url": "https://m.bunjang.co.kr/products/459473304",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 426481565,
-   "title": "A급 맥미니  m1 8gb 256gb",
-   "price": 585000,
-   "status": "SELLING",
-   "updated_at": "2026-09-30T11:04:29Z",
-   "url": "https://m.bunjang.co.kr/products/426481565",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 432716708,
    "title": "M1 Mac mini 16GB 1TB",
@@ -53,7 +28,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-18T04:49:42Z",
    "url": "https://m.bunjang.co.kr/products/432716708",
-   "favorites": 28,
+   "favorites": 29,
    "tags": [],
    "condition": "상위구성"
   },
@@ -69,5 +44,5 @@
    "condition": "상위구성"
   }
  ],
- "collected_at": "2026-12-12T06:02:16+09:00"
+ "collected_at": "2026-12-13T06:03:52+09:00"
 }

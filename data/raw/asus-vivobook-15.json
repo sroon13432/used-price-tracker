@@ -4,15 +4,15 @@
   "ASUS 비보북 15"
  ],
  "search_totals": {
-  "ASUS 비보북 15": 64
+  "ASUS 비보북 15": 63
  },
- "fetched": 64,
- "unique": 64,
+ "fetched": 63,
+ "unique": 63,
  "kept": 38,
  "used_for_stats": 37,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 25,
  "stats": {
   "count": 37,
   "count_before_iqr": 37,
@@ -24,6 +24,17 @@
   "max": 770000
  },
  "listings": [
+  {
+   "pid": 451425670,
+   "title": "ASUS 비보북 고 15 E1504GA-BQ483",
+   "price": 410000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:18:28Z",
+   "url": "https://m.bunjang.co.kr/products/451425670",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 436604333,
    "title": "아수스 비보북 15 M1502NAQ-BQ015 라이젠5 8GB 256GB 15인치 05",
@@ -141,18 +152,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T16:07:54Z",
    "url": "https://m.bunjang.co.kr/products/394009459",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451425670,
-   "title": "ASUS 비보북 고 15 E1504GA-BQ483",
-   "price": 410000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T11:07:45Z",
-   "url": "https://m.bunjang.co.kr/products/451425670",
-   "favorites": 1,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -207,7 +207,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T23:20:07Z",
    "url": "https://m.bunjang.co.kr/products/432054771",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -445,5 +445,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:06:52+09:00"
+ "collected_at": "2026-12-13T06:03:52+09:00"
 }

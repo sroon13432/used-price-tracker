@@ -5,25 +5,25 @@
   "LG 32UN650 4K"
  ],
  "search_totals": {
-  "LG 32UN650": 11,
-  "LG 32UN650 4K": 6
+  "LG 32UN650": 9,
+  "LG 32UN650 4K": 5
  },
- "fetched": 17,
- "unique": 11,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 14,
+ "unique": 9,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
-  "median": 255000,
-  "mean": 270000,
+  "count": 5,
+  "median": 300000,
+  "mean": 306000,
   "p25": 250000,
-  "p75": 302500,
+  "p75": 420000,
   "min": 250000,
-  "max": 310000
+  "max": 420000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -31,7 +31,7 @@
    "title": "LG 32인치 울트라HD 모니터 32UN650",
    "price": 310000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T02:03:40Z",
+   "updated_at": "2026-12-12T03:08:45Z",
    "url": "https://m.bunjang.co.kr/products/458243097",
    "favorites": 0,
    "tags": [],
@@ -45,28 +45,6 @@
    "updated_at": "2026-12-09T14:45:15Z",
    "url": "https://m.bunjang.co.kr/products/446129613",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451114523,
-   "title": "LG 32UN650 4k 모니터 팝니다",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T08:13:54Z",
-   "url": "https://m.bunjang.co.kr/products/451114523",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458356408,
-   "title": "LG 32UN650 모니터",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T11:56:13Z",
-   "url": "https://m.bunjang.co.kr/products/458356408",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:34:27+09:00"
+ "collected_at": "2026-12-13T06:32:35+09:00"
 }

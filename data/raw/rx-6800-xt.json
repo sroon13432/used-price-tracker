@@ -6,28 +6,39 @@
   "6800xt"
  ],
  "search_totals": {
-  "RX 6800 XT": 206,
+  "RX 6800 XT": 207,
   "6800 XT 그래픽카드": 4,
-  "6800xt": 212
+  "6800xt": 213
  },
  "fetched": 244,
- "unique": 120,
- "kept": 1,
- "used_for_stats": 1,
+ "unique": 119,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 119,
+ "dropped": 117,
  "stats": {
-  "count": 1,
-  "median": 540000,
-  "mean": 540000,
-  "p25": 540000,
+  "count": 2,
+  "median": 510000,
+  "mean": 510000,
+  "p25": 480000,
   "p75": 540000,
-  "min": 540000,
+  "min": 480000,
   "max": 540000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458795048,
+   "title": "Aorus RX 6800XT 12gb",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T16:15:24Z",
+   "url": "https://m.bunjang.co.kr/products/458795048",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 450060974,
    "title": "ASRock 라데온 6800xt 16gb",
@@ -40,5 +51,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:35:54+09:00"
+ "collected_at": "2026-12-13T05:36:55+09:00"
 }

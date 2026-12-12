@@ -8,22 +8,47 @@
  },
  "fetched": 49,
  "unique": 49,
- "kept": 33,
- "used_for_stats": 32,
+ "kept": 32,
+ "used_for_stats": 31,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 16,
+ "dropped": 17,
  "stats": {
-  "count": 32,
-  "count_before_iqr": 32,
-  "median": 875000,
-  "mean": 862562,
-  "p25": 541500,
-  "p75": 1137500,
+  "count": 31,
+  "count_before_iqr": 31,
+  "median": 900000,
+  "mean": 862968,
+  "p25": 532000,
+  "p75": 1150000,
   "min": 350000,
   "max": 1440000
  },
  "listings": [
+  {
+   "pid": 458342783,
+   "title": "27년형 알톤 알마타 247 전기자전거 (48V 15Ah)",
+   "price": 1150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T13:42:25Z",
+   "url": "https://m.bunjang.co.kr/products/458342783",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444421254,
+   "title": "전기자전거 알톤 이노젠 24인치 삼성배터리 거의새것 급처로 팜",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T21:34:40Z",
+   "url": "https://m.bunjang.co.kr/products/444421254",
+   "favorites": 6,
+   "tags": [
+    "배터리효율",
+    "급처"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 427220229,
    "title": "알톤 코티악 20fat 자토바이 전기자전거 팝니다",
@@ -36,24 +61,13 @@
    "condition": "중고"
   },
   {
-   "pid": 458342783,
-   "title": "27년형 알톤 알마타 247 전기자전거 (48V 15Ah)",
-   "price": 1150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T11:20:43Z",
-   "url": "https://m.bunjang.co.kr/products/458342783",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459546833,
    "title": "전기자전거 알톤 파이톤16 25년식",
    "price": 532000,
    "status": "SELLING",
    "updated_at": "2026-12-11T09:23:57Z",
    "url": "https://m.bunjang.co.kr/products/459546833",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -87,31 +101,6 @@
    "updated_at": "2026-12-10T23:39:44Z",
    "url": "https://m.bunjang.co.kr/products/450662789",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444421254,
-   "title": "전기자전거 알톤 이노젠 24인치 삼성배터리 거의새것 급처로 팜",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T21:37:30Z",
-   "url": "https://m.bunjang.co.kr/products/444421254",
-   "favorites": 6,
-   "tags": [
-    "배터리효율",
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459232918,
-   "title": "알톤 알마타FD 전기자전거",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T07:39:06Z",
-   "url": "https://m.bunjang.co.kr/products/459232918",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -400,5 +389,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:29:52+09:00"
+ "collected_at": "2026-12-13T06:27:47+09:00"
 }

@@ -5,27 +5,38 @@
   "시그마 56mm F1.4 DC DN"
  ],
  "search_totals": {
-  "시그마 56mm 1.4": 12,
-  "시그마 56mm F1.4 DC DN": 6
+  "시그마 56mm 1.4": 14,
+  "시그마 56mm F1.4 DC DN": 7
  },
- "fetched": 18,
- "unique": 12,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 21,
+ "unique": 14,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 9,
+  "count_before_iqr": 9,
   "median": 420000,
-  "mean": 413857,
-  "p25": 360000,
-  "p75": 450000,
+  "mean": 397444,
+  "p25": 340000,
+  "p75": 443500,
   "min": 330000,
   "max": 480000
  },
  "listings": [
+  {
+   "pid": 459900430,
+   "title": "시그마 56mm F1.4 DC DN 후지 x마운트",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:46:38Z",
+   "url": "https://m.bunjang.co.kr/products/459900430",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458570037,
    "title": "시그마 56mm f1.4 DC DN (캐논 EF-M전용)",
@@ -45,6 +56,17 @@
    "updated_at": "2026-12-06T22:58:18Z",
    "url": "https://m.bunjang.co.kr/products/451726491",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444061803,
+   "title": "시그마 56mm 1.4",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-10-29T05:27:13Z",
+   "url": "https://m.bunjang.co.kr/products/444061803",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:11:27+09:00"
+ "collected_at": "2026-12-13T06:13:27+09:00"
 }

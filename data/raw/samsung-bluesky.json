@@ -5,31 +5,42 @@
   "삼성 블루스카이 공기청정기"
  ],
  "search_totals": {
-  "삼성 블루스카이": 28,
-  "삼성 블루스카이 공기청정기": 24
+  "삼성 블루스카이": 27,
+  "삼성 블루스카이 공기청정기": 25
  },
  "fetched": 52,
- "unique": 28,
- "kept": 20,
- "used_for_stats": 19,
+ "unique": 27,
+ "kept": 21,
+ "used_for_stats": 20,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 8,
+ "dropped": 6,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
-  "median": 150000,
-  "mean": 140125,
-  "p25": 86000,
-  "p75": 180000,
+  "count": 20,
+  "count_before_iqr": 20,
+  "median": 145000,
+  "mean": 138618,
+  "p25": 86250,
+  "p75": 177500,
   "min": 68000,
   "max": 300000
  },
  "listings": [
   {
+   "pid": 413561984,
+   "title": "삼성 비스포크 블루스카이  공기청정기 와 새필터 포함",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T07:56:33Z",
+   "url": "https://m.bunjang.co.kr/products/413561984",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459556508,
    "title": "삼성전자 블루스카이1000 AX39T1000UWD 공기청정기",
-   "price": 150000,
+   "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-11T09:55:37Z",
    "url": "https://m.bunjang.co.kr/products/459556508",
@@ -143,7 +154,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-15T20:38:00Z",
    "url": "https://m.bunjang.co.kr/products/405045145",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -249,5 +260,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:43:38+09:00"
+ "collected_at": "2026-12-13T06:42:08+09:00"
 }

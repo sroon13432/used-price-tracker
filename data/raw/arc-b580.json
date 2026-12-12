@@ -5,23 +5,38 @@
   "인텔 아크 B580 12GB"
  ],
  "search_totals": {
-  "아크 B580": 1,
+  "아크 B580": 2,
   "인텔 아크 B580 12GB": 0
  },
- "fetched": 1,
- "unique": 1,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 2,
+ "unique": 2,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 370000,
+  "mean": 370000,
+  "p25": 370000,
+  "p75": 370000,
+  "min": 370000,
+  "max": 370000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-12T06:06:52+09:00"
+ "listings": [
+  {
+   "pid": 459777837,
+   "title": "인텔 아크b580",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:02:53Z",
+   "url": "https://m.bunjang.co.kr/products/459777837",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-13T06:08:40+09:00"
 }

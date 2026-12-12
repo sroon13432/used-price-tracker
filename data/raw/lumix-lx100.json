@@ -4,24 +4,24 @@
   "파나소닉 LX100"
  ],
  "search_totals": {
-  "파나소닉 LX100": 21
+  "파나소닉 LX100": 20
  },
- "fetched": 21,
- "unique": 21,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 20,
+ "unique": 20,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 710000,
-  "mean": 734500,
-  "p25": 619250,
-  "p75": 862500,
+  "count": 5,
+  "median": 665000,
+  "mean": 710400,
+  "p25": 617000,
+  "p75": 900000,
   "min": 617000,
-  "max": 900000
+  "max": 900000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -31,25 +31,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T17:02:23Z",
    "url": "https://m.bunjang.co.kr/products/453023762",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457034611,
-   "title": "파나소닉 루믹스 LX100M2 (셔터컷 1,044회)",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T07:10:39Z",
-   "url": "https://m.bunjang.co.kr/products/457034611",
-   "favorites": 21,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 445451104,
    "title": "파나소닉 루믹스 LX100 하이엔드 디카",
-   "price": 670000,
+   "price": 665000,
    "status": "SELLING",
    "updated_at": "2026-11-03T08:00:17Z",
    "url": "https://m.bunjang.co.kr/products/445451104",
@@ -75,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-21T07:08:47Z",
    "url": "https://m.bunjang.co.kr/products/433600219",
-   "favorites": 105,
+   "favorites": 106,
    "tags": [],
    "condition": "중고"
   },
@@ -91,5 +80,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:52:49+09:00"
+ "collected_at": "2026-12-13T06:51:42+09:00"
 }

@@ -10,22 +10,33 @@
  },
  "fetched": 17,
  "unique": 17,
- "kept": 13,
- "used_for_stats": 13,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 380000,
-  "mean": 390692,
-  "p25": 314500,
-  "p75": 440000,
-  "min": 230000,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 390000,
+  "mean": 403250,
+  "p25": 350000,
+  "p75": 445000,
+  "min": 260000,
   "max": 586000
  },
  "listings": [
+  {
+   "pid": 459744961,
+   "title": "DJI rs4 mini 초소형 짐벌 트래킹 가능",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T23:44:01Z",
+   "url": "https://m.bunjang.co.kr/products/459744961",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 378515727,
    "title": "DJI RS4 Mini 짐벌 스태빌라이저 (콤보)",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T03:15:59Z",
    "url": "https://m.bunjang.co.kr/products/378515727",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -67,28 +78,6 @@
    "updated_at": "2026-12-10T09:43:39Z",
    "url": "https://m.bunjang.co.kr/products/452603321",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458875654,
-   "title": "DJI RS4 MINI 일반 모델 판매합니다.",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:52:15Z",
-   "url": "https://m.bunjang.co.kr/products/458875654",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458302917,
-   "title": "DJI RS4 미니 콤보/ DJI RS4 mini combo",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T09:17:01Z",
-   "url": "https://m.bunjang.co.kr/products/458302917",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -175,5 +164,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:52:49+09:00"
+ "collected_at": "2026-12-13T06:51:42+09:00"
 }

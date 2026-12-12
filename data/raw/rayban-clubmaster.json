@@ -4,26 +4,48 @@
   "레이밴 클럽마스터"
  ],
  "search_totals": {
-  "레이밴 클럽마스터": 96
+  "레이밴 클럽마스터": 98
  },
- "fetched": 97,
- "unique": 94,
- "kept": 36,
- "used_for_stats": 29,
+ "fetched": 99,
+ "unique": 96,
+ "kept": 38,
+ "used_for_stats": 31,
  "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 58,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 29,
+  "count": 31,
+  "count_before_iqr": 31,
   "median": 95000,
-  "mean": 102155,
-  "p25": 74000,
-  "p75": 124500,
+  "mean": 101371,
+  "p25": 73000,
+  "p75": 129000,
   "min": 50000,
   "max": 180500
  },
  "listings": [
+  {
+   "pid": 459989257,
+   "title": "레이밴 클럽마스터",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T13:32:21Z",
+   "url": "https://m.bunjang.co.kr/products/459989257",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459916481,
+   "title": "레이밴 클럽 마스터 RB3016F 55사이즈",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T09:34:59Z",
+   "url": "https://m.bunjang.co.kr/products/459916481",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 433651046,
    "title": "레이밴 클럽마스터 블랙x골드 51 사이즈",
@@ -330,7 +352,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-24T06:26:07Z",
    "url": "https://m.bunjang.co.kr/products/337793304",
-   "favorites": 24,
+   "favorites": 25,
    "tags": [
     "미개봉/새것"
    ],
@@ -438,5 +460,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:43:38+09:00"
+ "collected_at": "2026-12-13T06:42:08+09:00"
 }

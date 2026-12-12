@@ -5,27 +5,38 @@
   "오디세이 2볼 퍼터"
  ],
  "search_totals": {
-  "오디세이 2볼": 93,
-  "오디세이 2볼 퍼터": 92
+  "오디세이 2볼": 94,
+  "오디세이 2볼 퍼터": 93
  },
- "fetched": 186,
- "unique": 92,
- "kept": 60,
- "used_for_stats": 56,
+ "fetched": 187,
+ "unique": 93,
+ "kept": 61,
+ "used_for_stats": 57,
  "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 32,
  "stats": {
-  "count": 56,
-  "count_before_iqr": 56,
-  "median": 97500,
-  "mean": 103268,
-  "p25": 79250,
-  "p75": 129750,
+  "count": 57,
+  "count_before_iqr": 57,
+  "median": 95000,
+  "mean": 102772,
+  "p25": 79000,
+  "p75": 129500,
   "min": 60000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 460004111,
+   "title": "오디세이 화이트 핫 RX 2볼 퍼터 헤드커버 포함",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T14:22:55Z",
+   "url": "https://m.bunjang.co.kr/products/460004111",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459087738,
    "title": "오디세이 화이트핫OG 2볼 블레이드 34인치 중고 퍼터 M26111304",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T15:36:19Z",
    "url": "https://m.bunjang.co.kr/products/459087738",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -695,5 +706,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:43:38+09:00"
+ "collected_at": "2026-12-13T06:42:08+09:00"
 }

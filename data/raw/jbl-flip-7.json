@@ -5,35 +5,57 @@
   "JBL 플립 7"
  ],
  "search_totals": {
-  "JBL 플립7": 30,
-  "JBL 플립 7": 30
+  "JBL 플립7": 32,
+  "JBL 플립 7": 32
  },
- "fetched": 60,
- "unique": 30,
- "kept": 26,
- "used_for_stats": 23,
+ "fetched": 64,
+ "unique": 32,
+ "kept": 27,
+ "used_for_stats": 24,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
+  "count": 24,
+  "count_before_iqr": 24,
   "median": 110000,
-  "mean": 111522,
+  "mean": 111875,
   "p25": 100000,
-  "p75": 129999,
+  "p75": 128749,
   "min": 70000,
   "max": 140000
  },
  "listings": [
   {
+   "pid": 446388064,
+   "title": "JBL 플립7 스피커 판매",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T06:34:01Z",
+   "url": "https://m.bunjang.co.kr/products/446388064",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430157192,
+   "title": "JBL플립7",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T04:45:22Z",
+   "url": "https://m.bunjang.co.kr/products/430157192",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459508245,
    "title": "JBL 플립7 스피커",
    "price": 70000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T08:17:37Z",
+   "updated_at": "2026-12-11T23:58:09Z",
    "url": "https://m.bunjang.co.kr/products/459508245",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -99,18 +121,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T05:14:30Z",
    "url": "https://m.bunjang.co.kr/products/457326650",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446388064,
-   "title": "JBL 플립7 스피커 판매",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T09:44:08Z",
-   "url": "https://m.bunjang.co.kr/products/446388064",
-   "favorites": 12,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -324,5 +335,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:11:27+09:00"
+ "collected_at": "2026-12-13T06:13:27+09:00"
 }

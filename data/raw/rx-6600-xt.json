@@ -6,28 +6,39 @@
   "라데온 6600"
  ],
  "search_totals": {
-  "RX 6600 XT": 27,
-  "6600xt": 27,
+  "RX 6600 XT": 26,
+  "6600xt": 26,
   "라데온 6600": 4
  },
- "fetched": 58,
- "unique": 32,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 56,
+ "unique": 31,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 31,
+ "dropped": 29,
  "stats": {
-  "count": 1,
-  "median": 285000,
-  "mean": 285000,
-  "p25": 285000,
+  "count": 2,
+  "median": 277500,
+  "mean": 277500,
+  "p25": 270000,
   "p75": 285000,
-  "min": 285000,
+  "min": 270000,
   "max": 285000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460006536,
+   "title": "기가바이트 rx6600xt 그래픽카드 판매합니다",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T14:31:00Z",
+   "url": "https://m.bunjang.co.kr/products/460006536",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 384339997,
    "title": "XFX RX6600XT SWFT210 8GB",
@@ -40,5 +51,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:48:30+09:00"
+ "collected_at": "2026-12-13T05:49:32+09:00"
 }

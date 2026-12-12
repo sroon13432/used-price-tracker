@@ -6,24 +6,24 @@
   "balmuda toaster"
  ],
  "search_totals": {
-  "발뮤다 더 토스터": 10,
-  "발뮤다 토스터": 15,
+  "발뮤다 더 토스터": 9,
+  "발뮤다 토스터": 14,
   "balmuda toaster": 0
  },
- "fetched": 25,
- "unique": 15,
- "kept": 13,
- "used_for_stats": 8,
+ "fetched": 23,
+ "unique": 14,
+ "kept": 12,
+ "used_for_stats": 7,
  "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 226500,
-  "mean": 212625,
-  "p25": 121750,
-  "p75": 280000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 213000,
+  "mean": 207286,
+  "p25": 99000,
+  "p75": 290000,
   "min": 99000,
   "max": 320000
  },
@@ -31,15 +31,26 @@
   {
    "pid": 459078993,
    "title": "발뮤다 토스터 프로 토스터기 미개봉",
-   "price": 290000,
+   "price": 280000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T14:22:39Z",
+   "updated_at": "2026-12-12T16:38:22Z",
    "url": "https://m.bunjang.co.kr/products/459078993",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 445482166,
+   "title": "발뮤다 토스터기",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T01:02:52Z",
+   "url": "https://m.bunjang.co.kr/products/445482166",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 459188201,
@@ -49,17 +60,6 @@
    "updated_at": "2026-12-10T04:50:45Z",
    "url": "https://m.bunjang.co.kr/products/459188201",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445482166,
-   "title": "발뮤다 토스터기",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:01:41Z",
-   "url": "https://m.bunjang.co.kr/products/445482166",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -83,7 +83,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T07:41:32Z",
    "url": "https://m.bunjang.co.kr/products/457857038",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -140,17 +140,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 430775658,
-   "title": "발뮤다 더 토스터 K11B 화이트",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-09-11T06:40:34Z",
-   "url": "https://m.bunjang.co.kr/products/430775658",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 232518923,
    "title": "발뮤다 NEW 더 토스터기",
    "price": 320000,
@@ -184,5 +173,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:53:06+09:00"
+ "collected_at": "2026-12-13T05:54:19+09:00"
 }

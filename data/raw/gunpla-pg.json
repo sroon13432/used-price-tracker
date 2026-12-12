@@ -4,26 +4,37 @@
   "건프라 PG"
  ],
  "search_totals": {
-  "건프라 PG": 39
+  "건프라 PG": 45
  },
- "fetched": 39,
- "unique": 39,
- "kept": 23,
- "used_for_stats": 20,
+ "fetched": 45,
+ "unique": 45,
+ "kept": 24,
+ "used_for_stats": 21,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 16,
+ "dropped": 21,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 222500,
-  "mean": 247450,
-  "p25": 162500,
-  "p75": 350000,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 230000,
+  "mean": 246619,
+  "p25": 165000,
+  "p75": 340000,
   "min": 95000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 459602177,
+   "title": "반다이 PG 유니콘 건담 밴시노른 암드아머 건담 건프라 프라모델",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T12:38:00Z",
+   "url": "https://m.bunjang.co.kr/products/459602177",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455189215,
    "title": "PG 건프라 2종 판매합니다",
@@ -43,17 +54,6 @@
    "updated_at": "2026-12-11T14:43:52Z",
    "url": "https://m.bunjang.co.kr/products/320416409",
    "favorites": 45,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459602177,
-   "title": "반다이 PG 유니콘 건담 밴시노른 암드아머 건담 건프라 프라모델",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T12:34:49Z",
-   "url": "https://m.bunjang.co.kr/products/459602177",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -202,7 +202,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T13:12:18Z",
    "url": "https://m.bunjang.co.kr/products/448346682",
-   "favorites": 9,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -214,6 +214,17 @@
    "updated_at": "2026-11-11T13:32:24Z",
    "url": "https://m.bunjang.co.kr/products/447808343",
    "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446899553,
+   "title": "pg 다반 언리쉬드 퍼스트 건담 도색작팝니다",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-11-08T10:07:28Z",
+   "url": "https://m.bunjang.co.kr/products/446899553",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -284,5 +295,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:48:14+09:00"
+ "collected_at": "2026-12-13T06:46:55+09:00"
 }

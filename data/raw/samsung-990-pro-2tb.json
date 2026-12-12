@@ -6,25 +6,25 @@
   "990 pro 2tb nvme"
  ],
  "search_totals": {
-  "990 PRO 2TB": 30,
+  "990 PRO 2TB": 31,
   "삼성 990프로 2테라": 1,
   "990 pro 2tb nvme": 17
  },
- "fetched": 48,
- "unique": 31,
- "kept": 14,
- "used_for_stats": 10,
+ "fetched": 49,
+ "unique": 32,
+ "kept": 15,
+ "used_for_stats": 11,
  "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 10,
-  "median": 475000,
-  "mean": 510222,
-  "p25": 459000,
+  "count": 10,
+  "count_before_iqr": 11,
+  "median": 472500,
+  "mean": 498900,
+  "p25": 449750,
   "p75": 550000,
-  "min": 449000,
+  "min": 400000,
   "max": 630000
  },
  "listings": [
@@ -33,7 +33,7 @@
    "title": "(새제품) 삼성 990PRO 2TB 판매합니다",
    "price": 680000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T17:10:43Z",
+   "updated_at": "2026-12-12T16:50:43Z",
    "url": "https://m.bunjang.co.kr/products/448068537",
    "favorites": 3,
    "tags": [
@@ -42,13 +42,24 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 460013300,
+   "title": "삼성990pro 2tb",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T14:52:59Z",
+   "url": "https://m.bunjang.co.kr/products/460013300",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459493236,
    "title": "삼성 990PRO 2테라 ssd 히트싱크 팝니다",
-   "price": 468000,
+   "price": 465000,
    "status": "SELLING",
    "updated_at": "2026-12-11T05:58:30Z",
    "url": "https://m.bunjang.co.kr/products/459493236",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -77,7 +88,7 @@
   {
    "pid": 455889491,
    "title": "ADATA LEGEND 960 2TB NVMe SSD (삼성 990 PRO 동급 / DRAM 탑재)",
-   "price": 450000,
+   "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-12-06T13:34:10Z",
    "url": "https://m.bunjang.co.kr/products/455889491",
@@ -191,5 +202,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:35:54+09:00"
+ "collected_at": "2026-12-13T05:39:51+09:00"
 }

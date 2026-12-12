@@ -5,21 +5,21 @@
   "캐논 EOS M6 Mark II"
  ],
  "search_totals": {
-  "캐논 M6 Mark2": 93,
-  "캐논 EOS M6 Mark II": 50
+  "캐논 M6 Mark2": 98,
+  "캐논 EOS M6 Mark II": 53
  },
- "fetched": 143,
- "unique": 120,
+ "fetched": 151,
+ "unique": 125,
  "kept": 20,
  "used_for_stats": 19,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 100,
+ "dropped": 105,
  "stats": {
   "count": 19,
   "count_before_iqr": 19,
   "median": 800000,
-  "mean": 783000,
+  "mean": 781947,
   "p25": 660000,
   "p75": 900000,
   "min": 600000,
@@ -27,13 +27,35 @@
  },
  "listings": [
   {
+   "pid": 401643981,
+   "title": "캐논 M6 mark2 바디 미러리스",
+   "price": 640000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T15:45:23Z",
+   "url": "https://m.bunjang.co.kr/products/401643981",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 166169700,
+   "title": "캐논 eos m6 mark2  블랙 ( m6m2 mark ii )",
+   "price": 687000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T05:36:28Z",
+   "url": "https://m.bunjang.co.kr/products/166169700",
+   "favorites": 150,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458705491,
    "title": "캐논 m6 mark2 바디 + 15-45mm 판매합니다",
-   "price": 640000,
+   "price": 620000,
    "status": "SELLING",
    "updated_at": "2026-12-08T11:55:28Z",
    "url": "https://m.bunjang.co.kr/products/458705491",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -71,17 +93,6 @@
    "condition": "중고"
   },
   {
-   "pid": 401643981,
-   "title": "캐논 M6 mark2 바디 미러리스",
-   "price": 640000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T00:10:45Z",
-   "url": "https://m.bunjang.co.kr/products/401643981",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 453564606,
    "title": "캐논 m6 mark2",
    "price": 900000,
@@ -100,17 +111,6 @@
    "updated_at": "2026-11-23T23:20:52Z",
    "url": "https://m.bunjang.co.kr/products/451749405",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 166169700,
-   "title": "캐논 eos m6 mark2  블랙 ( m6m2 mark ii )",
-   "price": 687000,
-   "status": "SELLING",
-   "updated_at": "2026-11-10T11:20:24Z",
-   "url": "https://m.bunjang.co.kr/products/166169700",
-   "favorites": 150,
    "tags": [],
    "condition": "중고"
   },
@@ -143,7 +143,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-26T01:11:30Z",
    "url": "https://m.bunjang.co.kr/products/443229180",
-   "favorites": 11,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -251,5 +251,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:11:27+09:00"
+ "collected_at": "2026-12-13T06:08:40+09:00"
 }

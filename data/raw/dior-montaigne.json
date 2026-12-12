@@ -5,27 +5,38 @@
   "디올 30 몽테뉴"
  ],
  "search_totals": {
-  "디올 몽테뉴": 68,
-  "디올 30 몽테뉴": 43
+  "디올 몽테뉴": 69,
+  "디올 30 몽테뉴": 44
  },
- "fetched": 111,
- "unique": 68,
+ "fetched": 113,
+ "unique": 69,
  "kept": 17,
  "used_for_stats": 15,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 51,
+ "dropped": 52,
  "stats": {
   "count": 15,
   "count_before_iqr": 15,
   "median": 1500000,
-  "mean": 1514667,
+  "mean": 1488000,
   "p25": 900000,
-  "p75": 2200000,
+  "p75": 1950000,
   "min": 550000,
   "max": 2600000
  },
  "listings": [
+  {
+   "pid": 445530215,
+   "title": "디올 몽테뉴 이스트웨스트 라떼 카스프킨백",
+   "price": 2600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T09:37:13Z",
+   "url": "https://m.bunjang.co.kr/products/445530215",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458289274,
    "title": "디올 몽테뉴 버킷햇 M사이즈 K",
@@ -67,17 +78,6 @@
    "updated_at": "2026-11-30T07:47:58Z",
    "url": "https://m.bunjang.co.kr/products/327518902",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445530215,
-   "title": "디올 몽테뉴 이스트웨스트 라떼 카스프킨백",
-   "price": 2600000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T20:23:44Z",
-   "url": "https://m.bunjang.co.kr/products/445530215",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -202,7 +202,7 @@
   {
    "pid": 401743085,
    "title": "백화점정품) 디올 몽테인(몽테뉴) 2way 벨트백, 클라우드블루",
-   "price": 2200000,
+   "price": 1800000,
    "status": "SELLING",
    "updated_at": "2026-04-15T05:28:56Z",
    "url": "https://m.bunjang.co.kr/products/401743085",
@@ -224,5 +224,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-12T06:39:03+09:00"
+ "collected_at": "2026-12-13T06:37:22+09:00"
 }

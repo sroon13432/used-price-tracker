@@ -8,30 +8,54 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 51,
+ "kept": 52,
  "used_for_stats": 46,
- "excluded_new": 5,
+ "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 69,
+ "dropped": 68,
  "stats": {
   "count": 46,
   "count_before_iqr": 46,
   "median": 422765,
-  "mean": 435229,
+  "mean": 427621,
   "p25": 257500,
-  "p75": 597500,
+  "p75": 574250,
   "min": 120000,
   "max": 780000
  },
  "listings": [
   {
-   "pid": 376227509,
-   "title": "끌로에 우디백 스몰 브라운",
-   "price": 780000,
+   "pid": 227105002,
+   "title": "(새상품)끌로에 우디 로렌 스니커즈/245",
+   "price": 599500,
    "status": "SELLING",
-   "updated_at": "2026-12-11T15:07:58Z",
-   "url": "https://m.bunjang.co.kr/products/376227509",
-   "favorites": 9,
+   "updated_at": "2026-12-12T11:44:29Z",
+   "url": "https://m.bunjang.co.kr/products/227105002",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 415912791,
+   "title": "끌로에 우디 플랫 뮬 화이트 230사이즈",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T10:12:33Z",
+   "url": "https://m.bunjang.co.kr/products/415912791",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376794806,
+   "title": "끌로에 우디백 미듐",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T00:10:06Z",
+   "url": "https://m.bunjang.co.kr/products/376794806",
+   "favorites": 33,
    "tags": [],
    "condition": "중고"
   },
@@ -54,17 +78,6 @@
    "updated_at": "2026-12-10T12:59:45Z",
    "url": "https://m.bunjang.co.kr/products/457933425",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415912791,
-   "title": "끌로에 우디 플랫 뮬 화이트 230사이즈",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T10:03:05Z",
-   "url": "https://m.bunjang.co.kr/products/415912791",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -598,5 +611,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:57:24+09:00"
+ "collected_at": "2026-12-13T06:56:30+09:00"
 }

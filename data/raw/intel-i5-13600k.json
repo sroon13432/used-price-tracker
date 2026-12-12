@@ -8,9 +8,9 @@
  "search_totals": {
   "13600K": 125,
   "i5 13600K": 14,
-  "인텔 13600K": 97
+  "인텔 13600K": 98
  },
- "fetched": 231,
+ "fetched": 226,
  "unique": 123,
  "kept": 8,
  "used_for_stats": 8,
@@ -20,25 +20,23 @@
  "stats": {
   "count": 8,
   "count_before_iqr": 8,
-  "median": 270000,
-  "mean": 298875,
-  "p25": 234750,
-  "p75": 382500,
+  "median": 305000,
+  "mean": 327750,
+  "p25": 237500,
+  "p75": 424000,
   "min": 210000,
-  "max": 432000
+  "max": 480000
  },
  "listings": [
   {
-   "pid": 458126756,
-   "title": "보증 28.6) i5 13600K 민트급 CPU 팝니다",
-   "price": 249000,
+   "pid": 459018623,
+   "title": "판매] i5-13600KF + ASUS B660M-K D4 + 삼성 DDR4 32GB 세트",
+   "price": 480000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T14:49:53Z",
-   "url": "https://m.bunjang.co.kr/products/458126756",
-   "favorites": 5,
-   "tags": [
-    "AS/보증"
-   ],
+   "updated_at": "2026-12-12T14:37:53Z",
+   "url": "https://m.bunjang.co.kr/products/459018623",
+   "favorites": 1,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -46,9 +44,9 @@
    "title": "인텔 i5-13600KF CPU",
    "price": 230000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T02:05:39Z",
+   "updated_at": "2026-12-12T02:53:29Z",
    "url": "https://m.bunjang.co.kr/products/458030147",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -119,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:35:54+09:00"
+ "collected_at": "2026-12-13T05:39:51+09:00"
 }

@@ -4,22 +4,22 @@
   "다이치 카시트"
  ],
  "search_totals": {
-  "다이치 카시트": 32
+  "다이치 카시트": 33
  },
- "fetched": 32,
- "unique": 32,
- "kept": 10,
- "used_for_stats": 9,
+ "fetched": 33,
+ "unique": 33,
+ "kept": 11,
+ "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 22,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 180000,
-  "mean": 195333,
-  "p25": 117500,
-  "p75": 260000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 170000,
+  "mean": 190800,
+  "p25": 128750,
+  "p75": 255000,
   "min": 80000,
   "max": 383000
  },
@@ -29,20 +29,9 @@
    "title": "다이치 주니어 카시트 블랙",
    "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T09:46:57Z",
+   "updated_at": "2026-12-12T13:42:09Z",
    "url": "https://m.bunjang.co.kr/products/432465542",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 350947860,
-   "title": "다이치 퍼스트 세븐 카시트",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:33:40Z",
-   "url": "https://m.bunjang.co.kr/products/350947860",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -51,9 +40,31 @@
    "title": "다이치 블리바 바구니 카시트",
    "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T01:38:08Z",
+   "updated_at": "2026-12-12T13:22:57Z",
    "url": "https://m.bunjang.co.kr/products/459012418",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459904320,
+   "title": "다이치 블리바 360 프로 i-size 카시트 (그레이, 선바이저 이너시트 포함)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:58:17Z",
+   "url": "https://m.bunjang.co.kr/products/459904320",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 350947860,
+   "title": "다이치 퍼스트 세븐 카시트",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:38:29Z",
+   "url": "https://m.bunjang.co.kr/products/350947860",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +148,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:29:52+09:00"
+ "collected_at": "2026-12-13T06:27:47+09:00"
 }

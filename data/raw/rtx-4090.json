@@ -8,19 +8,19 @@
  "search_totals": {
   "RTX 4090": 251,
   "4090 그래픽카드": 40,
-  "지포스 4090": 6
+  "지포스 4090": 5
  },
- "fetched": 154,
- "unique": 109,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 153,
+ "unique": 110,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 103,
+ "dropped": 105,
  "stats": {
-  "count": 5,
-  "median": 4450000,
-  "mean": 4222000,
+  "count": 4,
+  "median": 4350000,
+  "mean": 4165000,
   "p25": 3460000,
   "p75": 4500000,
   "min": 3460000,
@@ -29,24 +29,24 @@
  },
  "listings": [
   {
+   "pid": 458888510,
+   "title": "GIGABYTE 지포스 RTX 4090 AERO OC D6X 24GB 팝니다.",
+   "price": 4500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T00:51:36Z",
+   "url": "https://m.bunjang.co.kr/products/458888510",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459473165,
    "title": "MSI 지포스 RTX 4090 SUPRIM X 24GB",
    "price": 4500000,
    "status": "SELLING",
    "updated_at": "2026-12-11T04:44:08Z",
    "url": "https://m.bunjang.co.kr/products/459473165",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458888510,
-   "title": "GIGABYTE 지포스 RTX 4090 AERO OC D6X 24GB 팝니다.",
-   "price": 4500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T02:52:10Z",
-   "url": "https://m.bunjang.co.kr/products/458888510",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -62,17 +62,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458868768,
-   "title": "ZOTAC GAMING 지포스 RTX 4090 AMP EXTREME AIRO D6X 24GB",
-   "price": 4450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:03:44Z",
-   "url": "https://m.bunjang.co.kr/products/458868768",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 427936614,
@@ -97,5 +86,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:34:52+09:00"
+ "collected_at": "2026-12-13T05:36:55+09:00"
 }

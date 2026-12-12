@@ -10,32 +10,65 @@
   "버츄오 넥스트": 8,
   "nespresso vertuo": 0
  },
- "fetched": 120,
+ "fetched": 119,
  "unique": 111,
- "kept": 85,
- "used_for_stats": 75,
+ "kept": 84,
+ "used_for_stats": 74,
  "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 27,
  "stats": {
-  "count": 70,
-  "count_before_iqr": 75,
-  "median": 77500,
-  "mean": 82455,
+  "count": 69,
+  "count_before_iqr": 74,
+  "median": 80000,
+  "mean": 82563,
   "p25": 55000,
-  "p75": 96250,
+  "p75": 95000,
   "min": 40000,
   "max": 180000
  },
  "listings": [
   {
+   "pid": 456189806,
+   "title": "NESPRESSO 네스프레소 버츄오 플러스 화이트",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T17:53:43Z",
+   "url": "https://m.bunjang.co.kr/products/456189806",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455098611,
    "title": "네스프레소 버츄오 팝 핑크",
    "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T15:26:14Z",
+   "updated_at": "2026-12-12T16:48:32Z",
    "url": "https://m.bunjang.co.kr/products/455098611",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 366876068,
+   "title": "네스프레소 버츄오 플러스 커피머신 실버",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:01:18Z",
+   "url": "https://m.bunjang.co.kr/products/366876068",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 426566892,
+   "title": "네스프레소 버츄오 플러스 GCB2 화이트 커피머신",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:01:14Z",
+   "url": "https://m.bunjang.co.kr/products/426566892",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -130,17 +163,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457765194,
-   "title": "네스프레소 버츄오 더블 에스프레소 돌체 스쿠로 캡슐",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T04:24:34Z",
-   "url": "https://m.bunjang.co.kr/products/457765194",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457703166,
    "title": "네스프레소 버츄오 팝 커피머신",
    "price": 50000,
@@ -159,39 +181,6 @@
    "updated_at": "2026-12-05T11:07:35Z",
    "url": "https://m.bunjang.co.kr/products/457485436",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456189806,
-   "title": "NESPRESSO 네스프레소 버츄오 플러스 화이트",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T09:19:33Z",
-   "url": "https://m.bunjang.co.kr/products/456189806",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 366876068,
-   "title": "네스프레소 버츄오 플러스 커피머신 실버",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T04:09:09Z",
-   "url": "https://m.bunjang.co.kr/products/366876068",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 426566892,
-   "title": "네스프레소 버츄오 플러스 GCB2 화이트 커피머신",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T04:09:05Z",
-   "url": "https://m.bunjang.co.kr/products/426566892",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -323,7 +312,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-15T01:39:07Z",
    "url": "https://m.bunjang.co.kr/products/354693078",
-   "favorites": 20,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -986,5 +975,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:53:06+09:00"
+ "collected_at": "2026-12-13T05:54:19+09:00"
 }

@@ -5,27 +5,49 @@
   "타이틀리스트 GT2 드라이버"
  ],
  "search_totals": {
-  "타이틀리스트 GT2": 137,
-  "타이틀리스트 GT2 드라이버": 70
+  "타이틀리스트 GT2": 136,
+  "타이틀리스트 GT2 드라이버": 69
  },
- "fetched": 190,
- "unique": 127,
- "kept": 66,
- "used_for_stats": 61,
+ "fetched": 189,
+ "unique": 126,
+ "kept": 67,
+ "used_for_stats": 62,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 59,
  "stats": {
-  "count": 60,
-  "count_before_iqr": 61,
+  "count": 61,
+  "count_before_iqr": 62,
   "median": 450000,
-  "mean": 475217,
-  "p25": 395000,
-  "p75": 587500,
+  "mean": 473164,
+  "p25": 392500,
+  "p75": 585000,
   "min": 275000,
   "max": 770000
  },
  "listings": [
+  {
+   "pid": 379781403,
+   "title": "타이틀리스트 GT2 드라이버 10도",
+   "price": 530000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T07:47:49Z",
+   "url": "https://m.bunjang.co.kr/products/379781403",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459828622,
+   "title": "타이틀리스트 GT2 9도 커버없음",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T04:57:22Z",
+   "url": "https://m.bunjang.co.kr/products/459828622",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459562016,
    "title": "타이틀리스트 GT2 10.0도 드라이버 헤드",
@@ -66,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T07:16:52Z",
    "url": "https://m.bunjang.co.kr/products/459226593",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -78,17 +100,6 @@
    "updated_at": "2026-12-10T07:16:06Z",
    "url": "https://m.bunjang.co.kr/products/459226375",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 379781403,
-   "title": "타이틀리스트 GT2 드라이버 10도",
-   "price": 530000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T12:08:02Z",
-   "url": "https://m.bunjang.co.kr/products/379781403",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -178,7 +189,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T10:43:51Z",
    "url": "https://m.bunjang.co.kr/products/451566948",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -763,5 +774,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:25:16+09:00"
+ "collected_at": "2026-12-13T06:23:00+09:00"
 }

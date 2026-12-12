@@ -5,27 +5,49 @@
   "소니 FE 85mm F1.8"
  ],
  "search_totals": {
-  "소니 85mm 1.8": 34,
-  "소니 FE 85mm F1.8": 17
+  "소니 85mm 1.8": 39,
+  "소니 FE 85mm F1.8": 20
  },
- "fetched": 51,
- "unique": 34,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 59,
+ "unique": 39,
+ "kept": 8,
+ "used_for_stats": 7,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 31,
  "stats": {
-  "count": 5,
-  "median": 459000,
-  "mean": 446200,
-  "p25": 400000,
-  "p75": 480000,
-  "min": 400000,
-  "max": 480000,
-  "small_sample": true
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 415000,
+  "mean": 417286,
+  "p25": 370000,
+  "p75": 477000,
+  "min": 340000,
+  "max": 480000
  },
  "listings": [
+  {
+   "pid": 458553861,
+   "title": "소니 FE 85mm F1.8 렌즈 A급",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:35:04Z",
+   "url": "https://m.bunjang.co.kr/products/458553861",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459794172,
+   "title": "삼양 FE 85mm F1.8P 소니용 렌즈",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T03:02:10Z",
+   "url": "https://m.bunjang.co.kr/products/459794172",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 432774160,
    "title": "[소니] FE85mm f1.8 풀프레임용 렌즈팝니다.",
@@ -40,11 +62,11 @@
   {
    "pid": 459447123,
    "title": "소니 SEL85F18 FE 85mm F1.8 렌즈",
-   "price": 400000,
+   "price": 380000,
    "status": "SELLING",
    "updated_at": "2026-12-11T02:47:10Z",
    "url": "https://m.bunjang.co.kr/products/459447123",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +117,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-12T06:11:27+09:00"
+ "collected_at": "2026-12-13T06:13:27+09:00"
 }

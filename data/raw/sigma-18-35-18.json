@@ -5,23 +5,23 @@
   "시그마 18-35mm F1.8"
  ],
  "search_totals": {
-  "시그마 18-35": 19,
-  "시그마 18-35mm F1.8": 10
+  "시그마 18-35": 20,
+  "시그마 18-35mm F1.8": 11
  },
- "fetched": 29,
- "unique": 19,
- "kept": 8,
- "used_for_stats": 6,
+ "fetched": 31,
+ "unique": 20,
+ "kept": 9,
+ "used_for_stats": 7,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 525000,
-  "mean": 525333,
-  "p25": 483750,
-  "p75": 574250,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 510000,
+  "mean": 516000,
+  "p25": 480000,
+  "p75": 570000,
   "min": 450000,
   "max": 587000
  },
@@ -29,11 +29,22 @@
   {
    "pid": 440282407,
    "title": "시그마 아트 UFO 18-35mm f1.8",
-   "price": 540000,
+   "price": 520000,
    "status": "SELLING",
-   "updated_at": "2026-12-08T10:20:12Z",
+   "updated_at": "2026-12-12T12:17:06Z",
    "url": "https://m.bunjang.co.kr/products/440282407",
    "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459861264,
+   "title": "시그마 18-35mm f1.8 렌즈 (ufo 렌즈)",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T06:40:45Z",
+   "url": "https://m.bunjang.co.kr/products/459861264",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -119,5 +130,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:52:49+09:00"
+ "collected_at": "2026-12-13T06:51:42+09:00"
 }

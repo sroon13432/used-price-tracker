@@ -5,25 +5,25 @@
   "소니 MDR-7506"
  ],
  "search_totals": {
-  "소니 7506": 10,
-  "소니 MDR-7506": 10
+  "소니 7506": 11,
+  "소니 MDR-7506": 11
  },
- "fetched": 20,
- "unique": 10,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 22,
+ "unique": 11,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 5,
-  "median": 90000,
-  "mean": 85000,
-  "p25": 60000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 92500,
+  "mean": 86667,
+  "p25": 71250,
   "p75": 100000,
   "min": 60000,
-  "max": 100000,
-  "small_sample": true
+  "max": 100000
  },
  "listings": [
   {
@@ -33,7 +33,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T09:03:24Z",
    "url": "https://m.bunjang.co.kr/products/457897807",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -73,6 +73,17 @@
    "condition": "중고"
   },
   {
+   "pid": 442151561,
+   "title": "Sony 소니 MDR-7506 헤드셋 해외직구12일",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-10-22T08:10:32Z",
+   "url": "https://m.bunjang.co.kr/products/442151561",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 426675569,
    "title": "소니 스튜디오 모니터링 헤드폰 MDR-7506",
    "price": 100000,
@@ -95,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:16:02+09:00"
+ "collected_at": "2026-12-13T06:13:27+09:00"
 }

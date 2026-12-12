@@ -9,19 +9,19 @@
  "fetched": 22,
  "unique": 22,
  "kept": 17,
- "used_for_stats": 15,
- "excluded_new": 2,
+ "used_for_stats": 14,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
-  "median": 1050000,
-  "mean": 1059200,
-  "p25": 930000,
+  "count": 14,
+  "count_before_iqr": 14,
+  "median": 1075000,
+  "mean": 1063429,
+  "p25": 922500,
   "p75": 1200000,
   "min": 850000,
-  "max": 1350000
+  "max": 1300000
  },
  "listings": [
   {
@@ -29,18 +29,31 @@
    "title": "가민 피닉스8 아몰레드 47mm",
    "price": 900000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T11:39:22Z",
+   "updated_at": "2026-12-12T10:15:01Z",
    "url": "https://m.bunjang.co.kr/products/459587100",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
+   "pid": 459823748,
+   "title": "가민 피닉스 8 아몰레드 사파이어 에디션 티타늄 새상품",
+   "price": 1250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T04:41:13Z",
+   "url": "https://m.bunjang.co.kr/products/459823748",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 448917913,
    "title": "보증기간남음) 가민 피닉스 솔라 8 티타늄 블랙 47mm",
-   "price": 1350000,
+   "price": 1300000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T04:00:00Z",
+   "updated_at": "2026-12-12T04:00:00Z",
    "url": "https://m.bunjang.co.kr/products/448917913",
    "favorites": 4,
    "tags": [
@@ -81,19 +94,6 @@
    "url": "https://m.bunjang.co.kr/products/457719781",
    "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457511816,
-   "title": "[급처] 가민 피닉스 8 솔라 사파이어, 카본 그레이, 47mm",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T00:36:25Z",
-   "url": "https://m.bunjang.co.kr/products/457511816",
-   "favorites": 5,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -225,5 +225,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-12T06:43:38+09:00"
+ "collected_at": "2026-12-13T06:42:08+09:00"
 }

@@ -19,20 +19,31 @@
   "count": 8,
   "count_before_iqr": 8,
   "median": 257000,
-  "mean": 268000,
+  "mean": 266500,
   "p25": 242500,
   "p75": 292500,
-  "min": 240000,
+  "min": 228000,
   "max": 330000
  },
  "listings": [
   {
    "pid": 458801496,
    "title": "SK하이닉스 플래티넘 P41 SSD 1TB PCIe NVMe M.2",
-   "price": 240000,
+   "price": 228000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T05:44:05Z",
+   "updated_at": "2026-12-12T05:59:17Z",
    "url": "https://m.bunjang.co.kr/products/458801496",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456431954,
+   "title": "SK하이닉스 Platinum P41 SSD 1TB 총30시간미만",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T23:46:09Z",
+   "url": "https://m.bunjang.co.kr/products/456431954",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -44,18 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T17:01:54Z",
    "url": "https://m.bunjang.co.kr/products/458908382",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456431954,
-   "title": "SK하이닉스 Platinum P41 SSD 1TB",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:35:58Z",
-   "url": "https://m.bunjang.co.kr/products/456431954",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -101,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-28T02:33:57Z",
    "url": "https://m.bunjang.co.kr/products/437940624",
-   "favorites": 23,
+   "favorites": 24,
    "tags": [],
    "condition": "중고"
   },
@@ -117,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:06:52+09:00"
+ "collected_at": "2026-12-13T06:08:40+09:00"
 }

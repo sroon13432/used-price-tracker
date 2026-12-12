@@ -6,28 +6,63 @@
   "인텔 13700K"
  ],
  "search_totals": {
-  "13700K": 150,
+  "13700K": 151,
   "i7 13700K": 29,
-  "인텔 13700K": 127
+  "인텔 13700K": 126
  },
  "fetched": 269,
- "unique": 137,
- "kept": 13,
- "used_for_stats": 12,
+ "unique": 143,
+ "kept": 14,
+ "used_for_stats": 13,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 124,
+ "dropped": 129,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 340000,
-  "mean": 357833,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 330000,
+  "mean": 353385,
   "p25": 300000,
-  "p75": 417500,
+  "p75": 405000,
   "min": 275000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 460051342,
+   "title": "i7-13700K CPU",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T17:21:41Z",
+   "url": "https://m.bunjang.co.kr/products/460051342",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457760193,
+   "title": "보증 28.2)   i7 13세대 13700k",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T17:01:06Z",
+   "url": "https://m.bunjang.co.kr/products/457760193",
+   "favorites": 1,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 457781886,
+   "title": "인텔 코어 i7-13700KF와 슬림쿨러 셋트 팝니다  배송비포함",
+   "price": 275000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T22:55:24Z",
+   "url": "https://m.bunjang.co.kr/products/457781886",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 439098691,
    "title": "인텔 코어 i7 13700KF",
@@ -48,19 +83,6 @@
    "url": "https://m.bunjang.co.kr/products/459515538",
    "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457760193,
-   "title": "보증 28.2)   i7 13세대 13700k",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:41:48Z",
-   "url": "https://m.bunjang.co.kr/products/457760193",
-   "favorites": 0,
-   "tags": [
-    "AS/보증"
-   ],
    "condition": "중고"
   },
   {
@@ -94,17 +116,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T09:51:08Z",
    "url": "https://m.bunjang.co.kr/products/456574083",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457781886,
-   "title": "인텔 코어 i7-13700KF 슬림쿨러 배송비포함 판매합니다.",
-   "price": 275000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T05:03:39Z",
-   "url": "https://m.bunjang.co.kr/products/457781886",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -140,7 +151,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-29T18:54:18Z",
    "url": "https://m.bunjang.co.kr/products/430020763",
-   "favorites": 17,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -180,5 +191,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:35:54+09:00"
+ "collected_at": "2026-12-13T05:39:51+09:00"
 }

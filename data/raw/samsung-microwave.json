@@ -4,26 +4,48 @@
   "삼성 전자레인지"
  ],
  "search_totals": {
-  "삼성 전자레인지": 33
+  "삼성 전자레인지": 32
  },
- "fetched": 33,
- "unique": 33,
- "kept": 23,
- "used_for_stats": 22,
+ "fetched": 32,
+ "unique": 32,
+ "kept": 24,
+ "used_for_stats": 23,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 10,
+ "dropped": 8,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 22,
-  "median": 55000,
-  "mean": 71200,
+  "count": 20,
+  "count_before_iqr": 23,
+  "median": 54950,
+  "mean": 70140,
   "p25": 50000,
-  "p75": 90000,
+  "p75": 89000,
   "min": 49000,
   "max": 128000
  },
  "listings": [
+  {
+   "pid": 459773285,
+   "title": "삼성전자 전자레인지 / SK매직 전자레인지",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T12:55:11Z",
+   "url": "https://m.bunjang.co.kr/products/459773285",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456447158,
+   "title": "삼성전자 전자레인지 23L MS23C3535AK",
+   "price": 128000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T04:48:14Z",
+   "url": "https://m.bunjang.co.kr/products/456447158",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459595374,
    "title": "[1994년식 레트로] 삼성 바이오 전자레인지 간단큐 RE-410B (촬영소품 빈티지)",
@@ -42,17 +64,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T11:35:07Z",
    "url": "https://m.bunjang.co.kr/products/441166631",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456447158,
-   "title": "삼성전자 전자레인지 23L MS23C3535AK",
-   "price": 128000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:29:12Z",
-   "url": "https://m.bunjang.co.kr/products/456447158",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -99,7 +110,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-19T02:46:00Z",
    "url": "https://m.bunjang.co.kr/products/450444536",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -285,5 +296,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:16:02+09:00"
+ "collected_at": "2026-12-13T06:18:14+09:00"
 }

@@ -18,10 +18,10 @@
  "stats": {
   "count": 6,
   "count_before_iqr": 6,
-  "median": 103000,
-  "mean": 93833,
+  "median": 102000,
+  "mean": 92333,
   "p25": 47500,
-  "p75": 125250,
+  "p75": 120000,
   "min": 40000,
   "max": 150000
  },
@@ -29,10 +29,21 @@
   {
    "pid": 457136191,
    "title": "콜맨 파이어사이드 체어세트",
-   "price": 117000,
+   "price": 108000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T15:36:11Z",
+   "updated_at": "2026-12-12T17:05:54Z",
    "url": "https://m.bunjang.co.kr/products/457136191",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443345889,
+   "title": "콜맨 오버사이즈 쿼드체어",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:09:28Z",
+   "url": "https://m.bunjang.co.kr/products/443345889",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-11T08:13:43Z",
    "url": "https://m.bunjang.co.kr/products/456189105",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443345889,
-   "title": "콜맨 오버사이즈 쿼드체어",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T02:35:16Z",
-   "url": "https://m.bunjang.co.kr/products/443345889",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:52:49+09:00"
+ "collected_at": "2026-12-13T06:51:42+09:00"
 }

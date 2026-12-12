@@ -8,26 +8,37 @@
  "search_totals": {
   "RX 9060 XT": 220,
   "9060xt": 242,
-  "라데온 9060": 13
+  "라데온 9060": 14
  },
- "fetched": 253,
- "unique": 125,
- "kept": 14,
- "used_for_stats": 11,
+ "fetched": 254,
+ "unique": 131,
+ "kept": 15,
+ "used_for_stats": 12,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 111,
+ "dropped": 116,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 700000,
-  "mean": 653636,
-  "p25": 530000,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 680000,
+  "mean": 653333,
+  "p25": 560000,
   "p75": 720000,
   "min": 450000,
   "max": 830000
  },
  "listings": [
+  {
+   "pid": 396537784,
+   "title": "Sapphire Pure 9060xt 16g",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:15:37Z",
+   "url": "https://m.bunjang.co.kr/products/396537784",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459574313,
    "title": "9060xt 16g",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T10:55:28Z",
    "url": "https://m.bunjang.co.kr/products/459574313",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T06:30:09Z",
    "url": "https://m.bunjang.co.kr/products/459501914",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -141,7 +152,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-28T07:15:14Z",
    "url": "https://m.bunjang.co.kr/products/443832403",
-   "favorites": 13,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -152,7 +163,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-17T12:46:06Z",
    "url": "https://m.bunjang.co.kr/products/440893596",
-   "favorites": 34,
+   "favorites": 35,
    "tags": [],
    "condition": "중고"
   },
@@ -190,5 +201,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:48:30+09:00"
+ "collected_at": "2026-12-13T05:49:32+09:00"
 }

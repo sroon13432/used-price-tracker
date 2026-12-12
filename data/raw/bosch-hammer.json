@@ -5,27 +5,49 @@
   "보쉬 함마드릴"
  ],
  "search_totals": {
-  "보쉬 함마": 138,
-  "보쉬 함마드릴": 133
+  "보쉬 함마": 135,
+  "보쉬 함마드릴": 130
  },
  "fetched": 240,
- "unique": 124,
+ "unique": 123,
  "kept": 90,
  "used_for_stats": 89,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 34,
+ "dropped": 33,
  "stats": {
   "count": 89,
   "count_before_iqr": 89,
   "median": 160000,
-  "mean": 166034,
-  "p25": 102500,
+  "mean": 165472,
+  "p25": 100000,
   "p75": 205000,
   "min": 40000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 458138048,
+   "title": "보쉬 함마드릴",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:43:23Z",
+   "url": "https://m.bunjang.co.kr/products/458138048",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414364596,
+   "title": "보쉬 유선 함마드릴 GBH 2-26 RE no.74",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T05:28:34Z",
+   "url": "https://m.bunjang.co.kr/products/414364596",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 419684150,
    "title": "보쉬 유선 함마드릴 GBH 5-38 X no.76G",
@@ -62,7 +84,7 @@
   {
    "pid": 431078308,
    "title": "보쉬 3모드 함마드릴",
-   "price": 120000,
+   "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-09T09:43:26Z",
    "url": "https://m.bunjang.co.kr/products/431078308",
@@ -130,7 +152,7 @@
   {
    "pid": 443478331,
    "title": "보쉬 GSH 5 CE 함마드릴",
-   "price": 150000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-12-07T23:31:36Z",
    "url": "https://m.bunjang.co.kr/products/443478331",
@@ -179,17 +201,6 @@
    "updated_at": "2026-12-06T23:07:22Z",
    "url": "https://m.bunjang.co.kr/products/424940272",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458138048,
-   "title": "보쉬 함마드릴",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T17:53:07Z",
-   "url": "https://m.bunjang.co.kr/products/458138048",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -722,17 +733,6 @@
    "condition": "중고"
   },
   {
-   "pid": 414364596,
-   "title": "보쉬 유선 함마드릴 GBH 2-26 RE no.74",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-09-17T11:48:44Z",
-   "url": "https://m.bunjang.co.kr/products/414364596",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 432531741,
    "title": "보쉬함마드릴",
    "price": 110000,
@@ -1063,5 +1063,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:57:24+09:00"
+ "collected_at": "2026-12-13T06:56:30+09:00"
 }

@@ -5,22 +5,22 @@
   "아이맥 M4 24인치"
  ],
  "search_totals": {
-  "아이맥 M4": 66,
+  "아이맥 M4": 63,
   "아이맥 M4 24인치": 26
  },
- "fetched": 93,
- "unique": 51,
+ "fetched": 89,
+ "unique": 49,
  "kept": 25,
  "used_for_stats": 20,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 24,
  "stats": {
   "count": 20,
   "count_before_iqr": 20,
-  "median": 1775000,
-  "mean": 1724462,
-  "p25": 1538187,
+  "median": 1692500,
+  "mean": 1707212,
+  "p25": 1508562,
   "p75": 1900000,
   "min": 1000000,
   "max": 2270000
@@ -99,6 +99,17 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 453940054,
+   "title": "애플 아이맥 M4 실버",
+   "price": 1455000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T09:02:03Z",
+   "url": "https://m.bunjang.co.kr/products/453940054",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 457732421,
@@ -226,17 +237,6 @@
    "condition": "중고"
   },
   {
-   "pid": 443002237,
-   "title": "애플 아이맥 imac m4 판매",
-   "price": 1800000,
-   "status": "SELLING",
-   "updated_at": "2026-10-25T09:28:36Z",
-   "url": "https://m.bunjang.co.kr/products/443002237",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 442365199,
    "title": "애플 아이맥 M4 24인치 민트 색상 판매합니다",
    "price": 2270000,
@@ -314,5 +314,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:02:16+09:00"
+ "collected_at": "2026-12-13T06:03:52+09:00"
 }

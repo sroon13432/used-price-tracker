@@ -6,53 +6,392 @@
   "S24U"
  ],
  "search_totals": {
-  "갤럭시 S24 울트라": 1206,
-  "Galaxy S24 Ultra": 1206,
-  "S24U": 645
+  "갤럭시 S24 울트라": 1209,
+  "Galaxy S24 Ultra": 1209,
+  "S24U": 649
  },
  "fetched": 360,
- "unique": 224,
- "kept": 88,
- "used_for_stats": 43,
- "excluded_new": 3,
- "excluded_variant": 42,
- "dropped": 136,
+ "unique": 226,
+ "kept": 91,
+ "used_for_stats": 48,
+ "excluded_new": 2,
+ "excluded_variant": 41,
+ "dropped": 135,
  "stats": {
-  "count": 43,
-  "count_before_iqr": 43,
-  "median": 690000,
-  "mean": 699035,
-  "p25": 610000,
-  "p75": 841000,
+  "count": 48,
+  "count_before_iqr": 48,
+  "median": 695000,
+  "mean": 701594,
+  "p25": 640000,
+  "p75": 809375,
   "min": 509000,
   "max": 900000
  },
  "listings": [
   {
-   "pid": 378588628,
-   "title": "삼성갤럭시 S24울트라 자급제 512 미사용품",
-   "price": 1090000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T20:04:10Z",
-   "url": "https://m.bunjang.co.kr/products/378588628",
-   "favorites": 17,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 315302300,
    "title": "삼성갤럭시 S24울트라 1테라 자급제 미사용품",
    "price": 1190000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T20:03:17Z",
+   "updated_at": "2026-12-12T20:01:06Z",
    "url": "https://m.bunjang.co.kr/products/315302300",
    "favorites": 23,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 453714918,
+   "title": "갤럭시 S24 울트라 256 티타늄 그레이",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T17:42:50Z",
+   "url": "https://m.bunjang.co.kr/products/453714918",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458839845,
+   "title": "갤럭시S24 울트라 256GB 올갈이",
+   "price": 730000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T17:35:40Z",
+   "url": "https://m.bunjang.co.kr/products/458839845",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459992955,
+   "title": "[한정판 티타늄 블루] 갤럭시 S24 울트라 1TB",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T13:44:45Z",
+   "url": "https://m.bunjang.co.kr/products/459992955",
+   "favorites": 2,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 459904110,
+   "title": "갤럭시S24울트라 정상해지 깨끗한A급(잔상.번인등 불량없이 깔끔함^^!)1년5개월사용^^!",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T12:15:21Z",
+   "url": "https://m.bunjang.co.kr/products/459904110",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452506041,
+   "title": "갤럭시S24울트라 512 S급",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T11:18:25Z",
+   "url": "https://m.bunjang.co.kr/products/452506041",
+   "favorites": 0,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 456638384,
+   "title": "삼성 갤럭시 S24 울트라 자급제 1테라 티타늄 그레이",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T11:07:13Z",
+   "url": "https://m.bunjang.co.kr/products/456638384",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449614551,
+   "title": "갤럭시S24울트라 256GB 티타늄그레이 S급/즉시사용",
+   "price": 722000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T11:05:43Z",
+   "url": "https://m.bunjang.co.kr/products/449614551",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459936472,
+   "title": "갤럭시 S24 울트라 (S928) 256기가 그레이 S급 팝니다.",
+   "price": 785000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T10:36:45Z",
+   "url": "https://m.bunjang.co.kr/products/459936472",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459899909,
+   "title": "#할인가능# 갤럭시S24울트라 (S928) 256기가 그레이 무잔상 AAA급",
+   "price": 675000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:45:11Z",
+   "url": "https://m.bunjang.co.kr/products/459899909",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451250303,
+   "title": "자급제] 갤럭시 S24 울트라 1테라 블랙 1TB 공기계 정상해지 B+급",
+   "price": 695000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:31:28Z",
+   "url": "https://m.bunjang.co.kr/products/451250303",
+   "favorites": 12,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 448699169,
+   "title": "갤럭시S24울트라 512기가 블랙 (무잔상) / 1110",
+   "price": 670000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:25:51Z",
+   "url": "https://m.bunjang.co.kr/products/448699169",
+   "favorites": 7,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 450039368,
+   "title": "갤럭시S24울트라 512기가 옐로우 (S급) / 1116",
+   "price": 740000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T08:25:44Z",
+   "url": "https://m.bunjang.co.kr/products/450039368",
+   "favorites": 2,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 459883212,
+   "title": "갤럭시 S24울트라 티타늄블루 1TB",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T07:48:26Z",
+   "url": "https://m.bunjang.co.kr/products/459883212",
+   "favorites": 0,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 459871607,
+   "title": "#할인가능# 갤럭시S24울트라 (S928) 256기가 블랙 무잔상 S급",
+   "price": 695000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T07:15:37Z",
+   "url": "https://m.bunjang.co.kr/products/459871607",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459866700,
+   "title": "삼성 갤럭시 S24울트라 그레이 256GB",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T07:00:38Z",
+   "url": "https://m.bunjang.co.kr/products/459866700",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459850566,
+   "title": "갤럭시 S24울트라 512",
+   "price": 810000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T06:09:32Z",
+   "url": "https://m.bunjang.co.kr/products/459850566",
+   "favorites": 0,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 456231625,
+   "title": "삼성 갤럭시 S24 울트라 블랙 자급제 1TB (삼성케어플러스 o)",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T05:57:53Z",
+   "url": "https://m.bunjang.co.kr/products/456231625",
+   "favorites": 4,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 458562286,
+   "title": "갤럭시s24 울트라 256기가 자급제 티타늄 블랙  판매합니다",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T05:30:49Z",
+   "url": "https://m.bunjang.co.kr/products/458562286",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459831729,
+   "title": "갤럭시S24 울트라 티타늄 바이올렛",
+   "price": 690000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T05:07:19Z",
+   "url": "https://m.bunjang.co.kr/products/459831729",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455592559,
+   "title": "갤럭시 s24 울트라 512기가",
+   "price": 540000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T04:20:06Z",
+   "url": "https://m.bunjang.co.kr/products/455592559",
+   "favorites": 7,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 459815640,
+   "title": "갤럭시S24울트라 블랙 256GB 무잔상 상태좋은 중고72만팝니다",
+   "price": 720000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T04:11:28Z",
+   "url": "https://m.bunjang.co.kr/products/459815640",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459810724,
+   "title": "갤럭시S24울트라 그레이 256GB 무잔상 상태좋은 중고72만팝니다",
+   "price": 720000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T03:56:20Z",
+   "url": "https://m.bunjang.co.kr/products/459810724",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450189582,
+   "title": "갤럭시S24울트라 256GB 티타늄그레이 S급!",
+   "price": 722000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T03:17:40Z",
+   "url": "https://m.bunjang.co.kr/products/450189582",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455772980,
+   "title": "갤럭시S24울트라 256기가 바이올렛 (무잔상) / 1130",
+   "price": 510000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:59:24Z",
+   "url": "https://m.bunjang.co.kr/products/455772980",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455774300,
+   "title": "갤럭시S24울트라 512기가 블루 (무잔상) / 1130",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:59:24Z",
+   "url": "https://m.bunjang.co.kr/products/455774300",
+   "favorites": 5,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 447725034,
+   "title": "갤럭시S24울트라 512기가 블랙 (무잔상) / 1110",
+   "price": 670000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:58:55Z",
+   "url": "https://m.bunjang.co.kr/products/447725034",
+   "favorites": 15,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 447726348,
+   "title": "갤럭시S24울트라 256기가 블랙 (무잔상) / 1110",
+   "price": 640000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:58:55Z",
+   "url": "https://m.bunjang.co.kr/products/447726348",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455774494,
+   "title": "갤럭시S24울트라 512기가 블루 (무잔상) / 1130",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:58:39Z",
+   "url": "https://m.bunjang.co.kr/products/455774494",
+   "favorites": 4,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 455773234,
+   "title": "갤럭시S24울트라 256기가 바이올렛 (무잔상) / 1130",
+   "price": 510000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T02:58:39Z",
+   "url": "https://m.bunjang.co.kr/products/455773234",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458597101,
+   "title": "삼성 갤럭시 S24 울트라 512G 티타늄 바이올렛 케이스 필름",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T01:59:42Z",
+   "url": "https://m.bunjang.co.kr/products/458597101",
+   "favorites": 0,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 459776383,
+   "title": "갤럭시 S24 울트라 (S928) 256기가 그레이 S급 팝니다.",
+   "price": 785000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T01:56:12Z",
+   "url": "https://m.bunjang.co.kr/products/459776383",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457743834,
+   "title": "[카드결제환영] 갤럭시 S24 울트라 256기가 티타늄블랙(256GB)",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T00:30:50Z",
+   "url": "https://m.bunjang.co.kr/products/457743834",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 287512754,
@@ -68,24 +407,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 459648887,
-   "title": "삼성 갤럭시 S24 울트라 실버 512GB",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T15:19:11Z",
-   "url": "https://m.bunjang.co.kr/products/459648887",
-   "favorites": 0,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
    "pid": 459624860,
    "title": "갤럭시S24울트라 512GB",
    "price": 700000,
    "status": "SELLING",
    "updated_at": "2026-12-11T13:53:07Z",
    "url": "https://m.bunjang.co.kr/products/459624860",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "상위구성"
   },
@@ -96,7 +424,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T13:50:40Z",
    "url": "https://m.bunjang.co.kr/products/459623955",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -125,45 +453,12 @@
    "condition": "상위구성"
   },
   {
-   "pid": 424550215,
-   "title": "갤럭시 s24울트라 티타늄블루 1tb 올갈이",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T12:12:27Z",
-   "url": "https://m.bunjang.co.kr/products/424550215",
-   "favorites": 10,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
    "pid": 459578758,
    "title": "갤럭시S24울트라 256G 무잔상 퍼플 63140",
    "price": 530000,
    "status": "SELLING",
    "updated_at": "2026-12-11T11:09:46Z",
    "url": "https://m.bunjang.co.kr/products/459578758",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459573033,
-   "title": "갤럭시 S24 울트라 (S928) 256기가 그레이 S급 팝니다.",
-   "price": 785000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T10:51:50Z",
-   "url": "https://m.bunjang.co.kr/products/459573033",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449614551,
-   "title": "갤럭시S24울트라 256GB 티타늄그레이 S급/즉시사용",
-   "price": 722000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T10:45:51Z",
-   "url": "https://m.bunjang.co.kr/products/449614551",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -178,17 +473,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451250303,
-   "title": "자급제] 갤럭시 S24 울트라 1테라 블랙 1TB 공기계 정상해지 B+급",
-   "price": 695000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:58:30Z",
-   "url": "https://m.bunjang.co.kr/products/451250303",
-   "favorites": 11,
-   "tags": [],
-   "condition": "상위구성"
   },
   {
    "pid": 459533656,
@@ -230,7 +514,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T08:05:15Z",
    "url": "https://m.bunjang.co.kr/products/458648491",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "상위구성"
   },
@@ -257,17 +541,6 @@
    "condition": "상위구성"
   },
   {
-   "pid": 459525162,
-   "title": "갤럭시s24울트라 256기가 a급",
-   "price": 620000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T07:59:52Z",
-   "url": "https://m.bunjang.co.kr/products/459525162",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459519263,
    "title": "갤럭시S24울트라 512GB",
    "price": 700000,
@@ -279,35 +552,13 @@
    "condition": "상위구성"
   },
   {
-   "pid": 459513680,
+   "pid": 459513598,
    "title": "갤럭시S24울트라 512GB",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T07:15:44Z",
-   "url": "https://m.bunjang.co.kr/products/459513680",
+   "updated_at": "2026-12-11T07:15:17Z",
+   "url": "https://m.bunjang.co.kr/products/459513598",
    "favorites": 0,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 263653313,
-   "title": "갤럭시s24울트라 256G 512G 무잔상 상태최상 ^^",
-   "price": 740000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T06:44:10Z",
-   "url": "https://m.bunjang.co.kr/products/263653313",
-   "favorites": 11,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 455592559,
-   "title": "갤럭시 s24 울트라 512기가",
-   "price": 540000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T06:25:52Z",
-   "url": "https://m.bunjang.co.kr/products/455592559",
-   "favorites": 6,
    "tags": [],
    "condition": "상위구성"
   },
@@ -321,17 +572,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 441995710,
-   "title": "갤럭시 S24 울트라 256GB 티타늄 블랙 팝니다.",
-   "price": 532000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T06:10:47Z",
-   "url": "https://m.bunjang.co.kr/products/441995710",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 456974707,
@@ -367,17 +607,6 @@
    "condition": "상위구성"
   },
   {
-   "pid": 450189582,
-   "title": "갤럭시S24울트라 256GB 티타늄그레이 S급!",
-   "price": 722000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T05:03:34Z",
-   "url": "https://m.bunjang.co.kr/products/450189582",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459474382,
    "title": "갤럭시 S24울트라 512GB [자급제,중고폰,아이폰,갤럭시,분당폰]",
    "price": 700000,
@@ -389,59 +618,15 @@
    "condition": "상위구성"
   },
   {
-   "pid": 423890238,
-   "title": "(부산중고폰) 갤럭시s24울트라 엘로우 512기가 공기계 판매해요",
-   "price": 820000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:38:08Z",
-   "url": "https://m.bunjang.co.kr/products/423890238",
-   "favorites": 2,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 456476263,
-   "title": "(부산중고폰) 갤럭시s24울트라 그레이 256기가 상태최상 판매해요",
-   "price": 690000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:38:08Z",
-   "url": "https://m.bunjang.co.kr/products/456476263",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447141297,
-   "title": "삼성 갤럭시 S24 울트라 512GB 티타늄 그레이",
-   "price": 740000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:27:54Z",
-   "url": "https://m.bunjang.co.kr/products/447141297",
-   "favorites": 3,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 459467220,
+   "pid": 459467110,
    "title": "갤럭시S24울트라 512GB",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T04:16:45Z",
-   "url": "https://m.bunjang.co.kr/products/459467220",
+   "updated_at": "2026-12-11T04:16:12Z",
+   "url": "https://m.bunjang.co.kr/products/459467110",
    "favorites": 0,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 456638384,
-   "title": "삼성 갤럭시 S24 울트라 자급제 1테라 티타늄 그레이",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:13:06Z",
-   "url": "https://m.bunjang.co.kr/products/456638384",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 459456553,
@@ -461,20 +646,9 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T03:15:27Z",
    "url": "https://m.bunjang.co.kr/products/459453572",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 456979222,
-   "title": "갤럭시S24울트라 (S928) 256GB 그레이 무잔상 A급 - 울산중고폰",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T03:02:39Z",
-   "url": "https://m.bunjang.co.kr/products/456979222",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 445428899,
@@ -494,7 +668,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T01:35:50Z",
    "url": "https://m.bunjang.co.kr/products/458906026",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -508,28 +682,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 459424450,
-   "title": "갤럭시 S24 울트라 (S928) 256기가 그레이 S급 팝니다.",
-   "price": 785000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:33:03Z",
-   "url": "https://m.bunjang.co.kr/products/459424450",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419487009,
-   "title": "(5495)갤럭시s24울트라 512 정상해지 판매",
-   "price": 579000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T23:30:11Z",
-   "url": "https://m.bunjang.co.kr/products/419487009",
-   "favorites": 18,
-   "tags": [],
-   "condition": "상위구성"
   },
   {
    "pid": 414650124,
@@ -724,20 +876,9 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T07:29:58Z",
    "url": "https://m.bunjang.co.kr/products/459230115",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 457743834,
-   "title": "[카드결제환영] 갤럭시 S24 울트라 256기가 티타늄블랙(256GB)",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:44:45Z",
-   "url": "https://m.bunjang.co.kr/products/457743834",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 448709248,
@@ -749,17 +890,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 448699169,
-   "title": "갤럭시S24울트라 512기가 블랙 (무잔상) / 1110",
-   "price": 670000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:02:36Z",
-   "url": "https://m.bunjang.co.kr/products/448699169",
-   "favorites": 6,
-   "tags": [],
-   "condition": "상위구성"
   },
   {
    "pid": 449991264,
@@ -790,7 +920,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T12:46:41Z",
    "url": "https://m.bunjang.co.kr/products/459033960",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -847,103 +977,15 @@
    "condition": "중고"
   },
   {
-   "pid": 447725034,
-   "title": "갤럭시S24울트라 512기가 블랙 (무잔상) / 1110",
-   "price": 670000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:00:51Z",
-   "url": "https://m.bunjang.co.kr/products/447725034",
-   "favorites": 15,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 447726348,
-   "title": "갤럭시S24울트라 256기가 블랙 (무잔상) / 1110",
-   "price": 640000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:00:51Z",
-   "url": "https://m.bunjang.co.kr/products/447726348",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450039368,
-   "title": "갤럭시S24울트라 512기가 옐로우 (S급) / 1116",
-   "price": 740000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:00:35Z",
-   "url": "https://m.bunjang.co.kr/products/450039368",
-   "favorites": 2,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 455772980,
-   "title": "갤럭시S24울트라 256기가 바이올렛 (무잔상) / 1130",
-   "price": 510000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:06:34Z",
-   "url": "https://m.bunjang.co.kr/products/455772980",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455774300,
-   "title": "갤럭시S24울트라 512기가 블루 (무잔상) / 1130",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:06:34Z",
-   "url": "https://m.bunjang.co.kr/products/455774300",
-   "favorites": 5,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 455773234,
-   "title": "갤럭시S24울트라 256기가 바이올렛 (무잔상) / 1130",
-   "price": 510000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:05:45Z",
-   "url": "https://m.bunjang.co.kr/products/455773234",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455774494,
-   "title": "갤럭시S24울트라 512기가 블루 (무잔상) / 1130",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:05:45Z",
-   "url": "https://m.bunjang.co.kr/products/455774494",
-   "favorites": 4,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
    "pid": 458854329,
    "title": "갤럭시S24울트라 512G 무잔상 옐로우 64894",
    "price": 600000,
    "status": "SELLING",
    "updated_at": "2026-12-09T02:19:35Z",
    "url": "https://m.bunjang.co.kr/products/458854329",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 458839845,
-   "title": "갤럭시S24 울트라 256GB 올갈이",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T01:06:36Z",
-   "url": "https://m.bunjang.co.kr/products/458839845",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 458670690,
@@ -955,17 +997,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 458597101,
-   "title": "삼성 갤럭시 S24 울트라 512G 티타늄 바이올렛 케이스 필름",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T06:34:20Z",
-   "url": "https://m.bunjang.co.kr/products/458597101",
-   "favorites": 0,
-   "tags": [],
-   "condition": "상위구성"
   },
   {
    "pid": 458583283,
@@ -987,7 +1018,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T03:58:41Z",
    "url": "https://m.bunjang.co.kr/products/456889122",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -998,7 +1029,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T09:19:56Z",
    "url": "https://m.bunjang.co.kr/products/455341742",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "상위구성"
   },
@@ -1025,5 +1056,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:43:54+09:00"
+ "collected_at": "2026-12-13T05:44:43+09:00"
 }

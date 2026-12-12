@@ -10,24 +10,35 @@
   "4080 그래픽카드": 7,
   "지포스 4080": 5
  },
- "fetched": 121,
- "unique": 111,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 120,
+ "unique": 110,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 109,
+ "dropped": 107,
  "stats": {
-  "count": 2,
-  "median": 1725000,
-  "mean": 1725000,
-  "p25": 1650000,
+  "count": 3,
+  "median": 1650000,
+  "mean": 1583333,
+  "p25": 1300000,
   "p75": 1800000,
-  "min": 1650000,
+  "min": 1300000,
   "max": 1800000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460022266,
+   "title": "rtx 4080",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T15:24:44Z",
+   "url": "https://m.bunjang.co.kr/products/460022266",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458604311,
    "title": "ASUS ProArt GeForce RTX 4080 그래픽 카드",
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:34:52+09:00"
+ "collected_at": "2026-12-13T05:36:55+09:00"
 }

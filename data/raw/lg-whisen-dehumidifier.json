@@ -7,31 +7,42 @@
   "LG 휘센 제습기": 14
  },
  "fetched": 14,
- "unique": 13,
- "kept": 10,
- "used_for_stats": 10,
+ "unique": 14,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
+  "count": 11,
+  "count_before_iqr": 11,
   "median": 360000,
-  "mean": 335000,
-  "p25": 218750,
-  "p75": 442500,
+  "mean": 333636,
+  "p25": 225000,
+  "p75": 430000,
   "min": 155000,
   "max": 530000
  },
  "listings": [
   {
-   "pid": 459452615,
-   "title": "# LG 휘센 인버터 제습기 16리터 대용량 - 상태 좋음",
-   "price": 230000,
+   "pid": 460020873,
+   "title": "# LG 휘센 인버터 제습기 20리터 대용량- 상태 좋음",
+   "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T16:19:31Z",
-   "url": "https://m.bunjang.co.kr/products/459452615",
-   "favorites": 0,
+   "updated_at": "2026-12-12T15:19:00Z",
+   "url": "https://m.bunjang.co.kr/products/460020873",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459206189,
+   "title": "LG 휘센 오브제 컬렉션 제습기",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T06:02:43Z",
+   "url": "https://m.bunjang.co.kr/products/459206189",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T01:49:02Z",
    "url": "https://m.bunjang.co.kr/products/458848464",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -53,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T07:06:12Z",
    "url": "https://m.bunjang.co.kr/products/445144834",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -135,5 +146,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:16:02+09:00"
+ "collected_at": "2026-12-13T06:13:27+09:00"
 }

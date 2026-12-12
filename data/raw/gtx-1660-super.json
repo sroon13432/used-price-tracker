@@ -6,22 +6,22 @@
   "1660super"
  ],
  "search_totals": {
-  "GTX 1660 SUPER": 77,
+  "GTX 1660 SUPER": 80,
   "1660 슈퍼": 15,
-  "1660super": 55
+  "1660super": 57
  },
- "fetched": 148,
- "unique": 70,
- "kept": 18,
- "used_for_stats": 18,
+ "fetched": 152,
+ "unique": 71,
+ "kept": 19,
+ "used_for_stats": 19,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 52,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 18,
-  "median": 183000,
-  "mean": 180000,
+  "count": 16,
+  "count_before_iqr": 19,
+  "median": 181500,
+  "mean": 177812,
   "p25": 160000,
   "p75": 190000,
   "min": 140000,
@@ -29,13 +29,24 @@
  },
  "listings": [
   {
+   "pid": 459810476,
+   "title": "갤럭시 GTX 1660 SUPER 그래픽카드",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T03:55:15Z",
+   "url": "https://m.bunjang.co.kr/products/459810476",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 456672000,
    "title": "MSI GeForce GTX 1660super 6GB",
    "price": 160000,
    "status": "SELLING",
    "updated_at": "2026-12-10T07:33:29Z",
    "url": "https://m.bunjang.co.kr/products/456672000",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -230,5 +241,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T05:35:54+09:00"
+ "collected_at": "2026-12-13T05:36:55+09:00"
 }

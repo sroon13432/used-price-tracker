@@ -14,24 +14,35 @@
  "excluded_variant": 0,
  "dropped": 8,
  "stats": {
-  "count": 25,
+  "count": 24,
   "count_before_iqr": 30,
-  "median": 110000,
-  "mean": 117680,
-  "p25": 87500,
-  "p75": 150000,
+  "median": 109500,
+  "mean": 111667,
+  "p25": 86250,
+  "p75": 147500,
   "min": 45000,
-  "max": 261000
+  "max": 160000
  },
  "listings": [
   {
    "pid": 440200381,
    "title": "콜맨 8인용 케빈텐트 외 모두일괄 택포",
-   "price": 158000,
+   "price": 157000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T12:47:29Z",
+   "updated_at": "2026-12-12T14:27:42Z",
    "url": "https://m.bunjang.co.kr/products/440200381",
-   "favorites": 3,
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 292556162,
+   "title": "콜맨 캐빈 텐트 타프 에어메트 캠핑 풀 세트",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T09:46:36Z",
+   "url": "https://m.bunjang.co.kr/products/292556162",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -47,24 +58,13 @@
    "condition": "중고"
   },
   {
-   "pid": 292556162,
-   "title": "콜맨 캐빈 텐트 타프 에어메트 캠핑 풀 세트",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T04:49:57Z",
-   "url": "https://m.bunjang.co.kr/products/292556162",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458534065,
    "title": "콜맨 인스턴트 업 3P 스웨거 텐트",
    "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-08T02:34:19Z",
    "url": "https://m.bunjang.co.kr/products/458534065",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -407,5 +407,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-12T06:25:16+09:00"
+ "collected_at": "2026-12-13T06:27:47+09:00"
 }
