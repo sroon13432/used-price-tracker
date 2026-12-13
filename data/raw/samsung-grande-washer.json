@@ -4,32 +4,43 @@
   "삼성 그랑데 세탁기"
  ],
  "search_totals": {
-  "삼성 그랑데 세탁기": 85
+  "삼성 그랑데 세탁기": 83
  },
- "fetched": 85,
- "unique": 84,
- "kept": 43,
- "used_for_stats": 42,
+ "fetched": 83,
+ "unique": 82,
+ "kept": 42,
+ "used_for_stats": 41,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 41,
+ "dropped": 40,
  "stats": {
-  "count": 41,
-  "count_before_iqr": 42,
+  "count": 39,
+  "count_before_iqr": 41,
   "median": 350000,
-  "mean": 360073,
-  "p25": 237000,
-  "p75": 440000,
+  "mean": 346359,
+  "p25": 234000,
+  "p75": 400000,
   "min": 150000,
-  "max": 750000
+  "max": 670000
  },
  "listings": [
+  {
+   "pid": 397475379,
+   "title": "삼성 화이트 드럼세탁기 12kg",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T06:12:21Z",
+   "url": "https://m.bunjang.co.kr/products/397475379",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459205667,
    "title": "(배송설치가능) 2025년식 삼성 그랑데 21kg 드럼세탁기 판매",
    "price": 500000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T03:51:18Z",
+   "updated_at": "2026-12-12T23:52:47Z",
    "url": "https://m.bunjang.co.kr/products/459205667",
    "favorites": 0,
    "tags": [],
@@ -42,17 +53,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T21:34:21Z",
    "url": "https://m.bunjang.co.kr/products/458149731",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458897025,
-   "title": "삼성전자 비스포크 그랑데 AI 세탁기 WF21CB6650BW",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T05:20:09Z",
-   "url": "https://m.bunjang.co.kr/products/458897025",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -95,7 +95,7 @@
   {
    "pid": 452592581,
    "title": "삼성 그랑데 통버블 19kg 세탁기 (21년형)",
-   "price": 210000,
+   "price": 205000,
    "status": "SELLING",
    "updated_at": "2026-11-26T10:22:43Z",
    "url": "https://m.bunjang.co.kr/products/452592581",
@@ -154,7 +154,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-12T19:33:09Z",
    "url": "https://m.bunjang.co.kr/products/439637357",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -243,17 +243,6 @@
    "updated_at": "2026-09-05T13:10:29Z",
    "url": "https://m.bunjang.co.kr/products/429178830",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 397475379,
-   "title": "삼성 화이트 드럼세탁기 12kg",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-08-28T06:28:40Z",
-   "url": "https://m.bunjang.co.kr/products/397475379",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -440,7 +429,7 @@
    "status": "SELLING",
    "updated_at": "2026-02-15T08:09:38Z",
    "url": "https://m.bunjang.co.kr/products/389401585",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -451,7 +440,7 @@
    "status": "SELLING",
    "updated_at": "2026-01-28T07:04:53Z",
    "url": "https://m.bunjang.co.kr/products/384044246",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -502,5 +491,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-13T06:18:14+09:00"
+ "collected_at": "2026-12-14T06:14:58+09:00"
 }

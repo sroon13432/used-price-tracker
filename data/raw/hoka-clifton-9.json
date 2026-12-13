@@ -10,7 +10,7 @@
   "클리프톤 9": 64,
   "hoka clifton 9": 3
  },
- "fetched": 130,
+ "fetched": 131,
  "unique": 65,
  "kept": 60,
  "used_for_stats": 57,
@@ -18,20 +18,42 @@
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 56,
+  "count": 57,
   "count_before_iqr": 57,
   "median": 85000,
-  "mean": 94025,
-  "p25": 68000,
-  "p75": 117250,
+  "mean": 96867,
+  "p25": 67000,
+  "p75": 127500,
   "min": 40000,
-  "max": 180000
+  "max": 210000
  },
  "listings": [
   {
+   "pid": 460335170,
+   "title": "호카 클리프톤 9 와이드 (2E) 올블랙 270",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T11:01:08Z",
+   "url": "https://m.bunjang.co.kr/products/460335170",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457366848,
+   "title": "새사품)호카 클리프톤9 260",
+   "price": 68000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T10:04:38Z",
+   "url": "https://m.bunjang.co.kr/products/457366848",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455189442,
    "title": "호카 클리프톤9 마라톤 275미리",
-   "price": 70000,
+   "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-12T12:39:41Z",
    "url": "https://m.bunjang.co.kr/products/455189442",
@@ -46,17 +68,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T04:46:59Z",
    "url": "https://m.bunjang.co.kr/products/411892496",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457366848,
-   "title": "새사품)호카 클리프톤9 260",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T17:02:08Z",
-   "url": "https://m.bunjang.co.kr/products/457366848",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -515,17 +526,6 @@
    "condition": "중고"
   },
   {
-   "pid": 431379411,
-   "title": "호카 클리프톤9 블루 275 사이즈",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-09-13T08:48:19Z",
-   "url": "https://m.bunjang.co.kr/products/431379411",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 430303206,
    "title": "호카 오네오네 클리프톤 9 라이트블루",
    "price": 85000,
@@ -695,5 +695,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:59:05+09:00"
+ "collected_at": "2026-12-14T05:55:43+09:00"
 }

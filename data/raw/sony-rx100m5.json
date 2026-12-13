@@ -5,20 +5,20 @@
   "소니 RX100 Mark V"
  ],
  "search_totals": {
-  "소니 RX100M5": 9,
+  "소니 RX100M5": 10,
   "소니 RX100 Mark V": 1
  },
- "fetched": 10,
- "unique": 9,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 11,
+ "unique": 10,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 4,
-  "median": 818500,
-  "mean": 846750,
+  "count": 5,
+  "median": 800000,
+  "mean": 835400,
   "p25": 750000,
   "p75": 1000000,
   "min": 750000,
@@ -26,6 +26,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460327237,
+   "title": "소니 RX100m5(5천컷)",
+   "price": 790000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T10:36:25Z",
+   "url": "https://m.bunjang.co.kr/products/460327237",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 197416249,
    "title": "소니 dsc-rx100m5 rx100v rx100m5a",
@@ -71,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:51:42+09:00"
+ "collected_at": "2026-12-14T06:48:45+09:00"
 }

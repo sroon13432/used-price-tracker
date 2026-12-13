@@ -6,28 +6,50 @@
   "인텔 14600K"
  ],
  "search_totals": {
-  "14600K": 159,
-  "i5 14600K": 23,
+  "14600K": 153,
+  "i5 14600K": 19,
   "인텔 14600K": 124
  },
- "fetched": 253,
- "unique": 153,
- "kept": 11,
- "used_for_stats": 10,
+ "fetched": 250,
+ "unique": 147,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 142,
+ "dropped": 135,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 295250,
-  "mean": 325550,
-  "p25": 273750,
-  "p75": 390000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 297900,
+  "mean": 331836,
+  "p25": 280000,
+  "p75": 400000,
   "min": 250000,
   "max": 480000
  },
  "listings": [
+  {
+   "pid": 460457812,
+   "title": "i5-14600KF",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T17:54:30Z",
+   "url": "https://m.bunjang.co.kr/products/460457812",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431942532,
+   "title": "인텔 코어 i5-14600KF CPU",
+   "price": 287300,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T01:44:06Z",
+   "url": "https://m.bunjang.co.kr/products/431942532",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458430014,
    "title": "인텔 i5-14600K CPU 팝니다",
@@ -35,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T18:42:20Z",
    "url": "https://m.bunjang.co.kr/products/458430014",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -51,24 +73,13 @@
    "condition": "중고"
   },
   {
-   "pid": 431942532,
-   "title": "인텔 코어 i5-14600KF CPU",
-   "price": 292600,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T21:53:16Z",
-   "url": "https://m.bunjang.co.kr/products/431942532",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451291052,
    "title": "기가바이트 B760M AORUS ELITE X AX , i5 14600kf",
    "price": 380000,
    "status": "SELLING",
    "updated_at": "2026-12-05T10:58:28Z",
    "url": "https://m.bunjang.co.kr/products/451291052",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T23:18:03Z",
    "url": "https://m.bunjang.co.kr/products/450999208",
-   "favorites": 15,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-25T23:39:13Z",
    "url": "https://m.bunjang.co.kr/products/435894914",
-   "favorites": 7,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -153,5 +164,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:36:55+09:00"
+ "collected_at": "2026-12-14T05:36:41+09:00"
 }

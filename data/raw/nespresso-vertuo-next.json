@@ -20,14 +20,25 @@
  "stats": {
   "count": 69,
   "count_before_iqr": 74,
-  "median": 80000,
-  "mean": 82563,
+  "median": 75000,
+  "mean": 82491,
   "p25": 55000,
   "p75": 95000,
   "min": 40000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 456324716,
+   "title": "네스프레소 버츄오 팝 플러스(화이트)",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T16:19:01Z",
+   "url": "https://m.bunjang.co.kr/products/456324716",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456189806,
    "title": "NESPRESSO 네스프레소 버츄오 플러스 화이트",
@@ -192,17 +203,6 @@
    "updated_at": "2026-12-03T08:14:32Z",
    "url": "https://m.bunjang.co.kr/products/451553607",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456324716,
-   "title": "네스프레소 버츄오 팝 플러스(화이트)",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T13:25:37Z",
-   "url": "https://m.bunjang.co.kr/products/456324716",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -975,5 +975,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:54:19+09:00"
+ "collected_at": "2026-12-14T05:55:43+09:00"
 }

@@ -8,9 +8,9 @@
  "search_totals": {
   "테일러 GS 미니": 6,
   "테일러 GS미니": 6,
-  "taylor gs mini": 2
+  "taylor gs mini": 1
  },
- "fetched": 14,
+ "fetched": 13,
  "unique": 6,
  "kept": 5,
  "used_for_stats": 5,
@@ -19,15 +19,26 @@
  "dropped": 1,
  "stats": {
   "count": 5,
-  "median": 870000,
-  "mean": 964000,
-  "p25": 700000,
+  "median": 1100000,
+  "mean": 1044000,
+  "p25": 800000,
   "p75": 1350000,
-  "min": 700000,
+  "min": 800000,
   "max": 1350000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460385503,
+   "title": "테일러 GSmini 로즈우드",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T13:31:58Z",
+   "url": "https://m.bunjang.co.kr/products/460385503",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459294788,
    "title": "테일러 GS Mini 어쿠스틱 기타",
@@ -36,17 +47,6 @@
    "updated_at": "2026-12-10T11:11:30Z",
    "url": "https://m.bunjang.co.kr/products/459294788",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436819291,
-   "title": "Taylor gs mini 테일러 gs 미니 어쿠스틱 기타 샤펠",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-11-04T03:12:28Z",
-   "url": "https://m.bunjang.co.kr/products/436819291",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -84,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:59:05+09:00"
+ "collected_at": "2026-12-14T06:00:32+09:00"
 }

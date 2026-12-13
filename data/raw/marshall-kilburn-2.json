@@ -5,27 +5,49 @@
   "마샬 킬번 2"
  ],
  "search_totals": {
-  "마샬 킬번2": 5,
-  "마샬 킬번 2": 5
+  "마샬 킬번2": 7,
+  "마샬 킬번 2": 7
  },
- "fetched": 10,
- "unique": 5,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 14,
+ "unique": 7,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 2,
+  "count": 4,
   "median": 185000,
-  "mean": 185000,
-  "p25": 150000,
-  "p75": 220000,
-  "min": 150000,
-  "max": 220000,
+  "mean": 190000,
+  "p25": 140000,
+  "p75": 250000,
+  "min": 140000,
+  "max": 250000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460372283,
+   "title": "마샬 킬번2 블랙",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T12:51:29Z",
+   "url": "https://m.bunjang.co.kr/products/460372283",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460321141,
+   "title": "마샬 스피커 킬번2 화이트",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T10:19:25Z",
+   "url": "https://m.bunjang.co.kr/products/460321141",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456253273,
    "title": "(한정판) 마샬 킬번2 블루투스 스피커 인디고",
@@ -49,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:13:27+09:00"
+ "collected_at": "2026-12-14T06:14:58+09:00"
 }

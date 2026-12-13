@@ -8,26 +8,37 @@
  "search_totals": {
   "인스타360 GO 3S": 38,
   "Insta360 GO 3S": 38,
-  "고3S": 19728
+  "고3S": 19702
  },
  "fetched": 186,
- "unique": 145,
+ "unique": 147,
  "kept": 12,
  "used_for_stats": 9,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 133,
+ "dropped": 135,
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
   "median": 400000,
-  "mean": 436667,
-  "p25": 305000,
+  "mean": 433333,
+  "p25": 290000,
   "p75": 575000,
   "min": 270000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 460222646,
+   "title": "인스타360 Insta360 GO 3S 블랙 풀악세서리",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T05:16:26Z",
+   "url": "https://m.bunjang.co.kr/products/460222646",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 453785539,
    "title": "Insta360 액션캠 GO3S (128기가)",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T01:11:50Z",
    "url": "https://m.bunjang.co.kr/products/453785539",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T02:50:11Z",
    "url": "https://m.bunjang.co.kr/products/459160192",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -81,7 +92,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T10:52:58Z",
    "url": "https://m.bunjang.co.kr/products/458992183",
-   "favorites": 7,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -97,17 +108,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 449564708,
-   "title": "인스타360 GO 3S 화이트 128GB",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-11-16T17:36:53Z",
-   "url": "https://m.bunjang.co.kr/products/449564708",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 365413663,
@@ -167,5 +167,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:49:32+09:00"
+ "collected_at": "2026-12-14T05:46:09+09:00"
 }

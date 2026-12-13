@@ -6,28 +6,39 @@
   "Canon RP"
  ],
  "search_totals": {
-  "캐논 RP": 21,
-  "EOS RP": 19,
-  "Canon RP": 21
+  "캐논 RP": 22,
+  "EOS RP": 20,
+  "Canon RP": 22
  },
- "fetched": 61,
- "unique": 24,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 64,
+ "unique": 25,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 7,
+  "count_before_iqr": 7,
   "median": 1000000,
-  "mean": 990000,
-  "p25": 912500,
-  "p75": 1062500,
-  "min": 860000,
+  "mean": 962857,
+  "p25": 860000,
+  "p75": 1050000,
+  "min": 800000,
   "max": 1100000
  },
  "listings": [
+  {
+   "pid": 460379923,
+   "title": "캐논 EOS RP 카메라 바디",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T13:13:56Z",
+   "url": "https://m.bunjang.co.kr/products/460379923",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458936447,
    "title": "캐논eos rp",
@@ -95,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:54:19+09:00"
+ "collected_at": "2026-12-14T05:50:56+09:00"
 }

@@ -6,26 +6,26 @@
   "4070ti"
  ],
  "search_totals": {
-  "RTX 4070 Ti": 508,
+  "RTX 4070 Ti": 490,
   "4070 Ti 그래픽카드": 10,
-  "4070ti": 570
+  "4070ti": 549
  },
- "fetched": 243,
- "unique": 147,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 228,
+ "unique": 140,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 142,
+ "dropped": 134,
  "stats": {
-  "count": 5,
-  "median": 1021990,
-  "mean": 1040398,
-  "p25": 900000,
-  "p75": 1200000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 1060995,
+  "mean": 1075332,
+  "p25": 960000,
+  "p75": 1212500,
   "min": 900000,
-  "max": 1200000,
-  "small_sample": true
+  "max": 1250000
  },
  "listings": [
   {
@@ -33,9 +33,20 @@
    "title": "이엠텍 RTX 4070 TI GAMINGPRO D6X 12G",
    "price": 1200000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T11:04:09Z",
+   "updated_at": "2026-12-13T10:18:21Z",
    "url": "https://m.bunjang.co.kr/products/456207135",
-   "favorites": 2,
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460190032,
+   "title": "기가바이트 RTX4070TI AERO/화이트",
+   "price": 1250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T03:25:32Z",
+   "url": "https://m.bunjang.co.kr/products/460190032",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -84,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:36:55+09:00"
+ "collected_at": "2026-12-14T05:36:41+09:00"
 }

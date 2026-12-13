@@ -4,26 +4,37 @@
   "녹투아 NH-D15"
  ],
  "search_totals": {
-  "녹투아 NH-D15": 6
+  "녹투아 NH-D15": 7
  },
- "fetched": 6,
- "unique": 6,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 7,
+ "unique": 7,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 5,
-  "median": 80000,
-  "mean": 81600,
-  "p25": 65000,
-  "p75": 99000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 79500,
+  "mean": 79500,
+  "p25": 75500,
+  "p75": 86000,
   "min": 65000,
-  "max": 99000,
-  "small_sample": true
+  "max": 89000
  },
  "listings": [
+  {
+   "pid": 460338636,
+   "title": "AM4) Noctua NH-D15  (녹투아 NH-D15) 쿨러",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T11:13:32Z",
+   "url": "https://m.bunjang.co.kr/products/460338636",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456176596,
    "title": "녹투아 NH-D15 듀얼타워 CPU 쿨러",
@@ -49,7 +60,7 @@
   {
    "pid": 417698996,
    "title": "AM4 전용) 녹투아 NH-D15 chromax.black",
-   "price": 99000,
+   "price": 89000,
    "status": "SELLING",
    "updated_at": "2026-11-19T07:59:00Z",
    "url": "https://m.bunjang.co.kr/products/417698996",
@@ -80,5 +91,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:08:40+09:00"
+ "collected_at": "2026-12-14T06:10:10+09:00"
 }

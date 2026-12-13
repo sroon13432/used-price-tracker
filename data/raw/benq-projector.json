@@ -7,23 +7,34 @@
   "벤큐 프로젝터": 139
  },
  "fetched": 120,
- "unique": 16,
- "kept": 11,
- "used_for_stats": 9,
+ "unique": 17,
+ "kept": 12,
+ "used_for_stats": 10,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 287000,
-  "mean": 325222,
-  "p25": 165000,
-  "p75": 460000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 293500,
+  "mean": 377700,
+  "p25": 167500,
+  "p75": 540000,
   "min": 150000,
-  "max": 750000
+  "max": 850000
  },
  "listings": [
+  {
+   "pid": 447132197,
+   "title": "벤큐 풀hd 최고급 4000안시 빔프로젝터",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T06:05:16Z",
+   "url": "https://m.bunjang.co.kr/products/447132197",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 416754878,
    "title": "BenQ RX401C 프로젝터",
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-11T23:59:27Z",
    "url": "https://m.bunjang.co.kr/products/416754878",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447132197,
-   "title": "벤큐 풀hd 최고급 4000안시 빔프로젝터",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:07:30Z",
-   "url": "https://m.bunjang.co.kr/products/447132197",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -58,12 +58,12 @@
    "condition": "중고"
   },
   {
-   "pid": 453596774,
+   "pid": 453846090,
    "title": "벤큐 단초점 중고빔프로젝터 MX631ST 학원용 무상AS보증",
    "price": 287000,
    "status": "SELLING",
-   "updated_at": "2026-11-28T03:23:32Z",
-   "url": "https://m.bunjang.co.kr/products/453596774",
+   "updated_at": "2026-11-28T07:46:58Z",
+   "url": "https://m.bunjang.co.kr/products/453846090",
    "favorites": 0,
    "tags": [
     "AS/보증"
@@ -82,6 +82,17 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 448220663,
+   "title": "벤큐 tk700sti 4k 프로젝터",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-11-13T06:19:58Z",
+   "url": "https://m.bunjang.co.kr/products/448220663",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 430786815,
@@ -152,5 +163,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:18:14+09:00"
+ "collected_at": "2026-12-14T06:14:58+09:00"
 }

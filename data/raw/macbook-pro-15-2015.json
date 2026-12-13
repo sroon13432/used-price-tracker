@@ -4,20 +4,20 @@
   "맥북 프로 15 2015"
  ],
  "search_totals": {
-  "맥북 프로 15 2015": 44
+  "맥북 프로 15 2015": 43
  },
- "fetched": 44,
- "unique": 44,
+ "fetched": 43,
+ "unique": 43,
  "kept": 31,
  "used_for_stats": 31,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 13,
+ "dropped": 12,
  "stats": {
   "count": 31,
   "count_before_iqr": 31,
   "median": 280000,
-  "mean": 293065,
+  "mean": 295000,
   "p25": 225000,
   "p75": 359000,
   "min": 180000,
@@ -25,11 +25,22 @@
  },
  "listings": [
   {
+   "pid": 328876066,
+   "title": "2015 맥북프로 15인치 i7/256/16 노트북 실버 로고",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T02:06:52Z",
+   "url": "https://m.bunjang.co.kr/products/328876066",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 437846497,
    "title": "맥북프로 13인치 레티나 (2015 Early) / 배터리 최상(260회) / 정품 충전기 포함",
    "price": 268000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T09:22:30Z",
+   "updated_at": "2026-12-12T23:03:21Z",
    "url": "https://m.bunjang.co.kr/products/437846497",
    "favorites": 8,
    "tags": [
@@ -71,24 +82,13 @@
    "condition": "중고"
   },
   {
-   "pid": 328876066,
-   "title": "2015 맥북프로 15인치 i7/256/16 노트북 실버 A급",
-   "price": 390000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T15:34:40Z",
-   "url": "https://m.bunjang.co.kr/products/328876066",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451777850,
    "title": "2015 맥북프로 16g, 512g",
    "price": 280000,
    "status": "SELLING",
    "updated_at": "2026-12-01T10:16:38Z",
    "url": "https://m.bunjang.co.kr/products/451777850",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -132,7 +132,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-18T02:21:46Z",
    "url": "https://m.bunjang.co.kr/products/430400205",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -371,5 +371,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:37:22+09:00"
+ "collected_at": "2026-12-14T06:34:12+09:00"
 }

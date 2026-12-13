@@ -8,30 +8,41 @@
   "아이맥 M4": 63,
   "아이맥 M4 24인치": 26
  },
- "fetched": 89,
- "unique": 49,
- "kept": 25,
- "used_for_stats": 20,
+ "fetched": 90,
+ "unique": 50,
+ "kept": 26,
+ "used_for_stats": 21,
  "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 24,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 1692500,
-  "mean": 1707212,
-  "p25": 1508562,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 1635000,
+  "mean": 1689726,
+  "p25": 1500000,
   "p75": 1900000,
   "min": 1000000,
   "max": 2270000
  },
  "listings": [
   {
+   "pid": 460372987,
+   "title": "애플 아이맥 m4 10코어 16GB 256GB 그린",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T17:01:12Z",
+   "url": "https://m.bunjang.co.kr/products/460372987",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458798311,
    "title": "(미개봉)애플 아이맥 24인치 M4 핑크",
    "price": 2370000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T12:56:39Z",
+   "updated_at": "2026-12-13T13:42:09Z",
    "url": "https://m.bunjang.co.kr/products/458798311",
    "favorites": 2,
    "tags": [
@@ -42,11 +53,22 @@
   {
    "pid": 459432957,
    "title": "애플 아이맥 24인치 m4 16기가 256GB 상태 SS급",
-   "price": 2000000,
+   "price": 1900000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T01:31:16Z",
+   "updated_at": "2026-12-13T07:38:05Z",
    "url": "https://m.bunjang.co.kr/products/459432957",
-   "favorites": 1,
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453940054,
+   "title": "애플 아이맥 M4 실버",
+   "price": 1395000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T04:43:27Z",
+   "url": "https://m.bunjang.co.kr/products/453940054",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -99,17 +121,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 453940054,
-   "title": "애플 아이맥 M4 실버",
-   "price": 1455000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T09:02:03Z",
-   "url": "https://m.bunjang.co.kr/products/453940054",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 457732421,
@@ -314,5 +325,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:03:52+09:00"
+ "collected_at": "2026-12-14T06:05:21+09:00"
 }

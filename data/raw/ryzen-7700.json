@@ -6,21 +6,21 @@
   "7700 CPU"
  ],
  "search_totals": {
-  "라이젠 7700": 23,
-  "Ryzen 7700": 23,
-  "7700 CPU": 24
+  "라이젠 7700": 24,
+  "Ryzen 7700": 24,
+  "7700 CPU": 25
  },
- "fetched": 70,
- "unique": 36,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 73,
+ "unique": 37,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 32,
  "stats": {
-  "count": 4,
-  "median": 217500,
-  "mean": 214250,
+  "count": 5,
+  "median": 170000,
+  "mean": 205400,
   "p25": 140000,
   "p75": 282000,
   "min": 140000,
@@ -29,11 +29,22 @@
  },
  "listings": [
   {
+   "pid": 460396946,
+   "title": "AMD 라이젠 7 7700 CPU",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T14:09:04Z",
+   "url": "https://m.bunjang.co.kr/products/460396946",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 454621812,
    "title": "AMD라이젠 7700 +  B650i NIGHT DEVIL",
    "price": 282000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T23:25:42Z",
+   "updated_at": "2026-12-13T05:02:32Z",
    "url": "https://m.bunjang.co.kr/products/454621812",
    "favorites": 0,
    "tags": [],
@@ -44,7 +55,7 @@
    "title": "라이젠 7700",
    "price": 160000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T15:30:54Z",
+   "updated_at": "2026-12-13T04:37:55Z",
    "url": "https://m.bunjang.co.kr/products/459651923",
    "favorites": 1,
    "tags": [],
@@ -73,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:36:55+09:00"
+ "collected_at": "2026-12-14T05:36:41+09:00"
 }

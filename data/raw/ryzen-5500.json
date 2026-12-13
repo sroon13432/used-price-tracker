@@ -5,20 +5,20 @@
   "라이젠 5 5500"
  ],
  "search_totals": {
-  "라이젠 5500": 25,
-  "라이젠 5 5500": 25
+  "라이젠 5500": 26,
+  "라이젠 5 5500": 26
  },
- "fetched": 50,
- "unique": 25,
- "kept": 3,
- "used_for_stats": 2,
+ "fetched": 52,
+ "unique": 26,
+ "kept": 4,
+ "used_for_stats": 3,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 22,
  "stats": {
-  "count": 2,
-  "median": 141000,
-  "mean": 141000,
+  "count": 3,
+  "median": 160000,
+  "mean": 147333,
   "p25": 110000,
   "p75": 172000,
   "min": 110000,
@@ -27,6 +27,28 @@
  },
  "listings": [
   {
+   "pid": 456467224,
+   "title": "Ryzen 5500 b450m 보드셋",
+   "price": 172000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T06:37:56Z",
+   "url": "https://m.bunjang.co.kr/products/456467224",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460210109,
+   "title": "amd 라이젠5 5500gt",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T04:37:32Z",
+   "url": "https://m.bunjang.co.kr/products/460210109",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459857358,
    "title": "AMD 라이젠 5 5500 CPU",
    "price": 110000,
@@ -34,17 +56,6 @@
    "updated_at": "2026-12-12T06:29:02Z",
    "url": "https://m.bunjang.co.kr/products/459857358",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456467224,
-   "title": "Ryzen 5500 b450m 보드셋",
-   "price": 172000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T04:18:24Z",
-   "url": "https://m.bunjang.co.kr/products/456467224",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -62,5 +73,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-13T06:08:40+09:00"
+ "collected_at": "2026-12-14T06:05:21+09:00"
 }

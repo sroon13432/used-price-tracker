@@ -5,27 +5,60 @@
   "라이젠 9600X"
  ],
  "search_totals": {
-  "9600X": 374,
-  "라이젠 9600X": 97
+  "9600X": 359,
+  "라이젠 9600X": 80
  },
- "fetched": 217,
- "unique": 164,
- "kept": 29,
- "used_for_stats": 18,
+ "fetched": 200,
+ "unique": 152,
+ "kept": 30,
+ "used_for_stats": 19,
  "excluded_new": 11,
  "excluded_variant": 0,
- "dropped": 135,
+ "dropped": 122,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 18,
+  "count": 17,
+  "count_before_iqr": 19,
   "median": 200000,
-  "mean": 211119,
-  "p25": 193000,
-  "p75": 227500,
+  "mean": 213406,
+  "p25": 195000,
+  "p75": 236500,
   "min": 165000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 458958681,
+   "title": "AMD 라이젠 5 9600X CPU",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T12:45:23Z",
+   "url": "https://m.bunjang.co.kr/products/458958681",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460288626,
+   "title": "9600x, GIGABYTE B650M-K 보드셋 팝니다",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T08:37:08Z",
+   "url": "https://m.bunjang.co.kr/products/460288626",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457580959,
+   "title": "9600X, x670 보드셋 팝니다",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T01:30:17Z",
+   "url": "https://m.bunjang.co.kr/products/457580959",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458866237,
    "title": "AMD 라이젠 5 9600X CPU 단품",
@@ -49,17 +82,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457580959,
-   "title": "9600X, x670 보드셋 팝니다",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T13:49:05Z",
-   "url": "https://m.bunjang.co.kr/products/457580959",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 459959826,
@@ -95,17 +117,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458958681,
-   "title": "AMD 라이젠 5 9600X CPU",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:59:50Z",
-   "url": "https://m.bunjang.co.kr/products/458958681",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 456864569,
@@ -373,5 +384,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:49:32+09:00"
+ "collected_at": "2026-12-14T05:50:56+09:00"
 }

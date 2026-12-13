@@ -5,27 +5,38 @@
   "복싱 샌드백"
  ],
  "search_totals": {
-  "샌드백": 111,
+  "샌드백": 112,
   "복싱 샌드백": 38
  },
- "fetched": 149,
- "unique": 109,
+ "fetched": 151,
+ "unique": 110,
  "kept": 50,
  "used_for_stats": 50,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 60,
  "stats": {
   "count": 45,
   "count_before_iqr": 50,
   "median": 50000,
-  "mean": 60489,
+  "mean": 60400,
   "p25": 45000,
   "p75": 70000,
   "min": 40000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 456304151,
+   "title": "펀치코어 샌드백",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T16:38:39Z",
+   "url": "https://m.bunjang.co.kr/products/456304151",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459458678,
    "title": "헤비백 스탠드 헤비백 거치대 샌드백 설치대 스탠드 1430mm*1260mm*2080mm",
@@ -66,17 +77,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T11:05:16Z",
    "url": "https://m.bunjang.co.kr/products/456616376",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456304151,
-   "title": "펀치코어 샌드백",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T12:41:15Z",
-   "url": "https://m.bunjang.co.kr/products/456304151",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -297,7 +297,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-20T01:41:04Z",
    "url": "https://m.bunjang.co.kr/products/424905198",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -579,5 +579,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:46:55+09:00"
+ "collected_at": "2026-12-14T06:43:56+09:00"
 }

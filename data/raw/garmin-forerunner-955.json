@@ -5,27 +5,38 @@
   "가민 포러너 955"
  ],
  "search_totals": {
-  "가민 955": 5,
-  "가민 포러너 955": 5
+  "가민 955": 6,
+  "가민 포러너 955": 6
  },
- "fetched": 10,
- "unique": 5,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 12,
+ "unique": 6,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 5,
-  "median": 400000,
-  "mean": 378000,
-  "p25": 300000,
-  "p75": 450000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 355000,
+  "mean": 366667,
+  "p25": 307500,
+  "p75": 435000,
   "min": 300000,
-  "max": 450000,
-  "small_sample": true
+  "max": 450000
  },
  "listings": [
+  {
+   "pid": 460235156,
+   "title": "가민 포러너 955 블랙( solar 아님)",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T05:54:17Z",
+   "url": "https://m.bunjang.co.kr/products/460235156",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459600305,
    "title": "가민 포러너 955 솔라 워치",
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T05:42:16Z",
    "url": "https://m.bunjang.co.kr/products/459488250",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:51:42+09:00"
+ "collected_at": "2026-12-14T06:48:45+09:00"
 }

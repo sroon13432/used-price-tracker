@@ -4,26 +4,37 @@
   "레이밴 웨이페어러"
  ],
  "search_totals": {
-  "레이밴 웨이페어러": 75
+  "레이밴 웨이페어러": 76
  },
- "fetched": 75,
- "unique": 75,
- "kept": 35,
- "used_for_stats": 23,
+ "fetched": 76,
+ "unique": 76,
+ "kept": 34,
+ "used_for_stats": 22,
  "excluded_new": 12,
  "excluded_variant": 0,
- "dropped": 40,
+ "dropped": 42,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
+  "count": 22,
+  "count_before_iqr": 22,
   "median": 110000,
-  "mean": 114130,
-  "p25": 80000,
-  "p75": 160000,
+  "mean": 114318,
+  "p25": 79000,
+  "p75": 160125,
   "min": 50000,
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 447083062,
+   "title": "레이밴 웨이페어러",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T07:25:42Z",
+   "url": "https://m.bunjang.co.kr/products/447083062",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 424232944,
    "title": "레이밴 웨이페어러 선글라스 블랙",
@@ -58,17 +69,6 @@
    "condition": "중고"
   },
   {
-   "pid": 447083062,
-   "title": "레이밴 웨이페어러",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T06:27:46Z",
-   "url": "https://m.bunjang.co.kr/products/447083062",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 398023680,
    "title": "빈티지 레이벤 바슈롬 USA 웨이페어러 오벌 w1266 레이밴 선글라스",
    "price": 200000,
@@ -80,24 +80,13 @@
    "condition": "중고"
   },
   {
-   "pid": 459306068,
-   "title": "[50] 레이밴 RB2140-A 웨이페어러",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:46:51Z",
-   "url": "https://m.bunjang.co.kr/products/459306068",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 348980536,
    "title": "레이밴 뉴웨이페어러 RB2132 901 58사이즈 새상품",
    "price": 160500,
    "status": "SELLING",
    "updated_at": "2026-12-10T09:37:14Z",
    "url": "https://m.bunjang.co.kr/products/348980536",
-   "favorites": 17,
+   "favorites": 16,
    "tags": [
     "미개봉/새것"
    ],
@@ -326,7 +315,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-23T18:06:48Z",
    "url": "https://m.bunjang.co.kr/products/442538164",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -383,7 +372,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-03T07:37:27Z",
    "url": "https://m.bunjang.co.kr/products/408411654",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [
     "미개봉/새것"
    ],
@@ -436,5 +425,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:42:08+09:00"
+ "collected_at": "2026-12-14T06:43:56+09:00"
 }

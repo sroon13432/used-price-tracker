@@ -4,26 +4,37 @@
   "니콘 Z30"
  ],
  "search_totals": {
-  "니콘 Z30": 31
+  "니콘 Z30": 32
  },
- "fetched": 31,
- "unique": 31,
+ "fetched": 32,
+ "unique": 32,
  "kept": 8,
  "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 24,
  "stats": {
   "count": 8,
   "count_before_iqr": 8,
-  "median": 738500,
-  "mean": 714000,
+  "median": 685000,
+  "mean": 695250,
   "p25": 590000,
-  "p75": 800000,
+  "p75": 789250,
   "min": 515000,
   "max": 920000
  },
  "listings": [
+  {
+   "pid": 460338114,
+   "title": "니콘 Z30 미러리스 카메라 (본체, 렌즈캡, 스트랩 포함)",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T11:11:51Z",
+   "url": "https://m.bunjang.co.kr/products/460338114",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459152060,
    "title": "니콘 Z30 미러리스 카메라 16-50mm 렌즈 키트 + 배터리 2개 + 에어블로워",
@@ -35,17 +46,6 @@
    "tags": [
     "배터리효율"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459462573,
-   "title": "(1652컷) 니콘 Z 30 DX 16-50mm 렌즈 키트 + 40mm f2",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T03:55:27Z",
-   "url": "https://m.bunjang.co.kr/products/459462573",
-   "favorites": 1,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -77,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-23T23:51:00Z",
    "url": "https://m.bunjang.co.kr/products/449146262",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -118,5 +118,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:08:40+09:00"
+ "collected_at": "2026-12-14T06:10:10+09:00"
 }

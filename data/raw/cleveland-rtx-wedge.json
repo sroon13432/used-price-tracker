@@ -10,22 +10,33 @@
  },
  "fetched": 240,
  "unique": 126,
- "kept": 121,
+ "kept": 120,
  "used_for_stats": 117,
- "excluded_new": 4,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 6,
  "stats": {
-  "count": 112,
+  "count": 113,
   "count_before_iqr": 117,
-  "median": 105500,
-  "mean": 105762,
-  "p25": 87900,
+  "median": 105000,
+  "mean": 105711,
+  "p25": 88600,
   "p75": 125000,
   "min": 40000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 460005723,
+   "title": "클리브랜드 RTX4 블랙웨지.(52도)",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T04:28:39Z",
+   "url": "https://m.bunjang.co.kr/products/460005723",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460048768,
    "title": "클리브랜드 RTX-4 56도 남성용 웨지 S.",
@@ -44,17 +55,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T15:00:30Z",
    "url": "https://m.bunjang.co.kr/products/460015771",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460005723,
-   "title": "클리브랜드 RTX4 블랙웨지.(52도)",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T14:28:21Z",
-   "url": "https://m.bunjang.co.kr/products/460005723",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -93,36 +93,12 @@
    "condition": "중고"
   },
   {
-   "pid": 334145365,
-   "title": "클리브랜드 딥포지드 RTX 단조웨지  새상품 각개 팝니다",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T00:44:42Z",
-   "url": "https://m.bunjang.co.kr/products/334145365",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 459642957,
    "title": "클리브랜드 RTX588 52도 웨지.",
    "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-11T15:00:27Z",
    "url": "https://m.bunjang.co.kr/products/459642957",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459477374,
-   "title": "클리브랜드 RTX 집코어 웨지 (50,54,58)",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T05:02:13Z",
-   "url": "https://m.bunjang.co.kr/products/459477374",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -1355,6 +1331,17 @@
    "condition": "중고"
   },
   {
+   "pid": 436253137,
+   "title": "클리브랜드 RTX 집코어 웨지 52 MID 10 다골 S200",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-10-01T05:45:31Z",
+   "url": "https://m.bunjang.co.kr/products/436253137",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 436231160,
    "title": "(중고)클리브랜드 RTX1 52도 DGS200 웨지 600190270",
    "price": 132000,
@@ -1366,5 +1353,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:27:47+09:00"
+ "collected_at": "2026-12-14T06:24:35+09:00"
 }

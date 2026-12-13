@@ -9,17 +9,17 @@
  "fetched": 42,
  "unique": 42,
  "kept": 34,
- "used_for_stats": 30,
- "excluded_new": 4,
+ "used_for_stats": 31,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 8,
  "stats": {
-  "count": 24,
-  "count_before_iqr": 30,
-  "median": 109500,
-  "mean": 111667,
-  "p25": 86250,
-  "p75": 147500,
+  "count": 25,
+  "count_before_iqr": 31,
+  "median": 110000,
+  "mean": 113200,
+  "p25": 87500,
+  "p75": 150000,
   "min": 45000,
   "max": 160000
  },
@@ -29,9 +29,20 @@
    "title": "콜맨 8인용 케빈텐트 외 모두일괄 택포",
    "price": 157000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T14:27:42Z",
+   "updated_at": "2026-12-13T14:59:42Z",
    "url": "https://m.bunjang.co.kr/products/440200381",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460347217,
+   "title": "콜맨 텐트와 방수 매트",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T11:38:31Z",
+   "url": "https://m.bunjang.co.kr/products/460347217",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -168,19 +179,6 @@
    "favorites": 4,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 309892340,
-   "title": "콜맨 레드 캐년 텐트(신품) 팝니다.",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-11-06T10:58:50Z",
-   "url": "https://m.bunjang.co.kr/products/309892340",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 445315434,
@@ -407,5 +405,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:27:47+09:00"
+ "collected_at": "2026-12-14T06:24:35+09:00"
 }

@@ -10,22 +10,44 @@
  },
  "fetched": 5,
  "unique": 5,
- "kept": 4,
- "used_for_stats": 1,
+ "kept": 5,
+ "used_for_stats": 2,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 1,
+ "dropped": 0,
  "stats": {
-  "count": 1,
-  "median": 140000,
-  "mean": 140000,
-  "p25": 140000,
+  "count": 2,
+  "median": 115000,
+  "mean": 115000,
+  "p25": 90000,
   "p75": 140000,
-  "min": 140000,
+  "min": 90000,
   "max": 140000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 451313931,
+   "title": "darkFlash DLX21 케이스, NZXT 크라켄 360 RGB 팝니다.",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T08:17:51Z",
+   "url": "https://m.bunjang.co.kr/products/451313931",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460121456,
+   "title": "NZXT 크라켄 X72 360mm 수냉 쿨러",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T22:17:09Z",
+   "url": "https://m.bunjang.co.kr/products/460121456",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460036295,
    "title": "NZXT 크라켄 플러스 360 블랙 수냉쿨러 미개봉 신품",
@@ -38,17 +60,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451313931,
-   "title": "darkFlash DLX21 케이스, NZXT 크라켄 360 RGB 팝니다.",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T13:19:59Z",
-   "url": "https://m.bunjang.co.kr/products/451313931",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 378575156,
@@ -77,5 +88,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-13T06:08:40+09:00"
+ "collected_at": "2026-12-14T06:10:10+09:00"
 }

@@ -6,22 +6,22 @@
  "search_totals": {
   "캐리어 에어컨": 279
  },
- "fetched": 107,
- "unique": 106,
- "kept": 80,
- "used_for_stats": 76,
- "excluded_new": 4,
+ "fetched": 120,
+ "unique": 118,
+ "kept": 92,
+ "used_for_stats": 84,
+ "excluded_new": 8,
  "excluded_variant": 0,
  "dropped": 26,
  "stats": {
-  "count": 73,
-  "count_before_iqr": 76,
+  "count": 84,
+  "count_before_iqr": 84,
   "median": 350000,
-  "mean": 406678,
-  "p25": 260000,
-  "p75": 516000,
+  "mean": 439256,
+  "p25": 255000,
+  "p75": 637500,
   "min": 120000,
-  "max": 900000
+  "max": 1000000
  },
  "listings": [
   {
@@ -29,9 +29,20 @@
    "title": "캐리어 7평형 인버터 냉난방겸용 벽걸이 에어컨",
    "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T07:57:11Z",
+   "updated_at": "2026-12-13T09:06:04Z",
    "url": "https://m.bunjang.co.kr/products/421010763",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458415463,
+   "title": "[25년 6월 구매] 캐리어 1등급 인버터 창문형 에어컨 판매합니다",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T04:35:40Z",
+   "url": "https://m.bunjang.co.kr/products/458415463",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,17 +53,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T01:54:55Z",
    "url": "https://m.bunjang.co.kr/products/459513929",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458415463,
-   "title": "[25년 6월 구매] 캐리어 1등급 인버터 창문형 에어컨 판매합니다",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T00:35:45Z",
-   "url": "https://m.bunjang.co.kr/products/458415463",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -291,6 +291,17 @@
    "updated_at": "2026-11-18T00:27:43Z",
    "url": "https://m.bunjang.co.kr/products/434648261",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439173444,
+   "title": "캐리어 이동식 냉난방기 에어컨 APQ09FP",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-11-14T03:58:44Z",
+   "url": "https://m.bunjang.co.kr/products/439173444",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -891,6 +902,28 @@
    "condition": "중고"
   },
   {
+   "pid": 383578185,
+   "title": "캐리어 인버터 30평 220v 냉방전용 스탠드 에어컨 화이트",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-07-11T07:45:50Z",
+   "url": "https://m.bunjang.co.kr/products/383578185",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419003885,
+   "title": "캐리어 16평형 슬림형 인버터 냉난방 에어컨",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-07-11T07:45:44Z",
+   "url": "https://m.bunjang.co.kr/products/419003885",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 159437438,
    "title": "대구 캐리어에어컨 6평 판매합니다",
    "price": 490000,
@@ -898,6 +931,91 @@
    "updated_at": "2026-07-11T00:03:52Z",
    "url": "https://m.bunjang.co.kr/products/159437438",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 158798064,
+   "title": "[대구/경산/경북] 캐리어 인버터 에어컨 6평 팝니다. 새상품",
+   "price": 490000,
+   "status": "SELLING",
+   "updated_at": "2026-07-11T00:03:52Z",
+   "url": "https://m.bunjang.co.kr/products/158798064",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 156256003,
+   "title": "[대구/경산] 특가 캐리어 에어컨 6평 팝니다 새상품(인버터)",
+   "price": 490000,
+   "status": "SELLING",
+   "updated_at": "2026-07-11T00:03:52Z",
+   "url": "https://m.bunjang.co.kr/products/156256003",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 156435766,
+   "title": "(대구/경산)특가 캐리어 6평 에어컨 판매합니다. 새상품",
+   "price": 490000,
+   "status": "SELLING",
+   "updated_at": "2026-07-11T00:03:52Z",
+   "url": "https://m.bunjang.co.kr/products/156435766",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 158598653,
+   "title": "(대구/경산)특가 6평 인버터 캐리어에어컨 판매합니다. 미개봉",
+   "price": 490000,
+   "status": "SELLING",
+   "updated_at": "2026-07-11T00:03:52Z",
+   "url": "https://m.bunjang.co.kr/products/158598653",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 407823252,
+   "title": "캐리어 25년식 16평 인버터에어컨 벽걸이에어컨 냉방전용",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-07-10T06:07:10Z",
+   "url": "https://m.bunjang.co.kr/products/407823252",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418980885,
+   "title": "캐리어 1등급 인버터 창문형에어컨 AAWC-0061YAWSD",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-07-09T15:59:23Z",
+   "url": "https://m.bunjang.co.kr/products/418980885",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413126511,
+   "title": "캐리어 2024년식 18+6평 2in1 인버터에어컨",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-07-09T09:35:32Z",
+   "url": "https://m.bunjang.co.kr/products/413126511",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -911,7 +1029,29 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 415909049,
+   "title": "캐리어16평10평 벽걸이에어컨 팝니다",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-06-30T02:35:28Z",
+   "url": "https://m.bunjang.co.kr/products/415909049",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 416828532,
+   "title": "캐리어에어컨22년",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-06-28T21:21:36Z",
+   "url": "https://m.bunjang.co.kr/products/416828532",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:18:14+09:00"
+ "collected_at": "2026-12-14T06:19:47+09:00"
 }

@@ -4,26 +4,37 @@
   "오리스 아퀴스"
  ],
  "search_totals": {
-  "오리스 아퀴스": 28
+  "오리스 아퀴스": 29
  },
- "fetched": 28,
- "unique": 28,
- "kept": 16,
- "used_for_stats": 15,
+ "fetched": 29,
+ "unique": 29,
+ "kept": 17,
+ "used_for_stats": 16,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
-  "median": 1350000,
-  "mean": 1349667,
-  "p25": 955000,
-  "p75": 1770000,
-  "min": 800000,
+  "count": 16,
+  "count_before_iqr": 16,
+  "median": 1275000,
+  "mean": 1300938,
+  "p25": 883750,
+  "p75": 1730000,
+  "min": 600000,
   "max": 2000000
  },
  "listings": [
+  {
+   "pid": 460257117,
+   "title": "오리스 애커스 아퀴스 딥블루 46mm",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T21:21:14Z",
+   "url": "https://m.bunjang.co.kr/products/460257117",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 362687831,
    "title": "오리스 애커스 아퀴스 판매합니다.",
@@ -74,7 +85,7 @@
   {
    "pid": 429638962,
    "title": "[풀셋] 오리스 아퀴스 클린 오션 한정판 39.5mm (Oris Clean Ocean LE)",
-   "price": 1770000,
+   "price": 1740000,
    "status": "SELLING",
    "updated_at": "2026-12-02T08:15:04Z",
    "url": "https://m.bunjang.co.kr/products/429638962",
@@ -168,7 +179,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-27T09:39:16Z",
    "url": "https://m.bunjang.co.kr/products/422076372",
-   "favorites": 7,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -206,5 +217,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:23:00+09:00"
+ "collected_at": "2026-12-14T06:24:35+09:00"
 }

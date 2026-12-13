@@ -5,23 +5,38 @@
   "구글 픽셀 10 프로"
  ],
  "search_totals": {
-  "픽셀 10 프로": 1,
-  "구글 픽셀 10 프로": 0
+  "픽셀 10 프로": 2,
+  "구글 픽셀 10 프로": 1
  },
- "fetched": 1,
- "unique": 1,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 3,
+ "unique": 2,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 950000,
+  "mean": 950000,
+  "p25": 950000,
+  "p75": 950000,
+  "min": 950000,
+  "max": 950000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-13T06:03:52+09:00"
+ "listings": [
+  {
+   "pid": 460445662,
+   "title": "구글 픽셀 10 프로 256 블랙",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T17:02:09Z",
+   "url": "https://m.bunjang.co.kr/products/460445662",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-14T06:00:32+09:00"
 }

@@ -5,33 +5,44 @@
   "디올 30 몽테뉴"
  ],
  "search_totals": {
-  "디올 몽테뉴": 69,
-  "디올 30 몽테뉴": 44
+  "디올 몽테뉴": 68,
+  "디올 30 몽테뉴": 43
  },
- "fetched": 113,
- "unique": 69,
- "kept": 17,
- "used_for_stats": 15,
+ "fetched": 111,
+ "unique": 68,
+ "kept": 18,
+ "used_for_stats": 16,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 50,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
+  "count": 16,
+  "count_before_iqr": 16,
   "median": 1500000,
-  "mean": 1488000,
-  "p25": 900000,
-  "p75": 1950000,
+  "mean": 1495000,
+  "p25": 946250,
+  "p75": 1912500,
   "min": 550000,
   "max": 2600000
  },
  "listings": [
   {
+   "pid": 460447183,
+   "title": "[정품] 디올 30 몽테뉴 백",
+   "price": 1600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T17:09:49Z",
+   "url": "https://m.bunjang.co.kr/products/460447183",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 445530215,
    "title": "디올 몽테뉴 이스트웨스트 라떼 카스프킨백",
    "price": 2600000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T09:37:13Z",
+   "updated_at": "2026-12-13T16:52:25Z",
    "url": "https://m.bunjang.co.kr/products/445530215",
    "favorites": 0,
    "tags": [],
@@ -224,5 +235,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-13T06:37:22+09:00"
+ "collected_at": "2026-12-14T06:39:09+09:00"
 }

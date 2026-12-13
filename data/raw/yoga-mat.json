@@ -5,27 +5,38 @@
   "요가 매트"
  ],
  "search_totals": {
-  "요가매트": 142,
-  "요가 매트": 131
+  "요가매트": 145,
+  "요가 매트": 133
  },
  "fetched": 240,
  "unique": 120,
- "kept": 15,
- "used_for_stats": 11,
+ "kept": 16,
+ "used_for_stats": 12,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 105,
+ "dropped": 104,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 60000,
-  "mean": 60273,
-  "p25": 50000,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 55000,
+  "mean": 58583,
+  "p25": 48500,
   "p75": 70000,
   "min": 40000,
   "max": 80000
  },
  "listings": [
+  {
+   "pid": 259430028,
+   "title": "솔티앤스위티 8mm TPE 요가매트 겸 러그 스웨티서클",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T12:43:04Z",
+   "url": "https://m.bunjang.co.kr/products/259430028",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455279703,
    "title": "(미개봉)정가15만 룰루레몬 요가매트 블랙 5mm",
@@ -114,7 +125,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T22:31:52Z",
    "url": "https://m.bunjang.co.kr/products/437383154",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [
     "미개봉/새것"
    ],
@@ -200,5 +211,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T07:01:16+09:00"
+ "collected_at": "2026-12-14T06:58:22+09:00"
 }

@@ -6,22 +6,22 @@
   "모멘텀4"
  ],
  "search_totals": {
-  "젠하이저 모멘텀 4": 40,
+  "젠하이저 모멘텀 4": 41,
   "Sennheiser Momentum 4": 3,
-  "모멘텀4": 55
+  "모멘텀4": 56
  },
- "fetched": 98,
- "unique": 55,
- "kept": 34,
+ "fetched": 100,
+ "unique": 56,
+ "kept": 35,
  "used_for_stats": 29,
- "excluded_new": 5,
+ "excluded_new": 6,
  "excluded_variant": 0,
  "dropped": 21,
  "stats": {
   "count": 29,
   "count_before_iqr": 29,
   "median": 200000,
-  "mean": 196603,
+  "mean": 196086,
   "p25": 165000,
   "p75": 226000,
   "min": 100000,
@@ -29,22 +29,25 @@
  },
  "listings": [
   {
-   "pid": 460044591,
-   "title": "젠하이저 모멘텀4",
-   "price": 220000,
+   "pid": 460406092,
+   "title": "[미개봉/보증] 젠하이저 모멘텀4 화이트",
+   "price": 245000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T16:55:50Z",
-   "url": "https://m.bunjang.co.kr/products/460044591",
+   "updated_at": "2026-12-13T14:37:59Z",
+   "url": "https://m.bunjang.co.kr/products/460406092",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
+   "tags": [
+    "AS/보증",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 449059770,
    "title": "(망원동)젠하이저 모멘텀4 블랙 + BTD 600",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T10:53:11Z",
+   "updated_at": "2026-12-13T11:42:22Z",
    "url": "https://m.bunjang.co.kr/products/449059770",
    "favorites": 3,
    "tags": [],
@@ -53,11 +56,22 @@
   {
    "pid": 446609004,
    "title": "젠하이저 모멘텀 4 와이어리스 화이트 s급",
-   "price": 215000,
+   "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T01:58:11Z",
+   "updated_at": "2026-12-13T08:12:06Z",
    "url": "https://m.bunjang.co.kr/products/446609004",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460044591,
+   "title": "젠하이저 모멘텀4",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T16:55:50Z",
+   "url": "https://m.bunjang.co.kr/products/460044591",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -202,7 +216,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-12T18:25:56Z",
    "url": "https://m.bunjang.co.kr/products/439635054",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -413,5 +427,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-13T05:49:32+09:00"
+ "collected_at": "2026-12-14T05:50:56+09:00"
 }

@@ -6,24 +6,24 @@
  ],
  "search_totals": {
   "아이바네즈 RG": 39,
-  "아이바네즈 RG 일렉기타": 28
+  "아이바네즈 RG 일렉기타": 29
  },
- "fetched": 67,
+ "fetched": 68,
  "unique": 39,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 33,
+ "dropped": 34,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 325000,
-  "mean": 553333,
-  "p25": 265000,
-  "p75": 887500,
+  "count": 5,
+  "median": 330000,
+  "mean": 610000,
+  "p25": 250000,
+  "p75": 1450000,
   "min": 250000,
-  "max": 1450000
+  "max": 1450000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -80,18 +80,7 @@
    "favorites": 18,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 394975154,
-   "title": "아이바네즈 RG 350",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-03-13T13:08:22Z",
-   "url": "https://m.bunjang.co.kr/products/394975154",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:32:35+09:00"
+ "collected_at": "2026-12-14T06:29:24+09:00"
 }

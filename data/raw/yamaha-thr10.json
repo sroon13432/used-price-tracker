@@ -6,34 +6,67 @@
   "yamaha thr10"
  ],
  "search_totals": {
-  "야마하 THR10": 5,
-  "THR10 앰프": 2,
-  "yamaha thr10": 5
+  "야마하 THR10": 8,
+  "THR10 앰프": 4,
+  "yamaha thr10": 8
  },
- "fetched": 12,
- "unique": 5,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 20,
+ "unique": 8,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 3,
+  "count": 6,
+  "count_before_iqr": 6,
   "median": 350000,
-  "mean": 336333,
+  "mean": 332055,
   "p25": 260000,
-  "p75": 399000,
+  "p75": 379247,
   "min": 260000,
-  "max": 399000,
-  "small_sample": true
+  "max": 400000
  },
  "listings": [
+  {
+   "pid": 460288168,
+   "title": "야마하 THR10II 앰프",
+   "price": 372330,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T08:36:24Z",
+   "url": "https://m.bunjang.co.kr/products/460288168",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460252779,
+   "title": "야마하 THR10",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T06:52:53Z",
+   "url": "https://m.bunjang.co.kr/products/460252779",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460232309,
+   "title": "야마하 thr10 2 일렉기타 앰프",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T05:45:10Z",
+   "url": "https://m.bunjang.co.kr/products/460232309",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449024832,
    "title": "야마하 기타 앰프 THR10 상태양호 #전국안전택배#",
    "price": 260000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T23:12:47Z",
+   "updated_at": "2026-12-13T01:33:19Z",
    "url": "https://m.bunjang.co.kr/products/449024832",
    "favorites": 7,
    "tags": [],
@@ -42,7 +75,7 @@
   {
    "pid": 459473375,
    "title": "야마하 thr10II",
-   "price": 399000,
+   "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-11T04:44:39Z",
    "url": "https://m.bunjang.co.kr/products/459473375",
@@ -62,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:59:05+09:00"
+ "collected_at": "2026-12-14T06:00:32+09:00"
 }

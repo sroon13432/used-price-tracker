@@ -4,26 +4,37 @@
   "등산스틱"
  ],
  "search_totals": {
-  "등산스틱": 118
+  "등산스틱": 119
  },
- "fetched": 119,
- "unique": 116,
- "kept": 30,
- "used_for_stats": 24,
+ "fetched": 120,
+ "unique": 117,
+ "kept": 31,
+ "used_for_stats": 25,
  "excluded_new": 6,
  "excluded_variant": 0,
  "dropped": 86,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 24,
-  "median": 63000,
-  "mean": 64364,
+  "count": 23,
+  "count_before_iqr": 25,
+  "median": 60000,
+  "mean": 64174,
   "p25": 50000,
-  "p75": 71250,
+  "p75": 70000,
   "min": 50000,
   "max": 100000
  },
  "listings": [
+  {
+   "pid": 460380066,
+   "title": "스텐 피켈형 등산스틱",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T13:15:00Z",
+   "url": "https://m.bunjang.co.kr/products/460380066",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459583849,
    "title": "LEKI VOYAGER 레키 보이져 등산 스틱***270그램",
@@ -274,7 +285,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-24T01:19:44Z",
    "url": "https://m.bunjang.co.kr/products/421679729",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -369,5 +380,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:51:42+09:00"
+ "collected_at": "2026-12-14T06:53:34+09:00"
 }

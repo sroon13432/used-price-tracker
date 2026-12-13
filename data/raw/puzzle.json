@@ -8,11 +8,11 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 9,
+ "kept": 10,
  "used_for_stats": 9,
- "excluded_new": 0,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 111,
+ "dropped": 110,
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
@@ -25,13 +25,26 @@
  },
  "listings": [
   {
+   "pid": 438709171,
+   "title": "니케 홍련 직소퍼즐 1000피스 미개봉",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T23:53:14Z",
+   "url": "https://m.bunjang.co.kr/products/438709171",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 459960739,
    "title": "아다치 미츠루 만화 터치 아사쿠라 미나미 500피스 직소퍼즐",
    "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-12T11:58:10Z",
    "url": "https://m.bunjang.co.kr/products/459960739",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -124,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:46:55+09:00"
+ "collected_at": "2026-12-14T06:48:45+09:00"
 }

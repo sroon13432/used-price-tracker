@@ -4,21 +4,21 @@
   "버버리 선글라스"
  ],
  "search_totals": {
-  "버버리 선글라스": 88
+  "버버리 선글라스": 89
  },
- "fetched": 88,
- "unique": 87,
- "kept": 74,
- "used_for_stats": 48,
+ "fetched": 89,
+ "unique": 88,
+ "kept": 75,
+ "used_for_stats": 49,
  "excluded_new": 26,
  "excluded_variant": 0,
  "dropped": 13,
  "stats": {
-  "count": 48,
-  "count_before_iqr": 48,
+  "count": 49,
+  "count_before_iqr": 49,
   "median": 150000,
-  "mean": 152338,
-  "p25": 99250,
+  "mean": 152494,
+  "p25": 99500,
   "p75": 210000,
   "min": 65000,
   "max": 280000
@@ -29,7 +29,7 @@
    "title": "[OS] 버버리 메탈로고 스퀘어 보잉 선글라스 실버 판매합니다",
    "price": 220000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T19:14:50Z",
+   "updated_at": "2026-12-13T20:11:11Z",
    "url": "https://m.bunjang.co.kr/products/411094402",
    "favorites": 2,
    "tags": [],
@@ -40,9 +40,33 @@
    "title": "버버리 선글라스 블랙 새상품",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T12:15:58Z",
+   "updated_at": "2026-12-13T13:15:28Z",
    "url": "https://m.bunjang.co.kr/products/441366841",
-   "favorites": 6,
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460333573,
+   "title": "[실착 1~2회] 버버리 사각 스퀘어 뿔테 선글라스 B4286-F 3799/87 네이비 55사이즈",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T10:56:32Z",
+   "url": "https://m.bunjang.co.kr/products/460333573",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400332655,
+   "title": "버버리 보잉 선글라스, 카린 남여공용 선글라스 새상품입니다",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T03:42:34Z",
+   "url": "https://m.bunjang.co.kr/products/400332655",
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -168,19 +192,6 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T23:43:05Z",
    "url": "https://m.bunjang.co.kr/products/447441825",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 400332655,
-   "title": "버버리 보잉 선글라스, 카린 남여공용 선글라스 새상품입니다",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T13:37:43Z",
-   "url": "https://m.bunjang.co.kr/products/400332655",
    "favorites": 1,
    "tags": [
     "미개봉/새것"
@@ -373,7 +384,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-17T01:21:33Z",
    "url": "https://m.bunjang.co.kr/products/365079814",
-   "favorites": 10,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -500,7 +511,7 @@
   {
    "pid": 429401875,
    "title": "버버리 골드 보잉 선글라스",
-   "price": 75000,
+   "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-10-10T14:00:42Z",
    "url": "https://m.bunjang.co.kr/products/429401875",
@@ -897,5 +908,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:42:08+09:00"
+ "collected_at": "2026-12-14T06:43:56+09:00"
 }

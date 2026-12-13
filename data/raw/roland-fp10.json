@@ -4,22 +4,37 @@
   "롤랜드 FP-10"
  ],
  "search_totals": {
-  "롤랜드 FP-10": 0
+  "롤랜드 FP-10": 1
  },
- "fetched": 0,
- "unique": 0,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 1,
+ "unique": 1,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 500000,
+  "mean": 500000,
+  "p25": 500000,
+  "p75": 500000,
+  "min": 500000,
+  "max": 500000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-13T06:32:35+09:00"
+ "listings": [
+  {
+   "pid": 322878983,
+   "title": "롤랜드 FP-10 전자피아노",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T01:35:09Z",
+   "url": "https://m.bunjang.co.kr/products/322878983",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-14T06:29:24+09:00"
 }

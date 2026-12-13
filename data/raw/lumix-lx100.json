@@ -4,24 +4,24 @@
   "파나소닉 LX100"
  ],
  "search_totals": {
-  "파나소닉 LX100": 20
+  "파나소닉 LX100": 21
  },
- "fetched": 20,
- "unique": 20,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 21,
+ "unique": 21,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 5,
-  "median": 665000,
-  "mean": 710400,
-  "p25": 617000,
-  "p75": 900000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 682500,
+  "mean": 708667,
+  "p25": 619250,
+  "p75": 787500,
   "min": 617000,
-  "max": 900000,
-  "small_sample": true
+  "max": 900000
  },
  "listings": [
   {
@@ -29,9 +29,20 @@
    "title": "파나소닉 LX100m2 카메라",
    "price": 900000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T17:02:23Z",
+   "updated_at": "2026-12-13T01:02:02Z",
    "url": "https://m.bunjang.co.kr/products/453023762",
    "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458555870,
+   "title": "파나소닉 루믹스 LX100M2",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-08T04:03:33Z",
+   "url": "https://m.bunjang.co.kr/products/458555870",
+   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-21T07:08:47Z",
    "url": "https://m.bunjang.co.kr/products/433600219",
-   "favorites": 106,
+   "favorites": 107,
    "tags": [],
    "condition": "중고"
   },
@@ -80,5 +91,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:51:42+09:00"
+ "collected_at": "2026-12-14T06:48:45+09:00"
 }

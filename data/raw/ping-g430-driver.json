@@ -6,28 +6,50 @@
   "ping g430"
  ],
  "search_totals": {
-  "핑 G430": 262,
-  "G430 드라이버": 167,
-  "ping g430": 262
+  "핑 G430": 265,
+  "G430 드라이버": 170,
+  "ping g430": 265
  },
  "fetched": 360,
- "unique": 166,
- "kept": 28,
- "used_for_stats": 28,
+ "unique": 163,
+ "kept": 30,
+ "used_for_stats": 30,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 138,
+ "dropped": 133,
  "stats": {
-  "count": 28,
-  "count_before_iqr": 28,
-  "median": 395000,
-  "mean": 383286,
-  "p25": 237500,
-  "p75": 483750,
+  "count": 30,
+  "count_before_iqr": 30,
+  "median": 405000,
+  "mean": 387833,
+  "p25": 292500,
+  "p75": 481250,
   "min": 150000,
   "max": 650000
  },
  "listings": [
+  {
+   "pid": 460332846,
+   "title": "핑 G430 10K S 10.5도 드라이버",
+   "price": 428000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T10:53:24Z",
+   "url": "https://m.bunjang.co.kr/products/460332846",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460217359,
+   "title": "핑 PING G430 10K 9.0도 드라이버",
+   "price": 475000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T05:01:05Z",
+   "url": "https://m.bunjang.co.kr/products/460217359",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458960668,
    "title": "[샤프트] 핑 G430 드라이버샤프트 특주 아타스11 5S",
@@ -337,5 +359,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:59:05+09:00"
+ "collected_at": "2026-12-14T06:00:32+09:00"
 }

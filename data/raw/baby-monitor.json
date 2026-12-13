@@ -4,22 +4,37 @@
   "아기 모니터"
  ],
  "search_totals": {
-  "아기 모니터": 5
+  "아기 모니터": 6
  },
- "fetched": 5,
- "unique": 5,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 6,
+ "unique": 6,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 40000,
+  "mean": 40000,
+  "p25": 40000,
+  "p75": 40000,
+  "min": 40000,
+  "max": 40000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-13T06:46:55+09:00"
+ "listings": [
+  {
+   "pid": 450880407,
+   "title": "2.8인치 720P 아기 모니터",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-11-20T15:20:19Z",
+   "url": "https://m.bunjang.co.kr/products/450880407",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-14T06:43:56+09:00"
 }

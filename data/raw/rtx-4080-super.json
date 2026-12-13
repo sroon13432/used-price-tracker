@@ -6,25 +6,25 @@
   "4080 super 그래픽카드"
  ],
  "search_totals": {
-  "RTX 4080 SUPER": 214,
-  "RTX 4080 슈퍼": 13,
+  "RTX 4080 SUPER": 211,
+  "RTX 4080 슈퍼": 1,
   "4080 super 그래픽카드": 2
  },
- "fetched": 123,
- "unique": 116,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 113,
+ "unique": 108,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 110,
+ "dropped": 101,
  "stats": {
   "count": 6,
-  "count_before_iqr": 6,
+  "count_before_iqr": 7,
   "median": 1918100,
-  "mean": 1824533,
-  "p25": 1607500,
+  "mean": 1941200,
+  "p25": 1827500,
   "p75": 2050250,
-  "min": 1150000,
+  "min": 1760000,
   "max": 2201000
  },
  "listings": [
@@ -33,9 +33,20 @@
    "title": "조탁 ZOTAC GAMING GeForce RTX 4080 SUPER Trinity Black Edition D6X 16GB",
    "price": 1936200,
    "status": "SELLING",
-   "updated_at": "2026-12-12T17:00:00Z",
+   "updated_at": "2026-12-13T17:00:00Z",
    "url": "https://m.bunjang.co.kr/products/448099302",
-   "favorites": 25,
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460343367,
+   "title": "ZOTAC GAMING 지포스 RTX 4080 SUPER Trinity OC 16GB 화이트",
+   "price": 1850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T11:27:29Z",
+   "url": "https://m.bunjang.co.kr/products/460343367",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -44,9 +55,9 @@
    "title": "기가바이트 에어로 RTX 4080 SUPER 16GB , (AS 27년12월까지)",
    "price": 1900000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T01:25:33Z",
+   "updated_at": "2026-12-13T01:10:11Z",
    "url": "https://m.bunjang.co.kr/products/449286771",
-   "favorites": 25,
+   "favorites": 26,
    "tags": [
     "AS/보증"
    ],
@@ -92,10 +103,10 @@
    "status": "SELLING",
    "updated_at": "2026-06-13T07:25:23Z",
    "url": "https://m.bunjang.co.kr/products/413938308",
-   "favorites": 65,
+   "favorites": 64,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:36:55+09:00"
+ "collected_at": "2026-12-14T05:36:41+09:00"
 }

@@ -11,38 +11,56 @@
  "fetched": 26,
  "unique": 15,
  "kept": 8,
- "used_for_stats": 8,
- "excluded_new": 0,
+ "used_for_stats": 7,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 7,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 257000,
-  "mean": 266500,
-  "p25": 242500,
-  "p75": 292500,
-  "min": 228000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 270000,
+  "mean": 277714,
+  "p25": 250000,
+  "p75": 300000,
+  "min": 240000,
   "max": 330000
  },
  "listings": [
   {
-   "pid": 458801496,
-   "title": "SK하이닉스 플래티넘 P41 SSD 1TB PCIe NVMe M.2",
-   "price": 228000,
+   "pid": 460108418,
+   "title": "SK하이닉스 P41 1TB NVMe SSD 국내정품 풀박스 5년 보증(2029년 4월까지)",
+   "price": 290000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T05:59:17Z",
-   "url": "https://m.bunjang.co.kr/products/458801496",
-   "favorites": 2,
-   "tags": [],
+   "updated_at": "2026-12-13T15:18:29Z",
+   "url": "https://m.bunjang.co.kr/products/460108418",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "AS/보증"
+   ],
    "condition": "중고"
   },
   {
+   "pid": 460378261,
+   "title": "(직거래)SK하이닉스 Platinum P41 M.2 NVMe SSD 1TB(신품급)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T13:08:30Z",
+   "url": "https://m.bunjang.co.kr/products/460378261",
+   "favorites": 0,
+   "tags": [
+    "직거래",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 456431954,
-   "title": "SK하이닉스 Platinum P41 SSD 1TB 총30시간미만",
+   "title": "(총30시간) SK하이닉스 Platinum P41 SSD 1TB",
    "price": 330000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T23:46:09Z",
+   "updated_at": "2026-12-13T01:20:56Z",
    "url": "https://m.bunjang.co.kr/products/456431954",
    "favorites": 2,
    "tags": [],
@@ -95,17 +113,6 @@
    "condition": "중고"
   },
   {
-   "pid": 437940624,
-   "title": "SK하이닉스 PLATINUM P41 NVMe SSD 1TB",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-10-28T02:33:57Z",
-   "url": "https://m.bunjang.co.kr/products/437940624",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 422231369,
    "title": "하이닉스 P41 1TB",
    "price": 300000,
@@ -117,5 +124,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:08:40+09:00"
+ "collected_at": "2026-12-14T06:10:10+09:00"
 }

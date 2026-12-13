@@ -5,27 +5,49 @@
   "타이틀리스트 GT2 드라이버"
  ],
  "search_totals": {
-  "타이틀리스트 GT2": 136,
-  "타이틀리스트 GT2 드라이버": 69
+  "타이틀리스트 GT2": 138,
+  "타이틀리스트 GT2 드라이버": 70
  },
- "fetched": 189,
- "unique": 126,
- "kept": 67,
- "used_for_stats": 62,
+ "fetched": 191,
+ "unique": 127,
+ "kept": 68,
+ "used_for_stats": 63,
  "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 59,
  "stats": {
-  "count": 61,
-  "count_before_iqr": 62,
-  "median": 450000,
-  "mean": 473164,
-  "p25": 392500,
-  "p75": 585000,
+  "count": 62,
+  "count_before_iqr": 63,
+  "median": 447500,
+  "mean": 471661,
+  "p25": 387500,
+  "p75": 582500,
   "min": 275000,
   "max": 770000
  },
  "listings": [
+  {
+   "pid": 460270128,
+   "title": "타이틀리스트 GT2 3번 15도 커스텀 중고우드 (2510150001FW)",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T07:45:05Z",
+   "url": "https://m.bunjang.co.kr/products/460270128",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414934171,
+   "title": "Titleist 타이틀리스트 GT2 21도 4번 유틸리티",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T02:03:13Z",
+   "url": "https://m.bunjang.co.kr/products/414934171",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 379781403,
    "title": "타이틀리스트 GT2 드라이버 10도",
@@ -515,17 +537,6 @@
    "condition": "중고"
   },
   {
-   "pid": 414934171,
-   "title": "Titleist 타이틀리스트 GT2 21도 4번 유틸리티",
-   "price": 390000,
-   "status": "SELLING",
-   "updated_at": "2026-10-20T11:05:32Z",
-   "url": "https://m.bunjang.co.kr/products/414934171",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 441525071,
    "title": "타이틀리스트 Gt2 3번 우드",
    "price": 420000,
@@ -774,5 +785,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:23:00+09:00"
+ "collected_at": "2026-12-14T06:24:35+09:00"
 }

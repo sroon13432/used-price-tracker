@@ -5,25 +5,25 @@
   "애플워치 시리즈 6"
  ],
  "search_totals": {
-  "애플워치 6": 689,
+  "애플워치 6": 669,
   "애플워치 시리즈 6": 54
  },
  "fetched": 174,
- "unique": 154,
- "kept": 16,
- "used_for_stats": 16,
+ "unique": 152,
+ "kept": 17,
+ "used_for_stats": 17,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 138,
+ "dropped": 135,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 16,
+  "count": 14,
+  "count_before_iqr": 17,
   "median": 100000,
-  "mean": 111133,
-  "p25": 90000,
+  "mean": 95857,
+  "p25": 85250,
   "p75": 100000,
   "min": 70000,
-  "max": 200000
+  "max": 150000
  },
  "listings": [
   {
@@ -31,10 +31,23 @@
    "title": "애플워치 시리즈6 40mm 스페이스그레이 나이키버전",
    "price": 87000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T14:33:20Z",
+   "updated_at": "2026-12-13T12:42:49Z",
    "url": "https://m.bunjang.co.kr/products/450167156",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460320974,
+   "title": "애플워치 시리즈 6 배터리 90퍼",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T10:18:33Z",
+   "url": "https://m.bunjang.co.kr/products/460320974",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -42,9 +55,20 @@
    "title": "Apple Watch Series 6(애플워치 6세대)/GPS+셀룰러 가능/40mm 케이스 - 알루미늄",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T13:59:12Z",
+   "updated_at": "2026-12-13T05:18:29Z",
    "url": "https://m.bunjang.co.kr/products/432847738",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423216431,
+   "title": "애플워치 시리즈6 나이키",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T23:58:42Z",
+   "url": "https://m.bunjang.co.kr/products/423216431",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -56,17 +80,6 @@
    "updated_at": "2026-12-11T07:56:24Z",
    "url": "https://m.bunjang.co.kr/products/459524039",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423216431,
-   "title": "애플워치 시리즈6 나이키",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T03:05:53Z",
-   "url": "https://m.bunjang.co.kr/products/423216431",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -203,5 +216,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:03:52+09:00"
+ "collected_at": "2026-12-14T06:05:21+09:00"
 }

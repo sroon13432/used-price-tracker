@@ -6,7 +6,7 @@
  "search_totals": {
   "코웨이 공기청정기": 95
  },
- "fetched": 96,
+ "fetched": 95,
  "unique": 95,
  "kept": 63,
  "used_for_stats": 61,
@@ -17,13 +17,24 @@
   "count": 59,
   "count_before_iqr": 61,
   "median": 120000,
-  "mean": 161266,
+  "mean": 161197,
   "p25": 70000,
   "p75": 200000,
   "min": 40000,
   "max": 480000
  },
  "listings": [
+  {
+   "pid": 310129134,
+   "title": "코웨이 듀얼파워 공기청정기 AP-1515D",
+   "price": 77150,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T03:16:49Z",
+   "url": "https://m.bunjang.co.kr/products/310129134",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 404679147,
    "title": "코웨이 노블 공기청정기 AP-1521B 펫모델  A급",
@@ -203,17 +214,6 @@
    "updated_at": "2026-10-30T07:02:17Z",
    "url": "https://m.bunjang.co.kr/products/422036951",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 310129134,
-   "title": "코웨이 듀얼파워 공기청정기 AP-1515D",
-   "price": 81220,
-   "status": "SELLING",
-   "updated_at": "2026-10-28T05:12:45Z",
-   "url": "https://m.bunjang.co.kr/products/310129134",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -527,7 +527,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-04T09:18:21Z",
    "url": "https://m.bunjang.co.kr/products/410926380",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -730,5 +730,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:13:27+09:00"
+ "collected_at": "2026-12-14T06:14:58+09:00"
 }

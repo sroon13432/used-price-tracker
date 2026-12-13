@@ -5,44 +5,33 @@
   "인텔 코어 i9-12900K"
  ],
  "search_totals": {
-  "i9-12900K": 43,
-  "인텔 코어 i9-12900K": 4
+  "i9-12900K": 41,
+  "인텔 코어 i9-12900K": 3
  },
- "fetched": 47,
- "unique": 43,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 44,
+ "unique": 41,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 36,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 422150,
-  "mean": 434050,
+  "count": 5,
+  "median": 440000,
+  "mean": 452740,
   "p25": 330000,
   "p75": 550000,
   "min": 330000,
-  "max": 550000
+  "max": 550000,
+  "small_sample": true
  },
  "listings": [
   {
-   "pid": 458428658,
-   "title": "인텔 코어 i9-12900KF CPU",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:50:21Z",
-   "url": "https://m.bunjang.co.kr/products/458428658",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 439889273,
    "title": "인텔 코어 i9-12900KF (12세대 엘더레이크)피씨디렉트",
-   "price": 404300,
+   "price": 393700,
    "status": "SELLING",
-   "updated_at": "2026-12-07T23:51:00Z",
+   "updated_at": "2026-12-13T01:44:50Z",
    "url": "https://m.bunjang.co.kr/products/439889273",
    "favorites": 1,
    "tags": [],
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:32:35+09:00"
+ "collected_at": "2026-12-14T06:34:12+09:00"
 }

@@ -6,11 +6,11 @@
   "하이닉스 플래티넘 P41"
  ],
  "search_totals": {
-  "P41 2TB": 24,
+  "P41 2TB": 25,
   "SK하이닉스 P41": 33,
   "하이닉스 플래티넘 P41": 4
  },
- "fetched": 61,
+ "fetched": 62,
  "unique": 40,
  "kept": 11,
  "used_for_stats": 11,
@@ -20,14 +20,38 @@
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
-  "median": 500000,
-  "mean": 499727,
+  "median": 479000,
+  "mean": 485273,
   "p25": 440000,
-  "p75": 600000,
+  "p75": 530000,
   "min": 350000,
   "max": 619000
  },
  "listings": [
+  {
+   "pid": 458757086,
+   "title": "[급처] SK하이닉스 SSD P41 2TB",
+   "price": 619000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T15:13:24Z",
+   "url": "https://m.bunjang.co.kr/products/458757086",
+   "favorites": 1,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 460168564,
+   "title": "SK하이닉스 플래티넘 P41 NVMe SSD 2TB",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T02:08:39Z",
+   "url": "https://m.bunjang.co.kr/products/460168564",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460012350,
    "title": "[풀박]SK하이닉스 Platinum P41 SSD 2TB M.2 NVMe",
@@ -35,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T14:49:33Z",
    "url": "https://m.bunjang.co.kr/products/460012350",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [
     "풀박스"
    ],
@@ -60,30 +84,6 @@
    "updated_at": "2026-12-11T05:11:47Z",
    "url": "https://m.bunjang.co.kr/products/459479724",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458757086,
-   "title": "[급처] SK하이닉스 SSD P41 2TB",
-   "price": 619000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:01:07Z",
-   "url": "https://m.bunjang.co.kr/products/458757086",
-   "favorites": 1,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 458804994,
-   "title": "SK하이닉스 P41 2TB",
-   "price": 609000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:42:06Z",
-   "url": "https://m.bunjang.co.kr/products/458804994",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -158,5 +158,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:39:51+09:00"
+ "collected_at": "2026-12-14T05:36:41+09:00"
 }

@@ -4,26 +4,37 @@
   "자이언트 에스케이프"
  ],
  "search_totals": {
-  "자이언트 에스케이프": 12
+  "자이언트 에스케이프": 13
  },
- "fetched": 12,
- "unique": 12,
+ "fetched": 13,
+ "unique": 13,
  "kept": 10,
  "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 3,
  "stats": {
-  "count": 10,
+  "count": 9,
   "count_before_iqr": 10,
-  "median": 440000,
-  "mean": 424000,
-  "p25": 387500,
+  "median": 430000,
+  "mean": 420000,
+  "p25": 375000,
   "p75": 465000,
   "min": 300000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 460402982,
+   "title": "자이언트 에스케이프 디스크 1 판대",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T14:27:38Z",
+   "url": "https://m.bunjang.co.kr/products/460402982",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449435200,
    "title": "자이언트 패스트로드 SL1 카본 포크 (에스케이프 상위 경량 하이브리드 자전드",
@@ -91,17 +102,6 @@
    "condition": "중고"
   },
   {
-   "pid": 451083246,
-   "title": "2026년식 자이언트 에스케이프2 시티, 사이즈 S",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-11-21T11:27:06Z",
-   "url": "https://m.bunjang.co.kr/products/451083246",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 442347518,
    "title": "자이언트 에스케이프2 M사이즈 하이브리드 자전거",
    "price": 400000,
@@ -135,5 +135,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:27:47+09:00"
+ "collected_at": "2026-12-14T06:29:24+09:00"
 }

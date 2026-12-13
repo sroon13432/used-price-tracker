@@ -4,32 +4,54 @@
   "삼성 전자레인지"
  ],
  "search_totals": {
-  "삼성 전자레인지": 32
+  "삼성 전자레인지": 38
  },
- "fetched": 32,
- "unique": 32,
- "kept": 24,
- "used_for_stats": 23,
+ "fetched": 38,
+ "unique": 38,
+ "kept": 25,
+ "used_for_stats": 24,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 8,
+ "dropped": 13,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 23,
-  "median": 54950,
-  "mean": 70140,
+  "count": 21,
+  "count_before_iqr": 24,
+  "median": 54900,
+  "mean": 69133,
   "p25": 50000,
-  "p75": 89000,
+  "p75": 88000,
   "min": 49000,
   "max": 128000
  },
  "listings": [
   {
+   "pid": 460301002,
+   "title": "삼성전자 전자레인지 실버",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T09:14:39Z",
+   "url": "https://m.bunjang.co.kr/products/460301002",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401233103,
+   "title": "80년대 삼성 전자레인지 팝니다 (소품용)",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T09:14:10Z",
+   "url": "https://m.bunjang.co.kr/products/401233103",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459773285,
    "title": "삼성전자 전자레인지 / SK매직 전자레인지",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T12:55:11Z",
+   "updated_at": "2026-12-13T00:54:00Z",
    "url": "https://m.bunjang.co.kr/products/459773285",
    "favorites": 0,
    "tags": [],
@@ -65,17 +87,6 @@
    "updated_at": "2026-12-10T11:35:07Z",
    "url": "https://m.bunjang.co.kr/products/441166631",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 401233103,
-   "title": "80년대 삼성 전자레인지 팝니다 (소품용)",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T06:06:26Z",
-   "url": "https://m.bunjang.co.kr/products/401233103",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -296,5 +307,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:18:14+09:00"
+ "collected_at": "2026-12-14T06:14:58+09:00"
 }

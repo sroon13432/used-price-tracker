@@ -5,27 +5,38 @@
   "i7 12700K"
  ],
  "search_totals": {
-  "12700K": 130,
-  "i7 12700K": 14
+  "12700K": 129,
+  "i7 12700K": 13
  },
- "fetched": 134,
- "unique": 122,
+ "fetched": 133,
+ "unique": 121,
  "kept": 6,
  "used_for_stats": 4,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 116,
+ "dropped": 115,
  "stats": {
   "count": 4,
   "median": 359300,
-  "mean": 364150,
-  "p25": 256000,
+  "mean": 361400,
+  "p25": 245000,
   "p75": 482000,
-  "min": 256000,
+  "min": 245000,
   "max": 482000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459467612,
+   "title": "인텔 코어 i7 12700KF CPU",
+   "price": 245000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T05:01:41Z",
+   "url": "https://m.bunjang.co.kr/products/459467612",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 407418253,
    "title": "미개봉! 인텔 i5-12600K CPU *KF아님 #12700K",
@@ -51,17 +62,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459467612,
-   "title": "인텔 코어 i7 12700KF CPU",
-   "price": 256000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T02:33:48Z",
-   "url": "https://m.bunjang.co.kr/products/459467612",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 430184859,
@@ -97,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:49:32+09:00"
+ "collected_at": "2026-12-14T05:50:56+09:00"
 }

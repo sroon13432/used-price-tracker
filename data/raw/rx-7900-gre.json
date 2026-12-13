@@ -6,28 +6,39 @@
   "라데온 7900gre"
  ],
  "search_totals": {
-  "RX 7900 GRE": 4,
+  "RX 7900 GRE": 5,
   "7900 GRE 그래픽카드": 2,
   "라데온 7900gre": 3
  },
- "fetched": 9,
- "unique": 6,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 10,
+ "unique": 7,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 2,
-  "median": 685000,
-  "mean": 685000,
+  "count": 3,
+  "median": 690000,
+  "mean": 688333,
   "p25": 680000,
-  "p75": 690000,
+  "p75": 695000,
   "min": 680000,
-  "max": 690000,
+  "max": 695000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460099148,
+   "title": "SAPPHIRE PULSE RX 7900GRE 16GB",
+   "price": 695000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T15:29:32Z",
+   "url": "https://m.bunjang.co.kr/products/460099148",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 444114951,
    "title": "XFX RX 7900GRE 16GB 거의 사용안함",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T08:06:05Z",
    "url": "https://m.bunjang.co.kr/products/444114951",
-   "favorites": 35,
+   "favorites": 34,
    "tags": [],
    "condition": "중고"
   },
@@ -46,10 +57,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T02:22:46Z",
    "url": "https://m.bunjang.co.kr/products/455713777",
-   "favorites": 21,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:36:55+09:00"
+ "collected_at": "2026-12-14T05:36:41+09:00"
 }

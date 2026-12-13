@@ -9,12 +9,12 @@
   "캠핑 워터저그": 32
  },
  "fetched": 152,
- "unique": 122,
+ "unique": 123,
  "kept": 62,
  "used_for_stats": 55,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 60,
+ "dropped": 61,
  "stats": {
   "count": 55,
   "count_before_iqr": 55,
@@ -27,6 +27,19 @@
  },
  "listings": [
   {
+   "pid": 430042553,
+   "title": "스타벅스 스탠리 워터저그 3.8L 미사용 새제품",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T00:27:18Z",
+   "url": "https://m.bunjang.co.kr/products/430042553",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 408864886,
    "title": "파리바게트 밤켈 워터저그 2리터",
    "price": 41000,
@@ -36,19 +49,6 @@
    "favorites": 3,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 430042553,
-   "title": "스타벅스 스탠리 워터저그 3.8L 미사용 새제품",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:43:50Z",
-   "url": "https://m.bunjang.co.kr/products/430042553",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 449109551,
@@ -728,5 +728,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:51:42+09:00"
+ "collected_at": "2026-12-14T06:53:34+09:00"
 }

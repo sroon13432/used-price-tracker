@@ -10,33 +10,22 @@
  },
  "fetched": 4,
  "unique": 2,
- "kept": 2,
- "used_for_stats": 2,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 0,
+ "dropped": 1,
  "stats": {
-  "count": 2,
-  "median": 42950,
-  "mean": 42950,
-  "p25": 42900,
+  "count": 1,
+  "median": 43000,
+  "mean": 43000,
+  "p25": 43000,
   "p75": 43000,
-  "min": 42900,
+  "min": 43000,
   "max": 43000,
   "small_sample": true
  },
  "listings": [
-  {
-   "pid": 226055771,
-   "title": "커세어 750W 파워 CX750 750W 팝니다",
-   "price": 42900,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T05:46:24Z",
-   "url": "https://m.bunjang.co.kr/products/226055771",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 450101315,
    "title": "커세어 cx750 파워서플라이 (750w)",
@@ -49,5 +38,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:32:35+09:00"
+ "collected_at": "2026-12-14T06:34:12+09:00"
 }

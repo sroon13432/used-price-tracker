@@ -10,22 +10,33 @@
  },
  "fetched": 30,
  "unique": 26,
- "kept": 11,
- "used_for_stats": 11,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 14,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 11,
-  "median": 256500,
-  "mean": 263050,
-  "p25": 239750,
-  "p75": 291000,
+  "count": 11,
+  "count_before_iqr": 12,
+  "median": 259000,
+  "mean": 270955,
+  "p25": 240000,
+  "p75": 300000,
   "min": 200000,
-  "max": 320000
+  "max": 350000
  },
  "listings": [
+  {
+   "pid": 460249563,
+   "title": "i9 9900ks /z390 어로스 마스터 보드판매",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T06:40:46Z",
+   "url": "https://m.bunjang.co.kr/products/460249563",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447238583,
    "title": "i9 9900kf z390 판매합니다",
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T00:55:32Z",
    "url": "https://m.bunjang.co.kr/products/427282179",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -148,5 +159,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:08:40+09:00"
+ "collected_at": "2026-12-14T06:05:21+09:00"
 }

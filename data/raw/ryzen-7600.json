@@ -6,34 +6,56 @@
   "7600 CPU"
  ],
  "search_totals": {
-  "라이젠 7600": 62,
-  "Ryzen 7600": 62,
-  "7600 CPU": 37
+  "라이젠 7600": 64,
+  "Ryzen 7600": 64,
+  "7600 CPU": 40
  },
- "fetched": 161,
- "unique": 75,
- "kept": 23,
- "used_for_stats": 23,
+ "fetched": 170,
+ "unique": 78,
+ "kept": 24,
+ "used_for_stats": 24,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 54,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 23,
-  "median": 130000,
-  "mean": 134224,
-  "p25": 117500,
-  "p75": 140000,
+  "count": 22,
+  "count_before_iqr": 24,
+  "median": 132500,
+  "mean": 135350,
+  "p25": 118750,
+  "p75": 142500,
   "min": 105000,
   "max": 190000
  },
  "listings": [
   {
+   "pid": 445688984,
+   "title": "AMD 라이젠5 7600 CPU 팝니다",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T17:55:46Z",
+   "url": "https://m.bunjang.co.kr/products/445688984",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460263094,
+   "title": "AMD 라이젠5 7600 CPU",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T07:25:05Z",
+   "url": "https://m.bunjang.co.kr/products/460263094",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 396842234,
    "title": "라이젠 7600 + B650EM-E WIFI TUF 메인 보드_일괄만",
    "price": 340000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T01:59:42Z",
+   "updated_at": "2026-12-13T03:49:12Z",
    "url": "https://m.bunjang.co.kr/products/396842234",
    "favorites": 25,
    "tags": [],
@@ -42,7 +64,7 @@
   {
    "pid": 430471435,
    "title": "라이젠 7600",
-   "price": 130000,
+   "price": 129000,
    "status": "SELLING",
    "updated_at": "2026-12-10T11:11:18Z",
    "url": "https://m.bunjang.co.kr/products/430471435",
@@ -91,17 +113,6 @@
    "updated_at": "2026-12-08T06:04:39Z",
    "url": "https://m.bunjang.co.kr/products/458562364",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445688984,
-   "title": "AMD 라이젠5 7600 CPU 팝니다",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:51:24Z",
-   "url": "https://m.bunjang.co.kr/products/445688984",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -287,5 +298,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T05:36:55+09:00"
+ "collected_at": "2026-12-14T05:36:41+09:00"
 }

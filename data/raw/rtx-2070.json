@@ -5,27 +5,38 @@
   "RTX 2070 8GB"
  ],
  "search_totals": {
-  "RTX 2070": 323,
-  "RTX 2070 8GB": 13
+  "RTX 2070": 327,
+  "RTX 2070 8GB": 14
  },
- "fetched": 133,
+ "fetched": 134,
  "unique": 100,
- "kept": 2,
- "used_for_stats": 2,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 98,
+ "dropped": 97,
  "stats": {
-  "count": 2,
-  "median": 205000,
-  "mean": 205000,
+  "count": 3,
+  "median": 220000,
+  "mean": 216000,
   "p25": 190000,
-  "p75": 220000,
+  "p75": 238000,
   "min": 190000,
-  "max": 220000,
+  "max": 238000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460123710,
+   "title": "기가바이트 RTX 2070 WINDFORCE 8GB 그래픽카드",
+   "price": 238000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T22:26:08Z",
+   "url": "https://m.bunjang.co.kr/products/460123710",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 422766398,
    "title": "nvidia rtx 2070 8GB 그래픽카드",
@@ -49,5 +60,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:08:40+09:00"
+ "collected_at": "2026-12-14T06:05:21+09:00"
 }

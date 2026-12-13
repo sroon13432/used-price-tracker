@@ -5,31 +5,55 @@
   "전동공구 세트"
  ],
  "search_totals": {
-  "공구세트": 1296,
-  "전동공구 세트": 76
+  "공구세트": 1312,
+  "전동공구 세트": 74
  },
- "fetched": 197,
+ "fetched": 195,
  "unique": 185,
- "kept": 33,
+ "kept": 32,
  "used_for_stats": 28,
- "excluded_new": 5,
+ "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 152,
+ "dropped": 153,
  "stats": {
-  "count": 28,
+  "count": 27,
   "count_before_iqr": 28,
-  "median": 122500,
-  "mean": 138171,
+  "median": 125000,
+  "mean": 127733,
   "p25": 70000,
-  "p75": 195000,
+  "p75": 180000,
   "min": 40000,
-  "max": 350000
+  "max": 250000
  },
  "listings": [
   {
+   "pid": 459130239,
+   "title": "레이 스페어 타이어 및 잭 공구 세트 신품",
+   "price": 65800,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T18:01:08Z",
+   "url": "https://m.bunjang.co.kr/products/459130239",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 456957436,
+   "title": "마끼다 18V 충전 드릴 및 드릴 비트 수공구 세트",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T15:56:49Z",
+   "url": "https://m.bunjang.co.kr/products/456957436",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460024663,
    "title": "마키타18v 배터리 호환 5종 공구 세트",
-   "price": 230000,
+   "price": 130000,
    "status": "SELLING",
    "updated_at": "2026-12-12T15:34:14Z",
    "url": "https://m.bunjang.co.kr/products/460024663",
@@ -38,30 +62,6 @@
     "배터리효율"
    ],
    "condition": "중고"
-  },
-  {
-   "pid": 422503413,
-   "title": "렉스마 전지 가위 공구 세트",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T03:23:45Z",
-   "url": "https://m.bunjang.co.kr/products/422503413",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459130239,
-   "title": "레이 스페어 타이어 및 잭 공구 세트 신품",
-   "price": 66800,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T18:01:27Z",
-   "url": "https://m.bunjang.co.kr/products/459130239",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 459230957,
@@ -163,19 +163,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 453054761,
-   "title": "무선 충전식 정원용  공구 세트 새상품 충전기 포함",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T06:35:23Z",
-   "url": "https://m.bunjang.co.kr/products/453054761",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 451870763,
@@ -405,5 +392,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-13T06:32:35+09:00"
+ "collected_at": "2026-12-14T06:29:24+09:00"
 }
