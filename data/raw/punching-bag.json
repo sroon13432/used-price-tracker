@@ -5,27 +5,38 @@
   "복싱 샌드백"
  ],
  "search_totals": {
-  "샌드백": 112,
+  "샌드백": 113,
   "복싱 샌드백": 38
  },
- "fetched": 151,
- "unique": 110,
- "kept": 50,
- "used_for_stats": 50,
+ "fetched": 152,
+ "unique": 111,
+ "kept": 51,
+ "used_for_stats": 51,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 60,
  "stats": {
   "count": 45,
-  "count_before_iqr": 50,
+  "count_before_iqr": 51,
   "median": 50000,
-  "mean": 60400,
+  "mean": 60178,
   "p25": 45000,
-  "p75": 70000,
+  "p75": 69500,
   "min": 40000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 445676739,
+   "title": "타이어 샌드백 4단",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T22:43:15Z",
+   "url": "https://m.bunjang.co.kr/products/445676739",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456304151,
    "title": "펀치코어 샌드백",
@@ -55,18 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T03:52:43Z",
    "url": "https://m.bunjang.co.kr/products/459174728",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445676739,
-   "title": "타이어 샌드백 4단",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T21:32:37Z",
-   "url": "https://m.bunjang.co.kr/products/445676739",
-   "favorites": 2,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -77,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T11:05:16Z",
    "url": "https://m.bunjang.co.kr/products/456616376",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -144,6 +144,17 @@
    "updated_at": "2026-11-09T05:37:39Z",
    "url": "https://m.bunjang.co.kr/products/379571596",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445028702,
+   "title": "오클리 샌드백 슬링백",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-11-06T14:19:53Z",
+   "url": "https://m.bunjang.co.kr/products/445028702",
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -508,7 +519,7 @@
    "status": "SELLING",
    "updated_at": "2026-04-13T21:52:12Z",
    "url": "https://m.bunjang.co.kr/products/401455606",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -579,5 +590,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:43:56+09:00"
+ "collected_at": "2026-12-15T06:42:52+09:00"
 }

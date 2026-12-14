@@ -10,22 +10,33 @@
  },
  "fetched": 40,
  "unique": 22,
- "kept": 12,
- "used_for_stats": 10,
+ "kept": 13,
+ "used_for_stats": 11,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 10,
+ "dropped": 9,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
+  "count": 11,
+  "count_before_iqr": 11,
   "median": 45000,
-  "mean": 51800,
-  "p25": 42250,
-  "p75": 66250,
+  "mean": 56091,
+  "p25": 43000,
+  "p75": 70000,
   "min": 40000,
-  "max": 75000
+  "max": 99000
  },
  "listings": [
+  {
+   "pid": 357550310,
+   "title": "코베아 2웨이 체어 3개 일괄판매",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T12:45:02Z",
+   "url": "https://m.bunjang.co.kr/products/357550310",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460254811,
    "title": "콜맨  및 코베아  캠핑 의자 정리합니다",
@@ -34,17 +45,6 @@
    "updated_at": "2026-12-13T07:00:26Z",
    "url": "https://m.bunjang.co.kr/products/460254811",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 357550310,
-   "title": "코베아 2웨이 체어 3개 일괄판매",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T06:51:44Z",
-   "url": "https://m.bunjang.co.kr/products/357550310",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -78,6 +78,17 @@
    "updated_at": "2026-11-28T05:59:19Z",
    "url": "https://m.bunjang.co.kr/products/453737287",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 143223591,
+   "title": "새버) 코베아 캠핑의자",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-11-14T22:22:47Z",
+   "url": "https://m.bunjang.co.kr/products/143223591",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -163,5 +174,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:53:34+09:00"
+ "collected_at": "2026-12-15T06:52:24+09:00"
 }

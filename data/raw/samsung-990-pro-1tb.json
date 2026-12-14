@@ -5,20 +5,20 @@
   "삼성 990 PRO 1TB"
  ],
  "search_totals": {
-  "990 PRO 1TB": 13,
-  "삼성 990 PRO 1TB": 11
+  "990 PRO 1TB": 14,
+  "삼성 990 PRO 1TB": 12
  },
- "fetched": 24,
- "unique": 13,
- "kept": 10,
- "used_for_stats": 3,
+ "fetched": 26,
+ "unique": 14,
+ "kept": 11,
+ "used_for_stats": 4,
  "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 3,
+  "count": 4,
   "median": 330000,
-  "mean": 333000,
+  "mean": 332250,
   "p25": 329000,
   "p75": 340000,
   "min": 329000,
@@ -26,6 +26,41 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458175628,
+   "title": "삼성 990 PRO M.2 NVMe SSD 1TB",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T09:42:48Z",
+   "url": "https://m.bunjang.co.kr/products/458175628",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458203685,
+   "title": "(미개봉) 삼성전자 SSD 990 Pro NVMe 1TB MZ-V9P1T0BW",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T09:31:57Z",
+   "url": "https://m.bunjang.co.kr/products/458203685",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460536793,
+   "title": "삼성 990 PRO NVMe SSD 1TB",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T23:40:33Z",
+   "url": "https://m.bunjang.co.kr/products/460536793",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455851885,
    "title": "[새상품] 삼성 990 PRO NVMe M.2 SSD 1TB",
@@ -47,30 +82,6 @@
    "updated_at": "2026-12-13T08:19:49Z",
    "url": "https://m.bunjang.co.kr/products/446945412",
    "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458175628,
-   "title": "삼성 990 PRO M.2 NVMe SSD 1TB",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T04:47:10Z",
-   "url": "https://m.bunjang.co.kr/products/458175628",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458203685,
-   "title": "(미개봉) 삼성전자 SSD 990 Pro NVMe 1TB MZ-V9P1T0BW",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T14:20:15Z",
-   "url": "https://m.bunjang.co.kr/products/458203685",
-   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -107,7 +118,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T15:36:56Z",
    "url": "https://m.bunjang.co.kr/products/456574063",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "AS/보증"
    ],
@@ -153,5 +164,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-14T06:05:21+09:00"
+ "collected_at": "2026-12-15T06:09:23+09:00"
 }

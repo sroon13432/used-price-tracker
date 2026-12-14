@@ -10,28 +10,39 @@
  },
  "fetched": 52,
  "unique": 26,
- "kept": 4,
- "used_for_stats": 3,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 21,
  "stats": {
-  "count": 3,
-  "median": 160000,
-  "mean": 147333,
-  "p25": 110000,
+  "count": 4,
+  "median": 135000,
+  "mean": 133000,
+  "p25": 90000,
   "p75": 172000,
-  "min": 110000,
+  "min": 90000,
   "max": 172000,
   "small_sample": true
  },
  "listings": [
   {
+   "pid": 460847714,
+   "title": "라이젠 5500 팝니다(알리발)",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T12:13:31Z",
+   "url": "https://m.bunjang.co.kr/products/460847714",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 456467224,
    "title": "Ryzen 5500 b450m 보드셋",
    "price": 172000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T06:37:56Z",
+   "updated_at": "2026-12-14T09:36:04Z",
    "url": "https://m.bunjang.co.kr/products/456467224",
    "favorites": 6,
    "tags": [],
@@ -73,5 +84,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-14T06:05:21+09:00"
+ "collected_at": "2026-12-15T06:04:36+09:00"
 }

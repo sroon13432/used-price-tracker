@@ -8,22 +8,33 @@
  },
  "fetched": 43,
  "unique": 43,
- "kept": 31,
- "used_for_stats": 31,
+ "kept": 32,
+ "used_for_stats": 32,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 11,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
-  "median": 280000,
-  "mean": 295000,
-  "p25": 225000,
-  "p75": 359000,
+  "count": 32,
+  "count_before_iqr": 32,
+  "median": 275000,
+  "mean": 293594,
+  "p25": 226250,
+  "p75": 354250,
   "min": 180000,
   "max": 450000
  },
  "listings": [
+  {
+   "pid": 460919939,
+   "title": "맥북프로 13인치 2015 early Retina",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T15:42:38Z",
+   "url": "https://m.bunjang.co.kr/products/460919939",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 328876066,
    "title": "2015 맥북프로 15인치 i7/256/16 노트북 실버 로고",
@@ -132,7 +143,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-18T02:21:46Z",
    "url": "https://m.bunjang.co.kr/products/430400205",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -371,5 +382,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:34:12+09:00"
+ "collected_at": "2026-12-15T06:33:19+09:00"
 }

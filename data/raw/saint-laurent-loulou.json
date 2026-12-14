@@ -4,34 +4,34 @@
   "입생로랑 루루"
  ],
  "search_totals": {
-  "입생로랑 루루": 173
+  "입생로랑 루루": 175
  },
  "fetched": 120,
  "unique": 119,
- "kept": 7,
- "used_for_stats": 6,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 112,
+ "dropped": 113,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1125000,
-  "mean": 1175000,
-  "p25": 787500,
-  "p75": 1637500,
+  "count": 5,
+  "median": 1050000,
+  "mean": 1100000,
+  "p25": 450000,
+  "p75": 1900000,
   "min": 450000,
-  "max": 1900000
+  "max": 1900000,
+  "small_sample": true
  },
  "listings": [
   {
-   "pid": 365491835,
-   "title": "입생로랑 루루백 블랙 체인백 더스트백 포함",
-   "price": 1550000,
+   "pid": 460079961,
+   "title": "입생로랑 루루백 화이트 은장 체인백 미디움",
+   "price": 1900000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T11:57:34Z",
-   "url": "https://m.bunjang.co.kr/products/365491835",
-   "favorites": 4,
+   "updated_at": "2026-12-14T04:26:25Z",
+   "url": "https://m.bunjang.co.kr/products/460079961",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,18 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T10:04:54Z",
    "url": "https://m.bunjang.co.kr/products/460316493",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460079961,
-   "title": "입생로랑 루루백 화이트 은장 체인백 미디움",
-   "price": 1900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T19:19:48Z",
-   "url": "https://m.bunjang.co.kr/products/460079961",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T12:18:56Z",
    "url": "https://m.bunjang.co.kr/products/458716273",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +93,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-14T06:48:45+09:00"
+ "collected_at": "2026-12-15T06:47:38+09:00"
 }

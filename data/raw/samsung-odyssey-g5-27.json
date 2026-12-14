@@ -6,45 +6,34 @@
   "G5 27인치 QHD"
  ],
  "search_totals": {
-  "오디세이 G5 27": 7,
-  "삼성 오디세이 G5": 52,
+  "오디세이 G5 27": 6,
+  "삼성 오디세이 G5": 51,
   "G5 27인치 QHD": 4
  },
- "fetched": 63,
- "unique": 55,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 61,
+ "unique": 54,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 48,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 185000,
-  "mean": 188333,
-  "p25": 130000,
-  "p75": 250000,
+  "count": 5,
+  "median": 150000,
+  "mean": 178000,
+  "p25": 100000,
+  "p75": 280000,
   "min": 100000,
-  "max": 280000
+  "max": 280000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 458621672,
-   "title": "삼성 오디세이 G5 S27FG500 IPS QHD 180Hz 1ms  68.4cm 게이밍 모니터",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T14:34:04Z",
-   "url": "https://m.bunjang.co.kr/products/458621672",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 453370492,
    "title": "삼성 오디세이  (C27RG52FQK)240Hz 커브드 게이밍모니터",
    "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T04:26:10Z",
+   "updated_at": "2026-12-14T01:02:07Z",
    "url": "https://m.bunjang.co.kr/products/453370492",
    "favorites": 6,
    "tags": [],
@@ -68,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T14:22:04Z",
    "url": "https://m.bunjang.co.kr/products/448364618",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "미개봉/새것"
    ],
@@ -108,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:36:41+09:00"
+ "collected_at": "2026-12-15T05:36:06+09:00"
 }

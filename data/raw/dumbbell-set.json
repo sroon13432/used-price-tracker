@@ -8,22 +8,33 @@
  },
  "fetched": 69,
  "unique": 68,
- "kept": 23,
- "used_for_stats": 23,
+ "kept": 22,
+ "used_for_stats": 22,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 45,
+ "dropped": 46,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
-  "median": 100000,
-  "mean": 121943,
+  "count": 22,
+  "count_before_iqr": 22,
+  "median": 99500,
+  "mean": 122941,
   "p25": 50000,
-  "p75": 160000,
+  "p75": 177500,
   "min": 40000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 459964182,
+   "title": "덤벨 세트 헬스 용품 일괄",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T14:12:35Z",
+   "url": "https://m.bunjang.co.kr/products/459964182",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460231219,
    "title": "멜킨 무게조절덤벨 24kg 2개 1세트",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T05:40:52Z",
    "url": "https://m.bunjang.co.kr/products/460231219",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -47,24 +58,13 @@
    "condition": "중고"
   },
   {
-   "pid": 459964182,
-   "title": "덤벨 세트 헬스 용품 일괄",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T12:09:33Z",
-   "url": "https://m.bunjang.co.kr/products/459964182",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456580479,
    "title": "각도조절 벤치+멜킨 무게조절 덤벨 24kg 블랙 2개 인클라인 각도조절 벤치 세트",
    "price": 230000,
    "status": "SELLING",
    "updated_at": "2026-12-08T03:18:11Z",
    "url": "https://m.bunjang.co.kr/products/456580479",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -76,17 +76,6 @@
    "updated_at": "2026-11-29T12:59:22Z",
    "url": "https://m.bunjang.co.kr/products/455305689",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453587914,
-   "title": "프로이온 덤벨 세트 우드 원판",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T03:00:46Z",
-   "url": "https://m.bunjang.co.kr/products/453587914",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -278,5 +267,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:29:24+09:00"
+ "collected_at": "2026-12-15T06:28:32+09:00"
 }

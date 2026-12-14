@@ -4,20 +4,20 @@
   "삼천리 전기자전거"
  ],
  "search_totals": {
-  "삼천리 전기자전거": 65
+  "삼천리 전기자전거": 63
  },
- "fetched": 65,
- "unique": 64,
- "kept": 49,
+ "fetched": 63,
+ "unique": 62,
+ "kept": 48,
  "used_for_stats": 46,
- "excluded_new": 3,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 14,
  "stats": {
   "count": 46,
   "count_before_iqr": 46,
   "median": 760000,
-  "mean": 755935,
+  "mean": 755283,
   "p25": 490000,
   "p75": 962500,
   "min": 250000,
@@ -25,28 +25,52 @@
  },
  "listings": [
   {
+   "pid": 459544729,
+   "title": "삼천리 팬텀 48V 전기 자전거 배터리",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T09:43:55Z",
+   "url": "https://m.bunjang.co.kr/products/459544729",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 422254762,
    "title": "삼천리 자전거 팬텀fs(전기자전거)(짐대 설치 가능 모델)",
    "price": 850000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T20:05:00Z",
+   "updated_at": "2026-12-14T08:05:00Z",
    "url": "https://m.bunjang.co.kr/products/422254762",
    "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 459507578,
-   "title": "[미사용 신품] 삼천리 팬텀 S3 26인치 7단 전기자전거 (완조립)",
-   "price": 700000,
+   "pid": 443802576,
+   "title": "삼천리 전기자전거 팬텀",
+   "price": 860000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T13:31:14Z",
-   "url": "https://m.bunjang.co.kr/products/459507578",
-   "favorites": 2,
+   "updated_at": "2026-12-14T02:52:50Z",
+   "url": "https://m.bunjang.co.kr/products/443802576",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459461968,
+   "title": "삼천리 접이식 전기자전거 팬텀 폴라리스 2.0 2026년형 48V 20A 삼성 배터리",
+   "price": 1150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T02:11:09Z",
+   "url": "https://m.bunjang.co.kr/products/459461968",
+   "favorites": 4,
    "tags": [
-    "미개봉/새것"
+    "배터리효율"
    ],
-   "condition": "미개봉/새제품"
+   "condition": "중고"
   },
   {
    "pid": 453235500,
@@ -60,19 +84,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459461968,
-   "title": "삼천리 접이식 전기자전거 팬텀 폴라리스 2.0 2026년형 48V 20A 삼성 배터리",
-   "price": 1150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T04:19:21Z",
-   "url": "https://m.bunjang.co.kr/products/459461968",
-   "favorites": 4,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
   },
   {
    "pid": 458675260,
@@ -94,19 +105,6 @@
    "url": "https://m.bunjang.co.kr/products/458186541",
    "favorites": 2,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459544729,
-   "title": "삼천리 팬텀 48V 전기 자전거 배터리",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:15:29Z",
-   "url": "https://m.bunjang.co.kr/products/459544729",
-   "favorites": 0,
-   "tags": [
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -132,17 +130,6 @@
    "condition": "중고"
   },
   {
-   "pid": 443802576,
-   "title": "삼천리 전기자전거 팬텀",
-   "price": 860000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:37:20Z",
-   "url": "https://m.bunjang.co.kr/products/443802576",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450251946,
    "title": "삼천리 팬텀 qsf 플러스(pas+스로틀)  배달세팅 전기자전거",
    "price": 900000,
@@ -156,7 +143,7 @@
   {
    "pid": 449327751,
    "title": "삼천리자전거 20 팬텀 Q SF 플러스 전기자전거 블랙",
-   "price": 609000,
+   "price": 579000,
    "status": "SELLING",
    "updated_at": "2026-12-09T23:03:42Z",
    "url": "https://m.bunjang.co.kr/products/449327751",
@@ -182,7 +169,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T07:56:27Z",
    "url": "https://m.bunjang.co.kr/products/456358081",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -261,7 +248,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T22:50:19Z",
    "url": "https://m.bunjang.co.kr/products/445312722",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -553,7 +540,7 @@
    "status": "SELLING",
    "updated_at": "2026-01-11T07:24:52Z",
    "url": "https://m.bunjang.co.kr/products/381645167",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -577,10 +564,10 @@
    "status": "SELLING",
    "updated_at": "2026-01-04T13:54:22Z",
    "url": "https://m.bunjang.co.kr/products/374700974",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:29:24+09:00"
+ "collected_at": "2026-12-15T06:28:32+09:00"
 }

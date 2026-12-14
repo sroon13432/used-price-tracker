@@ -6,47 +6,47 @@
   "지포스 2080 Ti"
  ],
  "search_totals": {
-  "RTX 2080 Ti": 20,
+  "RTX 2080 Ti": 19,
   "2080ti": 36,
   "지포스 2080 Ti": 6
  },
- "fetched": 62,
- "unique": 45,
+ "fetched": 61,
+ "unique": 44,
  "kept": 9,
  "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 36,
+ "dropped": 35,
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
   "median": 360000,
-  "mean": 362354,
+  "mean": 361243,
   "p25": 344500,
   "p75": 386050,
-  "min": 320000,
+  "min": 310000,
   "max": 399090
  },
  "listings": [
-  {
-   "pid": 451558999,
-   "title": "갤럭시 GALAX 지포스 RTX 2080 Ti SG V2 D6 11GB",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T23:59:29Z",
-   "url": "https://m.bunjang.co.kr/products/451558999",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 458722096,
    "title": "EVGA RTX 2080Ti 11GB",
    "price": 360000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T05:31:01Z",
+   "updated_at": "2026-12-14T00:56:44Z",
    "url": "https://m.bunjang.co.kr/products/458722096",
-   "favorites": 11,
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451558999,
+   "title": "갤럭시 GALAX 지포스 RTX 2080 Ti SG V2 D6 11GB",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T23:59:29Z",
+   "url": "https://m.bunjang.co.kr/products/451558999",
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T17:26:16Z",
    "url": "https://m.bunjang.co.kr/products/457146785",
-   "favorites": 9,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -128,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:50:56+09:00"
+ "collected_at": "2026-12-15T05:50:14+09:00"
 }

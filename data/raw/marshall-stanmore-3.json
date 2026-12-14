@@ -11,17 +11,17 @@
  "fetched": 42,
  "unique": 22,
  "kept": 19,
- "used_for_stats": 12,
- "excluded_new": 7,
+ "used_for_stats": 11,
+ "excluded_new": 8,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 12,
+  "count": 10,
+  "count_before_iqr": 11,
   "median": 400000,
-  "mean": 404455,
-  "p25": 380000,
-  "p75": 420000,
+  "mean": 408900,
+  "p25": 395000,
+  "p75": 427500,
   "min": 349000,
   "max": 490000
  },
@@ -31,11 +31,37 @@
    "title": "마샬 스탠모어3 스탠드 포함",
    "price": 490000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T05:59:28Z",
+   "updated_at": "2026-12-14T09:08:00Z",
    "url": "https://m.bunjang.co.kr/products/448837559",
    "favorites": 15,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 460664607,
+   "title": "마샬 스탠모어 3 홈 블루투스 스피커 미개봉",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T06:24:22Z",
+   "url": "https://m.bunjang.co.kr/products/460664607",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 456429520,
+   "title": "마샬 미개봉 스탠모어 3 크림",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T00:04:54Z",
+   "url": "https://m.bunjang.co.kr/products/456429520",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 459337083,
@@ -49,17 +75,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459242220,
-   "title": "마샬 스피커 스탠모어3",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:11:49Z",
-   "url": "https://m.bunjang.co.kr/products/459242220",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 286930746,
    "title": "(새상품) 마샬 스탠모어3 블루투스 스피커",
    "price": 329000,
@@ -67,19 +82,6 @@
    "updated_at": "2026-12-10T06:31:16Z",
    "url": "https://m.bunjang.co.kr/products/286930746",
    "favorites": 90,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 456429520,
-   "title": "마샬 미개봉 스탠모어 3 크림",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T10:48:20Z",
-   "url": "https://m.bunjang.co.kr/products/456429520",
-   "favorites": 9,
    "tags": [
     "미개봉/새것"
    ],
@@ -252,5 +254,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:14:58+09:00"
+ "collected_at": "2026-12-15T06:14:11+09:00"
 }

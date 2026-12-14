@@ -13,39 +13,28 @@
  "fetched": 41,
  "unique": 37,
  "kept": 12,
- "used_for_stats": 10,
- "excluded_new": 2,
+ "used_for_stats": 9,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 25,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 530000,
-  "mean": 517400,
-  "p25": 296750,
-  "p75": 760000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 500000,
+  "mean": 497111,
+  "p25": 243500,
+  "p75": 770000,
   "min": 137000,
   "max": 850000
  },
  "listings": [
   {
-   "pid": 460388738,
-   "title": "다이슨 V15 오리진 플러피 청소기",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T13:44:16Z",
-   "url": "https://m.bunjang.co.kr/products/460388738",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459184252,
+   "pid": 458985588,
    "title": "깨끗하게 세척한 다이슨 V15 무선 진공 청소기 본체",
    "price": 137000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T01:13:02Z",
-   "url": "https://m.bunjang.co.kr/products/459184252",
+   "updated_at": "2026-12-14T05:57:55Z",
+   "url": "https://m.bunjang.co.kr/products/458985588",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -55,20 +44,9 @@
    "title": "다이슨 V15(정가 139만원) 서브마린 골드 무선청소기(물걸레 모드 가능)",
    "price": 500000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T06:34:12Z",
+   "updated_at": "2026-12-14T02:06:01Z",
    "url": "https://m.bunjang.co.kr/products/458287719",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458985588,
-   "title": "깨끗하게 세척한 다이슨 V15 무선 진공 청소기 본체",
-   "price": 137000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:52:08Z",
-   "url": "https://m.bunjang.co.kr/products/458985588",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -77,11 +55,35 @@
    "title": "다이슨  V15s 디텍트 서브마린",
    "price": 560000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T18:49:08Z",
+   "updated_at": "2026-12-14T01:20:21Z",
    "url": "https://m.bunjang.co.kr/products/450585766",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 459184252,
+   "title": "깨끗하게 세척한 다이슨 V15 무선 진공 청소기 본체",
+   "price": 137000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T00:48:22Z",
+   "url": "https://m.bunjang.co.kr/products/459184252",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460388738,
+   "title": "다이슨 V15 오리진 플러피 청소기(미개봉)",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T13:44:16Z",
+   "url": "https://m.bunjang.co.kr/products/460388738",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 457802974,
@@ -168,5 +170,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:55:43+09:00"
+ "collected_at": "2026-12-15T05:55:02+09:00"
 }

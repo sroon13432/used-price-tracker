@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "타이틀리스트 T150": 24,
-  "타이틀리스트 T150 아이언": 20
+  "타이틀리스트 T150 아이언": 19
  },
- "fetched": 44,
+ "fetched": 43,
  "unique": 24,
  "kept": 20,
  "used_for_stats": 20,
@@ -16,20 +16,31 @@
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 18,
+  "count": 19,
   "count_before_iqr": 20,
-  "median": 897500,
-  "mean": 979111,
-  "p25": 815750,
-  "p75": 1075000,
+  "median": 900000,
+  "mean": 991263,
+  "p25": 821000,
+  "p75": 1110000,
   "min": 600000,
   "max": 1600000
  },
  "listings": [
   {
+   "pid": 460883006,
+   "title": "타이틀리스트 4세대 T150 5-p 다이나믹골드120 s200",
+   "price": 1250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:34:12Z",
+   "url": "https://m.bunjang.co.kr/products/460883006",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459942585,
    "title": "타이틀리스트 T150 4세대 아이언 판매",
-   "price": 1150000,
+   "price": 1110000,
    "status": "SELLING",
    "updated_at": "2026-12-12T10:56:37Z",
    "url": "https://m.bunjang.co.kr/products/459942585",
@@ -192,17 +203,6 @@
    "condition": "중고"
   },
   {
-   "pid": 421798319,
-   "title": "타이틀리스트  신형 T150 FORGED(4세대) 스틸 아이언세트",
-   "price": 1656000,
-   "status": "SELLING",
-   "updated_at": "2026-08-09T21:50:29Z",
-   "url": "https://m.bunjang.co.kr/products/421798319",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 423680548,
    "title": "타이틀리스트 T150-3세대 뉴다골95 S200 아이언세트",
    "price": 955000,
@@ -247,5 +247,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:24:35+09:00"
+ "collected_at": "2026-12-15T06:23:46+09:00"
 }

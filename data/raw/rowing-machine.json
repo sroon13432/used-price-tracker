@@ -4,26 +4,37 @@
   "로잉머신"
  ],
  "search_totals": {
-  "로잉머신": 102
+  "로잉머신": 101
  },
  "fetched": 102,
- "unique": 102,
- "kept": 50,
- "used_for_stats": 48,
+ "unique": 101,
+ "kept": 49,
+ "used_for_stats": 47,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 52,
  "stats": {
-  "count": 48,
-  "count_before_iqr": 48,
+  "count": 47,
+  "count_before_iqr": 47,
   "median": 500000,
-  "mean": 537940,
+  "mean": 532789,
   "p25": 200000,
-  "p75": 787500,
+  "p75": 790000,
   "min": 120000,
   "max": 1360000
  },
  "listings": [
+  {
+   "pid": 423408261,
+   "title": "짭셉 로잉머신 팝니다",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T10:56:11Z",
+   "url": "https://m.bunjang.co.kr/products/423408261",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459806121,
    "title": "스포틀러 로잉머신 에이트 BGB322 조정 스윙 노젓기 로잉",
@@ -43,17 +54,6 @@
    "updated_at": "2026-12-13T05:01:34Z",
    "url": "https://m.bunjang.co.kr/products/383632294",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457794735,
-   "title": "컨셉2 pm5로잉머신(25년 구입, 146km탑승), 전용 매트포함",
-   "price": 780000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T02:26:25Z",
-   "url": "https://m.bunjang.co.kr/products/457794735",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -122,17 +122,6 @@
    "updated_at": "2026-12-03T13:55:31Z",
    "url": "https://m.bunjang.co.kr/products/456689877",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423408261,
-   "title": "짭셉 로잉머신 팝니다",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T06:47:50Z",
-   "url": "https://m.bunjang.co.kr/products/423408261",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -378,7 +367,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-27T06:18:31Z",
    "url": "https://m.bunjang.co.kr/products/416475798",
-   "favorites": 13,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -581,5 +570,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:29:24+09:00"
+ "collected_at": "2026-12-15T06:28:32+09:00"
 }

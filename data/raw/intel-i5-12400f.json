@@ -6,28 +6,39 @@
   "인텔 12400F"
  ],
  "search_totals": {
-  "12400F": 229,
-  "i5 12400F": 61,
-  "인텔 12400F": 92
+  "12400F": 244,
+  "i5 12400F": 65,
+  "인텔 12400F": 97
  },
- "fetched": 274,
- "unique": 70,
- "kept": 19,
- "used_for_stats": 19,
+ "fetched": 281,
+ "unique": 73,
+ "kept": 20,
+ "used_for_stats": 20,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 51,
+ "dropped": 53,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
+  "count": 20,
+  "count_before_iqr": 20,
   "median": 140000,
-  "mean": 157699,
-  "p25": 135000,
-  "p75": 190000,
-  "min": 120000,
-  "max": 240000
+  "mean": 153214,
+  "p25": 131250,
+  "p75": 187500,
+  "min": 115000,
+  "max": 213000
  },
  "listings": [
+  {
+   "pid": 446100429,
+   "title": "인텔 12세대 CPU i5-12400F 판매",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T04:46:29Z",
+   "url": "https://m.bunjang.co.kr/products/446100429",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460460005,
    "title": "인텔 i5-12400F 정품 CPU 판매합니다.",
@@ -62,20 +73,9 @@
    "condition": "중고"
   },
   {
-   "pid": 446100429,
-   "title": "인텔 12세대 CPU i5-12400F 판매",
-   "price": 145000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T04:36:43Z",
-   "url": "https://m.bunjang.co.kr/products/446100429",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459592707,
    "title": "인텔 코어 i5-12400F CPU",
-   "price": 120000,
+   "price": 115000,
    "status": "SELLING",
    "updated_at": "2026-12-11T11:58:02Z",
    "url": "https://m.bunjang.co.kr/products/459592707",
@@ -86,7 +86,7 @@
   {
    "pid": 459526231,
    "title": "msi mag b660m ddr5, i5 12400f, socool rc310 cpu 쿨러",
-   "price": 240000,
+   "price": 198000,
    "status": "SELLING",
    "updated_at": "2026-12-11T08:04:44Z",
    "url": "https://m.bunjang.co.kr/products/459526231",
@@ -101,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T04:04:45Z",
    "url": "https://m.bunjang.co.kr/products/459464813",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -113,6 +113,17 @@
    "updated_at": "2026-12-08T08:32:03Z",
    "url": "https://m.bunjang.co.kr/products/443904767",
    "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458123957,
+   "title": "인텔 코어 i5-12400F CPU",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T15:53:50Z",
+   "url": "https://m.bunjang.co.kr/products/458123957",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -238,5 +249,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:36:41+09:00"
+ "collected_at": "2026-12-15T05:36:06+09:00"
 }

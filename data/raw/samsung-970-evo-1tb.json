@@ -5,20 +5,20 @@
   "삼성 970 EVO 1TB"
  ],
  "search_totals": {
-  "970 EVO 1TB": 9,
-  "삼성 970 EVO 1TB": 9
+  "970 EVO 1TB": 10,
+  "삼성 970 EVO 1TB": 10
  },
- "fetched": 18,
- "unique": 9,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 20,
+ "unique": 10,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 4,
-  "median": 209000,
-  "mean": 207000,
+  "count": 5,
+  "median": 210000,
+  "mean": 207600,
   "p25": 180000,
   "p75": 230000,
   "min": 180000,
@@ -26,6 +26,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460666594,
+   "title": "삼성 970evo 1TB",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T15:15:09Z",
+   "url": "https://m.bunjang.co.kr/products/460666594",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447614614,
    "title": "삼성 970EVO SSD 1TB (1테라) 판매해요",
@@ -71,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:10:10+09:00"
+ "collected_at": "2026-12-15T06:09:23+09:00"
 }

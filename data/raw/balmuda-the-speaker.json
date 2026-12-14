@@ -7,20 +7,20 @@
  ],
  "search_totals": {
   "발뮤다 더 스피커": 4,
-  "발뮤다 스피커": 5,
+  "발뮤다 스피커": 6,
   "balmuda the speaker": 1
  },
- "fetched": 10,
- "unique": 5,
- "kept": 4,
- "used_for_stats": 3,
+ "fetched": 11,
+ "unique": 6,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 3,
-  "median": 190000,
-  "mean": 200000,
+  "count": 4,
+  "median": 205000,
+  "mean": 205000,
   "p25": 160000,
   "p75": 250000,
   "min": 160000,
@@ -28,6 +28,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460603352,
+   "title": "발뮤다 스피커",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T03:31:50Z",
+   "url": "https://m.bunjang.co.kr/products/460603352",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458769380,
    "title": "발뮤다 스피커",
@@ -75,5 +86,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-14T06:00:32+09:00"
+ "collected_at": "2026-12-15T05:59:49+09:00"
 }

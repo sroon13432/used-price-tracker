@@ -4,24 +4,24 @@
   "와인셀러"
  ],
  "search_totals": {
-  "와인셀러": 54
+  "와인셀러": 55
  },
- "fetched": 54,
- "unique": 53,
- "kept": 25,
- "used_for_stats": 15,
+ "fetched": 55,
+ "unique": 54,
+ "kept": 26,
+ "used_for_stats": 16,
  "excluded_new": 10,
  "excluded_variant": 0,
  "dropped": 28,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 15,
-  "median": 120000,
-  "mean": 172231,
-  "p25": 104000,
-  "p75": 195000,
+  "count": 16,
+  "count_before_iqr": 16,
+  "median": 160500,
+  "mean": 264938,
+  "p25": 108500,
+  "p75": 395000,
   "min": 90000,
-  "max": 400000
+  "max": 800000
  },
  "listings": [
   {
@@ -29,12 +29,23 @@
    "title": "캐리어 와인셀러 10구 부산직거래",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T14:45:14Z",
+   "updated_at": "2026-12-14T19:05:15Z",
    "url": "https://m.bunjang.co.kr/products/300796227",
    "favorites": 10,
    "tags": [
     "직거래"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 460661184,
+   "title": "하이얼 아쿠아 듀얼 와인셀러 80병",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T06:10:56Z",
+   "url": "https://m.bunjang.co.kr/products/460661184",
+   "favorites": 0,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -80,7 +91,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T07:12:15Z",
    "url": "https://m.bunjang.co.kr/products/458927468",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -323,5 +334,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:43:56+09:00"
+ "collected_at": "2026-12-15T06:42:52+09:00"
 }

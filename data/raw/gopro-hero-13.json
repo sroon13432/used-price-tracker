@@ -13,21 +13,36 @@
  "fetched": 51,
  "unique": 36,
  "kept": 17,
- "used_for_stats": 15,
- "excluded_new": 2,
+ "used_for_stats": 14,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 19,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
+  "count": 14,
+  "count_before_iqr": 14,
   "median": 500000,
-  "mean": 508533,
-  "p25": 400000,
-  "p75": 600000,
+  "mean": 512714,
+  "p25": 422500,
+  "p75": 612500,
   "min": 380000,
   "max": 650000
  },
  "listings": [
+  {
+   "pid": 460921790,
+   "title": "[미사용] 딥큐브 DC-413Pro 고프로13 알루미늄 방수하우징 M67 풀박스",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T15:52:46Z",
+   "url": "https://m.bunjang.co.kr/products/460921790",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 446986064,
    "title": "고프로 13 블랙 판매합니다",
@@ -42,7 +57,7 @@
   {
    "pid": 458105517,
    "title": "신품급) 고프로 히어로 13 블랙 + 배터리 풀팩 + 가방",
-   "price": 500000,
+   "price": 480000,
    "status": "SELLING",
    "updated_at": "2026-12-12T14:45:54Z",
    "url": "https://m.bunjang.co.kr/products/458105517",
@@ -79,20 +94,9 @@
    "condition": "중고"
   },
   {
-   "pid": 458278260,
-   "title": "고프로 13 블랙 액션캠",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T07:58:11Z",
-   "url": "https://m.bunjang.co.kr/products/458278260",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456251915,
    "title": "고프로 히어로 13",
-   "price": 550000,
+   "price": 500000,
    "status": "SELLING",
    "updated_at": "2026-12-02T10:51:39Z",
    "url": "https://m.bunjang.co.kr/products/456251915",
@@ -129,7 +133,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T07:47:48Z",
    "url": "https://m.bunjang.co.kr/products/449502680",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [
     "미개봉/새것"
    ],
@@ -228,5 +232,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:46:09+09:00"
+ "collected_at": "2026-12-15T05:45:26+09:00"
 }

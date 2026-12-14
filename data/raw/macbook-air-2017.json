@@ -4,26 +4,62 @@
   "맥북 에어 2017"
  ],
  "search_totals": {
-  "맥북 에어 2017": 12
+  "맥북 에어 2017": 14
  },
- "fetched": 12,
- "unique": 12,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 14,
+ "unique": 14,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 9,
+  "count": 9,
+  "count_before_iqr": 11,
   "median": 200000,
-  "mean": 217125,
-  "p25": 192750,
-  "p75": 225000,
+  "mean": 206333,
+  "p25": 193500,
+  "p75": 220000,
   "min": 190000,
-  "max": 320000
+  "max": 230000
  },
  "listings": [
+  {
+   "pid": 460860639,
+   "title": "맥북 에어 2017",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T12:42:20Z",
+   "url": "https://m.bunjang.co.kr/products/460860639",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460824395,
+   "title": "맥북에어 2017 (1.8GHz/8GB/256GB)",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T11:10:46Z",
+   "url": "https://m.bunjang.co.kr/products/460824395",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 369522939,
+   "title": "맥북 에어 13인치 2017 풀박스 (로고 불들어오는 모델)",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T06:39:57Z",
+   "url": "https://m.bunjang.co.kr/products/369522939",
+   "favorites": 2,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 390263181,
    "title": "맥북 에어 13인치 2017 128GB",
@@ -44,20 +80,6 @@
    "url": "https://m.bunjang.co.kr/products/386730101",
    "favorites": 23,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 369522939,
-   "title": "맥북 에어 13인치 2017 풀박스 (로고 불들어오는 모델)",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-11-15T15:22:46Z",
-   "url": "https://m.bunjang.co.kr/products/369522939",
-   "favorites": 2,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -129,5 +151,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:34:12+09:00"
+ "collected_at": "2026-12-15T06:33:19+09:00"
 }

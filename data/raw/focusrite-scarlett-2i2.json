@@ -5,35 +5,35 @@
   "포커스라이트 스칼렛 2i2"
  ],
  "search_totals": {
-  "스칼렛 2i2": 21,
-  "포커스라이트 스칼렛 2i2": 9
+  "스칼렛 2i2": 22,
+  "포커스라이트 스칼렛 2i2": 10
  },
- "fetched": 30,
- "unique": 21,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 32,
+ "unique": 22,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 5,
-  "median": 170000,
-  "mean": 197600,
-  "p25": 110000,
-  "p75": 290000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 167500,
+  "mean": 192167,
+  "p25": 147500,
+  "p75": 266000,
   "min": 110000,
-  "max": 290000,
-  "small_sample": true
+  "max": 290000
  },
  "listings": [
   {
-   "pid": 394341117,
-   "title": "포커스라이트 스칼렛 2i2 2세대",
-   "price": 110000,
+   "pid": 460880665,
+   "title": "Focusrite Scarlett 스칼렛 스튜디오 2i2",
+   "price": 165000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T05:45:07Z",
-   "url": "https://m.bunjang.co.kr/products/394341117",
-   "favorites": 18,
+   "updated_at": "2026-12-14T13:27:42Z",
+   "url": "https://m.bunjang.co.kr/products/460880665",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -49,13 +49,24 @@
    "condition": "중고"
   },
   {
+   "pid": 394341117,
+   "title": "포커스라이트 스칼렛 2i2 2세대",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T05:45:07Z",
+   "url": "https://m.bunjang.co.kr/products/394341117",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459583527,
    "title": "스칼렛2i2 2세대 스튜디오 레코딩패키지 포커스라이트 스칼렛 2I2 2세대 레코딩 패키지",
    "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-12-11T11:26:00Z",
    "url": "https://m.bunjang.co.kr/products/459583527",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:29:24+09:00"
+ "collected_at": "2026-12-15T06:28:32+09:00"
 }

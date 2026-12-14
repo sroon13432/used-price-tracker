@@ -8,20 +8,20 @@
  "search_totals": {
   "고프로 히어로 12": 25,
   "GoPro Hero 12": 9,
-  "고프로12": 89
+  "고프로12": 88
  },
- "fetched": 123,
- "unique": 89,
- "kept": 59,
- "used_for_stats": 54,
+ "fetched": 122,
+ "unique": 88,
+ "kept": 58,
+ "used_for_stats": 53,
  "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 30,
  "stats": {
-  "count": 54,
-  "count_before_iqr": 54,
+  "count": 53,
+  "count_before_iqr": 53,
   "median": 350000,
-  "mean": 362130,
+  "mean": 364245,
   "p25": 320000,
   "p75": 400000,
   "min": 250000,
@@ -29,13 +29,24 @@
  },
  "listings": [
   {
+   "pid": 411753670,
+   "title": "고프로12 전용가방 듀얼패키지",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T12:50:55Z",
+   "url": "https://m.bunjang.co.kr/products/411753670",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460396403,
    "title": "고프로12 세트",
    "price": 400000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T14:08:09Z",
+   "updated_at": "2026-12-14T05:39:28Z",
    "url": "https://m.bunjang.co.kr/products/460396403",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -46,24 +57,13 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T12:05:23Z",
    "url": "https://m.bunjang.co.kr/products/416673922",
-   "favorites": 13,
+   "favorites": 12,
    "tags": [
     "풀박스",
     "박스있음",
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 428306797,
-   "title": "고프로 12블랙",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T08:32:53Z",
-   "url": "https://m.bunjang.co.kr/products/428306797",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 457749020,
@@ -80,24 +80,13 @@
    "condition": "중고"
   },
   {
-   "pid": 411753670,
-   "title": "고프로12 전용가방 듀얼패키지",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T06:45:29Z",
-   "url": "https://m.bunjang.co.kr/products/411753670",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456085138,
    "title": "고프로 HERO12 블랙 액션캠 세트",
    "price": 330000,
    "status": "SELLING",
    "updated_at": "2026-12-12T01:48:06Z",
    "url": "https://m.bunjang.co.kr/products/456085138",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -132,7 +121,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T04:02:59Z",
    "url": "https://m.bunjang.co.kr/products/312489566",
-   "favorites": 22,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -201,7 +190,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T04:02:00Z",
    "url": "https://m.bunjang.co.kr/products/458212570",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "배터리효율"
    ],
@@ -708,5 +697,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:46:09+09:00"
+ "collected_at": "2026-12-15T05:45:26+09:00"
 }

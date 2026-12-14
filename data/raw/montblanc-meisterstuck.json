@@ -20,14 +20,58 @@
  "stats": {
   "count": 60,
   "count_before_iqr": 60,
-  "median": 640000,
-  "mean": 623479,
-  "p25": 300000,
+  "median": 657500,
+  "mean": 633646,
+  "p25": 305000,
   "p75": 900000,
   "min": 80000,
   "max": 1450000
  },
  "listings": [
+  {
+   "pid": 460003006,
+   "title": "몽블랑 마이스터스튁 164 볼펜",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T11:53:05Z",
+   "url": "https://m.bunjang.co.kr/products/460003006",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460639923,
+   "title": "267006940 몽블랑 마이스터스튁 솔리테어 람세스 볼펜",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T05:10:41Z",
+   "url": "https://m.bunjang.co.kr/products/460639923",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444759644,
+   "title": "몽블랑 마이스터스튁 146 은장 F닙",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T03:55:58Z",
+   "url": "https://m.bunjang.co.kr/products/444759644",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444328316,
+   "title": "몽블랑 마이스터스튁 블랙 레더 클러치백 10552305",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T03:08:34Z",
+   "url": "https://m.bunjang.co.kr/products/444328316",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460227007,
    "title": "몽블랑 마이스터스튁 145 M닙 블랙 만년필 (1480, 14K 585)",
@@ -66,17 +110,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460003006,
-   "title": "몽블랑 마이스터스튁 164 볼펜",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T14:19:37Z",
-   "url": "https://m.bunjang.co.kr/products/460003006",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 367387118,
    "title": "montblanc meisterstuck",
    "price": 150000,
@@ -88,17 +121,6 @@
    "condition": "중고"
   },
   {
-   "pid": 444759644,
-   "title": "몽블랑 마이스터스튁 146 은장 F닙",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T07:52:55Z",
-   "url": "https://m.bunjang.co.kr/products/444759644",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 383934596,
    "title": "몽블랑 만년필 마이스터스튁 1480 14K 버건디",
    "price": 320000,
@@ -106,17 +128,6 @@
    "updated_at": "2026-12-11T21:15:30Z",
    "url": "https://m.bunjang.co.kr/products/383934596",
    "favorites": 43,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459557992,
-   "title": "몽블랑 마이스터스튁 소프트 그레 클러치백",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:59:23Z",
-   "url": "https://m.bunjang.co.kr/products/459557992",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -220,17 +231,6 @@
    "condition": "중고"
   },
   {
-   "pid": 444328316,
-   "title": "몽블랑 마이스터스튁 블랙 레더 클러치백 10552305",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T04:37:05Z",
-   "url": "https://m.bunjang.co.kr/products/444328316",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458269007,
    "title": "몽블랑 161 마이스터스튁 르그랑 볼펜",
    "price": 199000,
@@ -325,7 +325,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-25T06:54:06Z",
    "url": "https://m.bunjang.co.kr/products/452085865",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [
     "미개봉/새것"
    ],
@@ -360,7 +360,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-20T05:06:59Z",
    "url": "https://m.bunjang.co.kr/products/450723031",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -371,7 +371,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-14T05:23:39Z",
    "url": "https://m.bunjang.co.kr/products/259466601",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -760,5 +760,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:55:43+09:00"
+ "collected_at": "2026-12-15T05:55:02+09:00"
 }

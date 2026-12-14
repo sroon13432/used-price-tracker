@@ -5,38 +5,27 @@
   "갤럭시북2 15.6인치"
  ],
  "search_totals": {
-  "갤럭시북2 15": 96,
-  "갤럭시북2 15.6인치": 78
+  "갤럭시북2 15": 93,
+  "갤럭시북2 15.6인치": 76
  },
- "fetched": 174,
- "unique": 90,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 169,
+ "unique": 87,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 84,
+ "dropped": 83,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 485000,
-  "mean": 465167,
-  "p25": 369000,
-  "p75": 571250,
-  "min": 201000,
-  "max": 650000
+  "count": 4,
+  "median": 522500,
+  "mean": 530000,
+  "p25": 425000,
+  "p75": 650000,
+  "min": 425000,
+  "max": 650000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 460388863,
-   "title": "삼성 갤럭시 북2 15.6인치",
-   "price": 201000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T13:44:47Z",
-   "url": "https://m.bunjang.co.kr/products/460388863",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 444104904,
    "title": "삼성 갤럭시북2 NT550XED-K78AR i7 8GB 256GB 15인치",
@@ -45,17 +34,6 @@
    "updated_at": "2026-12-11T01:33:02Z",
    "url": "https://m.bunjang.co.kr/products/444104904",
    "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458510853,
-   "title": "[특가] 삼성 갤럭시북2 NT550XEZ 15.6인치 노트북 (i3-12세대 / 16G / NVMe 500G)",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:51:13Z",
-   "url": "https://m.bunjang.co.kr/products/458510853",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:34:12+09:00"
+ "collected_at": "2026-12-15T06:33:19+09:00"
 }

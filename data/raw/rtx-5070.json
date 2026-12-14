@@ -6,47 +6,73 @@
   "지포스 5070"
  ],
  "search_totals": {
-  "RTX 5070": 619,
+  "RTX 5070": 616,
   "5070 그래픽카드": 24,
-  "지포스 5070": 25
+  "지포스 5070": 26
  },
- "fetched": 158,
- "unique": 131,
- "kept": 15,
+ "fetched": 159,
+ "unique": 130,
+ "kept": 17,
  "used_for_stats": 11,
- "excluded_new": 4,
+ "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 116,
+ "dropped": 113,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 1150000,
-  "mean": 1153636,
+  "mean": 1162727,
   "p25": 1000000,
-  "p75": 1250000,
+  "p75": 1280000,
   "min": 860000,
   "max": 1600000
  },
  "listings": [
   {
-   "pid": 459472646,
-   "title": "GIGABYTE 지포스 RTX 5070",
-   "price": 1180000,
+   "pid": 455188167,
+   "title": "갤럭시 RTX 5070 EX GAMER D6 12GB",
+   "price": 1150000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T15:11:44Z",
-   "url": "https://m.bunjang.co.kr/products/459472646",
-   "favorites": 1,
+   "updated_at": "2026-12-14T15:02:35Z",
+   "url": "https://m.bunjang.co.kr/products/455188167",
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 455188167,
-   "title": "갤럭시 RTX 5070 EX GAMER D6 12GB",
-   "price": 1200000,
+   "pid": 459472646,
+   "title": "GIGABYTE 지포스 RTX 5070 (미개봉)",
+   "price": 1180000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T12:49:05Z",
-   "url": "https://m.bunjang.co.kr/products/455188167",
+   "updated_at": "2026-12-14T12:47:37Z",
+   "url": "https://m.bunjang.co.kr/products/459472646",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451741744,
+   "title": "PNY RTX5070 미개봉",
+   "price": 1240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T05:20:07Z",
+   "url": "https://m.bunjang.co.kr/products/451741744",
    "favorites": 11,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460625009,
+   "title": "기가바이트 RTX 5070 그래픽카드",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T04:33:11Z",
+   "url": "https://m.bunjang.co.kr/products/460625009",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -68,14 +94,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T08:42:00Z",
    "url": "https://m.bunjang.co.kr/products/460290072",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 460272367,
    "title": "갤럭시 지포스 RTX 5070 D6 12GB",
-   "price": 1300000,
+   "price": 1280000,
    "status": "SELLING",
    "updated_at": "2026-12-13T07:50:56Z",
    "url": "https://m.bunjang.co.kr/products/460272367",
@@ -84,26 +110,13 @@
    "condition": "중고"
   },
   {
-   "pid": 451741744,
-   "title": "PNY RTX5070 미개봉",
-   "price": 1240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T06:38:47Z",
-   "url": "https://m.bunjang.co.kr/products/451741744",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 459215369,
    "title": "에이서 니트로 16/ RTX5070 / 1TB / RAM 32GB",
    "price": 1600000,
    "status": "SELLING",
    "updated_at": "2026-12-10T06:36:38Z",
    "url": "https://m.bunjang.co.kr/products/459215369",
-   "favorites": 5,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -181,6 +194,19 @@
    "condition": "중고"
   },
   {
+   "pid": 443046282,
+   "title": "(미개봉새상품) ZOTAC RTX5070 SOLID OC 팝니다.",
+   "price": 1280000,
+   "status": "SELLING",
+   "updated_at": "2026-10-29T00:00:19Z",
+   "url": "https://m.bunjang.co.kr/products/443046282",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 422100930,
    "title": "RTX5070 그래픽카드",
    "price": 860000,
@@ -203,5 +229,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:36:07+09:00"
+ "collected_at": "2026-12-15T05:36:06+09:00"
 }

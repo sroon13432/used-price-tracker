@@ -5,33 +5,44 @@
   "리안 디럭스 유모차"
  ],
  "search_totals": {
-  "리안 디럭스": 44,
+  "리안 디럭스": 45,
   "리안 디럭스 유모차": 32
  },
- "fetched": 76,
- "unique": 43,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 77,
+ "unique": 44,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 35,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 485000,
-  "mean": 462750,
-  "p25": 322750,
-  "p75": 557500,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 470000,
+  "mean": 450222,
+  "p25": 336000,
+  "p75": 555000,
   "min": 295000,
   "max": 640000
  },
  "listings": [
   {
+   "pid": 460685442,
+   "title": "핫토이 더 만달로리안 앤 그로구 디럭스버전 팝니다.",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T08:00:28Z",
+   "url": "https://m.bunjang.co.kr/products/460685442",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 451451448,
    "title": "핫토이 qs017 스타워즈 만달로리안 쿼터 피규어 디럭스",
-   "price": 500000,
+   "price": 480000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T10:20:16Z",
+   "updated_at": "2026-12-13T22:23:12Z",
    "url": "https://m.bunjang.co.kr/products/451451448",
    "favorites": 11,
    "tags": [],
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T13:44:32Z",
    "url": "https://m.bunjang.co.kr/products/311108985",
-   "favorites": 38,
+   "favorites": 40,
    "tags": [],
    "condition": "중고"
   },
@@ -99,7 +110,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T13:55:28Z",
    "url": "https://m.bunjang.co.kr/products/379902819",
-   "favorites": 15,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -115,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:29:24+09:00"
+ "collected_at": "2026-12-15T06:28:32+09:00"
 }

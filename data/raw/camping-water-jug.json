@@ -5,10 +5,10 @@
   "캠핑 워터저그"
  ],
  "search_totals": {
-  "워터저그": 132,
-  "캠핑 워터저그": 32
+  "워터저그": 134,
+  "캠핑 워터저그": 33
  },
- "fetched": 152,
+ "fetched": 153,
  "unique": 123,
  "kept": 62,
  "used_for_stats": 55,
@@ -16,22 +16,33 @@
  "excluded_variant": 0,
  "dropped": 61,
  "stats": {
-  "count": 55,
+  "count": 52,
   "count_before_iqr": 55,
   "median": 55000,
-  "mean": 69714,
-  "p25": 45205,
-  "p75": 90000,
+  "mean": 64024,
+  "p25": 45000,
+  "p75": 75000,
   "min": 40000,
-  "max": 150000
+  "max": 125000
  },
  "listings": [
+  {
+   "pid": 460903699,
+   "title": "밤켈 워터저그 샌드 베이지",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T14:34:54Z",
+   "url": "https://m.bunjang.co.kr/products/460903699",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 430042553,
    "title": "스타벅스 스탠리 워터저그 3.8L 미사용 새제품",
    "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T00:27:18Z",
+   "updated_at": "2026-12-14T11:09:22Z",
    "url": "https://m.bunjang.co.kr/products/430042553",
    "favorites": 5,
    "tags": [
@@ -446,17 +457,6 @@
    "condition": "중고"
   },
   {
-   "pid": 191184695,
-   "title": "레트로 스프라이트 빈티지 일제 워터저그 8리터 보냉 보온통",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-08-13T14:58:55Z",
-   "url": "https://m.bunjang.co.kr/products/191184695",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 423296093,
    "title": "산리오 레트로 고전 키티 체리키티 워터저그 물통 5L",
    "price": 78000,
@@ -728,5 +728,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:53:34+09:00"
+ "collected_at": "2026-12-15T06:52:24+09:00"
 }

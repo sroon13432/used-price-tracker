@@ -6,28 +6,39 @@
   "LG 4K 모니터 27"
  ],
  "search_totals": {
-  "27UP850": 5,
-  "LG 27UP850": 5,
-  "LG 4K 모니터 27": 20
+  "27UP850": 6,
+  "LG 27UP850": 6,
+  "LG 4K 모니터 27": 21
  },
- "fetched": 30,
- "unique": 20,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 33,
+ "unique": 21,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 5,
-  "median": 295000,
-  "mean": 311500,
-  "p25": 270000,
-  "p75": 380000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 313750,
+  "mean": 326250,
+  "p25": 277500,
+  "p75": 385000,
   "min": 270000,
-  "max": 380000,
-  "small_sample": true
+  "max": 400000
  },
  "listings": [
+  {
+   "pid": 460748603,
+   "title": "LG전자 4K UHD 울트라 모니터 27UP850N",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T09:23:29Z",
+   "url": "https://m.bunjang.co.kr/products/460748603",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 415695243,
    "title": "lg 4k uhd 27up850 모니터 엘지 맥북",
@@ -84,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:36:41+09:00"
+ "collected_at": "2026-12-15T05:36:06+09:00"
 }

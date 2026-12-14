@@ -8,20 +8,20 @@
   "살로몬 XA PRO": 99,
   "살로몬 XA PRO 3D": 87
  },
- "fetched": 186,
+ "fetched": 187,
  "unique": 99,
- "kept": 33,
- "used_for_stats": 31,
+ "kept": 32,
+ "used_for_stats": 30,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 66,
+ "dropped": 67,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
+  "count": 30,
+  "count_before_iqr": 30,
   "median": 120000,
-  "mean": 116355,
-  "p25": 95000,
-  "p75": 150000,
+  "mean": 116317,
+  "p25": 92500,
+  "p75": 142500,
   "min": 50000,
   "max": 180000
  },
@@ -31,7 +31,7 @@
    "title": "살로몬 xa pro 3d 알로이실버 230",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T17:38:29Z",
+   "updated_at": "2026-12-14T15:53:35Z",
    "url": "https://m.bunjang.co.kr/products/459223788",
    "favorites": 0,
    "tags": [],
@@ -40,11 +40,22 @@
   {
    "pid": 460402637,
    "title": "살로몬  xa pro 3d 270",
-   "price": 160000,
+   "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T14:26:31Z",
+   "updated_at": "2026-12-14T05:18:52Z",
    "url": "https://m.bunjang.co.kr/products/460402637",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 304480669,
+   "title": "살로몬xapro1",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T21:50:33Z",
+   "url": "https://m.bunjang.co.kr/products/304480669",
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -93,20 +104,9 @@
    "condition": "중고"
   },
   {
-   "pid": 304480669,
-   "title": "살로몬xapro1",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T21:49:36Z",
-   "url": "https://m.bunjang.co.kr/products/304480669",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459038014,
    "title": "살로몬 XA PRO 3D 실버 280",
-   "price": 55000,
+   "price": 52500,
    "status": "SELLING",
    "updated_at": "2026-12-09T12:56:48Z",
    "url": "https://m.bunjang.co.kr/products/459038014",
@@ -121,7 +121,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T12:46:15Z",
    "url": "https://m.bunjang.co.kr/products/459033774",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -137,17 +137,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458508110,
-   "title": "살로몬 XA PRO 3D 알로이 실버 240",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:34:36Z",
-   "url": "https://m.bunjang.co.kr/products/458508110",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 458231108,
@@ -224,7 +213,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-22T19:12:42Z",
    "url": "https://m.bunjang.co.kr/products/442285767",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -394,5 +383,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:39:09+09:00"
+ "collected_at": "2026-12-15T06:38:05+09:00"
 }

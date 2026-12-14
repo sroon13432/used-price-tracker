@@ -6,28 +6,41 @@
   "wf1000xm5"
  ],
  "search_totals": {
-  "WF-1000XM5": 41,
+  "WF-1000XM5": 40,
   "소니 1000XM5 무선": 11,
-  "wf1000xm5": 41
+  "wf1000xm5": 40
  },
- "fetched": 93,
- "unique": 48,
+ "fetched": 91,
+ "unique": 47,
  "kept": 18,
- "used_for_stats": 16,
- "excluded_new": 2,
+ "used_for_stats": 15,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 30,
+ "dropped": 29,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 155000,
-  "mean": 187131,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 160000,
+  "mean": 190273,
   "p25": 140000,
-  "p75": 247250,
+  "p75": 253000,
   "min": 124000,
   "max": 280000
  },
  "listings": [
+  {
+   "pid": 460869925,
+   "title": "소니 WF-1000XM5 [블랙] 새상품",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:05:11Z",
+   "url": "https://m.bunjang.co.kr/products/460869925",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 458259612,
    "title": "소니 WF-1000XM5 플래티넘 실버",
@@ -35,18 +48,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T16:16:54Z",
    "url": "https://m.bunjang.co.kr/products/458259612",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459461784,
-   "title": "소니 WF-1000XM5 플레티넘 실버",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T10:10:35Z",
-   "url": "https://m.bunjang.co.kr/products/459461784",
-   "favorites": 1,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -231,5 +233,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:50:56+09:00"
+ "collected_at": "2026-12-15T05:50:14+09:00"
 }

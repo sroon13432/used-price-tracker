@@ -6,11 +6,11 @@
   "윌렌"
  ],
  "search_totals": {
-  "마샬 윌렌": 14,
-  "Marshall Willen": 6,
-  "윌렌": 22
+  "마샬 윌렌": 15,
+  "Marshall Willen": 5,
+  "윌렌": 23
  },
- "fetched": 42,
+ "fetched": 43,
  "unique": 27,
  "kept": 17,
  "used_for_stats": 13,
@@ -21,13 +21,46 @@
   "count": 13,
   "count_before_iqr": 13,
   "median": 120000,
-  "mean": 119477,
-  "p25": 96500,
+  "mean": 122169,
+  "p25": 100000,
   "p75": 145000,
-  "min": 85000,
+  "min": 85200,
   "max": 155000
  },
  "listings": [
+  {
+   "pid": 456838576,
+   "title": "마샬 윌렌 블루투스 스피커",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T15:09:05Z",
+   "url": "https://m.bunjang.co.kr/products/456838576",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460904781,
+   "title": "마샬 윌렌1 포터블 블루투스 스피커 크림",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T14:38:30Z",
+   "url": "https://m.bunjang.co.kr/products/460904781",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460873130,
+   "title": "마샬 스피커 윌렌2 크림",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:13:57Z",
+   "url": "https://m.bunjang.co.kr/products/460873130",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 450738869,
    "title": "마샬 윌렌2 블루투스 스피커",
@@ -51,17 +84,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460223060,
-   "title": "마샬 블루투스 스피커 Willen II 월렌2 크림",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T05:17:55Z",
-   "url": "https://m.bunjang.co.kr/products/460223060",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460024803,
    "title": "[미개봉/정품] 마샬 윌렌 2 (Marshall WILLEN II) 블랙 앤 브라스",
    "price": 135000,
@@ -73,28 +95,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 456838576,
-   "title": "마샬 윌렌 블루투스 스피커",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T11:42:42Z",
-   "url": "https://m.bunjang.co.kr/products/456838576",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458927926,
-   "title": "마샬 윌렌 블루투스 스피커",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:13:51Z",
-   "url": "https://m.bunjang.co.kr/products/458927926",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 454620302,
@@ -150,7 +150,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T01:12:37Z",
    "url": "https://m.bunjang.co.kr/products/425510823",
-   "favorites": 17,
+   "favorites": 18,
    "tags": [
     "미개봉/새것"
    ],
@@ -229,5 +229,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:55:43+09:00"
+ "collected_at": "2026-12-15T05:55:02+09:00"
 }

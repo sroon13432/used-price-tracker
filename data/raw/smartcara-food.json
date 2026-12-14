@@ -5,21 +5,21 @@
   "스마트카라 음식물처리기"
  ],
  "search_totals": {
-  "스마트카라": 54,
-  "스마트카라 음식물처리기": 39
+  "스마트카라": 55,
+  "스마트카라 음식물처리기": 40
  },
- "fetched": 93,
- "unique": 53,
+ "fetched": 95,
+ "unique": 54,
  "kept": 39,
  "used_for_stats": 33,
  "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 14,
+ "dropped": 15,
  "stats": {
   "count": 33,
   "count_before_iqr": 33,
   "median": 210000,
-  "mean": 247879,
+  "mean": 247424,
   "p25": 160000,
   "p75": 340000,
   "min": 120000,
@@ -27,13 +27,24 @@
  },
  "listings": [
   {
-   "pid": 460121581,
+   "pid": 460529805,
    "title": "스마트 카라 음식물 처리기 음성기능 얼마사용 안코 보관만해서 깨끗해요 가격 많이 내렸어요",
    "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T22:17:53Z",
-   "url": "https://m.bunjang.co.kr/products/460121581",
+   "updated_at": "2026-12-13T23:09:38Z",
+   "url": "https://m.bunjang.co.kr/products/460529805",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425169808,
+   "title": "스마트 카라 음식물 처리기 PCS-500D",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T21:30:55Z",
+   "url": "https://m.bunjang.co.kr/products/425169808",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-12T07:56:54Z",
    "url": "https://m.bunjang.co.kr/products/453551561",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425169808,
-   "title": "스마트 카라 음식물 처리기 PCS-500D",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T22:10:39Z",
-   "url": "https://m.bunjang.co.kr/products/425169808",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -99,7 +99,7 @@
   {
    "pid": 252478685,
    "title": "스마트카라 음식물처리기",
-   "price": 200000,
+   "price": 185000,
    "status": "SELLING",
    "updated_at": "2026-12-05T11:34:41Z",
    "url": "https://m.bunjang.co.kr/products/252478685",
@@ -468,5 +468,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-14T06:14:58+09:00"
+ "collected_at": "2026-12-15T06:14:11+09:00"
 }

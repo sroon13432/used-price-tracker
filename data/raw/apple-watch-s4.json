@@ -5,27 +5,38 @@
   "애플워치 시리즈 4"
  ],
  "search_totals": {
-  "애플워치 4": 4276,
-  "애플워치 시리즈 4": 184
+  "애플워치 4": 4281,
+  "애플워치 시리즈 4": 185
  },
  "fetched": 240,
  "unique": 231,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 225,
+ "dropped": 224,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 7,
+  "count_before_iqr": 7,
   "median": 60000,
-  "mean": 61250,
-  "p25": 44000,
-  "p75": 73625,
+  "mean": 70786,
+  "p25": 45000,
+  "p75": 95000,
   "min": 41000,
-  "max": 95000
+  "max": 128000
  },
  "listings": [
+  {
+   "pid": 460873921,
+   "title": "애플워치 SE2 시리즈 40mm 미드나이트 (성능100%)",
+   "price": 128000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:16:10Z",
+   "url": "https://m.bunjang.co.kr/products/460873921",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456554664,
    "title": "Apple Watch Series 4 GPS+Cellular 44 mm 판매 애플워치 애플 워치 시리즈 4 시리즈4 셀룰러",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T08:07:30Z",
    "url": "https://m.bunjang.co.kr/products/456554664",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:34:12+09:00"
+ "collected_at": "2026-12-15T06:33:19+09:00"
 }

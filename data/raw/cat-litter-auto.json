@@ -5,33 +5,44 @@
   "고양이 자동 화장실"
  ],
  "search_totals": {
-  "자동 화장실": 27,
-  "고양이 자동 화장실": 18
+  "자동 화장실": 28,
+  "고양이 자동 화장실": 19
  },
- "fetched": 45,
- "unique": 27,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 47,
+ "unique": 28,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 255000,
-  "mean": 319500,
-  "p25": 173750,
-  "p75": 475000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 250000,
+  "mean": 308636,
+  "p25": 200000,
+  "p75": 400000,
   "min": 90000,
   "max": 700000
  },
  "listings": [
   {
+   "pid": 460821218,
+   "title": "코오롱 페테토 니카사 M1 오픈형 고양이 자동화장실 M1",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T11:01:34Z",
+   "url": "https://m.bunjang.co.kr/products/460821218",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 451155159,
    "title": "고양이 모래 자동화장실 및 급수기 세트",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T00:30:51Z",
+   "updated_at": "2026-12-14T00:31:01Z",
    "url": "https://m.bunjang.co.kr/products/451155159",
    "favorites": 0,
    "tags": [],
@@ -137,5 +148,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:48:45+09:00"
+ "collected_at": "2026-12-15T06:42:52+09:00"
 }

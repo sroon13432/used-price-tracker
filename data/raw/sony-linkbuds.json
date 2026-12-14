@@ -10,22 +10,33 @@
  },
  "fetched": 31,
  "unique": 16,
- "kept": 10,
- "used_for_stats": 10,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 5,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
+  "count": 11,
+  "count_before_iqr": 11,
   "median": 140000,
-  "mean": 118106,
-  "p25": 87500,
-  "p75": 142500,
-  "min": 50000,
+  "mean": 111005,
+  "p25": 80000,
+  "p75": 140000,
+  "min": 40000,
   "max": 150000
  },
  "listings": [
+  {
+   "pid": 460710804,
+   "title": "소니 링크버즈S 무선 이어폰 크림",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T08:40:31Z",
+   "url": "https://m.bunjang.co.kr/products/460710804",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 445655942,
    "title": "소니 링크버즈 클립 베이지",
@@ -137,5 +148,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:53:34+09:00"
+ "collected_at": "2026-12-15T06:52:24+09:00"
 }

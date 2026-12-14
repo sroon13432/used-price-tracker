@@ -8,14 +8,14 @@
  },
  "fetched": 41,
  "unique": 40,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 34,
+ "dropped": 33,
  "stats": {
   "count": 6,
-  "count_before_iqr": 6,
+  "count_before_iqr": 7,
   "median": 744000,
   "mean": 743833,
   "p25": 738500,
@@ -25,13 +25,26 @@
  },
  "listings": [
   {
+   "pid": 460869020,
+   "title": "Nikon D7500 바디 2배터리 구성",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:02:41Z",
+   "url": "https://m.bunjang.co.kr/products/460869020",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 448077784,
    "title": "(A급 풀박) 니콘 D7500",
    "price": 749000,
    "status": "SELLING",
    "updated_at": "2026-12-10T15:02:09Z",
    "url": "https://m.bunjang.co.kr/products/448077784",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [
     "풀박스"
    ],
@@ -55,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T15:24:14Z",
    "url": "https://m.bunjang.co.kr/products/448037554",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "풀박스"
    ],
@@ -97,5 +110,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:34:12+09:00"
+ "collected_at": "2026-12-15T06:33:19+09:00"
 }

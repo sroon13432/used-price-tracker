@@ -6,21 +6,21 @@
   "샤오미 15 울트라"
  ],
  "search_totals": {
-  "샤오미 15": 15,
+  "샤오미 15": 16,
   "Xiaomi 15": 0,
   "샤오미 15 울트라": 2
  },
- "fetched": 17,
- "unique": 15,
- "kept": 5,
- "used_for_stats": 4,
+ "fetched": 18,
+ "unique": 16,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 4,
-  "median": 570000,
-  "mean": 585000,
+  "count": 5,
+  "median": 530000,
+  "mean": 566000,
   "p25": 500000,
   "p75": 700000,
   "min": 500000,
@@ -29,24 +29,35 @@
  },
  "listings": [
   {
+   "pid": 460674677,
+   "title": "샤오미 15(내수용)",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T20:06:12Z",
+   "url": "https://m.bunjang.co.kr/products/460674677",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458878140,
    "title": "샤오미 15 블랙 12g/256g 판매",
    "price": 580000,
    "status": "SELLING",
    "updated_at": "2026-12-09T04:01:56Z",
    "url": "https://m.bunjang.co.kr/products/458878140",
-   "favorites": 7,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 456221043,
    "title": "샤오미15 화이트,256기가(중국내수,배터리100%) / XIOMI 15",
-   "price": 560000,
+   "price": 530000,
    "status": "SELLING",
    "updated_at": "2026-12-02T09:35:08Z",
    "url": "https://m.bunjang.co.kr/products/456221043",
-   "favorites": 3,
+   "favorites": 6,
    "tags": [
     "배터리효율"
    ],
@@ -88,5 +99,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:46:09+09:00"
+ "collected_at": "2026-12-15T05:45:26+09:00"
 }

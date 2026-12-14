@@ -4,32 +4,43 @@
   "캐나다구스 랭포드"
  ],
  "search_totals": {
-  "캐나다구스 랭포드": 37
+  "캐나다구스 랭포드": 36
  },
- "fetched": 37,
- "unique": 37,
+ "fetched": 36,
+ "unique": 36,
  "kept": 25,
  "used_for_stats": 24,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 11,
  "stats": {
   "count": 24,
   "count_before_iqr": 24,
   "median": 650000,
-  "mean": 678938,
+  "mean": 678521,
   "p25": 484250,
-  "p75": 847500,
+  "p75": 845000,
   "min": 365000,
   "max": 1100000
  },
  "listings": [
   {
+   "pid": 432342239,
+   "title": "캐나다구스 랭포드파카 L",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T15:17:46Z",
+   "url": "https://m.bunjang.co.kr/products/432342239",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455874494,
    "title": "캐나다구스 랭포드 패딩 파카 그라파이트 퓨전핏 L 100~105",
    "price": 650000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T09:36:06Z",
+   "updated_at": "2026-12-14T09:01:30Z",
    "url": "https://m.bunjang.co.kr/products/455874494",
    "favorites": 9,
    "tags": [],
@@ -38,22 +49,11 @@
   {
    "pid": 448869368,
    "title": "캐나다구스 랭포드 파카 notched brim L사이즈",
-   "price": 840000,
+   "price": 830000,
    "status": "SELLING",
    "updated_at": "2026-12-13T03:53:43Z",
    "url": "https://m.bunjang.co.kr/products/448869368",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432342239,
-   "title": "캐나다구스 랭포드파카 L",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T01:31:39Z",
-   "url": "https://m.bunjang.co.kr/products/432342239",
-   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -97,7 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T14:39:09Z",
    "url": "https://m.bunjang.co.kr/products/456894910",
-   "favorites": 9,
+   "favorites": 8,
    "tags": [
     "급처"
    ],
@@ -143,7 +143,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-23T10:15:16Z",
    "url": "https://m.bunjang.co.kr/products/450036773",
-   "favorites": 5,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -304,5 +304,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:24:35+09:00"
+ "collected_at": "2026-12-15T06:23:46+09:00"
 }

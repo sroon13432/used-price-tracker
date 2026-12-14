@@ -6,20 +6,20 @@
  "search_totals": {
   "러닝머신": 132
  },
- "fetched": 107,
- "unique": 107,
- "kept": 27,
- "used_for_stats": 25,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 26,
+ "used_for_stats": 24,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 80,
+ "dropped": 94,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 25,
+  "count": 22,
+  "count_before_iqr": 24,
   "median": 350000,
-  "mean": 398261,
+  "mean": 400455,
   "p25": 250000,
-  "p75": 500000,
+  "p75": 525000,
   "min": 130000,
   "max": 800000
  },
@@ -73,17 +73,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458292642,
-   "title": "아이러너 X7 러닝머신 판매합니다",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T08:44:51Z",
-   "url": "https://m.bunjang.co.kr/products/458292642",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 455463321,
@@ -328,5 +317,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:29:24+09:00"
+ "collected_at": "2026-12-15T06:28:32+09:00"
 }

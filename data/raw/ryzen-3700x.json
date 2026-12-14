@@ -5,27 +5,49 @@
   "라이젠 7 3700X"
  ],
  "search_totals": {
-  "라이젠 3700X": 21,
-  "라이젠 7 3700X": 21
+  "라이젠 3700X": 22,
+  "라이젠 7 3700X": 22
  },
- "fetched": 42,
- "unique": 21,
+ "fetched": 44,
+ "unique": 22,
  "kept": 9,
  "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 13,
  "stats": {
   "count": 8,
   "count_before_iqr": 9,
-  "median": 113000,
-  "mean": 116125,
-  "p25": 110000,
-  "p75": 122250,
-  "min": 100000,
+  "median": 110500,
+  "mean": 112000,
+  "p25": 102500,
+  "p75": 118750,
+  "min": 90000,
   "max": 140000
  },
  "listings": [
+  {
+   "pid": 459106511,
+   "title": "AMD 라이젠 7 3700X CPU 판매합니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T20:18:06Z",
+   "url": "https://m.bunjang.co.kr/products/459106511",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460938538,
+   "title": "라이젠7  3700X 팝니다",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T19:29:06Z",
+   "url": "https://m.bunjang.co.kr/products/460938538",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449790971,
    "title": "라이젠7 3700X와 MSI A520M-A PRO보드 와쿨러",
@@ -44,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T11:11:05Z",
    "url": "https://m.bunjang.co.kr/products/439605895",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T05:01:38Z",
    "url": "https://m.bunjang.co.kr/products/459458998",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -82,28 +104,6 @@
    "condition": "중고"
   },
   {
-   "pid": 436318475,
-   "title": "AMD 라이젠7 3700X (마티스)",
-   "price": 123000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:58:20Z",
-   "url": "https://m.bunjang.co.kr/products/436318475",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459106511,
-   "title": "AMD 라이젠 7 3700X CPU 판매합니다",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T18:50:05Z",
-   "url": "https://m.bunjang.co.kr/products/459106511",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450949120,
    "title": "AMD 라이젠 7 3700X CPU",
    "price": 115000,
@@ -126,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:05:21+09:00"
+ "collected_at": "2026-12-15T06:04:36+09:00"
 }

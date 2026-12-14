@@ -8,23 +8,23 @@
  "search_totals": {
   "갤럭시 탭 A9+": 47,
   "갤럭시 탭 A9 플러스": 16,
-  "Galaxy Tab A9+": 6
+  "Galaxy Tab A9+": 8
  },
- "fetched": 69,
+ "fetched": 71,
  "unique": 45,
- "kept": 21,
- "used_for_stats": 12,
+ "kept": 22,
+ "used_for_stats": 13,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 24,
+ "dropped": 23,
  "stats": {
   "count": 12,
-  "count_before_iqr": 12,
-  "median": 202500,
-  "mean": 203980,
-  "p25": 172500,
-  "p75": 227500,
-  "min": 150000,
+  "count_before_iqr": 13,
+  "median": 195000,
+  "mean": 190647,
+  "p25": 170000,
+  "p75": 218190,
+  "min": 90000,
   "max": 270000
  },
  "listings": [
@@ -33,9 +33,31 @@
    "title": "갤럭시탭 a9플러스 그레이 유심모델 64GB",
    "price": 220000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T13:00:45Z",
+   "updated_at": "2026-12-14T15:48:26Z",
    "url": "https://m.bunjang.co.kr/products/457857278",
-   "favorites": 3,
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460881960,
+   "title": "갤럭시탭 A9+ 5G 64g (s급)",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:31:19Z",
+   "url": "https://m.bunjang.co.kr/products/460881960",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460873378,
+   "title": "갤럭시 탭A9 8.7 lte 팝니다(내용필확인)",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:14:36Z",
+   "url": "https://m.bunjang.co.kr/products/460873378",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -112,18 +134,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-11T10:35:04Z",
    "url": "https://m.bunjang.co.kr/products/447509743",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433748014,
-   "title": "삼성전자 갤럭시탭 A9플러스 태블릿pc 판매",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-09-21T15:57:46Z",
-   "url": "https://m.bunjang.co.kr/products/433748014",
-   "favorites": 11,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -171,7 +182,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-01T01:11:21Z",
    "url": "https://m.bunjang.co.kr/products/405094923",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [
     "미개봉/새것"
    ],
@@ -278,5 +289,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:46:09+09:00"
+ "collected_at": "2026-12-15T05:45:26+09:00"
 }

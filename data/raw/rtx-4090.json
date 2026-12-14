@@ -8,49 +8,36 @@
  "search_totals": {
   "RTX 4090": 249,
   "4090 그래픽카드": 40,
-  "지포스 4090": 4
+  "지포스 4090": 3
  },
- "fetched": 152,
- "unique": 110,
- "kept": 4,
+ "fetched": 151,
+ "unique": 108,
+ "kept": 3,
  "used_for_stats": 3,
- "excluded_new": 1,
+ "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 106,
+ "dropped": 105,
  "stats": {
   "count": 3,
   "median": 4200000,
-  "mean": 4036667,
+  "mean": 4053333,
   "p25": 3460000,
-  "p75": 4450000,
+  "p75": 4500000,
   "min": 3460000,
-  "max": 4450000,
+  "max": 4500000,
   "small_sample": true
  },
  "listings": [
   {
    "pid": 459473165,
-   "title": "MSI 지포스 RTX 4090 SUPRIM X 24GB",
-   "price": 4450000,
+   "title": "MSI 지포스 RTX 4090 SUPRIM X 24GB 그래픽카드",
+   "price": 4500000,
    "status": "SELLING",
    "updated_at": "2026-12-11T04:44:08Z",
    "url": "https://m.bunjang.co.kr/products/459473165",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 459447684,
-   "title": "GIGABYTE 지포스 RTX 4090 그래픽카드 미사용제품",
-   "price": 4600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T02:49:04Z",
-   "url": "https://m.bunjang.co.kr/products/459447684",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 427936614,
@@ -75,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:36:41+09:00"
+ "collected_at": "2026-12-15T05:36:06+09:00"
 }

@@ -5,27 +5,38 @@
   "스노우피크 티타늄 머그"
  ],
  "search_totals": {
-  "스노우피크 머그": 41,
+  "스노우피크 머그": 42,
   "스노우피크 티타늄 머그": 13
  },
- "fetched": 54,
- "unique": 39,
- "kept": 29,
- "used_for_stats": 21,
+ "fetched": 55,
+ "unique": 40,
+ "kept": 30,
+ "used_for_stats": 22,
  "excluded_new": 8,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 21,
+  "count": 22,
+  "count_before_iqr": 22,
   "median": 60000,
-  "mean": 65286,
-  "p25": 44000,
-  "p75": 85000,
+  "mean": 64136,
+  "p25": 43000,
+  "p75": 82500,
   "min": 40000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 176345515,
+   "title": "스노우피크 티탄싱글머그 450",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T05:49:44Z",
+   "url": "https://m.bunjang.co.kr/products/176345515",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 376520243,
    "title": "스노우피크 티탄 더블 머그 새상품MG-153",
@@ -362,5 +373,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:53:34+09:00"
+ "collected_at": "2026-12-15T06:52:24+09:00"
 }

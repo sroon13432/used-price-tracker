@@ -5,24 +5,24 @@
   "플레이스테이션 듀얼쇼크4"
  ],
  "search_totals": {
-  "듀얼쇼크4": 136,
-  "플레이스테이션 듀얼쇼크4": 66
+  "듀얼쇼크4": 132,
+  "플레이스테이션 듀얼쇼크4": 63
  },
- "fetched": 187,
- "unique": 120,
+ "fetched": 184,
+ "unique": 119,
  "kept": 27,
  "used_for_stats": 21,
  "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 93,
+ "dropped": 92,
  "stats": {
-  "count": 20,
+  "count": 21,
   "count_before_iqr": 21,
   "median": 50000,
-  "mean": 54360,
-  "p25": 50000,
+  "mean": 53676,
+  "p25": 49000,
   "p75": 60000,
-  "min": 45000,
+  "min": 40000,
   "max": 75000
  },
  "listings": [
@@ -31,7 +31,7 @@
    "title": "ps4 듀얼쇼크4 신형 신품 미사용품",
    "price": 64000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T11:15:57Z",
+   "updated_at": "2026-12-14T13:44:57Z",
    "url": "https://m.bunjang.co.kr/products/441657752",
    "favorites": 3,
    "tags": [
@@ -44,22 +44,9 @@
    "title": "[새제품]플스 PS4 듀얼쇼크4 패드",
    "price": 85000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T07:25:35Z",
+   "updated_at": "2026-12-14T11:21:37Z",
    "url": "https://m.bunjang.co.kr/products/451598255",
    "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460186056,
-   "title": "PS4 듀얼쇼크4 신형 제트블랙 미개봉 (소니코리아 국내 정발 정품)",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T03:11:48Z",
-   "url": "https://m.bunjang.co.kr/products/460186056",
-   "favorites": 0,
    "tags": [
     "미개봉/새것"
    ],
@@ -70,13 +57,48 @@
    "title": "ps4 듀얼쇼크4 신형 미사용품",
    "price": 64000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T01:23:30Z",
+   "updated_at": "2026-12-14T11:15:47Z",
    "url": "https://m.bunjang.co.kr/products/414684616",
    "favorites": 7,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460186056,
+   "title": "PS4 듀얼쇼크4 신형 제트블랙 미개봉 (소니코리아 국내 정발 정품)",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T04:17:41Z",
+   "url": "https://m.bunjang.co.kr/products/460186056",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 438375875,
+   "title": "ps4 듀얼쇼크4 미드나잇블루",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T02:25:56Z",
+   "url": "https://m.bunjang.co.kr/products/438375875",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460556168,
+   "title": "듀얼쇼크4 레드",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T00:53:56Z",
+   "url": "https://m.bunjang.co.kr/products/460556168",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 440872630,
@@ -98,29 +120,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T10:40:42Z",
    "url": "https://m.bunjang.co.kr/products/435212515",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459027266,
-   "title": "소니 듀얼쇼크4 컨트롤러 4개 + 충전기",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T12:30:32Z",
-   "url": "https://m.bunjang.co.kr/products/459027266",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438375875,
-   "title": "ps4 듀얼쇼크4 미드나잇블루",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T04:37:10Z",
-   "url": "https://m.bunjang.co.kr/products/438375875",
-   "favorites": 3,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -230,7 +230,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T11:58:43Z",
    "url": "https://m.bunjang.co.kr/products/437132698",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -338,5 +338,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:14:58+09:00"
+ "collected_at": "2026-12-15T06:14:11+09:00"
 }

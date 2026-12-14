@@ -8,34 +8,34 @@
  "search_totals": {
   "JBL 차지 5": 12,
   "JBL Charge 5": 6,
-  "차지5": 162
+  "차지5": 158
  },
  "fetched": 138,
- "unique": 122,
+ "unique": 121,
  "kept": 16,
- "used_for_stats": 14,
- "excluded_new": 2,
+ "used_for_stats": 13,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 106,
+ "dropped": 105,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 14,
-  "median": 80000,
-  "mean": 86154,
-  "p25": 70000,
+  "count": 12,
+  "count_before_iqr": 13,
+  "median": 95000,
+  "mean": 90000,
+  "p25": 80000,
   "p75": 100000,
   "min": 50000,
   "max": 130000
  },
  "listings": [
   {
-   "pid": 460441406,
-   "title": "jbl charge 5 스피커",
-   "price": 70000,
+   "pid": 460542386,
+   "title": "JBL CHARGE5 블루투스 스피커 핑크 a급",
+   "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T16:45:13Z",
-   "url": "https://m.bunjang.co.kr/products/460441406",
-   "favorites": 0,
+   "updated_at": "2026-12-14T15:06:27Z",
+   "url": "https://m.bunjang.co.kr/products/460542386",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T17:31:10Z",
    "url": "https://m.bunjang.co.kr/products/460053828",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -92,7 +92,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T02:24:15Z",
    "url": "https://m.bunjang.co.kr/products/453952393",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -121,6 +121,19 @@
    "condition": "중고"
   },
   {
+   "pid": 448221529,
+   "title": "Jbl 차지5 (거의새상품)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-11-14T01:04:16Z",
+   "url": "https://m.bunjang.co.kr/products/448221529",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 448291325,
    "title": "JBL차지 5",
    "price": 130000,
@@ -128,17 +141,6 @@
    "updated_at": "2026-11-13T10:22:13Z",
    "url": "https://m.bunjang.co.kr/products/448291325",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447559572,
-   "title": "JBL 차지5 블루투스 스피커",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-11-11T06:58:38Z",
-   "url": "https://m.bunjang.co.kr/products/447559572",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -213,5 +215,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:50:56+09:00"
+ "collected_at": "2026-12-15T05:50:14+09:00"
 }

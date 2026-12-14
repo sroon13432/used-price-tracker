@@ -17,7 +17,7 @@
   "count": 16,
   "count_before_iqr": 16,
   "median": 1275000,
-  "mean": 1300938,
+  "mean": 1297812,
   "p25": 883750,
   "p75": 1730000,
   "min": 600000,
@@ -25,24 +25,35 @@
  },
  "listings": [
   {
+   "pid": 362687831,
+   "title": "오리스 애커스 아퀴스 판매합니다.",
+   "price": 955000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T14:53:56Z",
+   "url": "https://m.bunjang.co.kr/products/362687831",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401382571,
+   "title": "오리스 아퀴스 다이버 시계 오토매틱",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T10:16:15Z",
+   "url": "https://m.bunjang.co.kr/products/401382571",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460257117,
    "title": "오리스 애커스 아퀴스 딥블루 46mm",
    "price": 600000,
    "status": "SELLING",
    "updated_at": "2026-12-13T21:21:14Z",
    "url": "https://m.bunjang.co.kr/products/460257117",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 362687831,
-   "title": "오리스 애커스 아퀴스 판매합니다.",
-   "price": 955000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T02:19:11Z",
-   "url": "https://m.bunjang.co.kr/products/362687831",
-   "favorites": 26,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -72,17 +83,6 @@
    "condition": "중고"
   },
   {
-   "pid": 401382571,
-   "title": "오리스 아퀴스 다이버 시계 오토매틱",
-   "price": 2000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T05:52:11Z",
-   "url": "https://m.bunjang.co.kr/products/401382571",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 429638962,
    "title": "[풀셋] 오리스 아퀴스 클린 오션 한정판 39.5mm (Oris Clean Ocean LE)",
    "price": 1740000,
@@ -96,7 +96,7 @@
   {
    "pid": 455597434,
    "title": "오리스 아퀴스 딥블루 43.5mm",
-   "price": 800000,
+   "price": 750000,
    "status": "SELLING",
    "updated_at": "2026-11-30T12:03:52Z",
    "url": "https://m.bunjang.co.kr/products/455597434",
@@ -217,5 +217,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:24:35+09:00"
+ "collected_at": "2026-12-15T06:23:46+09:00"
 }

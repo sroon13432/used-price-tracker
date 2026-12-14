@@ -11,21 +11,21 @@
   "인텔 14900K": 168
  },
  "fetched": 314,
- "unique": 171,
- "kept": 10,
+ "unique": 168,
+ "kept": 9,
  "used_for_stats": 6,
- "excluded_new": 4,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 161,
+ "dropped": 159,
  "stats": {
   "count": 6,
   "count_before_iqr": 6,
   "median": 575000,
-  "mean": 618333,
+  "mean": 588333,
   "p25": 477500,
-  "p75": 762500,
+  "p75": 712500,
   "min": 470000,
-  "max": 890000
+  "max": 720000
  },
  "listings": [
   {
@@ -42,26 +42,13 @@
    "condition": "중고"
   },
   {
-   "pid": 459853395,
-   "title": "I9 14900kf cpu 미개봉",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T09:17:30Z",
-   "url": "https://m.bunjang.co.kr/products/459853395",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 459821476,
    "title": "인텔 코어 i9-14900K  CPU 팝니다",
    "price": 470000,
    "status": "SELLING",
    "updated_at": "2026-12-12T04:34:36Z",
    "url": "https://m.bunjang.co.kr/products/459821476",
-   "favorites": 4,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +77,7 @@
   {
    "pid": 456160038,
    "title": "인텔 코어 i9-14900KF LGA1700 미개봉 신품",
-   "price": 470000,
+   "price": 460000,
    "status": "SELLING",
    "updated_at": "2026-12-02T06:46:18Z",
    "url": "https://m.bunjang.co.kr/products/456160038",
@@ -140,7 +127,7 @@
   {
    "pid": 418629773,
    "title": "인텔 CPU i9-14900KS",
-   "price": 890000,
+   "price": 710000,
    "status": "SELLING",
    "updated_at": "2026-07-08T02:58:27Z",
    "url": "https://m.bunjang.co.kr/products/418629773",
@@ -149,5 +136,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:36:41+09:00"
+ "collected_at": "2026-12-15T05:36:06+09:00"
 }

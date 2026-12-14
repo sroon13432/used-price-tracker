@@ -6,22 +6,22 @@
   "소니 RX100 VII"
  ],
  "search_totals": {
-  "RX100M7": 38,
-  "RX100 7": 36,
+  "RX100M7": 37,
+  "RX100 7": 35,
   "소니 RX100 VII": 8
  },
- "fetched": 82,
- "unique": 41,
- "kept": 28,
- "used_for_stats": 26,
+ "fetched": 80,
+ "unique": 40,
+ "kept": 27,
+ "used_for_stats": 25,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 13,
  "stats": {
-  "count": 24,
-  "count_before_iqr": 26,
-  "median": 1315000,
-  "mean": 1339042,
+  "count": 23,
+  "count_before_iqr": 25,
+  "median": 1300000,
+  "mean": 1334217,
   "p25": 1290000,
   "p75": 1400000,
   "min": 1170000,
@@ -29,24 +29,74 @@
  },
  "listings": [
   {
+   "pid": 458390541,
+   "title": "소니 RX100 M7 카메라",
+   "price": 1550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T18:56:24Z",
+   "url": "https://m.bunjang.co.kr/products/458390541",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444074618,
+   "title": "소니rx100m7 브이로그킷 보증27.05 상태좋은 풀박스팔아요",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T07:40:25Z",
+   "url": "https://m.bunjang.co.kr/products/444074618",
+   "favorites": 8,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456308089,
+   "title": "소니 RX100 m7 컴팩트 카메라",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T05:30:44Z",
+   "url": "https://m.bunjang.co.kr/products/456308089",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459952360,
+   "title": "신품급 소니 rx100m7 판매합니다.",
+   "price": 1380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T01:27:29Z",
+   "url": "https://m.bunjang.co.kr/products/459952360",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 458250482,
    "title": "소니 RX100M7 카메라 팝니다.",
    "price": 1280000,
    "status": "SELLING",
    "updated_at": "2026-12-13T12:30:25Z",
    "url": "https://m.bunjang.co.kr/products/458250482",
-   "favorites": 7,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 460304374,
    "title": "[국내정발]소니 RX100M7 + 배터리 2개 + 힐링쉴드 액정보호 필름",
-   "price": 1250000,
+   "price": 1200000,
    "status": "SELLING",
    "updated_at": "2026-12-13T09:23:57Z",
    "url": "https://m.bunjang.co.kr/products/460304374",
-   "favorites": 9,
+   "favorites": 12,
    "tags": [
     "배터리효율"
    ],
@@ -66,56 +116,6 @@
    "condition": "중고"
   },
   {
-   "pid": 444074618,
-   "title": "소니rx100m7 브이로그킷 보증27.05 상태좋은 풀박스팔아요",
-   "price": 1400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T05:48:39Z",
-   "url": "https://m.bunjang.co.kr/products/444074618",
-   "favorites": 7,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459952360,
-   "title": "신품급 소니 rx100m7 판매합니다.",
-   "price": 1380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T04:30:34Z",
-   "url": "https://m.bunjang.co.kr/products/459952360",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 456308089,
-   "title": "소니 RX100 m7 컴팩트 카메라",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T23:02:34Z",
-   "url": "https://m.bunjang.co.kr/products/456308089",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458390541,
-   "title": "소니 RX100 M7 카메라",
-   "price": 1550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T19:41:14Z",
-   "url": "https://m.bunjang.co.kr/products/458390541",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459946992,
    "title": "RX100M7 소니 미러리스 팔아요 26년7월 생산",
    "price": 1450000,
@@ -123,17 +123,6 @@
    "updated_at": "2026-12-12T11:09:51Z",
    "url": "https://m.bunjang.co.kr/products/459946992",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440805502,
-   "title": "소니 rx100m7",
-   "price": 1400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T08:25:03Z",
-   "url": "https://m.bunjang.co.kr/products/440805502",
-   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -157,7 +146,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T02:36:01Z",
    "url": "https://m.bunjang.co.kr/products/445835351",
-   "favorites": 14,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -208,7 +197,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T05:09:09Z",
    "url": "https://m.bunjang.co.kr/products/177266909",
-   "favorites": 198,
+   "favorites": 199,
    "tags": [],
    "condition": "중고"
   },
@@ -230,7 +219,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T14:08:45Z",
    "url": "https://m.bunjang.co.kr/products/452721809",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [
     "풀박스",
     "박스있음"
@@ -361,5 +350,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:46:09+09:00"
+ "collected_at": "2026-12-15T05:45:26+09:00"
 }

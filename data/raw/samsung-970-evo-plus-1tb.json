@@ -8,26 +8,37 @@
  "search_totals": {
   "970 EVO PLUS 1TB": 5,
   "970 에보 플러스": 0,
-  "970evo 1tb": 9
+  "970evo 1tb": 10
  },
- "fetched": 14,
- "unique": 9,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 15,
+ "unique": 10,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 8,
-  "median": 220000,
-  "mean": 211729,
-  "p25": 190000,
+  "count": 8,
+  "count_before_iqr": 9,
+  "median": 215000,
+  "mean": 211512,
+  "p25": 192000,
   "p75": 230000,
   "min": 180000,
   "max": 234100
  },
  "listings": [
+  {
+   "pid": 460666594,
+   "title": "삼성 970evo 1TB",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T15:15:09Z",
+   "url": "https://m.bunjang.co.kr/products/460666594",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459578655,
    "title": "삼성전자 970 EVO Plus 1TB",
@@ -119,5 +130,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:50:56+09:00"
+ "collected_at": "2026-12-15T05:50:14+09:00"
 }

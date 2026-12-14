@@ -5,23 +5,23 @@
   "LG 디오스 인덕션"
  ],
  "search_totals": {
-  "디오스 인덕션": 4,
-  "LG 디오스 인덕션": 4
+  "디오스 인덕션": 5,
+  "LG 디오스 인덕션": 5
  },
- "fetched": 8,
- "unique": 4,
+ "fetched": 10,
+ "unique": 5,
  "kept": 4,
  "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 0,
+ "dropped": 1,
  "stats": {
   "count": 4,
   "median": 300000,
-  "mean": 465000,
-  "p25": 270000,
+  "mean": 462500,
+  "p25": 260000,
   "p75": 990000,
-  "min": 270000,
+  "min": 260000,
   "max": 990000,
   "small_sample": true
  },
@@ -29,9 +29,9 @@
   {
    "pid": 458822416,
    "title": "엘지 디오스 인덕션 하이라이트",
-   "price": 270000,
+   "price": 260000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T07:03:46Z",
+   "updated_at": "2026-12-14T01:23:00Z",
    "url": "https://m.bunjang.co.kr/products/458822416",
    "favorites": 0,
    "tags": [],
@@ -44,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T05:11:45Z",
    "url": "https://m.bunjang.co.kr/products/458573976",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -71,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:43:56+09:00"
+ "collected_at": "2026-12-15T06:38:05+09:00"
 }

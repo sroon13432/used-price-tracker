@@ -4,34 +4,56 @@
   "홈팟 미니"
  ],
  "search_totals": {
-  "홈팟 미니": 8
+  "홈팟 미니": 10
  },
- "fetched": 8,
- "unique": 8,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 10,
+ "unique": 10,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 2,
-  "median": 145000,
-  "mean": 145000,
+  "count": 4,
+  "median": 180000,
+  "mean": 187500,
   "p25": 140000,
-  "p75": 150000,
+  "p75": 250000,
   "min": 140000,
-  "max": 150000,
+  "max": 250000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460880793,
+   "title": "홈팟 미니 2세대 블루",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:28:01Z",
+   "url": "https://m.bunjang.co.kr/products/460880793",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456486956,
    "title": "홈팟미니 판매합니다",
    "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T03:21:00Z",
+   "updated_at": "2026-12-14T01:23:01Z",
    "url": "https://m.bunjang.co.kr/products/456486956",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460520905,
+   "title": "애플 홈팟 미니 2 (Red)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T22:31:48Z",
+   "url": "https://m.bunjang.co.kr/products/460520905",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -50,5 +72,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:05:21+09:00"
+ "collected_at": "2026-12-15T06:04:36+09:00"
 }

@@ -5,27 +5,38 @@
   "에이서 니트로 5"
  ],
  "search_totals": {
-  "에이서 니트로5": 13,
-  "에이서 니트로 5": 13
+  "에이서 니트로5": 15,
+  "에이서 니트로 5": 15
  },
- "fetched": 26,
- "unique": 13,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 30,
+ "unique": 15,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 13,
  "stats": {
-  "count": 1,
-  "median": 851060,
-  "mean": 851060,
-  "p25": 851060,
+  "count": 2,
+  "median": 825530,
+  "mean": 825530,
+  "p25": 800000,
   "p75": 851060,
-  "min": 851060,
+  "min": 800000,
   "max": 851060,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460887566,
+   "title": "에이서 니트로 5 (3070) 게이밍 노트북 판매.",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T20:17:21Z",
+   "url": "https://m.bunjang.co.kr/products/460887566",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442100208,
    "title": "에이서 니트로5(AN515-45)",
@@ -38,5 +49,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:05:21+09:00"
+ "collected_at": "2026-12-15T06:04:36+09:00"
 }

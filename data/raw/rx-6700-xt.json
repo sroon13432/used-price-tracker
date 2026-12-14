@@ -6,32 +6,32 @@
   "6700xt"
  ],
  "search_totals": {
-  "RX 6700 XT": 24,
-  "6700 XT 그래픽카드": 4,
-  "6700xt": 26
+  "RX 6700 XT": 23,
+  "6700 XT 그래픽카드": 3,
+  "6700xt": 25
  },
- "fetched": 54,
- "unique": 26,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 51,
+ "unique": 25,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 20,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 5,
   "median": 355000,
-  "mean": 365833,
+  "mean": 368000,
   "p25": 340000,
-  "p75": 401250,
+  "p75": 400000,
   "min": 340000,
-  "max": 405000
+  "max": 400000,
+  "small_sample": true
  },
  "listings": [
   {
    "pid": 459953109,
    "title": "RX 6700XT 사파이어 니트로 +",
-   "price": 400000,
+   "price": 390000,
    "status": "SELLING",
    "updated_at": "2026-12-12T11:29:09Z",
    "url": "https://m.bunjang.co.kr/products/459953109",
@@ -42,22 +42,11 @@
   {
    "pid": 458807381,
    "title": "기가바이트 그래픽카드 rx6700xt oc 12gb",
-   "price": 340000,
+   "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-12-11T15:36:45Z",
    "url": "https://m.bunjang.co.kr/products/458807381",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458953475,
-   "title": "사파이어 RX 6700 XT 니트로+ 12GB 그래픽카드",
-   "price": 405000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:41:36Z",
-   "url": "https://m.bunjang.co.kr/products/458953475",
-   "favorites": 4,
+   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
@@ -90,10 +79,10 @@
    "status": "SELLING",
    "updated_at": "2026-03-08T13:22:42Z",
    "url": "https://m.bunjang.co.kr/products/204714493",
-   "favorites": 141,
+   "favorites": 142,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:36:41+09:00"
+ "collected_at": "2026-12-15T05:36:06+09:00"
 }

@@ -8,20 +8,20 @@
  },
  "fetched": 40,
  "unique": 37,
- "kept": 8,
- "used_for_stats": 8,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 30,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 244500,
-  "mean": 284750,
-  "p25": 165000,
-  "p75": 356750,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 230000,
+  "mean": 241143,
+  "p25": 160000,
+  "p75": 350000,
   "min": 150000,
-  "max": 590000
+  "max": 359000
  },
  "listings": [
   {
@@ -31,18 +31,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T01:27:26Z",
    "url": "https://m.bunjang.co.kr/products/438596941",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 153402351,
-   "title": "hp pavilion 15-cs1049tx+윈10",
-   "price": 590000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T00:32:53Z",
-   "url": "https://m.bunjang.co.kr/products/153402351",
-   "favorites": 8,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -113,5 +102,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:05:21+09:00"
+ "collected_at": "2026-12-15T06:04:36+09:00"
 }

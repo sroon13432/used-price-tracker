@@ -19,13 +19,24 @@
   "count": 89,
   "count_before_iqr": 89,
   "median": 160000,
-  "mean": 164461,
+  "mean": 164011,
   "p25": 100000,
   "p75": 200000,
   "min": 40000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 458138048,
+   "title": "보쉬 함마드릴",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T21:15:40Z",
+   "url": "https://m.bunjang.co.kr/products/458138048",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459354660,
    "title": "HILTI, 보쉬 함마드릴 비트",
@@ -49,17 +60,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458138048,
-   "title": "보쉬 함마드릴",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T08:43:23Z",
-   "url": "https://m.bunjang.co.kr/products/458138048",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 414364596,
@@ -735,7 +735,7 @@
   {
    "pid": 432172416,
    "title": "보쉬 GBH 36 V-LI 전문가용 함마드릴",
-   "price": 160000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-09-16T04:03:04Z",
    "url": "https://m.bunjang.co.kr/products/432172416",
@@ -1014,7 +1014,7 @@
    "status": "SELLING",
    "updated_at": "2026-02-23T11:58:06Z",
    "url": "https://m.bunjang.co.kr/products/391170852",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1063,5 +1063,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:53:34+09:00"
+ "collected_at": "2026-12-15T06:52:24+09:00"
 }

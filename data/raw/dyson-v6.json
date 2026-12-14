@@ -5,21 +5,21 @@
   "다이슨 V6 무선청소기"
  ],
  "search_totals": {
-  "다이슨 V6": 109,
+  "다이슨 V6": 107,
   "다이슨 V6 무선청소기": 45
  },
- "fetched": 155,
- "unique": 109,
+ "fetched": 152,
+ "unique": 107,
  "kept": 15,
  "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 94,
+ "dropped": 92,
  "stats": {
   "count": 15,
   "count_before_iqr": 15,
-  "median": 70000,
-  "mean": 64667,
+  "median": 65000,
+  "mean": 64000,
   "p25": 50000,
   "p75": 72000,
   "min": 40000,
@@ -29,9 +29,9 @@
   {
    "pid": 457926551,
    "title": "Dyson V6 다이슨 무선청소기세트",
-   "price": 70000,
+   "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T15:03:58Z",
+   "updated_at": "2026-12-14T15:07:18Z",
    "url": "https://m.bunjang.co.kr/products/457926551",
    "favorites": 0,
    "tags": [],
@@ -40,12 +40,25 @@
   {
    "pid": 458860802,
    "title": "dyson V6 다이슨 무선청소기 세트",
-   "price": 70000,
+   "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T15:03:53Z",
+   "updated_at": "2026-12-14T15:07:13Z",
    "url": "https://m.bunjang.co.kr/products/458860802",
    "favorites": 1,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 347559233,
+   "title": "다이슨 V6 무선청소기 (세척완료.새배터리)",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:10:21Z",
+   "url": "https://m.bunjang.co.kr/products/347559233",
+   "favorites": 5,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -79,19 +92,6 @@
    "url": "https://m.bunjang.co.kr/products/452335561",
    "favorites": 2,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 347559233,
-   "title": "다이슨 V6 무선청소기 (세척완료.새배터리)",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:21:56Z",
-   "url": "https://m.bunjang.co.kr/products/347559233",
-   "favorites": 5,
-   "tags": [
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -194,5 +194,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:14:58+09:00"
+ "collected_at": "2026-12-15T06:14:11+09:00"
 }

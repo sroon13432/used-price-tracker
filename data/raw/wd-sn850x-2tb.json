@@ -6,28 +6,76 @@
   "850X 2테라"
  ],
  "search_totals": {
-  "SN850X 2TB": 15,
-  "WD SN850X": 15,
-  "850X 2테라": 2
+  "SN850X 2TB": 19,
+  "WD SN850X": 20,
+  "850X 2테라": 4
  },
- "fetched": 32,
- "unique": 24,
- "kept": 4,
- "used_for_stats": 3,
- "excluded_new": 1,
+ "fetched": 43,
+ "unique": 30,
+ "kept": 8,
+ "used_for_stats": 5,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 22,
  "stats": {
-  "count": 3,
+  "count": 5,
   "median": 405000,
-  "mean": 405000,
+  "mean": 419000,
   "p25": 390000,
-  "p75": 420000,
+  "p75": 480000,
   "min": 390000,
-  "max": 420000,
+  "max": 480000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460935197,
+   "title": "건강100%)SN850X 2TB NVME SSD 2테라",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T18:07:06Z",
+   "url": "https://m.bunjang.co.kr/products/460935197",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460822622,
+   "title": "WD BLACK SN850X NVMe SSD 2TB",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T14:18:31Z",
+   "url": "https://m.bunjang.co.kr/products/460822622",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460679865,
+   "title": "WD BLACK SN850X NVMe SSD 2TB 미개봉",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T07:34:22Z",
+   "url": "https://m.bunjang.co.kr/products/460679865",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460623454,
+   "title": "WD sn850x 2테라 2tb 미개봉 새상품",
+   "price": 497000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T04:28:38Z",
+   "url": "https://m.bunjang.co.kr/products/460623454",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 443268044,
    "title": "WD Sn850X 2TB 히트싱크 SSD",
@@ -75,5 +123,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:50:56+09:00"
+ "collected_at": "2026-12-15T05:50:14+09:00"
 }

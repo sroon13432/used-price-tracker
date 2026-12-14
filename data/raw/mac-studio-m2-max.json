@@ -8,26 +8,48 @@
  },
  "fetched": 20,
  "unique": 20,
- "kept": 12,
- "used_for_stats": 12,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 8,
+ "dropped": 7,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 12,
-  "median": 2545000,
-  "mean": 2517000,
-  "p25": 2375000,
-  "p75": 2685000,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 2680000,
+  "mean": 2743846,
+  "p25": 2425000,
+  "p75": 3100000,
   "min": 2150000,
-  "max": 2750000
+  "max": 3500000
  },
  "listings": [
   {
+   "pid": 460853638,
+   "title": "맥스튜디오 M2 Max CPU 12코어 GPU 38코어 고급형 메모리 64GB SSD 1테라",
+   "price": 3250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T12:27:51Z",
+   "url": "https://m.bunjang.co.kr/products/460853638",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427138121,
+   "title": "맥스튜디오 M2Max 2테라 32기가램",
+   "price": 2950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T04:15:38Z",
+   "url": "https://m.bunjang.co.kr/products/427138121",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459513304,
    "title": "맥스튜디오 M2MAX 2테라 바이트 - 판매합니다.(부산직거래가능)",
-   "price": 2750000,
+   "price": 2900000,
    "status": "SELLING",
    "updated_at": "2026-12-13T15:24:42Z",
    "url": "https://m.bunjang.co.kr/products/459513304",
@@ -38,24 +60,13 @@
    "condition": "중고"
   },
   {
-   "pid": 427138121,
-   "title": "맥스튜디오 M2MAx 2테라 32기가램",
-   "price": 2650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T11:38:05Z",
-   "url": "https://m.bunjang.co.kr/products/427138121",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459398875,
    "title": "맥스튜디오 m2 max 32gb 512",
    "price": 2400000,
    "status": "SELLING",
    "updated_at": "2026-12-10T18:12:02Z",
    "url": "https://m.bunjang.co.kr/products/459398875",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T03:35:23Z",
    "url": "https://m.bunjang.co.kr/products/458548710",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -143,7 +154,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-08T03:45:59Z",
    "url": "https://m.bunjang.co.kr/products/423498118",
-   "favorites": 27,
+   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
@@ -159,5 +170,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:05:21+09:00"
+ "collected_at": "2026-12-15T06:04:36+09:00"
 }

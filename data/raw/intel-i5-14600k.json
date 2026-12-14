@@ -10,24 +10,35 @@
   "i5 14600K": 19,
   "인텔 14600K": 124
  },
- "fetched": 250,
- "unique": 147,
+ "fetched": 259,
+ "unique": 146,
  "kept": 12,
  "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 135,
+ "dropped": 134,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 297900,
-  "mean": 331836,
-  "p25": 280000,
+  "mean": 331382,
+  "p25": 275000,
   "p75": 400000,
   "min": 250000,
   "max": 480000
  },
  "listings": [
+  {
+   "pid": 435894914,
+   "title": "인텔 코어 i5-14600KF LGA1700 CPU",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T03:05:04Z",
+   "url": "https://m.bunjang.co.kr/products/435894914",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460457812,
    "title": "i5-14600KF",
@@ -53,11 +64,11 @@
   {
    "pid": 458430014,
    "title": "인텔 i5-14600K CPU 팝니다",
-   "price": 280000,
+   "price": 275000,
    "status": "SELLING",
    "updated_at": "2026-12-12T18:42:20Z",
    "url": "https://m.bunjang.co.kr/products/458430014",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -91,17 +102,6 @@
    "updated_at": "2026-12-02T23:18:03Z",
    "url": "https://m.bunjang.co.kr/products/450999208",
    "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435894914,
-   "title": "인텔 코어 i5-14600KF LGA1700 CPU",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T23:39:13Z",
-   "url": "https://m.bunjang.co.kr/products/435894914",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -164,5 +164,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:36:41+09:00"
+ "collected_at": "2026-12-15T05:36:06+09:00"
 }

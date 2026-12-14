@@ -12,28 +12,39 @@
  },
  "fetched": 64,
  "unique": 25,
- "kept": 7,
- "used_for_stats": 7,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 17,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 8,
+  "count_before_iqr": 8,
   "median": 1000000,
-  "mean": 962857,
-  "p25": 860000,
-  "p75": 1050000,
+  "mean": 980000,
+  "p25": 877500,
+  "p75": 1087500,
   "min": 800000,
   "max": 1100000
  },
  "listings": [
   {
+   "pid": 459296315,
+   "title": "캐논 EOS RP +RF 24-105mm f4-7.1",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T15:02:14Z",
+   "url": "https://m.bunjang.co.kr/products/459296315",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460379923,
    "title": "캐논 EOS RP 카메라 바디",
    "price": 800000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T13:13:56Z",
+   "updated_at": "2026-12-14T15:02:07Z",
    "url": "https://m.bunjang.co.kr/products/460379923",
    "favorites": 0,
    "tags": [],
@@ -106,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T05:50:56+09:00"
+ "collected_at": "2026-12-15T05:50:14+09:00"
 }

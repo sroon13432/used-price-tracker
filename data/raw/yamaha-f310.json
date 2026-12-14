@@ -6,25 +6,39 @@
   "yamaha f310"
  ],
  "search_totals": {
-  "야마하 F310": 1,
-  "F310 통기타": 0,
-  "yamaha f310": 1
+  "야마하 F310": 2,
+  "F310 통기타": 1,
+  "yamaha f310": 2
  },
- "fetched": 2,
- "unique": 1,
- "kept": 1,
- "used_for_stats": 0,
+ "fetched": 5,
+ "unique": 2,
+ "kept": 2,
+ "used_for_stats": 1,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 65000,
+  "mean": 65000,
+  "p25": 65000,
+  "p75": 65000,
+  "min": 65000,
+  "max": 65000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460938295,
+   "title": "통기타 야마하 F310",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T19:21:37Z",
+   "url": "https://m.bunjang.co.kr/products/460938295",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 415766961,
    "title": "야마하 XMAX 쇼바(앞)우 [B74-F3103-00 (BG6)]신품",
@@ -39,5 +53,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-14T06:00:32+09:00"
+ "collected_at": "2026-12-15T05:59:49+09:00"
 }

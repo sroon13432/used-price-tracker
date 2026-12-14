@@ -5,27 +5,49 @@
   "테니스 라켓 가방"
  ],
  "search_totals": {
-  "테니스 가방": 175,
-  "테니스 라켓 가방": 45
+  "테니스 가방": 173,
+  "테니스 라켓 가방": 44
  },
- "fetched": 165,
- "unique": 130,
- "kept": 30,
- "used_for_stats": 27,
+ "fetched": 164,
+ "unique": 132,
+ "kept": 31,
+ "used_for_stats": 28,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 100,
+ "dropped": 101,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 27,
+  "count": 28,
+  "count_before_iqr": 28,
   "median": 65000,
-  "mean": 67481,
+  "mean": 66571,
   "p25": 50000,
-  "p75": 85000,
+  "p75": 83750,
   "min": 40000,
   "max": 109000
  },
  "listings": [
+  {
+   "pid": 401069104,
+   "title": "디아도라 테니스 가방 판매",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T09:24:16Z",
+   "url": "https://m.bunjang.co.kr/products/401069104",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420100452,
+   "title": "TCO 테니스 라켓 가방",
+   "price": 109000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T05:01:06Z",
+   "url": "https://m.bunjang.co.kr/products/420100452",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460036568,
    "title": "윌슨 테니스가방",
@@ -82,17 +104,6 @@
    "condition": "중고"
   },
   {
-   "pid": 401069104,
-   "title": "디아도라 테니스 가방 판매",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T00:12:55Z",
-   "url": "https://m.bunjang.co.kr/products/401069104",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 424910390,
    "title": "요넥스 배드민턴 테니스 가방 백팩",
    "price": 90000,
@@ -128,7 +139,7 @@
   {
    "pid": 455042696,
    "title": "제발 사주세여..윌슨 카운터베일 테니스 가방",
-   "price": 43000,
+   "price": 40000,
    "status": "SELLING",
    "updated_at": "2026-11-29T07:43:46Z",
    "url": "https://m.bunjang.co.kr/products/455042696",
@@ -150,7 +161,7 @@
   {
    "pid": 421989440,
    "title": "테니스 라켓 가방 브라운 슬링백(새제품)",
-   "price": 59000,
+   "price": 55000,
    "status": "SELLING",
    "updated_at": "2026-11-22T11:54:58Z",
    "url": "https://m.bunjang.co.kr/products/421989440",
@@ -159,17 +170,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 420100452,
-   "title": "TCO 테니스 라켓 가방",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-11-22T11:54:58Z",
-   "url": "https://m.bunjang.co.kr/products/420100452",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 449420971,
@@ -244,7 +244,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-21T06:36:01Z",
    "url": "https://m.bunjang.co.kr/products/441874130",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -341,6 +341,17 @@
    "condition": "중고"
   },
   {
+   "pid": 396056449,
+   "title": "요넥스 백팩 네이비/오렌지 배드민턴 테니스 가방 중고 빈티지",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-03-19T04:37:53Z",
+   "url": "https://m.bunjang.co.kr/products/396056449",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 395065630,
    "title": "테크니화이버 테니스 가방",
    "price": 80000,
@@ -363,5 +374,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:58:22+09:00"
+ "collected_at": "2026-12-15T06:57:14+09:00"
 }

@@ -8,22 +8,35 @@
  },
  "fetched": 120,
  "unique": 118,
- "kept": 89,
- "used_for_stats": 80,
- "excluded_new": 9,
+ "kept": 90,
+ "used_for_stats": 82,
+ "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 28,
  "stats": {
-  "count": 80,
-  "count_before_iqr": 80,
+  "count": 82,
+  "count_before_iqr": 82,
   "median": 137500,
-  "mean": 134338,
+  "mean": 134390,
   "p25": 98000,
   "p75": 180000,
   "min": 40000,
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 411010667,
+   "title": "새상품 최저가 125MM마끼다 충전 무선앵글 그라인더",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T01:44:36Z",
+   "url": "https://m.bunjang.co.kr/products/411010667",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 430483898,
    "title": "정품 마끼다 여러가지 직쏘 컷쏘 멀티커터 그라인더 임팩 함마드릴 스킬",
@@ -36,26 +49,13 @@
    "condition": "중고"
   },
   {
-   "pid": 339638229,
-   "title": "마끼다 18V 4인치 충전그라인더 DGA402Z 본체 새상품 정품",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T15:04:23Z",
-   "url": "https://m.bunjang.co.kr/products/339638229",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 460249293,
    "title": "마끼다 정품 무선 그라인더 DCA402 국내정발정품 깨끗합니다",
    "price": 84000,
    "status": "SELLING",
    "updated_at": "2026-12-13T06:39:59Z",
    "url": "https://m.bunjang.co.kr/products/460249293",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -217,19 +217,6 @@
    "condition": "중고"
   },
   {
-   "pid": 411010667,
-   "title": "새상품 최저가 125MM마끼다 충전 무선앵글 그라인더",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T02:47:10Z",
-   "url": "https://m.bunjang.co.kr/products/411010667",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 313238648,
    "title": "마끼다 그라인더 연마기 팝니다.6.0AH배터리,",
    "price": 135000,
@@ -293,7 +280,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T10:13:47Z",
    "url": "https://m.bunjang.co.kr/products/417289117",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "배터리효율"
    ],
@@ -350,7 +337,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-25T07:07:32Z",
    "url": "https://m.bunjang.co.kr/products/452089320",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -387,7 +374,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-17T05:18:39Z",
    "url": "https://m.bunjang.co.kr/products/449790719",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -497,7 +484,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-29T05:17:42Z",
    "url": "https://m.bunjang.co.kr/products/270245150",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -711,6 +698,28 @@
    "updated_at": "2026-09-29T06:34:52Z",
    "url": "https://m.bunjang.co.kr/products/429613558",
    "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434897582,
+   "title": "마끼다 정품 무선 그라인더 DCG404 국내정발정품",
+   "price": 133000,
+   "status": "SELLING",
+   "updated_at": "2026-09-29T06:33:29Z",
+   "url": "https://m.bunjang.co.kr/products/434897582",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434359336,
+   "title": "마끼다 정품 그라인더 DGA404 국내정발정품 브러쉬리스",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-09-29T06:33:24Z",
+   "url": "https://m.bunjang.co.kr/products/434359336",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1052,5 +1061,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:53:34+09:00"
+ "collected_at": "2026-12-15T06:52:24+09:00"
 }

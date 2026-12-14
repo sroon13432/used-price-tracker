@@ -9,21 +9,45 @@
  "fetched": 120,
  "unique": 118,
  "kept": 12,
- "used_for_stats": 9,
- "excluded_new": 3,
+ "used_for_stats": 10,
+ "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 106,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 50000,
-  "mean": 53211,
-  "p25": 45000,
-  "p75": 62000,
-  "min": 42000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 48950,
+  "mean": 51890,
+  "p25": 43500,
+  "p75": 58500,
+  "min": 40000,
   "max": 75000
  },
  "listings": [
+  {
+   "pid": 460846387,
+   "title": "타이틀리스트 플레이어즈 골프 장갑 화이트 23,24호",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T12:10:08Z",
+   "url": "https://m.bunjang.co.kr/products/460846387",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439209659,
+   "title": "(새상품) 랑방 왼손 골프 장갑 글로브",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T00:59:49Z",
+   "url": "https://m.bunjang.co.kr/products/439209659",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 460188499,
    "title": "FJ 골프 장갑 WeatherSof 화이트(19호)",
@@ -45,19 +69,6 @@
    "favorites": 6,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 439209659,
-   "title": "(새상품) 랑방 왼손 골프 장갑 글로브",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T14:57:42Z",
-   "url": "https://m.bunjang.co.kr/products/439209659",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 431464481,
@@ -106,19 +117,6 @@
    "condition": "중고"
   },
   {
-   "pid": 431462495,
-   "title": "지포어 골프장갑 XS(새상품)유타랑방사우스케이프아페쎄pxg마크앤로나제이린드버그젝시오어뉴타이틀리스비비안말본풋조이",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-11-17T09:01:51Z",
-   "url": "https://m.bunjang.co.kr/products/431462495",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 447330349,
    "title": "풋조이 카브레타소프 남성 골프장갑 2장 1세트 68884",
    "price": 46000,
@@ -163,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:58:22+09:00"
+ "collected_at": "2026-12-15T06:52:24+09:00"
 }

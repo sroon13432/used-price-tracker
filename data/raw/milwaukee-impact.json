@@ -5,27 +5,38 @@
   "밀워키 임팩트 드라이버"
  ],
  "search_totals": {
-  "밀워키 임팩트": 11,
+  "밀워키 임팩트": 12,
   "밀워키 임팩트 드라이버": 3
  },
- "fetched": 14,
- "unique": 11,
- "kept": 8,
- "used_for_stats": 6,
+ "fetched": 15,
+ "unique": 12,
+ "kept": 9,
+ "used_for_stats": 7,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 5,
-  "count_before_iqr": 6,
-  "median": 290000,
-  "mean": 288000,
-  "p25": 275000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 280000,
+  "mean": 230429,
+  "p25": 95000,
   "p75": 300000,
-  "min": 270000,
+  "min": 78000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 460875009,
+   "title": "밀워키 임팩트 밀워키 임팩본체",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T13:19:06Z",
+   "url": "https://m.bunjang.co.kr/products/460875009",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 454997765,
    "title": "밀워키 M18 임팩트 렌치",
@@ -121,5 +132,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:29:24+09:00"
+ "collected_at": "2026-12-15T06:28:32+09:00"
 }

@@ -12,22 +12,33 @@
  },
  "fetched": 20,
  "unique": 8,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 3,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 5,
   "median": 350000,
-  "mean": 332055,
+  "mean": 328466,
   "p25": 260000,
-  "p75": 379247,
+  "p75": 400000,
   "min": 260000,
-  "max": 400000
+  "max": 400000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 449024832,
+   "title": "야마하 기타 앰프 THR10 상태양호 #전국안전택배#",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T22:21:50Z",
+   "url": "https://m.bunjang.co.kr/products/449024832",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460288168,
    "title": "야마하 THR10II 앰프",
@@ -62,28 +73,6 @@
    "condition": "중고"
   },
   {
-   "pid": 449024832,
-   "title": "야마하 기타 앰프 THR10 상태양호 #전국안전택배#",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T01:33:19Z",
-   "url": "https://m.bunjang.co.kr/products/449024832",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459473375,
-   "title": "야마하 thr10II",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:44:39Z",
-   "url": "https://m.bunjang.co.kr/products/459473375",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 412118015,
    "title": "야마하 THR10II",
    "price": 350000,
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:00:32+09:00"
+ "collected_at": "2026-12-15T05:59:49+09:00"
 }

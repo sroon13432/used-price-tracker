@@ -5,27 +5,51 @@
   "야마하 PSR 신디사이저"
  ],
  "search_totals": {
-  "야마하 PSR": 22,
+  "야마하 PSR": 24,
   "야마하 PSR 신디사이저": 2
  },
- "fetched": 24,
- "unique": 22,
- "kept": 12,
- "used_for_stats": 12,
- "excluded_new": 0,
+ "fetched": 26,
+ "unique": 24,
+ "kept": 14,
+ "used_for_stats": 13,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
+  "count": 13,
+  "count_before_iqr": 13,
   "median": 100000,
-  "mean": 138500,
-  "p25": 84500,
-  "p75": 215000,
+  "mean": 133231,
+  "p25": 81500,
+  "p75": 210000,
   "min": 50000,
   "max": 250000
  },
  "listings": [
+  {
+   "pid": 460609774,
+   "title": "야마하 PSR-275 디지털 키보드",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T06:39:08Z",
+   "url": "https://m.bunjang.co.kr/products/460609774",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460606458,
+   "title": "야마하 포터블키보드 PSR-E383 개봉만 한 상품",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T03:40:57Z",
+   "url": "https://m.bunjang.co.kr/products/460606458",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 459509113,
    "title": "야마하 전자 키보드  PSR-EW310 검정색",
@@ -159,5 +183,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-14T06:53:34+09:00"
+ "collected_at": "2026-12-15T06:52:24+09:00"
 }
