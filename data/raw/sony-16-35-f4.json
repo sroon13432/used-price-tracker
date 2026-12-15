@@ -11,27 +11,38 @@
  "fetched": 22,
  "unique": 20,
  "kept": 8,
- "used_for_stats": 8,
- "excluded_new": 0,
+ "used_for_stats": 7,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 679000,
-  "mean": 741000,
-  "p25": 497500,
-  "p75": 987500,
-  "min": 460000,
-  "max": 1130000
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 550000,
+  "mean": 605429,
+  "p25": 450000,
+  "p75": 680000,
+  "min": 400000,
+  "max": 1000000
  },
  "listings": [
   {
+   "pid": 460982284,
+   "title": "SONY 소니 SEL1635Z 렌즈 FE 4/16-35 F4 ZA OSS",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T02:11:11Z",
+   "url": "https://m.bunjang.co.kr/products/460982284",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458201900,
    "title": "소니 ZEISS FE 16-35mm F4 OSS / SEL1635Z",
-   "price": 460000,
+   "price": 450000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T14:36:42Z",
+   "updated_at": "2026-12-15T00:58:22Z",
    "url": "https://m.bunjang.co.kr/products/458201900",
    "favorites": 4,
    "tags": [],
@@ -39,14 +50,16 @@
   },
   {
    "pid": 453005503,
-   "title": "소니 FE PZ 16-35mm F4 G 렌즈 (2026. 11. 25. 1차구매)",
+   "title": "소니 FE PZ 16-35mm F4 G 렌즈 (2026. 11. 25. 신품 구매)",
    "price": 1130000,
    "status": "SELLING",
    "updated_at": "2026-12-13T06:17:40Z",
    "url": "https://m.bunjang.co.kr/products/453005503",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 166080098,
@@ -82,17 +95,6 @@
    "condition": "중고"
   },
   {
-   "pid": 446562598,
-   "title": "소니 FE PZ 16-35mm F4 G 렌즈",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-11-07T08:10:03Z",
-   "url": "https://m.bunjang.co.kr/products/446562598",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 404697948,
    "title": "소니 FE 16-35mm F4 ZA OSS 렌즈",
    "price": 480000,
@@ -115,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:47:38+09:00"
+ "collected_at": "2026-12-16T06:56:18+09:00"
 }

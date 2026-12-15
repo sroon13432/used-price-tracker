@@ -5,27 +5,38 @@
   "RX 6900 XT 16GB"
  ],
  "search_totals": {
-  "RX 6900 XT": 208,
-  "RX 6900 XT 16GB": 2
+  "RX 6900 XT": 209,
+  "RX 6900 XT 16GB": 3
  },
- "fetched": 122,
- "unique": 114,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 123,
+ "unique": 115,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 111,
  "stats": {
-  "count": 3,
-  "median": 650000,
-  "mean": 621667,
-  "p25": 560000,
+  "count": 4,
+  "median": 605000,
+  "mean": 586250,
+  "p25": 480000,
   "p75": 655000,
-  "min": 560000,
+  "min": 480000,
   "max": 655000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461110797,
+   "title": "ASUS TUF Gaming OC 라데온 RX 6900 XT 16GB",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T10:11:05Z",
+   "url": "https://m.bunjang.co.kr/products/461110797",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460786746,
    "title": "RX6900xt 16gb tuf oc",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T10:04:24Z",
    "url": "https://m.bunjang.co.kr/products/460786746",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -60,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:04:36+09:00"
+ "collected_at": "2026-12-16T06:10:52+09:00"
 }

@@ -6,37 +6,61 @@
   "24-105g"
  ],
  "search_totals": {
-  "소니 24-105": 29,
-  "FE 24-105 F4": 28,
-  "24-105g": 18
+  "소니 24-105": 30,
+  "FE 24-105 F4": 29,
+  "24-105g": 17
  },
- "fetched": 75,
+ "fetched": 76,
  "unique": 55,
- "kept": 18,
- "used_for_stats": 18,
+ "kept": 19,
+ "used_for_stats": 19,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 36,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 18,
-  "median": 970000,
-  "mean": 996824,
-  "p25": 905000,
-  "p75": 1061500,
+  "count": 18,
+  "count_before_iqr": 19,
+  "median": 960000,
+  "mean": 994222,
+  "p25": 907500,
+  "p75": 1055750,
   "min": 850000,
   "max": 1290000
  },
  "listings": [
   {
+   "pid": 461230392,
+   "title": "소니 24-105 f4 렌즈 판매합니다",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T15:37:50Z",
+   "url": "https://m.bunjang.co.kr/products/461230392",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459533318,
    "title": "소니 FE 24-105mm F4 G OSS 렌즈",
    "price": 900000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T07:39:40Z",
+   "updated_at": "2026-12-15T08:15:59Z",
    "url": "https://m.bunjang.co.kr/products/459533318",
-   "favorites": 0,
+   "favorites": 3,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452639960,
+   "title": "직거래88만 소니 FE 24-105mm F4 G OSS 렌즈 +BW필터포함 SEL24105G",
+   "price": 937000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:50:40Z",
+   "url": "https://m.bunjang.co.kr/products/452639960",
+   "favorites": 2,
+   "tags": [
+    "직거래"
+   ],
    "condition": "중고"
   },
   {
@@ -76,26 +100,13 @@
    "condition": "중고"
   },
   {
-   "pid": 452639960,
-   "title": "직거래88만 소니 FE 24-105mm F4 G OSS 렌즈 +BW필터포함 SEL24105G",
-   "price": 937000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T15:12:59Z",
-   "url": "https://m.bunjang.co.kr/products/452639960",
-   "favorites": 2,
-   "tags": [
-    "직거래"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460162065,
    "title": "소니 24-105 G OSS F4",
    "price": 895000,
    "status": "SELLING",
    "updated_at": "2026-12-13T01:33:48Z",
    "url": "https://m.bunjang.co.kr/products/460162065",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -174,7 +185,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-18T07:37:01Z",
    "url": "https://m.bunjang.co.kr/products/424699382",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -234,5 +245,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:45:26+09:00"
+ "collected_at": "2026-12-16T05:49:36+09:00"
 }

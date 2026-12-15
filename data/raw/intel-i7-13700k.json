@@ -10,32 +10,56 @@
   "i7 13700K": 29,
   "인텔 13700K": 125
  },
- "fetched": 269,
- "unique": 140,
+ "fetched": 249,
+ "unique": 135,
  "kept": 13,
  "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 127,
+ "dropped": 122,
  "stats": {
   "count": 12,
   "count_before_iqr": 12,
   "median": 355000,
-  "mean": 374833,
-  "p25": 310000,
+  "mean": 373167,
+  "p25": 302500,
   "p75": 445000,
-  "min": 299000,
+  "min": 290000,
   "max": 500000
  },
  "listings": [
   {
    "pid": 460051342,
    "title": "i7-13700K CPU",
-   "price": 310000,
+   "price": 290000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T16:33:25Z",
+   "updated_at": "2026-12-15T17:45:06Z",
    "url": "https://m.bunjang.co.kr/products/460051342",
-   "favorites": 4,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457760193,
+   "title": "보증 28.2)   i7 13세대 13700k",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T22:45:14Z",
+   "url": "https://m.bunjang.co.kr/products/457760193",
+   "favorites": 2,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 460500888,
+   "title": "I7 13700K MSI PRO Z790-P WIFI D5 보드셋 각개가능",
+   "price": 479000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T21:35:19Z",
+   "url": "https://m.bunjang.co.kr/products/460500888",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -64,30 +88,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460500888,
-   "title": "I7 13700K MSI PRO Z790-P WIFI D5 보드셋 각개가능",
-   "price": 479000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T21:05:54Z",
-   "url": "https://m.bunjang.co.kr/products/460500888",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457760193,
-   "title": "보증 28.2)   i7 13세대 13700k",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T18:07:18Z",
-   "url": "https://m.bunjang.co.kr/products/457760193",
-   "favorites": 2,
-   "tags": [
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 439098691,
    "title": "인텔 코어 i7 13700KF",
    "price": 330000,
@@ -105,7 +105,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T07:23:06Z",
    "url": "https://m.bunjang.co.kr/products/459515538",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -180,5 +180,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:36:06+09:00"
+ "collected_at": "2026-12-16T05:40:01+09:00"
 }

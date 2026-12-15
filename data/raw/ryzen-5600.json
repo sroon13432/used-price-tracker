@@ -6,25 +6,25 @@
   "5600 CPU"
  ],
  "search_totals": {
-  "라이젠 5600": 520,
-  "Ryzen 5600": 520,
-  "5600 CPU": 36
+  "라이젠 5600": 537,
+  "Ryzen 5600": 537,
+  "5600 CPU": 37
  },
- "fetched": 276,
- "unique": 94,
- "kept": 4,
- "used_for_stats": 2,
+ "fetched": 255,
+ "unique": 90,
+ "kept": 6,
+ "used_for_stats": 4,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 90,
+ "dropped": 84,
  "stats": {
-  "count": 2,
-  "median": 142500,
-  "mean": 142500,
+  "count": 4,
+  "median": 150000,
+  "mean": 152250,
   "p25": 120000,
-  "p75": 165000,
+  "p75": 189000,
   "min": 120000,
-  "max": 165000,
+  "max": 189000,
   "small_sample": true
  },
  "listings": [
@@ -33,7 +33,7 @@
    "title": "라이젠 5600 미개봉 새제품 팝니다.",
    "price": 135000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T03:32:21Z",
+   "updated_at": "2026-12-15T18:57:06Z",
    "url": "https://m.bunjang.co.kr/products/190393648",
    "favorites": 105,
    "tags": [
@@ -42,11 +42,33 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 460972061,
+   "title": "라이젠5 5600T a520m 보드셋",
+   "price": 189000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T14:26:12Z",
+   "url": "https://m.bunjang.co.kr/products/460972061",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461068886,
+   "title": "라이젠 5600cpu 팝니다",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T07:48:46Z",
+   "url": "https://m.bunjang.co.kr/products/461068886",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 423675566,
    "title": "미개봉신품 라이젠5 5600 팝니다",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T02:48:56Z",
+   "updated_at": "2026-12-15T04:57:11Z",
    "url": "https://m.bunjang.co.kr/products/423675566",
    "favorites": 23,
    "tags": [
@@ -77,5 +99,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:36:06+09:00"
+ "collected_at": "2026-12-16T05:40:01+09:00"
 }

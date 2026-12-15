@@ -6,21 +6,21 @@
   "Mac mini M2"
  ],
  "search_totals": {
-  "맥 미니 M2": 20,
+  "맥 미니 M2": 21,
   "맥미니 M2": 22,
-  "Mac mini M2": 20
+  "Mac mini M2": 21
  },
- "fetched": 62,
+ "fetched": 64,
  "unique": 22,
- "kept": 5,
- "used_for_stats": 4,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 16,
  "stats": {
-  "count": 4,
-  "median": 924500,
-  "mean": 924750,
+  "count": 5,
+  "median": 899000,
+  "mean": 889800,
   "p25": 650000,
   "p75": 1200000,
   "min": 650000,
@@ -28,6 +28,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461180763,
+   "title": "M2 맥미니 16 512 팝니다",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T13:18:01Z",
+   "url": "https://m.bunjang.co.kr/products/461180763",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452198195,
    "title": "맥 미니 M2 16 GB / 1 TB",
@@ -90,5 +101,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-15T05:40:38+09:00"
+ "collected_at": "2026-12-16T05:40:01+09:00"
 }

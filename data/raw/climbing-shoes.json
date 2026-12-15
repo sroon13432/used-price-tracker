@@ -4,38 +4,73 @@
   "암벽화"
  ],
  "search_totals": {
-  "암벽화": 123
+  "암벽화": 122
  },
- "fetched": 107,
- "unique": 105,
- "kept": 87,
- "used_for_stats": 80,
+ "fetched": 120,
+ "unique": 117,
+ "kept": 86,
+ "used_for_stats": 79,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 31,
  "stats": {
-  "count": 80,
-  "count_before_iqr": 80,
-  "median": 105000,
-  "mean": 106604,
-  "p25": 65750,
+  "count": 79,
+  "count_before_iqr": 79,
+  "median": 100000,
+  "mean": 106068,
+  "p25": 65000,
   "p75": 140000,
   "min": 40000,
   "max": 220000
  },
  "listings": [
   {
+   "pid": 460163354,
+   "title": "띠어리 클라이밍화",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T13:25:42Z",
+   "url": "https://m.bunjang.co.kr/products/460163354",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460325153,
+   "title": "스카르파 베이퍼 S 여성 클라이밍 슈즈 암벽화 EU36 박스 있음",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:47:26Z",
+   "url": "https://m.bunjang.co.kr/products/460325153",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 460324778,
    "title": "테나야 클라이밍 슈즈 암벽화 EU35.5 UK3 한두 번 착용 거의 새상품",
    "price": 85000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T14:59:22Z",
+   "updated_at": "2026-12-15T05:47:22Z",
    "url": "https://m.bunjang.co.kr/products/460324778",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 403953628,
+   "title": "부토라 아이벡스 암벽화 235",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:43:30Z",
+   "url": "https://m.bunjang.co.kr/products/403953628",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 397005149,
@@ -49,48 +84,13 @@
    "condition": "중고"
   },
   {
-   "pid": 460325153,
-   "title": "스카르파 베이퍼 S 여성 클라이밍 슈즈 암벽화 EU36 박스 있음",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T10:10:53Z",
-   "url": "https://m.bunjang.co.kr/products/460325153",
-   "favorites": 0,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460757866,
    "title": "라스포르티바 스콰마 암벽화 옐로우 39사이즈",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-14T09:32:54Z",
    "url": "https://m.bunjang.co.kr/products/460757866",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460163354,
-   "title": "띠어리 클라이밍화",
-   "price": 114000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T15:44:09Z",
-   "url": "https://m.bunjang.co.kr/products/460163354",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 403953628,
-   "title": "부토라 아이벡스 암벽화 235",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T02:30:24Z",
-   "url": "https://m.bunjang.co.kr/products/403953628",
-   "favorites": 4,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -130,7 +130,7 @@
   {
    "pid": 459309809,
    "title": "스카르파 드라고XT 암벽화",
-   "price": 200000,
+   "price": 180000,
    "status": "SELLING",
    "updated_at": "2026-12-10T11:55:59Z",
    "url": "https://m.bunjang.co.kr/products/459309809",
@@ -409,7 +409,7 @@
   {
    "pid": 416239171,
    "title": "암벽화 라스포르티바 미우라 레이스",
-   "price": 95000,
+   "price": 85000,
    "status": "SELLING",
    "updated_at": "2026-10-01T02:24:09Z",
    "url": "https://m.bunjang.co.kr/products/416239171",
@@ -734,7 +734,7 @@
   {
    "pid": 406663650,
    "title": "Black Diamond Zone LV 클라이밍화 310mm",
-   "price": 85000,
+   "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-05-07T16:35:10Z",
    "url": "https://m.bunjang.co.kr/products/406663650",
@@ -954,17 +954,6 @@
    "condition": "중고"
   },
   {
-   "pid": 382332505,
-   "title": "스카르파 드라고 LV 암벽화 34사이즈",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-01-14T07:57:28Z",
-   "url": "https://m.bunjang.co.kr/products/382332505",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 381004040,
    "title": "파이브텐 스파이어(SPIRE) 클라이밍화/ US 7 (230mm",
    "price": 55000,
@@ -998,5 +987,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:28:32+09:00"
+ "collected_at": "2026-12-16T06:33:05+09:00"
 }

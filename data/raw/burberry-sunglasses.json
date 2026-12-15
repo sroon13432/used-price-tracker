@@ -4,36 +4,51 @@
   "버버리 선글라스"
  ],
  "search_totals": {
-  "버버리 선글라스": 87
+  "버버리 선글라스": 86
  },
- "fetched": 87,
- "unique": 86,
+ "fetched": 86,
+ "unique": 85,
  "kept": 73,
- "used_for_stats": 47,
- "excluded_new": 26,
+ "used_for_stats": 46,
+ "excluded_new": 27,
  "excluded_variant": 0,
- "dropped": 13,
+ "dropped": 12,
  "stats": {
-  "count": 47,
-  "count_before_iqr": 47,
+  "count": 46,
+  "count_before_iqr": 46,
   "median": 150000,
-  "mean": 153557,
-  "p25": 100000,
+  "mean": 152113,
+  "p25": 99750,
   "p75": 210000,
   "min": 65000,
   "max": 280000
  },
  "listings": [
   {
-   "pid": 411094402,
-   "title": "[OS] 버버리 메탈로고 스퀘어 보잉 선글라스 실버 판매합니다",
-   "price": 220000,
+   "pid": 461101385,
+   "title": "버버리 선글라스 다크 레더 미사용 새제품",
+   "price": 270000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T16:35:54Z",
-   "url": "https://m.bunjang.co.kr/products/411094402",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
+   "updated_at": "2026-12-15T09:39:22Z",
+   "url": "https://m.bunjang.co.kr/products/461101385",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 450732270,
+   "title": "[새상품] 버버리 오벌 타원형 뿔테 틴트 선글라스 B4447D 3001/87 55사이즈",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:21:07Z",
+   "url": "https://m.bunjang.co.kr/products/450732270",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 441366841,
@@ -55,7 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T10:56:32Z",
    "url": "https://m.bunjang.co.kr/products/460333573",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -319,19 +334,6 @@
    "status": "SELLING",
    "updated_at": "2026-11-20T05:47:06Z",
    "url": "https://m.bunjang.co.kr/products/450732628",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 450732270,
-   "title": "[새상품] 버버리 오벌 타원형 뿔테 틴트 선글라스 B4447D 3001/87 55사이즈",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T05:45:34Z",
-   "url": "https://m.bunjang.co.kr/products/450732270",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
@@ -886,5 +888,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:38:05+09:00"
+ "collected_at": "2026-12-16T06:45:35+09:00"
 }

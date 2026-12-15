@@ -6,28 +6,39 @@
   "인텔 14600K"
  ],
  "search_totals": {
-  "14600K": 153,
+  "14600K": 152,
   "i5 14600K": 19,
-  "인텔 14600K": 124
+  "인텔 14600K": 123
  },
- "fetched": 259,
- "unique": 146,
+ "fetched": 239,
+ "unique": 127,
  "kept": 12,
  "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 134,
+ "dropped": 115,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 297900,
-  "mean": 331382,
+  "mean": 322291,
   "p25": 275000,
-  "p75": 400000,
+  "p75": 380000,
   "min": 250000,
   "max": 480000
  },
  "listings": [
+  {
+   "pid": 458430014,
+   "title": "인텔 i5-14600K CPU 팝니다",
+   "price": 275000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:11:23Z",
+   "url": "https://m.bunjang.co.kr/products/458430014",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 435894914,
    "title": "인텔 코어 i5-14600KF LGA1700 CPU",
@@ -42,7 +53,7 @@
   {
    "pid": 460457812,
    "title": "i5-14600KF",
-   "price": 400000,
+   "price": 300000,
    "status": "SELLING",
    "updated_at": "2026-12-13T17:54:30Z",
    "url": "https://m.bunjang.co.kr/products/460457812",
@@ -58,17 +69,6 @@
    "updated_at": "2026-12-13T01:44:06Z",
    "url": "https://m.bunjang.co.kr/products/431942532",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458430014,
-   "title": "인텔 i5-14600K CPU 팝니다",
-   "price": 275000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T18:42:20Z",
-   "url": "https://m.bunjang.co.kr/products/458430014",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T10:58:28Z",
    "url": "https://m.bunjang.co.kr/products/451291052",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -101,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T23:18:03Z",
    "url": "https://m.bunjang.co.kr/products/450999208",
-   "favorites": 17,
+   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -164,5 +164,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:36:06+09:00"
+ "collected_at": "2026-12-16T05:40:01+09:00"
 }

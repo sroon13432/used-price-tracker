@@ -4,20 +4,20 @@
   "아디다스 트렉탑"
  ],
  "search_totals": {
-  "아디다스 트렉탑": 143
+  "아디다스 트렉탑": 142
  },
  "fetched": 120,
- "unique": 118,
- "kept": 46,
- "used_for_stats": 42,
+ "unique": 119,
+ "kept": 47,
+ "used_for_stats": 43,
  "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 72,
  "stats": {
-  "count": 42,
-  "count_before_iqr": 42,
-  "median": 63500,
-  "mean": 64807,
+  "count": 43,
+  "count_before_iqr": 43,
+  "median": 63000,
+  "mean": 64695,
   "p25": 45000,
   "p75": 80000,
   "min": 40000,
@@ -25,11 +25,22 @@
  },
  "listings": [
   {
+   "pid": 322678128,
+   "title": "아디다스 희귀템 져지트렉탑",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:11:44Z",
+   "url": "https://m.bunjang.co.kr/products/322678128",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 409509754,
    "title": "아디다스 빨간색 삼선 트랙탑",
    "price": 59000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T05:57:52Z",
+   "updated_at": "2026-12-15T07:20:47Z",
    "url": "https://m.bunjang.co.kr/products/409509754",
    "favorites": 11,
    "tags": [],
@@ -126,6 +137,17 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 452708370,
+   "title": "아디다스 져지 파이어버드 트랙탑 블랙",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T15:07:20Z",
+   "url": "https://m.bunjang.co.kr/products/452708370",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 452155049,
    "title": "정품 아디다스 트렉탑 져지 레드",
    "price": 88000,
@@ -209,17 +231,6 @@
    "status": "SELLING",
    "updated_at": "2026-10-31T07:59:04Z",
    "url": "https://m.bunjang.co.kr/products/444603181",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 322678128,
-   "title": "아디다스 희귀템 져지트렉탑",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-10-30T09:34:21Z",
-   "url": "https://m.bunjang.co.kr/products/322678128",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -541,5 +552,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:57:14+09:00"
+ "collected_at": "2026-12-16T07:06:33+09:00"
 }

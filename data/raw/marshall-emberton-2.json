@@ -6,28 +6,39 @@
   "엠버튼2"
  ],
  "search_totals": {
-  "마샬 엠버튼 2": 10,
+  "마샬 엠버튼 2": 11,
   "Marshall Emberton II": 1,
-  "엠버튼2": 10
+  "엠버튼2": 11
  },
- "fetched": 21,
- "unique": 11,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 23,
+ "unique": 12,
+ "kept": 8,
+ "used_for_stats": 7,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 183117,
-  "mean": 184914,
-  "p25": 167062,
-  "p75": 216250,
-  "min": 128250,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 181000,
+  "mean": 175783,
+  "p25": 128250,
+  "p75": 215000,
+  "min": 121000,
   "max": 220000
  },
  "listings": [
+  {
+   "pid": 459498892,
+   "title": "마샬 스피커 엠버튼 2",
+   "price": 121000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:56:31Z",
+   "url": "https://m.bunjang.co.kr/products/459498892",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458960713,
    "title": "마샬 엠버튼3 블루투스 스피커 Emberton III 세이지 최신상",
@@ -46,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T05:05:11Z",
    "url": "https://m.bunjang.co.kr/products/458228074",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -108,5 +119,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:50:14+09:00"
+ "collected_at": "2026-12-16T05:49:36+09:00"
 }

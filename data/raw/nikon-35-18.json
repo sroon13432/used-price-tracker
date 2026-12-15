@@ -10,30 +10,41 @@
  },
  "fetched": 82,
  "unique": 69,
- "kept": 5,
- "used_for_stats": 5,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 64,
+ "dropped": 63,
  "stats": {
   "count": 5,
-  "median": 153000,
-  "mean": 182000,
-  "p25": 150000,
-  "p75": 300000,
-  "min": 150000,
-  "max": 300000,
-  "small_sample": true
+  "count_before_iqr": 6,
+  "median": 150000,
+  "mean": 148000,
+  "p25": 140000,
+  "p75": 155000,
+  "min": 140000,
+  "max": 157000
  },
  "listings": [
   {
+   "pid": 460953972,
+   "title": "니콘 DX 포맷용 35mm F1.8G 단렌즈",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T21:19:04Z",
+   "url": "https://m.bunjang.co.kr/products/460953972",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460720835,
    "title": "니콘 AF-S DX NIKKOR 35mm F1.8G 렌즈",
-   "price": 150000,
+   "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T08:51:56Z",
+   "updated_at": "2026-12-15T06:23:09Z",
    "url": "https://m.bunjang.co.kr/products/460720835",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:57:14+09:00"
+ "collected_at": "2026-12-16T07:06:33+09:00"
 }

@@ -8,26 +8,48 @@
  "search_totals": {
   "14900K": 189,
   "i9 14900K": 74,
-  "인텔 14900K": 168
+  "인텔 14900K": 169
  },
- "fetched": 314,
- "unique": 168,
- "kept": 9,
- "used_for_stats": 6,
+ "fetched": 290,
+ "unique": 156,
+ "kept": 10,
+ "used_for_stats": 7,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 159,
+ "dropped": 146,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 575000,
-  "mean": 588333,
-  "p25": 477500,
-  "p75": 712500,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 600000,
+  "mean": 622857,
+  "p25": 480000,
+  "p75": 720000,
   "min": 470000,
-  "max": 720000
+  "max": 830000
  },
  "listings": [
+  {
+   "pid": 459821476,
+   "title": "인텔 코어 i9-14900K  CPU 팝니다",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T18:24:16Z",
+   "url": "https://m.bunjang.co.kr/products/459821476",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461102236,
+   "title": "인텔 i9-14900K + ASUS ProArt Z790-CREATOR WIFI 세트 판매",
+   "price": 830000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T09:42:09Z",
+   "url": "https://m.bunjang.co.kr/products/461102236",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460319291,
    "title": "인텔 코어 i9-14900KF CPU as 2030년",
@@ -39,17 +61,6 @@
    "tags": [
     "AS/보증"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459821476,
-   "title": "인텔 코어 i9-14900K  CPU 팝니다",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T04:34:36Z",
-   "url": "https://m.bunjang.co.kr/products/459821476",
-   "favorites": 6,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -94,7 +105,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T03:34:12Z",
    "url": "https://m.bunjang.co.kr/products/430729502",
-   "favorites": 10,
+   "favorites": 9,
    "tags": [
     "미개봉/새것"
    ],
@@ -136,5 +147,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:36:06+09:00"
+ "collected_at": "2026-12-16T05:40:01+09:00"
 }

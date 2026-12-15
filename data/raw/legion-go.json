@@ -8,22 +8,22 @@
  "search_totals": {
   "레노버 리전 고": 17,
   "Legion Go": 7,
-  "리전고": 112
+  "리전고": 117
  },
- "fetched": 131,
- "unique": 110,
- "kept": 17,
- "used_for_stats": 17,
+ "fetched": 141,
+ "unique": 120,
+ "kept": 19,
+ "used_for_stats": 19,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 93,
+ "dropped": 101,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
+  "count": 19,
+  "count_before_iqr": 19,
   "median": 650000,
-  "mean": 654706,
-  "p25": 515000,
-  "p75": 800000,
+  "mean": 635263,
+  "p25": 500000,
+  "p75": 750000,
   "min": 250000,
   "max": 1000000
  },
@@ -31,11 +31,11 @@
   {
    "pid": 459281782,
    "title": "리전고 1세대 z1 extreme 프로세서 한국 정발품. umpc",
-   "price": 530000,
+   "price": 520000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T03:16:46Z",
+   "updated_at": "2026-12-15T07:27:36Z",
    "url": "https://m.bunjang.co.kr/products/459281782",
-   "favorites": 8,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -134,7 +134,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T10:23:44Z",
    "url": "https://m.bunjang.co.kr/products/453991096",
-   "favorites": 6,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -150,6 +150,17 @@
    "condition": "중고"
   },
   {
+   "pid": 215097242,
+   "title": "벤츠 GLC W253 인텔리전트 고사양 풀LED 중고 조수석 헤드라이트",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-10-12T01:07:52Z",
+   "url": "https://m.bunjang.co.kr/products/215097242",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 425091936,
    "title": "레노버 리전 고 화이트 1TB",
    "price": 550000,
@@ -157,6 +168,17 @@
    "updated_at": "2026-08-21T11:41:42Z",
    "url": "https://m.bunjang.co.kr/products/425091936",
    "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 338835549,
+   "title": "벤츠 C클래스 AMG W205 인텔리전트 중고 운전석 LED 헤드라이트",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-07-31T09:38:20Z",
+   "url": "https://m.bunjang.co.kr/products/338835549",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -178,7 +200,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-07T01:35:56Z",
    "url": "https://m.bunjang.co.kr/products/412918882",
-   "favorites": 21,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -219,5 +241,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:50:14+09:00"
+ "collected_at": "2026-12-16T05:49:36+09:00"
 }

@@ -6,32 +6,43 @@
   "7700 CPU"
  ],
  "search_totals": {
-  "라이젠 7700": 22,
-  "Ryzen 7700": 22,
-  "7700 CPU": 23
+  "라이젠 7700": 24,
+  "Ryzen 7700": 24,
+  "7700 CPU": 24
  },
- "fetched": 67,
- "unique": 34,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 72,
+ "unique": 36,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 31,
+ "dropped": 32,
  "stats": {
-  "count": 3,
-  "median": 170000,
-  "mean": 201667,
-  "p25": 160000,
+  "count": 4,
+  "median": 162500,
+  "mean": 187500,
+  "p25": 150000,
   "p75": 275000,
-  "min": 160000,
+  "min": 150000,
   "max": 275000,
   "small_sample": true
  },
  "listings": [
   {
+   "pid": 461022407,
+   "title": "AMD 라이젠 7700 CPU 팝니다",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:02:58Z",
+   "url": "https://m.bunjang.co.kr/products/461022407",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460396946,
    "title": "AMD 라이젠 7 7700 CPU",
-   "price": 170000,
+   "price": 165000,
    "status": "SELLING",
    "updated_at": "2026-12-13T14:09:04Z",
    "url": "https://m.bunjang.co.kr/products/460396946",
@@ -62,5 +73,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:36:06+09:00"
+ "collected_at": "2026-12-16T05:37:00+09:00"
 }

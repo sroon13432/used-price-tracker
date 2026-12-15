@@ -4,45 +4,45 @@
   "로드바이크"
  ],
  "search_totals": {
-  "로드바이크": 192
+  "로드바이크": 193
  },
  "fetched": 120,
  "unique": 120,
- "kept": 31,
- "used_for_stats": 31,
+ "kept": 30,
+ "used_for_stats": 30,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 90,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
-  "median": 405000,
-  "mean": 567926,
-  "p25": 190000,
-  "p75": 900000,
+  "count": 30,
+  "count_before_iqr": 30,
+  "median": 402500,
+  "mean": 545523,
+  "p25": 189975,
+  "p75": 825000,
   "min": 131000,
   "max": 1350000
  },
  "listings": [
   {
-   "pid": 440817114,
-   "title": "풀카본 리파인드6 로드바이크 싸게판매!!",
-   "price": 1350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T21:29:39Z",
-   "url": "https://m.bunjang.co.kr/products/440817114",
-   "favorites": 70,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 448097437,
    "title": "트리곤 페인킬러 SL 로드바이크",
    "price": 240000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T00:32:43Z",
+   "updated_at": "2026-12-15T14:01:21Z",
    "url": "https://m.bunjang.co.kr/products/448097437",
    "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440817114,
+   "title": "풀카본 리파인드6 로드바이크 싸게판매!!",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T23:38:58Z",
+   "url": "https://m.bunjang.co.kr/products/440817114",
+   "favorites": 71,
    "tags": [],
    "condition": "중고"
   },
@@ -238,17 +238,6 @@
    "condition": "중고"
   },
   {
-   "pid": 250777516,
-   "title": "로드바이크 21 큐브 어테인 카본프레임 디스크브레이크 풀구성",
-   "price": 1240000,
-   "status": "SELLING",
-   "updated_at": "2026-06-13T12:30:34Z",
-   "url": "https://m.bunjang.co.kr/products/250777516",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 412084777,
    "title": "로드바이크",
    "price": 650000,
@@ -266,7 +255,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-26T22:32:45Z",
    "url": "https://m.bunjang.co.kr/products/406502849",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -370,5 +359,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:42:52+09:00"
+ "collected_at": "2026-12-16T06:48:53+09:00"
 }

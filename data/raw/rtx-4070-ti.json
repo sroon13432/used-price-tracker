@@ -6,26 +6,26 @@
   "4070ti"
  ],
  "search_totals": {
-  "RTX 4070 Ti": 492,
+  "RTX 4070 Ti": 496,
   "4070 Ti 그래픽카드": 9,
-  "4070ti": 552
+  "4070ti": 557
  },
  "fetched": 227,
- "unique": 142,
- "kept": 6,
- "used_for_stats": 6,
+ "unique": 144,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 136,
+ "dropped": 139,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1060995,
-  "mean": 1075332,
-  "p25": 960000,
-  "p75": 1212500,
-  "min": 900000,
-  "max": 1250000
+  "count": 5,
+  "median": 1100000,
+  "mean": 1110398,
+  "p25": 980000,
+  "p75": 1250000,
+  "min": 980000,
+  "max": 1250000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -36,17 +36,6 @@
    "updated_at": "2026-12-14T11:04:19Z",
    "url": "https://m.bunjang.co.kr/products/456207135",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460657584,
-   "title": "만리 4070ti 판매합니다",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T05:57:23Z",
-   "url": "https://m.bunjang.co.kr/products/460657584",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:36:06+09:00"
+ "collected_at": "2026-12-16T05:37:00+09:00"
 }

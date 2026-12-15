@@ -4,26 +4,59 @@
   "로잉머신"
  ],
  "search_totals": {
-  "로잉머신": 101
+  "로잉머신": 102
  },
  "fetched": 102,
- "unique": 101,
- "kept": 49,
- "used_for_stats": 47,
+ "unique": 102,
+ "kept": 50,
+ "used_for_stats": 48,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 52,
  "stats": {
-  "count": 47,
-  "count_before_iqr": 47,
+  "count": 48,
+  "count_before_iqr": 48,
   "median": 500000,
-  "mean": 532789,
+  "mean": 534398,
   "p25": 200000,
-  "p75": 790000,
+  "p75": 780000,
   "min": 120000,
   "max": 1360000
  },
  "listings": [
+  {
+   "pid": 456700426,
+   "title": "워터로워 노르드 오크 로잉머신",
+   "price": 610000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T09:14:40Z",
+   "url": "https://m.bunjang.co.kr/products/456700426",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461079800,
+   "title": "컨셉2 로잉머신 PM5",
+   "price": 620000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:28:19Z",
+   "url": "https://m.bunjang.co.kr/products/461079800",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459806121,
+   "title": "스포틀러 로잉머신 에이트 BGB322 조정 스윙 노젓기 로잉",
+   "price": 159999,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T23:52:26Z",
+   "url": "https://m.bunjang.co.kr/products/459806121",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 423408261,
    "title": "짭셉 로잉머신 팝니다",
@@ -36,34 +69,12 @@
    "condition": "중고"
   },
   {
-   "pid": 459806121,
-   "title": "스포틀러 로잉머신 에이트 BGB322 조정 스윙 노젓기 로잉",
-   "price": 159999,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T15:17:47Z",
-   "url": "https://m.bunjang.co.kr/products/459806121",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 383632294,
    "title": "캐틀러 코치2 로잉머신",
    "price": 990000,
    "status": "SELLING",
    "updated_at": "2026-12-13T05:01:34Z",
    "url": "https://m.bunjang.co.kr/products/383632294",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456700426,
-   "title": "워터로워 노르드 오크 로잉머신",
-   "price": 620000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T12:59:35Z",
-   "url": "https://m.bunjang.co.kr/products/456700426",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -422,7 +433,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-29T01:35:35Z",
    "url": "https://m.bunjang.co.kr/products/410895110",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -570,5 +581,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:28:32+09:00"
+ "collected_at": "2026-12-16T06:33:05+09:00"
 }

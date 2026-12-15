@@ -10,33 +10,31 @@
  },
  "fetched": 53,
  "unique": 51,
- "kept": 8,
- "used_for_stats": 8,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 43,
+ "dropped": 42,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 998500,
-  "mean": 988188,
-  "p25": 767125,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 1050000,
+  "mean": 995056,
+  "p25": 774250,
   "p75": 1200000,
   "min": 730000,
   "max": 1230000
  },
  "listings": [
   {
-   "pid": 458798695,
-   "title": "소니A7R2+배터리 그립 포함 팝니다.",
-   "price": 788500,
+   "pid": 461038626,
+   "title": "소니 a7r2 2860 판매합니다",
+   "price": 1050000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T03:17:34Z",
-   "url": "https://m.bunjang.co.kr/products/458798695",
-   "favorites": 6,
-   "tags": [
-    "배터리효율"
-   ],
+   "updated_at": "2026-12-15T06:07:21Z",
+   "url": "https://m.bunjang.co.kr/products/461038626",
+   "favorites": 0,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -44,10 +42,23 @@
    "title": "소니 A7R2 판매 합니다",
    "price": 760000,
    "status": "SELLING",
-   "updated_at": "2026-12-07T17:42:06Z",
+   "updated_at": "2026-12-15T05:55:51Z",
    "url": "https://m.bunjang.co.kr/products/445713817",
-   "favorites": 17,
+   "favorites": 18,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458798695,
+   "title": "소니A7R2+배터리 그립 포함 팝니다.",
+   "price": 788500,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T03:17:34Z",
+   "url": "https://m.bunjang.co.kr/products/458798695",
+   "favorites": 7,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -120,5 +131,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:09:23+09:00"
+ "collected_at": "2026-12-16T06:13:50+09:00"
 }

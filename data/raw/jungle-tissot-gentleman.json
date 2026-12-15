@@ -5,23 +5,23 @@
   "티쏘 르로크 클래식"
  ],
  "search_totals": {
-  "티쏘 클래식": 29,
+  "티쏘 클래식": 30,
   "티쏘 르로크 클래식": 0
  },
- "fetched": 29,
- "unique": 29,
- "kept": 27,
- "used_for_stats": 24,
+ "fetched": 30,
+ "unique": 30,
+ "kept": 28,
+ "used_for_stats": 25,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 24,
-  "count_before_iqr": 24,
-  "median": 195000,
-  "mean": 282000,
-  "p25": 155000,
-  "p75": 365000,
+  "count": 25,
+  "count_before_iqr": 25,
+  "median": 190000,
+  "mean": 275720,
+  "p25": 150000,
+  "p75": 350000,
   "min": 128000,
   "max": 630000
  },
@@ -29,11 +29,22 @@
   {
    "pid": 456175743,
    "title": "티쏘 크로노 클래식 블루 다이얼 메탈 시계 팝니다",
-   "price": 170000,
+   "price": 165000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T15:16:57Z",
+   "updated_at": "2026-12-15T15:20:08Z",
    "url": "https://m.bunjang.co.kr/products/456175743",
-   "favorites": 5,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460954806,
+   "title": "티쏘 클래식 드림 쿼츠 42mm (T129.410) + 카시오 F-91W",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T23:22:10Z",
+   "url": "https://m.bunjang.co.kr/products/460954806",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -337,5 +348,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:47:38+09:00"
+ "collected_at": "2026-12-16T06:56:18+09:00"
 }

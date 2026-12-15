@@ -6,7 +6,7 @@
  "search_totals": {
   "삼성 그랑데 세탁기": 81
  },
- "fetched": 81,
+ "fetched": 82,
  "unique": 80,
  "kept": 40,
  "used_for_stats": 39,
@@ -17,13 +17,24 @@
   "count": 38,
   "count_before_iqr": 39,
   "median": 325000,
-  "mean": 354158,
+  "mean": 354026,
   "p25": 228000,
   "p75": 435000,
   "min": 150000,
   "max": 750000
  },
  "listings": [
+  {
+   "pid": 459205667,
+   "title": "(배송설치가능) 2025년식 삼성 그랑데 21kg 드럼세탁기 판매",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T23:26:35Z",
+   "url": "https://m.bunjang.co.kr/products/459205667",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 444645405,
    "title": "급처 삼성 그랑데 통버블 세탁기 10kg",
@@ -38,24 +49,13 @@
    "condition": "중고"
   },
   {
-   "pid": 459205667,
-   "title": "(배송설치가능) 2025년식 삼성 그랑데 21kg 드럼세탁기 판매",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T23:23:42Z",
-   "url": "https://m.bunjang.co.kr/products/459205667",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 397475379,
    "title": "삼성 화이트 드럼세탁기 12kg",
    "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-13T06:12:21Z",
    "url": "https://m.bunjang.co.kr/products/397475379",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T14:20:13Z",
    "url": "https://m.bunjang.co.kr/products/457084254",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -84,7 +84,7 @@
   {
    "pid": 452592581,
    "title": "삼성 그랑데 통버블 19kg 세탁기 (21년형)",
-   "price": 205000,
+   "price": 200000,
    "status": "SELLING",
    "updated_at": "2026-11-26T10:22:43Z",
    "url": "https://m.bunjang.co.kr/products/452592581",
@@ -469,5 +469,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-15T06:14:11+09:00"
+ "collected_at": "2026-12-16T06:19:39+09:00"
 }

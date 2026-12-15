@@ -8,26 +8,37 @@
  "search_totals": {
   "RX 7800 XT": 21,
   "7800 XT 그래픽카드": 6,
-  "7800xt": 55
+  "7800xt": 54
  },
- "fetched": 82,
- "unique": 55,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 81,
+ "unique": 54,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 50,
  "stats": {
-  "count": 3,
-  "median": 750000,
-  "mean": 743333,
-  "p25": 690000,
+  "count": 4,
+  "median": 720000,
+  "mean": 727500,
+  "p25": 680000,
   "p75": 790000,
-  "min": 690000,
+  "min": 680000,
   "max": 790000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 460997124,
+   "title": "7800xt 니트로+ 팝니다",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T03:17:15Z",
+   "url": "https://m.bunjang.co.kr/products/460997124",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456946802,
    "title": "안전거래가능.사파이어 NITRO+ RX 7800 XT 16G 중고그래픽카드 판매합니다.",
@@ -46,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T10:28:57Z",
    "url": "https://m.bunjang.co.kr/products/456242816",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [
     "AS/보증"
    ],
@@ -59,10 +70,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T02:35:01Z",
    "url": "https://m.bunjang.co.kr/products/455715873",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:36:06+09:00"
+ "collected_at": "2026-12-16T05:37:00+09:00"
 }

@@ -6,28 +6,39 @@
   "픽셀9"
  ],
  "search_totals": {
-  "구글 픽셀 9": 0,
+  "구글 픽셀 9": 1,
   "Google Pixel 9": 0,
   "픽셀9": 112
  },
- "fetched": 111,
- "unique": 111,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 114,
+ "unique": 112,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 104,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
-  "median": 295000,
-  "mean": 314333,
-  "p25": 278750,
-  "p75": 354250,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 319500,
+  "mean": 388250,
+  "p25": 281750,
+  "p75": 520000,
   "min": 278000,
-  "max": 400000
+  "max": 660000
  },
  "listings": [
+  {
+   "pid": 460953449,
+   "title": "구글 픽셀 9a 라벤더 S급",
+   "price": 560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T23:10:40Z",
+   "url": "https://m.bunjang.co.kr/products/460953449",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456966071,
    "title": "아크테릭스 에어리어스 30 백팩 픽셀 스프린트. 그레이(공용가능)6597(키링드림)",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T10:29:03Z",
    "url": "https://m.bunjang.co.kr/products/456966071",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -106,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:50:14+09:00"
+ "collected_at": "2026-12-16T05:54:13+09:00"
 }

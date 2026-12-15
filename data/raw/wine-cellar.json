@@ -4,24 +4,24 @@
   "와인셀러"
  ],
  "search_totals": {
-  "와인셀러": 55
+  "와인셀러": 52
  },
- "fetched": 55,
- "unique": 54,
- "kept": 26,
- "used_for_stats": 16,
+ "fetched": 52,
+ "unique": 51,
+ "kept": 24,
+ "used_for_stats": 14,
  "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 27,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 160500,
-  "mean": 264938,
-  "p25": 108500,
-  "p75": 395000,
+  "count": 13,
+  "count_before_iqr": 14,
+  "median": 120000,
+  "mean": 173769,
+  "p25": 104000,
+  "p75": 195000,
   "min": 90000,
-  "max": 800000
+  "max": 400000
  },
  "listings": [
   {
@@ -85,28 +85,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458927468,
-   "title": "빈디스 플러스 M 와인셀러 200구",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:12:15Z",
-   "url": "https://m.bunjang.co.kr/products/458927468",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458926364,
-   "title": "빈디스 와인셀러 120구",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:08:23Z",
-   "url": "https://m.bunjang.co.kr/products/458926364",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 416848982,
    "title": "와인 셀러 보관 인테리어",
    "price": 171000,
@@ -135,7 +113,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-19T14:54:49Z",
    "url": "https://m.bunjang.co.kr/products/450624733",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -194,7 +172,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-08T08:42:01Z",
    "url": "https://m.bunjang.co.kr/products/429973534",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [
     "미개봉/새것"
    ],
@@ -334,5 +312,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:42:52+09:00"
+ "collected_at": "2026-12-16T06:45:35+09:00"
 }

@@ -4,26 +4,39 @@
   "니콘 D7500"
  ],
  "search_totals": {
-  "니콘 D7500": 41
+  "니콘 D7500": 38
  },
- "fetched": 41,
- "unique": 40,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 38,
+ "unique": 37,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 33,
+ "dropped": 32,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
-  "median": 744000,
-  "mean": 743833,
-  "p25": 738500,
-  "p75": 749250,
-  "min": 737000,
-  "max": 750000
+  "count": 5,
+  "median": 739000,
+  "mean": 693000,
+  "p25": 500000,
+  "p75": 750000,
+  "min": 500000,
+  "max": 750000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 424807122,
+   "title": "(풀박) 니콘 D7500",
+   "price": 739000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T16:03:55Z",
+   "url": "https://m.bunjang.co.kr/products/424807122",
+   "favorites": 3,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 460869020,
    "title": "Nikon D7500 바디 2배터리 구성",
@@ -34,19 +47,6 @@
    "favorites": 1,
    "tags": [
     "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 448077784,
-   "title": "(A급 풀박) 니콘 D7500",
-   "price": 749000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:02:09Z",
-   "url": "https://m.bunjang.co.kr/products/448077784",
-   "favorites": 5,
-   "tags": [
-    "풀박스"
    ],
    "condition": "중고"
   },
@@ -62,19 +62,6 @@
    "condition": "중고"
   },
   {
-   "pid": 448037554,
-   "title": "(풀박) 니콘 D7500 4959컷",
-   "price": 749000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T15:24:14Z",
-   "url": "https://m.bunjang.co.kr/products/448037554",
-   "favorites": 4,
-   "tags": [
-    "풀박스"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 424837775,
    "title": "(3252컷) 니콘 D7500",
    "price": 739000,
@@ -83,19 +70,6 @@
    "url": "https://m.bunjang.co.kr/products/424837775",
    "favorites": 6,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424807122,
-   "title": "(풀박) 니콘 D7500",
-   "price": 739000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T15:20:29Z",
-   "url": "https://m.bunjang.co.kr/products/424807122",
-   "favorites": 3,
-   "tags": [
-    "풀박스"
-   ],
    "condition": "중고"
   },
   {
@@ -110,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:33:19+09:00"
+ "collected_at": "2026-12-16T06:38:50+09:00"
 }

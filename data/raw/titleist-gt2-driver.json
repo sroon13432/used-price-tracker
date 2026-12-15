@@ -8,18 +8,18 @@
   "타이틀리스트 GT2": 136,
   "타이틀리스트 GT2 드라이버": 70
  },
- "fetched": 190,
- "unique": 126,
+ "fetched": 178,
+ "unique": 122,
  "kept": 65,
  "used_for_stats": 60,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 57,
  "stats": {
   "count": 59,
   "count_before_iqr": 60,
   "median": 450000,
-  "mean": 473932,
+  "mean": 473102,
   "p25": 395000,
   "p75": 580000,
   "min": 275000,
@@ -27,13 +27,26 @@
  },
  "listings": [
   {
+   "pid": 446012670,
+   "title": "(드라이버헤드_새제품) 타이틀리스트 GT2 9도",
+   "price": 535000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T03:03:55Z",
+   "url": "https://m.bunjang.co.kr/products/446012670",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 451566948,
    "title": "(새상품정품)타이틀리스트 GT2 드라이버 9도 50S",
    "price": 699000,
    "status": "SELLING",
    "updated_at": "2026-12-14T10:19:00Z",
    "url": "https://m.bunjang.co.kr/products/451566948",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -57,18 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T02:32:03Z",
    "url": "https://m.bunjang.co.kr/products/459562016",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460270128,
-   "title": "타이틀리스트 GT2 3번 15도 커스텀 중고우드 (2510150001FW)",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T07:45:05Z",
-   "url": "https://m.bunjang.co.kr/products/460270128",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -123,7 +125,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T07:16:06Z",
    "url": "https://m.bunjang.co.kr/products/459226375",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -137,19 +139,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 446012670,
-   "title": "(드라이버헤드_새제품) 타이틀리스트 GT2 9도",
-   "price": 535000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T05:27:01Z",
-   "url": "https://m.bunjang.co.kr/products/446012670",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 348776813,
@@ -532,7 +521,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-19T08:28:56Z",
    "url": "https://m.bunjang.co.kr/products/441377786",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [
     "미개봉/새것"
    ],
@@ -556,6 +545,17 @@
    "status": "SELLING",
    "updated_at": "2026-10-17T00:09:49Z",
    "url": "https://m.bunjang.co.kr/products/428488172",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440026231,
+   "title": "타이틀리스트 GT2 4번21도 투어에이디 DI85S 커",
+   "price": 331000,
+   "status": "SELLING",
+   "updated_at": "2026-10-14T08:54:08Z",
+   "url": "https://m.bunjang.co.kr/products/440026231",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -752,5 +752,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:23:46+09:00"
+ "collected_at": "2026-12-16T06:29:35+09:00"
 }

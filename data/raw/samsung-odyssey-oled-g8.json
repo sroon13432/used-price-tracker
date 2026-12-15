@@ -5,21 +5,21 @@
   "삼성 오디세이 OLED G8"
  ],
  "search_totals": {
-  "오디세이 OLED G8": 12,
-  "삼성 오디세이 OLED G8": 11
+  "오디세이 OLED G8": 13,
+  "삼성 오디세이 OLED G8": 12
  },
- "fetched": 23,
- "unique": 12,
- "kept": 11,
+ "fetched": 25,
+ "unique": 13,
+ "kept": 12,
  "used_for_stats": 11,
- "excluded_new": 0,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 1150000,
-  "mean": 1117727,
+  "mean": 1094545,
   "p25": 850000,
   "p75": 1350000,
   "min": 750000,
@@ -27,24 +27,26 @@
  },
  "listings": [
   {
+   "pid": 461070721,
+   "title": "[미개봉 새상품] 삼성 오디세이 OLED G8 32인치 (LS32HG802SKXKR / G80SH)",
+   "price": 1270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T07:55:29Z",
+   "url": "https://m.bunjang.co.kr/products/461070721",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 447648015,
    "title": "삼성 오디세이 OLED G8 LS32DG800 32인치 UHD 게이밍",
    "price": 1150000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T07:36:49Z",
+   "updated_at": "2026-12-15T04:48:48Z",
    "url": "https://m.bunjang.co.kr/products/447648015",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460550267,
-   "title": "삼성 오디세이 OLED G8 G80SH 32인치 4K 240Hz 판매합니다.",
-   "price": 1055000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T00:34:15Z",
-   "url": "https://m.bunjang.co.kr/products/460550267",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -53,9 +55,20 @@
    "title": "삼성 오디세이 OLED G8 S32FG810S",
    "price": 850000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T03:06:25Z",
+   "updated_at": "2026-12-14T23:34:14Z",
    "url": "https://m.bunjang.co.kr/products/457923059",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460550267,
+   "title": "삼성 오디세이 OLED G8 G80SH 32인치 4K 240Hz 판매합니다.",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T00:34:15Z",
+   "url": "https://m.bunjang.co.kr/products/460550267",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -148,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:09:23+09:00"
+ "collected_at": "2026-12-16T06:10:52+09:00"
 }

@@ -4,30 +4,55 @@
   "소니 ZV-1F"
  ],
  "search_totals": {
-  "소니 ZV-1F": 59
+  "소니 ZV-1F": 60
  },
- "fetched": 59,
- "unique": 59,
- "kept": 42,
- "used_for_stats": 42,
+ "fetched": 60,
+ "unique": 60,
+ "kept": 44,
+ "used_for_stats": 44,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 16,
  "stats": {
-  "count": 42,
-  "count_before_iqr": 42,
-  "median": 495000,
-  "mean": 531621,
+  "count": 44,
+  "count_before_iqr": 44,
+  "median": 487020,
+  "mean": 525320,
   "p25": 450000,
-  "p75": 622500,
+  "p75": 615000,
   "min": 300000,
   "max": 790000
  },
  "listings": [
   {
+   "pid": 461100485,
+   "title": "소니 zv-1f 카메라",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T09:37:01Z",
+   "url": "https://m.bunjang.co.kr/products/461100485",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461031647,
+   "title": "강민경카메라 소니zv-1f 풀박스 + 슈팅그립 + 메모리카드",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:40:29Z",
+   "url": "https://m.bunjang.co.kr/products/461031647",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 460349010,
    "title": "sony zv-1f 소니 카메라 브이로그 카메라",
-   "price": 450000,
+   "price": 436000,
    "status": "SELLING",
    "updated_at": "2026-12-13T11:42:50Z",
    "url": "https://m.bunjang.co.kr/products/460349010",
@@ -108,7 +133,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T16:28:39Z",
    "url": "https://m.bunjang.co.kr/products/455915174",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [
     "배터리효율"
    ],
@@ -508,5 +533,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:09:23+09:00"
+ "collected_at": "2026-12-16T06:13:50+09:00"
 }

@@ -6,28 +6,39 @@
   "하이닉스 플래티넘 P41"
  ],
  "search_totals": {
-  "P41 2TB": 24,
-  "SK하이닉스 P41": 33,
+  "P41 2TB": 25,
+  "SK하이닉스 P41": 36,
   "하이닉스 플래티넘 P41": 4
  },
- "fetched": 61,
- "unique": 40,
+ "fetched": 65,
+ "unique": 43,
  "kept": 11,
  "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 32,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
-  "median": 479000,
-  "mean": 484364,
+  "median": 500000,
+  "mean": 498818,
   "p25": 430000,
-  "p75": 530000,
+  "p75": 600000,
   "min": 350000,
   "max": 619000
  },
  "listings": [
+  {
+   "pid": 458804994,
+   "title": "SK하이닉스 P41 2TB",
+   "price": 609000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T11:09:41Z",
+   "url": "https://m.bunjang.co.kr/products/458804994",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456844531,
    "title": "[정품] 솔리다임 P44 Pro 2TB (M.2 NVMe) (SK하이닉스 P41 동일 / 99%)",
@@ -50,17 +61,6 @@
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 460168564,
-   "title": "SK하이닉스 플래티넘 P41 NVMe SSD 2TB",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T02:08:39Z",
-   "url": "https://m.bunjang.co.kr/products/460168564",
-   "favorites": 2,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -158,5 +158,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:36:06+09:00"
+ "collected_at": "2026-12-16T05:40:01+09:00"
 }

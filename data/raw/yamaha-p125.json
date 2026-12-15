@@ -6,28 +6,50 @@
   "yamaha p-125"
  ],
  "search_totals": {
-  "야마하 P-125": 42,
-  "야마하 P125": 3,
-  "yamaha p-125": 42
+  "야마하 P-125": 45,
+  "야마하 P125": 4,
+  "yamaha p-125": 45
  },
- "fetched": 87,
- "unique": 42,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 94,
+ "unique": 45,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 36,
+ "dropped": 37,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 8,
+  "count_before_iqr": 8,
   "median": 490000,
-  "mean": 480000,
-  "p25": 460000,
-  "p75": 505000,
-  "min": 400000,
+  "mean": 471250,
+  "p25": 420000,
+  "p75": 500000,
+  "min": 390000,
   "max": 520000
  },
  "listings": [
+  {
+   "pid": 460986506,
+   "title": "야마하 P-125 디지털 피아노 화이트",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T12:54:50Z",
+   "url": "https://m.bunjang.co.kr/products/460986506",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461023083,
+   "title": "야마하 p125 화이트 정품의자+페달+거치대",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:05:57Z",
+   "url": "https://m.bunjang.co.kr/products/461023083",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 377507987,
    "title": "야마하 p125",
@@ -46,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T04:54:37Z",
    "url": "https://m.bunjang.co.kr/products/456496483",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:59:49+09:00"
+ "collected_at": "2026-12-16T06:03:59+09:00"
 }

@@ -4,22 +4,22 @@
   "삼성 비스포크 냉장고"
  ],
  "search_totals": {
-  "삼성 비스포크 냉장고": 102
+  "삼성 비스포크 냉장고": 103
  },
  "fetched": 103,
- "unique": 102,
- "kept": 57,
- "used_for_stats": 52,
+ "unique": 103,
+ "kept": 58,
+ "used_for_stats": 53,
  "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 45,
  "stats": {
-  "count": 51,
-  "count_before_iqr": 52,
+  "count": 52,
+  "count_before_iqr": 53,
   "median": 1100000,
-  "mean": 1063431,
+  "mean": 1061058,
   "p25": 800000,
-  "p75": 1290000,
+  "p75": 1278750,
   "min": 300000,
   "max": 1800000
  },
@@ -29,8 +29,19 @@
    "title": "삼성 비스포크 871리터 4도어 양문형냉장고",
    "price": 1000000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T11:32:28Z",
+   "updated_at": "2026-12-15T10:36:08Z",
    "url": "https://m.bunjang.co.kr/products/455496338",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461094261,
+   "title": "삼성 비스포크 화이트 4도어 875L 냉장고",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T09:17:33Z",
+   "url": "https://m.bunjang.co.kr/products/461094261",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -40,9 +51,20 @@
    "title": "삼성 비스포크 849리터 고급형 4도어 냉장고",
    "price": 1200000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T09:13:19Z",
+   "updated_at": "2026-12-15T07:55:01Z",
    "url": "https://m.bunjang.co.kr/products/459508150",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458971432,
+   "title": "-가격내림- 삼성 비스포크 키친핏 양문형 냉장고 (배송가능)",
+   "price": 1220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T23:17:35Z",
+   "url": "https://m.bunjang.co.kr/products/458971432",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -65,17 +87,6 @@
    "updated_at": "2026-12-13T23:59:51Z",
    "url": "https://m.bunjang.co.kr/products/371713819",
    "favorites": 29,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458971432,
-   "title": "-가격내림- 삼성 비스포크 키친핏 양문형 냉장고 (배송가능)",
-   "price": 1230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T23:12:26Z",
-   "url": "https://m.bunjang.co.kr/products/458971432",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -662,5 +673,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:14:11+09:00"
+ "collected_at": "2026-12-16T06:19:39+09:00"
 }

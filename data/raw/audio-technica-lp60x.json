@@ -5,27 +5,38 @@
   "오디오테크니카 AT-LP60X 턴테이블"
  ],
  "search_totals": {
-  "AT-LP60X": 8,
-  "오디오테크니카 AT-LP60X 턴테이블": 3
+  "AT-LP60X": 9,
+  "오디오테크니카 AT-LP60X 턴테이블": 4
  },
- "fetched": 11,
- "unique": 8,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 13,
+ "unique": 9,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 2,
-  "median": 140000,
-  "mean": 140000,
+  "count": 3,
+  "median": 160000,
+  "mean": 176667,
   "p25": 120000,
-  "p75": 160000,
+  "p75": 250000,
   "min": 120000,
-  "max": 160000,
+  "max": 250000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461077880,
+   "title": "오디오테크니카 AT-LP60XBT 턴테이블",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:21:25Z",
+   "url": "https://m.bunjang.co.kr/products/461077880",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 311598838,
    "title": "오디오테크니카 AT-LP60XBT",
@@ -44,10 +55,10 @@
    "status": "SELLING",
    "updated_at": "2026-03-02T04:33:51Z",
    "url": "https://m.bunjang.co.kr/products/392675647",
-   "favorites": 341,
+   "favorites": 342,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:14:11+09:00"
+ "collected_at": "2026-12-16T06:16:46+09:00"
 }

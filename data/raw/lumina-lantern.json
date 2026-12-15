@@ -11,29 +11,75 @@
  "fetched": 144,
  "unique": 130,
  "kept": 60,
- "used_for_stats": 43,
- "excluded_new": 17,
+ "used_for_stats": 42,
+ "excluded_new": 18,
  "excluded_variant": 0,
  "dropped": 70,
  "stats": {
-  "count": 43,
-  "count_before_iqr": 43,
-  "median": 66000,
-  "mean": 76627,
+  "count": 40,
+  "count_before_iqr": 42,
+  "median": 62500,
+  "mean": 71449,
   "p25": 50000,
-  "p75": 100000,
+  "p75": 89500,
   "min": 40000,
-  "max": 170000
+  "max": 140000
  },
  "listings": [
   {
-   "pid": 397119749,
-   "title": "디알고 BH10CK 키즈 헤드폰 + 루메나 H3 X 무선 가습기 팝니다.",
-   "price": 100000,
+   "pid": 444494019,
+   "title": "루메나 THE CLASSIC 감성 LED 캠핑랜턴 크림화이트",
+   "price": 53000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T21:19:54Z",
-   "url": "https://m.bunjang.co.kr/products/397119749",
+   "updated_at": "2026-12-15T12:45:12Z",
+   "url": "https://m.bunjang.co.kr/products/444494019",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421779036,
+   "title": "루메나 5.1CH 미니 LED LIGHT 랜턴",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:01:41Z",
+   "url": "https://m.bunjang.co.kr/products/421779036",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421778856,
+   "title": "루메나 2 랜턴",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:01:39Z",
+   "url": "https://m.bunjang.co.kr/products/421778856",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460325175,
+   "title": "[미개봉 새상품] (가습기) 루메나 미스트팟 가습기 (대형 3L)",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T06:33:13Z",
+   "url": "https://m.bunjang.co.kr/products/460325175",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 388723177,
+   "title": "루메나 욕실 온풍기, 난로 입니다",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T00:38:23Z",
+   "url": "https://m.bunjang.co.kr/products/388723177",
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +91,6 @@
    "updated_at": "2026-12-14T15:13:07Z",
    "url": "https://m.bunjang.co.kr/products/456547227",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 388723177,
-   "title": "루메나 욕실 온풍기, 난로 입니다",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T04:10:55Z",
-   "url": "https://m.bunjang.co.kr/products/388723177",
-   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -97,19 +132,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 460325175,
-   "title": "[미개봉 새상품] (가습기) 루메나 미스트팟 가습기 (대형 3L)",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T10:29:52Z",
-   "url": "https://m.bunjang.co.kr/products/460325175",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 450976506,
    "title": "루메나 더 키친 FD20 음식물처리기 화이트",
    "price": 130000,
@@ -128,28 +150,6 @@
    "updated_at": "2026-12-13T02:37:22Z",
    "url": "https://m.bunjang.co.kr/products/445728252",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421778856,
-   "title": "루메나 2 랜턴",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T05:23:31Z",
-   "url": "https://m.bunjang.co.kr/products/421778856",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421779036,
-   "title": "루메나 5.1CH 미니 LED LIGHT 랜턴",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T05:23:29Z",
-   "url": "https://m.bunjang.co.kr/products/421779036",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -184,7 +184,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T13:59:12Z",
    "url": "https://m.bunjang.co.kr/products/459602775",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -230,17 +230,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T22:29:13Z",
    "url": "https://m.bunjang.co.kr/products/452215179",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444494019,
-   "title": "루메나 THE CLASSIC 감성 LED 캠핑랜턴 크림화이트",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T12:40:44Z",
-   "url": "https://m.bunjang.co.kr/products/444494019",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -686,6 +675,19 @@
    "condition": "중고"
   },
   {
+   "pid": 357396976,
+   "title": "루메나 THE CLASSIC 새상품",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-04-08T10:34:55Z",
+   "url": "https://m.bunjang.co.kr/products/357396976",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 398744751,
    "title": "(미개봉)맥스 X 루메나 K클래식 랜턴세트 로얄",
    "price": 49000,
@@ -721,5 +723,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:23:46+09:00"
+ "collected_at": "2026-12-16T06:29:35+09:00"
 }

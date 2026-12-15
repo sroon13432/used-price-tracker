@@ -5,27 +5,38 @@
   "고프로 히어로 8 블랙"
  ],
  "search_totals": {
-  "고프로 히어로8": 6,
+  "고프로 히어로8": 7,
   "고프로 히어로 8 블랙": 5
  },
- "fetched": 11,
- "unique": 6,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 12,
+ "unique": 7,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 4,
+  "count": 5,
   "median": 200000,
-  "mean": 217250,
-  "p25": 169000,
+  "mean": 206800,
+  "p25": 165000,
   "p75": 300000,
-  "min": 169000,
+  "min": 165000,
   "max": 300000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461030629,
+   "title": "고프로 히어로 8",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:36:27Z",
+   "url": "https://m.bunjang.co.kr/products/461030629",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457295100,
    "title": "고프로 히어로8 블랙 세트 | GoPro Hero 8 Black Set",
@@ -71,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:47:38+09:00"
+ "collected_at": "2026-12-16T06:56:18+09:00"
 }

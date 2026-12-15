@@ -6,22 +6,22 @@
   "스위치 배터리개선"
  ],
  "search_totals": {
-  "닌텐도 스위치 본체": 243,
-  "스위치 구형": 74,
-  "스위치 배터리개선": 164
+  "닌텐도 스위치 본체": 244,
+  "스위치 구형": 75,
+  "스위치 배터리개선": 167
  },
- "fetched": 288,
- "unique": 273,
- "kept": 187,
- "used_for_stats": 183,
+ "fetched": 315,
+ "unique": 298,
+ "kept": 206,
+ "used_for_stats": 202,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 86,
+ "dropped": 92,
  "stats": {
-  "count": 179,
-  "count_before_iqr": 183,
+  "count": 198,
+  "count_before_iqr": 202,
   "median": 165000,
-  "mean": 164699,
+  "mean": 166246,
   "p25": 130000,
   "p75": 200000,
   "min": 70000,
@@ -29,13 +29,415 @@
  },
  "listings": [
   {
+   "pid": 461307785,
+   "title": "닌텐도 스위치1 배터리 개선판",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T17:23:14Z",
+   "url": "https://m.bunjang.co.kr/products/461307785",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 461128932,
+   "title": "닌텐도 스위치 본체 구형 단품",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T16:31:39Z",
+   "url": "https://m.bunjang.co.kr/products/461128932",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461096924,
+   "title": "닌텐도 스위치 구형",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T16:31:39Z",
+   "url": "https://m.bunjang.co.kr/products/461096924",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461221661,
+   "title": "닌텐도 스위치 그레이 본체 및 구성품 세트",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T15:05:45Z",
+   "url": "https://m.bunjang.co.kr/products/461221661",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454174198,
+   "title": "닌텐도 스위치 조이콘 구구형 가능(박스x,hdmi다른제품)",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T14:55:34Z",
+   "url": "https://m.bunjang.co.kr/products/454174198",
+   "favorites": 3,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 460281105,
+   "title": "게임다수포함)닌텐도 스위치 신형 배터리개선판 풀세트",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T14:47:33Z",
+   "url": "https://m.bunjang.co.kr/products/460281105",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 461170988,
+   "title": "닌텐도 스위치1 배터리개선판 몬스터헌터 라이즈 에디션 풀박",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T12:54:50Z",
+   "url": "https://m.bunjang.co.kr/products/461170988",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456752132,
+   "title": "풍화설월,마리오/게임다수)닌텐도 스위치 신형 배터리개선판 풀세트 게임다수",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T12:35:52Z",
+   "url": "https://m.bunjang.co.kr/products/456752132",
+   "favorites": 4,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 461128416,
+   "title": "닌텐도 스위치1 구형 상자 빼고 풀구성",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T11:03:23Z",
+   "url": "https://m.bunjang.co.kr/products/461128416",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461091568,
+   "title": "닌텐도 스위치 신형 배터리개선판 풀세트",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T09:08:02Z",
+   "url": "https://m.bunjang.co.kr/products/461091568",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 460276278,
+   "title": "친모아포함)닌텐도 스위치 신형 배터리개선판 풀박스",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T09:06:23Z",
+   "url": "https://m.bunjang.co.kr/products/460276278",
+   "favorites": 6,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 460427623,
+   "title": "닌텐도 스위치 개선판 본체",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:33:29Z",
+   "url": "https://m.bunjang.co.kr/products/460427623",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461059961,
+   "title": "닌텐도 스위치 동물의 숲 에디션 배터리개선판 본체 (+파우치)",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T07:17:25Z",
+   "url": "https://m.bunjang.co.kr/products/461059961",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 260475742,
+   "title": "닌텐도 스위치 구형",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T06:00:47Z",
+   "url": "https://m.bunjang.co.kr/products/260475742",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456868115,
+   "title": "액정깨끗)닌텐도 스위치 기본형 구형 가능버전 풀세트",
+   "price": 155000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:58:37Z",
+   "url": "https://m.bunjang.co.kr/products/456868115",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460276981,
+   "title": "스플래툰3포함)닌텐도 스위치 신형 배터리개선판 풀세트",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:58:37Z",
+   "url": "https://m.bunjang.co.kr/products/460276981",
+   "favorites": 3,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 436216464,
+   "title": "새상품급)닌텐도 스위치 신형 배터리개선판 풀박스",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:58:37Z",
+   "url": "https://m.bunjang.co.kr/products/436216464",
+   "favorites": 21,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 453609200,
+   "title": "s급 닌텐도 스위치1  배터리개선판 네온 블루레드 본체 풀박스 판매",
+   "price": 188000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:23:27Z",
+   "url": "https://m.bunjang.co.kr/products/453609200",
+   "favorites": 17,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459610124,
+   "title": "닌텐도 스위치1 본체 팔아요",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:04:47Z",
+   "url": "https://m.bunjang.co.kr/products/459610124",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458476457,
+   "title": "닌텐도 스위치 배터리 개선판 V2 네온 풀박스 (구매 영수증 보유)",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T04:55:53Z",
+   "url": "https://m.bunjang.co.kr/products/458476457",
+   "favorites": 6,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 394612367,
+   "title": "닌텐도 스위치 동물의숲 에디션 배터리 개선판 세트 + 동숲 칩 일괄 판매",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T04:52:12Z",
+   "url": "https://m.bunjang.co.kr/products/394612367",
+   "favorites": 42,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 460987795,
+   "title": "닌텐도 스위치 동물의 숲 에디션 배터리개선 신형",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T02:38:18Z",
+   "url": "https://m.bunjang.co.kr/products/460987795",
+   "favorites": 4,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459986914,
+   "title": "닌텐도 스위치 그레이 배터리개선 신형 풀박스",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T02:18:06Z",
+   "url": "https://m.bunjang.co.kr/products/459986914",
+   "favorites": 9,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459352304,
+   "title": "닌텐도 스위치 네온 배터리개선 신형",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T02:18:06Z",
+   "url": "https://m.bunjang.co.kr/products/459352304",
+   "favorites": 6,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456167765,
+   "title": "닌텐도 스위치 배터리개선 신형, 포트나이트 에디션",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T02:18:06Z",
+   "url": "https://m.bunjang.co.kr/products/456167765",
+   "favorites": 4,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 458353454,
+   "title": "닌텐도 스위치 배터리 개선판 세트 판매",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T00:51:10Z",
+   "url": "https://m.bunjang.co.kr/products/458353454",
+   "favorites": 13,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459991417,
+   "title": "닌텐도 스위치 배터리 개선판 단품",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T00:50:58Z",
+   "url": "https://m.bunjang.co.kr/products/459991417",
+   "favorites": 4,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 453485599,
+   "title": "닌텐도 스위치 동물의숲 에디션 본체",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T00:40:50Z",
+   "url": "https://m.bunjang.co.kr/products/453485599",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449531737,
+   "title": "닌텐도 스위치 본체 + 조이콘 + 충전기 + 게임 + 케이스",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T00:36:07Z",
+   "url": "https://m.bunjang.co.kr/products/449531737",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452119310,
+   "title": "닌텐도 스위치 개선판  ( 본체만 ) 팝니다",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T00:22:23Z",
+   "url": "https://m.bunjang.co.kr/products/452119310",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460594862,
+   "title": "닌텐도 스위치 구형 ( 펌가능모델, 본체만 ) 팝니다",
+   "price": 92000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T00:22:05Z",
+   "url": "https://m.bunjang.co.kr/products/460594862",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 416432162,
+   "title": "닌텐도 스위치 동물의숲 에디션 본체 + 케이스",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T22:37:56Z",
+   "url": "https://m.bunjang.co.kr/products/416432162",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460939918,
    "title": "닌텐도 스위치 배터리 개선판 신형 네온 풀박스 S급",
    "price": 160000,
    "status": "SELLING",
    "updated_at": "2026-12-14T20:11:07Z",
    "url": "https://m.bunjang.co.kr/products/460939918",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [
     "풀박스",
     "박스있음",
@@ -46,7 +448,7 @@
   {
    "pid": 460932486,
    "title": "닌텐도 스위치 본체 + 조이콘 + 충전기 + 휴대용 케이스",
-   "price": 180000,
+   "price": 160000,
    "status": "SELLING",
    "updated_at": "2026-12-14T17:24:50Z",
    "url": "https://m.bunjang.co.kr/products/460932486",
@@ -61,22 +463,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T15:44:12Z",
    "url": "https://m.bunjang.co.kr/products/458445716",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "풀박스",
     "박스있음"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 460427623,
-   "title": "닌텐도 스위치 개선판 본체",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T15:00:31Z",
-   "url": "https://m.bunjang.co.kr/products/460427623",
-   "favorites": 1,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -87,17 +478,6 @@
    "updated_at": "2026-12-14T13:36:44Z",
    "url": "https://m.bunjang.co.kr/products/460883912",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453485599,
-   "title": "닌텐도 스위치 동물의숲 에디션 본체",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T13:11:52Z",
-   "url": "https://m.bunjang.co.kr/products/453485599",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -115,66 +495,13 @@
    "condition": "중고"
   },
   {
-   "pid": 419394876,
-   "title": "스위치1 배터리 개선판 세트일괄(풀구성품)",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T12:59:01Z",
-   "url": "https://m.bunjang.co.kr/products/419394876",
-   "favorites": 5,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 454174198,
-   "title": "닌텐도 스위치 조이콘 구구형 가능(박스x,hdmi다른제품)",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T12:45:19Z",
-   "url": "https://m.bunjang.co.kr/products/454174198",
-   "favorites": 3,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 457434177,
-   "title": "액정깨끗)닌텐도 스위치 기본형 구형 가능버전 풀박스",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T12:31:13Z",
-   "url": "https://m.bunjang.co.kr/products/457434177",
-   "favorites": 9,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 460281105,
-   "title": "게임다수포함)닌텐도 스위치 신형 배터리개선판 풀세트",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T12:31:13Z",
-   "url": "https://m.bunjang.co.kr/products/460281105",
-   "favorites": 1,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 449746614,
    "title": "닌텐도 스위치1 구형 풀박스 판매합니다",
    "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-12-14T12:31:11Z",
    "url": "https://m.bunjang.co.kr/products/449746614",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [
     "풀박스",
     "박스있음"
@@ -190,34 +517,6 @@
    "url": "https://m.bunjang.co.kr/products/433801515",
    "favorites": 3,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456752132,
-   "title": "풍화설월,마리오/게임다수)닌텐도 스위치 신형 배터리개선판 풀세트 게임다수",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T09:57:20Z",
-   "url": "https://m.bunjang.co.kr/products/456752132",
-   "favorites": 3,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 460690701,
-   "title": "[풀세트/S급] 닌텐도 스위치 배터리개선판 몬스터헌터 라이즈 에디션 풀박스 + 몬헌 프로콘 + 그립패드",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T08:13:32Z",
-   "url": "https://m.bunjang.co.kr/products/460690701",
-   "favorites": 0,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -247,47 +546,6 @@
    "condition": "중고"
   },
   {
-   "pid": 416793756,
-   "title": "닌텐도 스위치 동물의 숲 에디션 본체 풀박스(배터리 개선판)+케이스",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T07:07:52Z",
-   "url": "https://m.bunjang.co.kr/products/416793756",
-   "favorites": 48,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 456868115,
-   "title": "액정깨끗)닌텐도 스위치 기본형 구형 가능버전 풀세트",
-   "price": 155000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T06:11:13Z",
-   "url": "https://m.bunjang.co.kr/products/456868115",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460276278,
-   "title": "친모아포함)닌텐도 스위치 신형 배터리개선판 풀박스",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T06:11:13Z",
-   "url": "https://m.bunjang.co.kr/products/460276278",
-   "favorites": 4,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460645360,
    "title": "닌텐도 스위치1 구형 하자 있음 + 젤다 + 리틀 드래곤즈 카페",
    "price": 150000,
@@ -299,43 +557,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460594862,
-   "title": "닌텐도 스위치 구형 ( 펌가능모델, 본체만 ) 팝니다",
-   "price": 92000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T03:12:21Z",
-   "url": "https://m.bunjang.co.kr/products/460594862",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459991417,
-   "title": "닌텐도 스위치 배터리 개선판 단품",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T01:57:33Z",
-   "url": "https://m.bunjang.co.kr/products/459991417",
-   "favorites": 2,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 458353454,
-   "title": "닌텐도 스위치 배터리 개선판 세트 판매",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T01:57:30Z",
-   "url": "https://m.bunjang.co.kr/products/458353454",
-   "favorites": 13,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 447147691,
    "title": "일괄/개별 가능-닌텐도 스위치1 본체+젤다의 전설 칩",
    "price": 180000,
@@ -343,58 +564,6 @@
    "updated_at": "2026-12-14T01:30:16Z",
    "url": "https://m.bunjang.co.kr/products/447147691",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459986914,
-   "title": "닌텐도 스위치 그레이 배터리개선 신형 풀박스",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T00:54:23Z",
-   "url": "https://m.bunjang.co.kr/products/459986914",
-   "favorites": 5,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459352304,
-   "title": "닌텐도 스위치 네온 배터리개선 신형",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T00:54:23Z",
-   "url": "https://m.bunjang.co.kr/products/459352304",
-   "favorites": 5,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 456167765,
-   "title": "닌텐도 스위치 배터리개선 신형, 포트나이트 에디션",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T00:54:23Z",
-   "url": "https://m.bunjang.co.kr/products/456167765",
-   "favorites": 3,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 452119310,
-   "title": "닌텐도 스위치 개선판  ( 본체만 ) 팝니다",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T23:27:41Z",
-   "url": "https://m.bunjang.co.kr/products/452119310",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -429,7 +598,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T13:49:07Z",
    "url": "https://m.bunjang.co.kr/products/460390088",
-   "favorites": 1,
+   "favorites": 5,
    "tags": [
     "배터리효율"
    ],
@@ -447,48 +616,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458476457,
-   "title": "닌텐도 스위치 배터리 개선판 V2 네온 풀박스 (구매 영수증 보유)",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T11:13:45Z",
-   "url": "https://m.bunjang.co.kr/products/458476457",
-   "favorites": 4,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 452067931,
-   "title": "닌텐도 스위치 본체 레드/블루 단품",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T10:08:59Z",
-   "url": "https://m.bunjang.co.kr/products/452067931",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457360173,
-   "title": "새상품급)닌텐도 스위치 신형 배터리개선판 풀박스",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T09:07:54Z",
-   "url": "https://m.bunjang.co.kr/products/457360173",
-   "favorites": 12,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "배터리효율",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 459897442,
    "title": "닌텐도 스위치1 본체 + 추가 조이콘 + 링피트 판매",
    "price": 198000,
@@ -500,41 +627,13 @@
    "condition": "중고"
   },
   {
-   "pid": 460276981,
-   "title": "스플래툰3포함)닌텐도 스위치 신형 배터리개선판 풀세트",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T08:04:00Z",
-   "url": "https://m.bunjang.co.kr/products/460276981",
-   "favorites": 1,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 453609200,
-   "title": "s급 닌텐도 스위치1  배터리개선판 네온 블루레드 본체 풀박스 판매",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T08:03:57Z",
-   "url": "https://m.bunjang.co.kr/products/453609200",
-   "favorites": 15,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460269741,
    "title": "닌텐도스위치1 동물의 숲 에디션 (본체+스위치독+충전기+동물의숲 게임칩 포함)",
    "price": 230000,
    "status": "SELLING",
    "updated_at": "2026-12-13T07:44:34Z",
    "url": "https://m.bunjang.co.kr/products/460269741",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -545,7 +644,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T07:37:40Z",
    "url": "https://m.bunjang.co.kr/products/433015547",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [
     "풀박스",
     "박스있음",
@@ -582,7 +681,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T09:09:43Z",
    "url": "https://m.bunjang.co.kr/products/456596790",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [
     "배터리효율"
    ],
@@ -595,7 +694,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T05:46:47Z",
    "url": "https://m.bunjang.co.kr/products/457360523",
-   "favorites": 8,
+   "favorites": 10,
    "tags": [
     "풀박스",
     "박스있음",
@@ -648,17 +747,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459610124,
-   "title": "닌텐도 스위치1 본체 팔아요",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T13:01:32Z",
-   "url": "https://m.bunjang.co.kr/products/459610124",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 453637047,
    "title": "닌텐도 스위치 배터리개선판(내장게임5개,64GB,프로콘,파우치)",
    "price": 250000,
@@ -678,17 +766,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T07:01:51Z",
    "url": "https://m.bunjang.co.kr/products/456595322",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 260475742,
-   "title": "닌텐도 스위치 구형",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T05:16:50Z",
-   "url": "https://m.bunjang.co.kr/products/260475742",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -722,7 +799,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T08:02:02Z",
    "url": "https://m.bunjang.co.kr/products/441596331",
-   "favorites": 18,
+   "favorites": 19,
    "tags": [
     "박스있음",
     "배터리효율"
@@ -736,7 +813,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T03:44:15Z",
    "url": "https://m.bunjang.co.kr/products/442198029",
-   "favorites": 18,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -765,24 +842,13 @@
    "condition": "중고"
   },
   {
-   "pid": 453485876,
-   "title": "닌텐도 스위치 단품 구형",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T19:20:39Z",
-   "url": "https://m.bunjang.co.kr/products/453485876",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459101311,
    "title": "닌텐도 스위치 배터리 개선판 풀박 + 야숨",
    "price": 200000,
    "status": "SELLING",
    "updated_at": "2026-12-09T17:23:58Z",
    "url": "https://m.bunjang.co.kr/products/459101311",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "풀박스",
     "배터리효율"
@@ -809,21 +875,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T14:39:36Z",
    "url": "https://m.bunjang.co.kr/products/459073808",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [
     "배터리효율"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 449531737,
-   "title": "닌텐도 스위치 본체 + 조이콘 + 충전기 + 게임 + 케이스",
-   "price": 145000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T14:18:03Z",
-   "url": "https://m.bunjang.co.kr/products/449531737",
-   "favorites": 7,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -865,11 +920,11 @@
   {
    "pid": 458990610,
    "title": "닌텐도 스위치 본체 그레이",
-   "price": 87000,
+   "price": 85500,
    "status": "SELLING",
    "updated_at": "2026-12-09T10:48:25Z",
    "url": "https://m.bunjang.co.kr/products/458990610",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1003,7 +1058,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T04:44:47Z",
    "url": "https://m.bunjang.co.kr/products/458566488",
-   "favorites": 6,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -1045,13 +1100,28 @@
    "condition": "중고"
   },
   {
+   "pid": 436829482,
+   "title": "액정깨끗)닌텐도 스위치 신형 그레이 배터리개선 풀박스",
+   "price": 205000,
+   "status": "SELLING",
+   "updated_at": "2026-12-07T09:17:15Z",
+   "url": "https://m.bunjang.co.kr/products/436829482",
+   "favorites": 18,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 458228066,
    "title": "닌텐도 스위치 배터리 개선판 풀박 (민트급)",
    "price": 180000,
    "status": "SELLING",
    "updated_at": "2026-12-07T05:05:10Z",
    "url": "https://m.bunjang.co.kr/products/458228066",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [
     "풀박스",
     "배터리효율"
@@ -1121,6 +1191,20 @@
    "favorites": 1,
    "tags": [
     "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 444718282,
+   "title": "닌텐도 스위치 네온 레드/블루 본체 풀박스",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T17:33:50Z",
+   "url": "https://m.bunjang.co.kr/products/444718282",
+   "favorites": 13,
+   "tags": [
+    "풀박스",
+    "박스있음"
    ],
    "condition": "중고"
   },
@@ -1262,7 +1346,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T09:32:41Z",
    "url": "https://m.bunjang.co.kr/products/456219848",
-   "favorites": 8,
+   "favorites": 10,
    "tags": [
     "배터리효율"
    ],
@@ -1299,7 +1383,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T13:18:42Z",
    "url": "https://m.bunjang.co.kr/products/455871789",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "풀박스",
     "박스있음",
@@ -1347,20 +1431,6 @@
    "condition": "중고"
   },
   {
-   "pid": 455640935,
-   "title": "닌텐도 스위치1 배터리개선판 몬스터헌터 라이즈 에디션 풀박",
-   "price": 215000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T14:17:53Z",
-   "url": "https://m.bunjang.co.kr/products/455640935",
-   "favorites": 2,
-   "tags": [
-    "풀박스",
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 455625999,
    "title": "닌텐도 스위치1 배터리개선판 모여봐요 동물의숲 에디션 게임기 풀박스SS급",
    "price": 250000,
@@ -1382,7 +1452,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-30T08:36:34Z",
    "url": "https://m.bunjang.co.kr/products/455544033",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [
     "배터리효율"
    ],
@@ -1488,7 +1558,33 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T09:49:01Z",
    "url": "https://m.bunjang.co.kr/products/451401939",
-   "favorites": 7,
+   "favorites": 9,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 424977935,
+   "title": "닌텐도 스위치1 배터리 개선판 (프로콘 2개 + 가방 포함)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-11-26T09:26:46Z",
+   "url": "https://m.bunjang.co.kr/products/424977935",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 424073202,
+   "title": "닌텐도 스위치 배터리 개선판 판매합니다.",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-11-25T09:08:06Z",
+   "url": "https://m.bunjang.co.kr/products/424073202",
+   "favorites": 13,
    "tags": [
     "배터리효율"
    ],
@@ -1503,6 +1599,21 @@
    "url": "https://m.bunjang.co.kr/products/451812450",
    "favorites": 3,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428168489,
+   "title": "닌텐도스위치1 배터리개선판 풀박스",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T23:20:41Z",
+   "url": "https://m.bunjang.co.kr/products/428168489",
+   "favorites": 8,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -1590,6 +1701,19 @@
    "url": "https://m.bunjang.co.kr/products/450269901",
    "favorites": 0,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424333019,
+   "title": "닌텐도 스위치 1 네온 블루 / 네온 레드 배터리 개선판",
+   "price": 235000,
+   "status": "SELLING",
+   "updated_at": "2026-11-17T07:23:50Z",
+   "url": "https://m.bunjang.co.kr/products/424333019",
+   "favorites": 5,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -1749,6 +1873,17 @@
    "tags": [
     "배터리효율"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 446873814,
+   "title": "닌텐도 스위치 본체(루이지의멘션 게임칩 내장되어 있어요)",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-11-08T08:55:34Z",
+   "url": "https://m.bunjang.co.kr/products/446873814",
+   "favorites": 0,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -1946,6 +2081,31 @@
    "favorites": 1,
    "tags": [
     "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 444962760,
+   "title": "닌텐도 스위치 네온 블루/네온 레드 본체 + 조이콘 + 충전 그립",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-11-02T06:27:05Z",
+   "url": "https://m.bunjang.co.kr/products/444962760",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443918840,
+   "title": "(중고) 닌텐도 스위치 네온 레드/블루 본체 풀박스 + 게임팩3",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-10-31T22:53:03Z",
+   "url": "https://m.bunjang.co.kr/products/443918840",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
    ],
    "condition": "중고"
   },
@@ -2189,6 +2349,19 @@
    "condition": "중고"
   },
   {
+   "pid": 435275859,
+   "title": "23년 12월 구매) 닌텐도 스위치 동숲 동물의 숲 에디션 배터리 개선판 S급",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-09-27T15:02:34Z",
+   "url": "https://m.bunjang.co.kr/products/435275859",
+   "favorites": 13,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 434993394,
    "title": "닌텐도 스위치 구형",
    "price": 200000,
@@ -2197,6 +2370,19 @@
    "url": "https://m.bunjang.co.kr/products/434993394",
    "favorites": 1,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433399168,
+   "title": "닌텐도 스위치 배터리개선판 그레이 (액정필름,조이콘핸들,파우치,투명케이스)",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-09-25T02:25:19Z",
+   "url": "https://m.bunjang.co.kr/products/433399168",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -2211,6 +2397,21 @@
    "condition": "중고"
   },
   {
+   "pid": 432427714,
+   "title": "S급)닌텐도 스위치 신형 배터리개선판 풀박스+파우치",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-09-23T01:56:59Z",
+   "url": "https://m.bunjang.co.kr/products/432427714",
+   "favorites": 15,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 433635350,
    "title": "닌텐도 스위치 1 구형 팝니다",
    "price": 115000,
@@ -2219,6 +2420,19 @@
    "url": "https://m.bunjang.co.kr/products/433635350",
    "favorites": 7,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430076372,
+   "title": "닌텐도 스위치 배터리 개선판",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-09-20T05:21:59Z",
+   "url": "https://m.bunjang.co.kr/products/430076372",
+   "favorites": 3,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -2231,6 +2445,19 @@
    "favorites": 6,
    "tags": [
     "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 430921399,
+   "title": "닌텐도 스위치 배터리 개선판",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-09-11T16:37:14Z",
+   "url": "https://m.bunjang.co.kr/products/430921399",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
    ],
    "condition": "중고"
   },
@@ -2254,6 +2481,19 @@
    "url": "https://m.bunjang.co.kr/products/424406355",
    "favorites": 1,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425196351,
+   "title": "닌텐도 스위치 1 동숲 에디션 배터리개선판,조이콘",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-08-22T10:20:07Z",
+   "url": "https://m.bunjang.co.kr/products/425196351",
+   "favorites": 4,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -2367,5 +2607,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:50:14+09:00"
+ "collected_at": "2026-12-16T05:49:36+09:00"
 }

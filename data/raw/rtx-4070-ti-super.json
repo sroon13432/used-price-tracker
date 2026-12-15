@@ -6,36 +6,47 @@
   "4070tis"
  ],
  "search_totals": {
-  "RTX 4070 Ti SUPER": 200,
+  "RTX 4070 Ti SUPER": 201,
   "4070 Ti 슈퍼": 2,
   "4070tis": 237
  },
- "fetched": 220,
- "unique": 136,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 221,
+ "unique": 137,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 134,
  "stats": {
-  "count": 2,
-  "median": 1271950,
-  "mean": 1271950,
+  "count": 3,
+  "median": 1370000,
+  "mean": 1308167,
   "p25": 980000,
-  "p75": 1563900,
+  "p75": 1574500,
   "min": 980000,
-  "max": 1563900,
+  "max": 1574500,
   "small_sample": true
  },
  "listings": [
   {
    "pid": 451797789,
    "title": "ZOTAC GAMING 지포스 RTX 4070 Ti SUPER Trinity Black Edition D6X 16GB",
-   "price": 1563900,
+   "price": 1574500,
    "status": "SELLING",
-   "updated_at": "2026-12-14T15:00:00Z",
+   "updated_at": "2026-12-15T15:00:00Z",
    "url": "https://m.bunjang.co.kr/products/451797789",
-   "favorites": 10,
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461088394,
+   "title": "갤럭시 RTX 4070 Ti SUPER 16GB 화이트",
+   "price": 1370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:57:32Z",
+   "url": "https://m.bunjang.co.kr/products/461088394",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:36:06+09:00"
+ "collected_at": "2026-12-16T05:37:00+09:00"
 }

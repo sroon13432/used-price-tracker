@@ -5,35 +5,46 @@
   "인텔 코어 i7-12700"
  ],
  "search_totals": {
-  "i7-12700": 42,
-  "인텔 코어 i7-12700": 7
+  "i7-12700": 41,
+  "인텔 코어 i7-12700": 6
  },
- "fetched": 49,
- "unique": 42,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 47,
+ "unique": 41,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 35,
+ "dropped": 33,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 308600,
-  "mean": 298086,
-  "p25": 260000,
-  "p75": 320000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 314300,
+  "mean": 304575,
+  "p25": 270000,
+  "p75": 335000,
   "min": 260000,
   "max": 348000
  },
  "listings": [
   {
+   "pid": 461434446,
+   "title": "i7-12700 + 기가바이트 B660M HD3P DDR5 + 잘만 공랭쿨러",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T18:42:26Z",
+   "url": "https://m.bunjang.co.kr/products/461434446",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458016392,
    "title": "i7 12700 cpu",
    "price": 260000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T04:38:09Z",
+   "updated_at": "2026-12-15T10:18:06Z",
    "url": "https://m.bunjang.co.kr/products/458016392",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -73,7 +84,7 @@
   {
    "pid": 458300533,
    "title": "i7-12700",
-   "price": 260000,
+   "price": 270000,
    "status": "SELLING",
    "updated_at": "2026-12-07T09:10:08Z",
    "url": "https://m.bunjang.co.kr/products/458300533",
@@ -104,5 +115,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:33:19+09:00"
+ "collected_at": "2026-12-16T06:38:50+09:00"
 }

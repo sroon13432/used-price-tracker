@@ -6,28 +6,39 @@
   "roland fp-30x"
  ],
  "search_totals": {
-  "롤랜드 FP-30X": 1,
-  "롤랜드 FP30X": 1,
-  "roland fp-30x": 1
+  "롤랜드 FP-30X": 2,
+  "롤랜드 FP30X": 2,
+  "roland fp-30x": 2
  },
- "fetched": 3,
- "unique": 1,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 6,
+ "unique": 2,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 1,
-  "median": 1100000,
-  "mean": 1100000,
-  "p25": 1100000,
+  "count": 2,
+  "median": 900000,
+  "mean": 900000,
+  "p25": 700000,
   "p75": 1100000,
-  "min": 1100000,
+  "min": 700000,
   "max": 1100000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461228260,
+   "title": "롤랜드 fp30x",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T15:28:05Z",
+   "url": "https://m.bunjang.co.kr/products/461228260",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 380789604,
    "title": "롤랜드 fp30x 화이트 풀세트",
@@ -40,5 +51,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T05:59:49+09:00"
+ "collected_at": "2026-12-16T06:03:59+09:00"
 }

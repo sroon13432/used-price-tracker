@@ -8,22 +8,33 @@
  },
  "fetched": 8,
  "unique": 8,
- "kept": 5,
- "used_for_stats": 5,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 3,
+ "dropped": 2,
  "stats": {
-  "count": 5,
-  "median": 340000,
-  "mean": 293800,
-  "p25": 120000,
-  "p75": 450000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 245000,
+  "mean": 269833,
+  "p25": 127500,
+  "p75": 434250,
   "min": 120000,
-  "max": 450000,
-  "small_sample": true
+  "max": 450000
  },
  "listings": [
+  {
+   "pid": 461255102,
+   "title": "위고 유아 웨건",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T16:51:05Z",
+   "url": "https://m.bunjang.co.kr/products/461255102",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 433434897,
    "title": "유아웨건 오닉스",
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:28:32+09:00"
+ "collected_at": "2026-12-16T06:33:05+09:00"
 }

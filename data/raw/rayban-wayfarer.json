@@ -8,22 +8,57 @@
  },
  "fetched": 76,
  "unique": 76,
- "kept": 34,
- "used_for_stats": 22,
+ "kept": 35,
+ "used_for_stats": 23,
  "excluded_new": 12,
  "excluded_variant": 0,
- "dropped": 42,
+ "dropped": 41,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
+  "count": 23,
+  "count_before_iqr": 23,
   "median": 110000,
-  "mean": 114318,
-  "p25": 79000,
-  "p75": 160125,
+  "mean": 112478,
+  "p25": 76000,
+  "p75": 160000,
   "min": 50000,
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 447083062,
+   "title": "레이밴 웨이페어러",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T07:29:26Z",
+   "url": "https://m.bunjang.co.kr/products/447083062",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461032810,
+   "title": "레이밴 웨이페어러 rb2140 블랙",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:45:00Z",
+   "url": "https://m.bunjang.co.kr/products/461032810",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 387005863,
+   "title": "레이밴 웨이페어러 2140번 선글라스 정품 새상품 원가이하 판매",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T22:26:53Z",
+   "url": "https://m.bunjang.co.kr/products/387005863",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 429466517,
    "title": "레이밴 바슈앤롬 b&l 폴딩 웨이페어러 선글라스",
@@ -32,17 +67,6 @@
    "updated_at": "2026-12-14T13:00:55Z",
    "url": "https://m.bunjang.co.kr/products/429466517",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447083062,
-   "title": "레이밴 웨이페어러",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T09:41:34Z",
-   "url": "https://m.bunjang.co.kr/products/447083062",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -158,7 +182,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T07:28:17Z",
    "url": "https://m.bunjang.co.kr/products/456542107",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -192,19 +216,6 @@
    "updated_at": "2026-11-27T10:24:55Z",
    "url": "https://m.bunjang.co.kr/products/453223341",
    "favorites": 12,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 387005863,
-   "title": "레이밴 웨이페어러 2140번 선글라스 정품 새상품 원가이하 판매",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-11-23T22:18:43Z",
-   "url": "https://m.bunjang.co.kr/products/387005863",
-   "favorites": 5,
    "tags": [
     "미개봉/새것"
    ],
@@ -425,5 +436,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:38:05+09:00"
+ "collected_at": "2026-12-16T06:45:35+09:00"
 }

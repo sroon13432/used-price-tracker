@@ -4,26 +4,37 @@
   "LG 워시타워"
  ],
  "search_totals": {
-  "LG 워시타워": 38
+  "LG 워시타워": 39
  },
- "fetched": 38,
- "unique": 37,
- "kept": 22,
- "used_for_stats": 21,
+ "fetched": 39,
+ "unique": 38,
+ "kept": 23,
+ "used_for_stats": 22,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 21,
+  "count": 22,
+  "count_before_iqr": 22,
   "median": 1500000,
-  "mean": 1490000,
-  "p25": 1050000,
-  "p75": 1875000,
+  "mean": 1474091,
+  "p25": 1075000,
+  "p75": 1837500,
   "min": 720000,
   "max": 2500000
  },
  "listings": [
+  {
+   "pid": 456551194,
+   "title": "LG 워시타워 세탁건조기 셋트 23KG/20KG 판매",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T03:01:41Z",
+   "url": "https://m.bunjang.co.kr/products/456551194",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 272788246,
    "title": "LG W16PT 1등급 워시타워 코랄핑크 세탁기/건조기 판매합니다.",
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-14T16:15:15Z",
    "url": "https://m.bunjang.co.kr/products/272788246",
    "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456551194,
-   "title": "LG 워시타워 세탁건조기 셋트 23KG/20KG 판매",
-   "price": 1500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T14:34:11Z",
-   "url": "https://m.bunjang.co.kr/products/456551194",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -86,7 +86,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T12:22:25Z",
    "url": "https://m.bunjang.co.kr/products/455849890",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -98,6 +98,17 @@
    "updated_at": "2026-12-12T07:56:54Z",
    "url": "https://m.bunjang.co.kr/products/448257679",
    "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459774429,
+   "title": "LG 워시타워 W10EGN",
+   "price": 1140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T01:47:16Z",
+   "url": "https://m.bunjang.co.kr/products/459774429",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -165,7 +176,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-11T10:59:00Z",
    "url": "https://m.bunjang.co.kr/products/439237494",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -269,5 +280,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:14:11+09:00"
+ "collected_at": "2026-12-16T06:19:39+09:00"
 }

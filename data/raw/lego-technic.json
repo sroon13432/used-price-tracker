@@ -4,22 +4,37 @@
   "레고 테크닉"
  ],
  "search_totals": {
-  "레고 테크닉": 592
+  "레고 테크닉": 597
  },
  "fetched": 120,
  "unique": 119,
- "kept": 0,
- "used_for_stats": 0,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 119,
+ "dropped": 118,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 110000,
+  "mean": 110000,
+  "p25": 110000,
+  "p75": 110000,
+  "min": 110000,
+  "max": 110000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-15T06:28:32+09:00"
+ "listings": [
+  {
+   "pid": 461147372,
+   "title": "레고 테크닉 LEGO TECHNIC 42133,42132,42116,42117",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T11:55:13Z",
+   "url": "https://m.bunjang.co.kr/products/461147372",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-16T06:36:02+09:00"
 }

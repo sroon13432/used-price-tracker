@@ -5,27 +5,49 @@
   "RTX 2080 8GB"
  ],
  "search_totals": {
-  "RTX 2080": 65,
+  "RTX 2080": 66,
   "RTX 2080 8GB": 4
  },
- "fetched": 69,
- "unique": 65,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 70,
+ "unique": 66,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 60,
  "stats": {
-  "count": 5,
-  "median": 325000,
-  "mean": 350000,
-  "p25": 240000,
-  "p75": 550000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 312000,
+  "mean": 341500,
+  "p25": 258750,
+  "p75": 415000,
   "min": 240000,
-  "max": 550000,
-  "small_sample": true
+  "max": 550000
  },
  "listings": [
+  {
+   "pid": 461081608,
+   "title": "조탁 rtx 2080 8기가 그래픽카드 판매합니다. 상태 양호",
+   "price": 299000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:34:38Z",
+   "url": "https://m.bunjang.co.kr/products/461081608",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459182232,
+   "title": "MSI 팰릿 RTX2080 ( RTX4060 급) 고성능 게이밍 그래픽카드 팝니다",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:19:30Z",
+   "url": "https://m.bunjang.co.kr/products/459182232",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 428607030,
    "title": "조탁 게이밍 지포스 RTX2080 그래픽카드",
@@ -34,17 +56,6 @@
    "updated_at": "2026-12-14T12:38:36Z",
    "url": "https://m.bunjang.co.kr/products/428607030",
    "favorites": 32,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459182232,
-   "title": "MSI 팰릿 RTX2080 고성능 게이밍 그래픽카드 팝니다",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T01:37:42Z",
-   "url": "https://m.bunjang.co.kr/products/459182232",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:04:36+09:00"
+ "collected_at": "2026-12-16T06:10:52+09:00"
 }

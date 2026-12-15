@@ -5,27 +5,49 @@
   "레노버 LOQ 게이밍"
  ],
  "search_totals": {
-  "레노버 LOQ": 21,
-  "레노버 LOQ 게이밍": 7
+  "레노버 LOQ": 23,
+  "레노버 LOQ 게이밍": 8
  },
- "fetched": 28,
- "unique": 21,
- "kept": 7,
- "used_for_stats": 6,
- "excluded_new": 1,
+ "fetched": 31,
+ "unique": 23,
+ "kept": 8,
+ "used_for_stats": 8,
+ "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 14,
+ "dropped": 15,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 810000,
-  "mean": 908333,
-  "p25": 780000,
-  "p75": 1067500,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 835000,
+  "mean": 950000,
+  "p25": 792500,
+  "p75": 1222500,
   "min": 750000,
   "max": 1300000
  },
  "listings": [
+  {
+   "pid": 460975759,
+   "title": "레노버 LOQ 15AHP11 루나그레이",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T10:45:01Z",
+   "url": "https://m.bunjang.co.kr/products/460975759",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461108603,
+   "title": "레노버 LOQ RTX4050 게이밍 노트북",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T10:03:35Z",
+   "url": "https://m.bunjang.co.kr/products/461108603",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455713546,
    "title": "레노버 LOQ-e 15IAX9E 노트북",
@@ -33,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T02:21:18Z",
    "url": "https://m.bunjang.co.kr/products/455713546",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -73,26 +95,13 @@
    "condition": "중고"
   },
   {
-   "pid": 429981632,
-   "title": "[신품급] 레노버 LOQ RTX4060 고사양 노트북",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-09-11T13:28:55Z",
-   "url": "https://m.bunjang.co.kr/products/429981632",
-   "favorites": 30,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 414848807,
    "title": "레노버 LOQ 게이밍 노트북",
    "price": 750000,
    "status": "SELLING",
    "updated_at": "2026-06-21T13:03:29Z",
    "url": "https://m.bunjang.co.kr/products/414848807",
-   "favorites": 80,
+   "favorites": 79,
    "tags": [],
    "condition": "중고"
   },
@@ -110,5 +119,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:33:19+09:00"
+ "collected_at": "2026-12-16T06:41:59+09:00"
 }

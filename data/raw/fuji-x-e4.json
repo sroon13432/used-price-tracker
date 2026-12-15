@@ -5,27 +5,49 @@
   "후지필름 X-E4"
  ],
  "search_totals": {
-  "후지 X-E4": 96,
-  "후지필름 X-E4": 96
+  "후지 X-E4": 101,
+  "후지필름 X-E4": 101
  },
- "fetched": 193,
- "unique": 96,
- "kept": 12,
- "used_for_stats": 12,
+ "fetched": 202,
+ "unique": 101,
+ "kept": 14,
+ "used_for_stats": 14,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 84,
+ "dropped": 87,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
+  "count": 14,
+  "count_before_iqr": 14,
   "median": 1130000,
-  "mean": 1130833,
-  "p25": 1062500,
-  "p75": 1237500,
+  "mean": 1137143,
+  "p25": 1087500,
+  "p75": 1255000,
   "min": 870000,
-  "max": 1280000
+  "max": 1300000
  },
  "listings": [
+  {
+   "pid": 460976328,
+   "title": "후지필름 xe4 27mm렌즈킷",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T06:38:04Z",
+   "url": "https://m.bunjang.co.kr/products/460976328",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460989317,
+   "title": "후지필름 X-E4 카메라 15-45mm 렌즈 포함",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T02:45:54Z",
+   "url": "https://m.bunjang.co.kr/products/460989317",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458516575,
    "title": "후지필름 X-E4 + XF27mm 2.8 ,7200컷,풀박스",
@@ -65,7 +87,7 @@
   {
    "pid": 458199400,
    "title": "후지필름 X-E4 블랙 + XF 27mm f2.8",
-   "price": 1200000,
+   "price": 1150000,
    "status": "SELLING",
    "updated_at": "2026-12-07T03:09:32Z",
    "url": "https://m.bunjang.co.kr/products/458199400",
@@ -165,5 +187,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:09:23+09:00"
+ "collected_at": "2026-12-16T06:13:50+09:00"
 }

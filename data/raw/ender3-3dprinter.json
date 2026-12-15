@@ -6,37 +6,26 @@
  ],
  "search_totals": {
   "엔더3": 44,
-  "엔더3 3D프린터": 13
+  "엔더3 3D프린터": 12
  },
- "fetched": 57,
+ "fetched": 56,
  "unique": 44,
- "kept": 7,
- "used_for_stats": 7,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 38,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 129000,
-  "mean": 144000,
-  "p25": 100000,
-  "p75": 200000,
-  "min": 70000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 144000,
+  "mean": 156333,
+  "p25": 115000,
+  "p75": 207500,
+  "min": 100000,
   "max": 230000
  },
  "listings": [
-  {
-   "pid": 458619505,
-   "title": "엔더3 3D프린터",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T07:52:29Z",
-   "url": "https://m.bunjang.co.kr/products/458619505",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 341895650,
    "title": "3D프린터 엔더3 v2 +BL touch",
@@ -104,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:28:32+09:00"
+ "collected_at": "2026-12-16T06:36:02+09:00"
 }

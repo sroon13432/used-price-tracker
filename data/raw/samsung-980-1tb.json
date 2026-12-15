@@ -5,25 +5,25 @@
   "삼성 980 1TB"
  ],
  "search_totals": {
-  "980 1TB": 56,
-  "삼성 980 1TB": 22
+  "980 1TB": 57,
+  "삼성 980 1TB": 23
  },
- "fetched": 78,
- "unique": 56,
- "kept": 8,
- "used_for_stats": 7,
+ "fetched": 80,
+ "unique": 57,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 48,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
-  "median": 215000,
-  "mean": 213350,
-  "p25": 197500,
-  "p75": 228025,
+  "count": 7,
+  "count_before_iqr": 8,
+  "median": 210000,
+  "mean": 209857,
+  "p25": 200000,
+  "p75": 223000,
   "min": 190000,
-  "max": 234100
+  "max": 226000
  },
  "listings": [
   {
@@ -31,9 +31,31 @@
    "title": "삼성 SSD 980 NVMe M.2 1TB",
    "price": 220000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T14:24:09Z",
+   "updated_at": "2026-12-15T14:50:19Z",
    "url": "https://m.bunjang.co.kr/products/458927888",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461091824,
+   "title": "삼성전자 SSD 980 NVMe M.2 1TB(중고)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T09:08:54Z",
+   "url": "https://m.bunjang.co.kr/products/461091824",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450646416,
+   "title": "삼성전자 V-NAND SSD 980 1TB",
+   "price": 223000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T23:16:06Z",
+   "url": "https://m.bunjang.co.kr/products/450646416",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +67,6 @@
    "updated_at": "2026-12-14T00:35:35Z",
    "url": "https://m.bunjang.co.kr/products/430210398",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450646416,
-   "title": "삼성전자 V-NAND SSD 980 1TB",
-   "price": 234100,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:41:48Z",
-   "url": "https://m.bunjang.co.kr/products/450646416",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -117,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-15T06:09:23+09:00"
+ "collected_at": "2026-12-16T06:10:52+09:00"
 }

@@ -4,26 +4,39 @@
   "철봉"
  ],
  "search_totals": {
-  "철봉": 117
+  "철봉": 118
  },
- "fetched": 117,
- "unique": 117,
+ "fetched": 118,
+ "unique": 118,
  "kept": 36,
  "used_for_stats": 33,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 81,
+ "dropped": 82,
  "stats": {
   "count": 33,
   "count_before_iqr": 33,
   "median": 70000,
-  "mean": 72509,
-  "p25": 51000,
-  "p75": 97000,
+  "mean": 70994,
+  "p25": 50500,
+  "p75": 92500,
   "min": 40000,
   "max": 100000
  },
  "listings": [
+  {
+   "pid": 461077416,
+   "title": "철봉 팝니다(직거래만 가능)",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T08:19:59Z",
+   "url": "https://m.bunjang.co.kr/products/461077416",
+   "favorites": 0,
+   "tags": [
+    "직거래"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 460658367,
    "title": "베이직 리쌤 철봉",
@@ -43,17 +56,6 @@
    "updated_at": "2026-12-14T05:48:55Z",
    "url": "https://m.bunjang.co.kr/products/460655189",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 395796809,
-   "title": "이고진 ex60 조립식 턱걸이 철봉 운동 헬스",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T22:54:40Z",
-   "url": "https://m.bunjang.co.kr/products/395796809",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -428,5 +430,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-15T06:57:14+09:00"
+ "collected_at": "2026-12-16T07:06:33+09:00"
 }
