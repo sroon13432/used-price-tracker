@@ -6,26 +6,37 @@
  ],
  "search_totals": {
   "스칼렛 2i2": 22,
-  "포커스라이트 스칼렛 2i2": 10
+  "포커스라이트 스칼렛 2i2": 11
  },
- "fetched": 32,
+ "fetched": 33,
  "unique": 22,
- "kept": 7,
- "used_for_stats": 6,
+ "kept": 8,
+ "used_for_stats": 7,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 14,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 167500,
-  "mean": 192167,
-  "p25": 147500,
-  "p75": 266000,
-  "min": 110000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 165000,
+  "mean": 179000,
+  "p25": 110000,
+  "p75": 258000,
+  "min": 100000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 461523843,
+   "title": "포커스라이트 스칼렛 2i2 2세대",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T09:43:23Z",
+   "url": "https://m.bunjang.co.kr/products/461523843",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460880665,
    "title": "Focusrite Scarlett 스칼렛 스튜디오 2i2",
@@ -106,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:36:02+09:00"
+ "collected_at": "2026-12-17T06:34:48+09:00"
 }

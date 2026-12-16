@@ -6,36 +6,49 @@
   "셀레스토 50.8"
  ],
  "search_totals": {
-  "소니 50mm 1.8": 74,
+  "소니 50mm 1.8": 73,
   "FE 50mm F1.8": 26,
   "셀레스토 50.8": 0
  },
- "fetched": 101,
- "unique": 87,
+ "fetched": 99,
+ "unique": 86,
  "kept": 26,
  "used_for_stats": 25,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 60,
  "stats": {
   "count": 25,
   "count_before_iqr": 25,
   "median": 185000,
-  "mean": 185120,
-  "p25": 170000,
-  "p75": 211000,
+  "mean": 184520,
+  "p25": 167000,
+  "p75": 210000,
   "min": 119000,
   "max": 233000
  },
  "listings": [
   {
+   "pid": 383233029,
+   "title": "[소니] 여친렌즈 SEL 50mm f1.8 실버 박스셋 팝니다.",
+   "price": 185000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:47:27Z",
+   "url": "https://m.bunjang.co.kr/products/383233029",
+   "favorites": 17,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 455664108,
-   "title": "소니 FE 50mm F1.8 렌즈 풀박스",
-   "price": 170000,
+   "title": "소니 FE 50mm F1.8 렌즈 풀박스 필터포함",
+   "price": 165000,
    "status": "SELLING",
    "updated_at": "2026-12-15T10:41:13Z",
    "url": "https://m.bunjang.co.kr/products/455664108",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [
     "풀박스",
     "박스있음"
@@ -89,19 +102,6 @@
    "condition": "중고"
   },
   {
-   "pid": 383233029,
-   "title": "[소니] 여친렌즈 SEL 50mm f1.8 실버 박스셋 팝니다.",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T07:31:17Z",
-   "url": "https://m.bunjang.co.kr/products/383233029",
-   "favorites": 17,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460266533,
    "title": "소니 FE 50mm F1.8 렌즈",
    "price": 185000,
@@ -115,11 +115,11 @@
   {
    "pid": 459793881,
    "title": "삼양 FE 50mm F1.8 소니용 1세대 렌즈 판매",
-   "price": 224000,
+   "price": 215000,
    "status": "SELLING",
    "updated_at": "2026-12-13T02:59:19Z",
    "url": "https://m.bunjang.co.kr/products/459793881",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -137,7 +137,7 @@
   {
    "pid": 459013854,
    "title": "소니 E 50mm F1.8 OSS 단렌즈",
-   "price": 170000,
+   "price": 169000,
    "status": "SELLING",
    "updated_at": "2026-12-09T11:54:28Z",
    "url": "https://m.bunjang.co.kr/products/459013854",
@@ -163,7 +163,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T07:18:03Z",
    "url": "https://m.bunjang.co.kr/products/439876168",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -324,5 +324,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:49:36+09:00"
+ "collected_at": "2026-12-17T05:49:11+09:00"
 }

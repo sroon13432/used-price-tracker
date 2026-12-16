@@ -5,16 +5,16 @@
   "코베아 캠핑의자"
  ],
  "search_totals": {
-  "코베아 체어": 22,
-  "코베아 캠핑의자": 18
+  "코베아 체어": 20,
+  "코베아 캠핑의자": 16
  },
- "fetched": 40,
- "unique": 22,
+ "fetched": 36,
+ "unique": 20,
  "kept": 13,
  "used_for_stats": 11,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 9,
+ "dropped": 7,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
@@ -26,6 +26,17 @@
   "max": 99000
  },
  "listings": [
+  {
+   "pid": 293272609,
+   "title": "캠핑의자 KOVEA",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:50:03Z",
+   "url": "https://m.bunjang.co.kr/products/293272609",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 357550310,
    "title": "코베아 2웨이 체어 3개 일괄판매",
@@ -56,17 +67,6 @@
    "updated_at": "2026-12-07T00:30:17Z",
    "url": "https://m.bunjang.co.kr/products/219172250",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 293272609,
-   "title": "캠핑의자 KOVEA",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T23:56:45Z",
-   "url": "https://m.bunjang.co.kr/products/293272609",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -174,5 +174,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:59:18+09:00"
+ "collected_at": "2026-12-17T06:57:00+09:00"
 }

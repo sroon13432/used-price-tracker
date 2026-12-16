@@ -5,46 +5,48 @@
   "아기 침대"
  ],
  "search_totals": {
-  "아기침대": 184,
-  "아기 침대": 167
+  "아기침대": 183,
+  "아기 침대": 166
  },
  "fetched": 240,
  "unique": 120,
- "kept": 31,
- "used_for_stats": 24,
+ "kept": 30,
+ "used_for_stats": 23,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 90,
  "stats": {
   "count": 23,
-  "count_before_iqr": 24,
-  "median": 140000,
-  "mean": 171000,
-  "p25": 97000,
-  "p75": 230000,
+  "count_before_iqr": 23,
+  "median": 180000,
+  "mean": 187652,
+  "p25": 100000,
+  "p75": 250000,
   "min": 40000,
-  "max": 450000
+  "max": 475000
  },
  "listings": [
-  {
-   "pid": 447240995,
-   "title": "아기 침대 이동식 침대  판매합니다",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T13:44:31Z",
-   "url": "https://m.bunjang.co.kr/products/447240995",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 267509472,
    "title": "벨라아기침대 미개봉 새제품 싸게팝니다",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T08:52:03Z",
+   "updated_at": "2026-12-16T11:55:05Z",
    "url": "https://m.bunjang.co.kr/products/267509472",
    "favorites": 25,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451907282,
+   "title": "아기범퍼침대(범퍼+모빌대+베개+이불)새상품",
+   "price": 79800,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T07:17:26Z",
+   "url": "https://m.bunjang.co.kr/products/451907282",
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -55,7 +57,7 @@
    "title": "벨라아기침대 미개봉 새제품 싸게 팝니다",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T05:26:26Z",
+   "updated_at": "2026-12-16T07:00:15Z",
    "url": "https://m.bunjang.co.kr/products/267606069",
    "favorites": 38,
    "tags": [
@@ -68,7 +70,7 @@
    "title": "벨라 아기침대 미개봉 새제품 싸게팝니다",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T02:13:20Z",
+   "updated_at": "2026-12-16T02:48:30Z",
    "url": "https://m.bunjang.co.kr/products/124643145",
    "favorites": 505,
    "tags": [
@@ -77,13 +79,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458935525,
-   "title": "빈티지 바브드묘 아기침대 모빌 인형 빈티지",
-   "price": 85000,
+   "pid": 447240995,
+   "title": "아기 침대 이동식 침대  판매합니다",
+   "price": 120000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T04:01:49Z",
-   "url": "https://m.bunjang.co.kr/products/458935525",
-   "favorites": 2,
+   "updated_at": "2026-12-15T13:44:31Z",
+   "url": "https://m.bunjang.co.kr/products/447240995",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -97,19 +99,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451907282,
-   "title": "아기범퍼침대(범퍼+모빌대+베개+이불)새상품",
-   "price": 79800,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T23:10:37Z",
-   "url": "https://m.bunjang.co.kr/products/451907282",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 458851133,
@@ -166,7 +155,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-23T14:20:48Z",
    "url": "https://m.bunjang.co.kr/products/451691041",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -177,7 +166,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-21T20:02:46Z",
    "url": "https://m.bunjang.co.kr/products/451170065",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -351,7 +340,7 @@
   {
    "pid": 396025896,
    "title": "보이즈베어 인형 바구니 아기침대",
-   "price": 97000,
+   "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-03-19T01:00:52Z",
    "url": "https://m.bunjang.co.kr/products/396025896",
@@ -382,5 +371,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:33:05+09:00"
+ "collected_at": "2026-12-17T06:34:48+09:00"
 }

@@ -4,26 +4,37 @@
   "끌로에 우디"
  ],
  "search_totals": {
-  "끌로에 우디": 209
+  "끌로에 우디": 207
  },
  "fetched": 120,
- "unique": 119,
- "kept": 49,
- "used_for_stats": 44,
+ "unique": 120,
+ "kept": 51,
+ "used_for_stats": 46,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 70,
+ "dropped": 69,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 44,
-  "median": 415000,
-  "mean": 429544,
+  "count": 46,
+  "count_before_iqr": 46,
+  "median": 422765,
+  "mean": 429621,
   "p25": 260000,
-  "p75": 584750,
+  "p75": 574250,
   "min": 120000,
   "max": 780000
  },
  "listings": [
+  {
+   "pid": 376794806,
+   "title": "끌로에 우디백 미듐",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T05:26:21Z",
+   "url": "https://m.bunjang.co.kr/products/376794806",
+   "favorites": 33,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461209057,
    "title": "끌로에 우디백 나노",
@@ -53,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T12:40:59Z",
    "url": "https://m.bunjang.co.kr/products/441765842",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -99,7 +110,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T17:56:21Z",
    "url": "https://m.bunjang.co.kr/products/458467161",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "급처"
    ],
@@ -521,6 +532,17 @@
    "condition": "중고"
   },
   {
+   "pid": 424241839,
+   "title": "[다올 상인점] 끌로에 우디백 미듐 멀티컬러 상태 B+",
+   "price": 432600,
+   "status": "SELLING",
+   "updated_at": "2026-08-14T07:14:09Z",
+   "url": "https://m.bunjang.co.kr/products/424241839",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 422183689,
    "title": "끌로에 우디 플랫 뮬 샌들",
    "price": 190000,
@@ -576,5 +598,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T07:02:56+09:00"
+ "collected_at": "2026-12-17T07:01:46+09:00"
 }

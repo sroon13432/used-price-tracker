@@ -4,18 +4,18 @@
   "쿠쿠 에어프라이어"
  ],
  "search_totals": {
-  "쿠쿠 에어프라이어": 14
+  "쿠쿠 에어프라이어": 15
  },
- "fetched": 14,
- "unique": 14,
- "kept": 11,
- "used_for_stats": 10,
+ "fetched": 15,
+ "unique": 15,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
   "count": 10,
-  "count_before_iqr": 10,
+  "count_before_iqr": 11,
   "median": 50000,
   "mean": 51700,
   "p25": 40000,
@@ -29,8 +29,19 @@
    "title": "쿠쿠 에어프라이어 5.5L",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T13:58:48Z",
+   "updated_at": "2026-12-16T06:29:52Z",
    "url": "https://m.bunjang.co.kr/products/458271018",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461574459,
+   "title": "쿠쿠 에어프라이어 컬렉션 오븐형 12L",
+   "price": 128000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T05:48:46Z",
+   "url": "https://m.bunjang.co.kr/products/461574459",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -148,5 +159,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-16T06:19:39+09:00"
+ "collected_at": "2026-12-17T06:20:56+09:00"
 }

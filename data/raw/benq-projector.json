@@ -4,26 +4,37 @@
   "벤큐 프로젝터"
  ],
  "search_totals": {
-  "벤큐 프로젝터": 139
+  "벤큐 프로젝터": 140
  },
  "fetched": 120,
  "unique": 17,
- "kept": 11,
- "used_for_stats": 10,
- "excluded_new": 1,
+ "kept": 13,
+ "used_for_stats": 11,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 4,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 293500,
-  "mean": 377700,
-  "p25": 167500,
-  "p75": 540000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 287000,
+  "mean": 357000,
+  "p25": 160000,
+  "p75": 470000,
   "min": 150000,
   "max": 850000
  },
  "listings": [
+  {
+   "pid": 461663167,
+   "title": "벤큐 프로젝터 MW526",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T11:06:50Z",
+   "url": "https://m.bunjang.co.kr/products/461663167",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 416754878,
    "title": "BenQ RX401C 프로젝터",
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T06:05:16Z",
    "url": "https://m.bunjang.co.kr/products/447132197",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -58,17 +69,30 @@
    "condition": "중고"
   },
   {
-   "pid": 453710232,
+   "pid": 453596774,
    "title": "벤큐 단초점 중고빔프로젝터 MX631ST 학원용 무상AS보증",
    "price": 287000,
    "status": "SELLING",
-   "updated_at": "2026-11-28T05:35:15Z",
-   "url": "https://m.bunjang.co.kr/products/453710232",
+   "updated_at": "2026-11-28T03:23:32Z",
+   "url": "https://m.bunjang.co.kr/products/453596774",
    "favorites": 0,
    "tags": [
     "AS/보증"
    ],
    "condition": "중고"
+  },
+  {
+   "pid": 445130092,
+   "title": "벤큐 휴대용 빔프로젝터 GV50 (미개봉)",
+   "price": 670000,
+   "status": "SELLING",
+   "updated_at": "2026-11-21T00:23:07Z",
+   "url": "https://m.bunjang.co.kr/products/445130092",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 448220663,
@@ -150,5 +174,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:22:25+09:00"
+ "collected_at": "2026-12-17T06:20:56+09:00"
 }

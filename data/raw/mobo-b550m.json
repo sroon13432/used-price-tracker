@@ -5,27 +5,38 @@
   "B550M 메인보드"
  ],
  "search_totals": {
-  "B550M": 274,
-  "B550M 메인보드": 34
+  "B550M": 276,
+  "B550M 메인보드": 32
  },
- "fetched": 154,
- "unique": 121,
- "kept": 19,
- "used_for_stats": 18,
+ "fetched": 152,
+ "unique": 120,
+ "kept": 17,
+ "used_for_stats": 16,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 102,
+ "dropped": 103,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 18,
-  "median": 95000,
-  "mean": 93460,
+  "count": 15,
+  "count_before_iqr": 16,
+  "median": 90000,
+  "mean": 92921,
   "p25": 85000,
-  "p75": 99635,
+  "p75": 99270,
   "min": 76550,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 420265979,
+   "title": "ASUS PRIME B550M-A 메인보드",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T01:02:30Z",
+   "url": "https://m.bunjang.co.kr/products/420265979",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 444260170,
    "title": "27년 6월 보증 ASUS PRIME B550M-A 메인보드 대원 정품",
@@ -33,32 +44,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T09:22:37Z",
    "url": "https://m.bunjang.co.kr/products/444260170",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [
     "AS/보증"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 456190570,
-   "title": "ASUS TUF GAMING B550M-PLUS 메인보드",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T04:26:40Z",
-   "url": "https://m.bunjang.co.kr/products/456190570",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420265979,
-   "title": "ASUS PRIME B550M-A 메인보드",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T09:47:05Z",
-   "url": "https://m.bunjang.co.kr/products/420265979",
-   "favorites": 20,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -68,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T08:41:47Z",
    "url": "https://m.bunjang.co.kr/products/451024359",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T04:35:55Z",
    "url": "https://m.bunjang.co.kr/products/440505318",
-   "favorites": 10,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -161,17 +150,6 @@
    "condition": "중고"
   },
   {
-   "pid": 441890311,
-   "title": "ASUS TUF GAMING B550M-PLUS 메인보드",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-11-17T17:12:40Z",
-   "url": "https://m.bunjang.co.kr/products/441890311",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 441889088,
    "title": "GIGABYTE B550M AORUS ELITE 메인보드",
    "price": 95000,
@@ -211,7 +189,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-23T06:45:29Z",
    "url": "https://m.bunjang.co.kr/products/442382952",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -240,5 +218,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-16T06:38:50+09:00"
+ "collected_at": "2026-12-17T06:38:35+09:00"
 }

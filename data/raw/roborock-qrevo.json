@@ -6,28 +6,39 @@
   "큐레보"
  ],
  "search_totals": {
-  "로보락 Q Revo": 40,
-  "Q Revo": 85,
+  "로보락 Q Revo": 41,
+  "Q Revo": 88,
   "큐레보": 2
  },
- "fetched": 127,
- "unique": 85,
- "kept": 14,
- "used_for_stats": 13,
+ "fetched": 131,
+ "unique": 88,
+ "kept": 15,
+ "used_for_stats": 14,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 71,
+ "dropped": 73,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 550000,
-  "mean": 545038,
-  "p25": 367750,
-  "p75": 700000,
+  "count": 14,
+  "count_before_iqr": 14,
+  "median": 575000,
+  "mean": 552536,
+  "p25": 368875,
+  "p75": 690000,
   "min": 300000,
   "max": 850000
  },
  "listings": [
+  {
+   "pid": 461504609,
+   "title": "로보락 Qrevo Edge C 로봇청소기 정가 139만원",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T00:01:34Z",
+   "url": "https://m.bunjang.co.kr/products/461504609",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460916572,
    "title": "로보락 Qrevo Edge C 로봇청소기 정가 139만원",
@@ -145,7 +156,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-02T07:40:10Z",
    "url": "https://m.bunjang.co.kr/products/428179407",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -185,5 +196,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-16T05:59:01+09:00"
+ "collected_at": "2026-12-17T05:58:44+09:00"
 }

@@ -7,40 +7,29 @@
   "암벽화": 122
  },
  "fetched": 120,
- "unique": 117,
+ "unique": 118,
  "kept": 86,
  "used_for_stats": 79,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 31,
+ "dropped": 32,
  "stats": {
   "count": 79,
   "count_before_iqr": 79,
   "median": 100000,
-  "mean": 106068,
-  "p25": 65000,
+  "mean": 105815,
+  "p25": 60000,
   "p75": 140000,
   "min": 40000,
   "max": 220000
  },
  "listings": [
   {
-   "pid": 460163354,
-   "title": "띠어리 클라이밍화",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T13:25:42Z",
-   "url": "https://m.bunjang.co.kr/products/460163354",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460325153,
    "title": "스카르파 베이퍼 S 여성 클라이밍 슈즈 암벽화 EU36 박스 있음",
-   "price": 130000,
+   "price": 125000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T05:47:26Z",
+   "updated_at": "2026-12-16T09:00:04Z",
    "url": "https://m.bunjang.co.kr/products/460325153",
    "favorites": 0,
    "tags": [
@@ -53,7 +42,7 @@
    "title": "테나야 클라이밍 슈즈 암벽화 EU35.5 UK3 한두 번 착용 거의 새상품",
    "price": 85000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T05:47:22Z",
+   "updated_at": "2026-12-16T09:00:00Z",
    "url": "https://m.bunjang.co.kr/products/460324778",
    "favorites": 0,
    "tags": [
@@ -62,13 +51,46 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 460757866,
+   "title": "라스포르티바 스콰마 암벽화 옐로우 39사이즈",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T04:11:45Z",
+   "url": "https://m.bunjang.co.kr/products/460757866",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 403953628,
    "title": "부토라 아이벡스 암벽화 235",
    "price": 120000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T05:43:30Z",
+   "updated_at": "2026-12-16T01:03:33Z",
    "url": "https://m.bunjang.co.kr/products/403953628",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455652167,
+   "title": "부토라 닉스 클라이밍화 오렌지 245mm",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T23:33:31Z",
+   "url": "https://m.bunjang.co.kr/products/455652167",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460163354,
+   "title": "띠어리 클라이밍화",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T13:25:42Z",
+   "url": "https://m.bunjang.co.kr/products/460163354",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -79,17 +101,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T13:42:04Z",
    "url": "https://m.bunjang.co.kr/products/397005149",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460757866,
-   "title": "라스포르티바 스콰마 암벽화 옐로우 39사이즈",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T09:32:54Z",
-   "url": "https://m.bunjang.co.kr/products/460757866",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -113,17 +124,6 @@
    "updated_at": "2026-12-12T02:29:23Z",
    "url": "https://m.bunjang.co.kr/products/241825241",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455652167,
-   "title": "부토라 닉스 클라이밍화 오렌지 245mm",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T23:30:57Z",
-   "url": "https://m.bunjang.co.kr/products/455652167",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -152,11 +152,11 @@
   {
    "pid": 458572179,
    "title": "암벽화 라스포르티바 솔루션콤프 41.5 클라이밍화 10회착용",
-   "price": 150000,
+   "price": 145000,
    "status": "SELLING",
    "updated_at": "2026-12-08T05:04:35Z",
    "url": "https://m.bunjang.co.kr/products/458572179",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -532,7 +532,7 @@
   {
    "pid": 424803757,
    "title": "블랙다이아몬드 암벽화",
-   "price": 68000,
+   "price": 58000,
    "status": "SELLING",
    "updated_at": "2026-08-19T05:11:29Z",
    "url": "https://m.bunjang.co.kr/products/424803757",
@@ -987,5 +987,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:33:05+09:00"
+ "collected_at": "2026-12-17T06:34:48+09:00"
 }

@@ -18,14 +18,25 @@
  "stats": {
   "count": 4,
   "median": 285000,
-  "mean": 455000,
-  "p25": 260000,
+  "mean": 452500,
+  "p25": 250000,
   "p75": 990000,
-  "min": 260000,
+  "min": 250000,
   "max": 990000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458822416,
+   "title": "엘지 디오스 인덕션 하이라이트",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:59:15Z",
+   "url": "https://m.bunjang.co.kr/products/458822416",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458573976,
    "title": "LG인덕션 3구(1개하이라이트)LG 디오스 하이브리드 인덕션 3구 판매",
@@ -33,18 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T09:23:20Z",
    "url": "https://m.bunjang.co.kr/products/458573976",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458822416,
-   "title": "엘지 디오스 인덕션 하이라이트",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T01:23:00Z",
-   "url": "https://m.bunjang.co.kr/products/458822416",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -71,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:45:35+09:00"
+ "collected_at": "2026-12-17T06:47:54+09:00"
 }

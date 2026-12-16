@@ -8,20 +8,20 @@
  "search_totals": {
   "A7M2": 43,
   "소니 A7M2": 41,
-  "A7 II": 42
+  "A7 II": 41
  },
- "fetched": 126,
- "unique": 85,
+ "fetched": 125,
+ "unique": 84,
  "kept": 32,
  "used_for_stats": 32,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 53,
+ "dropped": 52,
  "stats": {
   "count": 32,
   "count_before_iqr": 32,
   "median": 634500,
-  "mean": 702281,
+  "mean": 700719,
   "p25": 574250,
   "p75": 850000,
   "min": 450000,
@@ -29,24 +29,48 @@
  },
  "listings": [
   {
+   "pid": 448949704,
+   "title": "소니 A7M2 + 필트록스 af 20mm (7007컷)",
+   "price": 720000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T08:40:31Z",
+   "url": "https://m.bunjang.co.kr/products/448949704",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440934583,
+   "title": "[소니] A7M2 풀프레임 카메라 박스셋팝니다.",
+   "price": 590000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:47:27Z",
+   "url": "https://m.bunjang.co.kr/products/440934583",
+   "favorites": 10,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 460886893,
+   "title": "소니 a7m2  40mm2.5(빌트록스)",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T02:16:31Z",
+   "url": "https://m.bunjang.co.kr/products/460886893",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461237855,
    "title": "소니 a7m2 바디 3만컷대",
    "price": 450000,
    "status": "SELLING",
    "updated_at": "2026-12-15T16:09:31Z",
    "url": "https://m.bunjang.co.kr/products/461237855",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448949704,
-   "title": "소니 A7M2 + 필트록스 af 20mm (7007컷)",
-   "price": 720000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T14:35:25Z",
-   "url": "https://m.bunjang.co.kr/products/448949704",
-   "favorites": 6,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -57,7 +81,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T12:51:17Z",
    "url": "https://m.bunjang.co.kr/products/461169390",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "배터리효율"
    ],
@@ -86,17 +110,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460886893,
-   "title": "소니 a7m2  40mm2.5(빌트록스)",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T04:35:34Z",
-   "url": "https://m.bunjang.co.kr/products/460886893",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456432695,
    "title": "만2천컷 소니 a7m2 바디",
    "price": 620000,
@@ -108,26 +121,13 @@
    "condition": "중고"
   },
   {
-   "pid": 440934583,
-   "title": "[소니] A7M2 풀프레임 카메라 박스셋팝니다.",
-   "price": 590000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T09:15:17Z",
-   "url": "https://m.bunjang.co.kr/products/440934583",
-   "favorites": 10,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 445299989,
    "title": "소니 a7m2 미러리스 카메라 렌즈포함",
    "price": 600000,
    "status": "SELLING",
    "updated_at": "2026-12-14T07:33:47Z",
    "url": "https://m.bunjang.co.kr/products/445299989",
-   "favorites": 19,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -182,7 +182,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T07:27:13Z",
    "url": "https://m.bunjang.co.kr/products/458269077",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -388,5 +388,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:54:13+09:00"
+ "collected_at": "2026-12-17T05:53:57+09:00"
 }

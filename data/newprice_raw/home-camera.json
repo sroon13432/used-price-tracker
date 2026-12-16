@@ -1,14 +1,29 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 84510,
+ "product": "샤오미 스마트 홈캠 C301 2개",
+ "malls": 2,
+ "kind": "가격비교 최저가",
  "query": "홈캠",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%ED%99%88%EC%BA%A0"
  ],
- "product_url": null,
- "note": "새제품 판매처 확인 안 됨(검색 40건)",
- "checked_at": "2026-12-16T08:19:38+09:00",
- "candidates": []
+ "product_url": "https://mobile.enuri.com/catalog/134195602",
+ "note": "이상치 1건 제외 일치 2건/중앙값 63,150원",
+ "checked_at": "2026-12-17T08:18:38+09:00",
+ "candidates": [
+  {
+   "name": "샤오미 스마트 홈캠 C301",
+   "price": 41790,
+   "offers": 9,
+   "sku": "129837426",
+   "url": "https://mobile.enuri.com/catalog/129837426"
+  },
+  {
+   "name": "샤오미 스마트 홈캠 C301 2개",
+   "price": 84510,
+   "offers": 2,
+   "sku": "134195602",
+   "url": "https://mobile.enuri.com/catalog/134195602"
+  }
+ ]
 }

@@ -4,45 +4,69 @@
   "에르메스 벨트"
  ],
  "search_totals": {
-  "에르메스 벨트": 320
+  "에르메스 벨트": 319
  },
  "fetched": 120,
- "unique": 117,
+ "unique": 118,
  "kept": 27,
  "used_for_stats": 25,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 90,
+ "dropped": 91,
  "stats": {
   "count": 25,
   "count_before_iqr": 25,
   "median": 700000,
-  "mean": 638400,
-  "p25": 540000,
+  "mean": 623200,
+  "p25": 493000,
   "p75": 752500,
-  "min": 250000,
+  "min": 170000,
   "max": 800000
  },
  "listings": [
+  {
+   "pid": 460943061,
+   "title": "에르메스 켈리 포켓 벨트(새상품)",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T15:01:19Z",
+   "url": "https://m.bunjang.co.kr/products/460943061",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 461639875,
+   "title": "에르메스 4줄 스트랩 가죽 팔찌 (벨트)",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T09:47:59Z",
+   "url": "https://m.bunjang.co.kr/products/461639875",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460853790,
    "title": "에르메스 벨트",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T07:05:48Z",
+   "updated_at": "2026-12-16T05:27:25Z",
    "url": "https://m.bunjang.co.kr/products/460853790",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 424718313,
-   "title": "[85] 에르메스 벨트 여성",
-   "price": 550000,
+   "pid": 447486078,
+   "title": "에르메스 H 버클 벨트 브라운 실버",
+   "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T05:17:22Z",
-   "url": "https://m.bunjang.co.kr/products/424718313",
-   "favorites": 12,
+   "updated_at": "2026-12-15T23:40:59Z",
+   "url": "https://m.bunjang.co.kr/products/447486078",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -53,22 +77,9 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T05:09:28Z",
    "url": "https://m.bunjang.co.kr/products/461023936",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 460943061,
-   "title": "에르메스 켈리 포켓 벨트(새상품)",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T21:26:53Z",
-   "url": "https://m.bunjang.co.kr/products/460943061",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 460777723,
@@ -78,17 +89,6 @@
    "updated_at": "2026-12-14T09:54:06Z",
    "url": "https://m.bunjang.co.kr/products/460777723",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447486078,
-   "title": "에르메스 H 버클 벨트 브라운 실버",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T04:11:37Z",
-   "url": "https://m.bunjang.co.kr/products/447486078",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -326,5 +326,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:26:02+09:00"
+ "collected_at": "2026-12-17T06:25:19+09:00"
 }

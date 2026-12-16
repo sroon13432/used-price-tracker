@@ -18,14 +18,14 @@
  "excluded_variant": 0,
  "dropped": 24,
  "stats": {
-  "count": 24,
+  "count": 25,
   "count_before_iqr": 27,
-  "median": 89500,
-  "mean": 91833,
-  "p25": 71250,
-  "p75": 110000,
+  "median": 90000,
+  "mean": 95360,
+  "p25": 72500,
+  "p75": 112500,
   "min": 50000,
-  "max": 150000
+  "max": 180000
  },
  "listings": [
   {
@@ -57,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T13:15:11Z",
    "url": "https://m.bunjang.co.kr/products/460873586",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -92,7 +92,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T12:48:33Z",
    "url": "https://m.bunjang.co.kr/products/460371091",
-   "favorites": 5,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -178,7 +178,7 @@
   {
    "pid": 441333095,
    "title": "지샥 쥐샥 지쇼크 x 퓨처 협업 로얄오크 (G-Shock x FUTUR GA-2100FT-8A)",
-   "price": 200000,
+   "price": 180000,
    "status": "SELLING",
    "updated_at": "2026-10-19T05:25:33Z",
    "url": "https://m.bunjang.co.kr/products/441333095",
@@ -404,5 +404,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-16T05:59:01+09:00"
+ "collected_at": "2026-12-17T05:58:44+09:00"
 }

@@ -4,26 +4,39 @@
   "차박 매트"
  ],
  "search_totals": {
-  "차박 매트": 116
+  "차박 매트": 115
  },
- "fetched": 116,
- "unique": 116,
- "kept": 64,
- "used_for_stats": 55,
- "excluded_new": 9,
+ "fetched": 107,
+ "unique": 107,
+ "kept": 60,
+ "used_for_stats": 52,
+ "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 47,
  "stats": {
-  "count": 55,
-  "count_before_iqr": 55,
-  "median": 75000,
-  "mean": 111287,
+  "count": 52,
+  "count_before_iqr": 52,
+  "median": 80000,
+  "mean": 114912,
   "p25": 50000,
-  "p75": 170000,
+  "p75": 192500,
   "min": 40000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 411698367,
+   "title": "웨어엑스 경량 에어매트 싱글 새상품 1.1kg 백패킹 차박 캠핑매트",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T12:55:02Z",
+   "url": "https://m.bunjang.co.kr/products/411698367",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 461095516,
    "title": "카니발 차박매트",
@@ -117,19 +130,6 @@
    "favorites": 5,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 411698367,
-   "title": "웨어엑스 경량 에어매트 싱글 새상품 1.1kg 백패킹 차박 캠핑매트",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T03:00:33Z",
-   "url": "https://m.bunjang.co.kr/products/411698367",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 460229722,
@@ -352,30 +352,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 162867242,
-   "title": "꼼지락 차박매트 미니 컨트리맨 전용 가방포함 mini",
-   "price": 43500,
-   "status": "SELLING",
-   "updated_at": "2026-09-17T23:36:55Z",
-   "url": "https://m.bunjang.co.kr/products/162867242",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 132805039,
-   "title": "(새상품)차량용 SUV 차박 에어매트 캠핑용 쿠션 매트 피크닉 트렁크",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-09-16T05:48:10Z",
-   "url": "https://m.bunjang.co.kr/products/132805039",
-   "favorites": 52,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 431799579,
@@ -663,17 +639,6 @@
    "condition": "중고"
   },
   {
-   "pid": 244210974,
-   "title": "SUV 세단 자동차 접이식 침대 매트리스 차박 여행",
-   "price": 59900,
-   "status": "SELLING",
-   "updated_at": "2026-02-21T10:43:06Z",
-   "url": "https://m.bunjang.co.kr/products/244210974",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 390347026,
    "title": "코끼리 캠핑  차박매트  컨트리맨",
    "price": 75000,
@@ -692,17 +657,6 @@
    "updated_at": "2026-02-08T05:33:18Z",
    "url": "https://m.bunjang.co.kr/products/387870421",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 165094670,
-   "title": "1+1 휴대용 자동충전 캠핑 에어매트 자충매트 야외 차박매트",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-02-06T05:08:09Z",
-   "url": "https://m.bunjang.co.kr/products/165094670",
-   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -751,5 +705,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:48:53+09:00"
+ "collected_at": "2026-12-17T06:47:54+09:00"
 }

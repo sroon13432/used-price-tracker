@@ -5,27 +5,40 @@
   "갤럭시북4 16인치"
  ],
  "search_totals": {
-  "갤럭시북4 16": 79,
-  "갤럭시북4 16인치": 34
+  "갤럭시북4 16": 80,
+  "갤럭시북4 16인치": 33
  },
- "fetched": 114,
- "unique": 78,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 113,
+ "unique": 79,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 72,
+ "dropped": 74,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 936000,
-  "mean": 972317,
-  "p25": 859000,
-  "p75": 1117425,
+  "count": 5,
+  "median": 1000000,
+  "mean": 992380,
+  "p25": 820000,
+  "p75": 1170000,
   "min": 820000,
-  "max": 1170000
+  "max": 1170000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 456146405,
+   "title": "[갤럭시북4] 특A급 NT960XGQ 16인치 급처512G. 16G 급처합니다.(한달사용)",
+   "price": 1170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T06:04:27Z",
+   "url": "https://m.bunjang.co.kr/products/456146405",
+   "favorites": 9,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 381013279,
    "title": "삼성 노트북 갤럭시북4 엣지 NT940XMA 화면터치 14인치 /램16/SSD512GB",
@@ -38,37 +51,13 @@
    "condition": "중고"
   },
   {
-   "pid": 456146405,
-   "title": "[갤럭시북4] 특A급 NT960XGQ 16인치 급처512G. 16G 급처합니다.(한달사용)",
-   "price": 1170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T12:43:55Z",
-   "url": "https://m.bunjang.co.kr/products/456146405",
-   "favorites": 8,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 456538648,
    "title": "삼성전자 갤럭시북4 NT751XGJ i7-1355U 16GB/SSD512GB",
    "price": 820000,
    "status": "SELLING",
    "updated_at": "2026-12-15T02:38:10Z",
    "url": "https://m.bunjang.co.kr/products/456538648",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459503664,
-   "title": "삼성 갤럭시북4 엣지 NT750XQB-KC01B 스냅드래곤 X 16GB 256GB 02",
-   "price": 872000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T06:37:25Z",
-   "url": "https://m.bunjang.co.kr/products/459503664",
-   "favorites": 0,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:07:37+09:00"
+ "collected_at": "2026-12-17T06:08:16+09:00"
 }

@@ -5,23 +5,23 @@
   "인텔 코어 i5-12600K"
  ],
  "search_totals": {
-  "i5-12600K": 12,
-  "인텔 코어 i5-12600K": 5
+  "i5-12600K": 15,
+  "인텔 코어 i5-12600K": 6
  },
- "fetched": 17,
- "unique": 12,
- "kept": 11,
- "used_for_stats": 7,
+ "fetched": 21,
+ "unique": 15,
+ "kept": 13,
+ "used_for_stats": 9,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 1,
+ "dropped": 2,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 220000,
-  "mean": 228743,
-  "p25": 202200,
-  "p75": 250000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 210000,
+  "mean": 223467,
+  "p25": 201100,
+  "p75": 240000,
   "min": 200000,
   "max": 289000
  },
@@ -31,22 +31,9 @@
    "title": "새제품! 인텔 i5-12600K *KF아닙니다",
    "price": 297000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T13:03:10Z",
+   "updated_at": "2026-12-16T14:58:34Z",
    "url": "https://m.bunjang.co.kr/products/407397701",
    "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 391488061,
-   "title": "새제품! 인텔 i5-12600K CPU *KF아님 #12700K",
-   "price": 294000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T14:56:36Z",
-   "url": "https://m.bunjang.co.kr/products/391488061",
-   "favorites": 13,
    "tags": [
     "미개봉/새것"
    ],
@@ -57,7 +44,7 @@
    "title": "미개봉! 인텔 i5-12600K CPU *KF아님 #12700K",
    "price": 287000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T13:06:00Z",
+   "updated_at": "2026-12-16T13:47:33Z",
    "url": "https://m.bunjang.co.kr/products/407418253",
    "favorites": 12,
    "tags": [
@@ -66,23 +53,60 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 459632186,
-   "title": "인텔 코어 i5 12600K CPU",
-   "price": 202200,
+   "pid": 461653330,
+   "title": "인텔 코어 i5-12600K CPU 보증 27년 11월",
+   "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T14:20:07Z",
-   "url": "https://m.bunjang.co.kr/products/459632186",
-   "favorites": 1,
+   "updated_at": "2026-12-16T10:35:07Z",
+   "url": "https://m.bunjang.co.kr/products/461653330",
+   "favorites": 0,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 461630339,
+   "title": "i5-12600K CPU",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T09:14:06Z",
+   "url": "https://m.bunjang.co.kr/products/461630339",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 391488061,
+   "title": "새제품! 인텔 i5-12600K CPU *KF아님 #12700K",
+   "price": 294000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T05:05:15Z",
+   "url": "https://m.bunjang.co.kr/products/391488061",
+   "favorites": 13,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 459210755,
    "title": "인텔 코어 i5-12600K CPU",
    "price": 210000,
    "status": "SELLING",
-   "updated_at": "2026-12-10T06:19:28Z",
+   "updated_at": "2026-12-15T22:58:54Z",
    "url": "https://m.bunjang.co.kr/products/459210755",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459632186,
+   "title": "인텔 코어 i5 12600K CPU",
+   "price": 202200,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T14:20:07Z",
+   "url": "https://m.bunjang.co.kr/products/459632186",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -156,5 +180,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-16T06:10:52+09:00"
+ "collected_at": "2026-12-17T06:12:50+09:00"
 }

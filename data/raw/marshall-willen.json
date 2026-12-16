@@ -13,21 +13,47 @@
  "fetched": 45,
  "unique": 28,
  "kept": 18,
- "used_for_stats": 13,
- "excluded_new": 5,
+ "used_for_stats": 12,
+ "excluded_new": 6,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 12,
+  "count_before_iqr": 12,
   "median": 120000,
-  "mean": 121785,
-  "p25": 100000,
-  "p75": 145000,
-  "min": 85200,
+  "mean": 124833,
+  "p25": 102500,
+  "p75": 147500,
+  "min": 93000,
   "max": 155000
  },
  "listings": [
+  {
+   "pid": 461045579,
+   "title": "마샬 윌렌2 크림 미개봉 새상품 소비코정품 판매합니다",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T04:54:15Z",
+   "url": "https://m.bunjang.co.kr/products/461045579",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 461541921,
+   "title": "(미개봉 새상품) 마샬 윌렌2 블루투스 스피커",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:27:08Z",
+   "url": "https://m.bunjang.co.kr/products/461541921",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 456838576,
    "title": "마샬 윌렌 블루투스 스피커",
@@ -38,19 +64,6 @@
    "favorites": 6,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 461045579,
-   "title": "마샬 윌렌2 크림 미개봉 새상품 소비코정품 판매합니다",
-   "price": 149000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T06:25:28Z",
-   "url": "https://m.bunjang.co.kr/products/461045579",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 450738869,
@@ -92,7 +105,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T06:10:59Z",
    "url": "https://m.bunjang.co.kr/products/458389566",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -108,17 +121,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 454620302,
-   "title": "마샬 윌렌2 스피커 판매합니다",
-   "price": 85200,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T23:40:09Z",
-   "url": "https://m.bunjang.co.kr/products/454620302",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 451662642,
@@ -242,5 +244,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:54:13+09:00"
+ "collected_at": "2026-12-17T05:58:44+09:00"
 }

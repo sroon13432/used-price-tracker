@@ -6,36 +6,49 @@
   "인텔 14900K"
  ],
  "search_totals": {
-  "14900K": 189,
-  "i9 14900K": 74,
-  "인텔 14900K": 169
+  "14900K": 188,
+  "i9 14900K": 73,
+  "인텔 14900K": 167
  },
- "fetched": 290,
- "unique": 156,
- "kept": 10,
+ "fetched": 313,
+ "unique": 168,
+ "kept": 9,
  "used_for_stats": 7,
- "excluded_new": 3,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 146,
+ "dropped": 159,
  "stats": {
   "count": 7,
   "count_before_iqr": 7,
-  "median": 600000,
-  "mean": 622857,
-  "p25": 480000,
-  "p75": 720000,
-  "min": 470000,
+  "median": 710000,
+  "mean": 670000,
+  "p25": 550000,
+  "p75": 800000,
+  "min": 480000,
   "max": 830000
  },
  "listings": [
   {
-   "pid": 459821476,
-   "title": "인텔 코어 i9-14900K  CPU 팝니다",
-   "price": 470000,
+   "pid": 461572145,
+   "title": "인텔정품 코어 i9 14900KF 보증 2030년",
+   "price": 480000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T18:24:16Z",
-   "url": "https://m.bunjang.co.kr/products/459821476",
-   "favorites": 7,
+   "updated_at": "2026-12-16T05:39:33Z",
+   "url": "https://m.bunjang.co.kr/products/461572145",
+   "favorites": 0,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 461542476,
+   "title": "i9-14900KF 정품 + MSI Z790 엣지 TI 맥스 + 잘만 800W 골드 + 잘만 2열 수냉 일괄 판매",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:29:41Z",
+   "url": "https://m.bunjang.co.kr/products/461542476",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -48,19 +61,6 @@
    "url": "https://m.bunjang.co.kr/products/461102236",
    "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460319291,
-   "title": "인텔 코어 i9-14900KF CPU as 2030년",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T10:13:28Z",
-   "url": "https://m.bunjang.co.kr/products/460319291",
-   "favorites": 0,
-   "tags": [
-    "AS/보증"
-   ],
    "condition": "중고"
   },
   {
@@ -81,22 +81,9 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T14:42:56Z",
    "url": "https://m.bunjang.co.kr/products/456706768",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 456160038,
-   "title": "인텔 코어 i9-14900KF LGA1700 미개봉 신품",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T06:46:18Z",
-   "url": "https://m.bunjang.co.kr/products/456160038",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 430729502,
@@ -105,7 +92,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T03:34:12Z",
    "url": "https://m.bunjang.co.kr/products/430729502",
-   "favorites": 9,
+   "favorites": 11,
    "tags": [
     "미개봉/새것"
    ],
@@ -147,5 +134,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:40:01+09:00"
+ "collected_at": "2026-12-17T05:38:44+09:00"
 }

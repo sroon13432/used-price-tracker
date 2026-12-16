@@ -5,33 +5,44 @@
   "홈캠 CCTV"
  ],
  "search_totals": {
-  "홈캠": 153,
+  "홈캠": 152,
   "홈캠 CCTV": 24
  },
  "fetched": 144,
- "unique": 124,
- "kept": 29,
- "used_for_stats": 20,
+ "unique": 125,
+ "kept": 28,
+ "used_for_stats": 19,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 95,
+ "dropped": 97,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 68000,
-  "mean": 74030,
-  "p25": 50750,
-  "p75": 97125,
+  "count": 19,
+  "count_before_iqr": 19,
+  "median": 66000,
+  "mean": 72663,
+  "p25": 50000,
+  "p75": 90000,
   "min": 40000,
   "max": 150000
  },
  "listings": [
   {
+   "pid": 442444000,
+   "title": "타포 홈캠 tapo c200+128gb",
+   "price": 53000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T09:59:43Z",
+   "url": "https://m.bunjang.co.kr/products/442444000",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460558214,
    "title": "스마트 홈캠 프로 플러스",
    "price": 70000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T11:45:45Z",
+   "updated_at": "2026-12-16T09:25:56Z",
    "url": "https://m.bunjang.co.kr/products/460558214",
    "favorites": 0,
    "tags": [],
@@ -42,7 +53,7 @@
    "title": "현관 CCTV 초소형 무선 와이파이 홈캠 가정용 문앞 초미니 아파트 도어 캠앤",
    "price": 70000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T03:53:20Z",
+   "updated_at": "2026-12-16T03:42:32Z",
    "url": "https://m.bunjang.co.kr/products/428344419",
    "favorites": 2,
    "tags": [],
@@ -160,17 +171,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 442444000,
-   "title": "타포 홈캠 tapo c200+128gb",
-   "price": 53000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T10:44:54Z",
-   "url": "https://m.bunjang.co.kr/products/442444000",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 455528977,
    "title": "[홈캠] 씨앤케어 싱글캠 실버캠 4.0 4백만화소 (미개봉 신품)",
    "price": 48000,
@@ -182,17 +182,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451742607,
-   "title": "원가 30만원 펫킷 듀얼 호퍼 자동 홈캠 있는 급식기",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-11-23T21:56:08Z",
-   "url": "https://m.bunjang.co.kr/products/451742607",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 445347075,
@@ -366,5 +355,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:48:53+09:00"
+ "collected_at": "2026-12-17T06:47:54+09:00"
 }

@@ -20,14 +20,25 @@
  "stats": {
   "count": 7,
   "count_before_iqr": 7,
-  "median": 500000,
-  "mean": 407143,
+  "median": 450000,
+  "mean": 400000,
   "p25": 150000,
   "p75": 500000,
   "min": 120000,
   "max": 800000
  },
  "listings": [
+  {
+   "pid": 427242564,
+   "title": "스토케 베이비젠 요요3",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T12:26:54Z",
+   "url": "https://m.bunjang.co.kr/products/427242564",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 432487065,
    "title": "미개봉 새상품 스토케 요요 5 프리미엄 휴대용 유모차",
@@ -49,17 +60,6 @@
    "updated_at": "2026-11-28T14:56:13Z",
    "url": "https://m.bunjang.co.kr/products/364069464",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427242564,
-   "title": "스토케 베이비젠 요요3",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-11-19T11:34:58Z",
-   "url": "https://m.bunjang.co.kr/products/427242564",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -145,5 +145,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:03:59+09:00"
+ "collected_at": "2026-12-17T06:03:30+09:00"
 }

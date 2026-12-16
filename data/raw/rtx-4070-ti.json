@@ -6,28 +6,50 @@
   "4070ti"
  ],
  "search_totals": {
-  "RTX 4070 Ti": 496,
+  "RTX 4070 Ti": 503,
   "4070 Ti 그래픽카드": 9,
-  "4070ti": 557
+  "4070ti": 562
  },
- "fetched": 227,
- "unique": 144,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 236,
+ "unique": 140,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 139,
+ "dropped": 133,
  "stats": {
-  "count": 5,
+  "count": 7,
+  "count_before_iqr": 7,
   "median": 1100000,
-  "mean": 1110398,
+  "mean": 1103141,
   "p25": 980000,
-  "p75": 1250000,
+  "p75": 1200000,
   "min": 980000,
-  "max": 1250000,
-  "small_sample": true
+  "max": 1250000
  },
  "listings": [
+  {
+   "pid": 461604094,
+   "title": "ZOTAC RTX 4070 Ti 12GB",
+   "price": 980000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T07:42:20Z",
+   "url": "https://m.bunjang.co.kr/products/461604094",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461536969,
+   "title": "[GIGABYTE] GeForce RTX 4070 Ti WINDFORCE OC D6X 12GB",
+   "price": 1190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:03:47Z",
+   "url": "https://m.bunjang.co.kr/products/461536969",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456207135,
    "title": "이엠텍 RTX 4070 TI GAMINGPRO D6X 12G",
@@ -57,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T00:57:40Z",
    "url": "https://m.bunjang.co.kr/products/433889054",
-   "favorites": 24,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -84,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:37:00+09:00"
+ "collected_at": "2026-12-17T05:38:44+09:00"
 }

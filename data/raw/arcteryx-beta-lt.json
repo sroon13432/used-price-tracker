@@ -8,20 +8,20 @@
  "search_totals": {
   "아크테릭스 베타 LT": 124,
   "아크테릭스 베타LT": 127,
-  "beta lt": 163
+  "beta lt": 164
  },
  "fetched": 360,
- "unique": 234,
- "kept": 68,
- "used_for_stats": 68,
+ "unique": 236,
+ "kept": 67,
+ "used_for_stats": 67,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 166,
+ "dropped": 169,
  "stats": {
-  "count": 68,
-  "count_before_iqr": 68,
+  "count": 67,
+  "count_before_iqr": 67,
   "median": 550000,
-  "mean": 564307,
+  "mean": 563775,
   "p25": 450000,
   "p75": 690000,
   "min": 130000,
@@ -29,13 +29,35 @@
  },
  "listings": [
   {
-   "pid": 461195965,
-   "title": "[정품/S] 아크테릭스 고어텍스 베타 LT 바람막이 1214",
-   "price": 280000,
+   "pid": 461165150,
+   "title": "아크테릭스 베타 LT 자켓 블랙 S",
+   "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T13:53:53Z",
-   "url": "https://m.bunjang.co.kr/products/461195965",
-   "favorites": 0,
+   "updated_at": "2026-12-16T10:58:22Z",
+   "url": "https://m.bunjang.co.kr/products/461165150",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455583543,
+   "title": "[XL]아크테릭스 베타 LT 블랙사파이어 판매",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T07:01:47Z",
+   "url": "https://m.bunjang.co.kr/products/455583543",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400616135,
+   "title": "아크테릭스 베타 LT 블랙 M사이즈팝니다",
+   "price": 530000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T06:50:50Z",
+   "url": "https://m.bunjang.co.kr/products/400616135",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -44,20 +66,31 @@
    "title": "[L] 아크테릭스 베타 LT 블랙 구형 영문 자수 / 크림 구매",
    "price": 499000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T12:53:58Z",
+   "updated_at": "2026-12-16T06:00:46Z",
    "url": "https://m.bunjang.co.kr/products/455911968",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 461165150,
-   "title": "아크테릭스 베타 LT 자켓 블랙 S",
-   "price": 350000,
+   "pid": 451343271,
+   "title": "아크테릭스 베타 Lt 블랙 xl",
+   "price": 430000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T12:40:17Z",
-   "url": "https://m.bunjang.co.kr/products/461165150",
-   "favorites": 1,
+   "updated_at": "2026-12-16T04:30:27Z",
+   "url": "https://m.bunjang.co.kr/products/451343271",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461195965,
+   "title": "[정품/S] 아크테릭스 고어텍스 베타 LT 바람막이 1214",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T13:53:53Z",
+   "url": "https://m.bunjang.co.kr/products/461195965",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -80,39 +113,6 @@
    "updated_at": "2026-12-15T11:06:14Z",
    "url": "https://m.bunjang.co.kr/products/442446708",
    "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455583543,
-   "title": "[XL]아크테릭스 베타 LT 블랙사파이어 판매",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T09:57:04Z",
-   "url": "https://m.bunjang.co.kr/products/455583543",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 400616135,
-   "title": "아크테릭스 베타 LT 블랙 M사이즈팝니다",
-   "price": 530000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T07:33:37Z",
-   "url": "https://m.bunjang.co.kr/products/400616135",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460112084,
-   "title": "아크테릭스 베타 LT 타츠 M사이즈",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T02:21:37Z",
-   "url": "https://m.bunjang.co.kr/products/460112084",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -146,17 +146,6 @@
    "updated_at": "2026-12-14T05:17:37Z",
    "url": "https://m.bunjang.co.kr/products/450009629",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451343271,
-   "title": "아크테릭스 베타 Lt 블랙 xl",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T00:31:44Z",
-   "url": "https://m.bunjang.co.kr/products/451343271",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -196,7 +185,7 @@
   {
    "pid": 458930385,
    "title": "아크테릭스 베타 LT 자켓 라임 L",
-   "price": 500000,
+   "price": 470000,
    "status": "SELLING",
    "updated_at": "2026-12-09T07:23:05Z",
    "url": "https://m.bunjang.co.kr/products/458930385",
@@ -222,7 +211,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T09:04:06Z",
    "url": "https://m.bunjang.co.kr/products/455852782",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -266,7 +255,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-27T03:36:30Z",
    "url": "https://m.bunjang.co.kr/products/452914083",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -777,5 +766,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:59:01+09:00"
+ "collected_at": "2026-12-17T06:03:30+09:00"
 }

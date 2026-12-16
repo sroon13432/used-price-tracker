@@ -6,19 +6,19 @@
   "strider bike"
  ],
  "search_totals": {
-  "스트라이더 밸런스바이크": 0,
+  "스트라이더 밸런스바이크": 1,
   "스트라이더 자전거": 2,
   "strider bike": 0
  },
- "fetched": 2,
- "unique": 2,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 3,
+ "unique": 3,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 1,
+  "count": 2,
   "median": 250000,
   "mean": 250000,
   "p25": 250000,
@@ -28,6 +28,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461523370,
+   "title": "스트라이더  밸런스 바이크 14인친 블루",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T01:56:12Z",
+   "url": "https://m.bunjang.co.kr/products/461523370",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461172729,
    "title": "스트라이더 14X 스포츠 자전거 블루",
@@ -40,5 +51,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:03:59+09:00"
+ "collected_at": "2026-12-17T06:03:30+09:00"
 }

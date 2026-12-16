@@ -5,25 +5,25 @@
   "닌텐도 스위치 프로 컨트롤러"
  ],
  "search_totals": {
-  "스위치 프로컨": 60,
-  "닌텐도 스위치 프로 컨트롤러": 48
+  "스위치 프로컨": 65,
+  "닌텐도 스위치 프로 컨트롤러": 53
  },
- "fetched": 108,
- "unique": 60,
- "kept": 19,
- "used_for_stats": 19,
- "excluded_new": 0,
+ "fetched": 118,
+ "unique": 65,
+ "kept": 21,
+ "used_for_stats": 20,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 41,
+ "dropped": 44,
  "stats": {
-  "count": 18,
-  "count_before_iqr": 19,
-  "median": 56000,
-  "mean": 61372,
-  "p25": 45000,
-  "p75": 67750,
+  "count": 20,
+  "count_before_iqr": 20,
+  "median": 58500,
+  "mean": 66485,
+  "p25": 46250,
+  "p75": 86500,
   "min": 40000,
-  "max": 110000
+  "max": 130000
  },
  "listings": [
   {
@@ -31,9 +31,33 @@
    "title": "닌텐도 스위치 정품 프로콘 프로컨트롤러",
    "price": 45000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T15:41:02Z",
+   "updated_at": "2026-12-16T15:22:13Z",
    "url": "https://m.bunjang.co.kr/products/450900805",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461715255,
+   "title": "[미개봉/국내정발] 닌텐도 스위치2 프로 컨트롤러 (프로콘2)",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T13:39:06Z",
+   "url": "https://m.bunjang.co.kr/products/461715255",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 461671031,
+   "title": "닌텐도 스위치2 프로 컨트롤러 (프로콘2)",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T11:32:19Z",
+   "url": "https://m.bunjang.co.kr/products/461671031",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -239,5 +263,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:16:46+09:00"
+ "collected_at": "2026-12-17T06:16:41+09:00"
 }

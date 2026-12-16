@@ -6,24 +6,24 @@
   "지포스 5090"
  ],
  "search_totals": {
-  "RTX 5090": 285,
-  "5090 그래픽카드": 49,
+  "RTX 5090": 283,
+  "5090 그래픽카드": 23,
   "지포스 5090": 12
  },
- "fetched": 170,
- "unique": 115,
+ "fetched": 142,
+ "unique": 116,
  "kept": 52,
  "used_for_stats": 49,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 63,
+ "dropped": 64,
  "stats": {
   "count": 44,
   "count_before_iqr": 49,
-  "median": 7872500,
-  "mean": 8083977,
+  "median": 7842500,
+  "mean": 8059545,
   "p25": 7690000,
-  "p75": 8445000,
+  "p75": 8337500,
   "min": 7535000,
   "max": 9000000
  },
@@ -36,17 +36,6 @@
    "updated_at": "2026-11-13T01:16:26Z",
    "url": "https://m.bunjang.co.kr/products/448159336",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443918510,
-   "title": "조텍 RTX 5090 AMP 그래픽카드",
-   "price": 8900000,
-   "status": "SELLING",
-   "updated_at": "2026-10-28T12:24:22Z",
-   "url": "https://m.bunjang.co.kr/products/443918510",
-   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -572,6 +561,17 @@
    "condition": "중고"
   },
   {
+   "pid": 409600732,
+   "title": "14500/h810/RTX5090/1TB",
+   "price": 7825000,
+   "status": "SELLING",
+   "updated_at": "2026-05-22T09:07:37Z",
+   "url": "https://m.bunjang.co.kr/products/409600732",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 397859826,
    "title": "GIGABYTE 지포스 RTX 5090 윈드포스 32기가",
    "price": 5800000,
@@ -607,5 +607,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-16T05:37:00+09:00"
+ "collected_at": "2026-12-17T05:33:52+09:00"
 }

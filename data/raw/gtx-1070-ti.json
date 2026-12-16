@@ -10,22 +10,33 @@
  },
  "fetched": 26,
  "unique": 24,
- "kept": 8,
- "used_for_stats": 8,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 16,
+ "dropped": 17,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
+  "count": 7,
+  "count_before_iqr": 7,
   "median": 140000,
-  "mean": 127862,
-  "p25": 96500,
-  "p75": 145750,
+  "mean": 126129,
+  "p25": 82000,
+  "p75": 146000,
   "min": 80000,
   "max": 149900
  },
  "listings": [
+  {
+   "pid": 446785713,
+   "title": "MSI 1070TI 판매합니다",
+   "price": 82000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T02:40:03Z",
+   "url": "https://m.bunjang.co.kr/products/446785713",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456885447,
    "title": "MSI 지포스 GTX 1070 Ti 그래픽카드",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T17:42:59Z",
    "url": "https://m.bunjang.co.kr/products/456885447",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -66,18 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T04:06:41Z",
    "url": "https://m.bunjang.co.kr/products/391416149",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446785713,
-   "title": "MSI 1070TI 판매합니다",
-   "price": 82000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T00:55:58Z",
-   "url": "https://m.bunjang.co.kr/products/446785713",
-   "favorites": 10,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -88,17 +88,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T06:17:25Z",
    "url": "https://m.bunjang.co.kr/products/459498427",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459385687,
-   "title": "Geforce gtx 1070ti",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T16:02:40Z",
-   "url": "https://m.bunjang.co.kr/products/459385687",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -115,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:10:52+09:00"
+ "collected_at": "2026-12-17T06:08:16+09:00"
 }

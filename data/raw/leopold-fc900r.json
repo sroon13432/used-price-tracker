@@ -4,21 +4,21 @@
   "레오폴드 FC900R"
  ],
  "search_totals": {
-  "레오폴드 FC900R": 28
+  "레오폴드 FC900R": 29
  },
- "fetched": 28,
- "unique": 28,
- "kept": 26,
- "used_for_stats": 25,
+ "fetched": 29,
+ "unique": 29,
+ "kept": 27,
+ "used_for_stats": 26,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 25,
-  "median": 80000,
-  "mean": 89415,
-  "p25": 59000,
+  "count": 26,
+  "count_before_iqr": 26,
+  "median": 79000,
+  "mean": 87591,
+  "p25": 56000,
   "p75": 108900,
   "min": 40000,
   "max": 170000
@@ -26,11 +26,22 @@
  "listings": [
   {
    "pid": 461186150,
-   "title": "레오폴드 FC900R PD 갈축",
-   "price": 55000,
+   "title": "레오폴드 FC900R PD 갈축 기계식 키보드",
+   "price": 47000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T13:31:14Z",
+   "updated_at": "2026-12-16T15:18:29Z",
    "url": "https://m.bunjang.co.kr/products/461186150",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461512783,
+   "title": "레오폴드 fc900r pd 키보드 팝니다",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T00:56:40Z",
+   "url": "https://m.bunjang.co.kr/products/461512783",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -75,7 +86,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-16T06:57:58Z",
    "url": "https://m.bunjang.co.kr/products/449400453",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -313,5 +324,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:10:52+09:00"
+ "collected_at": "2026-12-17T06:12:50+09:00"
 }

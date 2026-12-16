@@ -8,22 +8,44 @@
  },
  "fetched": 120,
  "unique": 119,
- "kept": 58,
- "used_for_stats": 57,
+ "kept": 59,
+ "used_for_stats": 58,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 60,
  "stats": {
-  "count": 53,
-  "count_before_iqr": 57,
-  "median": 125000,
-  "mean": 150415,
+  "count": 54,
+  "count_before_iqr": 58,
+  "median": 120000,
+  "mean": 148556,
   "p25": 90000,
-  "p75": 195000,
+  "p75": 192500,
   "min": 41000,
   "max": 380000
  },
  "listings": [
+  {
+   "pid": 461760647,
+   "title": "살로몬 스키 부츠 255mm",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T17:45:12Z",
+   "url": "https://m.bunjang.co.kr/products/461760647",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461760408,
+   "title": "테크니카 스키 부츠 235mm",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T17:41:43Z",
+   "url": "https://m.bunjang.co.kr/products/461760408",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461174939,
    "title": "로시뇰 Hero Worldcup 스키 부츠 화이트 255mm",
@@ -31,17 +53,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T13:04:27Z",
    "url": "https://m.bunjang.co.kr/products/461174939",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459854107,
-   "title": "살로몬 스키 부츠 블루 250-255",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T01:35:05Z",
-   "url": "https://m.bunjang.co.kr/products/459854107",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -176,7 +187,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T11:37:40Z",
    "url": "https://m.bunjang.co.kr/products/457501245",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -275,7 +286,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-21T15:23:33Z",
    "url": "https://m.bunjang.co.kr/products/451147131",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -667,5 +678,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:33:05+09:00"
+ "collected_at": "2026-12-17T06:34:48+09:00"
 }

@@ -4,22 +4,37 @@
   "LG 24GN650"
  ],
  "search_totals": {
-  "LG 24GN650": 0
+  "LG 24GN650": 1
  },
- "fetched": 0,
- "unique": 0,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 1,
+ "unique": 1,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 130000,
+  "mean": 130000,
+  "p25": 130000,
+  "p75": 130000,
+  "min": 130000,
+  "max": 130000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-16T06:10:52+09:00"
+ "listings": [
+  {
+   "pid": 461721440,
+   "title": "LG 울트라기어 모니터 24GN650 FHD 144hz",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T14:25:22Z",
+   "url": "https://m.bunjang.co.kr/products/461721440",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-17T06:12:50+09:00"
 }

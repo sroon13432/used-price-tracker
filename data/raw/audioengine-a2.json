@@ -10,22 +10,33 @@
  },
  "fetched": 8,
  "unique": 4,
- "kept": 1,
- "used_for_stats": 1,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 3,
+ "dropped": 2,
  "stats": {
-  "count": 1,
-  "median": 170000,
-  "mean": 170000,
+  "count": 2,
+  "median": 210000,
+  "mean": 210000,
   "p25": 170000,
-  "p75": 170000,
+  "p75": 250000,
   "min": 170000,
-  "max": 170000,
+  "max": 250000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 447655140,
+   "title": "오디오엔진 A2+ NEXT GEN 스피커 & 스탠드",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T01:07:50Z",
+   "url": "https://m.bunjang.co.kr/products/447655140",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 451737198,
    "title": "오디오엔진 a2",
@@ -38,5 +49,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:41:59+09:00"
+ "collected_at": "2026-12-17T06:38:35+09:00"
 }

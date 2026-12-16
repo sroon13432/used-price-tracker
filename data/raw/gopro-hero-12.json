@@ -8,20 +8,20 @@
  "search_totals": {
   "고프로 히어로 12": 25,
   "GoPro Hero 12": 9,
-  "고프로12": 88
+  "고프로12": 89
  },
  "fetched": 123,
- "unique": 88,
- "kept": 58,
- "used_for_stats": 53,
+ "unique": 89,
+ "kept": 59,
+ "used_for_stats": 54,
  "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 30,
  "stats": {
-  "count": 53,
-  "count_before_iqr": 53,
+  "count": 54,
+  "count_before_iqr": 54,
   "median": 350000,
-  "mean": 364245,
+  "mean": 363796,
   "p25": 320000,
   "p75": 400000,
   "min": 250000,
@@ -29,13 +29,40 @@
  },
  "listings": [
   {
+   "pid": 461638131,
+   "title": "고프로 블랙 12 크리에이터 패키지 + 추가 배터리",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T09:41:53Z",
+   "url": "https://m.bunjang.co.kr/products/461638131",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 325398314,
+   "title": "고프로12 쇼티 포함 거의 새제품  배터리2개",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T05:25:41Z",
+   "url": "https://m.bunjang.co.kr/products/325398314",
+   "favorites": 6,
+   "tags": [
+    "배터리효율",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 461215526,
    "title": "고프로 12 크리에이터 패키지 정품",
    "price": 380000,
    "status": "SELLING",
    "updated_at": "2026-12-15T14:48:35Z",
    "url": "https://m.bunjang.co.kr/products/461215526",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -49,20 +76,6 @@
    "favorites": 5,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 325398314,
-   "title": "고프로12 쇼티 포함 거의 새제품  배터리2개",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T06:06:09Z",
-   "url": "https://m.bunjang.co.kr/products/325398314",
-   "favorites": 6,
-   "tags": [
-    "배터리효율",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 460396403,
@@ -115,7 +128,7 @@
   {
    "pid": 453974544,
    "title": "고프로 12 정품 풀패키지 (미디어 모듈 + 엔듀로 포함 배터리 5개 + 충전기 2종 + 정품 쇼티 + 상시전원 도어)",
-   "price": 390000,
+   "price": 380000,
    "status": "SELLING",
    "updated_at": "2026-12-11T14:27:27Z",
    "url": "https://m.bunjang.co.kr/products/453974544",
@@ -187,7 +200,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T04:02:00Z",
    "url": "https://m.bunjang.co.kr/products/458212570",
-   "favorites": 4,
+   "favorites": 6,
    "tags": [
     "배터리효율"
    ],
@@ -694,5 +707,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:49:36+09:00"
+ "collected_at": "2026-12-17T05:49:11+09:00"
 }

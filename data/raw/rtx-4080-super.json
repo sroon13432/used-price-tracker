@@ -7,23 +7,23 @@
  ],
  "search_totals": {
   "RTX 4080 SUPER": 209,
-  "RTX 4080 슈퍼": 1,
+  "RTX 4080 슈퍼": 2,
   "4080 super 그래픽카드": 2
  },
- "fetched": 111,
- "unique": 105,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 112,
+ "unique": 107,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 98,
+ "dropped": 99,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
-  "median": 1918100,
-  "mean": 1941200,
-  "p25": 1827500,
-  "p75": 2050250,
+  "count": 7,
+  "count_before_iqr": 8,
+  "median": 1900000,
+  "mean": 1915129,
+  "p25": 1780000,
+  "p75": 2000000,
   "min": 1760000,
   "max": 2201000
  },
@@ -31,11 +31,22 @@
   {
    "pid": 448099302,
    "title": "조탁 ZOTAC GAMING GeForce RTX 4080 SUPER Trinity Black Edition D6X 16GB",
-   "price": 1936200,
+   "price": 1914900,
    "status": "SELLING",
-   "updated_at": "2026-12-15T17:00:00Z",
+   "updated_at": "2026-12-16T17:00:00Z",
    "url": "https://m.bunjang.co.kr/products/448099302",
    "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461666101,
+   "title": "기가바이트 rtx4080 슈퍼 AERO 화이트 그래픽카드",
+   "price": 1780000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T11:16:28Z",
+   "url": "https://m.bunjang.co.kr/products/461666101",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T11:27:29Z",
    "url": "https://m.bunjang.co.kr/products/460343367",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -108,5 +119,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:37:00+09:00"
+ "collected_at": "2026-12-17T05:38:44+09:00"
 }

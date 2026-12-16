@@ -1,15 +1,15 @@
 {
- "price": 293220,
- "product": "나이키 에어 맥스 플러스 (604133-139)",
- "malls": 8,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "에어맥스 플러스",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%97%90%EC%96%B4%EB%A7%A5%EC%8A%A4%20%ED%94%8C%EB%9F%AC%EC%8A%A4"
  ],
- "product_url": "https://mobile.enuri.com/catalog/16552190",
- "note": "이상치 5건 제외 일치 17건/중앙값 315,540원",
- "checked_at": "2026-12-16T08:36:20+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 18건/중앙값 313,425원",
+ "checked_at": "2026-12-17T08:39:14+09:00",
  "candidates": [
   {
    "name": "나이키 에어맥스 플러스 팀 골드 CU3454-001",
@@ -40,6 +40,13 @@
    "url": "https://mobile.enuri.com/catalog/143431962"
   },
   {
+   "name": "나이키 에어 맥스 플러스 HF5386-001",
+   "price": 231000,
+   "offers": 1,
+   "sku": "127911961",
+   "url": "https://mobile.enuri.com/catalog/127911961"
+  },
+  {
    "name": "나이키 에어 맥스 플러스 M 블랙 / 604133-050627547",
    "price": 234840,
    "offers": 2,
@@ -47,18 +54,18 @@
    "url": "https://mobile.enuri.com/catalog/135449527"
   },
   {
-   "name": "나이키 에어 맥스 플러스 (604133-139)",
-   "price": 293220,
-   "offers": 8,
-   "sku": "16552190",
-   "url": "https://mobile.enuri.com/catalog/16552190"
-  },
-  {
    "name": "나이키 에어맥스 플러스 (AJ2029-100)",
    "price": 296010,
    "offers": 1,
    "sku": "25032870",
    "url": "https://mobile.enuri.com/catalog/25032870"
+  },
+  {
+   "name": "나이키 에어 맥스 플러스 (604133-139)",
+   "price": 299510,
+   "offers": 6,
+   "sku": "16552190",
+   "url": "https://mobile.enuri.com/catalog/16552190"
   },
   {
    "name": "나이키 에어 맥스 플러스 FV8480001A 여성용 사이즈",
@@ -87,13 +94,6 @@
    "offers": 3,
    "sku": "121723936",
    "url": "https://mobile.enuri.com/catalog/121723936"
-  },
-  {
-   "name": "나이키 Air Max Plus 남성 스니커즈 SS_NKM0032100",
-   "price": 338480,
-   "offers": 2,
-   "sku": "103064848",
-   "url": "https://mobile.enuri.com/catalog/103064848"
   }
  ]
 }

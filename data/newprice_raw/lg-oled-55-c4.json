@@ -1,14 +1,29 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 1900000,
+ "product": "LG전자 올레드 evo OLED55C4ENA [벽걸이]",
+ "malls": 60,
+ "kind": "가격비교 최저가",
  "query": "LG OLED 55C4",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=LG%20OLED%2055C4"
  ],
- "product_url": null,
- "note": "새제품 판매처 확인 안 됨(검색 2건)",
- "checked_at": "2026-12-16T07:47:58+09:00",
- "candidates": []
+ "product_url": "https://mobile.enuri.com/catalog/125465267",
+ "note": "일치 2건/중앙값 2,141,775원",
+ "checked_at": "2026-12-17T07:47:37+09:00",
+ "candidates": [
+  {
+   "name": "LG전자 올레드 evo OLED55C4ENA [벽걸이]",
+   "price": 1900000,
+   "offers": 60,
+   "sku": "125465267",
+   "url": "https://mobile.enuri.com/catalog/125465267"
+  },
+  {
+   "name": "LG전자 올레드 evo OLED55C4SNA [벽걸이]",
+   "price": 2383550,
+   "offers": 6,
+   "sku": "121097572",
+   "url": "https://mobile.enuri.com/catalog/121097572"
+  }
+ ]
 }

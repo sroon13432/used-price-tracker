@@ -4,26 +4,37 @@
   "전자드럼"
  ],
  "search_totals": {
-  "전자드럼": 165
+  "전자드럼": 167
  },
  "fetched": 120,
  "unique": 119,
  "kept": 48,
- "used_for_stats": 44,
- "excluded_new": 4,
+ "used_for_stats": 45,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 71,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 44,
+  "count": 45,
+  "count_before_iqr": 45,
   "median": 450000,
-  "mean": 540182,
-  "p25": 262500,
-  "p75": 825000,
+  "mean": 543400,
+  "p25": 275000,
+  "p75": 800000,
   "min": 120000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 461522712,
+   "title": "NUX 전자 드럼 세트&충격방지매트",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T01:52:29Z",
+   "url": "https://m.bunjang.co.kr/products/461522712",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455533522,
    "title": "전자드럼 Z drum (구) V20",
@@ -175,7 +186,7 @@
   {
    "pid": 456543242,
    "title": "비토닉스 TG-53 전자드럼 풀세트(초보자연습)",
-   "price": 245000,
+   "price": 230000,
    "status": "SELLING",
    "updated_at": "2026-12-03T07:31:55Z",
    "url": "https://m.bunjang.co.kr/products/456543242",
@@ -366,7 +377,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-21T01:52:13Z",
    "url": "https://m.bunjang.co.kr/products/432416023",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [
     "AS/보증",
     "미개봉/새것"
@@ -534,19 +545,6 @@
    "condition": "중고"
   },
   {
-   "pid": 300952390,
-   "title": "영창전자드럼 미사용판매",
-   "price": 580000,
-   "status": "SELLING",
-   "updated_at": "2026-01-14T03:17:10Z",
-   "url": "https://m.bunjang.co.kr/products/300952390",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 380808418,
    "title": "아로마 TDX-18 전자드럼 가정용 전자드럼",
    "price": 300000,
@@ -569,5 +567,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:52:38+09:00"
+ "collected_at": "2026-12-17T06:52:32+09:00"
 }

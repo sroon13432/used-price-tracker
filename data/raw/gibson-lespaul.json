@@ -17,7 +17,7 @@
   "count": 15,
   "count_before_iqr": 15,
   "median": 2000000,
-  "mean": 2120000,
+  "mean": 2115333,
   "p25": 1500000,
   "p75": 2500000,
   "min": 1150000,
@@ -25,9 +25,20 @@
  },
  "listings": [
   {
+   "pid": 456964917,
+   "title": "깁슨 레스폴 BFG P-90 2018년식",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T22:08:00Z",
+   "url": "https://m.bunjang.co.kr/products/456964917",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461072301,
    "title": "깁슨 레스폴 트레디셔널 2013",
-   "price": 2200000,
+   "price": 2130000,
    "status": "SELLING",
    "updated_at": "2026-12-15T08:01:32Z",
    "url": "https://m.bunjang.co.kr/products/461072301",
@@ -47,24 +58,13 @@
    "condition": "중고"
   },
   {
-   "pid": 456964917,
-   "title": "깁슨 레스폴 BFG P-90 2018년식",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T00:27:36Z",
-   "url": "https://m.bunjang.co.kr/products/456964917",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460281905,
    "title": "1998 깁슨 레스폴 클래식 일렉기타",
    "price": 2000000,
    "status": "SELLING",
    "updated_at": "2026-12-14T06:37:36Z",
    "url": "https://m.bunjang.co.kr/products/460281905",
-   "favorites": 5,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -205,5 +205,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:36:02+09:00"
+ "collected_at": "2026-12-17T06:34:48+09:00"
 }

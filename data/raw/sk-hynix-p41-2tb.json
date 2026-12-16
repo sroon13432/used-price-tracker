@@ -8,9 +8,9 @@
  "search_totals": {
   "P41 2TB": 25,
   "SK하이닉스 P41": 36,
-  "하이닉스 플래티넘 P41": 4
+  "하이닉스 플래티넘 P41": 3
  },
- "fetched": 65,
+ "fetched": 64,
  "unique": 43,
  "kept": 11,
  "used_for_stats": 11,
@@ -21,13 +21,35 @@
   "count": 11,
   "count_before_iqr": 11,
   "median": 500000,
-  "mean": 498818,
+  "mean": 506091,
   "p25": 430000,
   "p75": 600000,
-  "min": 350000,
+  "min": 400000,
   "max": 619000
  },
  "listings": [
+  {
+   "pid": 461572656,
+   "title": "하이닉스 P41 2TB 판매합니다.",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T05:41:40Z",
+   "url": "https://m.bunjang.co.kr/products/461572656",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449603889,
+   "title": "SK하이닉스 Platinum P41 SSD 2TB",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T23:42:08Z",
+   "url": "https://m.bunjang.co.kr/products/449603889",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458804994,
    "title": "SK하이닉스 P41 2TB",
@@ -77,17 +99,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459479724,
-   "title": "삼성990pro 4tb/씨게이트 530 4tb, 2tb/하이닉스p41 2tb 등 상급 PCIe 4.0 NVMe SSD 판매",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T05:11:47Z",
-   "url": "https://m.bunjang.co.kr/products/459479724",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458583908,
    "title": "SK하이닉스 P41 Nvme 2TB 정품 사용시간 짧음",
    "price": 479000,
@@ -95,17 +106,6 @@
    "updated_at": "2026-12-08T05:47:28Z",
    "url": "https://m.bunjang.co.kr/products/458583908",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449603889,
-   "title": "SK하이닉스 Platinum P41 SSD 2TB",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T09:38:27Z",
-   "url": "https://m.bunjang.co.kr/products/449603889",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -158,5 +158,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:40:01+09:00"
+ "collected_at": "2026-12-17T05:38:44+09:00"
 }

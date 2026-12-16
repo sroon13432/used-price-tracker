@@ -5,27 +5,38 @@
   "애플워치 시리즈 3"
  ],
  "search_totals": {
-  "애플워치 3": 970,
-  "애플워치 시리즈 3": 46
+  "애플워치 3": 978,
+  "애플워치 시리즈 3": 48
  },
- "fetched": 166,
- "unique": 163,
- "kept": 20,
- "used_for_stats": 20,
+ "fetched": 168,
+ "unique": 166,
+ "kept": 21,
+ "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 143,
+ "dropped": 145,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
+  "count": 21,
+  "count_before_iqr": 21,
   "median": 60000,
-  "mean": 66150,
-  "p25": 49250,
-  "p75": 82000,
+  "mean": 65619,
+  "p25": 50500,
+  "p75": 79000,
   "min": 40000,
   "max": 110000
  },
  "listings": [
+  {
+   "pid": 461568512,
+   "title": "애플워치 시리즈 3 38mm",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T05:25:16Z",
+   "url": "https://m.bunjang.co.kr/products/461568512",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458049561,
    "title": "애플워치 시리즈3 실버",
@@ -255,5 +266,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:41:59+09:00"
+ "collected_at": "2026-12-17T06:38:35+09:00"
 }

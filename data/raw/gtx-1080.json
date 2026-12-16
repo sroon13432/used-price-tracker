@@ -5,49 +5,27 @@
   "GTX 1080 8GB"
  ],
  "search_totals": {
-  "GTX 1080": 65,
+  "GTX 1080": 63,
   "GTX 1080 8GB": 5
  },
- "fetched": 70,
- "unique": 63,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 68,
+ "unique": 62,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 56,
+ "dropped": 57,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 160000,
-  "mean": 164429,
-  "p25": 155000,
-  "p75": 180000,
+  "count": 5,
+  "median": 166000,
+  "mean": 168200,
+  "p25": 150000,
+  "p75": 185000,
   "min": 150000,
-  "max": 185000
+  "max": 185000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 461478718,
-   "title": "gtx1080 그래픽카드 (서멀재도포&점검완료) 작동잘됨",
-   "price": 155000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T19:40:44Z",
-   "url": "https://m.bunjang.co.kr/products/461478718",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461096049,
-   "title": "이엠텍 GTX1080 슈젯",
-   "price": 155000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T09:22:58Z",
-   "url": "https://m.bunjang.co.kr/products/461096049",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 452282289,
    "title": "조탁 GTX1080 8GB DDR5 그래픽카드",
@@ -55,7 +33,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T00:55:17Z",
    "url": "https://m.bunjang.co.kr/products/452282289",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:38:50+09:00"
+ "collected_at": "2026-12-17T06:38:35+09:00"
 }

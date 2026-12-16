@@ -4,24 +4,24 @@
   "마샬 스톡웰"
  ],
  "search_totals": {
-  "마샬 스톡웰": 8
+  "마샬 스톡웰": 9
  },
- "fetched": 8,
- "unique": 8,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 9,
+ "unique": 9,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 5,
-  "median": 150000,
-  "mean": 181400,
-  "p25": 130000,
-  "p75": 300000,
-  "min": 130000,
-  "max": 300000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 149000,
+  "mean": 169500,
+  "p25": 125000,
+  "p75": 209250,
+  "min": 110000,
+  "max": 300000
  },
  "listings": [
   {
@@ -29,7 +29,7 @@
    "title": "마샬 스톡웰 3 블루투스 스피커 미사용 제품",
    "price": 320000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T09:22:25Z",
+   "updated_at": "2026-12-16T14:46:50Z",
    "url": "https://m.bunjang.co.kr/products/458588865",
    "favorites": 1,
    "tags": [
@@ -38,13 +38,24 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 461544350,
+   "title": "마샬 스톡웰 1세대",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:38:08Z",
+   "url": "https://m.bunjang.co.kr/products/461544350",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460379889,
    "title": "마샬 스톡웰 III 블랙 블루투스 스피커",
    "price": 300000,
    "status": "SELLING",
    "updated_at": "2026-12-13T13:13:42Z",
    "url": "https://m.bunjang.co.kr/products/460379889",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T07:55:11Z",
    "url": "https://m.bunjang.co.kr/products/456943867",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:41:59+09:00"
+ "collected_at": "2026-12-17T06:38:35+09:00"
 }

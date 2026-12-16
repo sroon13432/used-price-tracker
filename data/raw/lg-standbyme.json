@@ -6,28 +6,61 @@
   "엘지 스탠바이미"
  ],
  "search_totals": {
-  "LG 스탠바이미": 57,
+  "LG 스탠바이미": 60,
   "스탠바이미 27": 23,
-  "엘지 스탠바이미": 57
+  "엘지 스탠바이미": 60
  },
- "fetched": 137,
- "unique": 58,
- "kept": 41,
- "used_for_stats": 29,
- "excluded_new": 12,
+ "fetched": 143,
+ "unique": 61,
+ "kept": 44,
+ "used_for_stats": 31,
+ "excluded_new": 13,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 29,
+  "count": 31,
+  "count_before_iqr": 31,
   "median": 850000,
-  "mean": 797414,
-  "p25": 575000,
-  "p75": 1065000,
+  "mean": 791129,
+  "p25": 560000,
+  "p75": 1050000,
   "min": 229000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 459741407,
+   "title": "LG 스탠바이미2 이동식 TV 악세사리 3종 포함",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T13:44:31Z",
+   "url": "https://m.bunjang.co.kr/products/459741407",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461023036,
+   "title": "LG 스탠바이미 2 27LX6TPGA",
+   "price": 940000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T13:20:00Z",
+   "url": "https://m.bunjang.co.kr/products/461023036",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461062357,
+   "title": "LG 스탠바이미 2 맥스 32인치 최고급형",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T04:33:10Z",
+   "url": "https://m.bunjang.co.kr/products/461062357",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461118826,
    "title": "LG 스탠바이미 2 27인치 미개봉 새상품",
@@ -42,17 +75,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 461062357,
-   "title": "LG 스탠바이미 2 맥스 32인치 최고급형",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T07:26:05Z",
-   "url": "https://m.bunjang.co.kr/products/461062357",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 101075640,
    "title": "[사은품]화이트 스탠바이미 스마트 구글 32 40 인치 FHD TV 티비",
    "price": 229000,
@@ -60,17 +82,6 @@
    "updated_at": "2026-12-15T06:40:09Z",
    "url": "https://m.bunjang.co.kr/products/101075640",
    "favorites": 328,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461023036,
-   "title": "LG 스탠바이미 2 27LX6TPGA",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T05:05:45Z",
-   "url": "https://m.bunjang.co.kr/products/461023036",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -86,13 +97,37 @@
    "condition": "중고"
   },
   {
-   "pid": 459741407,
-   "title": "LG 스탠바이미2 이동식 TV 악세사리 3종 포함",
+   "pid": 460953562,
+   "title": "LG 스탠바이미2 MAX 4K UHD 스마트 터치스크린(32인치) 미개봉 새상품 판매",
    "price": 1100000,
    "status": "SELLING",
-   "updated_at": "2026-12-11T23:28:48Z",
-   "url": "https://m.bunjang.co.kr/products/459741407",
-   "favorites": 0,
+   "updated_at": "2026-12-14T23:11:42Z",
+   "url": "https://m.bunjang.co.kr/products/460953562",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 450157149,
+   "title": "LG 스탠바이미",
+   "price": 560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T06:51:12Z",
+   "url": "https://m.bunjang.co.kr/products/450157149",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460001993,
+   "title": "LG 스탠바이미 2 Max 32인치 터치스크린 신형",
+   "price": 1150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T14:16:08Z",
+   "url": "https://m.bunjang.co.kr/products/460001993",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -233,7 +268,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-01T01:57:33Z",
    "url": "https://m.bunjang.co.kr/products/436185665",
-   "favorites": 34,
+   "favorites": 35,
    "tags": [
     "미개봉/새것"
    ],
@@ -507,5 +542,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:54:13+09:00"
+ "collected_at": "2026-12-17T05:58:44+09:00"
 }

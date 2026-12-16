@@ -5,27 +5,38 @@
   "아디다스 포럼 미드"
  ],
  "search_totals": {
-  "포럼 미드": 39,
-  "아디다스 포럼 미드": 39
+  "포럼 미드": 40,
+  "아디다스 포럼 미드": 40
  },
- "fetched": 78,
- "unique": 39,
- "kept": 21,
- "used_for_stats": 18,
+ "fetched": 80,
+ "unique": 40,
+ "kept": 22,
+ "used_for_stats": 19,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 18,
-  "count_before_iqr": 18,
+  "count": 19,
+  "count_before_iqr": 19,
   "median": 59000,
-  "mean": 65494,
+  "mean": 64416,
   "p25": 50000,
-  "p75": 81250,
+  "p75": 80000,
   "min": 40000,
   "max": 110000
  },
  "listings": [
+  {
+   "pid": 461691750,
+   "title": "아디다스 오리지널스 포럼 미드 265",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T12:33:54Z",
+   "url": "https://m.bunjang.co.kr/products/461691750",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 439952166,
    "title": "아디다스 포럼 미드. 미착.",
@@ -180,7 +191,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-21T08:32:07Z",
    "url": "https://m.bunjang.co.kr/products/350468094",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -264,5 +275,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T07:06:33+09:00"
+ "collected_at": "2026-12-17T07:01:46+09:00"
 }

@@ -6,34 +6,45 @@
   "제피러스 G14"
  ],
  "search_totals": {
-  "ROG 제피러스 G14": 3,
-  "ASUS G14": 53,
-  "제피러스 G14": 10
+  "ROG 제피러스 G14": 4,
+  "ASUS G14": 51,
+  "제피러스 G14": 11
  },
  "fetched": 66,
- "unique": 57,
- "kept": 5,
- "used_for_stats": 5,
+ "unique": 55,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 49,
  "stats": {
-  "count": 5,
-  "median": 850000,
-  "mean": 892000,
-  "p25": 700000,
-  "p75": 1180000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 875000,
+  "mean": 908333,
+  "p25": 797500,
+  "p75": 1042500,
   "min": 700000,
-  "max": 1180000,
-  "small_sample": true
+  "max": 1170000
  },
  "listings": [
   {
+   "pid": 461677042,
+   "title": "ASUS ROG 제피러스 G14 (R9-5900HS / RTX3060)",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T11:51:11Z",
+   "url": "https://m.bunjang.co.kr/products/461677042",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 412395829,
    "title": "아수스 노트북  제피러스 G14 RTX 3060",
-   "price": 1180000,
+   "price": 1170000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T10:56:12Z",
+   "updated_at": "2026-12-16T07:33:49Z",
    "url": "https://m.bunjang.co.kr/products/412395829",
    "favorites": 19,
    "tags": [],
@@ -46,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T12:50:58Z",
    "url": "https://m.bunjang.co.kr/products/459976610",
-   "favorites": 9,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -86,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T05:44:49+09:00"
+ "collected_at": "2026-12-17T05:49:11+09:00"
 }

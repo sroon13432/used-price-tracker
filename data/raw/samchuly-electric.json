@@ -16,8 +16,8 @@
  "stats": {
   "count": 46,
   "count_before_iqr": 46,
-  "median": 760000,
-  "mean": 755283,
+  "median": 736500,
+  "mean": 752891,
   "p25": 490000,
   "p75": 962500,
   "min": 250000,
@@ -25,11 +25,35 @@
  },
  "listings": [
   {
+   "pid": 443802576,
+   "title": "삼천리 전기자전거 팬텀",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T12:04:06Z",
+   "url": "https://m.bunjang.co.kr/products/443802576",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453235500,
+   "title": "(새상품)삼천리 전기자전거 팬텀 폴라리스 2.0 펄 화이트",
+   "price": 1415500,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T09:24:46Z",
+   "url": "https://m.bunjang.co.kr/products/453235500",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 422254762,
    "title": "삼천리 자전거 팬텀fs(전기자전거)(짐대 설치 가능 모델)",
    "price": 850000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T20:35:00Z",
+   "updated_at": "2026-12-16T08:35:00Z",
    "url": "https://m.bunjang.co.kr/products/422254762",
    "favorites": 22,
    "tags": [],
@@ -40,9 +64,9 @@
    "title": "삼천리 접이식 전기자전거 팬텀 폴라리스 2.0 2026년형 48V 20A 삼성 배터리",
    "price": 1150000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T02:20:09Z",
+   "updated_at": "2026-12-16T02:42:49Z",
    "url": "https://m.bunjang.co.kr/products/459461968",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "배터리효율"
    ],
@@ -55,35 +79,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T09:43:55Z",
    "url": "https://m.bunjang.co.kr/products/459544729",
-   "favorites": 1,
+   "favorites": 4,
    "tags": [
     "배터리효율"
    ],
    "condition": "중고"
-  },
-  {
-   "pid": 443802576,
-   "title": "삼천리 전기자전거 팬텀",
-   "price": 860000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T02:52:50Z",
-   "url": "https://m.bunjang.co.kr/products/443802576",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453235500,
-   "title": "(새상품)삼천리 전기자전거 팬텀 폴라리스 2.0 펄 화이트",
-   "price": 1415500,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T06:45:37Z",
-   "url": "https://m.bunjang.co.kr/products/453235500",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 458675260,
@@ -121,7 +121,7 @@
   {
    "pid": 455632192,
    "title": "삼천리전기자전거",
-   "price": 750000,
+   "price": 650000,
    "status": "SELLING",
    "updated_at": "2026-12-11T05:57:51Z",
    "url": "https://m.bunjang.co.kr/products/455632192",
@@ -248,7 +248,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T22:50:19Z",
    "url": "https://m.bunjang.co.kr/products/445312722",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -569,5 +569,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-16T06:33:05+09:00"
+ "collected_at": "2026-12-17T06:30:04+09:00"
 }
