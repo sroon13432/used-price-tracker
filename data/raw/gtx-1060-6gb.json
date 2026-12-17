@@ -8,22 +8,55 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 15,
- "used_for_stats": 15,
+ "kept": 16,
+ "used_for_stats": 16,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 105,
+ "dropped": 104,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
-  "median": 110000,
-  "mean": 107401,
-  "p25": 93000,
-  "p75": 117020,
-  "min": 84000,
+  "count": 16,
+  "count_before_iqr": 16,
+  "median": 107500,
+  "mean": 107939,
+  "p25": 100000,
+  "p75": 116265,
+  "min": 90000,
   "max": 133000
  },
  "listings": [
+  {
+   "pid": 461969485,
+   "title": "[1060 6G] 이엠텍 XENON GTX1060 STORM X Dual D5 6GB",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:20:37Z",
+   "url": "https://m.bunjang.co.kr/products/461969485",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455935644,
+   "title": "ZOTAC 지포스 GTX 1060 6GB 싱글팬 그래픽카드 정상작동",
+   "price": 93000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:36:35Z",
+   "url": "https://m.bunjang.co.kr/products/455935644",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460720201,
+   "title": "msi gtx 1060 6gb 팝니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:30:51Z",
+   "url": "https://m.bunjang.co.kr/products/460720201",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 420008366,
    "title": "이엠텍 GTX 1060 6gb 제트스트림",
@@ -42,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T08:48:06Z",
    "url": "https://m.bunjang.co.kr/products/461623082",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -54,28 +87,6 @@
    "updated_at": "2026-12-15T16:55:15Z",
    "url": "https://m.bunjang.co.kr/products/378010523",
    "favorites": 62,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455935644,
-   "title": "ZOTAC 지포스 GTX 1060 6GB 싱글팬 그래픽카드 정상작동",
-   "price": 93000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T18:31:10Z",
-   "url": "https://m.bunjang.co.kr/products/455935644",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460720201,
-   "title": "msi gtx 1060 6gb 팝니다",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T08:51:05Z",
-   "url": "https://m.bunjang.co.kr/products/460720201",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -126,7 +137,7 @@
   {
    "pid": 458457164,
    "title": "[정상작동] 조텍 지포스 GTX 1060 AMP! Edition SE 6GB (ZT-P10600F-10M)",
-   "price": 84000,
+   "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-07T16:55:36Z",
    "url": "https://m.bunjang.co.kr/products/458457164",
@@ -190,5 +201,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:38:35+09:00"
+ "collected_at": "2026-12-18T06:37:14+09:00"
 }

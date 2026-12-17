@@ -6,47 +6,71 @@
   "MacBook Pro 14 M1"
  ],
  "search_totals": {
-  "맥북 프로 14 M1 Pro": 407,
-  "맥북프로 14 M1프로": 406,
-  "MacBook Pro 14 M1": 407
+  "맥북 프로 14 M1 Pro": 403,
+  "맥북프로 14 M1프로": 402,
+  "MacBook Pro 14 M1": 403
  },
  "fetched": 360,
  "unique": 120,
- "kept": 31,
- "used_for_stats": 17,
+ "kept": 33,
+ "used_for_stats": 18,
  "excluded_new": 0,
- "excluded_variant": 14,
- "dropped": 89,
+ "excluded_variant": 15,
+ "dropped": 87,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
-  "median": 1190000,
-  "mean": 1185394,
-  "p25": 1060000,
+  "count": 18,
+  "count_before_iqr": 18,
+  "median": 1145000,
+  "mean": 1166761,
+  "p25": 1015000,
   "p75": 1400000,
   "min": 686700,
   "max": 1600000
  },
  "listings": [
   {
-   "pid": 458329530,
-   "title": "맥북프로 14인치 M1 512GB (16GB)실버",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T15:54:34Z",
-   "url": "https://m.bunjang.co.kr/products/458329530",
-   "favorites": 13,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
    "pid": 460689494,
    "title": "맥북 m1 프로 14인치(10코어 CPU 16코어 GPU / 16GB / 1TB)",
    "price": 1400000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T14:51:37Z",
+   "updated_at": "2026-12-17T06:52:12Z",
    "url": "https://m.bunjang.co.kr/products/460689494",
    "favorites": 2,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 427902390,
+   "title": "애플 맥북프로13 터치바 M1 CPU8코어 GPU8코어 램8GB SSD256GB 그레이 14",
+   "price": 686700,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:05:50Z",
+   "url": "https://m.bunjang.co.kr/products/427902390",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461797174,
+   "title": "맥북 프로 14인치 M1 Pro 16GB 1TB 배터리 94%",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:28:20Z",
+   "url": "https://m.bunjang.co.kr/products/461797174",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 458329530,
+   "title": "맥북프로 14인치 M1 512GB (16GB)실버",
+   "price": 930000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:56:46Z",
+   "url": "https://m.bunjang.co.kr/products/458329530",
+   "favorites": 16,
    "tags": [],
    "condition": "상위구성"
   },
@@ -57,7 +81,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T08:23:24Z",
    "url": "https://m.bunjang.co.kr/products/461616160",
-   "favorites": 2,
+   "favorites": 5,
    "tags": [],
    "condition": "상위구성"
   },
@@ -97,13 +121,24 @@
   {
    "pid": 450474486,
    "title": "[A급중고] 맥북 프로 14형 M1 Pro 16GB 1TB A2442 중고노트북",
-   "price": 1299000,
+   "price": 1290000,
    "status": "SELLING",
    "updated_at": "2026-12-15T02:35:28Z",
    "url": "https://m.bunjang.co.kr/products/450474486",
    "favorites": 15,
    "tags": [],
    "condition": "상위구성"
+  },
+  {
+   "pid": 457142708,
+   "title": "맥북프로 14인치 2021년 M1 Pro",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T00:51:22Z",
+   "url": "https://m.bunjang.co.kr/products/457142708",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 451762578,
@@ -123,7 +158,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T01:17:12Z",
    "url": "https://m.bunjang.co.kr/products/459141224",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "상위구성"
   },
@@ -137,17 +172,6 @@
    "favorites": 24,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 427902390,
-   "title": "애플 맥북프로13 터치바 M1 CPU8코어 GPU8코어 램8GB SSD256GB 그레이 14",
-   "price": 686700,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T01:53:34Z",
-   "url": "https://m.bunjang.co.kr/products/427902390",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 444031782,
@@ -378,5 +402,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:38:44+09:00"
+ "collected_at": "2026-12-18T05:41:23+09:00"
 }

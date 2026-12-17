@@ -7,27 +7,40 @@
  ],
  "search_totals": {
   "P41 2TB": 25,
-  "SK하이닉스 P41": 36,
-  "하이닉스 플래티넘 P41": 3
+  "SK하이닉스 P41": 35,
+  "하이닉스 플래티넘 P41": 4
  },
  "fetched": 64,
- "unique": 43,
- "kept": 11,
- "used_for_stats": 11,
+ "unique": 44,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 32,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 500000,
-  "mean": 506091,
-  "p25": 430000,
-  "p75": 600000,
-  "min": 400000,
-  "max": 619000
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 464500,
+  "mean": 476500,
+  "p25": 422500,
+  "p75": 527500,
+  "min": 350000,
+  "max": 609000
  },
  "listings": [
+  {
+   "pid": 461794215,
+   "title": "하이닉스 P41 2TB 풀박 팝니다.",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:12:49Z",
+   "url": "https://m.bunjang.co.kr/products/461794215",
+   "favorites": 1,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 461572656,
    "title": "하이닉스 P41 2TB 판매합니다.",
@@ -35,7 +48,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T05:41:40Z",
    "url": "https://m.bunjang.co.kr/products/461572656",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -73,29 +86,27 @@
    "condition": "중고"
   },
   {
-   "pid": 458757086,
-   "title": "[급처] SK하이닉스 SSD P41 2TB",
-   "price": 619000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T15:13:24Z",
-   "url": "https://m.bunjang.co.kr/products/458757086",
-   "favorites": 1,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460012350,
    "title": "[풀박]SK하이닉스 Platinum P41 SSD 2TB M.2 NVMe",
    "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-12-12T14:49:33Z",
    "url": "https://m.bunjang.co.kr/products/460012350",
-   "favorites": 6,
+   "favorites": 9,
    "tags": [
     "풀박스"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459479724,
+   "title": "삼성990pro 4tb/씨게이트 530 4tb, 2tb/하이닉스p41 2tb 등 상급 PCIe 4.0 NVMe SSD 판매",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T05:11:47Z",
+   "url": "https://m.bunjang.co.kr/products/459479724",
+   "favorites": 7,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -158,5 +169,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:38:44+09:00"
+ "collected_at": "2026-12-18T05:41:23+09:00"
 }

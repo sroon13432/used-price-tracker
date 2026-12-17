@@ -6,28 +6,39 @@
   "조위 XL2546K"
  ],
  "search_totals": {
-  "XL2546K": 7,
-  "벤큐 XL2546K": 6,
-  "조위 XL2546K": 1
+  "XL2546K": 8,
+  "벤큐 XL2546K": 7,
+  "조위 XL2546K": 2
  },
- "fetched": 14,
- "unique": 7,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 17,
+ "unique": 8,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 5,
+  "count": 6,
+  "count_before_iqr": 6,
   "median": 400000,
-  "mean": 428000,
-  "p25": 340000,
+  "mean": 423333,
+  "p25": 385000,
   "p75": 500000,
   "min": 340000,
-  "max": 500000,
-  "small_sample": true
+  "max": 500000
  },
  "listings": [
+  {
+   "pid": 462006178,
+   "title": "벤큐 ZOWIE XL-Series XL2546K 모니터",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T14:12:06Z",
+   "url": "https://m.bunjang.co.kr/products/462006178",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458178147,
    "title": "벤큐 xl2546k (상태S급)",
@@ -84,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:38:44+09:00"
+ "collected_at": "2026-12-18T05:41:23+09:00"
 }

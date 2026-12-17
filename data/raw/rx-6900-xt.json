@@ -8,54 +8,43 @@
   "RX 6900 XT": 209,
   "RX 6900 XT 16GB": 2
  },
- "fetched": 122,
- "unique": 115,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 109,
+ "unique": 103,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 111,
+ "dropped": 100,
  "stats": {
-  "count": 4,
-  "median": 605000,
-  "mean": 603750,
-  "p25": 550000,
+  "count": 3,
+  "median": 650000,
+  "mean": 635000,
+  "p25": 600000,
   "p75": 655000,
-  "min": 550000,
+  "min": 600000,
   "max": 655000,
   "small_sample": true
  },
  "listings": [
   {
-   "pid": 461563680,
-   "title": "asus tuf gaming rx6900xt",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:05:14Z",
-   "url": "https://m.bunjang.co.kr/products/461563680",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460786746,
-   "title": "RX6900xt 16gb tuf oc",
-   "price": 560000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T10:04:24Z",
-   "url": "https://m.bunjang.co.kr/products/460786746",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458952907,
    "title": "ASUS TUF RX 6900 XT 16GB 그래픽카드",
    "price": 655000,
    "status": "SELLING",
-   "updated_at": "2026-12-09T08:39:43Z",
+   "updated_at": "2026-12-17T08:43:22Z",
    "url": "https://m.bunjang.co.kr/products/458952907",
    "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461847631,
+   "title": "rx6900xt 16gb",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:23:19Z",
+   "url": "https://m.bunjang.co.kr/products/461847631",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -71,5 +60,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:08:16+09:00"
+ "collected_at": "2026-12-18T06:10:13+09:00"
 }

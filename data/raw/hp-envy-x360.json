@@ -4,22 +4,37 @@
   "HP 엔비 x360"
  ],
  "search_totals": {
-  "HP 엔비 x360": 0
+  "HP 엔비 x360": 1
  },
- "fetched": 0,
- "unique": 0,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 1,
+ "unique": 1,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 400000,
+  "mean": 400000,
+  "p25": 400000,
+  "p75": 400000,
+  "min": 400000,
+  "max": 400000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-17T06:08:16+09:00"
+ "listings": [
+  {
+   "pid": 462028410,
+   "title": "HP 엔비 x360 내츄럴 실버 15.6인치 노트북",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T15:46:30Z",
+   "url": "https://m.bunjang.co.kr/products/462028410",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-18T06:07:36+09:00"
 }

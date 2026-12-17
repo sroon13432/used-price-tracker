@@ -6,24 +6,24 @@
   "brompton c line"
  ],
  "search_totals": {
-  "브롬톤 C라인": 16,
+  "브롬톤 C라인": 17,
   "브롬톤 씨라인": 0,
-  "brompton c line": 16
+  "brompton c line": 17
  },
- "fetched": 32,
- "unique": 16,
- "kept": 10,
- "used_for_stats": 9,
+ "fetched": 34,
+ "unique": 17,
+ "kept": 11,
+ "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 2150000,
-  "mean": 2114444,
-  "p25": 1765000,
-  "p75": 2400000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 2175000,
+  "mean": 2123000,
+  "p25": 1882500,
+  "p75": 2350000,
   "min": 1500000,
   "max": 2800000
  },
@@ -33,9 +33,42 @@
    "title": "브롬톤C라인",
    "price": 2150000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T10:49:19Z",
+   "updated_at": "2026-12-17T11:44:15Z",
    "url": "https://m.bunjang.co.kr/products/441628290",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432067297,
+   "title": "2023 브롬톤 c라인 2단",
+   "price": 1530000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:57:51Z",
+   "url": "https://m.bunjang.co.kr/products/432067297",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 343678590,
+   "title": "브롬톤 c라인 로우락커 m6r 판매합니다",
+   "price": 2050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:20:37Z",
+   "url": "https://m.bunjang.co.kr/products/343678590",
+   "favorites": 38,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461786343,
+   "title": "브롬톤 C라인 6단 말차그린 판매",
+   "price": 2200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:20:32Z",
+   "url": "https://m.bunjang.co.kr/products/461786343",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -47,28 +80,6 @@
    "updated_at": "2026-12-16T03:36:29Z",
    "url": "https://m.bunjang.co.kr/products/382359499",
    "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 343678590,
-   "title": "브롬톤 c라인 로우락커 m6r 판매합니다",
-   "price": 2050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T01:58:38Z",
-   "url": "https://m.bunjang.co.kr/products/343678590",
-   "favorites": 38,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432067297,
-   "title": "2023 브롬톤 c라인 2단",
-   "price": 1530000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T23:37:50Z",
-   "url": "https://m.bunjang.co.kr/products/432067297",
-   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -141,5 +152,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:03:30+09:00"
+ "collected_at": "2026-12-18T06:00:55+09:00"
 }

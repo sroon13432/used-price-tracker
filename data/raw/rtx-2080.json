@@ -5,35 +5,46 @@
   "RTX 2080 8GB"
  ],
  "search_totals": {
-  "RTX 2080": 66,
+  "RTX 2080": 67,
   "RTX 2080 8GB": 4
  },
- "fetched": 70,
- "unique": 66,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 71,
+ "unique": 67,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 60,
  "stats": {
   "count": 6,
-  "count_before_iqr": 6,
-  "median": 307000,
-  "mean": 339833,
-  "p25": 258750,
-  "p75": 415000,
+  "count_before_iqr": 7,
+  "median": 272000,
+  "mean": 289833,
+  "p25": 255000,
+  "p75": 336250,
   "min": 240000,
-  "max": 550000
+  "max": 370000
  },
  "listings": [
   {
    "pid": 461081608,
    "title": "조탁 rtx 2080 8기가 그래픽카드 판매합니다. 상태 양호",
-   "price": 289000,
+   "price": 279000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T02:19:28Z",
+   "updated_at": "2026-12-17T05:27:39Z",
    "url": "https://m.bunjang.co.kr/products/461081608",
-   "favorites": 1,
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461772492,
+   "title": "팰릿 rtx 2080 oc",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T22:11:59Z",
+   "url": "https://m.bunjang.co.kr/products/461772492",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T05:19:30Z",
    "url": "https://m.bunjang.co.kr/products/459182232",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T12:38:36Z",
    "url": "https://m.bunjang.co.kr/products/428607030",
-   "favorites": 32,
+   "favorites": 33,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:08:16+09:00"
+ "collected_at": "2026-12-18T06:10:13+09:00"
 }

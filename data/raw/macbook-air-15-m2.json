@@ -9,31 +9,105 @@
  "fetched": 68,
  "unique": 68,
  "kept": 55,
- "used_for_stats": 26,
+ "used_for_stats": 27,
  "excluded_new": 2,
- "excluded_variant": 27,
+ "excluded_variant": 26,
  "dropped": 13,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 26,
-  "median": 999500,
-  "mean": 982385,
-  "p25": 897500,
-  "p75": 1062500,
+  "count": 27,
+  "count_before_iqr": 27,
+  "median": 999000,
+  "mean": 982333,
+  "p25": 900000,
+  "p75": 1060000,
   "min": 750000,
   "max": 1223000
  },
  "listings": [
   {
+   "pid": 457805629,
+   "title": "맥북 에어 m2 15인치 실버",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:25:00Z",
+   "url": "https://m.bunjang.co.kr/products/457805629",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461893253,
+   "title": "애플 맥북에어15 M2 CPU8코어 GPU10코어 램8GB SSD256GB 미드나이트",
+   "price": 981000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:17:24Z",
+   "url": "https://m.bunjang.co.kr/products/461893253",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 439734070,
    "title": "맥북 에어 15인치 M2 8GB 512GB 판매합니다.",
    "price": 970000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T11:03:02Z",
+   "updated_at": "2026-12-17T07:21:38Z",
    "url": "https://m.bunjang.co.kr/products/439734070",
    "favorites": 20,
    "tags": [],
    "condition": "상위구성"
+  },
+  {
+   "pid": 458240772,
+   "title": "맥북 에어 15인치 M2 (8GB / 512GB) 스페이스 그레이 풀박스",
+   "price": 855000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T06:07:12Z",
+   "url": "https://m.bunjang.co.kr/products/458240772",
+   "favorites": 10,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 447117753,
+   "title": "풀박스 ) 맥북 에어 15 M2 8GB 256GB 스타라이트",
+   "price": 810000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:33:38Z",
+   "url": "https://m.bunjang.co.kr/products/447117753",
+   "favorites": 11,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 426419821,
+   "title": "맥북에어 m2 15인치 풀박",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T03:33:40Z",
+   "url": "https://m.bunjang.co.kr/products/426419821",
+   "favorites": 13,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459010274,
+   "title": "맥북에어 15인치 M2 8GB/256GB 스타라이트 S급",
+   "price": 960000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:32:09Z",
+   "url": "https://m.bunjang.co.kr/products/459010274",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 459395841,
@@ -42,47 +116,22 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T08:33:18Z",
    "url": "https://m.bunjang.co.kr/products/459395841",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 457805629,
-   "title": "맥북 에어 m2 15인치 실버",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:25:00Z",
-   "url": "https://m.bunjang.co.kr/products/457805629",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461596823,
    "title": "맥북에어 15인치  M2 16gb 256g",
-   "price": 950000,
+   "price": 920000,
    "status": "SELLING",
    "updated_at": "2026-12-16T07:15:39Z",
    "url": "https://m.bunjang.co.kr/products/461596823",
    "favorites": 2,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 447117753,
-   "title": "풀박스 ) 맥북 에어 15 M2 8GB 256GB 스타라이트",
-   "price": 810000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:31:46Z",
-   "url": "https://m.bunjang.co.kr/products/447117753",
-   "favorites": 11,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
   },
   {
    "pid": 442894561,
@@ -104,29 +153,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T00:01:56Z",
    "url": "https://m.bunjang.co.kr/products/459834555",
-   "favorites": 4,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 459010274,
-   "title": "맥북에어 15인치 M2 8GB/256GB 스타라이트 S급",
-   "price": 960000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T22:26:31Z",
-   "url": "https://m.bunjang.co.kr/products/459010274",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451770009,
-   "title": "맥북 에어 m2 15인치 16GB RAM 256GB SSD",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T15:30:06Z",
-   "url": "https://m.bunjang.co.kr/products/451770009",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "상위구성"
   },
@@ -146,7 +173,7 @@
   {
    "pid": 461026961,
    "title": "애플 맥북 에어 15인치 M2 8gb 512gb",
-   "price": 1100000,
+   "price": 990000,
    "status": "SELLING",
    "updated_at": "2026-12-15T05:21:41Z",
    "url": "https://m.bunjang.co.kr/products/461026961",
@@ -161,25 +188,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T02:36:39Z",
    "url": "https://m.bunjang.co.kr/products/459472460",
-   "favorites": 5,
+   "favorites": 7,
    "tags": [
     "배터리효율"
    ],
    "condition": "중고"
-  },
-  {
-   "pid": 458240772,
-   "title": "맥북 에어 15인치 M2 (8GB / 512GB) 스페이스 그레이 풀박스",
-   "price": 855000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T01:28:17Z",
-   "url": "https://m.bunjang.co.kr/products/458240772",
-   "favorites": 10,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "상위구성"
   },
   {
    "pid": 460877148,
@@ -239,19 +252,6 @@
    "favorites": 3,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 426419821,
-   "title": "맥북에어 m2 15인치 풀박",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:03:10Z",
-   "url": "https://m.bunjang.co.kr/products/426419821",
-   "favorites": 13,
-   "tags": [
-    "풀박스"
-   ],
-   "condition": "중고"
   },
   {
    "pid": 439606586,
@@ -362,7 +362,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-22T19:59:32Z",
    "url": "https://m.bunjang.co.kr/products/442286944",
-   "favorites": 37,
+   "favorites": 36,
    "tags": [],
    "condition": "상위구성"
   },
@@ -668,5 +668,5 @@
    "condition": "상위구성"
   }
  ],
- "collected_at": "2026-12-17T06:08:16+09:00"
+ "collected_at": "2026-12-18T06:07:36+09:00"
 }

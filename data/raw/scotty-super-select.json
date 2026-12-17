@@ -5,27 +5,38 @@
   "스카티 카메론 슈퍼 셀렉트"
  ],
  "search_totals": {
-  "슈퍼 셀렉트": 46,
-  "스카티 카메론 슈퍼 셀렉트": 27
+  "슈퍼 셀렉트": 47,
+  "스카티 카메론 슈퍼 셀렉트": 28
  },
- "fetched": 73,
- "unique": 44,
- "kept": 21,
- "used_for_stats": 21,
+ "fetched": 75,
+ "unique": 45,
+ "kept": 22,
+ "used_for_stats": 22,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 23,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 21,
+  "count": 21,
+  "count_before_iqr": 22,
   "median": 420000,
-  "mean": 423600,
-  "p25": 357500,
-  "p75": 487500,
+  "mean": 422476,
+  "p25": 365000,
+  "p75": 485000,
   "min": 310000,
   "max": 550000
  },
  "listings": [
+  {
+   "pid": 461848497,
+   "title": "스카티카메론 슈퍼 셀렉트 NEWPORT 2 퍼터",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:26:44Z",
+   "url": "https://m.bunjang.co.kr/products/461848497",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460210086,
    "title": "스카티카메론 슈퍼셀렉트 뉴포트2 퍼터 (거의 새것)",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T04:37:20Z",
    "url": "https://m.bunjang.co.kr/products/460210086",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -258,5 +269,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:47:54+09:00"
+ "collected_at": "2026-12-18T06:47:01+09:00"
 }

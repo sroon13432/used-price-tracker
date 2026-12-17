@@ -10,22 +10,36 @@
  },
  "fetched": 32,
  "unique": 25,
- "kept": 5,
- "used_for_stats": 5,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 19,
  "stats": {
-  "count": 5,
-  "median": 965000,
-  "mean": 1055000,
-  "p25": 780000,
-  "p75": 1650000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 972500,
+  "mean": 1179167,
+  "p25": 870000,
+  "p75": 1687500,
   "min": 780000,
-  "max": 1650000,
-  "small_sample": true
+  "max": 1800000
  },
  "listings": [
+  {
+   "pid": 461942026,
+   "title": "소니 85mm F1.4 GM II 팔오금2 정품 풀박스 (SEL85F14GM2)",
+   "price": 1800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:06:11Z",
+   "url": "https://m.bunjang.co.kr/products/461942026",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 459887121,
    "title": "소니 FE 85mm F1.4 GM II (85GM2) 소니 85GM2 판매합니다.",
@@ -82,5 +96,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T07:01:46+09:00"
+ "collected_at": "2026-12-18T06:56:48+09:00"
 }

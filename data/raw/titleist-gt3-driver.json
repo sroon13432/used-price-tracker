@@ -5,27 +5,38 @@
   "타이틀리스트 GT3 드라이버"
  ],
  "search_totals": {
-  "타이틀리스트 GT3": 179,
+  "타이틀리스트 GT3": 180,
   "타이틀리스트 GT3 드라이버": 97
  },
- "fetched": 204,
- "unique": 140,
- "kept": 56,
- "used_for_stats": 53,
+ "fetched": 217,
+ "unique": 146,
+ "kept": 59,
+ "used_for_stats": 56,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 84,
+ "dropped": 87,
  "stats": {
-  "count": 52,
-  "count_before_iqr": 53,
-  "median": 495000,
-  "mean": 520615,
+  "count": 54,
+  "count_before_iqr": 56,
+  "median": 497500,
+  "mean": 528185,
   "p25": 440000,
-  "p75": 600000,
+  "p75": 605000,
   "min": 300000,
-  "max": 746000
+  "max": 800000
  },
  "listings": [
+  {
+   "pid": 461829777,
+   "title": "A1545 타이틀리스트 GT3 10도 텐세이 1K 블랙 65 FLEX-S",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:05:17Z",
+   "url": "https://m.bunjang.co.kr/products/461829777",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 453780197,
    "title": "타이틀리스트 GT3 드라이버 9도 미츠비시 1K 블랙",
@@ -77,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T11:19:39Z",
    "url": "https://m.bunjang.co.kr/products/459297466",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T11:05:15Z",
    "url": "https://m.bunjang.co.kr/products/458685745",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -533,6 +544,17 @@
    "condition": "중고"
   },
   {
+   "pid": 348776673,
+   "title": "타이틀리스트 GT3 헤드산키 익스플로러 샤프트그립무료장착",
+   "price": 998000,
+   "status": "SELLING",
+   "updated_at": "2026-09-03T00:28:00Z",
+   "url": "https://m.bunjang.co.kr/products/348776673",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 422701941,
    "title": "타이틀리스트 GT3 VF 6 FLEX S",
    "price": 600000,
@@ -625,6 +647,17 @@
    "condition": "중고"
   },
   {
+   "pid": 398549708,
+   "title": "타이틀리스트 GT3 (10도)",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-03-31T11:07:31Z",
+   "url": "https://m.bunjang.co.kr/products/398549708",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 394533224,
    "title": "타이틀리스트 GT3 10도 드라이버 헤드 커 2026030616121",
    "price": 600000,
@@ -649,5 +682,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-17T06:30:04+09:00"
+ "collected_at": "2026-12-18T06:27:27+09:00"
 }

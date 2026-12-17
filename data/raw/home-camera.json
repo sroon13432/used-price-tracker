@@ -5,27 +5,51 @@
   "홈캠 CCTV"
  ],
  "search_totals": {
-  "홈캠": 152,
+  "홈캠": 154,
   "홈캠 CCTV": 24
  },
  "fetched": 144,
  "unique": 125,
- "kept": 28,
- "used_for_stats": 19,
+ "kept": 29,
+ "used_for_stats": 20,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 97,
+ "dropped": 96,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
-  "median": 66000,
-  "mean": 72663,
-  "p25": 50000,
-  "p75": 90000,
+  "count": 18,
+  "count_before_iqr": 20,
+  "median": 57000,
+  "mean": 63367,
+  "p25": 49775,
+  "p75": 70000,
   "min": 40000,
-  "max": 150000
+  "max": 100000
  },
  "listings": [
+  {
+   "pid": 462023375,
+   "title": "다후아 HERO H5D-5F ai 듀얼렌즈 홈캠 팝니다",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T15:19:58Z",
+   "url": "https://m.bunjang.co.kr/products/462023375",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 373261744,
+   "title": "미개봉)아이오트 S7 가정용 무선 CCTV (화이트)",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:43:06Z",
+   "url": "https://m.bunjang.co.kr/products/373261744",
+   "favorites": 19,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 442444000,
    "title": "타포 홈캠 tapo c200+128gb",
@@ -58,19 +82,6 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 373261744,
-   "title": "미개봉)아이오트 S7 가정용 무선 CCTV (화이트)",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T02:33:00Z",
-   "url": "https://m.bunjang.co.kr/products/373261744",
-   "favorites": 19,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 460824097,
@@ -355,5 +366,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:47:54+09:00"
+ "collected_at": "2026-12-18T06:42:08+09:00"
 }

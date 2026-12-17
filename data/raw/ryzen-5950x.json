@@ -5,23 +5,49 @@
   "라이젠 9 5950X"
  ],
  "search_totals": {
-  "라이젠 5950X": 9,
-  "라이젠 9 5950X": 9
+  "라이젠 5950X": 10,
+  "라이젠 9 5950X": 10
  },
- "fetched": 18,
- "unique": 9,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 20,
+ "unique": 10,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 9,
+ "dropped": 8,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 2,
+  "median": 524000,
+  "mean": 524000,
+  "p25": 450000,
+  "p75": 598000,
+  "min": 450000,
+  "max": 598000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-17T06:12:50+09:00"
+ "listings": [
+  {
+   "pid": 461999880,
+   "title": "AMD 라이젠 9 5950X CPU",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T13:51:27Z",
+   "url": "https://m.bunjang.co.kr/products/461999880",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461860940,
+   "title": "AMD 라이젠 5950X + ASUS ROG STRIX B550-A GAMING + 공냉쿨러 판매",
+   "price": 598000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T06:17:48Z",
+   "url": "https://m.bunjang.co.kr/products/461860940",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-18T06:10:13+09:00"
 }

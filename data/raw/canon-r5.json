@@ -6,28 +6,39 @@
   "R5 바디"
  ],
  "search_totals": {
-  "캐논 R5": 897,
-  "EOS R5": 344,
-  "R5 바디": 210
+  "캐논 R5": 905,
+  "EOS R5": 349,
+  "R5 바디": 212
  },
  "fetched": 360,
- "unique": 277,
- "kept": 14,
- "used_for_stats": 14,
+ "unique": 275,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 263,
+ "dropped": 262,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
-  "median": 2425000,
-  "mean": 2481214,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 2400000,
+  "mean": 2479769,
   "p25": 2300000,
-  "p75": 2755000,
+  "p75": 2770000,
   "min": 1870000,
   "max": 2900000
  },
  "listings": [
+  {
+   "pid": 451895133,
+   "title": "소니 A7R5 바디",
+   "price": 2900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:59:36Z",
+   "url": "https://m.bunjang.co.kr/products/451895133",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458234770,
    "title": "캐논 EOS R5 미러리스 풀프레임 바디",
@@ -35,29 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T19:01:12Z",
    "url": "https://m.bunjang.co.kr/products/458234770",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451895133,
-   "title": "소니 A7R5 바디",
-   "price": 2900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:42:18Z",
-   "url": "https://m.bunjang.co.kr/products/451895133",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461054763,
-   "title": "캐논 r5 결제창",
-   "price": 2500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T06:58:38Z",
-   "url": "https://m.bunjang.co.kr/products/461054763",
-   "favorites": 0,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -160,7 +149,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-07T02:52:40Z",
    "url": "https://m.bunjang.co.kr/products/437966825",
-   "favorites": 27,
+   "favorites": 28,
    "tags": [],
    "condition": "중고"
   },
@@ -189,5 +178,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:49:11+09:00"
+ "collected_at": "2026-12-18T05:49:37+09:00"
 }

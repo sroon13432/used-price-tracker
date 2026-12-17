@@ -5,23 +5,49 @@
   "에어팟 1세대"
  ],
  "search_totals": {
-  "에어팟 1": 3096,
-  "에어팟 1세대": 1290
+  "에어팟 1": 3078,
+  "에어팟 1세대": 1284
  },
  "fetched": 240,
  "unique": 238,
- "kept": 0,
- "used_for_stats": 0,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 238,
+ "dropped": 236,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 2,
+  "median": 62000,
+  "mean": 62000,
+  "p25": 54000,
+  "p75": 70000,
+  "min": 54000,
+  "max": 70000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-17T07:01:46+09:00"
+ "listings": [
+  {
+   "pid": 461979793,
+   "title": "에어팟 1세대",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:50:20Z",
+   "url": "https://m.bunjang.co.kr/products/461979793",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 316465414,
+   "title": "에어팟 1세대",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:07:58Z",
+   "url": "https://m.bunjang.co.kr/products/316465414",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-18T07:01:42+09:00"
 }

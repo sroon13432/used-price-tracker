@@ -6,22 +6,22 @@
   "giant scr 2"
  ],
  "search_totals": {
-  "자이언트 SCR2": 52,
-  "자이언트 SCR 2": 52,
-  "giant scr 2": 52
+  "자이언트 SCR2": 51,
+  "자이언트 SCR 2": 51,
+  "giant scr 2": 51
  },
- "fetched": 156,
- "unique": 52,
- "kept": 39,
- "used_for_stats": 38,
+ "fetched": 153,
+ "unique": 51,
+ "kept": 38,
+ "used_for_stats": 37,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 13,
  "stats": {
-  "count": 38,
-  "count_before_iqr": 38,
+  "count": 37,
+  "count_before_iqr": 37,
   "median": 250000,
-  "mean": 263921,
+  "mean": 267000,
   "p25": 200000,
   "p75": 330000,
   "min": 90000,
@@ -33,9 +33,20 @@
    "title": "자이언트 scr2 로드자전거",
    "price": 300000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T09:07:34Z",
+   "updated_at": "2026-12-17T12:51:30Z",
    "url": "https://m.bunjang.co.kr/products/388574410",
    "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458541925,
+   "title": "2019 자이언트 SCR 2 로드바이크 팝니다",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:46:13Z",
+   "url": "https://m.bunjang.co.kr/products/458541925",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -130,17 +141,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458541925,
-   "title": "2019 자이언트 SCR 2 로드바이크 팝니다",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T07:07:13Z",
-   "url": "https://m.bunjang.co.kr/products/458541925",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457645776,
    "title": "자이언트 SCR2 로드자전거 (M) / 최근 정비 완료 / 풀옵션",
    "price": 265000,
@@ -149,19 +149,6 @@
    "url": "https://m.bunjang.co.kr/products/457645776",
    "favorites": 2,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 334952613,
-   "title": "자이언트 scr2 2016년식 급처",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T17:00:22Z",
-   "url": "https://m.bunjang.co.kr/products/334952613",
-   "favorites": 6,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -371,7 +358,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-07T12:19:58Z",
    "url": "https://m.bunjang.co.kr/products/398481285",
-   "favorites": 24,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -464,5 +451,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:03:30+09:00"
+ "collected_at": "2026-12-18T06:00:55+09:00"
 }

@@ -7,27 +7,38 @@
  ],
  "search_totals": {
   "GTX 1080 Ti": 23,
-  "1080ti": 29,
-  "지포스 1080 Ti": 5
+  "1080ti": 28,
+  "지포스 1080 Ti": 6
  },
  "fetched": 57,
- "unique": 40,
- "kept": 18,
- "used_for_stats": 18,
+ "unique": 39,
+ "kept": 17,
+ "used_for_stats": 17,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 22,
  "stats": {
   "count": 13,
-  "count_before_iqr": 18,
+  "count_before_iqr": 17,
   "median": 200000,
-  "mean": 200154,
-  "p25": 192500,
+  "mean": 202538,
+  "p25": 196500,
   "p75": 210000,
-  "min": 179000,
+  "min": 180000,
   "max": 220000
  },
  "listings": [
+  {
+   "pid": 461969613,
+   "title": "[1080Ti] EVGA 지포스 GTX1080 Ti SC2 GAMING D5X 11GB",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:21:00Z",
+   "url": "https://m.bunjang.co.kr/products/461969613",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461652841,
    "title": "기가바이트 AORUS GTX 1080 Ti 11G 블랙",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T10:33:27Z",
    "url": "https://m.bunjang.co.kr/products/461652841",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -46,18 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T09:42:03Z",
    "url": "https://m.bunjang.co.kr/products/461638181",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461628374,
-   "title": "1080ti",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T09:06:54Z",
-   "url": "https://m.bunjang.co.kr/products/461628374",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T08:22:38Z",
    "url": "https://m.bunjang.co.kr/products/461615914",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -106,24 +106,13 @@
    "condition": "중고"
   },
   {
-   "pid": 459941623,
-   "title": "gtx1080ti 화이트 팝니다",
-   "price": 179000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T01:14:01Z",
-   "url": "https://m.bunjang.co.kr/products/459941623",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459510076,
    "title": "조탁 GTX1080Ti 11G SLI 듀얼 그래픽 카드",
    "price": 430000,
    "status": "SELLING",
    "updated_at": "2026-12-11T07:01:06Z",
    "url": "https://m.bunjang.co.kr/products/459510076",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -156,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-30T16:39:15Z",
    "url": "https://m.bunjang.co.kr/products/444653714",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -227,5 +216,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:53:57+09:00"
+ "collected_at": "2026-12-18T05:53:15+09:00"
 }

@@ -5,27 +5,38 @@
   "후지논 23mm F1.4"
  ],
  "search_totals": {
-  "후지 23mm 1.4": 18,
+  "후지 23mm 1.4": 19,
   "후지논 23mm F1.4": 0
  },
- "fetched": 18,
- "unique": 18,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 19,
+ "unique": 19,
+ "kept": 8,
+ "used_for_stats": 7,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 443500,
-  "mean": 461167,
-  "p25": 375000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 450000,
+  "mean": 459571,
+  "p25": 410000,
   "p75": 600000,
   "min": 270000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 462000128,
+   "title": "후지필름 xf23mm F1.4 렌즈",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T13:52:15Z",
+   "url": "https://m.bunjang.co.kr/products/462000128",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 178409997,
    "title": "후지 xf23mm f1.4 xf 23.4 xf 23mm f1.4",
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-22T02:33:10Z",
    "url": "https://m.bunjang.co.kr/products/451212165",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -106,5 +117,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-17T06:16:41+09:00"
+ "collected_at": "2026-12-18T06:12:41+09:00"
 }

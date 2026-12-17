@@ -9,27 +9,62 @@
  "fetched": 36,
  "unique": 36,
  "kept": 25,
- "used_for_stats": 24,
- "excluded_new": 1,
+ "used_for_stats": 23,
+ "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 24,
-  "count_before_iqr": 24,
-  "median": 675000,
-  "mean": 686854,
-  "p25": 512500,
-  "p75": 845000,
+  "count": 23,
+  "count_before_iqr": 23,
+  "median": 650000,
+  "mean": 684109,
+  "p25": 500000,
+  "p75": 850000,
   "min": 365000,
   "max": 1100000
  },
  "listings": [
   {
+   "pid": 298727524,
+   "title": "캐나다구스 랭포드 95",
+   "price": 365000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:09:32Z",
+   "url": "https://m.bunjang.co.kr/products/298727524",
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455874494,
+   "title": "캐나다구스 랭포드 패딩 파카 그라파이트 퓨전핏 L 100~105",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:03:49Z",
+   "url": "https://m.bunjang.co.kr/products/455874494",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461836302,
+   "title": "캐나다구스 랭포드 파카 XL 퓨전핏 완전새제품",
+   "price": 740000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:34:59Z",
+   "url": "https://m.bunjang.co.kr/products/461836302",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 461739493,
    "title": "캐나다구스 / 랭포드 퓨전핏 블랙 / XL",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T15:06:20Z",
+   "updated_at": "2026-12-16T23:24:50Z",
    "url": "https://m.bunjang.co.kr/products/461739493",
    "favorites": 0,
    "tags": [],
@@ -58,17 +93,6 @@
    "condition": "중고"
   },
   {
-   "pid": 455874494,
-   "title": "캐나다구스 랭포드 패딩 파카 그라파이트 퓨전핏 L 100~105",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T09:15:32Z",
-   "url": "https://m.bunjang.co.kr/products/455874494",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 432342239,
    "title": "캐나다구스 랭포드파카 L",
    "price": 500000,
@@ -76,17 +100,6 @@
    "updated_at": "2026-12-14T15:17:46Z",
    "url": "https://m.bunjang.co.kr/products/432342239",
    "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 298727524,
-   "title": "캐나다구스 랭포드 95",
-   "price": 365000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:01:18Z",
-   "url": "https://m.bunjang.co.kr/products/298727524",
-   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -110,19 +123,6 @@
    "url": "https://m.bunjang.co.kr/products/316662469",
    "favorites": 11,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456894910,
-   "title": "캐나다구스 랭포드 블랙 인터핏 L 급처",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T14:39:09Z",
-   "url": "https://m.bunjang.co.kr/products/456894910",
-   "favorites": 8,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -304,5 +304,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:25:19+09:00"
+ "collected_at": "2026-12-18T06:27:27+09:00"
 }

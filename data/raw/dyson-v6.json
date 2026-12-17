@@ -5,25 +5,25 @@
   "다이슨 V6 무선청소기"
  ],
  "search_totals": {
-  "다이슨 V6": 102,
-  "다이슨 V6 무선청소기": 41
+  "다이슨 V6": 107,
+  "다이슨 V6 무선청소기": 42
  },
- "fetched": 143,
- "unique": 102,
+ "fetched": 149,
+ "unique": 107,
  "kept": 11,
  "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 91,
+ "dropped": 96,
  "stats": {
-  "count": 11,
+  "count": 10,
   "count_before_iqr": 11,
-  "median": 65000,
-  "mean": 64545,
-  "p25": 50000,
+  "median": 67500,
+  "mean": 64900,
+  "p25": 57500,
   "p75": 72000,
-  "min": 40000,
-  "max": 96000
+  "min": 50000,
+  "max": 75000
  },
  "listings": [
   {
@@ -31,9 +31,20 @@
    "title": "dyson V6 다이슨 무선청소기 세트",
    "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T15:07:17Z",
+   "updated_at": "2026-12-17T16:39:23Z",
    "url": "https://m.bunjang.co.kr/products/458860802",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461920579,
+   "title": "다이슨 V6 무선청소기",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:56:44Z",
+   "url": "https://m.bunjang.co.kr/products/461920579",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +53,7 @@
    "title": "Dyson V6 다이슨 무선청소기세트",
    "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T15:07:10Z",
+   "updated_at": "2026-12-17T04:51:24Z",
    "url": "https://m.bunjang.co.kr/products/457926551",
    "favorites": 0,
    "tags": [],
@@ -117,17 +128,6 @@
    "condition": "중고"
   },
   {
-   "pid": 407646850,
-   "title": "다이슨청소기V6",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-05-12T09:48:24Z",
-   "url": "https://m.bunjang.co.kr/products/407646850",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 379531444,
    "title": "다이슨 V6 헤파필터",
    "price": 70000,
@@ -150,5 +150,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:16:41+09:00"
+ "collected_at": "2026-12-18T06:17:40+09:00"
 }

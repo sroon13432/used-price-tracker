@@ -5,38 +5,27 @@
   "i5 10400F"
  ],
  "search_totals": {
-  "10400F": 543,
-  "i5 10400F": 276
+  "10400F": 547,
+  "i5 10400F": 278
  },
  "fetched": 240,
- "unique": 130,
- "kept": 6,
- "used_for_stats": 6,
+ "unique": 126,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 124,
+ "dropped": 121,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 140000,
-  "mean": 147833,
-  "p25": 113750,
-  "p75": 194500,
-  "min": 95000,
-  "max": 199000
+  "count": 5,
+  "median": 150000,
+  "mean": 158400,
+  "p25": 120000,
+  "p75": 199000,
+  "min": 120000,
+  "max": 199000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 460017837,
-   "title": "인텔 코어 i5-10400F CPU",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:58:07Z",
-   "url": "https://m.bunjang.co.kr/products/460017837",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 456174334,
    "title": "i5-10400F + MSI B460M 박격포 WIFI + 쿨러 세트",
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:53:57+09:00"
+ "collected_at": "2026-12-18T05:53:15+09:00"
 }

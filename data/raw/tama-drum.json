@@ -10,33 +10,22 @@
  },
  "fetched": 13,
  "unique": 11,
- "kept": 5,
- "used_for_stats": 4,
+ "kept": 4,
+ "used_for_stats": 3,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 7,
  "stats": {
-  "count": 4,
-  "median": 900000,
-  "mean": 1050000,
-  "p25": 300000,
+  "count": 3,
+  "median": 950000,
+  "mean": 1300000,
+  "p25": 850000,
   "p75": 2100000,
-  "min": 300000,
+  "min": 850000,
   "max": 2100000,
   "small_sample": true
  },
  "listings": [
-  {
-   "pid": 457927775,
-   "title": "타마 스타클래식(TAMA Starclassic) 일제(Made in Japan) 구형 스네어드럼",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T10:05:44Z",
-   "url": "https://m.bunjang.co.kr/products/457927775",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 451464396,
    "title": "타마 메탈리카 라스울리히 시그니쳐 3미리 다이아몬드 플레이트 스틸 스네어드럼",
@@ -84,5 +73,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:34:48+09:00"
+ "collected_at": "2026-12-18T06:32:21+09:00"
 }

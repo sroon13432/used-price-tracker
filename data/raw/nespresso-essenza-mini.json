@@ -10,17 +10,17 @@
  },
  "fetched": 49,
  "unique": 32,
- "kept": 13,
- "used_for_stats": 12,
+ "kept": 14,
+ "used_for_stats": 13,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 19,
+ "dropped": 18,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 93000,
-  "mean": 90458,
-  "p25": 73375,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 90000,
+  "mean": 90115,
+  "p25": 77250,
   "p75": 100000,
   "min": 60000,
   "max": 130000
@@ -71,6 +71,17 @@
     "풀박스",
     "박스있음"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 440507176,
+   "title": "네스프레소 에센자 미니 C30 캡슐커피머신 블랙-002",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T15:49:55Z",
+   "url": "https://m.bunjang.co.kr/products/440507176",
+   "favorites": 6,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -175,5 +186,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-17T06:20:56+09:00"
+ "collected_at": "2026-12-18T06:17:40+09:00"
 }

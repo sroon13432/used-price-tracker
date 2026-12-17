@@ -4,22 +4,22 @@
   "시티즌 프로마스터"
  ],
  "search_totals": {
-  "시티즌 프로마스터": 29
+  "시티즌 프로마스터": 33
  },
- "fetched": 29,
- "unique": 29,
- "kept": 20,
- "used_for_stats": 19,
+ "fetched": 33,
+ "unique": 33,
+ "kept": 22,
+ "used_for_stats": 21,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 9,
+ "dropped": 11,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
-  "median": 295000,
-  "mean": 311774,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 300000,
+  "mean": 313033,
   "p25": 235000,
-  "p75": 390000,
+  "p75": 374850,
   "min": 140000,
   "max": 480000
  },
@@ -29,9 +29,31 @@
    "title": "시티즌 에코드라이브 프로마스터 다이버워치 CA0711-80H",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T15:07:24Z",
+   "updated_at": "2026-12-17T15:00:53Z",
    "url": "https://m.bunjang.co.kr/products/394103152",
    "favorites": 42,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462002940,
+   "title": "시티즌 에코드라이브 프로마스터 다이버 신형(BN-0265)",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T14:01:07Z",
+   "url": "https://m.bunjang.co.kr/products/462002940",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436126976,
+   "title": "시티즌 프로마스터 gmt 파일럿 에코드라이브",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:35:02Z",
+   "url": "https://m.bunjang.co.kr/products/436126976",
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -75,7 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T08:30:23Z",
    "url": "https://m.bunjang.co.kr/products/448926755",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [
     "미개봉/새것"
    ],
@@ -89,17 +111,6 @@
    "updated_at": "2026-12-14T04:57:57Z",
    "url": "https://m.bunjang.co.kr/products/460635036",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436126976,
-   "title": "시티즌 프로마스터 gmt 파일럿 에코드라이브",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T10:37:54Z",
-   "url": "https://m.bunjang.co.kr/products/436126976",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -155,6 +166,17 @@
    "updated_at": "2026-12-01T05:09:41Z",
    "url": "https://m.bunjang.co.kr/products/439152514",
    "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455195900,
+   "title": "시티즌 에코드라이브 프로마스터 카키색 시계 카키",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T10:23:52Z",
+   "url": "https://m.bunjang.co.kr/products/455195900",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -249,5 +271,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:52:32+09:00"
+ "collected_at": "2026-12-18T06:51:55+09:00"
 }

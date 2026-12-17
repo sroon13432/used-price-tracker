@@ -5,25 +5,25 @@
   "티쏘 르로크 클래식"
  ],
  "search_totals": {
-  "티쏘 클래식": 29,
+  "티쏘 클래식": 28,
   "티쏘 르로크 클래식": 0
  },
- "fetched": 29,
- "unique": 29,
- "kept": 28,
- "used_for_stats": 25,
+ "fetched": 28,
+ "unique": 28,
+ "kept": 27,
+ "used_for_stats": 24,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 25,
-  "median": 190000,
-  "mean": 274320,
-  "p25": 150000,
-  "p75": 350000,
+  "count": 22,
+  "count_before_iqr": 24,
+  "median": 182500,
+  "mean": 229000,
+  "p25": 147500,
+  "p75": 296250,
   "min": 128000,
-  "max": 630000
+  "max": 540000
  },
  "listings": [
   {
@@ -31,9 +31,20 @@
    "title": "티쏘 크로노 클래식 블루 다이얼 메탈 시계 팝니다",
    "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T14:57:56Z",
+   "updated_at": "2026-12-17T07:41:16Z",
    "url": "https://m.bunjang.co.kr/products/456175743",
    "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449564222,
+   "title": "티쏘 크로노그래프 XL 클래식 로즈골드 쿼츠 시계 TISSOT",
+   "price": 185000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T22:18:51Z",
+   "url": "https://m.bunjang.co.kr/products/449564222",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -55,17 +66,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T07:46:14Z",
    "url": "https://m.bunjang.co.kr/products/460682401",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457835205,
-   "title": "[판매] 세이코 프리미어 / 시티즌 에코드라이브 / 티쏘 클래식드림 정품 시계 3종 (일괄 60만원 개별 가능)",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T23:49:44Z",
-   "url": "https://m.bunjang.co.kr/products/457835205",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -115,17 +115,6 @@
    "updated_at": "2026-12-09T01:24:20Z",
    "url": "https://m.bunjang.co.kr/products/445731746",
    "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449564222,
-   "title": "티쏘 크로노그래프 XL 클래식 로즈골드 쿼츠 시계 TISSOT",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T07:33:55Z",
-   "url": "https://m.bunjang.co.kr/products/449564222",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -348,5 +337,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:52:32+09:00"
+ "collected_at": "2026-12-18T06:51:55+09:00"
 }

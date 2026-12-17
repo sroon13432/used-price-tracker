@@ -5,27 +5,49 @@
   "후지필름 X100F"
  ],
  "search_totals": {
-  "후지 X100F": 135,
-  "후지필름 X100F": 135
+  "후지 X100F": 137,
+  "후지필름 X100F": 137
  },
  "fetched": 240,
  "unique": 120,
- "kept": 24,
- "used_for_stats": 24,
+ "kept": 25,
+ "used_for_stats": 25,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 96,
+ "dropped": 95,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 24,
-  "median": 990000,
-  "mean": 980391,
-  "p25": 910000,
-  "p75": 1050000,
-  "min": 760000,
+  "count": 24,
+  "count_before_iqr": 25,
+  "median": 985000,
+  "mean": 968375,
+  "p25": 865000,
+  "p75": 1037500,
+  "min": 692000,
   "max": 1300000
  },
  "listings": [
+  {
+   "pid": 453741072,
+   "title": "후지필름 X100f 실버",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T17:20:29Z",
+   "url": "https://m.bunjang.co.kr/products/453741072",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462002126,
+   "title": "후지필름 X100F 실버 카메라",
+   "price": 692000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T13:58:35Z",
+   "url": "https://m.bunjang.co.kr/products/462002126",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461748801,
    "title": "후지필름 x100f 블랙",
@@ -71,24 +93,13 @@
    "condition": "중고"
   },
   {
-   "pid": 453741072,
-   "title": "후지필름 X100f 실버",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T02:34:59Z",
-   "url": "https://m.bunjang.co.kr/products/453741072",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 443349996,
    "title": "후지필름 X100F 실버",
    "price": 850000,
    "status": "SELLING",
    "updated_at": "2026-12-10T06:51:28Z",
    "url": "https://m.bunjang.co.kr/products/443349996",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -121,7 +132,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T03:46:07Z",
    "url": "https://m.bunjang.co.kr/products/456477343",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -296,5 +307,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:12:50+09:00"
+ "collected_at": "2026-12-18T06:12:41+09:00"
 }

@@ -6,25 +6,25 @@
   "7600 CPU"
  ],
  "search_totals": {
-  "라이젠 7600": 64,
-  "Ryzen 7600": 64,
+  "라이젠 7600": 65,
+  "Ryzen 7600": 65,
   "7600 CPU": 41
  },
- "fetched": 169,
- "unique": 78,
+ "fetched": 171,
+ "unique": 79,
  "kept": 26,
  "used_for_stats": 26,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 53,
  "stats": {
   "count": 24,
   "count_before_iqr": 26,
   "median": 129500,
-  "mean": 131767,
+  "mean": 131683,
   "p25": 111250,
   "p75": 140000,
-  "min": 105000,
+  "min": 103000,
   "max": 190000
  },
  "listings": [
@@ -33,18 +33,40 @@
    "title": "라이젠 7600",
    "price": 129000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T10:05:25Z",
+   "updated_at": "2026-12-17T11:19:28Z",
    "url": "https://m.bunjang.co.kr/products/430471435",
    "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
   {
+   "pid": 456963424,
+   "title": "AMD 라이젠 CPU 7600",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:57:05Z",
+   "url": "https://m.bunjang.co.kr/products/456963424",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460851942,
+   "title": "라이젠 7600 팝니다",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:50:30Z",
+   "url": "https://m.bunjang.co.kr/products/460851942",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461056973,
    "title": "라이젠 7600 cpu 정품 풀박스 판매합니다",
-   "price": 105000,
+   "price": 103000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T06:38:52Z",
+   "updated_at": "2026-12-17T06:31:02Z",
    "url": "https://m.bunjang.co.kr/products/461056973",
    "favorites": 3,
    "tags": [
@@ -54,22 +76,11 @@
    "condition": "중고"
   },
   {
-   "pid": 460851942,
-   "title": "라이젠 7600 팝니다",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:38:25Z",
-   "url": "https://m.bunjang.co.kr/products/460851942",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461061622,
    "title": "AMD 라이젠 5 7600 CPU",
    "price": 115000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T23:14:44Z",
+   "updated_at": "2026-12-17T02:22:55Z",
    "url": "https://m.bunjang.co.kr/products/461061622",
    "favorites": 0,
    "tags": [],
@@ -138,17 +149,6 @@
    "updated_at": "2026-12-09T22:01:08Z",
    "url": "https://m.bunjang.co.kr/products/459115032",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456963424,
-   "title": "AMD 라이젠 CPU 7600",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T10:54:58Z",
-   "url": "https://m.bunjang.co.kr/products/456963424",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -323,5 +323,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:38:44+09:00"
+ "collected_at": "2026-12-18T05:37:56+09:00"
 }

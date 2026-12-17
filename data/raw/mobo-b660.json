@@ -5,27 +5,49 @@
   "B660 메인보드"
  ],
  "search_totals": {
-  "B660": 399,
-  "B660 메인보드": 24
+  "B660": 398,
+  "B660 메인보드": 25
  },
- "fetched": 144,
- "unique": 118,
+ "fetched": 145,
+ "unique": 117,
  "kept": 29,
  "used_for_stats": 28,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 88,
  "stats": {
-  "count": 26,
+  "count": 27,
   "count_before_iqr": 28,
   "median": 90000,
-  "mean": 90500,
+  "mean": 93444,
   "p25": 60000,
-  "p75": 101500,
+  "p75": 106000,
   "min": 45000,
   "max": 190000
  },
  "listings": [
+  {
+   "pid": 452236459,
+   "title": "컴퓨터 메인보드 MSI PRO B660M-A WIFI (인텔 1700소켓)",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:42:35Z",
+   "url": "https://m.bunjang.co.kr/products/452236459",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452236106,
+   "title": "컴퓨터 메인보드 MSI MAG B660M 박격포 (인텔 소켓 1700 DDR5)",
+   "price": 106000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:42:22Z",
+   "url": "https://m.bunjang.co.kr/products/452236106",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 450425219,
    "title": "MSI MAG B660 TOMAHAWK WIFI DDR5 메인보드",
@@ -33,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T09:22:01Z",
    "url": "https://m.bunjang.co.kr/products/450425219",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -62,7 +84,7 @@
   {
    "pid": 459526231,
    "title": "msi mag b660m ddr5, i5 12400f, socool rc310 cpu 쿨러",
-   "price": 198000,
+   "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-12-11T08:04:44Z",
    "url": "https://m.bunjang.co.kr/products/459526231",
@@ -99,7 +121,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T04:31:35Z",
    "url": "https://m.bunjang.co.kr/products/458224091",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -111,28 +133,6 @@
    "updated_at": "2026-12-07T08:58:44Z",
    "url": "https://m.bunjang.co.kr/products/457497282",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452236106,
-   "title": "컴퓨터 메인보드 MSI MAG B660M 박격포 (인텔 소켓 1700 DDR5)",
-   "price": 106000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T16:35:47Z",
-   "url": "https://m.bunjang.co.kr/products/452236106",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452236459,
-   "title": "컴퓨터 메인보드 MSI PRO B660M-A WIFI (인텔 1700소켓)",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T16:35:45Z",
-   "url": "https://m.bunjang.co.kr/products/452236459",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -351,5 +351,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:38:35+09:00"
+ "collected_at": "2026-12-18T06:37:14+09:00"
 }

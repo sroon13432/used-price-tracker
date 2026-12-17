@@ -8,22 +8,103 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 76,
- "used_for_stats": 66,
- "excluded_new": 10,
+ "kept": 77,
+ "used_for_stats": 65,
+ "excluded_new": 12,
  "excluded_variant": 0,
- "dropped": 44,
+ "dropped": 43,
  "stats": {
-  "count": 66,
-  "count_before_iqr": 66,
+  "count": 65,
+  "count_before_iqr": 65,
   "median": 180000,
-  "mean": 182466,
-  "p25": 143750,
-  "p75": 222250,
+  "mean": 182658,
+  "p25": 147500,
+  "p75": 219500,
   "min": 55000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 462023925,
+   "title": "아미 베이지니트 xl (새상품급)",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T15:22:22Z",
+   "url": "https://m.bunjang.co.kr/products/462023925",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 424867742,
+   "title": "아미 메리노울 스웨터 다크그린",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T14:15:28Z",
+   "url": "https://m.bunjang.co.kr/products/424867742",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 380826054,
+   "title": "아미 남성 니트 스웨터 100 스몰 하트 로고 MM26",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:27:29Z",
+   "url": "https://m.bunjang.co.kr/products/380826054",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400360189,
+   "title": "아미 여성 울스웨터",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:12:37Z",
+   "url": "https://m.bunjang.co.kr/products/400360189",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456925209,
+   "title": "아미 / 하트 로고 스웨터 니트 / XL",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T06:36:34Z",
+   "url": "https://m.bunjang.co.kr/products/456925209",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454956860,
+   "title": "무배/아미 남여공용 울 라운드 스웨터",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:24:04Z",
+   "url": "https://m.bunjang.co.kr/products/454956860",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453279779,
+   "title": "(미개봉 새상품 2XS) 아미 알파카 니트 스웨터",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T11:59:29Z",
+   "url": "https://m.bunjang.co.kr/products/453279779",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 448022268,
    "title": "(미개봉 새상품S) 아미 울 크루넥 스웨터",
@@ -38,17 +119,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 456925209,
-   "title": "아미 / 하트 로고 스웨터 니트 / XL",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:18:15Z",
-   "url": "https://m.bunjang.co.kr/products/456925209",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 446647867,
    "title": "아미 빅 하트 로고 오버사이즈 스웨터 그린 아쿠아",
    "price": 220000,
@@ -56,28 +126,6 @@
    "updated_at": "2026-12-16T06:13:18Z",
    "url": "https://m.bunjang.co.kr/products/446647867",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 400220472,
-   "title": "아미 빅 하트 로고 인타르시아 니트 블랙",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T01:52:07Z",
-   "url": "https://m.bunjang.co.kr/products/400220472",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424867742,
-   "title": "아미 메리노울 스웨터 다크그린",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T22:38:02Z",
-   "url": "https://m.bunjang.co.kr/products/424867742",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -156,7 +204,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T14:07:50Z",
    "url": "https://m.bunjang.co.kr/products/448740701",
-   "favorites": 25,
+   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
@@ -170,6 +218,19 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 454769838,
+   "title": "아미 베이지니트 xl (새상품급)",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T04:45:33Z",
+   "url": "https://m.bunjang.co.kr/products/454769838",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 447299888,
@@ -244,17 +305,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 380826054,
-   "title": "아미 남성 니트 스웨터 100 스몰 하트 로고 MM26",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T09:46:37Z",
-   "url": "https://m.bunjang.co.kr/products/380826054",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458955840,
    "title": "아미 빅로고 스웨터 L size",
    "price": 150000,
@@ -277,30 +327,6 @@
    "condition": "중고"
   },
   {
-   "pid": 454956860,
-   "title": "무배/아미 남여공용 울 라운드 스웨터",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T00:56:34Z",
-   "url": "https://m.bunjang.co.kr/products/454956860",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432978724,
-   "title": "(미개봉 새상품 S) 아미 여성 울 스웨터",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T12:34:35Z",
-   "url": "https://m.bunjang.co.kr/products/432978724",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 421247245,
    "title": "[XL 사이즈] 정품 아미 빅 하트 로고 블랙 니트 스웨터",
    "price": 269000,
@@ -312,13 +338,13 @@
    "condition": "중고"
   },
   {
-   "pid": 400360189,
-   "title": "아미 여성 울스웨터",
-   "price": 140000,
+   "pid": 456977443,
+   "title": "아미 인타르시아 그레이 울 니트 (on.3639)",
+   "price": 205000,
    "status": "SELLING",
-   "updated_at": "2026-12-04T10:57:54Z",
-   "url": "https://m.bunjang.co.kr/products/400360189",
-   "favorites": 5,
+   "updated_at": "2026-12-04T09:37:22Z",
+   "url": "https://m.bunjang.co.kr/products/456977443",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -329,7 +355,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T10:16:31Z",
    "url": "https://m.bunjang.co.kr/products/446499006",
-   "favorites": 92,
+   "favorites": 93,
    "tags": [
     "미개봉/새것"
    ],
@@ -365,17 +391,6 @@
    "updated_at": "2026-12-01T18:54:44Z",
    "url": "https://m.bunjang.co.kr/products/401850415",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392275494,
-   "title": "폴스미스 그라데이션 크루넥니트 100 울니트 폴스미스진 스웨터 풀오버 가디건 아미 폴로 힐피거 아르마니 디젤 폴프랭크 105 50",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T14:49:51Z",
-   "url": "https://m.bunjang.co.kr/products/392275494",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -881,5 +896,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:25:19+09:00"
+ "collected_at": "2026-12-18T06:27:27+09:00"
 }

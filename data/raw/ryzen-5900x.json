@@ -8,19 +8,19 @@
  "search_totals": {
   "라이젠 5900X": 14,
   "Ryzen 5900X": 14,
-  "5900x CPU": 4
+  "5900x CPU": 5
  },
- "fetched": 32,
+ "fetched": 33,
  "unique": 16,
- "kept": 2,
- "used_for_stats": 2,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 14,
+ "dropped": 13,
  "stats": {
-  "count": 2,
-  "median": 370500,
-  "mean": 370500,
+  "count": 3,
+  "median": 370000,
+  "mean": 370333,
   "p25": 341000,
   "p75": 400000,
   "min": 341000,
@@ -28,6 +28,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461810699,
+   "title": "AMD 라이젠 9 5900X CPU",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:39:07Z",
+   "url": "https://m.bunjang.co.kr/products/461810699",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 439385349,
    "title": "라이젠9 버미어5900X",
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:38:44+09:00"
+ "collected_at": "2026-12-18T05:37:56+09:00"
 }

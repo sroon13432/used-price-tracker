@@ -5,35 +5,482 @@
   "나이키 조던 1 로우 OG"
  ],
  "search_totals": {
-  "조던 1 로우 OG": 720,
-  "나이키 조던 1 로우 OG": 364
+  "조던 1 로우 OG": 715,
+  "나이키 조던 1 로우 OG": 363
  },
  "fetched": 240,
- "unique": 186,
- "kept": 99,
- "used_for_stats": 83,
- "excluded_new": 16,
+ "unique": 192,
+ "kept": 106,
+ "used_for_stats": 86,
+ "excluded_new": 20,
  "excluded_variant": 0,
- "dropped": 87,
+ "dropped": 86,
  "stats": {
-  "count": 82,
-  "count_before_iqr": 83,
+  "count": 84,
+  "count_before_iqr": 86,
   "median": 150000,
-  "mean": 163898,
-  "p25": 98000,
-  "p75": 211250,
+  "mean": 162020,
+  "p25": 95250,
+  "p75": 200000,
   "min": 60000,
   "max": 380000
  },
  "listings": [
   {
+   "pid": 347626623,
+   "title": "[265] 조던 1 레트로 로우 OG 파우더 블루",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T20:22:59Z",
+   "url": "https://m.bunjang.co.kr/products/347626623",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 326924965,
+   "title": "나이키 조던 1 레트로 로우 OG 다크 파우더 블루 [270]",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T18:39:26Z",
+   "url": "https://m.bunjang.co.kr/products/326924965",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452853308,
+   "title": "조던 1 로우 OG 스타피쉬 270",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T17:59:44Z",
+   "url": "https://m.bunjang.co.kr/products/452853308",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 412548384,
+   "title": "조던 1 레트로 로우 OG 블랙토 295 새상품",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T16:50:08Z",
+   "url": "https://m.bunjang.co.kr/products/412548384",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 405052548,
+   "title": "조던 1 로우 OG 스타피쉬 (280)",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T16:19:21Z",
+   "url": "https://m.bunjang.co.kr/products/405052548",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455841354,
+   "title": "[270] 조던 1 레트로 로우 OG 시카고 레드",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T15:06:28Z",
+   "url": "https://m.bunjang.co.kr/products/455841354",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433623183,
+   "title": "조던 1 레트로 로우 OG 쉐도우",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T14:15:05Z",
+   "url": "https://m.bunjang.co.kr/products/433623183",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395507100,
+   "title": "[280] 나이키 조던 1 x 파리 생제르맹 레트로 로우 OG 새제품",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T14:11:00Z",
+   "url": "https://m.bunjang.co.kr/products/395507100",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462003405,
+   "title": "나이키 조던1 x 트래비스스캇 레트로 로우 OG SP 모슬린 샤이 핑크 200사이즈 새상품",
+   "price": 143000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T14:02:36Z",
+   "url": "https://m.bunjang.co.kr/products/462003405",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 461040640,
+   "title": "나이키 에어 조던1 로우 OG 시카고 270",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T13:18:40Z",
+   "url": "https://m.bunjang.co.kr/products/461040640",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 308523409,
+   "title": "[285] 에어 조던1 로우 OG 쉐도우",
+   "price": 169000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:07:59Z",
+   "url": "https://m.bunjang.co.kr/products/308523409",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432861535,
+   "title": "조던1 시카고 로우 OG",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:04:43Z",
+   "url": "https://m.bunjang.co.kr/products/432861535",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450242675,
+   "title": "나이키 조던 1 레트로 로우 OG 쉐도우 새제품 260",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:47:37Z",
+   "url": "https://m.bunjang.co.kr/products/450242675",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 224754016,
+   "title": "[새제품] 나이키 조던1 로우 스타피쉬 OG",
+   "price": 259000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:19:25Z",
+   "url": "https://m.bunjang.co.kr/products/224754016",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 445548031,
+   "title": "조던 1 레트로 로우 OG EX 블랙 앤 스모크 그레이 커스텀 265",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:36:12Z",
+   "url": "https://m.bunjang.co.kr/products/445548031",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 332884436,
+   "title": "[290]나이키 조던1 레트로 로우 OG 블랙토",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:13:40Z",
+   "url": "https://m.bunjang.co.kr/products/332884436",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410590955,
+   "title": "조던 1 레트로 로우 OG 블랙 앤 다크 파우더 블루",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:09:03Z",
+   "url": "https://m.bunjang.co.kr/products/410590955",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461921537,
+   "title": "에어 조던 1 하이 OG 디파이언트/로우 레이져블루",
+   "price": 269000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:00:19Z",
+   "url": "https://m.bunjang.co.kr/products/461921537",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432315378,
+   "title": "새상품) 조던 1 레트로 로우 OG 시카고 250",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:17:53Z",
+   "url": "https://m.bunjang.co.kr/products/432315378",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 432420709,
+   "title": "조던 1 레트로 로우 OG 시카고 275",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:02:35Z",
+   "url": "https://m.bunjang.co.kr/products/432420709",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446312876,
+   "title": "조던 1 레트로 로우 OG 블랙 시멘트",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:20:58Z",
+   "url": "https://m.bunjang.co.kr/products/446312876",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 391864319,
+   "title": "조던 1 레트로 로우 OG 블랙토",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:11:26Z",
+   "url": "https://m.bunjang.co.kr/products/391864319",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415348119,
+   "title": "조던 1 레트로 로우 OG 게임 로얄 265 중고입니다.",
+   "price": 77000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T07:59:48Z",
+   "url": "https://m.bunjang.co.kr/products/415348119",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459588963,
+   "title": "조던 1 x 트래비스 스캇 레트로 로우 OG SP 블랙 팬텀",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T07:37:07Z",
+   "url": "https://m.bunjang.co.kr/products/459588963",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461090372,
+   "title": "조던 1 x 트래비스 스캇 레트로 로우 OG SP 벨벳 브라운 앤 다크",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T07:30:39Z",
+   "url": "https://m.bunjang.co.kr/products/461090372",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461606798,
    "title": "조던1 로우 og 블랙토 280",
    "price": 88000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T17:52:11Z",
+   "updated_at": "2026-12-17T06:25:48Z",
    "url": "https://m.bunjang.co.kr/products/461606798",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439915616,
+   "title": "(새상품)조던 1 x 트래비스 스캇 레트로 로우 OG SP 모슬린 샤이 핑크 275 팝니다",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:17:06Z",
+   "url": "https://m.bunjang.co.kr/products/439915616",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 272722303,
+   "title": "[250]조던1 로우OG 블랙/다크파우더 블루 맨",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:06:21Z",
+   "url": "https://m.bunjang.co.kr/products/272722303",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450443423,
+   "title": "255)(W) 조던 1 x 트래비스 스캇 레트로 로우 OG SP 미디움 올리브",
+   "price": 369000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:45:50Z",
+   "url": "https://m.bunjang.co.kr/products/450443423",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455311394,
+   "title": "[255] 조던 1 레트로 로우 OG 블랙 앤 다크 파우더 블루",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:25:56Z",
+   "url": "https://m.bunjang.co.kr/products/455311394",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457036418,
+   "title": "[새상품] 270 나이키 조던1로우 조던 1 로우 레트로 로우 OG 모카 나이키 코리아",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T03:10:19Z",
+   "url": "https://m.bunjang.co.kr/products/457036418",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 442441441,
+   "title": "나이키 에어조던 1 나이젤 실베스터 레트로 로우 OG 베러위드타임 270 / (265,260)",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:37:52Z",
+   "url": "https://m.bunjang.co.kr/products/442441441",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 288743898,
+   "title": "나이키 에어조던1 로우OG 브레드(2015) 270 사이즈",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:30:00Z",
+   "url": "https://m.bunjang.co.kr/products/288743898",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435682586,
+   "title": "(TD) 조던 1 x 트래비스 스캇 레트로 로우 OG SP 블랙 팬텀 외발",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:17:23Z",
+   "url": "https://m.bunjang.co.kr/products/435682586",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449196478,
+   "title": "새상품) 조던 1 레트로 로우 OG 블랙 앤 다크 파우더 블루 크림택",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:59:40Z",
+   "url": "https://m.bunjang.co.kr/products/449196478",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 448979904,
+   "title": "조던 1 x 트래비스 스캇 레트로 로우 OG SP 모슬린 샤이 핑크 270",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:23:08Z",
+   "url": "https://m.bunjang.co.kr/products/448979904",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441624399,
+   "title": "[정품] 나이키조던1 레트로 로우 OG 블랙앤다크파우더블루",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:01:00Z",
+   "url": "https://m.bunjang.co.kr/products/441624399",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 377893101,
+   "title": "[A급/풀구성] 조던1 레트로 로우 OG 시카고 250",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:49:39Z",
+   "url": "https://m.bunjang.co.kr/products/377893101",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 393061926,
+   "title": "나이키 조던1 로우 OG 스타피쉬 275",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:32:37Z",
+   "url": "https://m.bunjang.co.kr/products/393061926",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460948599,
+   "title": "235)(W) 조던 1 x 트래비스 스캇 레트로 로우 OG SP 미디움 올리브",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:01:35Z",
+   "url": "https://m.bunjang.co.kr/products/460948599",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -49,28 +496,6 @@
    "condition": "중고"
   },
   {
-   "pid": 405052548,
-   "title": "조던 1 로우 OG 스타피쉬 (280)",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T15:03:27Z",
-   "url": "https://m.bunjang.co.kr/products/405052548",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 225245534,
-   "title": "[285] 나이키 조던1 레트로 로우 OG 블랙 앤 다크파우더 블루 신발",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T14:29:42Z",
-   "url": "https://m.bunjang.co.kr/products/225245534",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 433616010,
    "title": "나이키 에어 조던 1 로우 OG 뉴트럴 그레이",
    "price": 159000,
@@ -78,94 +503,6 @@
    "updated_at": "2026-12-16T14:18:34Z",
    "url": "https://m.bunjang.co.kr/products/433616010",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 366419993,
-   "title": "조던1 X 자이언 윌리엄스 로우 og 리젠시 퍼플 앤 다크 레이즌",
-   "price": 199000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T13:21:25Z",
-   "url": "https://m.bunjang.co.kr/products/366419993",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410590955,
-   "title": "조던 1 레트로 로우 OG 블랙 앤 다크 파우더 블루",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:38:46Z",
-   "url": "https://m.bunjang.co.kr/products/410590955",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445063145,
-   "title": "조던1 로우 OG 스타피쉬 / 270",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:28:37Z",
-   "url": "https://m.bunjang.co.kr/products/445063145",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 308612975,
-   "title": "나이키 조던 1 레트로 로우 OG 모카",
-   "price": 215000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:02:13Z",
-   "url": "https://m.bunjang.co.kr/products/308612975",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455323015,
-   "title": "220) (PS) 조던 1 x 트래비스 스캇 레트로 로우 OG SP 미디움 올리브",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:44:50Z",
-   "url": "https://m.bunjang.co.kr/products/455323015",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461644646,
-   "title": "에어 조던 1 하이 OG 디파이언트/로우 레이져블루",
-   "price": 269000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:05:10Z",
-   "url": "https://m.bunjang.co.kr/products/461644646",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 288689605,
-   "title": "(260)에어 조던 1 로우 OG 쉐도우",
-   "price": 119000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:27:27Z",
-   "url": "https://m.bunjang.co.kr/products/288689605",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 350416163,
-   "title": "조던1 로우 쉐도우og 260",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:46:06Z",
-   "url": "https://m.bunjang.co.kr/products/350416163",
-   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -181,196 +518,12 @@
    "condition": "중고"
   },
   {
-   "pid": 459588963,
-   "title": "조던 1 x 트래비스 스캇 레트로 로우 OG SP 블랙 팬텀",
-   "price": 235000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:48:52Z",
-   "url": "https://m.bunjang.co.kr/products/459588963",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449196478,
-   "title": "새상품) 조던 1 레트로 로우 OG 블랙 앤 다크 파우더 블루 크림택",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:34:57Z",
-   "url": "https://m.bunjang.co.kr/products/449196478",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 423240826,
-   "title": "조던 1 로우 OG 스타피쉬 285",
-   "price": 265000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:17:08Z",
-   "url": "https://m.bunjang.co.kr/products/423240826",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455311394,
-   "title": "[255] 조던 1 레트로 로우 OG 블랙 앤 다크 파우더 블루",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:03:14Z",
-   "url": "https://m.bunjang.co.kr/products/455311394",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461549772,
-   "title": "나이키 조던1 x 트래비스스캇 레트로 로우 OG SP 모슬린 샤이 핑크 200사이즈 새상품",
-   "price": 143000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:03:11Z",
-   "url": "https://m.bunjang.co.kr/products/461549772",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 450242675,
-   "title": "나이키 조던 1 레트로 로우 OG 쉐도우 새제품 260",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:47:20Z",
-   "url": "https://m.bunjang.co.kr/products/450242675",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 452853308,
-   "title": "조던 1 로우 OG 스타피쉬 270",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:19:53Z",
-   "url": "https://m.bunjang.co.kr/products/452853308",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448979904,
-   "title": "조던 1 x 트래비스 스캇 레트로 로우 OG SP 모슬린 샤이 핑크 270",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:17:45Z",
-   "url": "https://m.bunjang.co.kr/products/448979904",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 393061926,
-   "title": "나이키 조던1 로우 OG 스타피쉬 275",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:16:30Z",
-   "url": "https://m.bunjang.co.kr/products/393061926",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413169808,
-   "title": "[265] 조던 1 로우 OG 스타피쉬",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T01:52:41Z",
-   "url": "https://m.bunjang.co.kr/products/413169808",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439915616,
-   "title": "(새상품)조던 1 x 트래비스 스캇 레트로 로우 OG SP 모슬린 샤이 핑크 275 팝니다",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T01:27:45Z",
-   "url": "https://m.bunjang.co.kr/products/439915616",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 385045711,
-   "title": "나이키 조던 1 레트로 로우 OG 시카고 255",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:10:37Z",
-   "url": "https://m.bunjang.co.kr/products/385045711",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441624399,
-   "title": "[정품] 나이키조던1 레트로 로우 OG 블랙앤다크파우더블루",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T23:02:08Z",
-   "url": "https://m.bunjang.co.kr/products/441624399",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460948599,
-   "title": "235)(W) 조던 1 x 트래비스 스캇 레트로 로우 OG SP 미디움 올리브",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T22:40:29Z",
-   "url": "https://m.bunjang.co.kr/products/460948599",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461242987,
    "title": "[250] 조던 1 레트로 로우 OG 시카고",
    "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-12-15T16:21:08Z",
    "url": "https://m.bunjang.co.kr/products/461242987",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461090372,
-   "title": "조던 1 x 트래비스 스캇 레트로 로우 OG SP 벨벳 브라운 앤 다크",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T15:58:15Z",
-   "url": "https://m.bunjang.co.kr/products/461090372",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458716925,
-   "title": "[250] 조던 1 x 나이젤 실베스터 레트로 로우 OG 베러 위드 타임",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T14:26:41Z",
-   "url": "https://m.bunjang.co.kr/products/458716925",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -400,28 +553,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458953559,
-   "title": "조던 1 x 트로피 룸 레트로 로우 OG SP 세일 바시티 레드 250",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T09:55:37Z",
-   "url": "https://m.bunjang.co.kr/products/458953559",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461040640,
-   "title": "나이키 에어 조던1 로우 OG 시카고 270",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T06:15:05Z",
-   "url": "https://m.bunjang.co.kr/products/461040640",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 455781516,
    "title": "[265] 조던 1 x 트래비스 스캇 레트로 로우 OG SP 벨벳 브라운 앤 다크 모카",
    "price": 300000,
@@ -429,28 +560,6 @@
    "updated_at": "2026-12-15T03:15:06Z",
    "url": "https://m.bunjang.co.kr/products/455781516",
    "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442441441,
-   "title": "나이키 에어조던 1 나이젤 실베스터 레트로 로우 OG 베러위드타임 270 / (265,260)",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T03:02:30Z",
-   "url": "https://m.bunjang.co.kr/products/442441441",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443844444,
-   "title": "[230] (W) 조던 1 x 트래비스 스캇 레트로 로우 OG SP 미디움 올리브",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T01:46:21Z",
-   "url": "https://m.bunjang.co.kr/products/443844444",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -540,7 +649,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T06:31:01Z",
    "url": "https://m.bunjang.co.kr/products/434859083",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -639,7 +748,7 @@
   {
    "pid": 459035647,
    "title": "나이키 조던 1 레트로 로우 OG PSG (세일 / 오프 누아르-인프라레드, 255)",
-   "price": 159000,
+   "price": 155000,
    "status": "SELLING",
    "updated_at": "2026-12-09T12:50:50Z",
    "url": "https://m.bunjang.co.kr/products/459035647",
@@ -657,19 +766,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 457036418,
-   "title": "[새상품] 270 나이키 조던1로우 조던 1 로우 레트로 로우 OG 모카 나이키 코리아",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T07:43:19Z",
-   "url": "https://m.bunjang.co.kr/products/457036418",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 456544743,
@@ -958,6 +1054,17 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 439929404,
+   "title": "나이키 조던1 x 트래비스 스캇 레트로 로우 OG SP 블랙 팬텀 DM7866-001",
+   "price": 388550,
+   "status": "SELLING",
+   "updated_at": "2026-11-10T02:07:55Z",
+   "url": "https://m.bunjang.co.kr/products/439929404",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 441775673,
    "title": "ㅇ새상품 나이키 조던 1 로우 OG 고스트 255 운동화 급처분합니다",
    "price": 300000,
@@ -1107,17 +1214,6 @@
    "condition": "중고"
   },
   {
-   "pid": 422247799,
-   "title": "나이키 조던 1 레트로 로우 OG 블랙 앤 스모크 그레이 280",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-07-28T20:28:18Z",
-   "url": "https://m.bunjang.co.kr/products/422247799",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 416374826,
    "title": "나이키 에어 조던 1 로우 OG 모카 290",
    "price": 200000,
@@ -1138,18 +1234,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 385790411,
-   "title": "나이키 에어 조던 1 로우 OG Chicago 295",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-06-23T12:03:23Z",
-   "url": "https://m.bunjang.co.kr/products/385790411",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:52:32+09:00"
+ "collected_at": "2026-12-18T06:51:55+09:00"
 }

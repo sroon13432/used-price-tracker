@@ -5,27 +5,38 @@
   "테니스 라켓 가방"
  ],
  "search_totals": {
-  "테니스 가방": 172,
-  "테니스 라켓 가방": 46
+  "테니스 가방": 173,
+  "테니스 라켓 가방": 47
  },
- "fetched": 166,
- "unique": 132,
- "kept": 32,
- "used_for_stats": 29,
+ "fetched": 167,
+ "unique": 133,
+ "kept": 33,
+ "used_for_stats": 30,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 100,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 29,
+  "count": 30,
+  "count_before_iqr": 30,
   "median": 65000,
-  "mean": 68276,
+  "mean": 67667,
   "p25": 50000,
-  "p75": 86000,
+  "p75": 85500,
   "min": 40000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 350716959,
+   "title": "라코스테 X 스타벅스 코리아 멀티플 백, 테니스 가방",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:28:53Z",
+   "url": "https://m.bunjang.co.kr/products/350716959",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 420100452,
    "title": "TCO 테니스 라켓 가방",
@@ -385,5 +396,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T07:01:46+09:00"
+ "collected_at": "2026-12-18T07:01:42+09:00"
 }

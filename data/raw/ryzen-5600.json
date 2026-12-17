@@ -6,34 +6,56 @@
   "5600 CPU"
  ],
  "search_totals": {
-  "라이젠 5600": 514,
-  "Ryzen 5600": 514,
+  "라이젠 5600": 520,
+  "Ryzen 5600": 520,
   "5600 CPU": 38
  },
- "fetched": 278,
- "unique": 96,
+ "fetched": 255,
+ "unique": 89,
  "kept": 5,
  "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 91,
+ "dropped": 84,
  "stats": {
   "count": 4,
-  "median": 147500,
-  "mean": 151000,
-  "p25": 120000,
-  "p75": 189000,
-  "min": 120000,
-  "max": 189000,
+  "median": 145000,
+  "mean": 141250,
+  "p25": 110000,
+  "p75": 165000,
+  "min": 110000,
+  "max": 165000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461959647,
+   "title": "AMD 라이젠5 5600 CPU",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:52:07Z",
+   "url": "https://m.bunjang.co.kr/products/461959647",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461933787,
+   "title": "라이젠 5600",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:42:43Z",
+   "url": "https://m.bunjang.co.kr/products/461933787",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 423675566,
    "title": "미개봉신품 라이젠5 5600 팝니다",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T09:10:46Z",
+   "updated_at": "2026-12-17T07:05:57Z",
    "url": "https://m.bunjang.co.kr/products/423675566",
    "favorites": 23,
    "tags": [
@@ -42,35 +64,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 460972061,
-   "title": "라이젠5 5600T a520m 보드셋",
-   "price": 189000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:12:07Z",
-   "url": "https://m.bunjang.co.kr/products/460972061",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461068886,
    "title": "라이젠 5600cpu 팝니다",
    "price": 130000,
    "status": "SELLING",
    "updated_at": "2026-12-15T07:48:46Z",
    "url": "https://m.bunjang.co.kr/products/461068886",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 400896307,
-   "title": "AMD 라이젠5 5600 cpu만",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-04-17T17:51:40Z",
-   "url": "https://m.bunjang.co.kr/products/400896307",
-   "favorites": 82,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -86,5 +86,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:38:44+09:00"
+ "collected_at": "2026-12-18T05:37:56+09:00"
 }

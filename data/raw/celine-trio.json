@@ -4,45 +4,416 @@
   "셀린느 트리오"
  ],
  "search_totals": {
-  "셀린느 트리오": 1336
+  "셀린느 트리오": 1326
  },
  "fetched": 120,
  "unique": 120,
- "kept": 48,
- "used_for_stats": 45,
- "excluded_new": 3,
+ "kept": 55,
+ "used_for_stats": 51,
+ "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 72,
+ "dropped": 65,
  "stats": {
-  "count": 45,
-  "count_before_iqr": 45,
-  "median": 1050000,
-  "mean": 1079022,
-  "p25": 589500,
-  "p75": 1575000,
+  "count": 51,
+  "count_before_iqr": 51,
+  "median": 1000000,
+  "mean": 1071431,
+  "p25": 600000,
+  "p75": 1480000,
   "min": 360000,
   "max": 2000000
  },
  "listings": [
   {
+   "pid": 445246985,
+   "title": "셀린느 트리오페 블랙",
+   "price": 780000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T17:48:47Z",
+   "url": "https://m.bunjang.co.kr/products/445246985",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 412581750,
+   "title": "[정품] 셀린느 트리오페 캔버스 아바백 미디움",
+   "price": 1150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T17:07:57Z",
+   "url": "https://m.bunjang.co.kr/products/412581750",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 281701763,
    "title": "(택포) 셀린느 트리오페 버티컬 카바스 백 미니",
    "price": 1350000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T20:59:46Z",
+   "updated_at": "2026-12-17T15:53:49Z",
    "url": "https://m.bunjang.co.kr/products/281701763",
    "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 414167128,
-   "title": "(L) 셀린느 트리오페 여성 캐시미어 니트 그레이",
-   "price": 1600000,
+   "pid": 444053442,
+   "title": "[정품/S사이즈] 셀린느 트리오페 로고 울니트 네이비 스몰사이즈 남녀공용",
+   "price": 950000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T18:34:23Z",
-   "url": "https://m.bunjang.co.kr/products/414167128",
+   "updated_at": "2026-12-17T13:46:43Z",
+   "url": "https://m.bunjang.co.kr/products/444053442",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447111098,
+   "title": "셀린느 (정품) 마카담 빈티지 트리오페 보스톤백 45 판매합니다",
+   "price": 510000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:17:42Z",
+   "url": "https://m.bunjang.co.kr/products/447111098",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 406488123,
+   "title": "[정품/새상품급/S사이즈] 셀린느 트리오페 울니트 네이비 긴팔",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:13:41Z",
+   "url": "https://m.bunjang.co.kr/products/406488123",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 458384825,
+   "title": "셀린느 트리오페 캔버스 스몰 백",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:44:01Z",
+   "url": "https://m.bunjang.co.kr/products/458384825",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 348101675,
+   "title": "셀린느 트리오페 폴코백 라지",
+   "price": 930000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:42:45Z",
+   "url": "https://m.bunjang.co.kr/products/348101675",
+   "favorites": 55,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445744434,
+   "title": "[새상품급]셀린느 트리오페 버킷백 스몰",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:55:18Z",
+   "url": "https://m.bunjang.co.kr/products/445744434",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 456209785,
+   "title": "[S급/새상품급] 셀린느 트리오페 캔버스 백팩 베이지",
+   "price": 1700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:55:00Z",
+   "url": "https://m.bunjang.co.kr/products/456209785",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 311896845,
+   "title": "셀린느 트리오페 멀티 목걸이",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:05:17Z",
+   "url": "https://m.bunjang.co.kr/products/311896845",
+   "favorites": 37,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461922037,
+   "title": "셀린느 트리오페 버티컬 카바스백",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:01:50Z",
+   "url": "https://m.bunjang.co.kr/products/461922037",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460781317,
+   "title": "셀린느 트리오페 볼캡",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:40:32Z",
+   "url": "https://m.bunjang.co.kr/products/460781317",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450268005,
+   "title": "셀린느 트리오페 카바스 스몰 115082CAS 키링 포함",
+   "price": 1480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:01:39Z",
+   "url": "https://m.bunjang.co.kr/products/450268005",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 331709027,
+   "title": "셀린느 23F/W 트리오페 트랙 자켓",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:59:53Z",
+   "url": "https://m.bunjang.co.kr/products/331709027",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436537303,
+   "title": "셀린느 트리오페 카바스 스몰 115082CAS 키링 포함",
+   "price": 1480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:51:54Z",
+   "url": "https://m.bunjang.co.kr/products/436537303",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410079655,
+   "title": "(민트급) 셀린느 트리오페 미니 카바스백",
+   "price": 1250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:06:03Z",
+   "url": "https://m.bunjang.co.kr/products/410079655",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441389502,
+   "title": "셀린느 카바스백 트리오페 미디엄",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T06:59:55Z",
+   "url": "https://m.bunjang.co.kr/products/441389502",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442001341,
+   "title": "[A급 / 정품] 셀린느 트리오페 캐시미어 니트 M",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:29:07Z",
+   "url": "https://m.bunjang.co.kr/products/442001341",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435880698,
+   "title": "[ M ] 셀린느 트리오페 케이블 캐시미어 가디건 블랙",
+   "price": 1850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:07:37Z",
+   "url": "https://m.bunjang.co.kr/products/435880698",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449754768,
+   "title": "셀린느 트리오페 리브드 울 후드 (신형)",
+   "price": 1640000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T03:42:40Z",
+   "url": "https://m.bunjang.co.kr/products/449754768",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445079042,
+   "title": "[행사시작) 셀린느 트리오페 벨트 블랙 사이즈(28~30)(s급)",
+   "price": 590000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T03:32:33Z",
+   "url": "https://m.bunjang.co.kr/products/445079042",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450455790,
+   "title": "셀린느 트리오페 캔버스 미니백 그린",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:38:50Z",
+   "url": "https://m.bunjang.co.kr/products/450455790",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 357625571,
+   "title": "셀린느 트리오페 미니백 정품",
+   "price": 990000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:18:20Z",
+   "url": "https://m.bunjang.co.kr/products/357625571",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448962592,
+   "title": "셀린느 트리오페 미니클로드",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:09:34Z",
+   "url": "https://m.bunjang.co.kr/products/448962592",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 232187648,
+   "title": "셀린느 트리오페 카바스백 스몰",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:51:35Z",
+   "url": "https://m.bunjang.co.kr/products/232187648",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458657426,
+   "title": "셀린느 트리오페 캔버스 버킷백 브라운",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:43:13Z",
+   "url": "https://m.bunjang.co.kr/products/458657426",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459572579,
+   "title": "셀린느 트리오페 캔버스 스몰 버티컬 카바스백 탄 (191542BZK.04LU)",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:42:00Z",
+   "url": "https://m.bunjang.co.kr/products/459572579",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 387204544,
+   "title": "정품 셀린느 트리오페 미니백 블정",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:14:03Z",
+   "url": "https://m.bunjang.co.kr/products/387204544",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 283869663,
+   "title": "셀린느 미니 트리오페",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:05:28Z",
+   "url": "https://m.bunjang.co.kr/products/283869663",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421147090,
+   "title": "(급처!상태양호!)셀린느 트리오페 캔버스 스몰 백",
+   "price": 608000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:58:54Z",
+   "url": "https://m.bunjang.co.kr/products/421147090",
+   "favorites": 2,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 419773818,
+   "title": "셀린느 트리오페 선글라스",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:43:29Z",
+   "url": "https://m.bunjang.co.kr/products/419773818",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 244521554,
+   "title": "[S] 셀린느 트리오페 로고 코튼 버킷햇",
+   "price": 439000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:29:48Z",
+   "url": "https://m.bunjang.co.kr/products/244521554",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457847205,
+   "title": "셀린느 트리오페 라인스톤 목걸이",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T22:18:00Z",
+   "url": "https://m.bunjang.co.kr/products/457847205",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443335368,
+   "title": "셀린느 트리오페 돔백 스몰 브라운",
+   "price": 1591000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T21:58:45Z",
+   "url": "https://m.bunjang.co.kr/products/443335368",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -58,93 +429,16 @@
    "condition": "중고"
   },
   {
-   "pid": 446012067,
-   "title": "셀린느 트리오페 벨트 미디움75 브라운",
-   "price": 590000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T16:40:58Z",
-   "url": "https://m.bunjang.co.kr/products/446012067",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 306791556,
-   "title": "정품 38) 셀린느 트리오페 마카담 스트레치 다운 패딩",
-   "price": 589000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T16:06:43Z",
-   "url": "https://m.bunjang.co.kr/products/306791556",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449754768,
-   "title": "셀린느 트리오페 리브드 울 후드 (신형)",
-   "price": 1640000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T15:13:58Z",
-   "url": "https://m.bunjang.co.kr/products/449754768",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450514279,
-   "title": "셀린느 트리오페 울 코튼 플리스 후드 집업 후리스",
-   "price": 1780000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T15:13:37Z",
-   "url": "https://m.bunjang.co.kr/products/450514279",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447111098,
-   "title": "셀린느 (정품) 마카담 빈티지 트리오페 보스톤백 45 판매합니다",
-   "price": 510000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T14:50:48Z",
-   "url": "https://m.bunjang.co.kr/products/447111098",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 333212858,
    "title": "정품 급처 셀린느 카바스 미니 트리오페",
    "price": 600000,
    "status": "SELLING",
    "updated_at": "2026-12-16T13:33:47Z",
    "url": "https://m.bunjang.co.kr/products/333212858",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 454744578,
-   "title": "셀린느 트리오페 드로우 스트링 버킷백 스몰",
-   "price": 1277000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T13:31:15Z",
-   "url": "https://m.bunjang.co.kr/products/454744578",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441389502,
-   "title": "셀린느 카바스백 트리오페 미디엄",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:30:17Z",
-   "url": "https://m.bunjang.co.kr/products/441389502",
-   "favorites": 2,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -159,92 +453,13 @@
    "condition": "중고"
   },
   {
-   "pid": 456209785,
-   "title": "[S급/새상품급] 셀린느 트리오페 캔버스 백팩 베이지",
-   "price": 1700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:55:00Z",
-   "url": "https://m.bunjang.co.kr/products/456209785",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 450670672,
-   "title": "정품 셀린느 트리오페 트리옹프 폴코백 미디움",
-   "price": 1170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:36:07Z",
-   "url": "https://m.bunjang.co.kr/products/450670672",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 348101675,
-   "title": "셀린느 트리오페 폴코백 라지",
-   "price": 930000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T09:37:07Z",
-   "url": "https://m.bunjang.co.kr/products/348101675",
-   "favorites": 55,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 311896845,
-   "title": "셀린느 트리오페 멀티 목걸이",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T09:21:08Z",
-   "url": "https://m.bunjang.co.kr/products/311896845",
-   "favorites": 36,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441795651,
-   "title": "셀린느 트리오페 미디움폴코백",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:34:02Z",
-   "url": "https://m.bunjang.co.kr/products/441795651",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461611427,
    "title": "[S+급/L] 셀린느 트리오페 울 반집업 니트 블랙",
    "price": 1350000,
    "status": "SELLING",
    "updated_at": "2026-12-16T08:07:47Z",
    "url": "https://m.bunjang.co.kr/products/461611427",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447674664,
-   "title": "셀린느 트리오페 미니 아바백",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:07:01Z",
-   "url": "https://m.bunjang.co.kr/products/447674664",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 390503399,
-   "title": "(정품) 셀린느 트리오페 버티컬 카바스 탄 미니 화이트",
-   "price": 775000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:59:26Z",
-   "url": "https://m.bunjang.co.kr/products/390503399",
-   "favorites": 10,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -260,61 +475,6 @@
    "condition": "중고"
   },
   {
-   "pid": 286950862,
-   "title": "셀린느 트리오페 버티컬 카바스백 미니 블랙탄",
-   "price": 1380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:37:22Z",
-   "url": "https://m.bunjang.co.kr/products/286950862",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460781317,
-   "title": "셀린느 트리오페 볼캡",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:27:01Z",
-   "url": "https://m.bunjang.co.kr/products/460781317",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457304965,
-   "title": "셀린느 트리오페 캐시미어 비니",
-   "price": 475000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:06:58Z",
-   "url": "https://m.bunjang.co.kr/products/457304965",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457305339,
-   "title": "셀린느 트리오페 캐시미어 머플러",
-   "price": 475000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:06:58Z",
-   "url": "https://m.bunjang.co.kr/products/457305339",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423741504,
-   "title": "셀린느 트리오페 캔버스 스몰 보스턴백 브라운",
-   "price": 1750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:40:51Z",
-   "url": "https://m.bunjang.co.kr/products/423741504",
-   "favorites": 28,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456849470,
    "title": "셀린느 트리오플랩 트리옹프 캔버스",
    "price": 1500000,
@@ -324,74 +484,6 @@
    "favorites": 7,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 459572579,
-   "title": "셀린느 트리오페 캔버스 스몰 버티컬 카바스백 탄 (191542BZK.04LU)",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:31:45Z",
-   "url": "https://m.bunjang.co.kr/products/459572579",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438671112,
-   "title": "셀린느 트리오페 로고 반팔 티셔츠 L사이즈 판매",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:25:41Z",
-   "url": "https://m.bunjang.co.kr/products/438671112",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445079042,
-   "title": "[행사시작) 셀린느 트리오페 벨트 블랙 사이즈(28~30)(s급)",
-   "price": 620000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:13:41Z",
-   "url": "https://m.bunjang.co.kr/products/445079042",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 405080900,
-   "title": "셀린느 트리오페 버킷백 미듐 탄컬러",
-   "price": 1600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:11:34Z",
-   "url": "https://m.bunjang.co.kr/products/405080900",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383672064,
-   "title": "셀린느 트리오페 카메라백 크로스",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T22:00:19Z",
-   "url": "https://m.bunjang.co.kr/products/383672064",
-   "favorites": 35,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461137307,
-   "title": "새제품 셀린느 트리오페 스니커즈 운동화 280사이즈",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T11:28:20Z",
-   "url": "https://m.bunjang.co.kr/products/461137307",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 441853150,
@@ -412,17 +504,6 @@
    "updated_at": "2026-12-14T23:51:16Z",
    "url": "https://m.bunjang.co.kr/products/396510668",
    "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460958130,
-   "title": "(A급/XL) / 셀린느 트리오페 벨벳 카라 폴로 티셔츠",
-   "price": 1550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T23:47:55Z",
-   "url": "https://m.bunjang.co.kr/products/460958130",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -561,5 +642,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:25:19+09:00"
+ "collected_at": "2026-12-18T06:22:33+09:00"
 }

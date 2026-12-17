@@ -4,59 +4,602 @@
   "골프백"
  ],
  "search_totals": {
-  "골프백": 4501
+  "골프백": 4512
  },
  "fetched": 120,
  "unique": 119,
- "kept": 58,
- "used_for_stats": 49,
+ "kept": 55,
+ "used_for_stats": 46,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 64,
  "stats": {
-  "count": 49,
-  "count_before_iqr": 49,
-  "median": 145000,
-  "mean": 162755,
-  "p25": 85000,
-  "p75": 250000,
+  "count": 46,
+  "count_before_iqr": 46,
+  "median": 110000,
+  "mean": 153113,
+  "p25": 78000,
+  "p75": 235000,
   "min": 40000,
   "max": 350000
  },
  "listings": [
   {
-   "pid": 458475230,
-   "title": "(새상품) 급전 급처 캘러웨이 여성 골프백 화이트",
-   "price": 96000,
+   "pid": 420350749,
+   "title": "볼빅 골프백 화이트",
+   "price": 85000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T19:53:43Z",
-   "url": "https://m.bunjang.co.kr/products/458475230",
-   "favorites": 1,
-   "tags": [
-    "급처",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
+   "updated_at": "2026-12-17T20:32:14Z",
+   "url": "https://m.bunjang.co.kr/products/420350749",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
   },
   {
-   "pid": 363705512,
-   "title": "낫띵리튼 미니 골프백 블랙",
-   "price": 130000,
+   "pid": 420351783,
+   "title": "골프백 골프채 세트",
+   "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T16:25:05Z",
-   "url": "https://m.bunjang.co.kr/products/363705512",
+   "updated_at": "2026-12-17T20:32:14Z",
+   "url": "https://m.bunjang.co.kr/products/420351783",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459441264,
+   "title": "어메이징크리 골프백 캐디백",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T17:37:05Z",
+   "url": "https://m.bunjang.co.kr/products/459441264",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 447368929,
-   "title": "테일러메이드 골프백 판매",
+   "pid": 458573359,
+   "title": "말본 코카콜라 골프백",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T17:36:56Z",
+   "url": "https://m.bunjang.co.kr/products/458573359",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462040350,
+   "title": "말본 골프백",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T17:36:40Z",
+   "url": "https://m.bunjang.co.kr/products/462040350",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432624767,
+   "title": "무료배송 징크 골프백 베이지",
+   "price": 345000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T16:16:43Z",
+   "url": "https://m.bunjang.co.kr/products/432624767",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429007612,
+   "title": "무료배송 ANEW 골프백 블랙 핑크 스탠드",
+   "price": 289000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T16:16:43Z",
+   "url": "https://m.bunjang.co.kr/products/429007612",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422562756,
+   "title": "말본 골프 스탠드백 그린",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T14:47:16Z",
+   "url": "https://m.bunjang.co.kr/products/422562756",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458605081,
+   "title": "타이틀리스트 소프트 핑크/화이트 골프백 TB23CTELSK-51",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T13:09:29Z",
+   "url": "https://m.bunjang.co.kr/products/458605081",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434310468,
+   "title": "캘러웨이 골프백",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:48:45Z",
+   "url": "https://m.bunjang.co.kr/products/434310468",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432948808,
+   "title": "지포어 보스턴백 골프백 팝니다",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:24:07Z",
+   "url": "https://m.bunjang.co.kr/products/432948808",
+   "favorites": 54,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448096587,
+   "title": "낫띵리튼 골프백 미니 오이스터화이트",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:51:18Z",
+   "url": "https://m.bunjang.co.kr/products/448096587",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461948081,
+   "title": "LANVIN 랑방 블랑 골프 백 레터링 팬츠 44 사이즈 정품",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:21:36Z",
+   "url": "https://m.bunjang.co.kr/products/461948081",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401353448,
+   "title": "말본 토트백 골프백 팝니다",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:35:28Z",
+   "url": "https://m.bunjang.co.kr/products/401353448",
+   "favorites": 39,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436680474,
+   "title": "말본 보스턴백 골프백 팝니다",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:35:27Z",
+   "url": "https://m.bunjang.co.kr/products/436680474",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450293837,
+   "title": "말본 캐디백 골프백 팝니다",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:35:23Z",
+   "url": "https://m.bunjang.co.kr/products/450293837",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 267763924,
+   "title": "벤츠 골프백/보스턴백 베이지 미개봉(무료배송)",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:34:19Z",
+   "url": "https://m.bunjang.co.kr/products/267763924",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 354703964,
+   "title": "중고 미즈노 MX700 페어웨이우드 5번 18도 R 강도 골프채 골프백",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:01:29Z",
+   "url": "https://m.bunjang.co.kr/products/354703964",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436301174,
+   "title": "BMW 골프백 보스턴백",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:49:49Z",
+   "url": "https://m.bunjang.co.kr/products/436301174",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 317653955,
+   "title": "낫띵리튼 nothing written 클래식 골프백 (오리지널 사이즈)",
+   "price": 64000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:45:45Z",
+   "url": "https://m.bunjang.co.kr/products/317653955",
+   "favorites": 42,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461912543,
+   "title": "말본 골프백 다크 그린 아이보리",
+   "price": 63000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:27:30Z",
+   "url": "https://m.bunjang.co.kr/products/461912543",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 402890991,
+   "title": "말본 베이직 퍼포먼스 보스턴백 골프백 팝니다",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T07:33:34Z",
+   "url": "https://m.bunjang.co.kr/products/402890991",
+   "favorites": 32,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451964767,
+   "title": "지포어 토트백 골프백 팝니다",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T07:33:32Z",
+   "url": "https://m.bunjang.co.kr/products/451964767",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461861066,
+   "title": "파리게이츠 PEARLY GATES 바퀴형 캐디백 블랙 골프백",
+   "price": 198000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T06:18:15Z",
+   "url": "https://m.bunjang.co.kr/products/461861066",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448166263,
+   "title": "(새상품 국내당일)말본 골프백 그린",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:46:00Z",
+   "url": "https://m.bunjang.co.kr/products/448166263",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 414586384,
+   "title": "골프 백 그린",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:32:02Z",
+   "url": "https://m.bunjang.co.kr/products/414586384",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418699539,
+   "title": "골프캐리어 머제스티 Majesty골프캐디백 휠 골프백",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:02:39Z",
+   "url": "https://m.bunjang.co.kr/products/418699539",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461818986,
+   "title": "자동차 메이커 벤츠ENZ 골프백 저렴히 팝니다",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T03:15:13Z",
+   "url": "https://m.bunjang.co.kr/products/461818986",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461814429,
+   "title": "J.린드버그 골프 백 화이트",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:56:38Z",
+   "url": "https://m.bunjang.co.kr/products/461814429",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444564825,
+   "title": "클리블랜드 골프백 블랙",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:12:12Z",
+   "url": "https://m.bunjang.co.kr/products/444564825",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444586709,
+   "title": "미사용품 BMW JET BLACK 경량 골프백 입니다",
+   "price": 239000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:08:11Z",
+   "url": "https://m.bunjang.co.kr/products/444586709",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 456134888,
+   "title": "새상품) 말본 골프백         #당일발송",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T16:02:10Z",
-   "url": "https://m.bunjang.co.kr/products/447368929",
+   "updated_at": "2026-12-17T00:57:34Z",
+   "url": "https://m.bunjang.co.kr/products/456134888",
    "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 456134139,
+   "title": "새상품) 말본 골프백         #당일발송",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:57:34Z",
+   "url": "https://m.bunjang.co.kr/products/456134139",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 456074354,
+   "title": "새상품)말본 트롤리 골프백        #당일발송",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:57:34Z",
+   "url": "https://m.bunjang.co.kr/products/456074354",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 129578955,
+   "title": "한정판 남성용 장밥티스트 네이비실버 색상 보스턴백 정리///아이언세트,골프백,캐디백,드라이버,유틸리티우드,페어웨이우드,웨지,퍼터",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:46:58Z",
+   "url": "https://m.bunjang.co.kr/products/129578955",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 186369742,
+   "title": "존바이런 리미티드 에디션 골프백 캐디백 보스턴백 세트///아이언세트,드라이버,유틸리티우드,페어웨이우드,퍼터,웨지",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:46:28Z",
+   "url": "https://m.bunjang.co.kr/products/186369742",
+   "favorites": 117,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 304082475,
+   "title": "25 테일러메이드 올뉴 스텔스글로리 아이언커버 캐디백,아이언세트,골프백",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:46:15Z",
+   "url": "https://m.bunjang.co.kr/products/304082475",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 155587619,
+   "title": "한정판 장밥티스트 골프우산 이중방풍우산 정리//캐디백,아이언세트,골프백,",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:46:05Z",
+   "url": "https://m.bunjang.co.kr/products/155587619",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 244274003,
+   "title": "최신형 장밥티스트 명품 골프채 퍼터 커버 정리/드라이버,골프백,아이언세트",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:46:01Z",
+   "url": "https://m.bunjang.co.kr/products/244274003",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 244265732,
+   "title": "최신형 장밥티스트 골프채 아이언커버 10개정리/드라이버,골프백,아이언세트",
+   "price": 198000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:45:58Z",
+   "url": "https://m.bunjang.co.kr/products/244265732",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 244268222,
+   "title": "최신형 장밥티스트 골프채 페어웨이우드 커버 정리/골프백,캐디백,아이언세트",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:45:54Z",
+   "url": "https://m.bunjang.co.kr/products/244268222",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 128900650,
+   "title": "여성용 프랑스 또마 초경량 스탠드백 및 캐리어형 보스턴백 골프백세트",
+   "price": 298000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:45:42Z",
+   "url": "https://m.bunjang.co.kr/products/128900650",
+   "favorites": 58,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441747612,
+   "title": "허스키 브라운  보스톤백 골프백 여행가방",
+   "price": 63200,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:37:43Z",
+   "url": "https://m.bunjang.co.kr/products/441747612",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459454965,
+   "title": "WAAC 유틸리티 골프백 블랙 새제품",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:34:08Z",
+   "url": "https://m.bunjang.co.kr/products/459454965",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 409708501,
+   "title": "혼마 골프백 골프 가방 캐디백",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:20:20Z",
+   "url": "https://m.bunjang.co.kr/products/409708501",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423386459,
+   "title": "헬베스코 렉서스골프백세트 경량백",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:54:46Z",
+   "url": "https://m.bunjang.co.kr/products/423386459",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447638192,
+   "title": "BMW 골프백 M 스탠드백 카본 골프백",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:53:08Z",
+   "url": "https://m.bunjang.co.kr/products/447638192",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459843389,
+   "title": "메르세데스-벤츠 골프백 네이비/화이트",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:36:00Z",
+   "url": "https://m.bunjang.co.kr/products/459843389",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461558057,
+   "title": "BMW 여성 캐리어 골프백세트(새제품)캐디백+보스턴백",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T22:50:46Z",
+   "url": "https://m.bunjang.co.kr/products/461558057",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 456488894,
+   "title": "BMW 경량 골프백세트 새제품 제트블랙색상",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T22:50:46Z",
+   "url": "https://m.bunjang.co.kr/products/456488894",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 362265428,
+   "title": "[정품] 어뉴 하프백 골프백 캐디백 판매",
+   "price": 169000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T22:32:06Z",
+   "url": "https://m.bunjang.co.kr/products/362265428",
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -71,144 +614,6 @@
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 418699539,
-   "title": "골프캐리어 머제스티 Majesty골프캐디백 휠 골프백",
-   "price": 151000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T14:21:02Z",
-   "url": "https://m.bunjang.co.kr/products/418699539",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436680474,
-   "title": "말본 보스턴백 골프백 팝니다",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T13:00:59Z",
-   "url": "https://m.bunjang.co.kr/products/436680474",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450293837,
-   "title": "말본 캐디백 골프백 팝니다",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T13:00:57Z",
-   "url": "https://m.bunjang.co.kr/products/450293837",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434310468,
-   "title": "캘러웨이 골프백",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:58:36Z",
-   "url": "https://m.bunjang.co.kr/products/434310468",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461687956,
-   "title": "이부키 골프백",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:23:18Z",
-   "url": "https://m.bunjang.co.kr/products/461687956",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 274244835,
-   "title": "벤츠 골프백 블랙 미개봉(무료배송)",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:47:35Z",
-   "url": "https://m.bunjang.co.kr/products/274244835",
-   "favorites": 14,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 283501372,
-   "title": "벤츠 스탠드 골프백/보스턴백 블랙 미개봉(무료배송)",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:47:31Z",
-   "url": "https://m.bunjang.co.kr/products/283501372",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 354703964,
-   "title": "중고 미즈노 MX700 페어웨이우드 5번 18도 R 강도 골프채 골프백",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:36:34Z",
-   "url": "https://m.bunjang.co.kr/products/354703964",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436820903,
-   "title": "골프채 골프 백 골라가세요",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:27:11Z",
-   "url": "https://m.bunjang.co.kr/products/436820903",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 219924933,
-   "title": "벤츠골프백 미개봉(무료배송)",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:42:04Z",
-   "url": "https://m.bunjang.co.kr/products/219924933",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 402890991,
-   "title": "말본 베이직 퍼포먼스 보스턴백 골프백 팝니다",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:27:09Z",
-   "url": "https://m.bunjang.co.kr/products/402890991",
-   "favorites": 32,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451964767,
-   "title": "지포어 토트백 골프백 팝니다",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:27:07Z",
-   "url": "https://m.bunjang.co.kr/products/451964767",
-   "favorites": 2,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -234,118 +639,6 @@
    "condition": "중고"
   },
   {
-   "pid": 446249204,
-   "title": "말본 골프 백",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:28:42Z",
-   "url": "https://m.bunjang.co.kr/products/446249204",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422562756,
-   "title": "말본 골프 스탠드백 그린",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:03:29Z",
-   "url": "https://m.bunjang.co.kr/products/422562756",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448096587,
-   "title": "낫띵리튼 골프백 미니 오이스터화이트",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:35:57Z",
-   "url": "https://m.bunjang.co.kr/products/448096587",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432948808,
-   "title": "지포어 보스턴백 골프백 팝니다",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:05:52Z",
-   "url": "https://m.bunjang.co.kr/products/432948808",
-   "favorites": 54,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 401353448,
-   "title": "말본 토트백 골프백 팝니다",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:05:49Z",
-   "url": "https://m.bunjang.co.kr/products/401353448",
-   "favorites": 39,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461591234,
-   "title": "[미사용/정품] DAVID 데이비드 골프채 세트 팔아요 DP-101 (골프채, 골프공, 장갑, 골프백)",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:54:27Z",
-   "url": "https://m.bunjang.co.kr/products/461591234",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 398961711,
-   "title": "낫띵리튼 미니 골프백 (마호가니 컬러)",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:19:23Z",
-   "url": "https://m.bunjang.co.kr/products/398961711",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414060816,
-   "title": "낫띵리튼 클래식 미니 골프백 (마호가니) +더스트백",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:22:08Z",
-   "url": "https://m.bunjang.co.kr/products/414060816",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 429677113,
-   "title": "무료배송 말본 골프 스탠드백",
-   "price": 299000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:03:33Z",
-   "url": "https://m.bunjang.co.kr/products/429677113",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444564825,
-   "title": "클리블랜드 골프백 블랙",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:50:27Z",
-   "url": "https://m.bunjang.co.kr/products/444564825",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461558216,
    "title": "골프백 젝시오",
    "price": 100000,
@@ -355,334 +648,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 461558057,
-   "title": "BMW 여성 캐리어 골프백세트(새제품)캐디백+보스턴백",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:40:37Z",
-   "url": "https://m.bunjang.co.kr/products/461558057",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459441264,
-   "title": "어메이징크리 골프백 캐디백",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:05:58Z",
-   "url": "https://m.bunjang.co.kr/products/459441264",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458573359,
-   "title": "말본 코카콜라 골프백",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:05:50Z",
-   "url": "https://m.bunjang.co.kr/products/458573359",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 127722698,
-   "title": "남성용 한정판 일본명품 극 프리미엄 키와미 피팅 웨지 골프채 정리/골프백",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:50:53Z",
-   "url": "https://m.bunjang.co.kr/products/127722698",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 186369742,
-   "title": "존바이런 리미티드 에디션 골프백 캐디백 보스턴백 세트///아이언세트,드라이버,유틸리티우드,페어웨이우드,퍼터,웨지",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:50:32Z",
-   "url": "https://m.bunjang.co.kr/products/186369742",
-   "favorites": 117,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 126628729,
-   "title": "한정판 남성용 명품 마이너리티 컬렉션 캐디백 골프백 정리///아이언세트,드라이버,페어웨이우드,유틸리티우드,퍼터,웨지",
-   "price": 295000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:50:27Z",
-   "url": "https://m.bunjang.co.kr/products/126628729",
-   "favorites": 80,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 304082475,
-   "title": "25 테일러메이드 올뉴 스텔스글로리 아이언커버 캐디백,아이언세트,골프백",
-   "price": 145000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:50:18Z",
-   "url": "https://m.bunjang.co.kr/products/304082475",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 244269583,
-   "title": "최신형 장밥티스트 골프채 유틸리티우드 커버 정리/골프백,캐디백,아이언세트",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:50:09Z",
-   "url": "https://m.bunjang.co.kr/products/244269583",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 140784907,
-   "title": "장밥티스트 퍼터 커버 자석형 일자형 타입 ////골프백,캐디백,아이언세트",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:49:57Z",
-   "url": "https://m.bunjang.co.kr/products/140784907",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 147108750,
-   "title": "여성용 프랑스 또마 초경량 스탠드백 및 보스턴백 골프백 캐디백 세트 정리",
-   "price": 298000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:49:53Z",
-   "url": "https://m.bunjang.co.kr/products/147108750",
-   "favorites": 113,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459454965,
-   "title": "WAAC 유틸리티 골프백 블랙 새제품",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:29:45Z",
-   "url": "https://m.bunjang.co.kr/products/459454965",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 428859273,
-   "title": "테일러메이드 프리미엄 골프 스탠드백 새제품 스페셜에디션",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:10:00Z",
-   "url": "https://m.bunjang.co.kr/products/428859273",
-   "favorites": 12,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 456488894,
-   "title": "BMW 경량 골프백세트 새제품 제트블랙색상",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T22:55:48Z",
-   "url": "https://m.bunjang.co.kr/products/456488894",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461188289,
-   "title": "투미 보스턴백 골프백",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T22:42:08Z",
-   "url": "https://m.bunjang.co.kr/products/461188289",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 362265428,
-   "title": "[정품] 어뉴 하프백 골프백 캐디백 판매",
-   "price": 169000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T22:39:46Z",
-   "url": "https://m.bunjang.co.kr/products/362265428",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450162732,
-   "title": "마크앤로아 골프백 화이트",
-   "price": 195000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T22:17:14Z",
-   "url": "https://m.bunjang.co.kr/products/450162732",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461110167,
-   "title": "야마하 골프백",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T10:09:00Z",
-   "url": "https://m.bunjang.co.kr/products/461110167",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461017414,
-   "title": "아카타 X50 골프채 풀세트 + 테일러메이드 RBZ 드라이버 / 입문용, 골프백",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T04:42:24Z",
-   "url": "https://m.bunjang.co.kr/products/461017414",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459843389,
-   "title": "메르세데스-벤츠 골프백 네이비/화이트",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T00:26:32Z",
-   "url": "https://m.bunjang.co.kr/products/459843389",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460923463,
-   "title": "골프백 세트 및 걸프채",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T16:02:41Z",
-   "url": "https://m.bunjang.co.kr/products/460923463",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460809241,
-   "title": "BMW 골프백 다크그레이",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T10:34:46Z",
-   "url": "https://m.bunjang.co.kr/products/460809241",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460682804,
-   "title": "경량 대용량 휠 바퀴형 골프백 내구성 강화 실용 수납 남녀공용 캐디백",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T07:47:34Z",
-   "url": "https://m.bunjang.co.kr/products/460682804",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460413021,
-   "title": "Tigeroar 골프채 풀세트 판매합니다 +테일러 메이드 골프백",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T15:02:22Z",
-   "url": "https://m.bunjang.co.kr/products/460413021",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460395333,
-   "title": "나띵리튼 골프백 블랙",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T14:03:55Z",
-   "url": "https://m.bunjang.co.kr/products/460395333",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459984311,
-   "title": "볼빅 골프백 퍼플중고",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T13:16:41Z",
-   "url": "https://m.bunjang.co.kr/products/459984311",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459983892,
-   "title": "폭스바겐 골프백 네이비중고",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T13:15:26Z",
-   "url": "https://m.bunjang.co.kr/products/459983892",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459982321,
-   "title": "ANGLF 골프백 캐디백특A급",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T13:09:46Z",
-   "url": "https://m.bunjang.co.kr/products/459982321",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459981848,
-   "title": "일산미라지골프백",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T13:08:18Z",
-   "url": "https://m.bunjang.co.kr/products/459981848",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459767256,
-   "title": "PXG 경량 골프 스탠드백",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T01:21:32Z",
-   "url": "https://m.bunjang.co.kr/products/459767256",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:47:54+09:00"
+ "collected_at": "2026-12-18T06:47:01+09:00"
 }

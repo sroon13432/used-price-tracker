@@ -5,27 +5,38 @@
   "윌슨 클래시 100 테니스 라켓"
  ],
  "search_totals": {
-  "윌슨 클래시": 8,
-  "윌슨 클래시 100 테니스 라켓": 2
+  "윌슨 클래시": 9,
+  "윌슨 클래시 100 테니스 라켓": 3
  },
- "fetched": 10,
- "unique": 8,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 12,
+ "unique": 9,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 194000,
-  "mean": 202500,
-  "p25": 150250,
-  "p75": 255000,
-  "min": 130000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 193000,
+  "mean": 187857,
+  "p25": 130000,
+  "p75": 240000,
+  "min": 100000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 461968803,
+   "title": "윌슨 클래시 100L V1 테니스라켓 팝니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:18:46Z",
+   "url": "https://m.bunjang.co.kr/products/461968803",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461041876,
    "title": "윌슨 클래시 100 프로 리버스 테니스 라켓",
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:30:04+09:00"
+ "collected_at": "2026-12-18T06:32:21+09:00"
 }

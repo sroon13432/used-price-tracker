@@ -4,26 +4,37 @@
   "로드바이크"
  ],
  "search_totals": {
-  "로드바이크": 194
+  "로드바이크": 192
  },
  "fetched": 120,
  "unique": 120,
- "kept": 32,
- "used_for_stats": 32,
+ "kept": 31,
+ "used_for_stats": 31,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 88,
+ "dropped": 89,
  "stats": {
-  "count": 32,
-  "count_before_iqr": 32,
-  "median": 402500,
-  "mean": 559241,
-  "p25": 192500,
-  "p75": 875000,
+  "count": 31,
+  "count_before_iqr": 31,
+  "median": 405000,
+  "mean": 569539,
+  "p25": 190000,
+  "p75": 900000,
   "min": 131000,
   "max": 1350000
  },
  "listings": [
+  {
+   "pid": 440817114,
+   "title": "풀카본 리파인드6 로드바이크 싸게판매!!",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T03:13:17Z",
+   "url": "https://m.bunjang.co.kr/products/440817114",
+   "favorites": 69,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461600901,
    "title": "bh 카본 로드 바이크 프레임 로드 림브 44사이즈",
@@ -32,28 +43,6 @@
    "updated_at": "2026-12-16T07:30:12Z",
    "url": "https://m.bunjang.co.kr/products/461600901",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440817114,
-   "title": "풀카본 리파인드6 로드바이크 싸게판매!!",
-   "price": 1350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:54:45Z",
-   "url": "https://m.bunjang.co.kr/products/440817114",
-   "favorites": 71,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448097437,
-   "title": "트리곤 페인킬러 SL 로드바이크",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T14:01:21Z",
-   "url": "https://m.bunjang.co.kr/products/448097437",
-   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -110,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-20T02:14:33Z",
    "url": "https://m.bunjang.co.kr/products/450412052",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -381,5 +370,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:47:54+09:00"
+ "collected_at": "2026-12-18T06:47:01+09:00"
 }

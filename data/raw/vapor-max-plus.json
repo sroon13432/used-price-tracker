@@ -5,31 +5,457 @@
   "나이키 베이퍼맥스 플러스"
  ],
  "search_totals": {
-  "베이퍼맥스": 1043,
+  "베이퍼맥스": 1041,
   "나이키 베이퍼맥스 플러스": 36
  },
  "fetched": 156,
- "unique": 151,
- "kept": 110,
- "used_for_stats": 104,
- "excluded_new": 6,
+ "unique": 152,
+ "kept": 113,
+ "used_for_stats": 105,
+ "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 41,
+ "dropped": 39,
  "stats": {
-  "count": 90,
-  "count_before_iqr": 104,
+  "count": 93,
+  "count_before_iqr": 105,
   "median": 70000,
-  "mean": 73493,
-  "p25": 54750,
+  "mean": 72888,
+  "p25": 55500,
   "p75": 80000,
   "min": 40000,
-  "max": 170000
+  "max": 150000
  },
  "listings": [
   {
+   "pid": 213465826,
+   "title": "베이퍼맥스 3 메탈릭실버",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T15:45:55Z",
+   "url": "https://m.bunjang.co.kr/products/213465826",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 285209628,
+   "title": "나이키 베이퍼맥스 3.0 270사이즈",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T15:03:48Z",
+   "url": "https://m.bunjang.co.kr/products/285209628",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462018865,
+   "title": "[새상품/270] 나이키 에어 베이퍼맥스 2023 플라이니트 퓨어 플래티넘",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T14:59:39Z",
+   "url": "https://m.bunjang.co.kr/products/462018865",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 430006685,
+   "title": "나이키 베이퍼맥스 97 아시아 285사이즈 중고 판매",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T13:55:47Z",
+   "url": "https://m.bunjang.co.kr/products/430006685",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461994201,
+   "title": "구제짱짱맨 240 나이키 에어 베이퍼맥스 울프그레이 운동화",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T13:33:28Z",
+   "url": "https://m.bunjang.co.kr/products/461994201",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461974965,
+   "title": "나이키 에어맥스 베이퍼맥스 플라이니트/여성(240mm)/s2643/새상품수준",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:36:25Z",
+   "url": "https://m.bunjang.co.kr/products/461974965",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 461973203,
+   "title": "나이키 에어맥스 베이퍼맥스 플라이니트/여성(240mm)/s2643/새상품수준",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:31:25Z",
+   "url": "https://m.bunjang.co.kr/products/461973203",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 440459177,
+   "title": "나이키 에어 베이퍼맥스 플라이니트 2 화이트 (290)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T12:15:10Z",
+   "url": "https://m.bunjang.co.kr/products/440459177",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 328426477,
+   "title": "(w245)베이퍼맥스 트리플블랙2.0",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:40:17Z",
+   "url": "https://m.bunjang.co.kr/products/328426477",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319778755,
+   "title": "230 나이키 베이퍼맥스 플라이니트 운동화[5004]",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:36:32Z",
+   "url": "https://m.bunjang.co.kr/products/319778755",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383721929,
+   "title": "270 나이키 에어 베이퍼맥스 운동화 [1278]",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:30:40Z",
+   "url": "https://m.bunjang.co.kr/products/383721929",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 357942218,
+   "title": "270 나이키 베이퍼맥스 2021 운동화 [0827]",
+   "price": 52000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:28:37Z",
+   "url": "https://m.bunjang.co.kr/products/357942218",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 396568644,
+   "title": "270 나이키 에어 베이퍼맥스 운동화 [3043]",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:28:30Z",
+   "url": "https://m.bunjang.co.kr/products/396568644",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 360971571,
+   "title": "240 나이키 베이퍼맥스 운동화 [2002]",
+   "price": 66000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:24:26Z",
+   "url": "https://m.bunjang.co.kr/products/360971571",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404756981,
+   "title": "나이키 에어 베이퍼맥스 265",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:09:50Z",
+   "url": "https://m.bunjang.co.kr/products/404756981",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408160029,
+   "title": "나이키 에어 베이퍼맥스265mm",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:09:50Z",
+   "url": "https://m.bunjang.co.kr/products/408160029",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421539293,
+   "title": "나이키 에어 베이퍼맥스 플라이니트3 블랙 [240]",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:35:03Z",
+   "url": "https://m.bunjang.co.kr/products/421539293",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445619668,
+   "title": "[280] 나이키 에어 베이퍼맥스 2023 플라이니트 트리플블랙",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:11:22Z",
+   "url": "https://m.bunjang.co.kr/products/445619668",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 100572731,
+   "title": "베이퍼 맥스",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:53:17Z",
+   "url": "https://m.bunjang.co.kr/products/100572731",
+   "favorites": 31,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 100573139,
+   "title": "베이퍼맥스97 / 맥스97",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:53:17Z",
+   "url": "https://m.bunjang.co.kr/products/100573139",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461919391,
+   "title": "빈티지하서 270 나이키 에어 베이퍼맥스 플라이니트 블랙 다크 그레이 스니커즈",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:52:28Z",
+   "url": "https://m.bunjang.co.kr/products/461919391",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 217636561,
+   "title": "245 나이키 에어 베이퍼맥스 플라이니트 오트밀 화이트 팬텀",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:12:34Z",
+   "url": "https://m.bunjang.co.kr/products/217636561",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453695339,
+   "title": "나이키 에어 베이퍼맥스 플라이니트 2 블랙 화이트",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:06:35Z",
+   "url": "https://m.bunjang.co.kr/products/453695339",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461905223,
+   "title": "나이키 베이퍼맥스",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:01:27Z",
+   "url": "https://m.bunjang.co.kr/products/461905223",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 322633691,
+   "title": "[290] 나이키 에어 베이퍼맥스 플라이니트 3.0 트리플 블랙 팝니다",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:47:55Z",
+   "url": "https://m.bunjang.co.kr/products/322633691",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460689315,
+   "title": "나이키 X 아크로님 베이퍼맥스 255",
+   "price": 93000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:20:51Z",
+   "url": "https://m.bunjang.co.kr/products/460689315",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461886152,
+   "title": "나이키 정품 에어 베이퍼맥스 2021 플라이니트 화이트",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T07:53:44Z",
+   "url": "https://m.bunjang.co.kr/products/461886152",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461843965,
+   "title": "나이키 에어 베이퍼맥스 250",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:08:38Z",
+   "url": "https://m.bunjang.co.kr/products/461843965",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445318680,
+   "title": "나이키 에어 베이퍼맥스 런 유틸리티 NRG (White/Black)",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:32:25Z",
+   "url": "https://m.bunjang.co.kr/products/445318680",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 177426998,
+   "title": "나이키 베이퍼맥스 트리플블랙 265 (849558-007)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:16:47Z",
+   "url": "https://m.bunjang.co.kr/products/177426998",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444788084,
+   "title": "베이퍼맥스 울프 evo290 팝니다",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T03:34:11Z",
+   "url": "https://m.bunjang.co.kr/products/444788084",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 281984740,
+   "title": "나이키베이퍼맥스",
+   "price": 97000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T03:06:47Z",
+   "url": "https://m.bunjang.co.kr/products/281984740",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 337682165,
+   "title": "인기/새상품 나이키 에어 베이퍼맥스 플라이니트 화이트 230",
+   "price": 149400,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:56:43Z",
+   "url": "https://m.bunjang.co.kr/products/337682165",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 437880246,
+   "title": "나이키 스니커즈 에어 베이퍼맥스 2021 플라이니트 플럼 포그 운동화 사이즈230",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T02:39:00Z",
+   "url": "https://m.bunjang.co.kr/products/437880246",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455510203,
+   "title": "나이키 에어 베이퍼맥스 플라이니트 2 화이트 블랙 280",
+   "price": 285000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:12:35Z",
+   "url": "https://m.bunjang.co.kr/products/455510203",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 385434209,
+   "title": "240 나이키 에어 베이퍼맥스 여성 운동화 [5094]",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:11:40Z",
+   "url": "https://m.bunjang.co.kr/products/385434209",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427590435,
+   "title": "[상태아주좋음] 나이키 에어 베이퍼맥스 97 실버불렛 270",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T22:45:45Z",
+   "url": "https://m.bunjang.co.kr/products/427590435",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382037319,
+   "title": "베이퍼맥스 플라이니트",
+   "price": 50260,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T22:31:43Z",
+   "url": "https://m.bunjang.co.kr/products/382037319",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461768821,
    "title": "나이키 베이퍼맥스 플러스 검흰 275",
-   "price": 75000,
+   "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-16T21:10:56Z",
    "url": "https://m.bunjang.co.kr/products/461768821",
@@ -40,7 +466,7 @@
   {
    "pid": 461768744,
    "title": "나이키 에어 베이퍼맥스 EVO 블랙",
-   "price": 75000,
+   "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-16T21:08:51Z",
    "url": "https://m.bunjang.co.kr/products/461768744",
@@ -60,28 +486,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 437986821,
-   "title": "나이키X오프화이트 베이퍼맥스 FK2 블랙 V2",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T16:46:25Z",
-   "url": "https://m.bunjang.co.kr/products/437986821",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435421676,
-   "title": "나이키 에어 베이퍼맥스 블랙 265",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T14:57:59Z",
-   "url": "https://m.bunjang.co.kr/products/435421676",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 461734725,
@@ -106,17 +510,6 @@
    "condition": "중고"
   },
   {
-   "pid": 285209628,
-   "title": "나이키 베이퍼맥스 3.0 270사이즈",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T14:15:32Z",
-   "url": "https://m.bunjang.co.kr/products/285209628",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461717379,
    "title": "나이키 에어 베이퍼맥스 97 실버불렛 (275)",
    "price": 50000,
@@ -124,127 +517,6 @@
    "updated_at": "2026-12-16T13:46:13Z",
    "url": "https://m.bunjang.co.kr/products/461717379",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 201258203,
-   "title": "나이키 베이퍼맥스 275사이즈",
-   "price": 54000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:17:43Z",
-   "url": "https://m.bunjang.co.kr/products/201258203",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455321219,
-   "title": "275) 나이키 에어 베이퍼맥스 플라이니트 1 다크 팀 레드",
-   "price": 137000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:44:32Z",
-   "url": "https://m.bunjang.co.kr/products/455321219",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433108486,
-   "title": "나이키 에어 베이퍼맥스 플라이니트 플래티넘 블랙 레드",
-   "price": 179000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:44:22Z",
-   "url": "https://m.bunjang.co.kr/products/433108486",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453695339,
-   "title": "나이키 에어 베이퍼맥스 플라이니트 2 블랙 화이트",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:03:17Z",
-   "url": "https://m.bunjang.co.kr/products/453695339",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404509099,
-   "title": "매물) 나이키 95 베이퍼맥스 270",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:23:59Z",
-   "url": "https://m.bunjang.co.kr/products/404509099",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427291622,
-   "title": "나이키 베이퍼맥스 플라이니트3 트리플블랙 285 판매합니나!",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:20:18Z",
-   "url": "https://m.bunjang.co.kr/products/427291622",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421539293,
-   "title": "나이키 에어 베이퍼맥스 플라이니트3 블랙 [240]",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:45:09Z",
-   "url": "https://m.bunjang.co.kr/products/421539293",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 197465081,
-   "title": "250 나이키 베이퍼맥스 미드나잇포그",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:13:57Z",
-   "url": "https://m.bunjang.co.kr/products/197465081",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 100572731,
-   "title": "베이퍼 맥스",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:13:52Z",
-   "url": "https://m.bunjang.co.kr/products/100572731",
-   "favorites": 31,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 100573139,
-   "title": "베이퍼맥스97 / 맥스97",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:13:52Z",
-   "url": "https://m.bunjang.co.kr/products/100573139",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 247925137,
-   "title": "나이키 에어 베이퍼맥스2019 정품 운동화 러닝화",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:02:50Z",
-   "url": "https://m.bunjang.co.kr/products/247925137",
-   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -271,94 +543,6 @@
    "condition": "중고"
   },
   {
-   "pid": 322633691,
-   "title": "[290] 나이키 에어 베이퍼맥스 플라이니트 3.0 트리플 블랙 팝니다",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:29:49Z",
-   "url": "https://m.bunjang.co.kr/products/322633691",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456127465,
-   "title": "나이키 베이퍼맥스 2023 플라이니트 라이트 울트라마린 265",
-   "price": 63000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:54:41Z",
-   "url": "https://m.bunjang.co.kr/products/456127465",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444788084,
-   "title": "베이퍼맥스 울프 evo290 팝니다",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:31:59Z",
-   "url": "https://m.bunjang.co.kr/products/444788084",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383192700,
-   "title": "나이키 오프화이트 에어 베이퍼맥스 v2 블랙 280",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:59:40Z",
-   "url": "https://m.bunjang.co.kr/products/383192700",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404756981,
-   "title": "나이키 에어 베이퍼맥스 265",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:50:19Z",
-   "url": "https://m.bunjang.co.kr/products/404756981",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408160029,
-   "title": "나이키 에어 베이퍼맥스265mm",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:50:19Z",
-   "url": "https://m.bunjang.co.kr/products/408160029",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460689315,
-   "title": "나이키 X 아크로님 베이퍼맥스 255",
-   "price": 93000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:42:34Z",
-   "url": "https://m.bunjang.co.kr/products/460689315",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455510498,
-   "title": "나이키 에어 베이퍼맥스2.0 오레오 280",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:35:03Z",
-   "url": "https://m.bunjang.co.kr/products/455510498",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459940141,
    "title": "나이키 에어 베이퍼맥스 트리플블랙 240",
    "price": 170000,
@@ -370,37 +554,13 @@
    "condition": "중고"
   },
   {
-   "pid": 246287968,
-   "title": "[새제품] 250 나이키 베이퍼맥스 2023 dv6840-002",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:16:30Z",
-   "url": "https://m.bunjang.co.kr/products/246287968",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 395005691,
-   "title": "[265] 나이키 베이퍼맥스 2023 퓨어 플래티넘",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T23:54:57Z",
-   "url": "https://m.bunjang.co.kr/products/395005691",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461202530,
    "title": "265 나이키 베이퍼맥스 운동화 | 1215A29",
    "price": 45000,
    "status": "SELLING",
    "updated_at": "2026-12-15T14:12:25Z",
    "url": "https://m.bunjang.co.kr/products/461202530",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -488,7 +648,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T00:50:00Z",
    "url": "https://m.bunjang.co.kr/products/459959788",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -554,7 +714,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T04:25:54Z",
    "url": "https://m.bunjang.co.kr/products/460622975",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -737,50 +897,6 @@
    "condition": "중고"
   },
   {
-   "pid": 409102064,
-   "title": "나이키 에어 베이퍼맥스 플라이니트 블랙 다크그레이 260",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:54:49Z",
-   "url": "https://m.bunjang.co.kr/products/409102064",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459311718,
-   "title": "[국내]01-CK2719-002-나이키-에어베이퍼맥스360-블랙틸그린-(진열상품)",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:01:06Z",
-   "url": "https://m.bunjang.co.kr/products/459311718",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459311242,
-   "title": "[국내]01-CK9670-100-나이키-에어베이퍼맥스360-화이트-(진열상품) / 245사이즈",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T12:00:03Z",
-   "url": "https://m.bunjang.co.kr/products/459311242",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459310995,
-   "title": "[국내]01-CK2719-200-나이키-에어베이퍼맥스360-메탈릭파슬-(진열상품)",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:59:18Z",
-   "url": "https://m.bunjang.co.kr/products/459310995",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459293700,
    "title": "[270] 나이키 에어 베이퍼맥스 플러스 트리플블랙",
    "price": 69650,
@@ -798,51 +914,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T10:16:44Z",
    "url": "https://m.bunjang.co.kr/products/459278509",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 367981862,
-   "title": "300 나이키 베이퍼맥스 2020 운동화 [1067]",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T02:48:41Z",
-   "url": "https://m.bunjang.co.kr/products/367981862",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442316306,
-   "title": "나이키 에어 베이퍼맥스 2021 여성 운동화 240 [2416]",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T22:38:31Z",
-   "url": "https://m.bunjang.co.kr/products/442316306",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442312212,
-   "title": "나이키 에어 베이퍼맥스 플라이니트 2020 운동화 260 [2415]",
-   "price": 52000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T22:38:27Z",
-   "url": "https://m.bunjang.co.kr/products/442312212",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459025307,
-   "title": "구제짱짱맨 285 나이키 에어 베이퍼맥스 2021 FK",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T12:25:20Z",
-   "url": "https://m.bunjang.co.kr/products/459025307",
-   "favorites": 0,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -866,19 +938,6 @@
    "url": "https://m.bunjang.co.kr/products/458834263",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458611416,
-   "title": "나이키 에어 베이퍼맥스 플라이니트 2 화이트 퓨어 플래티넘 급처",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T07:24:15Z",
-   "url": "https://m.bunjang.co.kr/products/458611416",
-   "favorites": 0,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -970,19 +1029,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457962302,
-   "title": "[새상품/270] 나이키 에어 베이퍼맥스 2023 플라이니트 퓨어 플래티넘",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T11:17:05Z",
-   "url": "https://m.bunjang.co.kr/products/457962302",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 388375084,
    "title": "나이키 에어 베이퍼맥스 플러스 블랙 볼트 280 사이즈",
    "price": 87000,
@@ -1005,24 +1051,13 @@
    "condition": "중고"
   },
   {
-   "pid": 456904050,
-   "title": "(235)나이키 에어 베이퍼맥스 에보 멀티 컬러 스니커즈",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T05:37:13Z",
-   "url": "https://m.bunjang.co.kr/products/456904050",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 455645858,
    "title": "나이키 에어 베이퍼맥스 플러스/남성(280mm)/s2580",
    "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-11-30T14:36:25Z",
    "url": "https://m.bunjang.co.kr/products/455645858",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1051,7 +1086,7 @@
   {
    "pid": 442382471,
    "title": "나이키 에어 베이퍼맥스 플러스 285mm",
-   "price": 270000,
+   "price": 220000,
    "status": "SELLING",
    "updated_at": "2026-10-23T06:43:25Z",
    "url": "https://m.bunjang.co.kr/products/442382471",
@@ -1251,5 +1286,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:20:56+09:00"
+ "collected_at": "2026-12-18T06:22:33+09:00"
 }

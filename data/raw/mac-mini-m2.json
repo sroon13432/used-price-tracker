@@ -6,28 +6,39 @@
   "Mac mini M2"
  ],
  "search_totals": {
-  "맥 미니 M2": 22,
-  "맥미니 M2": 23,
-  "Mac mini M2": 22
+  "맥 미니 M2": 23,
+  "맥미니 M2": 24,
+  "Mac mini M2": 23
  },
- "fetched": 67,
- "unique": 23,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 70,
+ "unique": 24,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 5,
-  "median": 899000,
-  "mean": 869800,
-  "p25": 650000,
-  "p75": 1100000,
-  "min": 650000,
-  "max": 1100000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 814500,
+  "mean": 804833,
+  "p25": 612500,
+  "p75": 987500,
+  "min": 500000,
+  "max": 1100000
  },
  "listings": [
+  {
+   "pid": 462027604,
+   "title": "M2 맥미니 8gb 256gb",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T15:41:48Z",
+   "url": "https://m.bunjang.co.kr/products/462027604",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452198195,
    "title": "맥 미니 M2 16 GB / 1 TB",
@@ -35,18 +46,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T13:58:13Z",
    "url": "https://m.bunjang.co.kr/products/452198195",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 461681140,
    "title": "맥미니 M2 8gb ssd512",
-   "price": 750000,
+   "price": 730000,
    "status": "SELLING",
    "updated_at": "2026-12-16T12:03:40Z",
    "url": "https://m.bunjang.co.kr/products/461681140",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -101,5 +112,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-17T05:43:20+09:00"
+ "collected_at": "2026-12-18T05:41:23+09:00"
 }

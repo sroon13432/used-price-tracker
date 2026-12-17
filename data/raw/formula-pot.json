@@ -4,26 +4,50 @@
   "분유포트"
  ],
  "search_totals": {
-  "분유포트": 85
+  "분유포트": 88
  },
- "fetched": 85,
- "unique": 85,
- "kept": 36,
- "used_for_stats": 25,
+ "fetched": 88,
+ "unique": 88,
+ "kept": 37,
+ "used_for_stats": 26,
  "excluded_new": 11,
  "excluded_variant": 0,
- "dropped": 49,
+ "dropped": 51,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 25,
-  "median": 70000,
-  "mean": 71680,
-  "p25": 49000,
-  "p75": 90500,
+  "count": 26,
+  "count_before_iqr": 26,
+  "median": 66500,
+  "mean": 71231,
+  "p25": 49500,
+  "p75": 88250,
   "min": 40000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 461916988,
+   "title": "라비킷 4세대 자동 출수형 분유포트 화이트",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:43:25Z",
+   "url": "https://m.bunjang.co.kr/products/461916988",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451647671,
+   "title": "[베이비부스트] 스마트 분유포트 새제품",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T00:57:30Z",
+   "url": "https://m.bunjang.co.kr/products/451647671",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 447474737,
    "title": "라비킷 4세대 분유포트 프로 1.5L 화이트(새재품)26년식",
@@ -42,20 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T03:16:01Z",
    "url": "https://m.bunjang.co.kr/products/451738467",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451647671,
-   "title": "[베이비부스트] 스마트 분유포트 새제품",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T15:06:24Z",
-   "url": "https://m.bunjang.co.kr/products/451647671",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -445,5 +456,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:34:48+09:00"
+ "collected_at": "2026-12-18T06:32:21+09:00"
 }

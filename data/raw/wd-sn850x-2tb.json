@@ -7,27 +7,38 @@
  ],
  "search_totals": {
   "SN850X 2TB": 19,
-  "WD SN850X": 20,
+  "WD SN850X": 21,
   "850X 2테라": 2
  },
- "fetched": 41,
- "unique": 30,
+ "fetched": 42,
+ "unique": 31,
  "kept": 8,
  "used_for_stats": 6,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 23,
  "stats": {
   "count": 6,
   "count_before_iqr": 6,
   "median": 397500,
-  "mean": 397500,
+  "mean": 395833,
   "p25": 372500,
-  "p75": 430000,
+  "p75": 427500,
   "min": 320000,
-  "max": 460000
+  "max": 450000
  },
  "listings": [
+  {
+   "pid": 461781887,
+   "title": "WD BLACK SN850X 2TB NVMe SSD",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:43:15Z",
+   "url": "https://m.bunjang.co.kr/products/461781887",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461695319,
    "title": "WD SN850X 마이크론 크루셜 P5 Plus NVMe M.2 1TB  2TB SSD",
@@ -35,17 +46,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T12:41:24Z",
    "url": "https://m.bunjang.co.kr/products/461695319",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460822622,
-   "title": "WD BLACK SN850X NVMe SSD 2TB",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T15:32:42Z",
-   "url": "https://m.bunjang.co.kr/products/460822622",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -68,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T07:34:22Z",
    "url": "https://m.bunjang.co.kr/products/460679865",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [
     "미개봉/새것"
    ],
@@ -121,5 +121,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:53:57+09:00"
+ "collected_at": "2026-12-18T05:53:15+09:00"
 }

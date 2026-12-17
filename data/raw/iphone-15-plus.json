@@ -11,23 +11,45 @@
   "iPhone 15 Plus": 66
  },
  "fetched": 306,
- "unique": 141,
+ "unique": 142,
  "kept": 51,
  "used_for_stats": 50,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 90,
+ "dropped": 91,
  "stats": {
   "count": 49,
   "count_before_iqr": 50,
   "median": 600000,
-  "mean": 609735,
+  "mean": 607061,
   "p25": 555000,
-  "p75": 667500,
-  "min": 420000,
+  "p75": 655000,
+  "min": 410000,
   "max": 760000
  },
  "listings": [
+  {
+   "pid": 460249254,
+   "title": "아이폰15플러스256기가",
+   "price": 410000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T10:59:02Z",
+   "url": "https://m.bunjang.co.kr/products/460249254",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461852212,
+   "title": "(4805)아이폰15플러스 256 깨끗한기기 판매",
+   "price": 599000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T05:42:32Z",
+   "url": "https://m.bunjang.co.kr/products/461852212",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459862127,
    "title": "아이폰 15플러스 128GB 블랙배터리100",
@@ -48,18 +70,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T12:54:20Z",
    "url": "https://m.bunjang.co.kr/products/455647570",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 460867283,
    "title": "애플 아이폰 15 플러스 256GB",
-   "price": 520000,
+   "price": 500000,
    "status": "SELLING",
    "updated_at": "2026-12-15T04:21:08Z",
    "url": "https://m.bunjang.co.kr/products/460867283",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -70,17 +92,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T01:09:14Z",
    "url": "https://m.bunjang.co.kr/products/437953129",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460249254,
-   "title": "아이폰15플러스256기가",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T06:39:45Z",
-   "url": "https://m.bunjang.co.kr/products/460249254",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -125,7 +136,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T07:12:12Z",
    "url": "https://m.bunjang.co.kr/products/458927449",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -171,7 +182,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-30T11:53:29Z",
    "url": "https://m.bunjang.co.kr/products/455594577",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -205,17 +216,6 @@
    "updated_at": "2026-11-17T01:07:16Z",
    "url": "https://m.bunjang.co.kr/products/449595203",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445072654,
-   "title": "s급)아이폰15플러스512",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-11-16T15:33:13Z",
-   "url": "https://m.bunjang.co.kr/products/445072654",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -296,7 +296,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-31T03:52:45Z",
    "url": "https://m.bunjang.co.kr/products/444539240",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -613,5 +613,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-17T05:43:20+09:00"
+ "collected_at": "2026-12-18T05:41:23+09:00"
 }

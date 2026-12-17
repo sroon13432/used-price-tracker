@@ -4,43 +4,32 @@
   "레오폴드 FC750R"
  ],
  "search_totals": {
-  "레오폴드 FC750R": 45
+  "레오폴드 FC750R": 46
  },
- "fetched": 45,
- "unique": 45,
+ "fetched": 46,
+ "unique": 46,
  "kept": 40,
  "used_for_stats": 40,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 6,
  "stats": {
   "count": 40,
   "count_before_iqr": 40,
   "median": 70000,
-  "mean": 78822,
-  "p25": 50750,
+  "mean": 78698,
+  "p25": 50000,
   "p75": 98750,
   "min": 40000,
   "max": 158900
  },
  "listings": [
   {
-   "pid": 419792419,
-   "title": "레오폴드 FC750R 키보드 팝니다",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T13:22:29Z",
-   "url": "https://m.bunjang.co.kr/products/419792419",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 417466585,
    "title": "레오폴드 FC750R OE 한글 청축 + 맞춤 제작 코일 USB 케이블",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T05:53:25Z",
+   "updated_at": "2026-12-17T04:53:23Z",
    "url": "https://m.bunjang.co.kr/products/417466585",
    "favorites": 8,
    "tags": [],
@@ -51,9 +40,20 @@
    "title": "레오폴드 Fc750rbt 저소음적축 키캡일괄판매",
    "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T02:51:26Z",
+   "updated_at": "2026-12-17T03:05:37Z",
    "url": "https://m.bunjang.co.kr/products/452115988",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419792419,
+   "title": "레오폴드 FC750R 키보드 팝니다",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T13:22:29Z",
+   "url": "https://m.bunjang.co.kr/products/419792419",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -93,7 +93,7 @@
   {
    "pid": 460484990,
    "title": "레오폴드 FC750R 저소음적축 키보드",
-   "price": 55000,
+   "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-13T19:55:26Z",
    "url": "https://m.bunjang.co.kr/products/460484990",
@@ -166,7 +166,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T09:19:55Z",
    "url": "https://m.bunjang.co.kr/products/458303860",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -473,5 +473,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T06:34:48+09:00"
+ "collected_at": "2026-12-18T06:32:21+09:00"
 }

@@ -5,67 +5,56 @@
   "3600 CPU"
  ],
  "search_totals": {
-  "라이젠 3600": 196,
-  "3600 CPU": 18
+  "라이젠 3600": 197,
+  "3600 CPU": 17
  },
- "fetched": 138,
- "unique": 66,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 137,
+ "unique": 62,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 57,
+ "dropped": 54,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 9,
-  "median": 74000,
-  "mean": 79875,
-  "p25": 70500,
-  "p75": 85500,
+  "count": 7,
+  "count_before_iqr": 8,
+  "median": 72000,
+  "mean": 71143,
+  "p25": 68000,
+  "p75": 74000,
   "min": 65000,
-  "max": 120000
+  "max": 75000
  },
  "listings": [
-  {
-   "pid": 461027675,
-   "title": "AMD 라이젠5 3600 + 쿨러",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T14:48:56Z",
-   "url": "https://m.bunjang.co.kr/products/461027675",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458887146,
-   "title": "[반본체] Ryzen 5 3600",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T09:44:32Z",
-   "url": "https://m.bunjang.co.kr/products/458887146",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 450580566,
    "title": "amd 3600 cpu",
    "price": 74000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T09:34:34Z",
+   "updated_at": "2026-12-17T09:39:39Z",
    "url": "https://m.bunjang.co.kr/products/450580566",
    "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 414788757,
-   "title": "AMD 라이젠5 3600 (마티스)",
-   "price": 89000,
+   "pid": 461027675,
+   "title": "AMD 라이젠5 3600 + 쿨러",
+   "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T05:16:32Z",
-   "url": "https://m.bunjang.co.kr/products/414788757",
+   "updated_at": "2026-12-17T05:20:06Z",
+   "url": "https://m.bunjang.co.kr/products/461027675",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431137502,
+   "title": "라이젠5 3600",
+   "price": 68000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T04:07:22Z",
+   "url": "https://m.bunjang.co.kr/products/431137502",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -129,5 +118,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:53:57+09:00"
+ "collected_at": "2026-12-18T05:53:15+09:00"
 }

@@ -6,28 +6,39 @@
   "라데온 7600"
  ],
  "search_totals": {
-  "RX 7600": 62,
-  "7600 그래픽카드": 4,
-  "라데온 7600": 5
+  "RX 7600": 64,
+  "7600 그래픽카드": 5,
+  "라데온 7600": 6
  },
- "fetched": 71,
- "unique": 50,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 75,
+ "unique": 52,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 49,
+ "dropped": 50,
  "stats": {
-  "count": 1,
-  "median": 340000,
-  "mean": 340000,
-  "p25": 340000,
+  "count": 2,
+  "median": 330000,
+  "mean": 330000,
+  "p25": 320000,
   "p75": 340000,
-  "min": 340000,
+  "min": 320000,
   "max": 340000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461882856,
+   "title": "아수스 rx7600 판매합니다",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T07:42:29Z",
+   "url": "https://m.bunjang.co.kr/products/461882856",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 436473873,
    "title": "사파이어 라데온 rx 7600 8GB 그래픽카드",
@@ -40,5 +51,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:38:44+09:00"
+ "collected_at": "2026-12-18T05:37:56+09:00"
 }

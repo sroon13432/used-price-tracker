@@ -10,13 +10,13 @@
   "i9 14900K": 73,
   "인텔 14900K": 167
  },
- "fetched": 313,
- "unique": 168,
+ "fetched": 290,
+ "unique": 165,
  "kept": 9,
  "used_for_stats": 7,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 159,
+ "dropped": 156,
  "stats": {
   "count": 7,
   "count_before_iqr": 7,
@@ -28,6 +28,17 @@
   "max": 830000
  },
  "listings": [
+  {
+   "pid": 456706768,
+   "title": "인텔 i9-14900K CPU (실사용 13일)",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T11:39:02Z",
+   "url": "https://m.bunjang.co.kr/products/456706768",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461572145,
    "title": "인텔정품 코어 i9 14900KF 보증 2030년",
@@ -71,17 +82,6 @@
    "updated_at": "2026-12-07T01:59:13Z",
    "url": "https://m.bunjang.co.kr/products/453288949",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456706768,
-   "title": "인텔 i9-14900K CPU (실사용 13일)",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T14:42:56Z",
-   "url": "https://m.bunjang.co.kr/products/456706768",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -134,5 +134,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:38:44+09:00"
+ "collected_at": "2026-12-18T05:37:56+09:00"
 }

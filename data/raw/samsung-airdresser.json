@@ -6,28 +6,39 @@
   "비스포크 에어드레서"
  ],
  "search_totals": {
-  "삼성 에어드레서": 45,
-  "에어드레서": 57,
+  "삼성 에어드레서": 47,
+  "에어드레서": 66,
   "비스포크 에어드레서": 15
  },
- "fetched": 117,
- "unique": 57,
- "kept": 36,
+ "fetched": 128,
+ "unique": 66,
+ "kept": 37,
  "used_for_stats": 33,
- "excluded_new": 3,
+ "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 29,
  "stats": {
   "count": 31,
   "count_before_iqr": 33,
-  "median": 617500,
-  "mean": 611371,
+  "median": 600000,
+  "mean": 590403,
   "p25": 450000,
   "p75": 750000,
-  "min": 220000,
+  "min": 200000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 461900972,
+   "title": "삼성 에어드레서 DF60R8300WB",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:46:07Z",
+   "url": "https://m.bunjang.co.kr/products/461900972",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460064777,
    "title": "삼성 비스포크 AI 에어드레서 DF18CB8600DR / 26년 1월 구매 / 원효로4가 직거래만",
@@ -43,14 +54,16 @@
   },
   {
    "pid": 459369562,
-   "title": "삼성 비스포크 에어드레서 (코타화이트)",
-   "price": 850000,
+   "title": "(미개봉) 삼성 비스포크 에어드레서 (코타화이트)",
+   "price": 800000,
    "status": "SELLING",
    "updated_at": "2026-12-10T14:53:28Z",
    "url": "https://m.bunjang.co.kr/products/459369562",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 443698267,
@@ -433,5 +446,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-17T05:58:44+09:00"
+ "collected_at": "2026-12-18T05:56:57+09:00"
 }
