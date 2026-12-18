@@ -6,28 +6,61 @@
   "다이슨 브이8"
  ],
  "search_totals": {
-  "다이슨 V8": 146,
-  "V8 플러피": 3,
+  "다이슨 V8": 145,
+  "V8 플러피": 4,
   "다이슨 브이8": 0
  },
- "fetched": 123,
+ "fetched": 124,
  "unique": 121,
- "kept": 18,
- "used_for_stats": 13,
+ "kept": 19,
+ "used_for_stats": 14,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 103,
+ "dropped": 102,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 110000,
-  "mean": 109300,
+  "count": 14,
+  "count_before_iqr": 14,
+  "median": 99950,
+  "mean": 105064,
   "p25": 50000,
-  "p75": 158500,
+  "p75": 149250,
   "min": 40000,
   "max": 213000
  },
  "listings": [
+  {
+   "pid": 431780272,
+   "title": "다이슨 V8 무선 청소기 본체만",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T07:22:32Z",
+   "url": "https://m.bunjang.co.kr/products/431780272",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462122534,
+   "title": "다이슨 V8 플러피 무선 청소기",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:52:02Z",
+   "url": "https://m.bunjang.co.kr/products/462122534",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 394386629,
+   "title": "다이슨V8무선청소기",
+   "price": 177000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:32:49Z",
+   "url": "https://m.bunjang.co.kr/products/394386629",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461958303,
    "title": "다이슨v8무선청소기.",
@@ -58,17 +91,6 @@
    "updated_at": "2026-12-17T03:48:13Z",
    "url": "https://m.bunjang.co.kr/products/461826146",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 394386629,
-   "title": "다이슨V8무선청소기",
-   "price": 177000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T23:34:11Z",
-   "url": "https://m.bunjang.co.kr/products/394386629",
-   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -132,17 +154,6 @@
    "updated_at": "2026-12-13T02:18:03Z",
    "url": "https://m.bunjang.co.kr/products/460170537",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431780272,
-   "title": "다이슨 V8 무선 청소기 본체만",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T07:51:43Z",
-   "url": "https://m.bunjang.co.kr/products/431780272",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -241,5 +252,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:56:57+09:00"
+ "collected_at": "2026-12-19T05:55:13+09:00"
 }

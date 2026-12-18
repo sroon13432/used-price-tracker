@@ -6,28 +6,52 @@
   "rimowa essential"
  ],
  "search_totals": {
-  "리모와 에센셜": 12,
+  "리모와 에센셜": 11,
   "리모와 에센셜 캐빈": 5,
   "rimowa essential": 1
  },
- "fetched": 18,
- "unique": 13,
- "kept": 10,
- "used_for_stats": 7,
+ "fetched": 17,
+ "unique": 12,
+ "kept": 9,
+ "used_for_stats": 6,
  "excluded_new": 2,
  "excluded_variant": 1,
  "dropped": 3,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 1350000,
-  "mean": 1377143,
-  "p25": 890000,
-  "p75": 1730000,
-  "min": 450000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 1370000,
+  "mean": 1531667,
+  "p25": 1182500,
+  "p75": 1935000,
+  "min": 890000,
   "max": 2550000
  },
  "listings": [
+  {
+   "pid": 431851027,
+   "title": "리모와 에센셜 체크인L 화이트",
+   "price": 1280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:51:09Z",
+   "url": "https://m.bunjang.co.kr/products/431851027",
+   "favorites": 12,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 445928391,
+   "title": "[새상품] 리모와 발리레나핑크 에센셜 캐빈 미개봉",
+   "price": 2130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:51:09Z",
+   "url": "https://m.bunjang.co.kr/products/445928391",
+   "favorites": 18,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 419971684,
    "title": "리모와 에센셜 트렁크플러스 화이트",
@@ -38,41 +62,6 @@
    "favorites": 46,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 445928391,
-   "title": "[새상품] 리모와 발리레나핑크 에센셜 캐빈 미개봉",
-   "price": 2130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:11:49Z",
-   "url": "https://m.bunjang.co.kr/products/445928391",
-   "favorites": 18,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461596389,
-   "title": "리모와(RIMOWA) 에센셜라인 블랙캐리어(L)",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:13:51Z",
-   "url": "https://m.bunjang.co.kr/products/461596389",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431851027,
-   "title": "리모와 에센셜 체크인L 화이트",
-   "price": 1280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:44:53Z",
-   "url": "https://m.bunjang.co.kr/products/431851027",
-   "favorites": 12,
-   "tags": [],
-   "condition": "상위구성"
   },
   {
    "pid": 347596930,
@@ -143,5 +132,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:00:55+09:00"
+ "collected_at": "2026-12-19T06:00:11+09:00"
 }

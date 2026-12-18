@@ -5,24 +5,24 @@
   "레고 타이타닉 10294"
  ],
  "search_totals": {
-  "레고 타이타닉": 9,
+  "레고 타이타닉": 10,
   "레고 타이타닉 10294": 3
  },
- "fetched": 12,
- "unique": 9,
- "kept": 4,
- "used_for_stats": 3,
+ "fetched": 13,
+ "unique": 10,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 3,
-  "median": 795000,
-  "mean": 666667,
+  "count": 4,
+  "median": 850000,
+  "mean": 750000,
   "p25": 300000,
-  "p75": 905000,
+  "p75": 1000000,
   "min": 300000,
-  "max": 905000,
+  "max": 1000000,
   "small_sample": true
  },
  "listings": [
@@ -62,6 +62,17 @@
    "condition": "중고"
   },
   {
+   "pid": 423356578,
+   "title": "레고 타이타닉",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-08-06T17:32:52Z",
+   "url": "https://m.bunjang.co.kr/products/423356578",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 418997855,
    "title": "레고 10294 아이콘 타이타닉",
    "price": 905000,
@@ -73,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:32:21+09:00"
+ "collected_at": "2026-12-19T06:30:03+09:00"
 }

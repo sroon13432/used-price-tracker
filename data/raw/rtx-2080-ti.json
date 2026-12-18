@@ -6,28 +6,50 @@
   "지포스 2080 Ti"
  ],
  "search_totals": {
-  "RTX 2080 Ti": 19,
-  "2080ti": 37,
-  "지포스 2080 Ti": 4
+  "RTX 2080 Ti": 20,
+  "2080ti": 39,
+  "지포스 2080 Ti": 5
  },
- "fetched": 60,
- "unique": 43,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 64,
+ "unique": 45,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 35,
+ "dropped": 36,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 360000,
-  "mean": 362636,
-  "p25": 344750,
-  "p75": 378750,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 370000,
+  "mean": 367454,
+  "p25": 348500,
+  "p75": 388000,
   "min": 330000,
   "max": 399090
  },
  "listings": [
+  {
+   "pid": 462330846,
+   "title": "컬러풀 RTX 2080ti",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T19:07:14Z",
+   "url": "https://m.bunjang.co.kr/products/462330846",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462067858,
+   "title": "PALIT 지포스 RTX 2080 Ti GAMING PRO D6 11GB 그래픽카드",
+   "price": 396000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:27:46Z",
+   "url": "https://m.bunjang.co.kr/products/462067858",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458954027,
    "title": "조텍 RTX 2080 Ti 11GB 그래픽카드",
@@ -51,24 +73,13 @@
    "condition": "중고"
   },
   {
-   "pid": 458722096,
-   "title": "EVGA RTX 2080Ti 11GB",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:10:29Z",
-   "url": "https://m.bunjang.co.kr/products/458722096",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461615193,
    "title": "rtx2080ti팝니다 당근거래시33",
    "price": 341000,
    "status": "SELLING",
    "updated_at": "2026-12-16T08:20:20Z",
    "url": "https://m.bunjang.co.kr/products/461615193",
-   "favorites": 1,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -117,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:53:15+09:00"
+ "collected_at": "2026-12-19T05:50:15+09:00"
 }

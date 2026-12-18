@@ -5,27 +5,49 @@
   "인스타360 원 X2"
  ],
  "search_totals": {
-  "인스타360 X2": 21,
+  "인스타360 X2": 22,
   "인스타360 원 X2": 0
  },
- "fetched": 21,
- "unique": 21,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 22,
+ "unique": 22,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 240000,
-  "mean": 277000,
-  "p25": 205000,
-  "p75": 347500,
+  "count": 9,
+  "count_before_iqr": 11,
+  "median": 230000,
+  "mean": 220000,
+  "p25": 180000,
+  "p75": 250000,
   "min": 140000,
-  "max": 500000
+  "max": 300000
  },
  "listings": [
+  {
+   "pid": 394568560,
+   "title": "인스타360 ONE X2 360도 카메라",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:08:57Z",
+   "url": "https://m.bunjang.co.kr/products/394568560",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462125922,
+   "title": "인스타360 ONE X2 세트 (충전허브, 케이스, 셀카봉)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:06:15Z",
+   "url": "https://m.bunjang.co.kr/products/462125922",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 421560700,
    "title": "Insta360 X2",
@@ -34,17 +56,6 @@
    "updated_at": "2026-12-16T04:55:13Z",
    "url": "https://m.bunjang.co.kr/products/421560700",
    "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 394568560,
-   "title": "인스타360 ONE X2 360도 카메라",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T02:59:41Z",
-   "url": "https://m.bunjang.co.kr/products/394568560",
-   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +148,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:12:41+09:00"
+ "collected_at": "2026-12-19T06:10:08+09:00"
 }

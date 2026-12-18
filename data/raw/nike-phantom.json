@@ -6,34 +6,597 @@
  ],
  "search_totals": {
   "나이키 팬텀": 1763,
-  "나이키 팬텀 축구화": 519
+  "나이키 팬텀 축구화": 518
  },
  "fetched": 240,
- "unique": 204,
- "kept": 131,
- "used_for_stats": 109,
- "excluded_new": 22,
+ "unique": 217,
+ "kept": 130,
+ "used_for_stats": 105,
+ "excluded_new": 25,
  "excluded_variant": 0,
- "dropped": 73,
+ "dropped": 87,
  "stats": {
-  "count": 107,
-  "count_before_iqr": 109,
-  "median": 90000,
-  "mean": 98098,
-  "p25": 65000,
-  "p75": 120000,
+  "count": 105,
+  "count_before_iqr": 105,
+  "median": 94300,
+  "mean": 106766,
+  "p25": 72000,
+  "p75": 140000,
   "min": 40000,
-  "max": 200000
+  "max": 220000
  },
  "listings": [
   {
-   "pid": 256937359,
-   "title": "L ) 나이키 워크 자켓 팬텀 오브 화이트",
+   "pid": 462030985,
+   "title": "나이키 팬텀 비전 엘리트 DF FG 축구화 [250]",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T19:06:22Z",
+   "url": "https://m.bunjang.co.kr/products/462030985",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456685735,
+   "title": "나이키 팬텀 6프로 TF 풋살화 275",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T19:46:09Z",
-   "url": "https://m.bunjang.co.kr/products/256937359",
-   "favorites": 8,
+   "updated_at": "2026-12-18T17:16:11Z",
+   "url": "https://m.bunjang.co.kr/products/456685735",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462314127,
+   "title": "나이키 팬텀6 엘리트 ag",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T17:04:08Z",
+   "url": "https://m.bunjang.co.kr/products/462314127",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 340746233,
+   "title": "나이키 데이브레이크 팬텀화이트 280 새상품",
+   "price": 103000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T16:41:29Z",
+   "url": "https://m.bunjang.co.kr/products/340746233",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 390243736,
+   "title": "[260] 나이키 스투시 LD-1000 팬텀 아쿠아리어스 블루",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T16:32:42Z",
+   "url": "https://m.bunjang.co.kr/products/390243736",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 204905881,
+   "title": "XXL) 나이키 NRG 트랙 자켓 팬텀 화이트 아시아",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T14:57:28Z",
+   "url": "https://m.bunjang.co.kr/products/204905881",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427387746,
+   "title": "나이키 팬텀 GX 엘리트 TF 280",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T14:31:35Z",
+   "url": "https://m.bunjang.co.kr/products/427387746",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437534825,
+   "title": "나이키 팬텀 6 로우 엘리트 FG 245",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:54:51Z",
+   "url": "https://m.bunjang.co.kr/products/437534825",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 217636561,
+   "title": "245 나이키 에어 베이퍼맥스 플라이니트 오트밀 화이트 팬텀",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:38:14Z",
+   "url": "https://m.bunjang.co.kr/products/217636561",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424876379,
+   "title": "나이키 하이퍼베놈 팬텀2 레더 FG 260mm 최상급 축구화 판매합니다",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:37:25Z",
+   "url": "https://m.bunjang.co.kr/products/424876379",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436617973,
+   "title": "새제품) 나이키 터미네이터 하이 PRM 블랙앤팬텀",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:32:16Z",
+   "url": "https://m.bunjang.co.kr/products/436617973",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462264996,
+   "title": "나이키 x 트래비스 스캇 캑터스 잭 팬텀 6 로우 IC",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:20:27Z",
+   "url": "https://m.bunjang.co.kr/products/462264996",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446703988,
+   "title": "(급처!)나이키 팬텀6 엘리트 fg 265 축구화",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:52:53Z",
+   "url": "https://m.bunjang.co.kr/products/446703988",
+   "favorites": 13,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 444646330,
+   "title": "나이키 팬텀 GT2 엘리트 AG 축구화 255",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:56:47Z",
+   "url": "https://m.bunjang.co.kr/products/444646330",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 274267407,
+   "title": "[새상품] 나이키 킬샷2 블랙팬텀 260 팝니다.",
+   "price": 119000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:34:57Z",
+   "url": "https://m.bunjang.co.kr/products/274267407",
+   "favorites": 13,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 453041995,
+   "title": "[270] 나이키 리액트 팬텀 GT 프로 TF 풋살화",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:32:44Z",
+   "url": "https://m.bunjang.co.kr/products/453041995",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440511836,
+   "title": "나이키 우먼스 슈퍼플라이 팬텀 새상품",
+   "price": 62000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:23:35Z",
+   "url": "https://m.bunjang.co.kr/products/440511836",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 441182796,
+   "title": "[새상품]나이키 팬텀6 프로 TF Bright Lights팩",
+   "price": 142000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:03:46Z",
+   "url": "https://m.bunjang.co.kr/products/441182796",
+   "favorites": 30,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 421557435,
+   "title": "[타임세일]나이키 팬텀6 엘리트 AG Break em팩",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:03:46Z",
+   "url": "https://m.bunjang.co.kr/products/421557435",
+   "favorites": 28,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462220408,
+   "title": "나이키 팬텀 gx 프로 tf",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:00:44Z",
+   "url": "https://m.bunjang.co.kr/products/462220408",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458381977,
+   "title": "나이키 팬텀6 sg쇠뽕 280",
+   "price": 94300,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T10:40:42Z",
+   "url": "https://m.bunjang.co.kr/products/458381977",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457756848,
+   "title": "나이키 팬텀6 로우 엘리트265FG",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T10:33:09Z",
+   "url": "https://m.bunjang.co.kr/products/457756848",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417363613,
+   "title": "나이키 팬텀GX 엘리트 AG 260",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T10:11:14Z",
+   "url": "https://m.bunjang.co.kr/products/417363613",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381459683,
+   "title": "230 새제품) 나이키 P-6000 팬텀 그레이 밍크브라운 여성 운동화",
+   "price": 90500,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:51:10Z",
+   "url": "https://m.bunjang.co.kr/products/381459683",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 442588420,
+   "title": "나이키 팬텀6 엘리트 ag 245",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:40:34Z",
+   "url": "https://m.bunjang.co.kr/products/442588420",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428457178,
+   "title": "[285]나이키 SB 버테브레 서밋 화이트 팬텀",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:24:21Z",
+   "url": "https://m.bunjang.co.kr/products/428457178",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458360677,
+   "title": "나이키 팬텀6 프로 TF 280 풋살화",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:21:48Z",
+   "url": "https://m.bunjang.co.kr/products/458360677",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459370017,
+   "title": "나이키 팬텀6 프로 TF 285 풋살화",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:21:44Z",
+   "url": "https://m.bunjang.co.kr/products/459370017",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457567679,
+   "title": "나이키 팬텀 로우 엘리트 FG 2600mm",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:11:58Z",
+   "url": "https://m.bunjang.co.kr/products/457567679",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459614872,
+   "title": "나이키 팬텀6 엘리트 fg 285",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:07:22Z",
+   "url": "https://m.bunjang.co.kr/products/459614872",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461732275,
+   "title": "나이키 팬텀 6 로우 엘리트 AG-PRO 최상급 축구화 250mm",
+   "price": 192000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/461732275",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404965246,
+   "title": "나이키 ACG 드라이핏 팬텀 반팔티 (새제품. XXL)",
+   "price": 51000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:49:39Z",
+   "url": "https://m.bunjang.co.kr/products/404965246",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 300923024,
+   "title": "나이키 팬텀비전 엘리트 sg 275",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T07:24:16Z",
+   "url": "https://m.bunjang.co.kr/products/300923024",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461917680,
+   "title": "나이키 샥스 라이드 2 블랙 앤 팬텀",
+   "price": 92150,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T07:12:53Z",
+   "url": "https://m.bunjang.co.kr/products/461917680",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455678348,
+   "title": "(280)나코정품 나이키에어포스1 LV8 미디움 소프트핑크팬텀 거의 새상품팝니다",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T06:29:35Z",
+   "url": "https://m.bunjang.co.kr/products/455678348",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 458308803,
+   "title": "[새상품]나이키 팬텀6 하이 엘리트FG(250mm)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T06:21:51Z",
+   "url": "https://m.bunjang.co.kr/products/458308803",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 461850549,
+   "title": "나이키 팬텀 GX1 DF 엘리트 FG 270 창갈이",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:57:42Z",
+   "url": "https://m.bunjang.co.kr/products/461850549",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462127364,
+   "title": "나이키 팬텀 축구화",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:12:05Z",
+   "url": "https://m.bunjang.co.kr/products/462127364",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 239117789,
+   "title": "나이키 팬텀 GX 아카데미 TF",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:43:35Z",
+   "url": "https://m.bunjang.co.kr/products/239117789",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429945017,
+   "title": "(나코텝 새상품) 나이키 줌X 제가마 2 트레일 제이드 호라이즌 팬텀 280",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:21:09Z",
+   "url": "https://m.bunjang.co.kr/products/429945017",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462104098,
+   "title": "나이키 팬텀6 엘리트 ag 270",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T03:31:19Z",
+   "url": "https://m.bunjang.co.kr/products/462104098",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461635403,
+   "title": "나이키 팬텀 GT 엘리트 FG (Nike Phantom GT Elite FG)",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:34:28Z",
+   "url": "https://m.bunjang.co.kr/products/461635403",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458373185,
+   "title": "[새제품]나이키 팬텀6 엘리트 AG 255 이태리산 최상급 축구화",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:19:22Z",
+   "url": "https://m.bunjang.co.kr/products/458373185",
+   "favorites": 14,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 403533871,
+   "title": "나이키 스투시 LD-1000 SP 팬텀 아쿠아리어스 블루 275",
+   "price": 127000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:52:54Z",
+   "url": "https://m.bunjang.co.kr/products/403533871",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458706027,
+   "title": "나이키 팬텀 6 로우 엘리트 AG 프로 265",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:42:01Z",
+   "url": "https://m.bunjang.co.kr/products/458706027",
+   "favorites": 28,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450357582,
+   "title": "[285] 나이키 팬텀6 로우 엘리트 AG-PRO 브레이크엠 팩",
+   "price": 192000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:37:35Z",
+   "url": "https://m.bunjang.co.kr/products/450357582",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440175832,
+   "title": "나이키 팬텀 gt2 엘리트 FG 메탈릭 코퍼 275",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:14:31Z",
+   "url": "https://m.bunjang.co.kr/products/440175832",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459012158,
+   "title": "나이키 팬텀 VI 리액트X 로우 프로 TF 풋살화 265",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T23:46:55Z",
+   "url": "https://m.bunjang.co.kr/products/459012158",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459864813,
+   "title": "나이키 팬텀6 엘리트 AG 축구화 270",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T22:56:42Z",
+   "url": "https://m.bunjang.co.kr/products/459864813",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423502679,
+   "title": "나이키 팬텀 6 리액트 로우 프로 TF 265",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T22:39:15Z",
+   "url": "https://m.bunjang.co.kr/products/423502679",
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -51,79 +614,13 @@
    "condition": "중고"
   },
   {
-   "pid": 386672248,
-   "title": "나이키 팬텀 6 로우 프로 275",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T16:53:14Z",
-   "url": "https://m.bunjang.co.kr/products/386672248",
-   "favorites": 26,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462031558,
-   "title": "나이키 팬텀6 280 TF",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T16:07:22Z",
-   "url": "https://m.bunjang.co.kr/products/462031558",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462030985,
-   "title": "나이키 팬텀 비전 엘리트 DF FG [250]",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T16:03:12Z",
-   "url": "https://m.bunjang.co.kr/products/462030985",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455781415,
-   "title": "나이키 리액트x 팬텀6 로우 프로tf",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T15:57:41Z",
-   "url": "https://m.bunjang.co.kr/products/455781415",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462020990,
    "title": "나이키 자 4 팬텀 화이트 280",
    "price": 119000,
    "status": "SELLING",
    "updated_at": "2026-12-17T15:09:14Z",
    "url": "https://m.bunjang.co.kr/products/462020990",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441911338,
-   "title": "나이키 프리미어2 IC 295/ 축구화 풋살화 인도어화 티엠포 하이퍼베놈 팬텀 머큐리얼 빅사이즈 왕발",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T14:52:53Z",
-   "url": "https://m.bunjang.co.kr/products/441911338",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 412853920,
-   "title": "나이키 팬텀GX 엘리트 FG [260] 축구화",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T14:43:57Z",
-   "url": "https://m.bunjang.co.kr/products/412853920",
-   "favorites": 33,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -145,70 +642,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T14:35:03Z",
    "url": "https://m.bunjang.co.kr/products/456898095",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [
     "급처"
    ],
    "condition": "중고"
-  },
-  {
-   "pid": 451367217,
-   "title": "나이키 팬텀6 하이 엘리트 ag-pro 270",
-   "price": 126500,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T14:13:39Z",
-   "url": "https://m.bunjang.co.kr/products/451367217",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 337824417,
-   "title": "나이키 팬텀비전 프로DF FG 축구화 270",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T13:59:49Z",
-   "url": "https://m.bunjang.co.kr/products/337824417",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 340746233,
-   "title": "나이키 데이브레이크 팬텀화이트 280 새상품",
-   "price": 103000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T13:32:13Z",
-   "url": "https://m.bunjang.co.kr/products/340746233",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 424876379,
-   "title": "나이키 하이퍼베놈 팬텀2 레더 FG 260mm 최상급 축구화 판매합니다",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:15:59Z",
-   "url": "https://m.bunjang.co.kr/products/424876379",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458373185,
-   "title": "[새제품]나이키 팬텀6 엘리트 AG 255 이태리산 최상급 축구화",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T11:58:18Z",
-   "url": "https://m.bunjang.co.kr/products/458373185",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 354243865,
@@ -220,30 +658,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 425934284,
-   "title": "나이키 팬텀6 엘리트 ag 260팝니다",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T11:05:54Z",
-   "url": "https://m.bunjang.co.kr/products/425934284",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441182796,
-   "title": "[새상품]나이키 팬텀6 프로 TF Bright Lights팩",
-   "price": 142000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T11:03:38Z",
-   "url": "https://m.bunjang.co.kr/products/441182796",
-   "favorites": 29,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 461940704,
@@ -259,95 +673,12 @@
   {
    "pid": 461938831,
    "title": "나이키 팬텀 GX 프로 TF 축구화 260",
-   "price": 50000,
+   "price": 47000,
    "status": "SELLING",
    "updated_at": "2026-12-17T10:57:01Z",
    "url": "https://m.bunjang.co.kr/products/461938831",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425034494,
-   "title": "나이키 팬텀 고스트",
-   "price": 69140,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:56:37Z",
-   "url": "https://m.bunjang.co.kr/products/425034494",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425033477,
-   "title": "나이키 팬텀 GX 축구화 풋살화",
-   "price": 47870,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:56:33Z",
-   "url": "https://m.bunjang.co.kr/products/425033477",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 248823585,
-   "title": "나이키 팬텀GT2 엘리트 DF FG 290mm 새상품",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:19:07Z",
-   "url": "https://m.bunjang.co.kr/products/248823585",
-   "favorites": 14,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 237737588,
-   "title": "나이키 팬텀 gx 아카데미 tf 풋살화",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:16:04Z",
-   "url": "https://m.bunjang.co.kr/products/237737588",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461917680,
-   "title": "나이키 샥스 라이드 2 블랙 앤 팬텀",
-   "price": 97000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:08:44Z",
-   "url": "https://m.bunjang.co.kr/products/461917680",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436617973,
-   "title": "새제품) 나이키 터미네이터 하이 PRM 블랙앤팬텀",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:59:03Z",
-   "url": "https://m.bunjang.co.kr/products/436617973",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 384195915,
-   "title": "나이키 하이퍼베놈 팬텀3 FG 엘리트 축구화 급처",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:57:58Z",
-   "url": "https://m.bunjang.co.kr/products/384195915",
-   "favorites": 9,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -358,28 +689,6 @@
    "updated_at": "2026-12-17T09:37:20Z",
    "url": "https://m.bunjang.co.kr/products/461915365",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 373872221,
-   "title": "나이키 팬텀 gx1 fg 270",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:35:00Z",
-   "url": "https://m.bunjang.co.kr/products/373872221",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428457178,
-   "title": "[285]나이키 SB 버테브레 서밋 화이트 팬텀",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:30:56Z",
-   "url": "https://m.bunjang.co.kr/products/428457178",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -395,52 +704,6 @@
    "condition": "중고"
   },
   {
-   "pid": 417363613,
-   "title": "나이키 팬텀GX 엘리트 AG 260",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:23:27Z",
-   "url": "https://m.bunjang.co.kr/products/417363613",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 217636561,
-   "title": "245 나이키 에어 베이퍼맥스 플라이니트 오트밀 화이트 팬텀",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:12:34Z",
-   "url": "https://m.bunjang.co.kr/products/217636561",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461732275,
-   "title": "나이키 팬텀 6 로우 엘리트 AG-PRO 최상급 축구화 250mm",
-   "price": 192000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/461732275",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446703988,
-   "title": "(급처!)나이키 팬텀6 엘리트 fg 265 축구화",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:30:53Z",
-   "url": "https://m.bunjang.co.kr/products/446703988",
-   "favorites": 13,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 461891500,
    "title": "나이키 팬텀 6 프로 TF 홀란드",
    "price": 120000,
@@ -452,96 +715,15 @@
    "condition": "중고"
   },
   {
-   "pid": 444050586,
-   "title": "(새상품급)나이키 팬텀6 엘리트 ag 285 팬텀gx",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:07:11Z",
-   "url": "https://m.bunjang.co.kr/products/444050586",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 435889993,
-   "title": "나이키 팬텀GT2 엘리트FG축구화 250",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T07:57:18Z",
-   "url": "https://m.bunjang.co.kr/products/435889993",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456685735,
-   "title": "나이키 팬텀 6프로 TF 풋살화 275",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T07:02:48Z",
-   "url": "https://m.bunjang.co.kr/products/456685735",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457567679,
-   "title": "나이키 팬텀 로우 엘리트 FG 2600mm",
-   "price": 88000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:49:29Z",
-   "url": "https://m.bunjang.co.kr/products/457567679",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440475239,
-   "title": "나이키 팬텀gx 하이 엘리트 FG",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:48:52Z",
-   "url": "https://m.bunjang.co.kr/products/440475239",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461152962,
    "title": "나이키 팬텀 베놈 프로 ag",
    "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-17T06:40:49Z",
    "url": "https://m.bunjang.co.kr/products/461152962",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 249801493,
-   "title": "[235] 나이키 에어 포스 1 07 우먼스 팬텀 라이트 아이언 오어",
-   "price": 94000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:32:40Z",
-   "url": "https://m.bunjang.co.kr/products/249801493",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 388508086,
-   "title": "(미사용)나이키 팬텀 엘리트 265",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:30:19Z",
-   "url": "https://m.bunjang.co.kr/products/388508086",
-   "favorites": 19,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 461859875,
@@ -551,96 +733,6 @@
    "updated_at": "2026-12-17T06:13:35Z",
    "url": "https://m.bunjang.co.kr/products/461859875",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458308803,
-   "title": "[새상품]나이키 팬텀6 하이 엘리트FG(250mm)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:47:06Z",
-   "url": "https://m.bunjang.co.kr/products/458308803",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461850549,
-   "title": "나이키 팬텀 GX1 DF 엘리트 FG 270 창갈이",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:35:33Z",
-   "url": "https://m.bunjang.co.kr/products/461850549",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440369083,
-   "title": "나이키 팬텀6 프로TF 290",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:43:02Z",
-   "url": "https://m.bunjang.co.kr/products/440369083",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457756848,
-   "title": "나이키 팬텀6 로우 엘리트265FG",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:36:18Z",
-   "url": "https://m.bunjang.co.kr/products/457756848",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 400064104,
-   "title": "나이키 팬텀 6 로우 엘리트 SG265",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:36:18Z",
-   "url": "https://m.bunjang.co.kr/products/400064104",
-   "favorites": 22,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460319885,
-   "title": "나이키 팬텀gt 엘리트 fg 250 사이즈",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:31:42Z",
-   "url": "https://m.bunjang.co.kr/products/460319885",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459864813,
-   "title": "나이키 팬텀6 엘리트 AG 축구화 270",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:28:49Z",
-   "url": "https://m.bunjang.co.kr/products/459864813",
-   "favorites": 22,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450357582,
-   "title": "[285] 나이키 팬텀6 로우 엘리트 AG-PRO 브레이크엠 팩",
-   "price": 192000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:50:15Z",
-   "url": "https://m.bunjang.co.kr/products/450357582",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -656,17 +748,6 @@
    "condition": "중고"
   },
   {
-   "pid": 432818825,
-   "title": "나이키 에어포스 1 로우 고어텍스 팬텀 라이트 실버 (CK2630-004)",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:01:10Z",
-   "url": "https://m.bunjang.co.kr/products/432818825",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 455633656,
    "title": "나이키 팬텀 GT2 프로 FG 축구화 형광/주황",
    "price": 111000,
@@ -674,28 +755,6 @@
    "updated_at": "2026-12-17T02:59:40Z",
    "url": "https://m.bunjang.co.kr/products/455633656",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459012158,
-   "title": "나이키 팬텀 VI 리액트X 로우 프로 TF 풋살화 265",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:02:01Z",
-   "url": "https://m.bunjang.co.kr/products/459012158",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450012730,
-   "title": "나이키 팬텀 6 로우 엘리트 AG 프로 크림슨 블랙",
-   "price": 199000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:36:45Z",
-   "url": "https://m.bunjang.co.kr/products/450012730",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -711,52 +770,6 @@
    "condition": "중고"
   },
   {
-   "pid": 455678348,
-   "title": "(280)나코정품 나이키에어포스1 LV8 미디움 소프트핑크팬텀 거의 새상품팝니다",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:00:56Z",
-   "url": "https://m.bunjang.co.kr/products/455678348",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 415492642,
-   "title": "나이키 팬텀 VI REACTX 로우 프로 TF 245풋살화",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T00:57:05Z",
-   "url": "https://m.bunjang.co.kr/products/415492642",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415490053,
-   "title": "나이키 팬텀 GX II 엘리트 EH 엘링 홀란드 FG 245 축구화",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T00:57:05Z",
-   "url": "https://m.bunjang.co.kr/products/415490053",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 188480356,
-   "title": "나이키팬텀 fg",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T00:52:30Z",
-   "url": "https://m.bunjang.co.kr/products/188480356",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 449011738,
    "title": "나이키 팬텀 VI 로우 엘리트 FG 축구화 새상품",
    "price": 170000,
@@ -768,17 +781,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 394571885,
-   "title": "나이키 팬텀GT 보스니아산 지급용판매",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T00:06:41Z",
-   "url": "https://m.bunjang.co.kr/products/394571885",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 461783661,
@@ -805,35 +807,13 @@
    "condition": "중고"
   },
   {
-   "pid": 433487427,
-   "title": "나이키 팬텀 6 하이 엘리트 FG 축구화",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T23:03:41Z",
-   "url": "https://m.bunjang.co.kr/products/433487427",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461775738,
    "title": "나이키 팬텀 축구화 형광/주황 255",
    "price": 140000,
    "status": "SELLING",
    "updated_at": "2026-12-16T22:49:36Z",
    "url": "https://m.bunjang.co.kr/products/461775738",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461635403,
-   "title": "나이키 팬텀 GT 엘리트 FG (Nike Phantom GT Elite FG)",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T22:39:08Z",
-   "url": "https://m.bunjang.co.kr/products/461635403",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -888,7 +868,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T09:55:06Z",
    "url": "https://m.bunjang.co.kr/products/461641883",
-   "favorites": 2,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -942,13 +922,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 460140014,
-   "title": "나이키 팬텀6 엘리트 FG 엘링홀란드 EH 한정판 축구화 260",
-   "price": 85000,
+   "pid": 461097088,
+   "title": "나이키 팬텀6 fg 255",
+   "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T09:02:09Z",
-   "url": "https://m.bunjang.co.kr/products/460140014",
-   "favorites": 11,
+   "updated_at": "2026-12-15T09:25:40Z",
+   "url": "https://m.bunjang.co.kr/products/461097088",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -959,7 +939,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T08:34:31Z",
    "url": "https://m.bunjang.co.kr/products/455824815",
-   "favorites": 6,
+   "favorites": 8,
    "tags": [
     "미개봉/새것"
    ],
@@ -972,23 +952,12 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T04:44:08Z",
    "url": "https://m.bunjang.co.kr/products/460642652",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [
     "풀박스",
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460985344,
-   "title": "나이키 팬텀 축구화 민트색",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T02:26:21Z",
-   "url": "https://m.bunjang.co.kr/products/460985344",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 460943584,
@@ -997,7 +966,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T21:36:01Z",
    "url": "https://m.bunjang.co.kr/products/460943584",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1030,7 +999,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T08:44:28Z",
    "url": "https://m.bunjang.co.kr/products/459490482",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1052,7 +1021,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T03:10:00Z",
    "url": "https://m.bunjang.co.kr/products/445947221",
-   "favorites": 14,
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -1096,7 +1065,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T00:37:20Z",
    "url": "https://m.bunjang.co.kr/products/460153786",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1107,7 +1076,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T13:16:05Z",
    "url": "https://m.bunjang.co.kr/products/459984166",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1214,7 +1183,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T03:18:22Z",
    "url": "https://m.bunjang.co.kr/products/450378057",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -1286,7 +1255,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T14:11:14Z",
    "url": "https://m.bunjang.co.kr/products/456344379",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1297,7 +1266,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T13:17:00Z",
    "url": "https://m.bunjang.co.kr/products/455871279",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -1375,6 +1344,17 @@
    "updated_at": "2026-11-18T12:03:10Z",
    "url": "https://m.bunjang.co.kr/products/450327853",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440907863,
+   "title": "나이키 축구화 팬텀6 로우 프로 fg 260",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-11-17T11:09:22Z",
+   "url": "https://m.bunjang.co.kr/products/440907863",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1484,17 +1464,6 @@
    "condition": "중고"
   },
   {
-   "pid": 444646330,
-   "title": "나이키 팬텀 GT2 엘리트 AG 축구화 255",
-   "price": 61000,
-   "status": "SELLING",
-   "updated_at": "2026-10-31T10:42:21Z",
-   "url": "https://m.bunjang.co.kr/products/444646330",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 441946329,
    "title": "나이키 팬텀 축구화 녹색",
    "price": 65000,
@@ -1517,6 +1486,30 @@
    "condition": "중고"
   },
   {
+   "pid": 442460245,
+   "title": "<새상품>나이키 팬텀 6 로우 엘리트 FG LV8 축구화",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-10-23T11:36:31Z",
+   "url": "https://m.bunjang.co.kr/products/442460245",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 441946845,
+   "title": "나이키 팬텀 GT2 FG 축구화 민트/골드",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-10-21T11:15:22Z",
+   "url": "https://m.bunjang.co.kr/products/441946845",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 441736347,
    "title": "나이키 팬텀 gx 축구화 그레이/블랙/블루",
    "price": 61000,
@@ -1528,5 +1521,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:22:33+09:00"
+ "collected_at": "2026-12-19T06:20:07+09:00"
 }

@@ -5,23 +5,23 @@
   "고프로 히어로 9 블랙"
  ],
  "search_totals": {
-  "고프로 히어로9": 12,
-  "고프로 히어로 9 블랙": 7
+  "고프로 히어로9": 13,
+  "고프로 히어로 9 블랙": 8
  },
- "fetched": 19,
- "unique": 12,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 21,
+ "unique": 13,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 215000,
-  "mean": 212562,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 220000,
+  "mean": 212278,
   "p25": 154000,
-  "p75": 265000,
+  "p75": 260000,
   "min": 142500,
   "max": 290000
  },
@@ -29,12 +29,25 @@
   {
    "pid": 448004759,
    "title": "고프로 히어로9 액션캠",
-   "price": 169000,
+   "price": 159000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T14:44:54Z",
+   "updated_at": "2026-12-18T20:53:50Z",
    "url": "https://m.bunjang.co.kr/products/448004759",
    "favorites": 14,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462306682,
+   "title": "고프로 히어로9 블랙 액션캠 여분 배터리",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T16:09:01Z",
+   "url": "https://m.bunjang.co.kr/products/462306682",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -115,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:12:41+09:00"
+ "collected_at": "2026-12-19T06:10:08+09:00"
 }

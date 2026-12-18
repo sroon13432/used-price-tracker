@@ -5,57 +5,35 @@
   "3600 CPU"
  ],
  "search_totals": {
-  "라이젠 3600": 197,
-  "3600 CPU": 17
+  "라이젠 3600": 200,
+  "3600 CPU": 18
  },
- "fetched": 137,
- "unique": 62,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 138,
+ "unique": 60,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 54,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 8,
+  "count": 5,
+  "count_before_iqr": 6,
   "median": 72000,
-  "mean": 71143,
-  "p25": 68000,
-  "p75": 74000,
-  "min": 65000,
+  "mean": 72200,
+  "p25": 70000,
+  "p75": 74500,
+  "min": 70000,
   "max": 75000
  },
  "listings": [
   {
    "pid": 450580566,
    "title": "amd 3600 cpu",
-   "price": 74000,
+   "price": 70000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T09:39:39Z",
+   "updated_at": "2026-12-18T09:59:37Z",
    "url": "https://m.bunjang.co.kr/products/450580566",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461027675,
-   "title": "AMD 라이젠5 3600 + 쿨러",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:20:06Z",
-   "url": "https://m.bunjang.co.kr/products/461027675",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431137502,
-   "title": "라이젠5 3600",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:07:22Z",
-   "url": "https://m.bunjang.co.kr/products/431137502",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T03:57:35Z",
    "url": "https://m.bunjang.co.kr/products/454676603",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "풀박스",
     "박스있음"
@@ -118,5 +96,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:53:15+09:00"
+ "collected_at": "2026-12-19T05:50:15+09:00"
 }

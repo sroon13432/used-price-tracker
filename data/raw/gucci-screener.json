@@ -4,26 +4,37 @@
   "구찌 스크리너"
  ],
  "search_totals": {
-  "구찌 스크리너": 65
+  "구찌 스크리너": 66
  },
- "fetched": 65,
- "unique": 64,
- "kept": 40,
- "used_for_stats": 39,
+ "fetched": 67,
+ "unique": 65,
+ "kept": 41,
+ "used_for_stats": 40,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 24,
  "stats": {
-  "count": 37,
-  "count_before_iqr": 39,
+  "count": 40,
+  "count_before_iqr": 40,
   "median": 350000,
-  "mean": 351973,
-  "p25": 275000,
-  "p75": 410000,
+  "mean": 363075,
+  "p25": 272500,
+  "p75": 427500,
   "min": 170000,
-  "max": 650000
+  "max": 660000
  },
  "listings": [
+  {
+   "pid": 462215286,
+   "title": "구찌 스크리너 스니커즈 36",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T10:42:36Z",
+   "url": "https://m.bunjang.co.kr/products/462215286",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443701125,
    "title": "구찌 스크리너 스니커즈 290",
@@ -75,7 +86,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T10:22:59Z",
    "url": "https://m.bunjang.co.kr/products/460800702",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -469,5 +480,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:51:55+09:00"
+ "collected_at": "2026-12-19T06:49:55+09:00"
 }

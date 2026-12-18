@@ -6,26 +6,37 @@
  ],
  "search_totals": {
   "삼성 스마트 M8": 27,
-  "삼성 스마트 모니터 M8": 6
+  "삼성 스마트 모니터 M8": 7
  },
- "fetched": 33,
+ "fetched": 34,
  "unique": 27,
- "kept": 4,
- "used_for_stats": 4,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 22,
  "stats": {
-  "count": 4,
+  "count": 5,
   "median": 470000,
-  "mean": 472500,
-  "p25": 450000,
+  "mean": 458000,
+  "p25": 400000,
   "p75": 500000,
-  "min": 450000,
+  "min": 400000,
   "max": 500000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462106820,
+   "title": "삼성 스마트 모니터 m8 32인치",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T06:55:03Z",
+   "url": "https://m.bunjang.co.kr/products/462106820",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 428354072,
    "title": "삼성전자 스마트 모니터 M8",
@@ -73,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:12:41+09:00"
+ "collected_at": "2026-12-19T06:10:08+09:00"
 }

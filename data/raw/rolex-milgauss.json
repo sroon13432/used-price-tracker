@@ -4,26 +4,37 @@
   "롤렉스 밀가우스"
  ],
  "search_totals": {
-  "롤렉스 밀가우스": 2
+  "롤렉스 밀가우스": 3
  },
- "fetched": 2,
- "unique": 2,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 3,
+ "unique": 3,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 1,
-  "median": 16820000,
-  "mean": 16820000,
-  "p25": 16820000,
+  "count": 2,
+  "median": 14410000,
+  "mean": 14410000,
+  "p25": 12000000,
   "p75": 16820000,
-  "min": 16820000,
+  "min": 12000000,
   "max": 16820000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462129155,
+   "title": "롤렉스 밀가우스 116400GV",
+   "price": 12000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:19:37Z",
+   "url": "https://m.bunjang.co.kr/products/462129155",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 444351540,
    "title": "[롤렉스] 밀가우스 40 블랙다이얼 그린글라스 116400GV",
@@ -36,5 +47,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:51:55+09:00"
+ "collected_at": "2026-12-19T06:49:55+09:00"
 }

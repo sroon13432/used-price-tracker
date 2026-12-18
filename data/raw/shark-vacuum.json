@@ -5,27 +5,38 @@
   "샤크 무선청소기"
  ],
  "search_totals": {
-  "샤크 청소기": 30,
-  "샤크 무선청소기": 25
+  "샤크 청소기": 28,
+  "샤크 무선청소기": 23
  },
- "fetched": 55,
- "unique": 29,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 51,
+ "unique": 27,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 21,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 275000,
-  "mean": 257833,
-  "p25": 169250,
-  "p75": 325000,
+  "count": 5,
+  "median": 300000,
+  "mean": 271400,
+  "p25": 107000,
+  "p75": 400000,
   "min": 107000,
-  "max": 400000
+  "max": 400000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459990149,
+   "title": "샤크 무선 스틱 청소기",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:11:59Z",
+   "url": "https://m.bunjang.co.kr/products/459990149",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458512701,
    "title": "샤크닌자 에보파워 시스템 STD+ 무선청소기 (CS151KRGYAE) - 먼지비움 스테이션 포함",
@@ -33,17 +44,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T09:57:13Z",
    "url": "https://m.bunjang.co.kr/products/458512701",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459990149,
-   "title": "샤크 무선 스틱 청소기",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T13:59:03Z",
-   "url": "https://m.bunjang.co.kr/products/459990149",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -73,17 +73,6 @@
    "condition": "중고"
   },
   {
-   "pid": 445117158,
-   "title": "샤크 에보파워시스템 무선 스틱청소기 CS150KRAE26",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-11-13T09:01:17Z",
-   "url": "https://m.bunjang.co.kr/products/445117158",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 421576757,
    "title": "샤크 하이드로백 무선청소기",
    "price": 107000,
@@ -106,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:17:40+09:00"
+ "collected_at": "2026-12-19T06:15:07+09:00"
 }

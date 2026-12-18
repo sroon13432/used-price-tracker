@@ -5,25 +5,25 @@
   "B550M 메인보드"
  ],
  "search_totals": {
-  "B550M": 269,
+  "B550M": 270,
   "B550M 메인보드": 31
  },
  "fetched": 151,
- "unique": 121,
+ "unique": 122,
  "kept": 16,
  "used_for_stats": 15,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 105,
+ "dropped": 106,
  "stats": {
-  "count": 14,
+  "count": 13,
   "count_before_iqr": 15,
-  "median": 92500,
-  "mean": 93487,
-  "p25": 85000,
-  "p75": 99452,
+  "median": 95000,
+  "mean": 92909,
+  "p25": 87000,
+  "p75": 99135,
   "min": 76550,
-  "max": 120000
+  "max": 110000
  },
  "listings": [
   {
@@ -31,9 +31,20 @@
    "title": "ASUS PRIME B550M-A 메인보드",
    "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T01:02:30Z",
+   "updated_at": "2026-12-18T13:53:31Z",
    "url": "https://m.bunjang.co.kr/products/420265979",
    "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462064770,
+   "title": "ASUS TUF GAMING B550M-PLUS AMD 메인보드 판매",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:02:37Z",
+   "url": "https://m.bunjang.co.kr/products/462064770",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -62,24 +73,13 @@
    "condition": "중고"
   },
   {
-   "pid": 440505318,
-   "title": "ASUS PRIME B550M-K 메인보드",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:35:55Z",
-   "url": "https://m.bunjang.co.kr/products/440505318",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458721371,
    "title": "MSI MAG B550M MORTAR 메인보드",
    "price": 132000,
    "status": "SELLING",
    "updated_at": "2026-12-08T12:31:31Z",
    "url": "https://m.bunjang.co.kr/products/458721371",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -112,7 +112,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-21T05:08:53Z",
    "url": "https://m.bunjang.co.kr/products/423616656",
-   "favorites": 14,
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -207,5 +207,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-18T06:37:14+09:00"
+ "collected_at": "2026-12-19T06:30:03+09:00"
 }

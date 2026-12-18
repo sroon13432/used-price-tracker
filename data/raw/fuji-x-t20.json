@@ -16,16 +16,38 @@
  "excluded_variant": 0,
  "dropped": 7,
  "stats": {
-  "count": 19,
+  "count": 18,
   "count_before_iqr": 19,
-  "median": 760000,
-  "mean": 727526,
-  "p25": 650000,
-  "p75": 800000,
-  "min": 450000,
+  "median": 765000,
+  "mean": 741278,
+  "p25": 665000,
+  "p75": 785000,
+  "min": 535000,
   "max": 920000
  },
  "listings": [
+  {
+   "pid": 457058002,
+   "title": "후지필름 X-T20 블랙 카메라 바디 S급",
+   "price": 635000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T16:01:09Z",
+   "url": "https://m.bunjang.co.kr/products/457058002",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432612211,
+   "title": "후지필름 X-T20 카메라 바디만",
+   "price": 630000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:16:16Z",
+   "url": "https://m.bunjang.co.kr/products/432612211",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459954827,
    "title": "후지필름 X-T20 카메라 가방 배터리 충전기 세트",
@@ -42,7 +64,7 @@
   {
    "pid": 461928827,
    "title": "후지필름 X-T200 실버 번들 카메라",
-   "price": 800000,
+   "price": 770000,
    "status": "SELLING",
    "updated_at": "2026-12-17T10:26:04Z",
    "url": "https://m.bunjang.co.kr/products/461928827",
@@ -62,17 +84,6 @@
    "condition": "중고"
   },
   {
-   "pid": 432612211,
-   "title": "후지필름 X-T20 카메라 바디만",
-   "price": 630000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T03:19:33Z",
-   "url": "https://m.bunjang.co.kr/products/432612211",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 318575278,
    "title": "후지필름 xt200 팝니다 렌즈포함",
    "price": 920000,
@@ -80,17 +91,6 @@
    "updated_at": "2026-12-12T04:12:56Z",
    "url": "https://m.bunjang.co.kr/products/318575278",
    "favorites": 32,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457058002,
-   "title": "후지필름 X-T20 블랙 카메라 바디 S급",
-   "price": 635000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T01:24:46Z",
-   "url": "https://m.bunjang.co.kr/products/457058002",
-   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -123,7 +123,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-23T05:29:21Z",
    "url": "https://m.bunjang.co.kr/products/451533902",
-   "favorites": 13,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -240,5 +240,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:37:14+09:00"
+ "collected_at": "2026-12-19T06:35:02+09:00"
 }

@@ -8,18 +8,18 @@
  },
  "fetched": 33,
  "unique": 33,
- "kept": 22,
- "used_for_stats": 21,
+ "kept": 23,
+ "used_for_stats": 22,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 10,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 21,
-  "median": 300000,
-  "mean": 313033,
+  "count": 22,
+  "count_before_iqr": 22,
+  "median": 310000,
+  "mean": 314850,
   "p25": 235000,
-  "p75": 374850,
+  "p75": 367275,
   "min": 140000,
   "max": 480000
  },
@@ -29,9 +29,31 @@
    "title": "시티즌 에코드라이브 프로마스터 다이버워치 CA0711-80H",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T15:00:53Z",
+   "updated_at": "2026-12-18T15:53:01Z",
    "url": "https://m.bunjang.co.kr/products/394103152",
    "favorites": 42,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450065494,
+   "title": "최종)시티즌 프로마스터 ny2300 시계",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T14:14:47Z",
+   "url": "https://m.bunjang.co.kr/products/450065494",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462112406,
+   "title": "시티즌 프로마스터 미니복어 EO2021-05L 블루 풀구성 + 롱아일랜드 브레이슬릿",
+   "price": 353000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:05:56Z",
+   "url": "https://m.bunjang.co.kr/products/462112406",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -80,17 +102,6 @@
    "condition": "중고"
   },
   {
-   "pid": 450065494,
-   "title": "최종)시티즌 프로마스터 ny2300 시계",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T09:20:00Z",
-   "url": "https://m.bunjang.co.kr/products/450065494",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 448926755,
    "title": "[새상품] 시티즌 프로마스터 다이버시계",
    "price": 350000,
@@ -132,7 +143,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T04:16:53Z",
    "url": "https://m.bunjang.co.kr/products/367939741",
-   "favorites": 25,
+   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
@@ -271,5 +282,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:51:55+09:00"
+ "collected_at": "2026-12-19T06:49:55+09:00"
 }

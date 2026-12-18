@@ -4,43 +4,32 @@
   "식품건조기"
  ],
  "search_totals": {
-  "식품건조기": 60
+  "식품건조기": 56
  },
- "fetched": 60,
- "unique": 57,
- "kept": 25,
- "used_for_stats": 24,
+ "fetched": 56,
+ "unique": 56,
+ "kept": 24,
+ "used_for_stats": 23,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 32,
  "stats": {
-  "count": 24,
-  "count_before_iqr": 24,
-  "median": 75000,
-  "mean": 94975,
-  "p25": 52500,
-  "p75": 122500,
+  "count": 20,
+  "count_before_iqr": 23,
+  "median": 72500,
+  "mean": 74970,
+  "p25": 46250,
+  "p75": 98000,
   "min": 40000,
-  "max": 200000
+  "max": 138500
  },
  "listings": [
-  {
-   "pid": 461618716,
-   "title": "중고 리큅식품건조기 8단",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:22:50Z",
-   "url": "https://m.bunjang.co.kr/products/461618716",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 403392391,
    "title": "고추건조기 리큅 10단 풀스텐 식품건조기 LOD-S1000SS",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T01:03:00Z",
+   "updated_at": "2026-12-18T07:25:58Z",
    "url": "https://m.bunjang.co.kr/products/403392391",
    "favorites": 32,
    "tags": [],
@@ -51,9 +40,31 @@
    "title": "리큅 고추건조기 식품건조기 투명 8단 대용량 LD-918TH",
    "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T00:47:57Z",
+   "updated_at": "2026-12-18T07:25:45Z",
    "url": "https://m.bunjang.co.kr/products/350944402",
-   "favorites": 7,
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456451477,
+   "title": "리큅 대용량 6단 식품건조기 LD-918B",
+   "price": 84000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:38:03Z",
+   "url": "https://m.bunjang.co.kr/products/456451477",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461618716,
+   "title": "중고 리큅식품건조기 8단",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:22:04Z",
+   "url": "https://m.bunjang.co.kr/products/461618716",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -76,17 +87,6 @@
    "updated_at": "2026-12-12T13:11:27Z",
    "url": "https://m.bunjang.co.kr/products/373259037",
    "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456451477,
-   "title": "리큅 대용량 6단 식품건조기 LD-918B",
-   "price": 84000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T04:49:53Z",
-   "url": "https://m.bunjang.co.kr/products/456451477",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -280,17 +280,6 @@
    "condition": "중고"
   },
   {
-   "pid": 390695174,
-   "title": "리큅식품건조기",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-02-21T12:49:28Z",
-   "url": "https://m.bunjang.co.kr/products/390695174",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 382847292,
    "title": "키친아트 식품건조기 화이트",
    "price": 40000,
@@ -302,5 +291,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:42:08+09:00"
+ "collected_at": "2026-12-19T06:40:00+09:00"
 }

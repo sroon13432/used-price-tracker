@@ -19,82 +19,19 @@
   "count": 18,
   "count_before_iqr": 18,
   "median": 170000,
-  "mean": 172417,
+  "mean": 172139,
   "p25": 113750,
   "p75": 230000,
-  "min": 70000,
+  "min": 65000,
   "max": 290000
  },
  "listings": [
-  {
-   "pid": 398748563,
-   "title": "마끼다 임팩트세트 마끼다 무선임팩 전동임팩",
-   "price": 245000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:19:59Z",
-   "url": "https://m.bunjang.co.kr/products/398748563",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452777167,
-   "title": "마끼다 임팩트 드라이버 18V 6.0Ah 배터리 충전기 포함",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:31:20Z",
-   "url": "https://m.bunjang.co.kr/products/452777167",
-   "favorites": 3,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 454279618,
-   "title": "마끼다 임팩트 드라이버 18V 6.0Ah 배터리 충전기 세트",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:20:47Z",
-   "url": "https://m.bunjang.co.kr/products/454279618",
-   "favorites": 5,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 432354409,
-   "title": "새상품 마끼다 20주년  전동 임팩트 드라이버 브러쉬리스",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:35:23Z",
-   "url": "https://m.bunjang.co.kr/products/432354409",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 427203902,
-   "title": "마끼다 임팩트렌치 18V 6.0Ah 배터리와 충전기포함",
-   "price": 139500,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T01:43:49Z",
-   "url": "https://m.bunjang.co.kr/products/427203902",
-   "favorites": 16,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
   {
    "pid": 456991549,
    "title": "마끼다 18V 임팩트 드라이버 DTD170본체+5.0Ah 배터리+케이스 세트/**정품**",
    "price": 170000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T17:53:16Z",
+   "updated_at": "2026-12-18T16:10:00Z",
    "url": "https://m.bunjang.co.kr/products/456991549",
    "favorites": 1,
    "tags": [
@@ -107,7 +44,7 @@
    "title": "마끼다 18V 임팩트 드라이버 DTD148본체+5.0 Ah배터리+케이스 세트/**정품**",
    "price": 170000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T17:53:15Z",
+   "updated_at": "2026-12-18T16:09:48Z",
    "url": "https://m.bunjang.co.kr/products/456990577",
    "favorites": 0,
    "tags": [
@@ -116,9 +53,72 @@
    "condition": "중고"
   },
   {
+   "pid": 427203902,
+   "title": "마끼다 임팩트렌치 18V 6.0Ah 배터리와 충전기포함",
+   "price": 139500,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T15:02:57Z",
+   "url": "https://m.bunjang.co.kr/products/427203902",
+   "favorites": 16,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 454279618,
+   "title": "마끼다 임팩트 드라이버 18V 6.0Ah 배터리 충전기 세트",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T15:01:53Z",
+   "url": "https://m.bunjang.co.kr/products/454279618",
+   "favorites": 5,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 398748563,
+   "title": "마끼다 임팩트세트 마끼다 무선임팩 전동임팩",
+   "price": 245000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:06:10Z",
+   "url": "https://m.bunjang.co.kr/products/398748563",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452777167,
+   "title": "마끼다 임팩트 드라이버 18V 6.0Ah 배터리 충전기 포함",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:39:22Z",
+   "url": "https://m.bunjang.co.kr/products/452777167",
+   "favorites": 3,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 432354409,
+   "title": "새상품 마끼다 20주년  전동 임팩트 드라이버 브러쉬리스",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:35:23Z",
+   "url": "https://m.bunjang.co.kr/products/432354409",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 459893681,
    "title": "마끼다 TD090D 임팩트 드라이버",
-   "price": 70000,
+   "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-12T08:24:47Z",
    "url": "https://m.bunjang.co.kr/products/459893681",
@@ -159,7 +159,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T02:04:41Z",
    "url": "https://m.bunjang.co.kr/products/458851486",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "배터리효율"
    ],
@@ -305,5 +305,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:32:21+09:00"
+ "collected_at": "2026-12-19T06:30:03+09:00"
 }

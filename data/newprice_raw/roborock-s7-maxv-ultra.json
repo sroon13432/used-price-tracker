@@ -1,15 +1,15 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 1992900,
+ "product": "로보락 S7 MaxV Ultra [일반구매]",
+ "malls": 5,
+ "kind": "가격비교 최저가",
  "query": "로보락 S7 MaxV Ultra",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EB%A1%9C%EB%B3%B4%EB%9D%BD%20S7%20MaxV%20Ultra"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 4건/중앙값 49,330원",
- "checked_at": "2026-12-18T07:19:46+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/85466909",
+ "note": "이상치 4건 제외 일치 5건/중앙값 50,430원",
+ "checked_at": "2026-12-19T07:17:47+09:00",
  "candidates": [
   {
    "name": "로보락 S7 MaxV Ultra 전용 울트라도크 거름망",
@@ -38,6 +38,13 @@
    "offers": 14,
    "sku": "118819116",
    "url": "https://mobile.enuri.com/catalog/118819116"
+  },
+  {
+   "name": "로보락 S7 MaxV Ultra [일반구매]",
+   "price": 1992900,
+   "offers": 5,
+   "sku": "85466909",
+   "url": "https://mobile.enuri.com/catalog/85466909"
   }
  ]
 }

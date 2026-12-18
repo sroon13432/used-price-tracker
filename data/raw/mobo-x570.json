@@ -5,24 +5,24 @@
   "X570 메인보드"
  ],
  "search_totals": {
-  "X570": 441,
+  "X570": 437,
   "X570 메인보드": 10
  },
  "fetched": 130,
  "unique": 122,
- "kept": 14,
- "used_for_stats": 14,
+ "kept": 15,
+ "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 108,
+ "dropped": 107,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
-  "median": 175000,
-  "mean": 196464,
-  "p25": 134250,
-  "p75": 266250,
-  "min": 79500,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 150000,
+  "mean": 188233,
+  "p25": 120000,
+  "p75": 265000,
+  "min": 73000,
   "max": 328000
  },
  "listings": [
@@ -31,9 +31,20 @@
    "title": "amd 5600g cpu + 긱바 x570 aorus elite m/b + 커세어 수냉쿨러",
    "price": 265000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T09:39:44Z",
+   "updated_at": "2026-12-18T09:59:40Z",
    "url": "https://m.bunjang.co.kr/products/457198446",
    "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462136194,
+   "title": "ASRock Phantom Gaming D 라데온 RX570 D5 4GB",
+   "price": 73000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:48:47Z",
+   "url": "https://m.bunjang.co.kr/products/462136194",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +53,7 @@
    "title": "ASUS.RX570.4gb 팜",
    "price": 79500,
    "status": "SELLING",
-   "updated_at": "2026-12-17T03:37:09Z",
+   "updated_at": "2026-12-18T03:38:03Z",
    "url": "https://m.bunjang.co.kr/products/408109564",
    "favorites": 3,
    "tags": [],
@@ -53,7 +64,7 @@
    "title": "rog strix x570-F 메인보드",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T00:49:49Z",
+   "updated_at": "2026-12-17T23:52:39Z",
    "url": "https://m.bunjang.co.kr/products/441108589",
    "favorites": 6,
    "tags": [],
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T05:56:56Z",
    "url": "https://m.bunjang.co.kr/products/448941109",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -181,5 +192,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:37:14+09:00"
+ "collected_at": "2026-12-19T06:35:02+09:00"
 }

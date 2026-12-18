@@ -9,23 +9,36 @@
   "애플워치 시리즈 7": 44
  },
  "fetched": 164,
- "unique": 148,
- "kept": 14,
- "used_for_stats": 14,
+ "unique": 149,
+ "kept": 15,
+ "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 134,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
-  "median": 157500,
-  "mean": 157143,
-  "p25": 114250,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 150000,
+  "mean": 154667,
+  "p25": 119000,
   "p75": 200000,
   "min": 96000,
   "max": 230000
  },
  "listings": [
+  {
+   "pid": 462271823,
+   "title": "애플워치 시리즈7 41mm (배터리 성능 100%)",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:42:31Z",
+   "url": "https://m.bunjang.co.kr/products/462271823",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 450299875,
    "title": "애플워치 시리즈7 스테일리스 골드 41mm",
@@ -187,5 +200,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:07:36+09:00"
+ "collected_at": "2026-12-19T06:05:10+09:00"
 }

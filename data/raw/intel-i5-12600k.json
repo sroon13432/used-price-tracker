@@ -5,27 +5,51 @@
   "인텔 코어 i5-12600K"
  ],
  "search_totals": {
-  "i5-12600K": 15,
+  "i5-12600K": 16,
   "인텔 코어 i5-12600K": 6
  },
- "fetched": 21,
- "unique": 15,
+ "fetched": 22,
+ "unique": 16,
  "kept": 13,
  "used_for_stats": 9,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 3,
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
   "median": 210000,
-  "mean": 223467,
-  "p25": 201100,
+  "mean": 222356,
+  "p25": 200000,
   "p75": 240000,
   "min": 200000,
   "max": 289000
  },
  "listings": [
+  {
+   "pid": 461630339,
+   "title": "i5-12600K CPU",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T10:03:45Z",
+   "url": "https://m.bunjang.co.kr/products/461630339",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407397701,
+   "title": "새제품! 인텔 i5-12600K *KF아닙니다",
+   "price": 297000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:05:25Z",
+   "url": "https://m.bunjang.co.kr/products/407397701",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 391488061,
    "title": "새제품! 인텔 i5-12600K CPU *KF아님 #12700K",
@@ -53,19 +77,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 407397701,
-   "title": "새제품! 인텔 i5-12600K *KF아닙니다",
-   "price": 297000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T14:58:34Z",
-   "url": "https://m.bunjang.co.kr/products/407397701",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 461653330,
    "title": "인텔 코어 i5-12600K CPU 보증 27년 11월",
    "price": 200000,
@@ -79,20 +90,9 @@
    "condition": "중고"
   },
   {
-   "pid": 461630339,
-   "title": "i5-12600K CPU",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T09:14:06Z",
-   "url": "https://m.bunjang.co.kr/products/461630339",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459210755,
    "title": "인텔 코어 i5-12600K CPU",
-   "price": 210000,
+   "price": 200000,
    "status": "SELLING",
    "updated_at": "2026-12-15T22:58:54Z",
    "url": "https://m.bunjang.co.kr/products/459210755",
@@ -180,5 +180,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-18T06:10:13+09:00"
+ "collected_at": "2026-12-19T06:05:10+09:00"
 }

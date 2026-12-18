@@ -12,30 +12,30 @@
  },
  "fetched": 46,
  "unique": 27,
- "kept": 7,
- "used_for_stats": 7,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 19,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 249000,
-  "mean": 234857,
-  "p25": 200000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 244500,
+  "mean": 235500,
+  "p25": 207500,
   "p75": 250000,
   "min": 200000,
   "max": 265000
  },
  "listings": [
   {
-   "pid": 459106738,
-   "title": "RTX 2060 SUPER 그래픽카드 판매합니다.",
-   "price": 200000,
+   "pid": 462277283,
+   "title": "Zotac gaming 지포스 rtx 2060 super mini 8gb",
+   "price": 240000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T20:18:01Z",
-   "url": "https://m.bunjang.co.kr/products/459106738",
-   "favorites": 25,
+   "updated_at": "2026-12-18T14:00:50Z",
+   "url": "https://m.bunjang.co.kr/products/462277283",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -44,9 +44,20 @@
    "title": "nvidia rtx 2060 super",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-11-30T12:21:46Z",
+   "updated_at": "2026-12-18T05:47:06Z",
    "url": "https://m.bunjang.co.kr/products/439882654",
-   "favorites": 22,
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459106738,
+   "title": "RTX 2060 SUPER 그래픽카드 판매합니다.",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T20:18:01Z",
+   "url": "https://m.bunjang.co.kr/products/459106738",
+   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -108,5 +119,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:37:56+09:00"
+ "collected_at": "2026-12-19T05:35:28+09:00"
 }

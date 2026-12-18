@@ -4,20 +4,20 @@
   "가민 피닉스 8"
  ],
  "search_totals": {
-  "가민 피닉스 8": 21
+  "가민 피닉스 8": 22
  },
- "fetched": 21,
- "unique": 21,
+ "fetched": 22,
+ "unique": 22,
  "kept": 16,
  "used_for_stats": 13,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 6,
  "stats": {
   "count": 13,
   "count_before_iqr": 13,
   "median": 1150000,
-  "mean": 1082154,
+  "mean": 1086000,
   "p25": 930000,
   "p75": 1200000,
   "min": 850000,
@@ -25,12 +25,25 @@
  },
  "listings": [
   {
-   "pid": 448917913,
+   "pid": 462185845,
    "title": "보증기간남음) 가민 피닉스 솔라 8 티타늄 블랙 47mm",
-   "price": 1250000,
+   "price": 1300000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T07:07:39Z",
-   "url": "https://m.bunjang.co.kr/products/448917913",
+   "updated_at": "2026-12-18T08:55:53Z",
+   "url": "https://m.bunjang.co.kr/products/462185845",
+   "favorites": 0,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 458899982,
+   "title": "가민 피닉스8 47미리 솔라 보증 27년5월",
+   "price": 910000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:47:18Z",
+   "url": "https://m.bunjang.co.kr/products/458899982",
    "favorites": 5,
    "tags": [
     "AS/보증"
@@ -95,19 +108,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458899982,
-   "title": "가민 피닉스8 47미리 솔라 보증 27년5월",
-   "price": 910000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T07:10:17Z",
-   "url": "https://m.bunjang.co.kr/products/458899982",
-   "favorites": 5,
-   "tags": [
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 459823748,
    "title": "가민 피닉스 8 아몰레드 사파이어 에디션 티타늄 새상품",
    "price": 1250000,
@@ -127,7 +127,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T07:51:19Z",
    "url": "https://m.bunjang.co.kr/products/458276104",
-   "favorites": 5,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -214,5 +214,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-18T06:42:08+09:00"
+ "collected_at": "2026-12-19T06:40:00+09:00"
 }

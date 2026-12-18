@@ -6,61 +6,28 @@
   "3070ti"
  ],
  "search_totals": {
-  "RTX 3070 Ti": 55,
+  "RTX 3070 Ti": 52,
   "3070 Ti 그래픽카드": 6,
   "3070ti": 69
  },
- "fetched": 130,
- "unique": 89,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 127,
+ "unique": 87,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 81,
+ "dropped": 82,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 8,
-  "median": 500000,
-  "mean": 487857,
-  "p25": 450000,
-  "p75": 509999,
-  "min": 440000,
-  "max": 550000
+  "count": 5,
+  "median": 465000,
+  "mean": 451000,
+  "p25": 300000,
+  "p75": 550000,
+  "min": 300000,
+  "max": 550000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 460849252,
-   "title": "RTX 3070 Ti FE 판매합니다.",
-   "price": 509999,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:25:18Z",
-   "url": "https://m.bunjang.co.kr/products/460849252",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461576458,
-   "title": "이엠텍 지포스 RTX 3070 Ti BLACK EDITION D6X 8GB",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:56:33Z",
-   "url": "https://m.bunjang.co.kr/products/461576458",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460383403,
-   "title": "MSI 그래픽카드 SUPRIM RTX 3070ti",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T23:34:31Z",
-   "url": "https://m.bunjang.co.kr/products/460383403",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 425026697,
    "title": "RTX5060보다좋은 코잇정품  RTX 3070 Ti 그래픽카드",
@@ -120,5 +87,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:37:56+09:00"
+ "collected_at": "2026-12-19T05:35:28+09:00"
 }

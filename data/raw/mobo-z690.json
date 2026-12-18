@@ -10,35 +10,34 @@
  },
  "fetched": 119,
  "unique": 101,
- "kept": 22,
- "used_for_stats": 20,
+ "kept": 20,
+ "used_for_stats": 18,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 79,
+ "dropped": 81,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 172500,
-  "mean": 197350,
-  "p25": 141500,
-  "p75": 249250,
+  "count": 18,
+  "count_before_iqr": 18,
+  "median": 177500,
+  "mean": 203278,
+  "p25": 147250,
+  "p75": 267500,
   "min": 100000,
   "max": 380000
  },
  "listings": [
   {
-   "pid": 455717689,
-   "title": "기가바이트 Z690 AORUS PRO 풀박스 판매합니다.",
-   "price": 149000,
+   "pid": 458758544,
+   "title": "MSI MAG Z690 TORPEDO DDR5 메인보드 신품",
+   "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T12:16:14Z",
-   "url": "https://m.bunjang.co.kr/products/455717689",
-   "favorites": 2,
+   "updated_at": "2026-12-17T22:49:49Z",
+   "url": "https://m.bunjang.co.kr/products/458758544",
+   "favorites": 1,
    "tags": [
-    "풀박스",
-    "박스있음"
+    "미개봉/새것"
    ],
-   "condition": "중고"
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 455761961,
@@ -48,17 +47,6 @@
    "updated_at": "2026-12-17T08:54:20Z",
    "url": "https://m.bunjang.co.kr/products/455761961",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444272542,
-   "title": "기가바이트 Z690 AORUS PRO D5",
-   "price": 139000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T00:51:28Z",
-   "url": "https://m.bunjang.co.kr/products/444272542",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -116,19 +104,6 @@
    "favorites": 3,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 458758544,
-   "title": "MSI MAG Z690 TORPEDO DDR5 메인보드 신품",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T14:06:01Z",
-   "url": "https://m.bunjang.co.kr/products/458758544",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 385292463,
@@ -276,5 +251,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:37:14+09:00"
+ "collected_at": "2026-12-19T06:30:03+09:00"
 }

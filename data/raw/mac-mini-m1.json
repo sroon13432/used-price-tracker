@@ -4,33 +4,36 @@
   "맥 미니 M1"
  ],
  "search_totals": {
-  "맥 미니 M1": 156
+  "맥 미니 M1": 160
  },
  "fetched": 120,
  "unique": 120,
  "kept": 3,
- "used_for_stats": 0,
+ "used_for_stats": 1,
  "excluded_new": 0,
- "excluded_variant": 3,
+ "excluded_variant": 2,
  "dropped": 117,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 399000,
+  "mean": 399000,
+  "p25": 399000,
+  "p75": 399000,
+  "min": 399000,
+  "max": 399000,
+  "small_sample": true
  },
  "listings": [
   {
-   "pid": 462032208,
-   "title": "애플 맥미니 M1 16gb 512GB 판매합니다",
-   "price": 650000,
+   "pid": 462128222,
+   "title": "[A급중고] 애플 맥미니 M1 2020 (A2348 / 8GB / SSD 256GB / 초기화 완료 바로사용)",
+   "price": 399000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T16:12:13Z",
-   "url": "https://m.bunjang.co.kr/products/462032208",
-   "favorites": 1,
+   "updated_at": "2026-12-18T05:15:41Z",
+   "url": "https://m.bunjang.co.kr/products/462128222",
+   "favorites": 5,
    "tags": [],
-   "condition": "상위구성"
+   "condition": "중고"
   },
   {
    "pid": 432716708,
@@ -55,5 +58,5 @@
    "condition": "상위구성"
   }
  ],
- "collected_at": "2026-12-18T06:07:36+09:00"
+ "collected_at": "2026-12-19T06:05:10+09:00"
 }

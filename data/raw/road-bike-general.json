@@ -4,32 +4,43 @@
   "로드바이크"
  ],
  "search_totals": {
-  "로드바이크": 192
+  "로드바이크": 191
  },
  "fetched": 120,
  "unique": 120,
- "kept": 31,
- "used_for_stats": 31,
+ "kept": 32,
+ "used_for_stats": 32,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 88,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
-  "median": 405000,
-  "mean": 569539,
-  "p25": 190000,
-  "p75": 900000,
+  "count": 32,
+  "count_before_iqr": 32,
+  "median": 442500,
+  "mean": 569866,
+  "p25": 192500,
+  "p75": 875000,
   "min": 131000,
   "max": 1350000
  },
  "listings": [
   {
+   "pid": 462199817,
+   "title": "매디슨 로드바이크 실내 트레이너 세트",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:46:12Z",
+   "url": "https://m.bunjang.co.kr/products/462199817",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 440817114,
    "title": "풀카본 리파인드6 로드바이크 싸게판매!!",
    "price": 1350000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T03:13:17Z",
+   "updated_at": "2026-12-17T23:25:52Z",
    "url": "https://m.bunjang.co.kr/products/440817114",
    "favorites": 69,
    "tags": [],
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T07:30:12Z",
    "url": "https://m.bunjang.co.kr/products/461600901",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -53,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T22:11:24Z",
    "url": "https://m.bunjang.co.kr/products/457971240",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -370,5 +381,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:47:01+09:00"
+ "collected_at": "2026-12-19T06:44:58+09:00"
 }

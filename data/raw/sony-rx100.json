@@ -4,26 +4,37 @@
   "소니 RX100"
  ],
  "search_totals": {
-  "소니 RX100": 108
+  "소니 RX100": 106
  },
- "fetched": 108,
- "unique": 108,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 106,
+ "unique": 106,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 105,
+ "dropped": 102,
  "stats": {
-  "count": 3,
+  "count": 4,
   "median": 330000,
-  "mean": 331667,
-  "p25": 330000,
+  "mean": 298750,
+  "p25": 200000,
   "p75": 335000,
-  "min": 330000,
+  "min": 200000,
   "max": 335000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462272834,
+   "title": "소니 RX100 5 화이트 미러리스 카메라",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:45:53Z",
+   "url": "https://m.bunjang.co.kr/products/462272834",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 403628437,
    "title": "소니 DSC RX100 디카",
@@ -58,5 +69,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:51:55+09:00"
+ "collected_at": "2026-12-19T06:49:55+09:00"
 }

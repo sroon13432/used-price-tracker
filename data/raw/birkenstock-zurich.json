@@ -4,26 +4,37 @@
   "버켄스탁 취리히"
  ],
  "search_totals": {
-  "버켄스탁 취리히": 56
+  "버켄스탁 취리히": 57
  },
- "fetched": 56,
- "unique": 56,
- "kept": 39,
- "used_for_stats": 37,
+ "fetched": 57,
+ "unique": 57,
+ "kept": 40,
+ "used_for_stats": 38,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 37,
-  "count_before_iqr": 37,
-  "median": 70000,
-  "mean": 80068,
-  "p25": 49500,
-  "p75": 108000,
+  "count": 38,
+  "count_before_iqr": 38,
+  "median": 72500,
+  "mean": 80330,
+  "p25": 49750,
+  "p75": 107000,
   "min": 40000,
   "max": 158000
  },
  "listings": [
+  {
+   "pid": 451945840,
+   "title": "버켄스탁 취리히 스웨이드 샌들 베이지(270)",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:05:26Z",
+   "url": "https://m.bunjang.co.kr/products/451945840",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462007967,
    "title": "버켄스탁 취리히 블랙 스웨이드 260",
@@ -100,17 +111,6 @@
    "updated_at": "2026-12-11T14:18:42Z",
    "url": "https://m.bunjang.co.kr/products/428690693",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451945840,
-   "title": "버켄스탁 취리히 스웨이드 샌들 베이지(270)",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T12:38:41Z",
-   "url": "https://m.bunjang.co.kr/products/451945840",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -359,6 +359,17 @@
    "condition": "중고"
   },
   {
+   "pid": 423206407,
+   "title": "버켄스탁 취리히 밍크(보통)",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-08-05T13:15:12Z",
+   "url": "https://m.bunjang.co.kr/products/423206407",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 325262663,
    "title": "버켄스탁 취리히 39",
    "price": 50000,
@@ -458,5 +469,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:56:48+09:00"
+ "collected_at": "2026-12-19T06:54:55+09:00"
 }

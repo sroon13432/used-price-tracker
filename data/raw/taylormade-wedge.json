@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 103,
- "used_for_stats": 101,
+ "kept": 104,
+ "used_for_stats": 102,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 16,
  "stats": {
-  "count": 99,
-  "count_before_iqr": 101,
+  "count": 100,
+  "count_before_iqr": 102,
   "median": 75000,
-  "mean": 86290,
+  "mean": 86657,
   "p25": 56700,
-  "p75": 116400,
+  "p75": 117600,
   "min": 40000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 462312948,
+   "title": "테일러메이드 하이토우 52도 중고 웨지 스틸 S강도 M24020114.",
+   "price": 118000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T16:54:17Z",
+   "url": "https://m.bunjang.co.kr/products/462312948",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462047593,
    "title": "테일러메이드 rac 56도 S200 중고 웨지 241003007.",
@@ -1107,17 +1118,6 @@
    "condition": "중고"
   },
   {
-   "pid": 442870370,
-   "title": "남성초보샌드웨지 테일러메이드 RAC 58도 판매합니다",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-10-25T01:49:23Z",
-   "url": "https://m.bunjang.co.kr/products/442870370",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 442022718,
    "title": "남자58도웨지 테일러메이드RAC 중고웨지 골프클럽",
    "price": 40000,
@@ -1135,6 +1135,17 @@
    "status": "SELLING",
    "updated_at": "2026-10-21T06:30:54Z",
    "url": "https://m.bunjang.co.kr/products/441872842",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441507719,
+   "title": "테일러메이드 RSI2 S웨지 55도 스틸 S 7026100807056",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-10-19T17:18:28Z",
+   "url": "https://m.bunjang.co.kr/products/441507719",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -1162,5 +1173,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:56:48+09:00"
+ "collected_at": "2026-12-19T06:49:55+09:00"
 }

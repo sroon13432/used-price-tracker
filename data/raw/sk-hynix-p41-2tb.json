@@ -6,28 +6,39 @@
   "하이닉스 플래티넘 P41"
  ],
  "search_totals": {
-  "P41 2TB": 25,
+  "P41 2TB": 24,
   "SK하이닉스 P41": 35,
   "하이닉스 플래티넘 P41": 4
  },
- "fetched": 64,
- "unique": 44,
+ "fetched": 63,
+ "unique": 43,
  "kept": 12,
  "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 32,
+ "dropped": 31,
  "stats": {
   "count": 12,
   "count_before_iqr": 12,
-  "median": 464500,
-  "mean": 476500,
+  "median": 489500,
+  "mean": 490667,
   "p25": 422500,
-  "p75": 527500,
-  "min": 350000,
+  "p75": 537500,
+  "min": 400000,
   "max": 609000
  },
  "listings": [
+  {
+   "pid": 462173540,
+   "title": "SK하이닉스 Platinum P41 SSD 2TB 팝니다",
+   "price": 540000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:10:20Z",
+   "url": "https://m.bunjang.co.kr/products/462173540",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461794215,
    "title": "하이닉스 P41 2TB 풀박 팝니다.",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T01:12:49Z",
    "url": "https://m.bunjang.co.kr/products/461794215",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "풀박스"
    ],
@@ -44,11 +55,11 @@
   {
    "pid": 461572656,
    "title": "하이닉스 P41 2TB 판매합니다.",
-   "price": 430000,
+   "price": 410000,
    "status": "SELLING",
    "updated_at": "2026-12-16T05:41:40Z",
    "url": "https://m.bunjang.co.kr/products/461572656",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -96,17 +107,6 @@
    "tags": [
     "풀박스"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459479724,
-   "title": "삼성990pro 4tb/씨게이트 530 4tb, 2tb/하이닉스p41 2tb 등 상급 PCIe 4.0 NVMe SSD 판매",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T05:11:47Z",
-   "url": "https://m.bunjang.co.kr/products/459479724",
-   "favorites": 7,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -169,5 +169,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:41:23+09:00"
+ "collected_at": "2026-12-19T05:35:28+09:00"
 }

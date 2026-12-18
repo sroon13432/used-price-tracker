@@ -7,25 +7,25 @@
  ],
  "search_totals": {
   "발뮤다 더 토스터": 7,
-  "발뮤다 토스터": 11,
+  "발뮤다 토스터": 10,
   "balmuda toaster": 0
  },
- "fetched": 18,
- "unique": 11,
- "kept": 9,
- "used_for_stats": 6,
+ "fetched": 17,
+ "unique": 10,
+ "kept": 8,
+ "used_for_stats": 5,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 226500,
-  "mean": 225333,
-  "p25": 167250,
-  "p75": 297500,
+  "count": 5,
+  "median": 240000,
+  "mean": 232400,
+  "p25": 99000,
+  "p75": 320000,
   "min": 99000,
-  "max": 320000
+  "max": 320000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -48,7 +48,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T01:02:52Z",
    "url": "https://m.bunjang.co.kr/products/445482166",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -121,18 +121,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 380689380,
-   "title": "발뮤다 토스터 화이트",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-02-21T03:50:52Z",
-   "url": "https://m.bunjang.co.kr/products/380689380",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:56:57+09:00"
+ "collected_at": "2026-12-19T05:55:13+09:00"
 }

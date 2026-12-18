@@ -6,28 +6,39 @@
   "ping g425"
  ],
  "search_totals": {
-  "핑 G425": 213,
+  "핑 G425": 212,
   "G425 드라이버": 111,
-  "ping g425": 213
+  "ping g425": 212
  },
  "fetched": 351,
- "unique": 164,
- "kept": 26,
- "used_for_stats": 26,
+ "unique": 163,
+ "kept": 27,
+ "used_for_stats": 27,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 138,
+ "dropped": 136,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 26,
-  "median": 235000,
-  "mean": 297462,
-  "p25": 104750,
+  "count": 27,
+  "count_before_iqr": 27,
+  "median": 260000,
+  "mean": 296444,
+  "p25": 105000,
   "p75": 550000,
   "min": 95000,
   "max": 650000
  },
  "listings": [
+  {
+   "pid": 462142673,
+   "title": "핑 G425 9-S 드라이버 삼양정품",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T06:13:49Z",
+   "url": "https://m.bunjang.co.kr/products/462142673",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 398336141,
    "title": "PING 드라이버 샤프트 (G425/G430/440 호환)",
@@ -315,5 +326,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:04:36+09:00"
+ "collected_at": "2026-12-19T06:00:11+09:00"
 }

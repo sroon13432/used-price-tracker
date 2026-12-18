@@ -5,27 +5,38 @@
   "애플 TV 4K"
  ],
  "search_totals": {
-  "애플 TV": 22,
+  "애플 TV": 23,
   "애플 TV 4K": 8
  },
- "fetched": 30,
- "unique": 22,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 31,
+ "unique": 23,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 16,
  "stats": {
-  "count": 5,
-  "median": 150000,
-  "mean": 134000,
-  "p25": 75000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 147500,
+  "mean": 127500,
+  "p25": 90000,
   "p75": 150000,
   "min": 75000,
-  "max": 150000,
-  "small_sample": true
+  "max": 150000
  },
  "listings": [
+  {
+   "pid": 462333548,
+   "title": "애플 Apple TV 4K A2169 블랙",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T20:21:09Z",
+   "url": "https://m.bunjang.co.kr/products/462333548",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461923703,
    "title": "애플 TV 4K 32GB 2세대 판매합니다.",
@@ -98,5 +109,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:56:48+09:00"
+ "collected_at": "2026-12-19T06:54:55+09:00"
 }

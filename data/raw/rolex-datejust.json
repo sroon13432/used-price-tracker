@@ -4,45 +4,34 @@
   "롤렉스 데이저스트"
  ],
  "search_totals": {
-  "롤렉스 데이저스트": 1587
+  "롤렉스 데이저스트": 1596
  },
  "fetched": 120,
  "unique": 120,
- "kept": 61,
- "used_for_stats": 58,
- "excluded_new": 3,
+ "kept": 42,
+ "used_for_stats": 41,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 78,
  "stats": {
-  "count": 58,
-  "count_before_iqr": 58,
-  "median": 13500000,
-  "mean": 13342759,
-  "p25": 6950000,
-  "p75": 19700000,
+  "count": 41,
+  "count_before_iqr": 41,
+  "median": 10000000,
+  "mean": 13162805,
+  "p25": 7500000,
+  "p75": 19710000,
   "min": 4800000,
-  "max": 24990000
+  "max": 25000000
  },
  "listings": [
   {
-   "pid": 457213629,
-   "title": "롤렉스 데이저스트 16030 빈티지 판매합니다",
-   "price": 5300000,
+   "pid": 456682855,
+   "title": "오버홀완료)롤렉스 16233 데이저스트 옐로골드 콤비 36mm 샴페인 텐포인트 다이아몬드",
+   "price": 5900000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T18:59:43Z",
-   "url": "https://m.bunjang.co.kr/products/457213629",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 331030826,
-   "title": "[정품] 롤렉스 데이저스트 옐로골드 콤비 26mm 79173",
-   "price": 6500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T18:18:25Z",
-   "url": "https://m.bunjang.co.kr/products/331030826",
-   "favorites": 53,
+   "updated_at": "2026-12-18T16:57:21Z",
+   "url": "https://m.bunjang.co.kr/products/456682855",
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -51,9 +40,20 @@
    "title": "롤렉스 데이저스트 콤비 텐포인트 샴페인판 36mm 히든버클",
    "price": 17000000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T17:29:20Z",
+   "updated_at": "2026-12-18T16:43:19Z",
    "url": "https://m.bunjang.co.kr/products/381942207",
    "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419053137,
+   "title": "롤렉스 데이저스트 10P 다이아 검판 36mm",
+   "price": 21000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T15:32:59Z",
+   "url": "https://m.bunjang.co.kr/products/419053137",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -62,42 +62,374 @@
    "title": "롤렉스 데이저스트 오이스터 쿼츠 17000 풀셋",
    "price": 10000000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T17:02:52Z",
+   "updated_at": "2026-12-18T15:01:38Z",
    "url": "https://m.bunjang.co.kr/products/443028099",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 445779879,
-   "title": "롤렉스 데이저스트 69173 블랙텐포인트 다이얼 2개",
+   "pid": 445996300,
+   "title": "롤렉스 데이저스트 다이아 10P 로즈골드 콤비 블랙판 36mm 시계 116231",
+   "price": 19420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T14:31:43Z",
+   "url": "https://m.bunjang.co.kr/products/445996300",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 348276578,
+   "title": "롤렉스69240데이저스트 실버바 인덱스 26mm",
+   "price": 5300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:55:46Z",
+   "url": "https://m.bunjang.co.kr/products/348276578",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407583307,
+   "title": "롤렉스 116333데이저스트 18K콤비 블렉로만41mm",
+   "price": 16900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:55:46Z",
+   "url": "https://m.bunjang.co.kr/products/407583307",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 313571630,
+   "title": "롤렉스1601 데이저스트 오이스터 퍼페츄얼 36mm 실버바 인덱스 보카시",
+   "price": 5500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:55:46Z",
+   "url": "https://m.bunjang.co.kr/products/313571630",
+   "favorites": 40,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447179318,
+   "title": "롤렉스 데이저스트 36-116233 샴페인 컴퓨터 10P 쥬빌리",
+   "price": 12000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:25:22Z",
+   "url": "https://m.bunjang.co.kr/products/447179318",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443738826,
+   "title": "롤렉스 데이저스트 28 옐로우골드 콤비 실버판279173",
+   "price": 14500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:41:25Z",
+   "url": "https://m.bunjang.co.kr/products/443738826",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428209296,
+   "title": "롤렉스 데이저스트 41 스틸 텐포인트 검정판 126334",
+   "price": 22900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:41:23Z",
+   "url": "https://m.bunjang.co.kr/products/428209296",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452409618,
+   "title": "롤렉스 데이저스트 36mm",
+   "price": 9000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T11:30:06Z",
+   "url": "https://m.bunjang.co.kr/products/452409618",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462180206,
+   "title": "롤렉스 데이저스트 28mm 풀다이아 로마 쥬빌레 279160 버스트다운",
+   "price": 24800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:34:21Z",
+   "url": "https://m.bunjang.co.kr/products/462180206",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459638897,
+   "title": "롤렉스 데이저스트28mm 시계 콤비  로즈골드 화이트",
+   "price": 14500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:26:45Z",
+   "url": "https://m.bunjang.co.kr/products/459638897",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462177808,
+   "title": "롤렉스 데이저스트 28mm 풀다이아 로마 쥬빌레 279160 버스트다운",
+   "price": 24800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:24:05Z",
+   "url": "https://m.bunjang.co.kr/products/462177808",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 217196144,
+   "title": "롤렉스 여성용 데이저스트 69173 초코텐포인트",
+   "price": 7500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:08:52Z",
+   "url": "https://m.bunjang.co.kr/products/217196144",
+   "favorites": 95,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 215087952,
+   "title": "롤렉스 여성용 데이저스트 69173 초코 텐포인트 콤비",
+   "price": 7500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:08:52Z",
+   "url": "https://m.bunjang.co.kr/products/215087952",
+   "favorites": 92,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 254229226,
+   "title": "롤렉스 여성용 데이저스트 69173 초코 텐포인트 쥬빌레 콤비",
+   "price": 7900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:08:52Z",
+   "url": "https://m.bunjang.co.kr/products/254229226",
+   "favorites": 60,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 220310107,
+   "title": "롤렉스 여성용 데이저스트 69173 화이트 텐포인트 쥬빌레 콤비",
+   "price": 7500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:08:52Z",
+   "url": "https://m.bunjang.co.kr/products/220310107",
+   "favorites": 110,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 327712576,
+   "title": "롤렉스 여성용 데이저스트 69173 화이트 텐포인트 스트랩",
    "price": 6500000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T15:47:45Z",
-   "url": "https://m.bunjang.co.kr/products/445779879",
+   "updated_at": "2026-12-18T08:08:39Z",
+   "url": "https://m.bunjang.co.kr/products/327712576",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 218794617,
+   "title": "롤렉스 여성용 데이저스트 69173 블랙텐포인트 쥬빌레콤비",
+   "price": 7500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:08:39Z",
+   "url": "https://m.bunjang.co.kr/products/218794617",
+   "favorites": 89,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 218794560,
+   "title": "롤렉스 여성용 데이저스트 69173 올리브그린 헐크 텐포인트 콤비",
+   "price": 7500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:08:39Z",
+   "url": "https://m.bunjang.co.kr/products/218794560",
+   "favorites": 99,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461921812,
+   "title": "롤렉스 빈티지 시계 데이트저스트 1601 데이저스트",
+   "price": 4900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T07:42:31Z",
+   "url": "https://m.bunjang.co.kr/products/461921812",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458526335,
+   "title": "롤렉스 데이저스트 36 그린 옴브레 126234 새상품",
+   "price": 19000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T07:29:51Z",
+   "url": "https://m.bunjang.co.kr/products/458526335",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 444664566,
+   "title": "롤렉스 데이저스트 31 핑크판 국내 풀구성",
+   "price": 15400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:40:09Z",
+   "url": "https://m.bunjang.co.kr/products/444664566",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436872223,
+   "title": "롤렉스 데이저스트41 플루쥬빌 검판 국내 풀세트",
+   "price": 24400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:30:17Z",
+   "url": "https://m.bunjang.co.kr/products/436872223",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460918236,
+   "title": "롤렉스 데이저스트 검판 텐 포인트 36mm",
+   "price": 20000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:25:21Z",
+   "url": "https://m.bunjang.co.kr/products/460918236",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424457164,
+   "title": "S급 롤렉스 데이저스트 텐포인트 국내 최저가",
+   "price": 6700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:59:13Z",
+   "url": "https://m.bunjang.co.kr/products/424457164",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452450914,
+   "title": "롤렉스 데이저스트31 민트그린 바인덱스 스틸 판매합니다",
+   "price": 18000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:40:37Z",
+   "url": "https://m.bunjang.co.kr/products/452450914",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 403123961,
+   "title": "롤렉스 데이저스트36 검판 텐포인트텐포 10p 로즈골드 콤비  국내신보",
+   "price": 24500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:40:37Z",
+   "url": "https://m.bunjang.co.kr/products/403123961",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452026137,
+   "title": "롤렉스 279173 데이저스트 콤비 자개판 10p",
+   "price": 21000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T03:48:09Z",
+   "url": "https://m.bunjang.co.kr/products/452026137",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462106190,
+   "title": "롤렉스 16233 오이스터 퍼페츄얼 데이저스트 18k 콤비 다이아 10P 남성시계",
+   "price": 9280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T03:38:44Z",
+   "url": "https://m.bunjang.co.kr/products/462106190",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462090078,
+   "title": "롤렉스 데이저스트 28-279160 돔베젤 실버 바 오이스터",
+   "price": 9000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:28:14Z",
+   "url": "https://m.bunjang.co.kr/products/462090078",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462089782,
+   "title": "롤렉스 데이저스트 41 청판 10p 26년8월 구매",
+   "price": 25000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:26:38Z",
+   "url": "https://m.bunjang.co.kr/products/462089782",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423028551,
+   "title": "롤렉스 데이저스트 36mm 실버다이얼 바인덱스 기찻길 16234 시계 94년",
+   "price": 9850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:43:39Z",
+   "url": "https://m.bunjang.co.kr/products/423028551",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449406852,
+   "title": "롤렉스 데이저스트 콤비 16013 시계",
+   "price": 5225000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T23:39:57Z",
+   "url": "https://m.bunjang.co.kr/products/449406852",
    "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 456682855,
-   "title": "오버홀완료)롤렉스 16233 데이저스트 옐로골드 콤비 36mm 샴페인 텐포인트 다이아몬드",
-   "price": 5900000,
+   "pid": 453526654,
+   "title": "롤렉스 16014 데이저스트 36mm 검판 바인덱스",
+   "price": 6400000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T15:33:25Z",
-   "url": "https://m.bunjang.co.kr/products/456682855",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440393409,
-   "title": "롤렉스 여성용 데이저스트 69173  화이트자개텐포인트 쥬빌레콤비",
-   "price": 5200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T15:25:03Z",
-   "url": "https://m.bunjang.co.kr/products/440393409",
-   "favorites": 18,
+   "updated_at": "2026-12-17T21:43:48Z",
+   "url": "https://m.bunjang.co.kr/products/453526654",
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -108,21 +440,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T12:56:14Z",
    "url": "https://m.bunjang.co.kr/products/416258918",
-   "favorites": 30,
+   "favorites": 31,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424967195,
-   "title": "롤렉스 콤비 16233 데이저스트 보증서포함",
-   "price": 8500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:58:39Z",
-   "url": "https://m.bunjang.co.kr/products/424967195",
-   "favorites": 15,
-   "tags": [
-    "AS/보증"
-   ],
    "condition": "중고"
   },
   {
@@ -133,74 +452,6 @@
    "updated_at": "2026-12-17T10:50:33Z",
    "url": "https://m.bunjang.co.kr/products/461936601",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461921812,
-   "title": "롤렉스 빈티지 시계 데이트저스트 1601 데이저스트",
-   "price": 4900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:01:08Z",
-   "url": "https://m.bunjang.co.kr/products/461921812",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415143845,
-   "title": "롤렉스 데이저스트36 다크로듐 69다이아 로즈골드 126231",
-   "price": 21500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:51:50Z",
-   "url": "https://m.bunjang.co.kr/products/415143845",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458526335,
-   "title": "롤렉스 데이저스트 36 그린 옴브레 126234 새상품",
-   "price": 19000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:45:52Z",
-   "url": "https://m.bunjang.co.kr/products/458526335",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 441496944,
-   "title": "롤렉스 데이저스트41 검판 콤비 126333",
-   "price": 23500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:10:19Z",
-   "url": "https://m.bunjang.co.kr/products/441496944",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459638897,
-   "title": "롤렉스 데이저스트28mm 시계 콤비  로즈골드 화이트",
-   "price": 14500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:00:48Z",
-   "url": "https://m.bunjang.co.kr/products/459638897",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424457164,
-   "title": "S급 롤렉스 데이저스트 텐포인트 국내 최저가",
-   "price": 6700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:54:01Z",
-   "url": "https://m.bunjang.co.kr/products/424457164",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -216,28 +467,6 @@
    "condition": "중고"
   },
   {
-   "pid": 428209296,
-   "title": "롤렉스 데이저스트 41 스틸 텐포인트 검정판 126334",
-   "price": 22900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:34:30Z",
-   "url": "https://m.bunjang.co.kr/products/428209296",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443738826,
-   "title": "롤렉스 데이저스트 28 옐로우골드 콤비 실버판279173",
-   "price": 14500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T07:30:00Z",
-   "url": "https://m.bunjang.co.kr/products/443738826",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 431636054,
    "title": "롤렉스 데이저스트28mm 297174 실버 판매합니다",
    "price": 14000000,
@@ -245,252 +474,6 @@
    "updated_at": "2026-12-17T06:59:22Z",
    "url": "https://m.bunjang.co.kr/products/431636054",
    "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450005894,
-   "title": "롤렉스 데이저스트 31 178274",
-   "price": 15000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:22:25Z",
-   "url": "https://m.bunjang.co.kr/products/450005894",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432595167,
-   "title": "롤렉스 데이저스트 16014 그린",
-   "price": 5700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:01:16Z",
-   "url": "https://m.bunjang.co.kr/products/432595167",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460918236,
-   "title": "롤렉스 데이저스트 검판 텐 포인트 36mm",
-   "price": 20000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:51:10Z",
-   "url": "https://m.bunjang.co.kr/products/460918236",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453526654,
-   "title": "롤렉스 16014 데이저스트 36mm 검판 바인덱스",
-   "price": 6400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:17:51Z",
-   "url": "https://m.bunjang.co.kr/products/453526654",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456181578,
-   "title": "롤렉스 데이저스트28 실버 별다이아 스틸 새상품 판매합니다",
-   "price": 23500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:00:33Z",
-   "url": "https://m.bunjang.co.kr/products/456181578",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 386048146,
-   "title": "롤렉스 데이저스트28 썬더스트 핑크 별다이아 로즈골드 콤비 판매합니다",
-   "price": 24000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:00:33Z",
-   "url": "https://m.bunjang.co.kr/products/386048146",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419053137,
-   "title": "롤렉스 데이저스트 10P 다이아 검판 36mm",
-   "price": 21000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:42:53Z",
-   "url": "https://m.bunjang.co.kr/products/419053137",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446004014,
-   "title": "롤렉스 데이저스트 41  청판  청판바 플루쥬빌 초민트급 급매",
-   "price": 18500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:27:49Z",
-   "url": "https://m.bunjang.co.kr/products/446004014",
-   "favorites": 3,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 445510779,
-   "title": "롤렉스 데이저스트 41 검텐포 콤비 쥬빌레 초민트급 급매",
-   "price": 23800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:27:49Z",
-   "url": "https://m.bunjang.co.kr/products/445510779",
-   "favorites": 1,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 385590231,
-   "title": "롤렉스 데이저스트 41 썬더스트 텐포 텐포인트 플루쥬빌 초민트급 급매",
-   "price": 24200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:27:49Z",
-   "url": "https://m.bunjang.co.kr/products/385590231",
-   "favorites": 7,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 431942181,
-   "title": "롤렉스 데이저스트 41 컴텐포  플루쥬빌  초민트급 급매 2018-03  국내",
-   "price": 20300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:27:49Z",
-   "url": "https://m.bunjang.co.kr/products/431942181",
-   "favorites": 3,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 432267291,
-   "title": "롤렉스 데이저스트 28 레이디 흰판 플루쥬빌 상태최고 2020-05  국내 풀셋 1520시작",
-   "price": 15200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:27:49Z",
-   "url": "https://m.bunjang.co.kr/products/432267291",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424882300,
-   "title": "[롤렉스 보증서] 데이저스트 콤비 36mm 바인덱스 기찻길 16233 시계 95년",
-   "price": 10500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:00:40Z",
-   "url": "https://m.bunjang.co.kr/products/424882300",
-   "favorites": 4,
-   "tags": [
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 445994725,
-   "title": "[하이럭스] 롤렉스 데이저스트 41 블루 로마 오이스터 시계 126300",
-   "price": 13000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:41:22Z",
-   "url": "https://m.bunjang.co.kr/products/445994725",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445995941,
-   "title": "[하이럭스] 롤렉스 데이저스트 36 다이아 콤비 시계 116233",
-   "price": 15000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:41:22Z",
-   "url": "https://m.bunjang.co.kr/products/445995941",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432511638,
-   "title": "롤렉스 데이저스트 텐포 청판 36mm 16234",
-   "price": 8300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:29:59Z",
-   "url": "https://m.bunjang.co.kr/products/432511638",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444294601,
-   "title": "롤렉스 데이저스트31 로즈골드 콤비 텐포인트 공식오버홀완료 178271",
-   "price": 14900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:21:43Z",
-   "url": "https://m.bunjang.co.kr/products/444294601",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 381020302,
-   "title": "롤렉스 레이디 데이저스트 179174",
-   "price": 8100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:12:30Z",
-   "url": "https://m.bunjang.co.kr/products/381020302",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 369315305,
-   "title": "롤렉스 데이저스트 36  다이아 풀세트 126233",
-   "price": 20500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:02:49Z",
-   "url": "https://m.bunjang.co.kr/products/369315305",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 406730439,
-   "title": "롤렉스 데이저스트 콤비 36 흰판 플루쥬빌 신품급 리테일가이하 급매",
-   "price": 20800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T23:41:09Z",
-   "url": "https://m.bunjang.co.kr/products/406730439",
-   "favorites": 3,
-   "tags": [
-    "급처",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451645322,
-   "title": "롤렉스 데이저스트 599만원",
-   "price": 6390000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T22:13:26Z",
-   "url": "https://m.bunjang.co.kr/products/451645322",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -504,216 +487,7 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 461692894,
-   "title": "롤렉스 데이저스트 36 샴페인 텐포인트 옐골 쥬빌리 16233",
-   "price": 9100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:35:30Z",
-   "url": "https://m.bunjang.co.kr/products/461692894",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461683441,
-   "title": "롤렉스 데이저스트 26 금통 베젤다이아 샴페인 텐포인트 69078",
-   "price": 18500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:10:32Z",
-   "url": "https://m.bunjang.co.kr/products/461683441",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461678365,
-   "title": "롤렉스 데이저스트 31 선더스트 텐포인트 로즈골드 콤비 178271",
-   "price": 19600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:55:26Z",
-   "url": "https://m.bunjang.co.kr/products/461678365",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461676842,
-   "title": "롤렉스 데이저스트 36 빈티지 실버 바인덱스 스틸 1601",
-   "price": 5500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:50:31Z",
-   "url": "https://m.bunjang.co.kr/products/461676842",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461672041,
-   "title": "롤렉스 데이저스트 36 보카시 린넨다이얼 스틸 쥬빌리 16014",
-   "price": 7100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:35:29Z",
-   "url": "https://m.bunjang.co.kr/products/461672041",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461668867,
-   "title": "롤렉스 데이저스트 26 흰판 바인덱스 옐골 콤비 179173",
-   "price": 10700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:25:28Z",
-   "url": "https://m.bunjang.co.kr/products/461668867",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461664325,
-   "title": "롤렉스 데이저스트 26 실버 바인덱스 옐골 콤비 79173",
-   "price": 6800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:10:30Z",
-   "url": "https://m.bunjang.co.kr/products/461664325",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461659673,
-   "title": "롤렉스 데이저스트 26 샴페인 텐포인트 옐골 콤비 79173",
-   "price": 7100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:55:31Z",
-   "url": "https://m.bunjang.co.kr/products/461659673",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461653504,
-   "title": "롤렉스 데이저스트 26 샴페인 바인덱스 옐골 콤비 79173",
-   "price": 7700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:35:28Z",
-   "url": "https://m.bunjang.co.kr/products/461653504",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461641996,
-   "title": "롤렉스 데이저스트 26 옐골 콤비 샴페인 텐포인트 69173",
-   "price": 7000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T09:55:28Z",
-   "url": "https://m.bunjang.co.kr/products/461641996",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461627965,
-   "title": "롤렉스 데이저스트 36 샴페인 바인덱스 옐골 쥬빌리 16233",
-   "price": 8700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T09:05:29Z",
-   "url": "https://m.bunjang.co.kr/products/461627965",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461617376,
-   "title": "[하이럭스] 롤렉스 데이저스트 41 선더스트 10P 쥬빌리 시계 126331",
-   "price": 22000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:27:28Z",
-   "url": "https://m.bunjang.co.kr/products/461617376",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461609623,
-   "title": "롤렉스 데이저스트 콤비 36mm 콤비 흑판 다이아10P 쥬빌리 126233",
-   "price": 21500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:01:36Z",
-   "url": "https://m.bunjang.co.kr/products/461609623",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461608429,
-   "title": "롤렉스 데이저스트 26mm 18k 에버로즈 골드 콤비 다이아 로만 초코 다이얼 179171",
-   "price": 18300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:57:47Z",
-   "url": "https://m.bunjang.co.kr/products/461608429",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461181684,
-   "title": "[국내백화점풀셋]26년최신 롤렉스 데이저스트 로즈골드 초코판 28MM",
-   "price": 24990000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T13:20:20Z",
-   "url": "https://m.bunjang.co.kr/products/461181684",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461153764,
-   "title": "롤렉스 데이저스트 16233 후기형 초코 10P다이아 쥬빌리줄 ver. (감정서 포함)",
-   "price": 8400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T12:11:30Z",
-   "url": "https://m.bunjang.co.kr/products/461153764",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461140522,
-   "title": "롤렉스 데이저스트 16014",
-   "price": 6700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T11:36:40Z",
-   "url": "https://m.bunjang.co.kr/products/461140522",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461085557,
-   "title": "롤렉스 데이저스트 36mm 컴퓨터청판 10p 126234",
-   "price": 17700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T08:48:26Z",
-   "url": "https://m.bunjang.co.kr/products/461085557",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461080688,
-   "title": "롤렉스 데이저스트 36mm 컴퓨터청판 10p 126234",
-   "price": 17700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T08:31:34Z",
-   "url": "https://m.bunjang.co.kr/products/461080688",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:22:33+09:00"
+ "collected_at": "2026-12-19T06:20:07+09:00"
 }

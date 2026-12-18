@@ -4,34 +4,45 @@
   "뉴발란스 998"
  ],
  "search_totals": {
-  "뉴발란스 998": 110
+  "뉴발란스 998": 111
  },
- "fetched": 110,
- "unique": 107,
+ "fetched": 111,
+ "unique": 108,
  "kept": 49,
  "used_for_stats": 48,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 58,
+ "dropped": 59,
  "stats": {
   "count": 48,
   "count_before_iqr": 48,
   "median": 92500,
-  "mean": 104260,
-  "p25": 75000,
+  "mean": 104031,
+  "p25": 72750,
   "p75": 139750,
   "min": 40000,
   "max": 199900
  },
  "listings": [
   {
-   "pid": 460443620,
-   "title": "뉴발란스 998 미국산(Made in USA) '오렌지 / 네이비",
-   "price": 41600,
+   "pid": 458046538,
+   "title": "뉴발란스 998 메이드 인 USA 내셔널 파크 팩 풀 블루",
+   "price": 42000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T15:13:38Z",
-   "url": "https://m.bunjang.co.kr/products/460443620",
-   "favorites": 0,
+   "updated_at": "2026-12-18T13:50:24Z",
+   "url": "https://m.bunjang.co.kr/products/458046538",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 182595215,
+   "title": "뉴발란스 M998 (250)",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:22:22Z",
+   "url": "https://m.bunjang.co.kr/products/182595215",
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -40,9 +51,31 @@
    "title": "뉴발란스 998 U998TA 마블헤드 빈티지 인디고",
    "price": 145000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T09:18:08Z",
+   "updated_at": "2026-12-18T02:06:07Z",
    "url": "https://m.bunjang.co.kr/products/440262151",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450297903,
+   "title": "뉴발란스 998 그레이 m998 275",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T23:59:20Z",
+   "url": "https://m.bunjang.co.kr/products/450297903",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460443620,
+   "title": "뉴발란스 998 미국산(Made in USA) '오렌지 / 네이비",
+   "price": 41600,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T15:13:38Z",
+   "url": "https://m.bunjang.co.kr/products/460443620",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -64,29 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T23:25:25Z",
    "url": "https://m.bunjang.co.kr/products/374907499",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450297903,
-   "title": "뉴발란스 998 그레이 m998 275",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:18:14Z",
-   "url": "https://m.bunjang.co.kr/products/450297903",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458046538,
-   "title": "뉴발란스 998 메이드 인 USA 내셔널 파크 팩 풀 블루",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T15:29:46Z",
-   "url": "https://m.bunjang.co.kr/products/458046538",
-   "favorites": 1,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -313,17 +324,6 @@
    "condition": "중고"
   },
   {
-   "pid": 182595215,
-   "title": "뉴발란스 M998 (250)",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-11-09T03:33:40Z",
-   "url": "https://m.bunjang.co.kr/products/182595215",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 342129607,
    "title": "뉴발란스 998gr 285사이즈",
    "price": 199900,
@@ -348,7 +348,7 @@
   {
    "pid": 445870821,
    "title": "뉴발란스 998 black (265)",
-   "price": 80000,
+   "price": 69000,
    "status": "SELLING",
    "updated_at": "2026-11-04T16:20:38Z",
    "url": "https://m.bunjang.co.kr/products/445870821",
@@ -539,7 +539,7 @@
    "status": "SELLING",
    "updated_at": "2026-03-19T19:15:38Z",
    "url": "https://m.bunjang.co.kr/products/396197738",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -566,5 +566,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T07:01:42+09:00"
+ "collected_at": "2026-12-19T06:59:53+09:00"
 }

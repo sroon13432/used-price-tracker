@@ -16,14 +16,25 @@
  "stats": {
   "count": 13,
   "count_before_iqr": 15,
-  "median": 170000,
-  "mean": 162154,
+  "median": 160000,
+  "mean": 160615,
   "p25": 145000,
   "p75": 180000,
   "min": 109000,
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 425194482,
+   "title": "BenQ ZOWIE XL2411K 게이밍 모니터 판매합니다.",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:42:46Z",
+   "url": "https://m.bunjang.co.kr/products/425194482",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447241771,
    "title": "벤큐 모니터 24인치 FPS용 144hz XL2411K 팝니다",
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-17T08:36:27Z",
    "url": "https://m.bunjang.co.kr/products/447241771",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425194482,
-   "title": "BenQ ZOWIE XL2411K 게이밍 모니터 판매합니다.",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T09:58:41Z",
-   "url": "https://m.bunjang.co.kr/products/425194482",
-   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T13:46:06Z",
    "url": "https://m.bunjang.co.kr/products/456686203",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -192,5 +192,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:32:21+09:00"
+ "collected_at": "2026-12-19T06:30:03+09:00"
 }

@@ -4,32 +4,43 @@
   "알톤 전기자전거"
  ],
  "search_totals": {
-  "알톤 전기자전거": 49
+  "알톤 전기자전거": 48
  },
- "fetched": 49,
- "unique": 49,
- "kept": 31,
- "used_for_stats": 30,
+ "fetched": 48,
+ "unique": 48,
+ "kept": 30,
+ "used_for_stats": 29,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 30,
-  "count_before_iqr": 30,
+  "count": 29,
+  "count_before_iqr": 29,
   "median": 800000,
-  "mean": 856000,
-  "p25": 592500,
-  "p75": 1125000,
+  "mean": 864828,
+  "p25": 585000,
+  "p75": 1150000,
   "min": 350000,
   "max": 1440000
  },
  "listings": [
   {
+   "pid": 460970640,
+   "title": "알톤 전기자전거 벤조20 스페셜 (접이식)",
+   "price": 810000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:38:46Z",
+   "url": "https://m.bunjang.co.kr/products/460970640",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 444421254,
    "title": "전기자전거 알톤 이노젠 24인치 삼성배터리 거의새것 급처로 팜",
    "price": 900000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T21:40:09Z",
+   "updated_at": "2026-12-17T21:37:33Z",
    "url": "https://m.bunjang.co.kr/products/444421254",
    "favorites": 6,
    "tags": [
@@ -39,24 +50,13 @@
    "condition": "중고"
   },
   {
-   "pid": 460970640,
-   "title": "알톤 전기자전거 벤조20 스페셜 (접이식)",
-   "price": 810000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:27:55Z",
-   "url": "https://m.bunjang.co.kr/products/460970640",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461550446,
    "title": "알톤 니모 27.5 fs. 13ah 배터리 2개 180km 주행가능 전기자전거 e mtb",
    "price": 750000,
    "status": "SELLING",
    "updated_at": "2026-12-16T04:06:33Z",
    "url": "https://m.bunjang.co.kr/products/461550446",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "배터리효율"
    ],
@@ -157,7 +157,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T19:37:30Z",
    "url": "https://m.bunjang.co.kr/products/459108252",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -277,17 +277,6 @@
    "condition": "중고"
   },
   {
-   "pid": 440500494,
-   "title": "알톤 전기자전거 세발자전거 아동동승가능(아동시트와 차량용 거치대 드림)",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-10-16T05:48:34Z",
-   "url": "https://m.bunjang.co.kr/products/440500494",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 440160891,
    "title": "알톤전기자전거 블랙",
    "price": 1100000,
@@ -316,7 +305,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-20T04:33:49Z",
    "url": "https://m.bunjang.co.kr/products/433267667",
-   "favorites": 16,
+   "favorites": 15,
    "tags": [
     "배터리효율"
    ],
@@ -340,7 +329,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-28T13:46:30Z",
    "url": "https://m.bunjang.co.kr/products/398111229",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [
     "급처"
    ],
@@ -380,5 +369,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:27:27+09:00"
+ "collected_at": "2026-12-19T06:25:05+09:00"
 }

@@ -4,22 +4,48 @@
   "갤럭시 S10+"
  ],
  "search_totals": {
-  "갤럭시 S10+": 838
+  "갤럭시 S10+": 845
  },
  "fetched": 120,
- "unique": 90,
- "kept": 0,
- "used_for_stats": 0,
+ "unique": 93,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 90,
+ "dropped": 91,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 2,
+  "median": 85000,
+  "mean": 85000,
+  "p25": 80000,
+  "p75": 90000,
+  "min": 80000,
+  "max": 90000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-18T06:37:14+09:00"
+ "listings": [
+  {
+   "pid": 462191553,
+   "title": "삼성 갤럭시 S10 플러스 블랙",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:25:15Z",
+   "url": "https://m.bunjang.co.kr/products/462191553",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455835310,
+   "title": "갤럭시탭 s9+,s9fe+,s10+(s9플러스,s9fe플러스,s10플러스)용 슬림키보드케이스 팝니다",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:14:11Z",
+   "url": "https://m.bunjang.co.kr/products/455835310",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-19T06:35:02+09:00"
 }

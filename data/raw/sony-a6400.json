@@ -6,25 +6,25 @@
   "알파 6400"
  ],
  "search_totals": {
-  "A6400": 104,
-  "소니 A6400": 87,
+  "A6400": 103,
+  "소니 A6400": 86,
   "알파 6400": 10
  },
- "fetched": 201,
- "unique": 107,
- "kept": 52,
- "used_for_stats": 49,
+ "fetched": 199,
+ "unique": 106,
+ "kept": 51,
+ "used_for_stats": 48,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 55,
  "stats": {
-  "count": 49,
-  "count_before_iqr": 49,
-  "median": 870000,
-  "mean": 858449,
-  "p25": 740000,
+  "count": 47,
+  "count_before_iqr": 48,
+  "median": 900000,
+  "mean": 872702,
+  "p25": 750000,
   "p75": 1000000,
-  "min": 350000,
+  "min": 600000,
   "max": 1100000
  },
  "listings": [
@@ -33,12 +33,23 @@
    "title": "급처 마지막 가격 소니 a6400 , 시그마 56mm 1.4 일괄",
    "price": 870000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T13:08:34Z",
+   "updated_at": "2026-12-18T16:02:44Z",
    "url": "https://m.bunjang.co.kr/products/440950708",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [
     "급처"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 452108358,
+   "title": "(s급) a6400 소니 미러리스",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:43:50Z",
+   "url": "https://m.bunjang.co.kr/products/452108358",
+   "favorites": 15,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -49,17 +60,6 @@
    "updated_at": "2026-12-17T08:18:04Z",
    "url": "https://m.bunjang.co.kr/products/459608307",
    "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461674810,
-   "title": "소니 Sony a6400 + 16-50mm 렌즈 판매합니다",
-   "price": 647000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:43:29Z",
-   "url": "https://m.bunjang.co.kr/products/461674810",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -186,7 +186,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T13:46:04Z",
    "url": "https://m.bunjang.co.kr/products/459381622",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -259,17 +259,6 @@
    "condition": "중고"
   },
   {
-   "pid": 452108358,
-   "title": "(s급) a6400 소니 미러리스",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T17:02:41Z",
-   "url": "https://m.bunjang.co.kr/products/452108358",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 436299291,
    "title": "소니 a6400, 번들렌즈 판매",
    "price": 770000,
@@ -320,7 +309,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T09:16:11Z",
    "url": "https://m.bunjang.co.kr/products/423893994",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -481,7 +470,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-30T02:44:35Z",
    "url": "https://m.bunjang.co.kr/products/427219459",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [
     "급처",
     "미개봉/새것"
@@ -631,5 +620,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:45:35+09:00"
+ "collected_at": "2026-12-19T05:45:14+09:00"
 }

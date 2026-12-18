@@ -5,27 +5,49 @@
   "캠핑 그릴·바베큐"
  ],
  "search_totals": {
-  "캠핑 그릴": 201,
-  "캠핑 그릴·바베큐": 80
+  "캠핑 그릴": 207,
+  "캠핑 그릴·바베큐": 83
  },
- "fetched": 200,
- "unique": 148,
- "kept": 51,
- "used_for_stats": 44,
+ "fetched": 203,
+ "unique": 151,
+ "kept": 55,
+ "used_for_stats": 48,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 97,
+ "dropped": 96,
  "stats": {
-  "count": 39,
-  "count_before_iqr": 44,
-  "median": 58000,
-  "mean": 66454,
-  "p25": 48000,
-  "p75": 85000,
+  "count": 47,
+  "count_before_iqr": 48,
+  "median": 60000,
+  "mean": 81377,
+  "p25": 49000,
+  "p75": 99999,
   "min": 40000,
-  "max": 150000
+  "max": 190000
  },
  "listings": [
+  {
+   "pid": 400194242,
+   "title": "돌부심 와이드 캠핑 전기그릴 DBS-101 돌판코팅",
+   "price": 42400,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:42:34Z",
+   "url": "https://m.bunjang.co.kr/products/400194242",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448718319,
+   "title": "콕스타 이지쿡 무연 숯불그릴 KSOCG-1000 캠핑용",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:39:45Z",
+   "url": "https://m.bunjang.co.kr/products/448718319",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449290997,
    "title": "로티캠프 아이언 메쉬 그릴 캠핑테이블 1200",
@@ -82,17 +104,6 @@
    "condition": "중고"
   },
   {
-   "pid": 448718319,
-   "title": "콕스타 이지쿡 무연 숯불그릴 KSOCG-1000 캠핑용",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T01:50:18Z",
-   "url": "https://m.bunjang.co.kr/products/448718319",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 368927347,
    "title": "알파인 그릴 풀세트 캠핑그릴 화롯대 그릴 바베큐그릴 코베아 고릴라캠핑",
    "price": 45000,
@@ -111,17 +122,6 @@
    "updated_at": "2026-12-14T01:26:52Z",
    "url": "https://m.bunjang.co.kr/products/339298484",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 400194242,
-   "title": "돌부심 와이드 캠핑 전기그릴 DBS-101 돌판코팅",
-   "price": 42400,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T04:54:13Z",
-   "url": "https://m.bunjang.co.kr/products/400194242",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -238,6 +238,17 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 445853468,
+   "title": "3in1 전기그릴+캠핑매트",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-11-04T14:44:29Z",
+   "url": "https://m.bunjang.co.kr/products/445853468",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 443972669,
    "title": "대형 바베큐 그릴 (새상품)",
    "price": 150000,
@@ -330,6 +341,39 @@
    "condition": "중고"
   },
   {
+   "pid": 433463478,
+   "title": "죄식 바베큐 그릴 3~4인용 캠핑",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-09-20T16:22:33Z",
+   "url": "https://m.bunjang.co.kr/products/433463478",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433462899,
+   "title": "스탠드 그릴 바베큐 그릴 캠핑 4~6인용",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-09-20T16:19:02Z",
+   "url": "https://m.bunjang.co.kr/products/433462899",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432349316,
+   "title": "바베큐 그릴 캠핑",
+   "price": 189000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T15:32:27Z",
+   "url": "https://m.bunjang.co.kr/products/432349316",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 410388392,
    "title": "소토 캠핑 미니멀 그릴 휴대용 캠핑 불판 ST-3100",
    "price": 48000,
@@ -364,6 +408,17 @@
    "tags": [
     "급처"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 424224819,
+   "title": "초대박할인)전기그릴+캠핑매트최저477000판매169000",
+   "price": 169000,
+   "status": "SELLING",
+   "updated_at": "2026-08-14T04:40:14Z",
+   "url": "https://m.bunjang.co.kr/products/424224819",
+   "favorites": 0,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -407,17 +462,6 @@
    "updated_at": "2026-08-03T01:27:35Z",
    "url": "https://m.bunjang.co.kr/products/260719536",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 317730901,
-   "title": "벤하임 3 in 1멀티그릴(새생품)고기+찌게+라면+소세시 (온가족 캠핑)",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-07-31T13:04:57Z",
-   "url": "https://m.bunjang.co.kr/products/317730901",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -604,5 +648,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:56:48+09:00"
+ "collected_at": "2026-12-19T06:49:55+09:00"
 }

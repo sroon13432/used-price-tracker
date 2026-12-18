@@ -4,26 +4,37 @@
   "페도라 유모차"
  ],
  "search_totals": {
-  "페도라 유모차": 34
+  "페도라 유모차": 35
  },
- "fetched": 34,
- "unique": 33,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 35,
+ "unique": 34,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 31,
  "stats": {
-  "count": 2,
+  "count": 3,
   "median": 60000,
-  "mean": 60000,
+  "mean": 73333,
   "p25": 60000,
-  "p75": 60000,
+  "p75": 100000,
   "min": 60000,
-  "max": 60000,
+  "max": 100000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 377986838,
+   "title": "페도라 L4 디럭스 유모차",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-09-01T12:50:35Z",
+   "url": "https://m.bunjang.co.kr/products/377986838",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 253556815,
    "title": "최고급 명품 럭셔리 디럭스 유모차 페도라 카우보이 바운서",
@@ -47,5 +58,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:56:48+09:00"
+ "collected_at": "2026-12-19T06:54:55+09:00"
 }

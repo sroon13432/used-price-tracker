@@ -1,15 +1,15 @@
 {
- "price": 660000,
- "product": "알레시스 NITRO MESH KIT 전자드럼 세트 [일반]",
- "malls": 33,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "전자드럼",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%A0%84%EC%9E%90%EB%93%9C%EB%9F%BC"
  ],
- "product_url": "https://mobile.enuri.com/catalog/34906840",
- "note": "이상치 3건 제외 일치 6건/중앙값 440,000원",
- "checked_at": "2026-12-18T08:18:31+09:00",
+ "product_url": null,
+ "note": "새제품 최저가가 중고 중앙값(450,000원)의 70% 미만 — 다른 모델·사이즈로 보고 제외 이상치 3건 제외 일치 7건/중앙값 220,000원",
+ "checked_at": "2026-12-19T08:12:29+09:00",
  "candidates": [
   {
    "name": "제트원 Z드럼 V2 전자드럼 메쉬스네어",
@@ -26,11 +26,25 @@
    "url": "https://mobile.enuri.com/catalog/142210372"
   },
   {
+   "name": "삼익악기 롤 전자드럼 패드 SERD-1",
+   "price": 59850,
+   "offers": 1,
+   "sku": "104130997",
+   "url": "https://mobile.enuri.com/catalog/104130997"
+  },
+  {
    "name": "넉스 DA-30BT 전자 드럼 앰프 블루투스 지원",
    "price": 220000,
    "offers": 2,
    "sku": "110302732",
    "url": "https://mobile.enuri.com/catalog/110302732"
+  },
+  {
+   "name": "알레시스 전자드럼 터보 메쉬 킷 TURBO MESH KIT",
+   "price": 534950,
+   "offers": 14,
+   "sku": "115417298",
+   "url": "https://mobile.enuri.com/catalog/115417298"
   },
   {
    "name": "알레시스 NITRO MESH KIT 전자드럼 세트 [일반]",
@@ -45,13 +59,6 @@
    "offers": 10,
    "sku": "117306471",
    "url": "https://mobile.enuri.com/catalog/117306471"
-  },
-  {
-   "name": "알레시스 삼익 전자드럼 STRIKE KIT 스트라이크 킷",
-   "price": 3191000,
-   "offers": 19,
-   "sku": "115418705",
-   "url": "https://mobile.enuri.com/catalog/115418705"
   }
  ]
 }

@@ -6,26 +6,26 @@
   "인텔 13600K"
  ],
  "search_totals": {
-  "13600K": 121,
+  "13600K": 120,
   "i5 13600K": 10,
   "인텔 13600K": 97
  },
  "fetched": 227,
  "unique": 120,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 114,
+ "dropped": 115,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 270000,
-  "mean": 290333,
+  "count": 5,
+  "median": 280000,
+  "mean": 304400,
   "p25": 220000,
-  "p75": 355500,
+  "p75": 432000,
   "min": 220000,
-  "max": 432000
+  "max": 432000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -33,20 +33,9 @@
    "title": "인텔 i5-13600KF CPU",
    "price": 220000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T20:37:15Z",
+   "updated_at": "2026-12-18T03:35:26Z",
    "url": "https://m.bunjang.co.kr/products/458030147",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461773861,
-   "title": "13600k 구매해요",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T22:29:07Z",
-   "url": "https://m.bunjang.co.kr/products/461773861",
-   "favorites": 1,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:37:56+09:00"
+ "collected_at": "2026-12-19T05:35:28+09:00"
 }

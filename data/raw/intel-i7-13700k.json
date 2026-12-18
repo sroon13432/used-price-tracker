@@ -6,24 +6,24 @@
   "인텔 13700K"
  ],
  "search_totals": {
-  "13700K": 152,
+  "13700K": 151,
   "i7 13700K": 29,
   "인텔 13700K": 126
  },
  "fetched": 269,
- "unique": 145,
+ "unique": 144,
  "kept": 13,
  "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 132,
+ "dropped": 131,
  "stats": {
   "count": 12,
   "count_before_iqr": 12,
   "median": 360000,
-  "mean": 372333,
+  "mean": 371167,
   "p25": 302500,
-  "p75": 445000,
+  "p75": 441250,
   "min": 290000,
   "max": 500000
  },
@@ -33,10 +33,23 @@
    "title": "i7-13700K CPU",
    "price": 290000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T16:02:58Z",
+   "updated_at": "2026-12-18T16:04:27Z",
    "url": "https://m.bunjang.co.kr/products/460051342",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457760193,
+   "title": "보증 28.2)   i7 13세대 13700k",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:51:05Z",
+   "url": "https://m.bunjang.co.kr/products/457760193",
+   "favorites": 2,
+   "tags": [
+    "AS/보증"
+   ],
    "condition": "중고"
   },
   {
@@ -51,22 +64,9 @@
    "condition": "중고"
   },
   {
-   "pid": 457760193,
-   "title": "보증 28.2)   i7 13세대 13700k",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:29:14Z",
-   "url": "https://m.bunjang.co.kr/products/457760193",
-   "favorites": 2,
-   "tags": [
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460500888,
    "title": "I7 13700K MSI PRO Z790-P WIFI D5 보드셋 각개가능",
-   "price": 459000,
+   "price": 445000,
    "status": "SELLING",
    "updated_at": "2026-12-16T13:29:37Z",
    "url": "https://m.bunjang.co.kr/products/460500888",
@@ -105,7 +105,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T08:41:47Z",
    "url": "https://m.bunjang.co.kr/products/456574083",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -180,5 +180,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:37:56+09:00"
+ "collected_at": "2026-12-19T05:35:28+09:00"
 }

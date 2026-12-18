@@ -4,26 +4,613 @@
   "통기타"
  ],
  "search_totals": {
-  "통기타": 919
+  "통기타": 910
  },
- "fetched": 107,
- "unique": 106,
- "kept": 88,
- "used_for_stats": 88,
- "excluded_new": 0,
+ "fetched": 120,
+ "unique": 119,
+ "kept": 97,
+ "used_for_stats": 96,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 22,
  "stats": {
-  "count": 78,
-  "count_before_iqr": 88,
+  "count": 85,
+  "count_before_iqr": 96,
   "median": 100000,
-  "mean": 110115,
-  "p25": 63750,
-  "p75": 135000,
+  "mean": 110929,
+  "p25": 70000,
+  "p75": 150000,
   "min": 40000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 461228215,
+   "title": "파크우드 P620 통기타, 하드케이스, 기타용품, 교재 일괄",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T15:17:56Z",
+   "url": "https://m.bunjang.co.kr/products/461228215",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462294128,
+   "title": "어쿠스틱 통기타",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T15:03:52Z",
+   "url": "https://m.bunjang.co.kr/products/462294128",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 327874965,
+   "title": "90년대 올드 삼익 밴티지 VS-15 국산 통기타",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T14:37:27Z",
+   "url": "https://m.bunjang.co.kr/products/327874965",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460254994,
+   "title": "OBONG) 오봉 통기타 (국산-특별 주문품)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T14:18:00Z",
+   "url": "https://m.bunjang.co.kr/products/460254994",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460254382,
+   "title": "OBONG) 오봉 통기타 (국산-특별주문품)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T14:17:56Z",
+   "url": "https://m.bunjang.co.kr/products/460254382",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440497555,
+   "title": "크래프터 통기타 (하드케이스 포함)",
+   "price": 295000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T14:16:31Z",
+   "url": "https://m.bunjang.co.kr/products/440497555",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460194086,
+   "title": "스윙 SB1베이스+통기타 +국민앰프+악세사리",
+   "price": 128000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T14:07:38Z",
+   "url": "https://m.bunjang.co.kr/products/460194086",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457234904,
+   "title": "크래프터 픽업 통기타",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:46:47Z",
+   "url": "https://m.bunjang.co.kr/products/457234904",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459125784,
+   "title": "통기타 크래프터 Kgae 27 (아이유 기타)",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:08:21Z",
+   "url": "https://m.bunjang.co.kr/products/459125784",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424536660,
+   "title": "오봉 픽업통기타",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/424536660",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448893544,
+   "title": "(하드케이스 포함)세고비아 VC 113 YST 통기타",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/448893544",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451339709,
+   "title": "[현악기] 데임(DAME) 릴리즈 70 어쿠스틱 통기타",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:28:22Z",
+   "url": "https://m.bunjang.co.kr/products/451339709",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443113605,
+   "title": "Gwood 지우드 GWG-R2CE 탑솔리드  어쿠스틱 통기타 팝니다",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:21:36Z",
+   "url": "https://m.bunjang.co.kr/products/443113605",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459963118,
+   "title": "버스킹용 추천 한국산 피어리스 로즈우드 측후판 통기타",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:32Z",
+   "url": "https://m.bunjang.co.kr/products/459963118",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462142942,
+   "title": "벤티볼리오 입문용 인기제품 OM바디컷 통기타 판매합니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:32Z",
+   "url": "https://m.bunjang.co.kr/products/462142942",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424618197,
+   "title": "입문용 통기타 인기제품 데임 기타 판매합니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:32Z",
+   "url": "https://m.bunjang.co.kr/products/424618197",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428156942,
+   "title": "한국산 크래프터 탑솔리드 기타 KD-10 Forte 통기타",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:32Z",
+   "url": "https://m.bunjang.co.kr/products/428156942",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456913422,
+   "title": "콜트 입문용 기타 AD850 통기타 판매합니다",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:32Z",
+   "url": "https://m.bunjang.co.kr/products/456913422",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414279949,
+   "title": "입문용 데임 통기타 신형 인기제품기타 판매합니다",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:32Z",
+   "url": "https://m.bunjang.co.kr/products/414279949",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461685244,
+   "title": "입문용 OM바디 인기제품 통기타 고퍼우드G110 기타 판매합니다",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:17Z",
+   "url": "https://m.bunjang.co.kr/products/461685244",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456912366,
+   "title": "BRAHNER 시더 탑솔리드 통기타 가성비 원목기타 판매",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:17Z",
+   "url": "https://m.bunjang.co.kr/products/456912366",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407182625,
+   "title": "한국산 스윙 통기타 입문용 오픈포 마감 기타 판매합니다",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:17Z",
+   "url": "https://m.bunjang.co.kr/products/407182625",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450490072,
+   "title": "[전시품 30% 할인] 입문용 국민통기타 고퍼우드 오픈포마감 기타",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:13:17Z",
+   "url": "https://m.bunjang.co.kr/products/450490072",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449166549,
+   "title": "크래프터 통기타 HT330",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T12:11:33Z",
+   "url": "https://m.bunjang.co.kr/products/449166549",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461111461,
+   "title": "데임 OM바디 통기타",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T10:36:25Z",
+   "url": "https://m.bunjang.co.kr/products/461111461",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461834305,
+   "title": "탑솔리드 통기타",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T10:00:34Z",
+   "url": "https://m.bunjang.co.kr/products/461834305",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461712671,
+   "title": "크래프터 OM바디 통기타",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T10:00:34Z",
+   "url": "https://m.bunjang.co.kr/products/461712671",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461019305,
+   "title": "데임 탑솔리드 통기타",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T10:00:34Z",
+   "url": "https://m.bunjang.co.kr/products/461019305",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 394379417,
+   "title": "크래프터 통기타",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:32:26Z",
+   "url": "https://m.bunjang.co.kr/products/394379417",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450246110,
+   "title": "통기타",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T07:43:23Z",
+   "url": "https://m.bunjang.co.kr/products/450246110",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462119871,
+   "title": "통기타2대판매 직거래만가능",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:40:51Z",
+   "url": "https://m.bunjang.co.kr/products/462119871",
+   "favorites": 0,
+   "tags": [
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 437283088,
+   "title": "수제 탑솔리드 통기타 기타",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:25:28Z",
+   "url": "https://m.bunjang.co.kr/products/437283088",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460258905,
+   "title": "크래프터 쥬너 통기타",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:25:23Z",
+   "url": "https://m.bunjang.co.kr/products/460258905",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460674886,
+   "title": "국내 명품 크래프터 통기타 기타",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:25:19Z",
+   "url": "https://m.bunjang.co.kr/products/460674886",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441778494,
+   "title": "안타레스 통기타 Antares DX-26CAR",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:22:37Z",
+   "url": "https://m.bunjang.co.kr/products/441778494",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450900915,
+   "title": "혼도 통기타 HONDO HD-290 CEQ",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:08:08Z",
+   "url": "https://m.bunjang.co.kr/products/450900915",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436121310,
+   "title": "오봉 수제 통기타 FG-518",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:07:36Z",
+   "url": "https://m.bunjang.co.kr/products/436121310",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407544131,
+   "title": "세고비아 통기타 Segivia D-50 NSOP",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:04:17Z",
+   "url": "https://m.bunjang.co.kr/products/407544131",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419251214,
+   "title": "영창 피닉스 통기타 Fenix YF-100D",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:03:21Z",
+   "url": "https://m.bunjang.co.kr/products/419251214",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451433826,
+   "title": "써스포 통기타 Sus4 SS-1",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:02:41Z",
+   "url": "https://m.bunjang.co.kr/products/451433826",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 399722784,
+   "title": "[Mantel] 통기타(가방 포함)팝니다.",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T03:12:24Z",
+   "url": "https://m.bunjang.co.kr/products/399722784",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445734904,
+   "title": "헥스 어쿠스틱기타 Hive F100  통기타",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:58:55Z",
+   "url": "https://m.bunjang.co.kr/products/445734904",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458808709,
+   "title": "타카미네(Takamine) D3D 통기타",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:27:39Z",
+   "url": "https://m.bunjang.co.kr/products/458808709",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450128298,
+   "title": "파크우드 S27 EQ 통기타",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:27:04Z",
+   "url": "https://m.bunjang.co.kr/products/450128298",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443206688,
+   "title": "덱스터 AD-100SCE 통기타(99%신품)",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:26:55Z",
+   "url": "https://m.bunjang.co.kr/products/443206688",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 446503655,
+   "title": "크래프터 ADAMS PLUS 통기타(가방포함)",
+   "price": 180500,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:21:20Z",
+   "url": "https://m.bunjang.co.kr/products/446503655",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437964862,
+   "title": "(자마기타) 드리머 M 통기타 엘알백스 스테이지 프로 가방 포함",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T02:15:15Z",
+   "url": "https://m.bunjang.co.kr/products/437964862",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445630120,
+   "title": "야이리 D-1500 통기타 하드케이스 포함",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:56:39Z",
+   "url": "https://m.bunjang.co.kr/products/445630120",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461539768,
+   "title": "텐스트라이크픽업통기타",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:32:18Z",
+   "url": "https://m.bunjang.co.kr/products/461539768",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445368122,
+   "title": "s.man올드빈티지컷어웨이통기타",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:32:18Z",
+   "url": "https://m.bunjang.co.kr/products/445368122",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408871595,
+   "title": "크래프터 DX-25 RS PRIMR 탑솔리드 통기타",
+   "price": 237500,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:55:52Z",
+   "url": "https://m.bunjang.co.kr/products/408871595",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424504104,
+   "title": "통기타 LOG R370 핸드메이드기타",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:00:03Z",
+   "url": "https://m.bunjang.co.kr/products/424504104",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430869983,
+   "title": "[전국택배가능] 원목 세고비아 sj1000 통기타",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T23:05:17Z",
+   "url": "https://m.bunjang.co.kr/products/430869983",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462036327,
    "title": "크래프터 JUNE 어쿠스틱 통기타 판매합니다.",
@@ -31,7 +618,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T16:47:49Z",
    "url": "https://m.bunjang.co.kr/products/462036327",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -47,35 +634,13 @@
    "condition": "중고"
   },
   {
-   "pid": 457234904,
-   "title": "크래프터 픽업 통기타",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T15:47:01Z",
-   "url": "https://m.bunjang.co.kr/products/457234904",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461894523,
    "title": "고퍼우드g130mce 통기타 세트",
-   "price": 95000,
+   "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-17T15:03:42Z",
    "url": "https://m.bunjang.co.kr/products/461894523",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434205441,
-   "title": "통기타 세고비아 고급라인 HTGC3E",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T13:30:45Z",
-   "url": "https://m.bunjang.co.kr/products/434205441",
-   "favorites": 6,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -91,160 +656,6 @@
    "condition": "중고"
   },
   {
-   "pid": 424536660,
-   "title": "오봉 픽업통기타",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/424536660",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448893544,
-   "title": "(하드케이스 포함)세고비아 VC 113 YST 통기타",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/448893544",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461712671,
-   "title": "크래프터 OM바디 통기타",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:13:47Z",
-   "url": "https://m.bunjang.co.kr/products/461712671",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451632802,
-   "title": "[전국 택배 거래 가능] 콜트 얼쓰 70 탑솔리드 원목 통기타",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:05:22Z",
-   "url": "https://m.bunjang.co.kr/products/451632802",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456912366,
-   "title": "BRAHNER 시더 탑솔리드 통기타 가성비 원목기타 판매",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:39Z",
-   "url": "https://m.bunjang.co.kr/products/456912366",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456913422,
-   "title": "콜트 입문용 기타 AD850 통기타 판매합니다",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:39Z",
-   "url": "https://m.bunjang.co.kr/products/456913422",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428156942,
-   "title": "한국산 크래프터 탑솔리드 기타 KD-10 Forte 통기타",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:39Z",
-   "url": "https://m.bunjang.co.kr/products/428156942",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414279949,
-   "title": "입문용 데임 통기타 신형 인기제품기타 판매합니다",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:39Z",
-   "url": "https://m.bunjang.co.kr/products/414279949",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 407182625,
-   "title": "한국산 스윙 통기타 입문용 오픈포 마감 기타 판매합니다",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:39Z",
-   "url": "https://m.bunjang.co.kr/products/407182625",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461685244,
-   "title": "입문용 OM바디 인기제품 통기타 고퍼우드G110 기타 판매합니다",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:28Z",
-   "url": "https://m.bunjang.co.kr/products/461685244",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459963118,
-   "title": "버스킹용 추천 한국산 피어리스 로즈우드 측후판 통기타",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:28Z",
-   "url": "https://m.bunjang.co.kr/products/459963118",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424618197,
-   "title": "입문용 통기타 인기제품 데임 기타 판매합니다",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:28Z",
-   "url": "https://m.bunjang.co.kr/products/424618197",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450490072,
-   "title": "[전시품 30% 할인] 입문용 국민통기타 고퍼우드 오픈포마감 기타",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:28Z",
-   "url": "https://m.bunjang.co.kr/products/450490072",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449984688,
-   "title": "[전국택배가능] 원목 통기타 jose garcia",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:03:24Z",
-   "url": "https://m.bunjang.co.kr/products/449984688",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458962746,
    "title": "[전국 택배 가능] 크래프터 준 통기타",
    "price": 125000,
@@ -252,17 +663,6 @@
    "updated_at": "2026-12-17T11:54:49Z",
    "url": "https://m.bunjang.co.kr/products/458962746",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451568780,
-   "title": "(택배불가X) 데임(DAME) 릴리즈 70SP 입문용 통기타 + 케이스 (줄/새들/핀/너트 새것 교체 완료)",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T11:15:33Z",
-   "url": "https://m.bunjang.co.kr/products/451568780",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -284,161 +684,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T09:55:36Z",
    "url": "https://m.bunjang.co.kr/products/461920271",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461111461,
-   "title": "데임 OM바디 통기타",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:45:24Z",
-   "url": "https://m.bunjang.co.kr/products/461111461",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461019305,
-   "title": "데임 탑솔리드 통기타",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:44:36Z",
-   "url": "https://m.bunjang.co.kr/products/461019305",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461834305,
-   "title": "탑솔리드 통기타",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:02:43Z",
-   "url": "https://m.bunjang.co.kr/products/461834305",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424891413,
-   "title": "에피폰 통기타 Epiphone GUARANTEED PR-150 NA",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T07:54:56Z",
-   "url": "https://m.bunjang.co.kr/products/424891413",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419944515,
-   "title": "심로악기 호프만 통기타 Hoffman SHWG110PK",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T07:52:36Z",
-   "url": "https://m.bunjang.co.kr/products/419944515",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421902340,
-   "title": "데임 탑솔리드 통기타 릴리즈 200 / Dame Lilses 200",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T07:49:23Z",
-   "url": "https://m.bunjang.co.kr/products/421902340",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459125784,
-   "title": "통기타 크래프터 Kgae 27 (아이유 기타)",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:45:17Z",
-   "url": "https://m.bunjang.co.kr/products/459125784",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437283088,
-   "title": "수제 탑솔리드 통기타 기타",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:20:40Z",
-   "url": "https://m.bunjang.co.kr/products/437283088",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460674886,
-   "title": "국내 명품 크래프터 통기타 기타",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:20:21Z",
-   "url": "https://m.bunjang.co.kr/products/460674886",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451339709,
-   "title": "[현악기] 데임(DAME) 릴리즈 70 어쿠스틱 통기타",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:58:12Z",
-   "url": "https://m.bunjang.co.kr/products/451339709",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445630120,
-   "title": "야이리 D-1500 통기타 하드케이스 포함",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:28:53Z",
-   "url": "https://m.bunjang.co.kr/products/445630120",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451512071,
-   "title": "영창 픽업 컷어웨이 통기타",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:20:51Z",
-   "url": "https://m.bunjang.co.kr/products/451512071",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396961543,
-   "title": "팬더 탑솔리드 어쿠스틱 통기타입니다",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:20:51Z",
-   "url": "https://m.bunjang.co.kr/products/396961543",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383589589,
-   "title": "최저가! Takamine 타카미네 EDFSP-WR 통기타 어쿠스틱기타",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:11:49Z",
-   "url": "https://m.bunjang.co.kr/products/383589589",
-   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -454,17 +700,6 @@
    "condition": "중고"
   },
   {
-   "pid": 442393877,
-   "title": "[전국택배가능] 헬로키티 통기타 민트급",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T23:10:20Z",
-   "url": "https://m.bunjang.co.kr/products/442393877",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460522973,
    "title": "M80 모노 통기타 케이스 그레이  상태A급 #전국안전택배#",
    "price": 160000,
@@ -476,24 +711,13 @@
    "condition": "중고"
   },
   {
-   "pid": 456876085,
-   "title": "크래프터 통기타 렉서스 입문용 상태양호 #전국안전택배#",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T21:48:03Z",
-   "url": "https://m.bunjang.co.kr/products/456876085",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461754552,
    "title": "콜트 아리움 통기타 급처합니다",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-16T16:37:47Z",
    "url": "https://m.bunjang.co.kr/products/461754552",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "급처"
    ],
@@ -539,62 +763,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T07:38:02Z",
    "url": "https://m.bunjang.co.kr/products/461602928",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458808709,
-   "title": "타카미네(Takamine) D3D 통기타",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:47:36Z",
-   "url": "https://m.bunjang.co.kr/products/458808709",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460329334,
-   "title": "통기타",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:36:38Z",
-   "url": "https://m.bunjang.co.kr/products/460329334",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460258905,
-   "title": "크래프터 쥬너 통기타",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:30:21Z",
-   "url": "https://m.bunjang.co.kr/products/460258905",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461539768,
-   "title": "텐스트라이크픽업통기타",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:17:07Z",
-   "url": "https://m.bunjang.co.kr/products/461539768",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461228215,
-   "title": "파크우드 P620 통기타, 하드케이스, 기타용품, 교재 일괄",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T15:29:54Z",
-   "url": "https://m.bunjang.co.kr/products/461228215",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -654,28 +823,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460254994,
-   "title": "OBONG) 오봉 통기타 (국산-특별 주문품)",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T07:01:26Z",
-   "url": "https://m.bunjang.co.kr/products/460254994",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460254382,
-   "title": "OBONG) 오봉 통기타 (국산-특별주문품)",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T06:58:55Z",
-   "url": "https://m.bunjang.co.kr/products/460254382",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458293740,
    "title": "Framus FD 30 S 어쿠스틱 통기타",
    "price": 490000,
@@ -687,24 +834,13 @@
    "condition": "중고"
   },
   {
-   "pid": 460194086,
-   "title": "스윙 SB1베이스+통기타 +국민앰프+악세사리",
-   "price": 128000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T03:39:40Z",
-   "url": "https://m.bunjang.co.kr/products/460194086",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460180301,
    "title": "고퍼우드 통기타",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-13T02:52:54Z",
    "url": "https://m.bunjang.co.kr/products/460180301",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -748,7 +884,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T02:58:42Z",
    "url": "https://m.bunjang.co.kr/products/458394299",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -825,7 +961,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T17:48:55Z",
    "url": "https://m.bunjang.co.kr/products/458804253",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -858,7 +994,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T13:27:48Z",
    "url": "https://m.bunjang.co.kr/products/456875181",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -924,7 +1060,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T02:28:32Z",
    "url": "https://m.bunjang.co.kr/products/457256971",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -936,17 +1072,6 @@
    "updated_at": "2026-12-02T06:45:10Z",
    "url": "https://m.bunjang.co.kr/products/456159670",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452726797,
-   "title": "₩마지막 가격₩ 크래프터 어쿠스틱 통기타",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T09:17:31Z",
-   "url": "https://m.bunjang.co.kr/products/452726797",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -973,29 +1098,7 @@
    "favorites": 3,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 452036035,
-   "title": "크래프터 통기타",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T07:34:46Z",
-   "url": "https://m.bunjang.co.kr/products/452036035",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451336283,
-   "title": "통기타",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-11-22T10:32:31Z",
-   "url": "https://m.bunjang.co.kr/products/451336283",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:47:01+09:00"
+ "collected_at": "2026-12-19T06:44:58+09:00"
 }

@@ -8,22 +8,33 @@
  },
  "fetched": 59,
  "unique": 57,
- "kept": 38,
- "used_for_stats": 38,
+ "kept": 37,
+ "used_for_stats": 37,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 19,
+ "dropped": 20,
  "stats": {
-  "count": 38,
-  "count_before_iqr": 38,
+  "count": 37,
+  "count_before_iqr": 37,
   "median": 1000000,
-  "mean": 1043526,
-  "p25": 772500,
-  "p75": 1325000,
+  "mean": 1058216,
+  "p25": 825000,
+  "p75": 1350000,
   "min": 480000,
   "max": 1650000
  },
  "listings": [
+  {
+   "pid": 419578200,
+   "title": "로에베 게이트 미니백",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T17:42:10Z",
+   "url": "https://m.bunjang.co.kr/products/419578200",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 353826502,
    "title": "로에베 게이트백 미니 정품 여성 가방",
@@ -80,17 +91,6 @@
    "condition": "중고"
   },
   {
-   "pid": 419578200,
-   "title": "로에베 게이트 미니백",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T02:43:10Z",
-   "url": "https://m.bunjang.co.kr/products/419578200",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 404556463,
    "title": "로에베 게이트백 미니 블랙 가방",
    "price": 590000,
@@ -120,17 +120,6 @@
    "updated_at": "2026-11-28T18:31:25Z",
    "url": "https://m.bunjang.co.kr/products/423280496",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439699100,
-   "title": "로에베 게이트백 미니 탄",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-11-13T14:23:05Z",
-   "url": "https://m.bunjang.co.kr/products/439699100",
-   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -443,5 +432,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:51:55+09:00"
+ "collected_at": "2026-12-19T06:49:55+09:00"
 }

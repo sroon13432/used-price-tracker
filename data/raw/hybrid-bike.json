@@ -8,20 +8,20 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 71,
- "used_for_stats": 70,
+ "kept": 72,
+ "used_for_stats": 71,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 49,
+ "dropped": 48,
  "stats": {
   "count": 66,
-  "count_before_iqr": 70,
-  "median": 180000,
-  "mean": 224561,
+  "count_before_iqr": 71,
+  "median": 167500,
+  "mean": 216227,
   "p25": 100000,
   "p75": 300000,
   "min": 70000,
-  "max": 670000
+  "max": 560000
  },
  "listings": [
   {
@@ -29,9 +29,20 @@
    "title": "트렉 fx3 하이브리드 자전거 L",
    "price": 560000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T01:17:32Z",
+   "updated_at": "2026-12-18T17:57:32Z",
    "url": "https://m.bunjang.co.kr/products/458309643",
-   "favorites": 5,
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462124516,
+   "title": "삼천리 아팔란치아 Brick 8단 하이브리드 자전거",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:00:15Z",
+   "url": "https://m.bunjang.co.kr/products/462124516",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -130,7 +141,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T14:43:17Z",
    "url": "https://m.bunjang.co.kr/products/460407833",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "급처",
     "미개봉/새것"
@@ -815,5 +826,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:47:01+09:00"
+ "collected_at": "2026-12-19T06:44:58+09:00"
 }

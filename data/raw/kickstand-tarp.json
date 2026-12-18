@@ -4,26 +4,37 @@
   "캠핑 타프"
  ],
  "search_totals": {
-  "캠핑 타프": 205
+  "캠핑 타프": 206
  },
  "fetched": 120,
  "unique": 117,
- "kept": 76,
- "used_for_stats": 71,
+ "kept": 77,
+ "used_for_stats": 72,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 41,
+ "dropped": 40,
  "stats": {
-  "count": 58,
-  "count_before_iqr": 71,
-  "median": 69000,
-  "mean": 64055,
-  "p25": 49000,
+  "count": 62,
+  "count_before_iqr": 72,
+  "median": 70000,
+  "mean": 67794,
+  "p25": 49750,
   "p75": 75000,
   "min": 40000,
-  "max": 100000
+  "max": 139000
  },
  "listings": [
+  {
+   "pid": 455132007,
+   "title": "캠핑 네이처하이크 타프 그늘막 차양막 햇빛가리개",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T22:53:08Z",
+   "url": "https://m.bunjang.co.kr/products/455132007",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447065151,
    "title": "[택포 7!] 하츠네 미쿠 캠핑 쿠지 - 라스트원 상 타프",
@@ -76,17 +87,6 @@
    "updated_at": "2026-12-03T04:14:23Z",
    "url": "https://m.bunjang.co.kr/products/424719299",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455132007,
-   "title": "캠핑 네이처하이크 타프 그늘막 차양막 햇빛가리개",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T09:11:27Z",
-   "url": "https://m.bunjang.co.kr/products/455132007",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -737,6 +737,17 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 424225839,
+   "title": "타프 레저.캠핑 그늘막 3~4인용. 3색상",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-08-14T04:50:30Z",
+   "url": "https://m.bunjang.co.kr/products/424225839",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 423800820,
    "title": "초경량 대형 타프 해변의 백사장 타프 야외 캠핑 타프 방수 자외선 그늘막",
    "price": 49000,
@@ -871,5 +882,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:27:27+09:00"
+ "collected_at": "2026-12-19T06:25:05+09:00"
 }

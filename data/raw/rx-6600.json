@@ -6,21 +6,21 @@
   "라데온 6600"
  ],
  "search_totals": {
-  "RX 6600": 59,
-  "6600 그래픽카드": 4,
-  "라데온 6600": 5
+  "RX 6600": 61,
+  "6600 그래픽카드": 3,
+  "라데온 6600": 7
  },
- "fetched": 68,
- "unique": 61,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 71,
+ "unique": 63,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 59,
  "stats": {
-  "count": 2,
-  "median": 255000,
-  "mean": 255000,
+  "count": 4,
+  "median": 280000,
+  "mean": 267500,
   "p25": 220000,
   "p75": 290000,
   "min": 220000,
@@ -28,6 +28,28 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462129222,
+   "title": "ASRock 라데온 RX6600 CLD 8G 블랙",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T05:19:55Z",
+   "url": "https://m.bunjang.co.kr/products/462129222",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462115036,
+   "title": "MSI 라데온 RX 6600 MECH 2X D6 8GB",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T04:18:11Z",
+   "url": "https://m.bunjang.co.kr/products/462115036",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 428882353,
    "title": "라데온 RX 6600 풀박스",
@@ -54,5 +76,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T05:37:56+09:00"
+ "collected_at": "2026-12-19T05:35:28+09:00"
 }

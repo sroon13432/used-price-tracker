@@ -10,28 +10,39 @@
  },
  "fetched": 175,
  "unique": 150,
- "kept": 103,
- "used_for_stats": 88,
- "excluded_new": 15,
+ "kept": 100,
+ "used_for_stats": 86,
+ "excluded_new": 14,
  "excluded_variant": 0,
- "dropped": 47,
+ "dropped": 50,
  "stats": {
-  "count": 80,
-  "count_before_iqr": 88,
+  "count": 78,
+  "count_before_iqr": 86,
   "median": 88000,
-  "mean": 84218,
+  "mean": 85555,
   "p25": 55000,
   "p75": 110000,
   "min": 40000,
-  "max": 165000
+  "max": 180000
  },
  "listings": [
+  {
+   "pid": 251545465,
+   "title": "도어락 판매",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T15:13:14Z",
+   "url": "https://m.bunjang.co.kr/products/251545465",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 410128925,
    "title": "현관문 도어락",
    "price": 41900,
    "status": "SELLING",
-   "updated_at": "2026-12-17T15:01:13Z",
+   "updated_at": "2026-12-18T15:01:34Z",
    "url": "https://m.bunjang.co.kr/products/410128925",
    "favorites": 6,
    "tags": [],
@@ -42,7 +53,7 @@
    "title": "푸시풀 코맥스 번호키 도어락 새상품 팝니다",
    "price": 193000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T14:49:56Z",
+   "updated_at": "2026-12-18T06:27:33Z",
    "url": "https://m.bunjang.co.kr/products/379652111",
    "favorites": 5,
    "tags": [
@@ -51,13 +62,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 410758420,
-   "title": "게이트맨 푸쉬풀 도어락 G-SUIT scan+ 중고 판매",
-   "price": 128000,
+   "pid": 420166250,
+   "title": "디지털 도어락 LG-300S 플러스",
+   "price": 55250,
    "status": "SELLING",
-   "updated_at": "2026-12-17T02:56:44Z",
-   "url": "https://m.bunjang.co.kr/products/410758420",
-   "favorites": 7,
+   "updated_at": "2026-12-18T02:40:58Z",
+   "url": "https://m.bunjang.co.kr/products/420166250",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -66,13 +77,37 @@
    "title": "삼성직방디지털도어락새상품(부산)",
    "price": 230000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T02:39:00Z",
+   "updated_at": "2026-12-18T01:11:51Z",
    "url": "https://m.bunjang.co.kr/products/422759589",
    "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459385236,
+   "title": "[미개봉 새상품] 밀레 디지털 도어락 M-5900S 판매합니다",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:33:44Z",
+   "url": "https://m.bunjang.co.kr/products/459385236",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 458515491,
+   "title": "무타공 디지털 도어락 솔리티 sm-500",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T23:20:48Z",
+   "url": "https://m.bunjang.co.kr/products/458515491",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 458194056,
@@ -92,7 +127,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T04:26:21Z",
    "url": "https://m.bunjang.co.kr/products/461554662",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -152,17 +187,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458515491,
-   "title": "무타공 디지털 도어락 솔리티 sm-500",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T22:38:15Z",
-   "url": "https://m.bunjang.co.kr/products/458515491",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 427944242,
    "title": "디프로매트 가정용금고 디지털 도어락 금고",
    "price": 80000,
@@ -170,41 +194,6 @@
    "updated_at": "2026-12-14T10:46:14Z",
    "url": "https://m.bunjang.co.kr/products/427944242",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459385236,
-   "title": "[미개봉 새상품] 밀레 디지털 도어락 M-5900S 판매합니다",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T18:31:25Z",
-   "url": "https://m.bunjang.co.kr/products/459385236",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 400197892,
-   "title": "삼성 SHP-H20 스마트 도어락",
-   "price": 47200,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T04:53:25Z",
-   "url": "https://m.bunjang.co.kr/products/400197892",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420166250,
-   "title": "디지털 도어락 LG-300S 플러스",
-   "price": 55250,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T04:52:27Z",
-   "url": "https://m.bunjang.co.kr/products/420166250",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -365,17 +354,6 @@
    "condition": "중고"
   },
   {
-   "pid": 439382450,
-   "title": "@ BMW E46 3시리즈 조수석 뒤 도어락",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T23:53:35Z",
-   "url": "https://m.bunjang.co.kr/products/439382450",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 439382306,
    "title": "@ BMW E46 3시리즈 운전석 뒤 도어락",
    "price": 55000,
@@ -394,6 +372,17 @@
    "updated_at": "2026-11-29T23:53:35Z",
    "url": "https://m.bunjang.co.kr/products/439382019",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439382450,
+   "title": "@ BMW E46 3시리즈 조수석 뒤 도어락",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-11-29T23:53:35Z",
+   "url": "https://m.bunjang.co.kr/products/439382450",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -888,19 +877,6 @@
    "condition": "중고"
   },
   {
-   "pid": 444347325,
-   "title": "새상품 직방 자문형 푸시풀 주키형 도어락 SHP-P71+고급보강판",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-10-30T08:21:07Z",
-   "url": "https://m.bunjang.co.kr/products/444347325",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 444087042,
    "title": "[오픈박스] 직방 ZIGBANG SHS-1321 디지털 도어락 / 무료배송",
    "price": 98110,
@@ -920,7 +896,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-28T13:48:39Z",
    "url": "https://m.bunjang.co.kr/products/443945439",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -975,17 +951,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 443933762,
-   "title": "솔리티 웰콤 스마트 도어락 WTS700 보강판 추가 옵션 포함",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-10-28T13:11:37Z",
-   "url": "https://m.bunjang.co.kr/products/443933762",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 368959259,
@@ -1192,5 +1157,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:42:08+09:00"
+ "collected_at": "2026-12-19T06:40:00+09:00"
 }

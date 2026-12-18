@@ -4,18 +4,18 @@
   "하이체어"
  ],
  "search_totals": {
-  "하이체어": 264
+  "하이체어": 267
  },
- "fetched": 107,
- "unique": 107,
- "kept": 18,
- "used_for_stats": 15,
+ "fetched": 120,
+ "unique": 119,
+ "kept": 19,
+ "used_for_stats": 16,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 100,
  "stats": {
   "count": 12,
-  "count_before_iqr": 15,
+  "count_before_iqr": 16,
   "median": 120000,
   "mean": 123750,
   "p25": 120000,
@@ -24,6 +24,17 @@
   "max": 160000
  },
  "listings": [
+  {
+   "pid": 462203609,
+   "title": "에시앙 유아용 슈니 하이체어 식탁의자",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T09:59:54Z",
+   "url": "https://m.bunjang.co.kr/products/462203609",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461942799,
    "title": "카오스 하이체어 뉴본시트 미사용",
@@ -229,5 +240,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:47:01+09:00"
+ "collected_at": "2026-12-19T06:44:58+09:00"
 }

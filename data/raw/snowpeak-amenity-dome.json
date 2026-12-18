@@ -6,28 +6,39 @@
   "snow peak amenity dome"
  ],
  "search_totals": {
-  "스노우피크 어메니티돔": 7,
-  "어메니티돔": 7,
+  "스노우피크 어메니티돔": 8,
+  "어메니티돔": 8,
   "snow peak amenity dome": 0
  },
- "fetched": 14,
- "unique": 6,
- "kept": 5,
- "used_for_stats": 4,
+ "fetched": 16,
+ "unique": 7,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 4,
+  "count": 5,
   "median": 400000,
-  "mean": 456750,
-  "p25": 320000,
+  "mean": 411400,
+  "p25": 230000,
   "p75": 707000,
-  "min": 320000,
+  "min": 230000,
   "max": 707000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462077154,
+   "title": "스노우피크 어메니티 돔 s 최신판sde-002rh",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:21:23Z",
+   "url": "https://m.bunjang.co.kr/products/462077154",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460355251,
    "title": "스노우피크 어메니티돔 텐트 M",
@@ -86,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:00:55+09:00"
+ "collected_at": "2026-12-19T06:00:11+09:00"
 }

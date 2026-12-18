@@ -5,21 +5,21 @@
   "RX 580 8GB"
  ],
  "search_totals": {
-  "RX 580": 45,
+  "RX 580": 44,
   "RX 580 8GB": 9
  },
- "fetched": 54,
- "unique": 45,
- "kept": 17,
+ "fetched": 53,
+ "unique": 44,
+ "kept": 16,
  "used_for_stats": 15,
- "excluded_new": 2,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 28,
  "stats": {
   "count": 15,
   "count_before_iqr": 15,
   "median": 85000,
-  "mean": 81527,
+  "mean": 80860,
   "p25": 69000,
   "p75": 98000,
   "min": 40000,
@@ -27,13 +27,37 @@
  },
  "listings": [
   {
-   "pid": 462021849,
-   "title": "그래픽카드 RX580 2048SP 8G",
+   "pid": 381472579,
+   "title": "Asus 듀얼 RX580 8GB O.C 신품급",
    "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T15:12:57Z",
-   "url": "https://m.bunjang.co.kr/products/462021849",
-   "favorites": 1,
+   "updated_at": "2026-12-18T08:55:24Z",
+   "url": "https://m.bunjang.co.kr/products/381472579",
+   "favorites": 18,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462084058,
+   "title": "사파이어 라데온 RX 580 니트로 4gb",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:56:07Z",
+   "url": "https://m.bunjang.co.kr/products/462084058",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437306011,
+   "title": "깔끔한 HIS RX580 4gb IceQ X2 그래픽카드 전주시",
+   "price": 65900,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T00:39:17Z",
+   "url": "https://m.bunjang.co.kr/products/437306011",
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -49,30 +73,6 @@
    "condition": "중고"
   },
   {
-   "pid": 437306011,
-   "title": "깔끔한 HIS RX580 4gb IceQ X2 그래픽카드 전주시",
-   "price": 65900,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:14:32Z",
-   "url": "https://m.bunjang.co.kr/products/437306011",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 381472579,
-   "title": "Asus 듀얼 RX580 8GB O.C 신품급",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:24:09Z",
-   "url": "https://m.bunjang.co.kr/products/381472579",
-   "favorites": 18,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 382557419,
    "title": "그래픽카드 SAPPHIRE 라데온 RX580 4GB (2팬)",
    "price": 85000,
@@ -82,19 +82,6 @@
    "favorites": 18,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 461519903,
-   "title": "ASUS DUAL RADEON RX 580 OC 4GB 미개봉 새제품",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T01:36:48Z",
-   "url": "https://m.bunjang.co.kr/products/461519903",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 461512563,
@@ -114,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T23:46:23Z",
    "url": "https://m.bunjang.co.kr/products/461502716",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -180,7 +167,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-17T02:33:30Z",
    "url": "https://m.bunjang.co.kr/products/404717657",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -218,5 +205,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:37:14+09:00"
+ "collected_at": "2026-12-19T06:35:02+09:00"
 }

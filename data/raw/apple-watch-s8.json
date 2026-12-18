@@ -5,33 +5,44 @@
   "애플워치 시리즈 8"
  ],
  "search_totals": {
-  "애플워치 8": 568,
-  "애플워치 시리즈 8": 44
+  "애플워치 8": 571,
+  "애플워치 시리즈 8": 46
  },
- "fetched": 164,
+ "fetched": 166,
  "unique": 148,
- "kept": 14,
- "used_for_stats": 12,
+ "kept": 15,
+ "used_for_stats": 13,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 134,
+ "dropped": 133,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 12,
-  "median": 175000,
-  "mean": 195818,
-  "p25": 150000,
-  "p75": 245000,
-  "min": 130000,
+  "count": 12,
+  "count_before_iqr": 13,
+  "median": 170000,
+  "mean": 187833,
+  "p25": 135000,
+  "p75": 241250,
+  "min": 100000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 462155615,
+   "title": "애플워치 시리즈8 45mm 판매합니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T07:03:34Z",
+   "url": "https://m.bunjang.co.kr/products/462155615",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459256969,
    "title": "애플워치 시리즈8 45mm 스테인리스 그레파이트 배터리 100%",
    "price": 300000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T03:03:40Z",
+   "updated_at": "2026-12-18T03:03:25Z",
    "url": "https://m.bunjang.co.kr/products/459256969",
    "favorites": 5,
    "tags": [
@@ -192,5 +203,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:07:36+09:00"
+ "collected_at": "2026-12-19T06:05:10+09:00"
 }

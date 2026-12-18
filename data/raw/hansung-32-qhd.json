@@ -5,23 +5,38 @@
   "한성 32인치 QHD 144 모니터"
  ],
  "search_totals": {
-  "한성 32 QHD": 7,
+  "한성 32 QHD": 8,
   "한성 32인치 QHD 144 모니터": 0
  },
- "fetched": 7,
- "unique": 7,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 8,
+ "unique": 8,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 7,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 165000,
+  "mean": 165000,
+  "p25": 165000,
+  "p75": 165000,
+  "min": 165000,
+  "max": 165000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-18T06:12:41+09:00"
+ "listings": [
+  {
+   "pid": 462157368,
+   "title": "한성컴퓨터 32인치 QHD 165Hz 게이밍 모니터",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T07:08:33Z",
+   "url": "https://m.bunjang.co.kr/products/462157368",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-19T06:10:08+09:00"
 }

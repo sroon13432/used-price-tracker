@@ -5,27 +5,38 @@
   "라이젠 9 7900X"
  ],
  "search_totals": {
-  "라이젠 7900X": 8,
-  "라이젠 9 7900X": 8
+  "라이젠 7900X": 10,
+  "라이젠 9 7900X": 10
  },
- "fetched": 16,
- "unique": 8,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 20,
+ "unique": 10,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 7,
+ "dropped": 8,
  "stats": {
-  "count": 1,
-  "median": 400000,
-  "mean": 400000,
-  "p25": 400000,
+  "count": 2,
+  "median": 340000,
+  "mean": 340000,
+  "p25": 280000,
   "p75": 400000,
-  "min": 400000,
+  "min": 280000,
   "max": 400000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462084722,
+   "title": "AMD 라이젠9 7900X CPU",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:59:39Z",
+   "url": "https://m.bunjang.co.kr/products/462084722",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 407678600,
    "title": "AMD 라이젠9 7900X CPU",
@@ -38,5 +49,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-18T06:10:13+09:00"
+ "collected_at": "2026-12-19T06:05:10+09:00"
 }
