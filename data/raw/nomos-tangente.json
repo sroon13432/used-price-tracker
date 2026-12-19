@@ -5,34 +5,45 @@
   "노모스 탕겐테"
  ],
  "search_totals": {
-  "노모스": 2160,
+  "노모스": 2210,
   "노모스 탕겐테": 3
  },
  "fetched": 123,
  "unique": 121,
- "kept": 9,
- "used_for_stats": 9,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 112,
+ "dropped": 113,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 9,
-  "median": 1750000,
-  "mean": 1781250,
-  "p25": 1512500,
-  "p75": 2075000,
+  "count": 7,
+  "count_before_iqr": 8,
+  "median": 1900000,
+  "mean": 1785714,
+  "p25": 1500000,
+  "p75": 2000000,
   "min": 1400000,
   "max": 2200000
  },
  "listings": [
   {
    "pid": 462149866,
-   "title": "[26신형] 노모스 클럽36 + 정품 스트랩2종",
-   "price": 2100000,
+   "title": "[26신형] 노모스 클럽 36 + 정품 스트랩2종",
+   "price": 1900000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T12:41:48Z",
+   "updated_at": "2026-12-19T02:51:31Z",
    "url": "https://m.bunjang.co.kr/products/462149866",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462045871,
+   "title": "노모스 탕고맛 gmt",
+   "price": 3500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T02:37:44Z",
+   "url": "https://m.bunjang.co.kr/products/462045871",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -42,31 +53,9 @@
    "title": "노모스 탕겐테 139 35mm 핸드와인딩 시계 팝니다",
    "price": 1500000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T23:14:15Z",
+   "updated_at": "2026-12-19T00:12:38Z",
    "url": "https://m.bunjang.co.kr/products/461573093",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462045871,
-   "title": "노모스 탕고맛 gmt",
-   "price": 3500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T19:36:04Z",
-   "url": "https://m.bunjang.co.kr/products/462045871",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462005165,
-   "title": "노모스 클럽 사파이어백 703.1",
-   "price": 1550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T14:08:27Z",
-   "url": "https://m.bunjang.co.kr/products/462005165",
-   "favorites": 9,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -77,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T02:01:18Z",
    "url": "https://m.bunjang.co.kr/products/450080743",
-   "favorites": 49,
+   "favorites": 50,
    "tags": [],
    "condition": "중고"
   },
@@ -126,5 +115,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:54:55+09:00"
+ "collected_at": "2026-12-20T06:52:54+09:00"
 }

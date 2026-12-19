@@ -10,30 +10,52 @@
  },
  "fetched": 145,
  "unique": 131,
- "kept": 64,
- "used_for_stats": 45,
+ "kept": 65,
+ "used_for_stats": 46,
  "excluded_new": 19,
  "excluded_variant": 0,
- "dropped": 67,
+ "dropped": 66,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 45,
-  "median": 66000,
-  "mean": 74203,
+  "count": 43,
+  "count_before_iqr": 46,
+  "median": 65000,
+  "mean": 71045,
   "p25": 50000,
   "p75": 90000,
   "min": 40000,
-  "max": 160000
+  "max": 140000
  },
  "listings": [
   {
-   "pid": 397119749,
-   "title": "디알고 BH10CK 키즈 헤드폰 + 루메나 H3 X 무선 가습기 팝니다.",
-   "price": 100000,
+   "pid": 388723177,
+   "title": "루메나 욕실 온풍기, 난로 입니다",
+   "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T20:42:33Z",
-   "url": "https://m.bunjang.co.kr/products/397119749",
-   "favorites": 1,
+   "updated_at": "2026-12-19T03:41:00Z",
+   "url": "https://m.bunjang.co.kr/products/388723177",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395667825,
+   "title": "루메나 오브제 제습기 DRY TOWER 8L 화이트",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T03:40:44Z",
+   "url": "https://m.bunjang.co.kr/products/395667825",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462323755,
+   "title": "루메나 휴대용 선풍기 그레이",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T17:55:26Z",
+   "url": "https://m.bunjang.co.kr/products/462323755",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -56,17 +78,6 @@
    "updated_at": "2026-12-18T14:12:08Z",
    "url": "https://m.bunjang.co.kr/products/462280561",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 388723177,
-   "title": "루메나 욕실 온풍기, 난로 입니다",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T07:25:30Z",
-   "url": "https://m.bunjang.co.kr/products/388723177",
-   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -156,7 +167,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T15:02:43Z",
    "url": "https://m.bunjang.co.kr/products/442104181",
-   "favorites": 14,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -769,5 +780,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:25:05+09:00"
+ "collected_at": "2026-12-20T06:24:10+09:00"
 }

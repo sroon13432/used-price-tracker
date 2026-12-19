@@ -4,26 +4,37 @@
   "호카 클리프톤 8"
  ],
  "search_totals": {
-  "호카 클리프톤 8": 33
+  "호카 클리프톤 8": 32
  },
- "fetched": 33,
- "unique": 33,
- "kept": 27,
- "used_for_stats": 26,
+ "fetched": 32,
+ "unique": 32,
+ "kept": 26,
+ "used_for_stats": 25,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 26,
-  "median": 87000,
-  "mean": 87489,
+  "count": 25,
+  "count_before_iqr": 25,
+  "median": 85000,
+  "mean": 87309,
   "p25": 55000,
-  "p75": 106250,
+  "p75": 107500,
   "min": 40000,
   "max": 160000
  },
  "listings": [
+  {
+   "pid": 383999929,
+   "title": "호카 클리프톤10 와이드 285",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T02:50:44Z",
+   "url": "https://m.bunjang.co.kr/products/383999929",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459475843,
    "title": "호카 프로젝트 클리프톤 러닝화(285)",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T13:19:50Z",
    "url": "https://m.bunjang.co.kr/products/459475843",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -47,24 +58,13 @@
    "condition": "중고"
   },
   {
-   "pid": 383999929,
-   "title": "호카 클리프톤10 와이드 285",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T22:51:43Z",
-   "url": "https://m.bunjang.co.kr/products/383999929",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450461141,
    "title": "호카 클리프톤8. 260",
    "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-17T15:31:18Z",
    "url": "https://m.bunjang.co.kr/products/450461141",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -76,17 +76,6 @@
    "updated_at": "2026-12-15T07:11:50Z",
    "url": "https://m.bunjang.co.kr/products/401852260",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461054088,
-   "title": "호카 클리프톤 9 GTX 블랙 (285 D)",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T06:55:53Z",
-   "url": "https://m.bunjang.co.kr/products/461054088",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -115,7 +104,7 @@
   {
    "pid": 456960224,
    "title": "여성) 호카 클리프톤 8 러닝화 245mm",
-   "price": 51000,
+   "price": 49000,
    "status": "SELLING",
    "updated_at": "2026-12-04T08:46:01Z",
    "url": "https://m.bunjang.co.kr/products/456960224",
@@ -324,5 +313,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:59:53+09:00"
+ "collected_at": "2026-12-20T06:52:54+09:00"
 }

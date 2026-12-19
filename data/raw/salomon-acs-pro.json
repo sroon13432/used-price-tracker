@@ -16,33 +16,57 @@
  "stats": {
   "count": 42,
   "count_before_iqr": 42,
-  "median": 138500,
-  "mean": 146071,
-  "p25": 106750,
+  "median": 139500,
+  "mean": 146310,
+  "p25": 109750,
   "p75": 190000,
   "min": 55000,
   "max": 250000
  },
  "listings": [
   {
+   "pid": 288615834,
+   "title": "새제품 살로몬 ACS PRO 280사이즈 판매",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T18:12:15Z",
+   "url": "https://m.bunjang.co.kr/products/288615834",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 449985312,
+   "title": "[275]살로몬 x MM6 메종 마르지엘라 ACS 프로 라이트 블루",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T15:04:52Z",
+   "url": "https://m.bunjang.co.kr/products/449985312",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 430159036,
    "title": "살로몬 ACS PRO 핑크 245 / 실착1회 / 정품",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T20:10:15Z",
+   "updated_at": "2026-12-19T10:20:36Z",
    "url": "https://m.bunjang.co.kr/products/430159036",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 462175806,
-   "title": "살로몬 ACS 프로 메탈 고스트  그레이 실버 265",
-   "price": 90000,
+   "pid": 462480798,
+   "title": "살로몬 acs pro 벨루가 빈티지 카키",
+   "price": 180000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T08:17:40Z",
-   "url": "https://m.bunjang.co.kr/products/462175806",
-   "favorites": 1,
+   "updated_at": "2026-12-19T07:48:14Z",
+   "url": "https://m.bunjang.co.kr/products/462480798",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -51,8 +75,19 @@
    "title": "살로몬 ACS프로 ADV트리플 블랙",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T02:46:30Z",
+   "updated_at": "2026-12-19T04:06:37Z",
    "url": "https://m.bunjang.co.kr/products/438651295",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462373762,
+   "title": "[270] 살로몬 ACS PRO L4721880030",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T01:40:09Z",
+   "url": "https://m.bunjang.co.kr/products/462373762",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -86,17 +121,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T16:07:55Z",
    "url": "https://m.bunjang.co.kr/products/452055910",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459220304,
-   "title": "살로몬 acs 프로화이트 285 팝니다",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:35:00Z",
-   "url": "https://m.bunjang.co.kr/products/459220304",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -249,30 +273,6 @@
    "condition": "중고"
   },
   {
-   "pid": 449985312,
-   "title": "[275]살로몬 x MM6 메종 마르지엘라 ACS 프로 라이트 블루",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T22:41:17Z",
-   "url": "https://m.bunjang.co.kr/products/449985312",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 288615834,
-   "title": "새제품 살로몬 ACS PRO 280사이즈 판매",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T11:45:49Z",
-   "url": "https://m.bunjang.co.kr/products/288615834",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 455889572,
    "title": "살로몬 ACS 프로 나이트쉐이드 애쉬스 오브 로즈 270",
    "price": 130000,
@@ -343,7 +343,7 @@
   {
    "pid": 452815786,
    "title": "살로몬 ACS 프로 ADV 블랙 알로이 / 285",
-   "price": 250000,
+   "price": 200000,
    "status": "SELLING",
    "updated_at": "2026-11-27T01:38:38Z",
    "url": "https://m.bunjang.co.kr/products/452815786",
@@ -604,5 +604,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:20:07+09:00"
+ "collected_at": "2026-12-20T06:19:23+09:00"
 }

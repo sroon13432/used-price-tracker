@@ -5,25 +5,25 @@
   "캐논 RF 15-35mm F2.8 L"
  ],
  "search_totals": {
-  "캐논 RF 15-35": 10,
-  "캐논 RF 15-35mm F2.8 L": 5
+  "캐논 RF 15-35": 9,
+  "캐논 RF 15-35mm F2.8 L": 4
  },
- "fetched": 15,
- "unique": 10,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 13,
+ "unique": 9,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 2175000,
-  "mean": 2225000,
-  "p25": 2062500,
-  "p75": 2412500,
+  "count": 5,
+  "median": 2200000,
+  "mean": 2250000,
+  "p25": 1950000,
+  "p75": 2600000,
   "min": 1950000,
-  "max": 2600000
+  "max": 2600000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -33,18 +33,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T15:19:39Z",
    "url": "https://m.bunjang.co.kr/products/461742487",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461524734,
-   "title": "캐논 RF15-35mm F2.8 L IS USM",
-   "price": 2100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:14:31Z",
-   "url": "https://m.bunjang.co.kr/products/461524734",
-   "favorites": 0,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:54:55+09:00"
+ "collected_at": "2026-12-20T06:52:54+09:00"
 }

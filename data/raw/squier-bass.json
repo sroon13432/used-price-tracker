@@ -4,26 +4,37 @@
   "스콰이어 베이스"
  ],
  "search_totals": {
-  "스콰이어 베이스": 25
+  "스콰이어 베이스": 26
  },
- "fetched": 25,
- "unique": 25,
- "kept": 14,
- "used_for_stats": 14,
+ "fetched": 26,
+ "unique": 26,
+ "kept": 15,
+ "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
+  "count": 15,
+  "count_before_iqr": 15,
   "median": 330000,
-  "mean": 346643,
-  "p25": 287500,
-  "p75": 442500,
+  "mean": 342467,
+  "p25": 284000,
+  "p75": 440000,
   "min": 200000,
   "max": 463000
  },
  "listings": [
+  {
+   "pid": 462551466,
+   "title": "펜더 스콰이어 어피니티 베이스기타 P Jazz",
+   "price": 284000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T11:22:27Z",
+   "url": "https://m.bunjang.co.kr/products/462551466",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461805971,
    "title": "스콰이어 빈티지 모디파이 77 재즈베이스 판매합니다!",
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T09:25:49Z",
    "url": "https://m.bunjang.co.kr/products/458305779",
-   "favorites": 9,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -183,5 +194,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:44:58+09:00"
+ "collected_at": "2026-12-20T06:43:19+09:00"
 }

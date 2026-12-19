@@ -12,22 +12,33 @@
  },
  "fetched": 86,
  "unique": 56,
- "kept": 33,
- "used_for_stats": 28,
+ "kept": 32,
+ "used_for_stats": 27,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 24,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 28,
-  "median": 89500,
-  "mean": 97077,
-  "p25": 73750,
-  "p75": 116250,
+  "count": 25,
+  "count_before_iqr": 27,
+  "median": 90000,
+  "mean": 98520,
+  "p25": 75000,
+  "p75": 117500,
   "min": 50000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 461940413,
+   "title": "지샥 지얄오크 GA-2100 올블랙",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T02:31:08Z",
+   "url": "https://m.bunjang.co.kr/products/461940413",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 352657124,
    "title": "지샥 GA-2100-1ADR 시계 팝니다~(새상품)",
@@ -40,28 +51,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 396686919,
-   "title": "지샥 지얄오크 GA-2100-1A1DR 38mm",
-   "price": 57000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:34:57Z",
-   "url": "https://m.bunjang.co.kr/products/396686919",
-   "favorites": 34,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461940413,
-   "title": "지샥 지얄오크 GA-2100 올블랙",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T07:41:06Z",
-   "url": "https://m.bunjang.co.kr/products/461940413",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 462145789,
@@ -136,18 +125,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T13:15:11Z",
    "url": "https://m.bunjang.co.kr/products/460873586",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 460371091,
    "title": "지샥 지얄오크 풀메탈 커스텀 실버 ga-2100",
-   "price": 84000,
+   "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-13T12:48:33Z",
    "url": "https://m.bunjang.co.kr/products/460371091",
-   "favorites": 11,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -402,5 +391,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-19T05:55:13+09:00"
+ "collected_at": "2026-12-20T05:55:20+09:00"
 }

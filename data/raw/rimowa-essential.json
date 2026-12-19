@@ -12,32 +12,32 @@
  },
  "fetched": 17,
  "unique": 12,
- "kept": 9,
- "used_for_stats": 6,
+ "kept": 10,
+ "used_for_stats": 7,
  "excluded_new": 2,
  "excluded_variant": 1,
- "dropped": 3,
+ "dropped": 2,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1370000,
-  "mean": 1531667,
-  "p25": 1182500,
-  "p75": 1935000,
-  "min": 890000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 1350000,
+  "mean": 1421429,
+  "p25": 890000,
+  "p75": 1730000,
+  "min": 760000,
   "max": 2550000
  },
  "listings": [
   {
-   "pid": 431851027,
-   "title": "리모와 에센셜 체크인L 화이트",
-   "price": 1280000,
+   "pid": 462348723,
+   "title": "rimowa 리모와 에센셜 기내용 캐리어 핑크 정품",
+   "price": 760000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T01:51:09Z",
-   "url": "https://m.bunjang.co.kr/products/431851027",
-   "favorites": 12,
+   "updated_at": "2026-12-18T23:27:33Z",
+   "url": "https://m.bunjang.co.kr/products/462348723",
+   "favorites": 1,
    "tags": [],
-   "condition": "상위구성"
+   "condition": "중고"
   },
   {
    "pid": 445928391,
@@ -51,6 +51,17 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 431851027,
+   "title": "리모와 에센셜 체크인L 화이트",
+   "price": 1280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T01:51:09Z",
+   "url": "https://m.bunjang.co.kr/products/431851027",
+   "favorites": 12,
+   "tags": [],
+   "condition": "상위구성"
   },
   {
    "pid": 419971684,
@@ -132,5 +143,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:00:11+09:00"
+ "collected_at": "2026-12-20T06:00:07+09:00"
 }

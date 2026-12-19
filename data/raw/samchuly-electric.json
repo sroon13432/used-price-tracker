@@ -4,22 +4,22 @@
   "삼천리 전기자전거"
  ],
  "search_totals": {
-  "삼천리 전기자전거": 62
+  "삼천리 전기자전거": 63
  },
- "fetched": 62,
- "unique": 61,
- "kept": 48,
- "used_for_stats": 46,
+ "fetched": 63,
+ "unique": 62,
+ "kept": 49,
+ "used_for_stats": 47,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 13,
  "stats": {
-  "count": 46,
-  "count_before_iqr": 46,
-  "median": 736500,
-  "mean": 752891,
+  "count": 47,
+  "count_before_iqr": 47,
+  "median": 703000,
+  "mean": 750277,
   "p25": 490000,
-  "p75": 962500,
+  "p75": 950000,
   "min": 250000,
   "max": 1500000
  },
@@ -29,9 +29,31 @@
    "title": "삼천리 자전거 팬텀fs(전기자전거)(짐대 설치 가능 모델)",
    "price": 850000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T16:09:58Z",
+   "updated_at": "2026-12-19T15:25:46Z",
    "url": "https://m.bunjang.co.kr/products/422254762",
    "favorites": 22,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462506403,
+   "title": "삼천리 팬텀 LX26 전기자전거",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T09:10:52Z",
+   "url": "https://m.bunjang.co.kr/products/462506403",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443802576,
+   "title": "삼천리 전기자전거 팬텀",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T08:16:45Z",
+   "url": "https://m.bunjang.co.kr/products/443802576",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -40,7 +62,7 @@
    "title": "삼천리 접이식 전기자전거 팬텀 폴라리스 2.0 2026년형 48V 20A 삼성 배터리",
    "price": 1150000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T05:52:10Z",
+   "updated_at": "2026-12-19T03:09:19Z",
    "url": "https://m.bunjang.co.kr/products/459461968",
    "favorites": 7,
    "tags": [
@@ -49,13 +71,13 @@
    "condition": "중고"
   },
   {
-   "pid": 443802576,
-   "title": "삼천리 전기자전거 팬텀",
-   "price": 850000,
+   "pid": 404054280,
+   "title": "삼천리 팬텀 머스켈 전기 자전거 자토바이",
+   "price": 820000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T03:10:56Z",
-   "url": "https://m.bunjang.co.kr/products/443802576",
-   "favorites": 3,
+   "updated_at": "2026-12-18T22:09:01Z",
+   "url": "https://m.bunjang.co.kr/products/404054280",
+   "favorites": 75,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T09:43:55Z",
    "url": "https://m.bunjang.co.kr/products/459544729",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [
     "배터리효율"
    ],
@@ -192,17 +214,6 @@
    "updated_at": "2026-12-03T07:42:38Z",
    "url": "https://m.bunjang.co.kr/products/455744466",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404054280,
-   "title": "삼천리 팬텀 머스켈 전기 자전거 자토바이",
-   "price": 840000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T14:46:47Z",
-   "url": "https://m.bunjang.co.kr/products/404054280",
-   "favorites": 75,
    "tags": [],
    "condition": "중고"
   },
@@ -551,7 +562,7 @@
    "status": "SELLING",
    "updated_at": "2026-01-08T07:50:28Z",
    "url": "https://m.bunjang.co.kr/products/351958846",
-   "favorites": 21,
+   "favorites": 22,
    "tags": [
     "배터리효율"
    ],
@@ -569,5 +580,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:25:05+09:00"
+ "collected_at": "2026-12-20T06:24:10+09:00"
 }

@@ -11,29 +11,40 @@
   "3070ti": 69
  },
  "fetched": 127,
- "unique": 87,
- "kept": 5,
- "used_for_stats": 5,
+ "unique": 88,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 82,
  "stats": {
-  "count": 5,
-  "median": 465000,
-  "mean": 451000,
-  "p25": 300000,
-  "p75": 550000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 470000,
+  "mean": 455000,
+  "p25": 405000,
+  "p75": 512500,
   "min": 300000,
-  "max": 550000,
-  "small_sample": true
+  "max": 550000
  },
  "listings": [
+  {
+   "pid": 462656068,
+   "title": "iGame RTX 3070 Ti Ultra OC White",
+   "price": 475000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T18:07:19Z",
+   "url": "https://m.bunjang.co.kr/products/462656068",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 425026697,
    "title": "RTX5060보다좋은 코잇정품  RTX 3070 Ti 그래픽카드",
    "price": 550000,
    "status": "SELLING",
-   "updated_at": "2026-12-13T22:47:42Z",
+   "updated_at": "2026-12-19T16:34:35Z",
    "url": "https://m.bunjang.co.kr/products/425026697",
    "favorites": 31,
    "tags": [],
@@ -87,5 +98,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:35:28+09:00"
+ "collected_at": "2026-12-20T05:36:37+09:00"
 }

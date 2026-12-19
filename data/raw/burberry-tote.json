@@ -6,34 +6,45 @@
  ],
  "search_totals": {
   "버버리 토트": 785,
-  "버버리 토트백": 795
+  "버버리 토트백": 797
  },
  "fetched": 240,
  "unique": 140,
- "kept": 2,
- "used_for_stats": 1,
+ "kept": 3,
+ "used_for_stats": 2,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 138,
+ "dropped": 137,
  "stats": {
-  "count": 1,
-  "median": 990000,
-  "mean": 990000,
-  "p25": 990000,
-  "p75": 990000,
-  "min": 990000,
-  "max": 990000,
+  "count": 2,
+  "median": 442500,
+  "mean": 442500,
+  "p25": 285000,
+  "p75": 600000,
+  "min": 285000,
+  "max": 600000,
   "small_sample": true
  },
  "listings": [
   {
-   "pid": 416066950,
-   "title": "(버버리) 레드 트리밍 버버리 체크 배너 스몰 토트 2WAY",
-   "price": 990000,
+   "pid": 349924944,
+   "title": "버버리 미디엄 트렌치 토트 밀리터리",
+   "price": 600000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T03:20:22Z",
-   "url": "https://m.bunjang.co.kr/products/416066950",
-   "favorites": 0,
+   "updated_at": "2026-12-19T11:18:01Z",
+   "url": "https://m.bunjang.co.kr/products/349924944",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 260337068,
+   "title": "버버리 말리카 풀그레인 브라운 레더 호보백 (토트.숄더)",
+   "price": 285000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T04:40:34Z",
+   "url": "https://m.bunjang.co.kr/products/260337068",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -51,5 +62,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-19T06:20:07+09:00"
+ "collected_at": "2026-12-20T06:19:23+09:00"
 }

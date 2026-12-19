@@ -5,23 +5,23 @@
   "삼성 980 1TB"
  ],
  "search_totals": {
-  "980 1TB": 62,
+  "980 1TB": 61,
   "삼성 980 1TB": 25
  },
- "fetched": 87,
- "unique": 62,
- "kept": 11,
- "used_for_stats": 10,
+ "fetched": 86,
+ "unique": 61,
+ "kept": 10,
+ "used_for_stats": 9,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 51,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 10,
+  "count": 8,
+  "count_before_iqr": 9,
   "median": 210000,
-  "mean": 206556,
-  "p25": 190000,
-  "p75": 221500,
+  "mean": 208625,
+  "p25": 192500,
+  "p75": 222250,
   "min": 190000,
   "max": 226000
  },
@@ -31,11 +31,35 @@
    "title": "삼성 SSD 980 NVMe M.2 1TB",
    "price": 220000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T11:31:20Z",
+   "updated_at": "2026-12-19T09:57:23Z",
    "url": "https://m.bunjang.co.kr/products/458927888",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430210398,
+   "title": "M.2 NVME 삼성 980 하이닉스 P31 신형 SSD 1TB 팝니다",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T09:51:21Z",
+   "url": "https://m.bunjang.co.kr/products/430210398",
    "favorites": 5,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 417530104,
+   "title": "삼성전자 SSD 980 NVMe M.2 1TB 미사용 팝니다.",
+   "price": 295000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T08:23:32Z",
+   "url": "https://m.bunjang.co.kr/products/417530104",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 461501543,
@@ -49,17 +73,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461776765,
-   "title": "삼성전자 nvme m.2 ssd 980 1TB",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T14:19:48Z",
-   "url": "https://m.bunjang.co.kr/products/461776765",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 443600033,
    "title": "17H) 삼성 SSD 980 1TB NVNE 1테라",
    "price": 226000,
@@ -67,17 +80,6 @@
    "updated_at": "2026-12-17T04:06:03Z",
    "url": "https://m.bunjang.co.kr/products/443600033",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 430210398,
-   "title": "M.2 NVME 삼성 980 하이닉스 P31 신형 SSD 1TB 팝니다",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T00:34:57Z",
-   "url": "https://m.bunjang.co.kr/products/430210398",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -102,19 +104,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 417530104,
-   "title": "삼성전자 SSD 980 NVMe M.2 1TB 미사용 팝니다.",
-   "price": 295000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T23:37:03Z",
-   "url": "https://m.bunjang.co.kr/products/417530104",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 445307035,
@@ -150,5 +139,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:05:10+09:00"
+ "collected_at": "2026-12-20T06:04:54+09:00"
 }

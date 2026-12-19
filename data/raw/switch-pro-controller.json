@@ -5,25 +5,25 @@
   "닌텐도 스위치 프로 컨트롤러"
  ],
  "search_totals": {
-  "스위치 프로컨": 65,
-  "닌텐도 스위치 프로 컨트롤러": 53
+  "스위치 프로컨": 66,
+  "닌텐도 스위치 프로 컨트롤러": 54
  },
- "fetched": 118,
- "unique": 65,
+ "fetched": 120,
+ "unique": 66,
  "kept": 21,
  "used_for_stats": 20,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 44,
+ "dropped": 45,
  "stats": {
-  "count": 20,
+  "count": 19,
   "count_before_iqr": 20,
-  "median": 58500,
-  "mean": 66485,
-  "p25": 46250,
-  "p75": 86500,
+  "median": 57000,
+  "mean": 62089,
+  "p25": 45000,
+  "p75": 75000,
   "min": 40000,
-  "max": 130000
+  "max": 110000
  },
  "listings": [
   {
@@ -31,9 +31,20 @@
    "title": "닌텐도 스위치 정품 프로콘 프로컨트롤러",
    "price": 45000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T15:42:50Z",
+   "updated_at": "2026-12-19T15:09:59Z",
    "url": "https://m.bunjang.co.kr/products/450900805",
-   "favorites": 3,
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462486822,
+   "title": "닌텐도 스위치 프로 컨트롤러2",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T08:07:24Z",
+   "url": "https://m.bunjang.co.kr/products/462486822",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -44,22 +55,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T13:02:26Z",
    "url": "https://m.bunjang.co.kr/products/461715255",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461671031,
-   "title": "닌텐도 스위치2 프로 컨트롤러 (프로콘2)",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:32:19Z",
-   "url": "https://m.bunjang.co.kr/products/461671031",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 327894814,
@@ -236,7 +236,7 @@
    "status": "SELLING",
    "updated_at": "2026-02-16T14:15:28Z",
    "url": "https://m.bunjang.co.kr/products/389671032",
-   "favorites": 22,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -263,5 +263,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:10:08+09:00"
+ "collected_at": "2026-12-20T06:09:42+09:00"
 }

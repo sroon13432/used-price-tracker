@@ -5,27 +5,38 @@
   "타이틀리스트 GT2 드라이버"
  ],
  "search_totals": {
-  "타이틀리스트 GT2": 141,
+  "타이틀리스트 GT2": 139,
   "타이틀리스트 GT2 드라이버": 73
  },
  "fetched": 193,
- "unique": 130,
- "kept": 71,
- "used_for_stats": 67,
+ "unique": 129,
+ "kept": 70,
+ "used_for_stats": 66,
  "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 59,
  "stats": {
-  "count": 66,
-  "count_before_iqr": 67,
-  "median": 447500,
-  "mean": 469742,
-  "p25": 393750,
-  "p75": 572500,
+  "count": 65,
+  "count_before_iqr": 66,
+  "median": 450000,
+  "mean": 472354,
+  "p25": 395000,
+  "p75": 575000,
   "min": 275000,
   "max": 770000
  },
  "listings": [
+  {
+   "pid": 379781403,
+   "title": "타이틀리스트 GT2 드라이버 10도",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T10:12:01Z",
+   "url": "https://m.bunjang.co.kr/products/379781403",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 453777650,
    "title": "타이틀리스트 GT2 3번우드 미츠비시 1K 블루",
@@ -34,28 +45,6 @@
    "updated_at": "2026-12-18T10:55:23Z",
    "url": "https://m.bunjang.co.kr/products/453777650",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461526316,
-   "title": "타이틀리스트 GT2 5번우드",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T06:57:32Z",
-   "url": "https://m.bunjang.co.kr/products/461526316",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 379781403,
-   "title": "타이틀리스트 GT2 드라이버 10도",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T12:04:02Z",
-   "url": "https://m.bunjang.co.kr/products/379781403",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -816,5 +805,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:25:05+09:00"
+ "collected_at": "2026-12-20T06:24:10+09:00"
 }

@@ -4,23 +4,23 @@
   "자이언트 에스케이프"
  ],
  "search_totals": {
-  "자이언트 에스케이프": 10
+  "자이언트 에스케이프": 9
  },
- "fetched": 10,
- "unique": 10,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 9,
+ "unique": 9,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 420000,
-  "mean": 398889,
-  "p25": 325000,
-  "p75": 465000,
-  "min": 260000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 425000,
+  "mean": 416250,
+  "p25": 362500,
+  "p75": 472500,
+  "min": 300000,
   "max": 500000
  },
  "listings": [
@@ -31,7 +31,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T13:10:08Z",
    "url": "https://m.bunjang.co.kr/products/430666474",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -54,17 +54,6 @@
    "updated_at": "2026-12-15T11:24:43Z",
    "url": "https://m.bunjang.co.kr/products/449435200",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460402982,
-   "title": "자이언트 에스케이프 디스크 1 판대",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T14:27:38Z",
-   "url": "https://m.bunjang.co.kr/products/460402982",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -124,5 +113,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:25:05+09:00"
+ "collected_at": "2026-12-20T06:24:10+09:00"
 }

@@ -7,27 +7,38 @@
  ],
  "search_totals": {
   "14600K": 150,
-  "i5 14600K": 17,
-  "인텔 14600K": 122
+  "i5 14600K": 18,
+  "인텔 14600K": 123
  },
- "fetched": 257,
+ "fetched": 258,
  "unique": 144,
- "kept": 9,
- "used_for_stats": 8,
+ "kept": 10,
+ "used_for_stats": 9,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 135,
+ "dropped": 134,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 289400,
-  "mean": 332975,
-  "p25": 272500,
-  "p75": 410000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 292600,
+  "mean": 331533,
+  "p25": 275000,
+  "p75": 400000,
   "min": 255000,
   "max": 480000
  },
  "listings": [
+  {
+   "pid": 462390857,
+   "title": "인텔 i5-14600K와 기가바이트 Z790M AORUS ELITE AX ICE",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T02:46:21Z",
+   "url": "https://m.bunjang.co.kr/products/462390857",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458430014,
    "title": "인텔 i5-14600K CPU 팝니다",
@@ -131,5 +142,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:35:28+09:00"
+ "collected_at": "2026-12-20T05:36:37+09:00"
 }

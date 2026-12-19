@@ -6,24 +6,24 @@
  ],
  "search_totals": {
   "밀워키 임팩트": 13,
-  "밀워키 임팩트 드라이버": 4
+  "밀워키 임팩트 드라이버": 5
  },
- "fetched": 17,
+ "fetched": 18,
  "unique": 13,
- "kept": 9,
- "used_for_stats": 7,
+ "kept": 10,
+ "used_for_stats": 8,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 3,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 270000,
-  "mean": 217571,
-  "p25": 95000,
-  "p75": 290000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 275000,
+  "mean": 238500,
+  "p25": 123750,
+  "p75": 297500,
   "min": 78000,
-  "max": 300000
+  "max": 385000
  },
  "listings": [
   {
@@ -31,11 +31,24 @@
    "title": "밀워키 임팩트 밀워키 임팩본체",
    "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T11:56:11Z",
+   "updated_at": "2026-12-19T06:50:01Z",
    "url": "https://m.bunjang.co.kr/products/460875009",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 432353969,
+   "title": "새상품 밀워키 하이토크 임팩트 렌치",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T22:51:35Z",
+   "url": "https://m.bunjang.co.kr/products/432353969",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 451749999,
@@ -57,22 +70,22 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T05:45:16Z",
    "url": "https://m.bunjang.co.kr/products/461573599",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 432353969,
-   "title": "새상품 밀워키 하이토크 임팩트 렌치",
-   "price": 150000,
+   "pid": 447697373,
+   "title": "밀워키 M12 FPD2 임팩트 드라이버본체,배터리2개,충전기 포함 풀세트",
+   "price": 385000,
    "status": "SELLING",
-   "updated_at": "2026-12-05T08:16:14Z",
-   "url": "https://m.bunjang.co.kr/products/432353969",
-   "favorites": 3,
+   "updated_at": "2026-11-27T02:40:38Z",
+   "url": "https://m.bunjang.co.kr/products/447697373",
+   "favorites": 1,
    "tags": [
-    "미개봉/새것"
+    "배터리효율"
    ],
-   "condition": "미개봉/새제품"
+   "condition": "중고"
   },
   {
    "pid": 420399387,
@@ -132,5 +145,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:30:03+09:00"
+ "collected_at": "2026-12-20T06:28:58+09:00"
 }

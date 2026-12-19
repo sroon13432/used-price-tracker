@@ -8,11 +8,11 @@
  },
  "fetched": 120,
  "unique": 118,
- "kept": 26,
+ "kept": 27,
  "used_for_stats": 21,
- "excluded_new": 5,
+ "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 92,
+ "dropped": 91,
  "stats": {
   "count": 19,
   "count_before_iqr": 21,
@@ -24,6 +24,30 @@
   "max": 90000
  },
  "listings": [
+  {
+   "pid": 462573968,
+   "title": "[새상품/미개봉] 독일 호너 리틀레이디 미니 하모니카 (르메르 펜던트 동일)",
+   "price": 53000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T12:24:55Z",
+   "url": "https://m.bunjang.co.kr/products/462573968",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 457442664,
+   "title": "고전키티 하모니카 핑크",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T06:40:31Z",
+   "url": "https://m.bunjang.co.kr/products/457442664",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447279611,
    "title": "프로미스나인 2022 하모니카키링,포카 콘서트",
@@ -95,24 +119,13 @@
    "condition": "중고"
   },
   {
-   "pid": 457442664,
-   "title": "고전키티 하모니카 핑크",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T02:48:13Z",
-   "url": "https://m.bunjang.co.kr/products/457442664",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457747224,
    "title": "고전 키티 하모니카 레드",
    "price": 60000,
    "status": "SELLING",
    "updated_at": "2026-12-06T03:38:56Z",
    "url": "https://m.bunjang.co.kr/products/457747224",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -321,5 +334,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:54:55+09:00"
+ "collected_at": "2026-12-20T06:52:54+09:00"
 }

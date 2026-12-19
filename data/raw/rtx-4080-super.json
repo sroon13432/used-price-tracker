@@ -6,28 +6,39 @@
   "4080 super 그래픽카드"
  ],
  "search_totals": {
-  "RTX 4080 SUPER": 209,
+  "RTX 4080 SUPER": 210,
   "RTX 4080 슈퍼": 1,
-  "4080 super 그래픽카드": 2
+  "4080 super 그래픽카드": 3
  },
- "fetched": 111,
- "unique": 106,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 113,
+ "unique": 107,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 100,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1875000,
-  "mean": 1810167,
-  "p25": 1607500,
-  "p75": 2050250,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 1850000,
+  "mean": 1787286,
+  "p25": 1650000,
+  "p75": 2000000,
   "min": 1150000,
   "max": 2201000
  },
  "listings": [
+  {
+   "pid": 462548231,
+   "title": "msi rtx4080super 그래픽카드 판매합니다",
+   "price": 1650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T16:33:05Z",
+   "url": "https://m.bunjang.co.kr/products/462548231",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460343367,
    "title": "ZOTAC GAMING 지포스 RTX 4080 SUPER Trinity OC 16GB 화이트",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T11:27:29Z",
    "url": "https://m.bunjang.co.kr/products/460343367",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -97,5 +108,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:35:28+09:00"
+ "collected_at": "2026-12-20T05:36:37+09:00"
 }

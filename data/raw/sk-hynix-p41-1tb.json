@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "하이닉스 P41 1TB": 16,
-  "SK하이닉스 P41 1TB": 11
+  "SK하이닉스 P41 1TB": 12
  },
- "fetched": 27,
+ "fetched": 28,
  "unique": 16,
  "kept": 9,
  "used_for_stats": 9,
@@ -19,20 +19,44 @@
   "count": 9,
   "count_before_iqr": 9,
   "median": 270000,
-  "mean": 273222,
-  "p25": 245000,
+  "mean": 277667,
+  "p25": 257000,
   "p75": 297500,
-  "min": 230000,
+  "min": 240000,
   "max": 330000
  },
  "listings": [
   {
-   "pid": 462246974,
-   "title": "하이닉스 p41 1tb",
+   "pid": 462531601,
+   "title": "SK하이닉스 플래티넘 P41 NVMe SSD 1tb",
    "price": 270000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T12:26:03Z",
-   "url": "https://m.bunjang.co.kr/products/462246974",
+   "updated_at": "2026-12-19T10:20:47Z",
+   "url": "https://m.bunjang.co.kr/products/462531601",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461519506,
+   "title": "[정품] SK하이닉스 Platinum P41 1TB (M.2 NVMe) (건강상태 100% / 보증 29년까지)",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T08:27:25Z",
+   "url": "https://m.bunjang.co.kr/products/461519506",
+   "favorites": 1,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 462451445,
+   "title": "sk 하이닉스 p41 1tb ssd",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T06:17:03Z",
+   "url": "https://m.bunjang.co.kr/products/462451445",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -44,21 +68,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T02:14:43Z",
    "url": "https://m.bunjang.co.kr/products/461196188",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461519506,
-   "title": "[정품] SK하이닉스 Platinum P41 1TB (M.2 NVMe) (건강상태 100% / 보증 29년까지)",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:57:13Z",
-   "url": "https://m.bunjang.co.kr/products/461519506",
-   "favorites": 0,
-   "tags": [
-    "AS/보증"
-   ],
    "condition": "중고"
   },
   {
@@ -69,17 +80,6 @@
    "updated_at": "2026-12-17T02:26:15Z",
    "url": "https://m.bunjang.co.kr/products/456431954",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461801923,
-   "title": "SK 하이닉스 플래티넘 P41 1TB",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:54:01Z",
-   "url": "https://m.bunjang.co.kr/products/461801923",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -128,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:05:10+09:00"
+ "collected_at": "2026-12-20T06:04:54+09:00"
 }

@@ -6,11 +6,11 @@
   "라데온 9060"
  ],
  "search_totals": {
-  "RX 9060 XT": 218,
-  "9060xt": 238,
-  "라데온 9060": 12
+  "RX 9060 XT": 215,
+  "9060xt": 235,
+  "라데온 9060": 11
  },
- "fetched": 252,
+ "fetched": 251,
  "unique": 125,
  "kept": 14,
  "used_for_stats": 11,
@@ -18,16 +18,40 @@
  "excluded_variant": 0,
  "dropped": 111,
  "stats": {
-  "count": 11,
+  "count": 10,
   "count_before_iqr": 11,
   "median": 720000,
-  "mean": 665455,
-  "p25": 530000,
-  "p75": 750000,
-  "min": 450000,
+  "mean": 703000,
+  "p25": 650000,
+  "p75": 752500,
+  "min": 530000,
   "max": 830000
  },
  "listings": [
+  {
+   "pid": 396537784,
+   "title": "Sapphire Pure 9060xt 16g",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T00:35:19Z",
+   "url": "https://m.bunjang.co.kr/products/396537784",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442617124,
+   "title": "SAPPHIER PURE RX9060XT OC 16GB 화이트 미개봉 팝니다.",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T23:50:41Z",
+   "url": "https://m.bunjang.co.kr/products/442617124",
+   "favorites": 12,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 462325662,
    "title": "9060 XT 16GB ASUS DUAL",
@@ -46,33 +70,9 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T13:59:10Z",
    "url": "https://m.bunjang.co.kr/products/446675091",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [
     "직거래",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 453935263,
-   "title": "ASRock 라데온 RX 9060 XT 그래픽카드",
-   "price": 490000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:12:28Z",
-   "url": "https://m.bunjang.co.kr/products/453935263",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442617124,
-   "title": "SAPPHIER PURE RX9060XT OC 16GB 화이트 미개봉 팝니다.",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T23:10:16Z",
-   "url": "https://m.bunjang.co.kr/products/442617124",
-   "favorites": 11,
-   "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
@@ -190,5 +190,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:50:15+09:00"
+ "collected_at": "2026-12-20T05:50:33+09:00"
 }

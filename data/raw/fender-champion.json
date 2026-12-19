@@ -10,22 +10,35 @@
  },
  "fetched": 18,
  "unique": 12,
- "kept": 10,
- "used_for_stats": 9,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 3,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 160000,
-  "mean": 166500,
-  "p25": 115000,
-  "p75": 226500,
-  "min": 61500,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 165000,
+  "mean": 179625,
+  "p25": 146250,
+  "p75": 250250,
+  "min": 85000,
   "max": 274000
  },
  "listings": [
+  {
+   "pid": 460984225,
+   "title": "레고 스피드챔피언 77264 재규어 F-타입 & 랜드로버 디펜더 새상품",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T23:58:59Z",
+   "url": "https://m.bunjang.co.kr/products/460984225",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 338885724,
    "title": "펜더 일렉기타 앰프 25와트 CHAMPION II 25",
@@ -34,17 +47,6 @@
    "updated_at": "2026-12-18T02:56:56Z",
    "url": "https://m.bunjang.co.kr/products/338885724",
    "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458817351,
-   "title": "레고 스피드 챔피언 77264 재규어 F-타입 & 랜드로버 디펜더 클래식",
-   "price": 61500,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T14:45:42Z",
-   "url": "https://m.bunjang.co.kr/products/458817351",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -69,19 +71,6 @@
    "favorites": 22,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 460984225,
-   "title": "레고 스피드챔피언 77264 재규어 F-타입 & 랜드로버 디펜더 새상품",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T02:20:45Z",
-   "url": "https://m.bunjang.co.kr/products/460984225",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 452393399,
@@ -139,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:30:03+09:00"
+ "collected_at": "2026-12-20T06:28:58+09:00"
 }

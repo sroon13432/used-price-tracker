@@ -4,26 +4,37 @@
   "아디다스 트렉탑"
  ],
  "search_totals": {
-  "아디다스 트렉탑": 144
+  "아디다스 트렉탑": 146
  },
- "fetched": 108,
- "unique": 107,
- "kept": 44,
- "used_for_stats": 40,
+ "fetched": 120,
+ "unique": 119,
+ "kept": 45,
+ "used_for_stats": 41,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 63,
+ "dropped": 74,
  "stats": {
-  "count": 40,
-  "count_before_iqr": 40,
-  "median": 63500,
-  "mean": 64848,
+  "count": 41,
+  "count_before_iqr": 41,
+  "median": 60000,
+  "mean": 63851,
   "p25": 45000,
-  "p75": 80000,
+  "p75": 77500,
   "min": 40000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 409509754,
+   "title": "아디다스 빨간색 삼선 트랙탑",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T11:05:56Z",
+   "url": "https://m.bunjang.co.kr/products/409509754",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 329733602,
    "title": "95)아디다스 삼선 트레이닝 트렉탑 져지자켓",
@@ -143,6 +154,17 @@
    "status": "SELLING",
    "updated_at": "2026-11-25T11:00:45Z",
    "url": "https://m.bunjang.co.kr/products/452155049",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439256048,
+   "title": "아디다스 그레이 클롭 트렉탑 져지 s",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-11-18T03:55:37Z",
+   "url": "https://m.bunjang.co.kr/products/439256048",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -506,18 +528,7 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 377084152,
-   "title": "오리지날 아디다스 와플 베켄바우어 트렉탑져지",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2025-12-19T11:32:17Z",
-   "url": "https://m.bunjang.co.kr/products/377084152",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:59:53+09:00"
+ "collected_at": "2026-12-20T06:52:54+09:00"
 }

@@ -5,25 +5,25 @@
   "니콘 AF-S 35mm F1.8"
  ],
  "search_totals": {
-  "니콘 35 1.8": 70,
-  "니콘 AF-S 35mm F1.8": 13
+  "니콘 35 1.8": 71,
+  "니콘 AF-S 35mm F1.8": 14
  },
- "fetched": 83,
- "unique": 70,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 85,
+ "unique": 71,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 65,
  "stats": {
   "count": 5,
+  "count_before_iqr": 6,
   "median": 153000,
-  "mean": 180000,
-  "p25": 140000,
-  "p75": 300000,
+  "mean": 154000,
+  "p25": 145000,
+  "p75": 163500,
   "min": 140000,
-  "max": 300000,
-  "small_sample": true
+  "max": 170000
  },
  "listings": [
   {
@@ -31,8 +31,19 @@
    "title": "니콘 DX 포맷용 35mm F1.8G 단렌즈",
    "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T23:06:46Z",
+   "updated_at": "2026-12-19T21:44:20Z",
    "url": "https://m.bunjang.co.kr/products/460953972",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462471238,
+   "title": "니콘 D60 + 니콘 AF-S DX Nikkor 35mm F1.8G 렌즈 일괄판매",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T07:18:37Z",
+   "url": "https://m.bunjang.co.kr/products/462471238",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:59:53+09:00"
+ "collected_at": "2026-12-20T06:52:54+09:00"
 }

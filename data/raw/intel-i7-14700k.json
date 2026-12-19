@@ -7,35 +7,57 @@
  ],
  "search_totals": {
   "14700K": 159,
-  "i7 14700K": 32,
-  "인텔 14700K": 129
+  "i7 14700K": 33,
+  "인텔 14700K": 128
  },
- "fetched": 272,
+ "fetched": 273,
  "unique": 153,
- "kept": 12,
- "used_for_stats": 9,
+ "kept": 13,
+ "used_for_stats": 10,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 141,
+ "dropped": 140,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 500000,
-  "mean": 514056,
-  "p25": 428250,
-  "p75": 610000,
-  "min": 420000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 495000,
+  "mean": 512650,
+  "p25": 434650,
+  "p75": 605000,
+  "min": 420300,
   "max": 650000
  },
  "listings": [
   {
-   "pid": 447256618,
-   "title": "인텔 코어 i7 14700K CPU",
-   "price": 420000,
+   "pid": 462482820,
+   "title": "i7 14700kf + MSI B760M",
+   "price": 490000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T23:52:39Z",
-   "url": "https://m.bunjang.co.kr/products/447256618",
-   "favorites": 4,
+   "updated_at": "2026-12-19T07:55:01Z",
+   "url": "https://m.bunjang.co.kr/products/462482820",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462399178,
+   "title": "Intel Core i7 14700KF",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T03:17:01Z",
+   "url": "https://m.bunjang.co.kr/products/462399178",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455306306,
+   "title": "인텔 i7-14700kf cpu + z790 보드셋",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T01:54:31Z",
+   "url": "https://m.bunjang.co.kr/products/455306306",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -47,17 +69,6 @@
    "updated_at": "2026-12-17T01:22:08Z",
    "url": "https://m.bunjang.co.kr/products/439635918",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455306306,
-   "title": "인텔 i7-14700kf cpu + z790 보드셋",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:20:32Z",
-   "url": "https://m.bunjang.co.kr/products/455306306",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -172,5 +183,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:35:28+09:00"
+ "collected_at": "2026-12-20T05:36:37+09:00"
 }

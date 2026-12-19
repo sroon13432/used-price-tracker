@@ -4,26 +4,37 @@
   "전자드럼"
  ],
  "search_totals": {
-  "전자드럼": 170
+  "전자드럼": 169
  },
  "fetched": 120,
  "unique": 119,
- "kept": 50,
- "used_for_stats": 47,
+ "kept": 49,
+ "used_for_stats": 46,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 69,
+ "dropped": 70,
  "stats": {
-  "count": 47,
-  "count_before_iqr": 47,
-  "median": 450000,
-  "mean": 531872,
-  "p25": 250000,
-  "p75": 730000,
+  "count": 46,
+  "count_before_iqr": 46,
+  "median": 454500,
+  "mean": 538543,
+  "p25": 287500,
+  "p75": 735000,
   "min": 120000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 415913268,
+   "title": "토노 전자드럼 세트",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T21:29:18Z",
+   "url": "https://m.bunjang.co.kr/products/415913268",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461857193,
    "title": "칼스브로 전자드럼310",
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T06:19:21Z",
    "url": "https://m.bunjang.co.kr/products/462144018",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -122,7 +133,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T02:00:06Z",
    "url": "https://m.bunjang.co.kr/products/457251741",
-   "favorites": 10,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -155,7 +166,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T02:07:24Z",
    "url": "https://m.bunjang.co.kr/products/239469530",
-   "favorites": 20,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -184,17 +195,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 415913268,
-   "title": "토노 전자드럼 세트",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T14:06:19Z",
-   "url": "https://m.bunjang.co.kr/products/415913268",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 349583722,
    "title": "HXW 아바타 A31 올 메쉬 전자드럼",
    "price": 1000000,
@@ -217,17 +217,6 @@
    "condition": "중고"
   },
   {
-   "pid": 456543242,
-   "title": "비토닉스 TG-53 전자드럼 풀세트(초보자연습)",
-   "price": 225000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T07:31:55Z",
-   "url": "https://m.bunjang.co.kr/products/456543242",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 430518660,
    "title": "알레시스 전자드럼 TURBO MAX",
    "price": 399000,
@@ -245,7 +234,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T05:27:25Z",
    "url": "https://m.bunjang.co.kr/products/453702400",
-   "favorites": 22,
+   "favorites": 24,
    "tags": [],
    "condition": "중고"
   },
@@ -413,7 +402,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-19T02:43:32Z",
    "url": "https://m.bunjang.co.kr/products/432954494",
-   "favorites": 57,
+   "favorites": 58,
    "tags": [],
    "condition": "중고"
   },
@@ -589,5 +578,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:44:58+09:00"
+ "collected_at": "2026-12-20T06:43:19+09:00"
 }

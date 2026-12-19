@@ -6,26 +6,51 @@
  ],
  "search_totals": {
   "린클": 85,
-  "린클 음식물처리기": 15
+  "린클 음식물처리기": 16
  },
- "fetched": 100,
+ "fetched": 101,
  "unique": 83,
  "kept": 19,
- "used_for_stats": 16,
- "excluded_new": 3,
+ "used_for_stats": 15,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 64,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 360000,
-  "mean": 383688,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 370000,
+  "mean": 395933,
   "p25": 220000,
-  "p75": 517500,
+  "p75": 550000,
   "min": 159000,
   "max": 790000
  },
  "listings": [
+  {
+   "pid": 462562432,
+   "title": "린클 음식물처리기 그래비티W 미개봉 새제품 급처",
+   "price": 560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T11:53:10Z",
+   "url": "https://m.bunjang.co.kr/products/462562432",
+   "favorites": 0,
+   "tags": [
+    "급처",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 378086000,
+   "title": "GREEN CLUBS 그린클럽 빈티지 다운 후드 패딩 자켓",
+   "price": 159000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T21:43:26Z",
+   "url": "https://m.bunjang.co.kr/products/378086000",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 225376429,
    "title": "게이밍컴퓨터 풀세트 린클 롤 발로란트 배그 서든",
@@ -33,7 +58,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T06:39:20Z",
    "url": "https://m.bunjang.co.kr/products/225376429",
-   "favorites": 293,
+   "favorites": 294,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +70,6 @@
    "updated_at": "2026-12-11T08:48:12Z",
    "url": "https://m.bunjang.co.kr/products/447397626",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458828857,
-   "title": "린클",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T23:56:04Z",
-   "url": "https://m.bunjang.co.kr/products/458828857",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -198,17 +212,6 @@
    "condition": "중고"
   },
   {
-   "pid": 378086000,
-   "title": "GREEN CLUBS 그린클럽 빈티지 다운 후드 패딩 자켓",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-03-22T20:41:02Z",
-   "url": "https://m.bunjang.co.kr/products/378086000",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 394846960,
    "title": "린클 음식물처리기",
    "price": 550000,
@@ -244,5 +247,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:15:07+09:00"
+ "collected_at": "2026-12-20T06:14:36+09:00"
 }

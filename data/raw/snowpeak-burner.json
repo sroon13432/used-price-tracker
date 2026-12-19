@@ -5,27 +5,38 @@
   "스노우피크 가스버너"
  ],
  "search_totals": {
-  "스노우피크 버너": 13,
+  "스노우피크 버너": 14,
   "스노우피크 가스버너": 1
  },
- "fetched": 14,
- "unique": 13,
- "kept": 8,
- "used_for_stats": 7,
+ "fetched": 15,
+ "unique": 14,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 150000,
-  "mean": 127571,
-  "p25": 81000,
-  "p75": 175000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 122500,
+  "mean": 122625,
+  "p25": 82750,
+  "p75": 173750,
   "min": 47000,
   "max": 175000
  },
  "listings": [
+  {
+   "pid": 462453893,
+   "title": "스노우피크 플랫버너",
+   "price": 88000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T06:25:07Z",
+   "url": "https://m.bunjang.co.kr/products/462453893",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 399427854,
    "title": "스노우피크 플랫버너 / 양산고무신 가방 팔아요~",
@@ -117,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:25:05+09:00"
+ "collected_at": "2026-12-20T06:24:10+09:00"
 }

@@ -5,27 +5,38 @@
   "삼성 C27F390 커브드"
  ],
  "search_totals": {
-  "삼성 C27F390": 3,
+  "삼성 C27F390": 4,
   "삼성 C27F390 커브드": 1
  },
- "fetched": 4,
- "unique": 3,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 5,
+ "unique": 4,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 1,
-  "median": 60000,
-  "mean": 60000,
+  "count": 2,
+  "median": 67500,
+  "mean": 67500,
   "p25": 60000,
-  "p75": 60000,
+  "p75": 75000,
   "min": 60000,
-  "max": 60000,
+  "max": 75000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462594607,
+   "title": "삼성 c27f390 27인치 모니터 2대",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T13:22:40Z",
+   "url": "https://m.bunjang.co.kr/products/462594607",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 425143254,
    "title": "삼성 커브드 모니터 27인치(C27F390FHK)",
@@ -38,5 +49,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:30:03+09:00"
+ "collected_at": "2026-12-20T06:28:58+09:00"
 }

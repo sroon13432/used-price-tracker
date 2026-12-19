@@ -5,35 +5,46 @@
   "후지필름 X-E4"
  ],
  "search_totals": {
-  "후지 X-E4": 102,
-  "후지필름 X-E4": 102
+  "후지 X-E4": 104,
+  "후지필름 X-E4": 104
  },
- "fetched": 204,
- "unique": 102,
+ "fetched": 208,
+ "unique": 104,
  "kept": 13,
  "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 91,
  "stats": {
   "count": 13,
   "count_before_iqr": 13,
   "median": 1100000,
-  "mean": 1124615,
+  "mean": 1116923,
   "p25": 1050000,
-  "p75": 1240000,
+  "p75": 1215000,
   "min": 870000,
-  "max": 1300000
+  "max": 1270000
  },
  "listings": [
   {
    "pid": 460976328,
    "title": "후지필름 xe4 27mm렌즈킷",
-   "price": 1300000,
+   "price": 1200000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T15:09:56Z",
+   "updated_at": "2026-12-19T16:01:34Z",
    "url": "https://m.bunjang.co.kr/products/460976328",
-   "favorites": 6,
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448772593,
+   "title": "후지필름 X-E4 바디",
+   "price": 870000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T12:27:21Z",
+   "url": "https://m.bunjang.co.kr/products/448772593",
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T02:45:54Z",
    "url": "https://m.bunjang.co.kr/products/460989317",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -71,17 +82,6 @@
     "풀박스",
     "박스있음"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 448772593,
-   "title": "후지필름 X-E4 바디",
-   "price": 870000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T13:29:39Z",
-   "url": "https://m.bunjang.co.kr/products/448772593",
-   "favorites": 11,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -176,5 +176,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:10:08+09:00"
+ "collected_at": "2026-12-20T06:09:42+09:00"
 }

@@ -4,26 +4,48 @@
   "삼성 전자레인지"
  ],
  "search_totals": {
-  "삼성 전자레인지": 34
+  "삼성 전자레인지": 36
  },
- "fetched": 34,
- "unique": 34,
- "kept": 24,
- "used_for_stats": 23,
+ "fetched": 36,
+ "unique": 36,
+ "kept": 26,
+ "used_for_stats": 25,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 23,
+  "count": 22,
+  "count_before_iqr": 25,
   "median": 52450,
-  "mean": 65790,
+  "mean": 65491,
   "p25": 50000,
-  "p75": 85750,
+  "p75": 85250,
   "min": 40000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 462614713,
+   "title": "삼성전자 MS23K3523AK 전자레인지 블랙",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T15:05:20Z",
+   "url": "https://m.bunjang.co.kr/products/462614713",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462410139,
+   "title": "삼성전자 전자레인지 RE-C2345",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T03:56:18Z",
+   "url": "https://m.bunjang.co.kr/products/462410139",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 441166631,
    "title": "삼성 옛날 전자렌지 97년 캡틴큐 전자레인지",
@@ -296,5 +318,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:15:07+09:00"
+ "collected_at": "2026-12-20T06:14:36+09:00"
 }

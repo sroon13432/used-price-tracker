@@ -4,26 +4,37 @@
   "로보락 S8"
  ],
  "search_totals": {
-  "로보락 S8": 51
+  "로보락 S8": 54
  },
- "fetched": 51,
- "unique": 51,
- "kept": 9,
- "used_for_stats": 8,
+ "fetched": 54,
+ "unique": 54,
+ "kept": 10,
+ "used_for_stats": 9,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 42,
+ "dropped": 44,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 525000,
-  "mean": 552500,
-  "p25": 400000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 450000,
+  "mean": 513333,
+  "p25": 335000,
   "p75": 750000,
-  "min": 270000,
+  "min": 200000,
   "max": 800000
  },
  "listings": [
+  {
+   "pid": 462506836,
+   "title": "로보락 s8 PIus",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T09:12:12Z",
+   "url": "https://m.bunjang.co.kr/products/462506836",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459009907,
    "title": "로보락 S8 PLUS",
@@ -126,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:15:07+09:00"
+ "collected_at": "2026-12-20T06:14:36+09:00"
 }

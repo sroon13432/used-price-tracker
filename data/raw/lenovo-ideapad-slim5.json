@@ -10,15 +10,15 @@
  },
  "fetched": 65,
  "unique": 33,
- "kept": 4,
- "used_for_stats": 4,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 28,
  "stats": {
-  "count": 4,
-  "median": 750000,
-  "mean": 745000,
+  "count": 5,
+  "median": 700000,
+  "mean": 716000,
   "p25": 600000,
   "p75": 880000,
   "min": 600000,
@@ -27,13 +27,24 @@
  },
  "listings": [
   {
+   "pid": 462659338,
+   "title": "레노버 아이디어패드 슬림5 16gb",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T19:01:28Z",
+   "url": "https://m.bunjang.co.kr/products/462659338",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 441099206,
    "title": "레노버 아이디어패드 슬림5x 14Q8X9 83HL000PKR",
    "price": 880000,
    "status": "SELLING",
    "updated_at": "2026-12-08T14:50:38Z",
    "url": "https://m.bunjang.co.kr/products/441099206",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -71,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:05:10+09:00"
+ "collected_at": "2026-12-20T06:04:54+09:00"
 }

@@ -5,27 +5,38 @@
   "소니 WH-1000XM3"
  ],
  "search_totals": {
-  "소니 XM3": 38,
-  "소니 WH-1000XM3": 17
+  "소니 XM3": 39,
+  "소니 WH-1000XM3": 18
  },
- "fetched": 55,
- "unique": 37,
- "kept": 28,
- "used_for_stats": 28,
+ "fetched": 57,
+ "unique": 38,
+ "kept": 29,
+ "used_for_stats": 29,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 9,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 28,
+  "count": 28,
+  "count_before_iqr": 29,
   "median": 80000,
-  "mean": 85556,
+  "mean": 85179,
   "p25": 60000,
   "p75": 100000,
   "min": 50000,
   "max": 159000
  },
  "listings": [
+  {
+   "pid": 462518815,
+   "title": "소니 WH-1000XM3",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T09:44:46Z",
+   "url": "https://m.bunjang.co.kr/products/462518815",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462281935,
    "title": "소니 WH-1000XM3+엔커 스페이스원 Q45 노이즈캔슬링",
@@ -347,5 +358,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:35:02+09:00"
+ "collected_at": "2026-12-20T06:33:45+09:00"
 }

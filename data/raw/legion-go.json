@@ -6,22 +6,22 @@
   "리전고"
  ],
  "search_totals": {
-  "레노버 리전 고": 18,
-  "Legion Go": 8,
-  "리전고": 112
+  "레노버 리전 고": 21,
+  "Legion Go": 10,
+  "리전고": 117
  },
- "fetched": 136,
- "unique": 114,
- "kept": 19,
- "used_for_stats": 19,
+ "fetched": 148,
+ "unique": 122,
+ "kept": 21,
+ "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 95,
+ "dropped": 101,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
-  "median": 650000,
-  "mean": 637368,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 600000,
+  "mean": 620952,
   "p25": 500000,
   "p75": 750000,
   "min": 250000,
@@ -29,13 +29,35 @@
  },
  "listings": [
   {
+   "pid": 462539354,
+   "title": "레노버 Legion Go S 512GB 스팀OS 화이트 판매합니다 (S급)",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T10:45:31Z",
+   "url": "https://m.bunjang.co.kr/products/462539354",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462365351,
+   "title": "S급 레노버 리전고 512gb UMPC 국내정발",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T01:01:31Z",
+   "url": "https://m.bunjang.co.kr/products/462365351",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459281782,
    "title": "리전고 1세대 z1 extreme 프로세서 한국 정발품. umpc",
    "price": 510000,
    "status": "SELLING",
    "updated_at": "2026-12-18T06:57:41Z",
    "url": "https://m.bunjang.co.kr/products/459281782",
-   "favorites": 17,
+   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -95,17 +117,6 @@
    "condition": "중고"
   },
   {
-   "pid": 441001282,
-   "title": "벤츠 GLE W166 후기형 LED 인텔리전트 중고 헤드라이트 조수석 A+",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T22:14:55Z",
-   "url": "https://m.bunjang.co.kr/products/441001282",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 435118459,
    "title": "벤츠 E클래스 W207 C207 A207 후기형 LED 인텔리전트 중고 헤드라이트 운전석 A",
    "price": 900000,
@@ -134,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T10:23:44Z",
    "url": "https://m.bunjang.co.kr/products/453991096",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -146,6 +157,17 @@
    "updated_at": "2026-11-04T06:57:40Z",
    "url": "https://m.bunjang.co.kr/products/445721404",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 215097242,
+   "title": "벤츠 GLC W253 인텔리전트 고사양 풀LED 중고 조수석 헤드라이트",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-10-12T01:07:52Z",
+   "url": "https://m.bunjang.co.kr/products/215097242",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -241,5 +263,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:50:15+09:00"
+ "collected_at": "2026-12-20T05:50:33+09:00"
 }

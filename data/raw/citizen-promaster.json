@@ -4,22 +4,22 @@
   "시티즌 프로마스터"
  ],
  "search_totals": {
-  "시티즌 프로마스터": 33
+  "시티즌 프로마스터": 32
  },
- "fetched": 33,
- "unique": 33,
- "kept": 23,
- "used_for_stats": 22,
+ "fetched": 32,
+ "unique": 32,
+ "kept": 22,
+ "used_for_stats": 21,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
-  "median": 310000,
-  "mean": 314850,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 309000,
+  "mean": 313462,
   "p25": 235000,
-  "p75": 367275,
+  "p75": 374850,
   "min": 140000,
   "max": 480000
  },
@@ -29,10 +29,24 @@
    "title": "시티즌 에코드라이브 프로마스터 다이버워치 CA0711-80H",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T15:53:01Z",
+   "updated_at": "2026-12-19T15:12:50Z",
    "url": "https://m.bunjang.co.kr/products/394103152",
    "favorites": 42,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462586215,
+   "title": "시티즌 프로마스터 NY0040 흑복어 (제치브슬 제외 풀박스)",
+   "price": 309000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T12:59:08Z",
+   "url": "https://m.bunjang.co.kr/products/462586215",
+   "favorites": 3,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
    "condition": "중고"
   },
   {
@@ -42,29 +56,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T14:14:47Z",
    "url": "https://m.bunjang.co.kr/products/450065494",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462112406,
-   "title": "시티즌 프로마스터 미니복어 EO2021-05L 블루 풀구성 + 롱아일랜드 브레이슬릿",
-   "price": 353000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T04:05:56Z",
-   "url": "https://m.bunjang.co.kr/products/462112406",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462002940,
-   "title": "시티즌 에코드라이브 프로마스터 다이버 신형(BN-0265)",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T14:01:07Z",
-   "url": "https://m.bunjang.co.kr/products/462002940",
-   "favorites": 1,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -108,7 +100,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T08:30:23Z",
    "url": "https://m.bunjang.co.kr/products/448926755",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [
     "미개봉/새것"
    ],
@@ -121,7 +113,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T04:57:57Z",
    "url": "https://m.bunjang.co.kr/products/460635036",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -282,5 +274,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:49:55+09:00"
+ "collected_at": "2026-12-20T06:43:19+09:00"
 }

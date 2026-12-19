@@ -6,39 +6,28 @@
   "비스포크 에어드레서"
  ],
  "search_totals": {
-  "삼성 에어드레서": 47,
-  "에어드레서": 67,
+  "삼성 에어드레서": 46,
+  "에어드레서": 66,
   "비스포크 에어드레서": 15
  },
- "fetched": 129,
- "unique": 67,
- "kept": 37,
- "used_for_stats": 33,
+ "fetched": 127,
+ "unique": 66,
+ "kept": 36,
+ "used_for_stats": 32,
  "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 30,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 33,
-  "median": 600000,
-  "mean": 590403,
+  "count": 30,
+  "count_before_iqr": 32,
+  "median": 608750,
+  "mean": 595083,
   "p25": 450000,
   "p75": 750000,
-  "min": 200000,
+  "min": 220000,
   "max": 1200000
  },
  "listings": [
-  {
-   "pid": 461900972,
-   "title": "삼성 에어드레서 DF60R8300WB",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:46:07Z",
-   "url": "https://m.bunjang.co.kr/products/461900972",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 460064777,
    "title": "삼성 비스포크 AI 에어드레서 DF18CB8600DR / 26년 1월 구매 / 원효로4가 직거래만",
@@ -68,7 +57,7 @@
   {
    "pid": 443698267,
    "title": "삼성 비스포크 에어드레서 DF60A8100HG",
-   "price": 500000,
+   "price": 450000,
    "status": "SELLING",
    "updated_at": "2026-12-09T16:34:46Z",
    "url": "https://m.bunjang.co.kr/products/443698267",
@@ -391,7 +380,7 @@
   {
    "pid": 232665508,
    "title": "삼성 에어드레서",
-   "price": 500000,
+   "price": 300000,
    "status": "SELLING",
    "updated_at": "2026-02-03T02:22:15Z",
    "url": "https://m.bunjang.co.kr/products/232665508",
@@ -446,5 +435,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:55:13+09:00"
+ "collected_at": "2026-12-20T05:55:20+09:00"
 }

@@ -4,26 +4,37 @@
   "캣타워"
  ],
  "search_totals": {
-  "캣타워": 188
+  "캣타워": 189
  },
  "fetched": 120,
  "unique": 120,
- "kept": 40,
- "used_for_stats": 35,
+ "kept": 41,
+ "used_for_stats": 36,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 80,
+ "dropped": 79,
  "stats": {
-  "count": 33,
-  "count_before_iqr": 35,
-  "median": 60000,
-  "mean": 101848,
+  "count": 34,
+  "count_before_iqr": 36,
+  "median": 62500,
+  "mean": 101206,
   "p25": 59000,
-  "p75": 130000,
+  "p75": 120000,
   "min": 50000,
   "max": 280000
  },
  "listings": [
+  {
+   "pid": 462362979,
+   "title": "가또 블랑코 캣타워 싸게 판매합니다.",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T00:50:21Z",
+   "url": "https://m.bunjang.co.kr/products/462362979",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 421610401,
    "title": "누키스트 고양이 원목캣타워 비스캣타워",
@@ -477,5 +488,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:30:03+09:00"
+ "collected_at": "2026-12-20T06:28:58+09:00"
 }

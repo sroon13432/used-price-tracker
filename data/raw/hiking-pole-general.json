@@ -8,22 +8,35 @@
  },
  "fetched": 120,
  "unique": 118,
- "kept": 31,
- "used_for_stats": 25,
- "excluded_new": 6,
+ "kept": 29,
+ "used_for_stats": 24,
+ "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 87,
+ "dropped": 89,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 25,
-  "median": 60000,
-  "mean": 64174,
+  "count": 22,
+  "count_before_iqr": 24,
+  "median": 63000,
+  "mean": 64364,
   "p25": 50000,
-  "p75": 70000,
+  "p75": 71250,
   "min": 50000,
   "max": 100000
  },
  "listings": [
+  {
+   "pid": 369674368,
+   "title": "[새상품/무료배송] 카본 5단 등산스틱 히르크스 카본스틱 2개 1세트",
+   "price": 118000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T22:36:18Z",
+   "url": "https://m.bunjang.co.kr/products/369674368",
+   "favorites": 12,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 439830189,
    "title": "(미개봉) 토이스토리 접이식스툴 + 트레킹스틱 (등산스틱)",
@@ -49,30 +62,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 369674368,
-   "title": "[새상품/무료배송] 카본 5단 등산스틱 히르크스 카본스틱 2개 1세트",
-   "price": 118000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T23:12:56Z",
-   "url": "https://m.bunjang.co.kr/products/369674368",
-   "favorites": 12,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460380066,
-   "title": "스텐 피켈형 등산스틱",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T13:15:00Z",
-   "url": "https://m.bunjang.co.kr/products/460380066",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 459583849,
@@ -169,19 +158,6 @@
    "status": "SELLING",
    "updated_at": "2026-10-22T05:53:59Z",
    "url": "https://m.bunjang.co.kr/products/419632367",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 386782396,
-   "title": "등산 스틱 블랙/브라운3단접이식 새상품 2개세트",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-10-14T00:49:25Z",
-   "url": "https://m.bunjang.co.kr/products/386782396",
    "favorites": 3,
    "tags": [
     "미개봉/새것"
@@ -380,5 +356,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:54:55+09:00"
+ "collected_at": "2026-12-20T06:48:06+09:00"
 }

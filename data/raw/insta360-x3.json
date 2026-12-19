@@ -8,26 +8,37 @@
  "search_totals": {
   "인스타360 X3": 136,
   "Insta360 X3": 136,
-  "X3 액션캠": 72
+  "X3 액션캠": 73
  },
- "fetched": 312,
- "unique": 149,
- "kept": 48,
- "used_for_stats": 43,
+ "fetched": 313,
+ "unique": 148,
+ "kept": 49,
+ "used_for_stats": 44,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 101,
+ "dropped": 99,
  "stats": {
-  "count": 43,
-  "count_before_iqr": 43,
-  "median": 270000,
-  "mean": 295274,
-  "p25": 199800,
-  "p75": 410000,
+  "count": 44,
+  "count_before_iqr": 44,
+  "median": 265500,
+  "mean": 294245,
+  "p25": 199850,
+  "p75": 407500,
   "min": 90000,
   "max": 550000
  },
  "listings": [
+  {
+   "pid": 462444056,
+   "title": "인스타360 X3 (insta X3 360) 액션캠",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T05:52:59Z",
+   "url": "https://m.bunjang.co.kr/products/462444056",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461036310,
    "title": "인스타360 x3 팝니다",
@@ -56,7 +67,7 @@
   {
    "pid": 456458203,
    "title": "Insta360 인스타360 pro mic 프로마이크 ( 1TX+1RX)",
-   "price": 259000,
+   "price": 249000,
    "status": "SELLING",
    "updated_at": "2026-12-16T17:54:25Z",
    "url": "https://m.bunjang.co.kr/products/456458203",
@@ -188,7 +199,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T15:25:15Z",
    "url": "https://m.bunjang.co.kr/products/458431459",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "급처"
    ],
@@ -579,5 +590,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:50:15+09:00"
+ "collected_at": "2026-12-20T05:50:33+09:00"
 }

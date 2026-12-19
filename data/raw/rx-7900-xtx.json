@@ -6,24 +6,39 @@
   "라데온 7900xtx"
  ],
  "search_totals": {
-  "RX 7900 XTX": 4,
+  "RX 7900 XTX": 5,
   "7900 XTX 그래픽카드": 1,
   "라데온 7900xtx": 1
  },
- "fetched": 6,
- "unique": 4,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 7,
+ "unique": 5,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 1490000,
+  "mean": 1490000,
+  "p25": 1490000,
+  "p75": 1490000,
+  "min": 1490000,
+  "max": 1490000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-19T05:35:28+09:00"
+ "listings": [
+  {
+   "pid": 462429181,
+   "title": "RX 7900xtx 24GB",
+   "price": 1490000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T05:03:42Z",
+   "url": "https://m.bunjang.co.kr/products/462429181",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-20T05:36:37+09:00"
 }

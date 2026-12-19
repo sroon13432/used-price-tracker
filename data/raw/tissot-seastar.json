@@ -4,26 +4,39 @@
   "티쏘 씨스타"
  ],
  "search_totals": {
-  "티쏘 씨스타": 58
+  "티쏘 씨스타": 57
  },
- "fetched": 58,
- "unique": 58,
- "kept": 47,
- "used_for_stats": 46,
+ "fetched": 57,
+ "unique": 57,
+ "kept": 46,
+ "used_for_stats": 45,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 46,
-  "count_before_iqr": 46,
+  "count": 45,
+  "count_before_iqr": 45,
   "median": 400000,
-  "mean": 426513,
+  "mean": 427769,
   "p25": 299900,
-  "p75": 565000,
+  "p75": 570000,
   "min": 180000,
   "max": 760000
  },
  "listings": [
+  {
+   "pid": 433284579,
+   "title": "티쏘 씨스타 2000 급처 합니다",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T22:32:54Z",
+   "url": "https://m.bunjang.co.kr/products/433284579",
+   "favorites": 19,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 443813943,
    "title": "티쏘 씨스타 1000 오토매틱 블루 시계 T066.407.17.047.00",
@@ -33,30 +46,6 @@
    "url": "https://m.bunjang.co.kr/products/443813943",
    "favorites": 10,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461050172,
-   "title": "티쏘 씨스타 1000 크로노그래프 블루 메탈 시계",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:18:35Z",
-   "url": "https://m.bunjang.co.kr/products/461050172",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433284579,
-   "title": "티쏘 씨스타 2000 급처 합니다",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T17:01:09Z",
-   "url": "https://m.bunjang.co.kr/products/433284579",
-   "favorites": 19,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -145,7 +134,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T08:04:12Z",
    "url": "https://m.bunjang.co.kr/products/459887756",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -551,5 +540,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:49:55+09:00"
+ "collected_at": "2026-12-20T06:43:19+09:00"
 }

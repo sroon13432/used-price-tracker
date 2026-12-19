@@ -6,24 +6,37 @@
  "search_totals": {
   "버켄스탁 아리조나": 129
  },
- "fetched": 113,
- "unique": 113,
- "kept": 62,
- "used_for_stats": 48,
- "excluded_new": 14,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 64,
+ "used_for_stats": 49,
+ "excluded_new": 15,
  "excluded_variant": 0,
- "dropped": 51,
+ "dropped": 56,
  "stats": {
-  "count": 48,
-  "count_before_iqr": 48,
-  "median": 80250,
-  "mean": 81319,
-  "p25": 52250,
+  "count": 49,
+  "count_before_iqr": 49,
+  "median": 75000,
+  "mean": 80578,
+  "p25": 49500,
   "p75": 100000,
   "min": 40000,
   "max": 150000
  },
  "listings": [
+  {
+   "pid": 439145387,
+   "title": "새상품) 버켄스탁 아리조나 라벤더",
+   "price": 95800,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T04:28:35Z",
+   "url": "https://m.bunjang.co.kr/products/439145387",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 450224028,
    "title": "버켄스탁 아리조나 블랙 270",
@@ -31,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T15:11:39Z",
    "url": "https://m.bunjang.co.kr/products/450224028",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -80,19 +93,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 439145387,
-   "title": "새상품) 버켄스탁 아리조나 라벤더",
-   "price": 95800,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T11:58:21Z",
-   "url": "https://m.bunjang.co.kr/products/439145387",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 458872135,
@@ -530,7 +530,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-07T15:08:41Z",
    "url": "https://m.bunjang.co.kr/products/423465033",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [
     "미개봉/새것"
    ],
@@ -577,6 +577,17 @@
    "updated_at": "2026-07-30T12:57:53Z",
    "url": "https://m.bunjang.co.kr/products/422455909",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 325868618,
+   "title": "버켄스탁 아리조나 페인팅 리메이크",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-07-27T13:30:17Z",
+   "url": "https://m.bunjang.co.kr/products/325868618",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -726,6 +737,19 @@
    "condition": "중고"
   },
   {
+   "pid": 323473716,
+   "title": "버켄스탁 아리조나 쉐링 37 미드나잇 새상품",
+   "price": 127000,
+   "status": "SELLING",
+   "updated_at": "2026-04-28T00:38:06Z",
+   "url": "https://m.bunjang.co.kr/products/323473716",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 351901323,
    "title": "버켄스탁 아리조나(41)",
    "price": 120000,
@@ -737,5 +761,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:40:00+09:00"
+ "collected_at": "2026-12-20T06:33:45+09:00"
 }

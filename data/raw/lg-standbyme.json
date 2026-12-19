@@ -6,22 +6,22 @@
   "엘지 스탠바이미"
  ],
  "search_totals": {
-  "LG 스탠바이미": 61,
+  "LG 스탠바이미": 60,
   "스탠바이미 27": 23,
-  "엘지 스탠바이미": 61
+  "엘지 스탠바이미": 60
  },
- "fetched": 145,
- "unique": 62,
+ "fetched": 143,
+ "unique": 61,
  "kept": 45,
  "used_for_stats": 33,
  "excluded_new": 12,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 16,
  "stats": {
   "count": 33,
   "count_before_iqr": 33,
   "median": 850000,
-  "mean": 788636,
+  "mean": 786818,
   "p25": 555000,
   "p75": 1025000,
   "min": 229000,
@@ -29,22 +29,11 @@
  },
  "listings": [
   {
-   "pid": 462304153,
-   "title": "LG 스탠바이미 2 MAX (32인치, 4K)",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T15:54:50Z",
-   "url": "https://m.bunjang.co.kr/products/462304153",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461023036,
    "title": "LG 스탠바이미 2 27LX6TPGA",
-   "price": 940000,
+   "price": 880000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T13:00:00Z",
+   "updated_at": "2026-12-19T14:20:00Z",
    "url": "https://m.bunjang.co.kr/products/461023036",
    "favorites": 1,
    "tags": [],
@@ -55,9 +44,42 @@
    "title": "LG 스탠바이미",
    "price": 560000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T07:16:33Z",
+   "updated_at": "2026-12-19T11:42:27Z",
    "url": "https://m.bunjang.co.kr/products/450157149",
-   "favorites": 21,
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452157546,
+   "title": "LG스탠바이미 1세대 27ART10DSPL.AKR 돌비제품",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T05:08:53Z",
+   "url": "https://m.bunjang.co.kr/products/452157546",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 101075640,
+   "title": "[사은품]화이트 스탠바이미 스마트 구글 32 40 인치 FHD TV 티비",
+   "price": 229000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T02:55:21Z",
+   "url": "https://m.bunjang.co.kr/products/101075640",
+   "favorites": 328,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462304153,
+   "title": "LG 스탠바이미 2 MAX (32인치, 4K)",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T15:54:50Z",
+   "url": "https://m.bunjang.co.kr/products/462304153",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -79,18 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T12:51:24Z",
    "url": "https://m.bunjang.co.kr/products/461980196",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 101075640,
-   "title": "[사은품]화이트 스탠바이미 스마트 구글 32 40 인치 FHD TV 티비",
-   "price": 229000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:30:06Z",
-   "url": "https://m.bunjang.co.kr/products/101075640",
-   "favorites": 328,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -119,7 +130,7 @@
   {
    "pid": 461118826,
    "title": "LG 스탠바이미 2 27인치 미개봉 새상품",
-   "price": 900000,
+   "price": 850000,
    "status": "SELLING",
    "updated_at": "2026-12-15T10:35:33Z",
    "url": "https://m.bunjang.co.kr/products/461118826",
@@ -174,17 +185,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 452157546,
-   "title": "LG스탠바이미 1세대 27ART10DSPL.AKR 돌비제품",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T00:58:26Z",
-   "url": "https://m.bunjang.co.kr/products/452157546",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 450157391,
@@ -255,7 +255,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-04T14:47:24Z",
    "url": "https://m.bunjang.co.kr/products/437340220",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -312,7 +312,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-06T13:52:21Z",
    "url": "https://m.bunjang.co.kr/products/429510826",
-   "favorites": 19,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -551,5 +551,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:55:13+09:00"
+ "collected_at": "2026-12-20T05:55:20+09:00"
 }

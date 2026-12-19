@@ -5,27 +5,38 @@
   "DJI RS 4 정벌"
  ],
  "search_totals": {
-  "DJI RS4": 18,
+  "DJI RS4": 20,
   "DJI RS 4 정벌": 0
  },
- "fetched": 18,
- "unique": 18,
- "kept": 14,
- "used_for_stats": 14,
+ "fetched": 20,
+ "unique": 20,
+ "kept": 15,
+ "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
-  "median": 412000,
-  "mean": 421714,
-  "p25": 363750,
-  "p75": 500000,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 424000,
+  "mean": 431600,
+  "p25": 380000,
+  "p75": 530000,
   "min": 260000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 462428385,
+   "title": "DJI 로닌 RS4 콤보 + 지능형 트래킹 모듈",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T05:01:07Z",
+   "url": "https://m.bunjang.co.kr/products/462428385",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447495553,
    "title": "DJI RS4 콤보 짐벌 + 트레킹모듈 + 팔캠 삼각대",
@@ -65,7 +76,7 @@
   {
    "pid": 460409235,
    "title": "DJI RS4 콤보 짐벌 (사용 3회, 풀박스)",
-   "price": 490000,
+   "price": 460000,
    "status": "SELLING",
    "updated_at": "2026-12-13T14:48:47Z",
    "url": "https://m.bunjang.co.kr/products/460409235",
@@ -94,7 +105,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T00:22:34Z",
    "url": "https://m.bunjang.co.kr/products/458156699",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -192,5 +203,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:49:55+09:00"
+ "collected_at": "2026-12-20T06:48:06+09:00"
 }

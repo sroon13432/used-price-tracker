@@ -10,19 +10,19 @@
  },
  "fetched": 23,
  "unique": 16,
- "kept": 7,
- "used_for_stats": 7,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 9,
+ "dropped": 8,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 535330,
-  "mean": 645761,
-  "p25": 330000,
-  "p75": 1150000,
-  "min": 285000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 432665,
+  "mean": 597541,
+  "p25": 296250,
+  "p75": 1010000,
+  "min": 260000,
   "max": 1300000
  },
  "listings": [
@@ -31,7 +31,7 @@
    "title": "한성 보스몬스터 게이밍 노트북",
    "price": 330000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T05:15:18Z",
+   "updated_at": "2026-12-19T05:40:32Z",
    "url": "https://m.bunjang.co.kr/products/417552554",
    "favorites": 13,
    "tags": [],
@@ -45,6 +45,17 @@
    "updated_at": "2026-12-17T23:19:02Z",
    "url": "https://m.bunjang.co.kr/products/460208256",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460608112,
+   "title": "한성 보스몬스터 게이밍 노트북 블랙",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-14T03:47:28Z",
+   "url": "https://m.bunjang.co.kr/products/460608112",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +115,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:05:10+09:00"
+ "collected_at": "2026-12-20T06:04:54+09:00"
 }

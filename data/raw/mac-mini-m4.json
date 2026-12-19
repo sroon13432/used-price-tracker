@@ -12,22 +12,59 @@
  },
  "fetched": 259,
  "unique": 87,
- "kept": 27,
+ "kept": 28,
  "used_for_stats": 25,
- "excluded_new": 0,
- "excluded_variant": 2,
- "dropped": 60,
+ "excluded_new": 2,
+ "excluded_variant": 1,
+ "dropped": 59,
  "stats": {
   "count": 25,
   "count_before_iqr": 25,
   "median": 1050000,
-  "mean": 1066800,
-  "p25": 977500,
+  "mean": 1063400,
+  "p25": 975000,
   "p75": 1200000,
   "min": 850000,
   "max": 1370000
  },
  "listings": [
+  {
+   "pid": 462655788,
+   "title": "미개봉 새상품)애플 M4 칩 맥미니 16g512",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T18:02:52Z",
+   "url": "https://m.bunjang.co.kr/products/462655788",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462640260,
+   "title": "맥미니 M4 16GB/256GB",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T15:56:54Z",
+   "url": "https://m.bunjang.co.kr/products/462640260",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462391173,
+   "title": "애플 맥미니 M4 16/256GB 미개봉 새상품",
+   "price": 1090000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T02:47:33Z",
+   "url": "https://m.bunjang.co.kr/products/462391173",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 456116249,
    "title": "애플 맥 미니 m4 16gb 256",
@@ -46,37 +83,12 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T03:00:07Z",
    "url": "https://m.bunjang.co.kr/products/457391127",
-   "favorites": 20,
+   "favorites": 18,
    "tags": [
     "AS/보증",
     "직거래"
    ],
    "condition": "중고"
-  },
-  {
-   "pid": 462073007,
-   "title": "맥미니 m4 기본형 풀박스 + 스탠드",
-   "price": 965000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T01:02:49Z",
-   "url": "https://m.bunjang.co.kr/products/462073007",
-   "favorites": 2,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 462070500,
-   "title": "맥미니 M4 기본형(16/256) + 오리코 MiniMate 1TB 독 일괄 판매합니다",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T00:46:36Z",
-   "url": "https://m.bunjang.co.kr/products/462070500",
-   "favorites": 2,
-   "tags": [],
-   "condition": "상위구성"
   },
   {
    "pid": 461795678,
@@ -85,7 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T01:21:41Z",
    "url": "https://m.bunjang.co.kr/products/461795678",
-   "favorites": 4,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -96,7 +108,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T05:17:05Z",
    "url": "https://m.bunjang.co.kr/products/459053075",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [
     "AS/보증"
    ],
@@ -120,7 +132,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T15:07:07Z",
    "url": "https://m.bunjang.co.kr/products/459372704",
-   "favorites": 13,
+   "favorites": 15,
    "tags": [
     "직거래"
    ],
@@ -147,7 +159,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T04:58:13Z",
    "url": "https://m.bunjang.co.kr/products/456497479",
-   "favorites": 27,
+   "favorites": 33,
    "tags": [],
    "condition": "중고"
   },
@@ -257,7 +269,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-23T13:55:15Z",
    "url": "https://m.bunjang.co.kr/products/425348622",
-   "favorites": 18,
+   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -268,7 +280,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-18T14:54:05Z",
    "url": "https://m.bunjang.co.kr/products/424760110",
-   "favorites": 29,
+   "favorites": 30,
    "tags": [],
    "condition": "중고"
   },
@@ -279,7 +291,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-06T10:06:06Z",
    "url": "https://m.bunjang.co.kr/products/422864665",
-   "favorites": 12,
+   "favorites": 14,
    "tags": [
     "풀박스",
     "박스있음"
@@ -342,5 +354,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:35:28+09:00"
+ "collected_at": "2026-12-20T05:41:12+09:00"
 }

@@ -5,31 +5,44 @@
   "마샬 액톤 3"
  ],
  "search_totals": {
-  "마샬 액톤3": 18,
-  "마샬 액톤 3": 18
+  "마샬 액톤3": 19,
+  "마샬 액톤 3": 19
  },
- "fetched": 36,
- "unique": 18,
- "kept": 17,
+ "fetched": 38,
+ "unique": 19,
+ "kept": 18,
  "used_for_stats": 9,
- "excluded_new": 8,
+ "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
   "median": 300000,
-  "mean": 295000,
-  "p25": 265000,
+  "mean": 293889,
+  "p25": 260000,
   "p75": 322500,
   "min": 240000,
   "max": 350000
  },
  "listings": [
   {
+   "pid": 462384509,
+   "title": "마샬 액톤3 스피커 미개봉",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T02:22:40Z",
+   "url": "https://m.bunjang.co.kr/products/462384509",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 462243095,
-   "title": "마샬 액톤 3 블루투스스피커 크림",
-   "price": 270000,
+   "title": "마샬 액톤 3 블루투스스피커 크림 단순개봉",
+   "price": 260000,
    "status": "SELLING",
    "updated_at": "2026-12-18T12:13:48Z",
    "url": "https://m.bunjang.co.kr/products/462243095",
@@ -231,5 +244,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:15:07+09:00"
+ "collected_at": "2026-12-20T06:09:42+09:00"
 }

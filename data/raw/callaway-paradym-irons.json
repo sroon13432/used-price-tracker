@@ -10,22 +10,33 @@
  },
  "fetched": 74,
  "unique": 37,
- "kept": 11,
- "used_for_stats": 11,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 25,
  "stats": {
   "count": 11,
-  "count_before_iqr": 11,
-  "median": 700000,
-  "mean": 721000,
-  "p25": 660000,
+  "count_before_iqr": 12,
+  "median": 749000,
+  "mean": 748273,
+  "p25": 684000,
   "p75": 802000,
-  "min": 450000,
+  "min": 660000,
   "max": 900000
  },
  "listings": [
+  {
+   "pid": 462633288,
+   "title": "캘러웨이 패러다임 5-P 950R 중고 아이언세트 M25042702.",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T15:24:23Z",
+   "url": "https://m.bunjang.co.kr/products/462633288",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458178488,
    "title": "캘러웨이 패러다임 Ai SMOKE 스모크 아이언 풀세트",
@@ -148,5 +159,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:44:58+09:00"
+ "collected_at": "2026-12-20T06:38:32+09:00"
 }

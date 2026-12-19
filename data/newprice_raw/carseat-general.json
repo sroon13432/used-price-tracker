@@ -1,16 +1,23 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 377990,
+ "product": "토드비 에어룬 아이사이즈 360 회전형 유아 카시트 (ISOFIX) [베이지]",
+ "malls": 8,
+ "kind": "가격비교 최저가",
  "query": "카시트",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%B9%B4%EC%8B%9C%ED%8A%B8"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 29건/중앙값 385,000원",
- "checked_at": "2026-12-19T08:12:29+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/149061053",
+ "note": "이상치 12건 제외 일치 29건/중앙값 385,000원",
+ "checked_at": "2026-12-20T08:05:14+09:00",
  "candidates": [
+  {
+   "name": "루나스토리 방수 카시트 트레이 토끼",
+   "price": 28800,
+   "offers": 4,
+   "sku": "113369705",
+   "url": "https://mobile.enuri.com/catalog/113369705"
+  },
   {
    "name": "폴레드 올에이지360 카시트 [갤럭시그레이]",
    "price": 45000,
@@ -87,13 +94,6 @@
    "offers": 1,
    "sku": "17623983",
    "url": "https://mobile.enuri.com/catalog/17623983"
-  },
-  {
-   "name": "폴레드 볼픽스Pro 프리미엄 주니어 카시트 ISOFIX+풋러브+킥매트",
-   "price": 319000,
-   "offers": 1,
-   "sku": "106122930",
-   "url": "https://mobile.enuri.com/catalog/106122930"
   }
  ]
 }

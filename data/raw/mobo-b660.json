@@ -5,27 +5,49 @@
   "B660 메인보드"
  ],
  "search_totals": {
-  "B660": 395,
-  "B660 메인보드": 22
+  "B660": 394,
+  "B660 메인보드": 23
  },
- "fetched": 142,
+ "fetched": 143,
  "unique": 114,
- "kept": 27,
- "used_for_stats": 26,
+ "kept": 29,
+ "used_for_stats": 28,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 87,
+ "dropped": 85,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 26,
+  "count": 28,
+  "count_before_iqr": 28,
   "median": 90000,
-  "mean": 96520,
-  "p25": 69500,
-  "p75": 112500,
+  "mean": 104143,
+  "p25": 70000,
+  "p75": 127250,
   "min": 45000,
-  "max": 190000
+  "max": 213000
  },
  "listings": [
+  {
+   "pid": 462641942,
+   "title": "asrock b660m pro rs ddr4",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T16:05:17Z",
+   "url": "https://m.bunjang.co.kr/products/462641942",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462542956,
+   "title": "i5 12400F B660 TOMAHAWK WIFI 메인보드 세트",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T10:56:31Z",
+   "url": "https://m.bunjang.co.kr/products/462542956",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452236459,
    "title": "컴퓨터 메인보드 MSI PRO B660M-A WIFI (인텔 1700소켓)",
@@ -137,12 +159,12 @@
    "condition": "중고"
   },
   {
-   "pid": 455791738,
+   "pid": 455789895,
    "title": "에스크 베이지 색상 플랫 포켓 집업 재킷 B6608",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-01T08:22:02Z",
-   "url": "https://m.bunjang.co.kr/products/455791738",
+   "updated_at": "2026-12-01T08:14:29Z",
+   "url": "https://m.bunjang.co.kr/products/455789895",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -329,5 +351,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:30:03+09:00"
+ "collected_at": "2026-12-20T06:28:58+09:00"
 }

@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 14,
- "used_for_stats": 14,
+ "kept": 15,
+ "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 106,
+ "dropped": 105,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
-  "median": 250000,
-  "mean": 302214,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 245000,
+  "mean": 293733,
   "p25": 140000,
-  "p75": 405750,
+  "p75": 341000,
   "min": 120000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 462594391,
+   "title": "갤럭시 폴드2 256기가 판매합니다",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T14:09:27Z",
+   "url": "https://m.bunjang.co.kr/products/462594391",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461842548,
    "title": "갤럭시 Z 폴드 2 256",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T05:02:45Z",
    "url": "https://m.bunjang.co.kr/products/461842548",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -42,14 +53,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T12:24:19Z",
    "url": "https://m.bunjang.co.kr/products/461688298",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 461615041,
    "title": "삼성 갤럭시 Z 폴드2 5G 미스틱 브론즈",
-   "price": 250000,
+   "price": 245000,
    "status": "SELLING",
    "updated_at": "2026-12-16T08:19:54Z",
    "url": "https://m.bunjang.co.kr/products/461615041",
@@ -179,5 +190,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:00:11+09:00"
+ "collected_at": "2026-12-20T06:00:07+09:00"
 }

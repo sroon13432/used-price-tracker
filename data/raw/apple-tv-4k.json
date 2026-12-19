@@ -5,44 +5,33 @@
   "애플 TV 4K"
  ],
  "search_totals": {
-  "애플 TV": 23,
-  "애플 TV 4K": 8
+  "애플 TV": 21,
+  "애플 TV 4K": 6
  },
- "fetched": 31,
- "unique": 23,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 27,
+ "unique": 21,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 16,
+ "dropped": 15,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 147500,
-  "mean": 127500,
-  "p25": 90000,
+  "count": 5,
+  "median": 150000,
+  "mean": 134000,
+  "p25": 75000,
   "p75": 150000,
   "min": 75000,
-  "max": 150000
+  "max": 150000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 462333548,
-   "title": "애플 Apple TV 4K A2169 블랙",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T20:21:09Z",
-   "url": "https://m.bunjang.co.kr/products/462333548",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 461923703,
    "title": "애플 TV 4K 32GB 2세대 판매합니다.",
    "price": 145000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T10:07:37Z",
+   "updated_at": "2026-12-19T15:01:17Z",
    "url": "https://m.bunjang.co.kr/products/461923703",
    "favorites": 1,
    "tags": [],
@@ -53,7 +42,7 @@
    "title": "Apple TV 4K 애플티비 2세대 64기가 A2169 미개봉 새제품 22만에 팝니다",
    "price": 220000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T13:14:35Z",
+   "updated_at": "2026-12-19T13:06:59Z",
    "url": "https://m.bunjang.co.kr/products/438565813",
    "favorites": 7,
    "tags": [
@@ -109,5 +98,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:54:55+09:00"
+ "collected_at": "2026-12-20T06:48:06+09:00"
 }

@@ -8,28 +8,50 @@
  },
  "fetched": 24,
  "unique": 24,
- "kept": 15,
- "used_for_stats": 15,
+ "kept": 16,
+ "used_for_stats": 16,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 9,
+ "dropped": 8,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
-  "median": 105000,
-  "mean": 108133,
+  "count": 16,
+  "count_before_iqr": 16,
+  "median": 102500,
+  "mean": 106062,
   "p25": 90000,
-  "p75": 120000,
+  "p75": 119250,
   "min": 70000,
   "max": 163000
  },
  "listings": [
   {
+   "pid": 462456672,
+   "title": "삼성 갤럭시 a7 lite",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T11:01:09Z",
+   "url": "https://m.bunjang.co.kr/products/462456672",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 196202653,
+   "title": "삼성갤럭시탭SKT A7lite A7라이트 팔아요 lte버전 부산 양산울산",
+   "price": 163000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T05:25:44Z",
+   "url": "https://m.bunjang.co.kr/products/196202653",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460038602,
    "title": "갤럭시 탭 A7 Lite 라이트 SM-T220 32GB 자급제 실버 Wifi 싸게 팝니다.",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T01:31:42Z",
+   "updated_at": "2026-12-19T04:21:28Z",
    "url": "https://m.bunjang.co.kr/products/460038602",
    "favorites": 0,
    "tags": [],
@@ -65,17 +87,6 @@
    "updated_at": "2026-12-11T01:14:16Z",
    "url": "https://m.bunjang.co.kr/products/458510334",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 196202653,
-   "title": "삼성갤럭시탭SKT A7lite A7라이트 팔아요 lte버전 부산 양산울산",
-   "price": 163000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T15:29:06Z",
-   "url": "https://m.bunjang.co.kr/products/196202653",
-   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -190,5 +201,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:35:02+09:00"
+ "collected_at": "2026-12-20T06:33:45+09:00"
 }

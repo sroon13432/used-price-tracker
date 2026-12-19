@@ -10,18 +10,18 @@
  },
  "fetched": 26,
  "unique": 24,
- "kept": 7,
- "used_for_stats": 7,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 18,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 6,
+  "count_before_iqr": 6,
   "median": 140000,
-  "mean": 124700,
-  "p25": 82000,
-  "p75": 146000,
+  "mean": 122983,
+  "p25": 81500,
+  "p75": 146975,
   "min": 80000,
   "max": 149900
  },
@@ -82,17 +82,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459498427,
-   "title": "gtx 1070ti",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T06:17:25Z",
-   "url": "https://m.bunjang.co.kr/products/459498427",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 378643853,
    "title": "갤럭시 GTX 1070 TI HOF팝니다",
    "price": 140000,
@@ -104,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:05:10+09:00"
+ "collected_at": "2026-12-20T06:04:54+09:00"
 }

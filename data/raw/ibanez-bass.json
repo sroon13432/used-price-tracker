@@ -4,26 +4,37 @@
   "아이바네즈 베이스"
  ],
  "search_totals": {
-  "아이바네즈 베이스": 15
+  "아이바네즈 베이스": 16
  },
- "fetched": 15,
- "unique": 15,
- "kept": 12,
- "used_for_stats": 12,
+ "fetched": 16,
+ "unique": 16,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
   "count": 11,
-  "count_before_iqr": 12,
+  "count_before_iqr": 13,
   "median": 327000,
-  "mean": 319545,
-  "p25": 280000,
+  "mean": 332727,
+  "p25": 300000,
   "p75": 350000,
-  "min": 160000,
+  "min": 260000,
   "max": 460000
  },
  "listings": [
+  {
+   "pid": 462405193,
+   "title": "아이바네즈 sr300eb wnf 4현 베이스",
+   "price": 305000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T03:38:09Z",
+   "url": "https://m.bunjang.co.kr/products/462405193",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461934177,
    "title": "*민트급* 아이바네즈 sr300e 베이스기타",
@@ -157,5 +168,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:44:58+09:00"
+ "collected_at": "2026-12-20T06:43:19+09:00"
 }

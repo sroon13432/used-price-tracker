@@ -5,27 +5,38 @@
   "복싱 샌드백"
  ],
  "search_totals": {
-  "샌드백": 115,
+  "샌드백": 114,
   "복싱 샌드백": 38
  },
- "fetched": 153,
- "unique": 113,
- "kept": 51,
- "used_for_stats": 51,
+ "fetched": 152,
+ "unique": 112,
+ "kept": 50,
+ "used_for_stats": 50,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 62,
  "stats": {
   "count": 44,
-  "count_before_iqr": 51,
+  "count_before_iqr": 50,
   "median": 50000,
-  "mean": 59977,
+  "mean": 59841,
   "p25": 45000,
   "p75": 68750,
   "min": 40000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 456304151,
+   "title": "펀치코어 샌드백",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T07:33:57Z",
+   "url": "https://m.bunjang.co.kr/products/456304151",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459174728,
    "title": "이주미 문달 에코백 샌드백",
@@ -34,17 +45,6 @@
    "updated_at": "2026-12-18T08:11:42Z",
    "url": "https://m.bunjang.co.kr/products/459174728",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456304151,
-   "title": "펀치코어 샌드백",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T05:19:58Z",
-   "url": "https://m.bunjang.co.kr/products/456304151",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -166,17 +166,6 @@
    "updated_at": "2026-11-09T05:37:39Z",
    "url": "https://m.bunjang.co.kr/products/379571596",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445028702,
-   "title": "오클리 샌드백 슬링백",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-11-06T14:19:53Z",
-   "url": "https://m.bunjang.co.kr/products/445028702",
-   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -590,5 +579,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:44:58+09:00"
+ "collected_at": "2026-12-20T06:43:19+09:00"
 }

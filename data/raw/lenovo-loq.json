@@ -6,26 +6,37 @@
  ],
  "search_totals": {
   "레노버 LOQ": 25,
-  "레노버 LOQ 게이밍": 9
+  "레노버 LOQ 게이밍": 8
  },
- "fetched": 34,
+ "fetched": 33,
  "unique": 25,
- "kept": 8,
- "used_for_stats": 8,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 16,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 905000,
-  "mean": 987500,
-  "p25": 792500,
-  "p75": 1262500,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 990000,
+  "mean": 1000000,
+  "p25": 795000,
+  "p75": 1225000,
   "min": 750000,
   "max": 1300000
  },
  "listings": [
+  {
+   "pid": 462407261,
+   "title": "레노버 LOQ 15arp9",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T03:45:34Z",
+   "url": "https://m.bunjang.co.kr/products/462407261",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462167206,
    "title": "레노버 2025 LOQ-e 15IRX11 (i5-13세대 / RTX 5060 / 16G / 512G) 판매합니다.",
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T02:21:18Z",
    "url": "https://m.bunjang.co.kr/products/455713546",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-09T03:51:45Z",
    "url": "https://m.bunjang.co.kr/products/438524980",
-   "favorites": 45,
+   "favorites": 44,
    "tags": [
     "급처"
    ],
@@ -119,5 +130,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:35:02+09:00"
+ "collected_at": "2026-12-20T06:33:45+09:00"
 }

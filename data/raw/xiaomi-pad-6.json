@@ -12,22 +12,44 @@
  },
  "fetched": 32,
  "unique": 16,
- "kept": 4,
- "used_for_stats": 4,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 11,
  "stats": {
-  "count": 4,
-  "median": 352500,
-  "mean": 376250,
-  "p25": 300000,
+  "count": 5,
+  "median": 315000,
+  "mean": 334000,
+  "p25": 165000,
   "p75": 500000,
-  "min": 300000,
+  "min": 165000,
   "max": 500000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 459100361,
+   "title": "샤오미 패드 6 그래비티 +테블릿 케이스 256gb",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T12:14:57Z",
+   "url": "https://m.bunjang.co.kr/products/459100361",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462503247,
+   "title": "장문)정발) 샤오미패드6 8GB+128GB 팝니다",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T09:00:42Z",
+   "url": "https://m.bunjang.co.kr/products/462503247",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 410852868,
    "title": "샤오미 패드6 샴페인 골드 태블릿",
@@ -36,17 +58,6 @@
    "updated_at": "2026-12-18T13:48:42Z",
    "url": "https://m.bunjang.co.kr/products/410852868",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459100361,
-   "title": "샤오미 패드 6 그래비티 +테블릿 케이스 256gb",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:05:32Z",
-   "url": "https://m.bunjang.co.kr/products/459100361",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -73,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T05:45:14+09:00"
+ "collected_at": "2026-12-20T05:45:46+09:00"
 }

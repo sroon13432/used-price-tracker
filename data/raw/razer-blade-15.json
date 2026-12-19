@@ -4,19 +4,19 @@
   "레이저 블레이드 15"
  ],
  "search_totals": {
-  "레이저 블레이드 15": 5
+  "레이저 블레이드 15": 4
  },
- "fetched": 5,
- "unique": 5,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 4,
+ "unique": 4,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 4,
-  "median": 1100000,
-  "mean": 1137500,
+  "count": 3,
+  "median": 900000,
+  "mean": 1083333,
   "p25": 750000,
   "p75": 1600000,
   "min": 750000,
@@ -25,24 +25,13 @@
  },
  "listings": [
   {
-   "pid": 462332412,
-   "title": "레이저 블레이드 15 RTX 3080",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T19:50:01Z",
-   "url": "https://m.bunjang.co.kr/products/462332412",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451955195,
    "title": "레이저 블레이드 15 고성능 게이밍 노트북/RTX2060",
    "price": 900000,
    "status": "SELLING",
    "updated_at": "2026-12-10T07:18:49Z",
    "url": "https://m.bunjang.co.kr/products/451955195",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -69,5 +58,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:05:10+09:00"
+ "collected_at": "2026-12-20T06:04:54+09:00"
 }

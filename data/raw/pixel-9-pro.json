@@ -6,24 +6,43 @@
   "픽셀9프로"
  ],
  "search_totals": {
-  "픽셀 9 프로": 2,
-  "Google Pixel 9 Pro": 1,
-  "픽셀9프로": 2
+  "픽셀 9 프로": 3,
+  "Google Pixel 9 Pro": 2,
+  "픽셀9프로": 3
  },
- "fetched": 5,
- "unique": 2,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 8,
+ "unique": 3,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 920000,
+  "mean": 920000,
+  "p25": 920000,
+  "p75": 920000,
+  "min": 920000,
+  "max": 920000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-19T05:50:15+09:00"
+ "listings": [
+  {
+   "pid": 462536008,
+   "title": "구글 픽셀 10 프로 XL 256GB 옵시디언 | 배터리 99% 실사용 15일 풀박스",
+   "price": 920000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T10:37:07Z",
+   "url": "https://m.bunjang.co.kr/products/462536008",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-20T05:50:33+09:00"
 }

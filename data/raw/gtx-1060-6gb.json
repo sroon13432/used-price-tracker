@@ -8,22 +8,44 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 16,
- "used_for_stats": 16,
+ "kept": 15,
+ "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 104,
+ "dropped": 105,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 107500,
-  "mean": 107939,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 105000,
+  "mean": 107068,
   "p25": 100000,
-  "p75": 116265,
+  "p75": 114000,
   "min": 90000,
   "max": 133000
  },
  "listings": [
+  {
+   "pid": 439856532,
+   "title": "이엠텍 지포스 GTX1060 6GB/ 고성능 게이밍 그래픽카드/ 온도, 소음 완벽/ FurMark 과부하 통과!",
+   "price": 133000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T15:50:54Z",
+   "url": "https://m.bunjang.co.kr/products/439856532",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461623082,
+   "title": "GTX 1060 6GB",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T11:51:49Z",
+   "url": "https://m.bunjang.co.kr/products/461623082",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 378010523,
    "title": "갤럭시 GTX1060 6GB 그래픽카드",
@@ -31,18 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T08:55:29Z",
    "url": "https://m.bunjang.co.kr/products/378010523",
-   "favorites": 62,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458955672,
-   "title": "기가바이트 AORUS GTX 1060 6GB 그래픽카드",
-   "price": 121000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T07:41:30Z",
-   "url": "https://m.bunjang.co.kr/products/458955672",
-   "favorites": 2,
+   "favorites": 61,
    "tags": [],
    "condition": "중고"
   },
@@ -87,28 +98,6 @@
    "updated_at": "2026-12-16T10:11:03Z",
    "url": "https://m.bunjang.co.kr/products/420008366",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461623082,
-   "title": "GTX 1060 6GB",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:48:06Z",
-   "url": "https://m.bunjang.co.kr/products/461623082",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439856532,
-   "title": "이엠텍 지포스 GTX1060 6GB/ 고성능 게이밍 그래픽카드/ 온도, 소음 완벽/ FurMark 과부하 통과!",
-   "price": 133000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T14:34:19Z",
-   "url": "https://m.bunjang.co.kr/products/439856532",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -201,5 +190,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:35:02+09:00"
+ "collected_at": "2026-12-20T06:28:58+09:00"
 }

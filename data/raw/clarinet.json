@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 119,
- "kept": 53,
- "used_for_stats": 52,
+ "kept": 52,
+ "used_for_stats": 51,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 66,
+ "dropped": 67,
  "stats": {
-  "count": 52,
-  "count_before_iqr": 52,
-  "median": 240000,
-  "mean": 283375,
+  "count": 51,
+  "count_before_iqr": 51,
+  "median": 250000,
+  "mean": 287069,
   "p25": 150000,
-  "p75": 415000,
+  "p75": 420000,
   "min": 60000,
   "max": 650000
  },
  "listings": [
+  {
+   "pid": 450125575,
+   "title": "셀머 signet 100클라리넷  + 케이스 + 반도린 m30",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T06:25:40Z",
+   "url": "https://m.bunjang.co.kr/products/450125575",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458278023,
    "title": "야마하 YCL-450N 클라리넷 + 반도린 M30+ L4SR 리가춰 YAMAHA YCL450N 목관",
@@ -65,17 +76,6 @@
    "updated_at": "2026-12-17T03:07:24Z",
    "url": "https://m.bunjang.co.kr/products/450492722",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450125575,
-   "title": "셀머 signet 100클라리넷  + 케이스 + 반도린 m30",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:24:37Z",
-   "url": "https://m.bunjang.co.kr/products/450125575",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -135,17 +135,6 @@
    "condition": "중고"
   },
   {
-   "pid": 427723523,
-   "title": "르블랑 클라리넷 케이스 포함(미국산)",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T23:03:22Z",
-   "url": "https://m.bunjang.co.kr/products/427723523",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459999325,
    "title": "야마하 클라리넷 (YCL-255)",
    "price": 300000,
@@ -196,7 +185,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T13:30:28Z",
    "url": "https://m.bunjang.co.kr/products/458393505",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -610,5 +599,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:54:55+09:00"
+ "collected_at": "2026-12-20T06:48:06+09:00"
 }

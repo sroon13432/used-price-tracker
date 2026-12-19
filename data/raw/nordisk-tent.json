@@ -5,21 +5,21 @@
   "노르디스크 텐트"
  ],
  "search_totals": {
-  "노르디스크": 248,
+  "노르디스크": 252,
   "노르디스크 텐트": 17
  },
  "fetched": 137,
- "unique": 133,
+ "unique": 134,
  "kept": 46,
  "used_for_stats": 37,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 87,
+ "dropped": 88,
  "stats": {
   "count": 36,
   "count_before_iqr": 37,
   "median": 409500,
-  "mean": 502139,
+  "mean": 501861,
   "p25": 285000,
   "p75": 692500,
   "min": 180000,
@@ -27,11 +27,35 @@
  },
  "listings": [
   {
+   "pid": 445147288,
+   "title": "[새상품]노르디스크 필드자켓 XL 택채 새상품",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T06:50:28Z",
+   "url": "https://m.bunjang.co.kr/products/445147288",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 449041408,
+   "title": "노르디스크 블랙 패딩",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T23:59:56Z",
+   "url": "https://m.bunjang.co.kr/products/449041408",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455419782,
    "title": "(새상품)노르디스크 패딩 오후스 DRY 크리스탈다운 점퍼 블랙 OWW26521Z1",
    "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T10:55:08Z",
+   "updated_at": "2026-12-18T23:47:30Z",
    "url": "https://m.bunjang.co.kr/products/455419782",
    "favorites": 1,
    "tags": [
@@ -47,17 +71,6 @@
    "updated_at": "2026-12-18T10:00:36Z",
    "url": "https://m.bunjang.co.kr/products/462203801",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449041408,
-   "title": "노르디스크 블랙 패딩",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T04:14:10Z",
-   "url": "https://m.bunjang.co.kr/products/449041408",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -119,19 +132,6 @@
    "condition": "중고"
   },
   {
-   "pid": 445147288,
-   "title": "[새상품]노르디스크 필드자켓 XL 택채 새상품",
-   "price": 215000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T14:07:54Z",
-   "url": "https://m.bunjang.co.kr/products/445147288",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 423724479,
    "title": "(장박1등)노르디스크 바나하임 24 풀세트! 처분합니다",
    "price": 1200000,
@@ -156,7 +156,7 @@
   {
    "pid": 454263503,
    "title": "헬리녹스X노르디스크 코트",
-   "price": 230000,
+   "price": 220000,
    "status": "SELLING",
    "updated_at": "2026-12-11T15:04:48Z",
    "url": "https://m.bunjang.co.kr/products/454263503",
@@ -553,5 +553,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:25:05+09:00"
+ "collected_at": "2026-12-20T06:24:10+09:00"
 }

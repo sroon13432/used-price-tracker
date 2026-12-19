@@ -5,27 +5,49 @@
   "인텔 코어 i9-12900K"
  ],
  "search_totals": {
-  "i9-12900K": 42,
-  "인텔 코어 i9-12900K": 3
+  "i9-12900K": 44,
+  "인텔 코어 i9-12900K": 4
  },
- "fetched": 45,
- "unique": 42,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 48,
+ "unique": 44,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 37,
  "stats": {
-  "count": 5,
+  "count": 7,
+  "count_before_iqr": 7,
   "median": 440000,
-  "mean": 449460,
+  "mean": 444900,
   "p25": 320000,
   "p75": 550000,
-  "min": 320000,
-  "max": 550000,
-  "small_sample": true
+  "min": 310000,
+  "max": 557000
  },
  "listings": [
+  {
+   "pid": 462447167,
+   "title": "인텔 i9 12900kf 팝니다",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T06:02:58Z",
+   "url": "https://m.bunjang.co.kr/products/462447167",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462360970,
+   "title": "인텔 코어 i9-12900K 엘더레이크 LGA1700 CPU 중고",
+   "price": 557000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T00:40:16Z",
+   "url": "https://m.bunjang.co.kr/products/462360970",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458225226,
    "title": "인텔 코어 i9-12900KF",
@@ -82,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:35:02+09:00"
+ "collected_at": "2026-12-20T06:33:45+09:00"
 }

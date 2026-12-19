@@ -14,22 +14,33 @@
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 9,
+  "count": 8,
   "count_before_iqr": 9,
-  "median": 210000,
-  "mean": 219889,
-  "p25": 202500,
-  "p75": 237500,
+  "median": 209500,
+  "mean": 216125,
+  "p25": 201250,
+  "p75": 233750,
   "min": 200000,
-  "max": 250000
+  "max": 240000
  },
  "listings": [
+  {
+   "pid": 441740147,
+   "title": "아크테릭스 스퀴미시 후디",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T11:25:01Z",
+   "url": "https://m.bunjang.co.kr/products/441740147",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 454394780,
    "title": "아크테릭스 스퀴미시 xl 바람막이",
    "price": 209000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T22:51:06Z",
+   "updated_at": "2026-12-19T00:54:01Z",
    "url": "https://m.bunjang.co.kr/products/454394780",
    "favorites": 2,
    "tags": [],
@@ -43,17 +54,6 @@
    "updated_at": "2026-12-17T11:43:47Z",
    "url": "https://m.bunjang.co.kr/products/408612864",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441740147,
-   "title": "아크테릭스 스퀴미시 후디",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:37:58Z",
-   "url": "https://m.bunjang.co.kr/products/441740147",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -115,7 +115,7 @@
   {
    "pid": 428355172,
    "title": "아크테릭스 스퀴미시 후디",
-   "price": 250000,
+   "price": 150000,
    "status": "SELLING",
    "updated_at": "2026-09-02T23:18:53Z",
    "url": "https://m.bunjang.co.kr/products/428355172",
@@ -124,5 +124,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:49:55+09:00"
+ "collected_at": "2026-12-20T06:43:19+09:00"
 }

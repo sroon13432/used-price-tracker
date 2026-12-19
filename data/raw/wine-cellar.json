@@ -4,32 +4,43 @@
   "와인셀러"
  ],
  "search_totals": {
-  "와인셀러": 51
+  "와인셀러": 53
  },
- "fetched": 51,
- "unique": 50,
- "kept": 23,
- "used_for_stats": 14,
+ "fetched": 53,
+ "unique": 52,
+ "kept": 24,
+ "used_for_stats": 15,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 27,
+ "dropped": 28,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 14,
-  "median": 120000,
-  "mean": 173000,
-  "p25": 104000,
-  "p75": 195000,
+  "count": 12,
+  "count_before_iqr": 15,
+  "median": 110000,
+  "mean": 129917,
+  "p25": 102000,
+  "p75": 165750,
   "min": 90000,
-  "max": 400000
+  "max": 200000
  },
  "listings": [
+  {
+   "pid": 462666068,
+   "title": "네고가능)보보스 와인셀러 32병 듀얼 와인냉장고 JC-65A",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T21:38:14Z",
+   "url": "https://m.bunjang.co.kr/products/462666068",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 300796227,
    "title": "캐리어 와인셀러 10구 부산직거래",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T01:38:18Z",
+   "updated_at": "2026-12-19T02:25:54Z",
    "url": "https://m.bunjang.co.kr/products/300796227",
    "favorites": 10,
    "tags": [
@@ -299,5 +310,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-19T06:40:00+09:00"
+ "collected_at": "2026-12-20T06:38:32+09:00"
 }
