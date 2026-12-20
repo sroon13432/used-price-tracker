@@ -10,33 +10,22 @@
  },
  "fetched": 30,
  "unique": 15,
- "kept": 4,
- "used_for_stats": 3,
+ "kept": 3,
+ "used_for_stats": 2,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 12,
  "stats": {
-  "count": 3,
-  "median": 800000,
-  "mean": 800000,
+  "count": 2,
+  "median": 775000,
+  "mean": 775000,
   "p25": 750000,
-  "p75": 850000,
+  "p75": 800000,
   "min": 750000,
-  "max": 850000,
+  "max": 800000,
   "small_sample": true
  },
  "listings": [
-  {
-   "pid": 461556410,
-   "title": "갤럭시북3프로 14인치",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:12:51Z",
-   "url": "https://m.bunjang.co.kr/products/461556410",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 391568798,
    "title": "갤럭시북3 프로 14인치 NT940XFT-A51A",
@@ -73,5 +62,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:01:19+09:00"
 }

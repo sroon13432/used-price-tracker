@@ -8,19 +8,19 @@
  },
  "fetched": 13,
  "unique": 13,
- "kept": 9,
- "used_for_stats": 9,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 700000,
-  "mean": 635000,
-  "p25": 500000,
-  "p75": 765000,
-  "min": 250000,
+  "count": 7,
+  "count_before_iqr": 8,
+  "median": 750000,
+  "mean": 730714,
+  "p25": 650000,
+  "p75": 780000,
+  "min": 650000,
   "max": 835000
  },
  "listings": [
@@ -43,17 +43,6 @@
    "updated_at": "2026-12-04T09:49:17Z",
    "url": "https://m.bunjang.co.kr/products/426593703",
    "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448957355,
-   "title": "티쏘 젠틀맨 쿼츠 40mm",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-11-15T02:00:10Z",
-   "url": "https://m.bunjang.co.kr/products/448957355",
-   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -124,5 +113,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:38:32+09:00"
+ "collected_at": "2026-12-21T06:30:16+09:00"
 }

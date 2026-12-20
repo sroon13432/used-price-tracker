@@ -6,44 +6,57 @@
  ],
  "search_totals": {
   "아이맥 M4": 61,
-  "아이맥 M4 24인치": 27
+  "아이맥 M4 24인치": 26
  },
- "fetched": 88,
- "unique": 51,
- "kept": 26,
+ "fetched": 87,
+ "unique": 52,
+ "kept": 27,
  "used_for_stats": 23,
- "excluded_new": 3,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 25,
  "stats": {
-  "count": 22,
+  "count": 23,
   "count_before_iqr": 23,
-  "median": 1617500,
-  "mean": 1709693,
-  "p25": 1546062,
-  "p75": 1862500,
-  "min": 1400000,
+  "median": 1635000,
+  "mean": 1697098,
+  "p25": 1500000,
+  "p75": 1900000,
+  "min": 1000000,
   "max": 2270000
  },
  "listings": [
   {
-   "pid": 462626544,
-   "title": "아이맥 24인치 m4 16g 512g",
-   "price": 1600000,
+   "pid": 462919465,
+   "title": "애플 M4 아이맥  블루 / 미사용 새제품 정가 240만",
+   "price": 1570000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T14:58:46Z",
-   "url": "https://m.bunjang.co.kr/products/462626544",
+   "updated_at": "2026-12-20T12:48:19Z",
+   "url": "https://m.bunjang.co.kr/products/462919465",
    "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462819103,
+   "title": "애플 아이맥 24 M4칩, 핑크, M4 10코어, 10코어 GPU, 16GB, 1TB",
+   "price": 2200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T08:02:18Z",
+   "url": "https://m.bunjang.co.kr/products/462819103",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 461794714,
-   "title": "애플 아이맥 M4 8코어 16GB 256GB 24인치 + 매직키보드 + 매직마우스",
-   "price": 1580000,
+   "pid": 462626544,
+   "title": "아이맥 24인치 m4 16g 512g",
+   "price": 1500000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T04:18:27Z",
-   "url": "https://m.bunjang.co.kr/products/461794714",
+   "updated_at": "2026-12-19T14:58:46Z",
+   "url": "https://m.bunjang.co.kr/products/462626544",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -75,7 +88,7 @@
   {
    "pid": 461808878,
    "title": "아이맥 m4 24 cpu/gpu 10 24기가 용량 256기가 실버",
-   "price": 1600000,
+   "price": 1500000,
    "status": "SELLING",
    "updated_at": "2026-12-17T02:29:46Z",
    "url": "https://m.bunjang.co.kr/products/461808878",
@@ -173,7 +186,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T13:21:08Z",
    "url": "https://m.bunjang.co.kr/products/455821588",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -321,5 +334,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:01:19+09:00"
 }

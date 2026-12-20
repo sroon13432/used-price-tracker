@@ -10,22 +10,33 @@
  },
  "fetched": 82,
  "unique": 41,
- "kept": 23,
- "used_for_stats": 20,
+ "kept": 24,
+ "used_for_stats": 21,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 17,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 57500,
-  "mean": 63935,
-  "p25": 49850,
-  "p75": 78750,
-  "min": 41900,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 56000,
+  "mean": 62795,
+  "p25": 47400,
+  "p75": 77500,
+  "min": 40000,
   "max": 110000
  },
  "listings": [
+  {
+   "pid": 439952166,
+   "title": "아디다스 포럼 미드. 미착.",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T14:48:26Z",
+   "url": "https://m.bunjang.co.kr/products/439952166",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462162829,
    "title": "아디다스 포럼 미드 메사 하이탑운동화",
@@ -71,17 +82,6 @@
    "condition": "중고"
   },
   {
-   "pid": 439952166,
-   "title": "아디다스 포럼 미드. 미착.",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T05:00:48Z",
-   "url": "https://m.bunjang.co.kr/products/439952166",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 172848405,
    "title": "새상품)아디다스 포럼 엑스히빗 미드 사이즈 240,260",
    "price": 120000,
@@ -106,6 +106,17 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 452589190,
+   "title": "아디다스 포럼 미드 화이트 블루 250",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-11-26T10:18:57Z",
+   "url": "https://m.bunjang.co.kr/products/452589190",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 441212128,
@@ -237,7 +248,7 @@
    "status": "SELLING",
    "updated_at": "2026-04-23T11:17:58Z",
    "url": "https://m.bunjang.co.kr/products/298427732",
-   "favorites": 10,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -286,5 +297,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:52:54+09:00"
+ "collected_at": "2026-12-21T06:44:45+09:00"
 }

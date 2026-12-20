@@ -10,17 +10,17 @@
   "i5 13400F": 17,
   "인텔 13400F": 44
  },
- "fetched": 171,
- "unique": 110,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 168,
+ "unique": 108,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 106,
+ "dropped": 103,
  "stats": {
-  "count": 4,
-  "median": 232500,
-  "mean": 221250,
+  "count": 5,
+  "median": 240000,
+  "mean": 225000,
   "p25": 170000,
   "p75": 250000,
   "min": 170000,
@@ -29,13 +29,24 @@
  },
  "listings": [
   {
+   "pid": 462941531,
+   "title": "i5 13400f, b760m 박격포 맥스 wifi cpu 보드 세트 팝니다.",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:48:30Z",
+   "url": "https://m.bunjang.co.kr/products/462941531",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461140975,
    "title": "b760m 박격포 max 와이파이 13400f",
    "price": 240000,
    "status": "SELLING",
    "updated_at": "2026-12-15T11:37:49Z",
    "url": "https://m.bunjang.co.kr/products/461140975",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -73,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:36:37+09:00"
+ "collected_at": "2026-12-21T05:37:13+09:00"
 }

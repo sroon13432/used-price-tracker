@@ -5,27 +5,38 @@
   "DDR4 32GB 램"
  ],
  "search_totals": {
-  "DDR4 32GB": 213,
+  "DDR4 32GB": 212,
   "DDR4 32GB 램": 91
  },
  "fetched": 211,
- "unique": 166,
- "kept": 11,
- "used_for_stats": 10,
+ "unique": 163,
+ "kept": 13,
+ "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 155,
+ "dropped": 150,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 10,
-  "median": 210000,
-  "mean": 201111,
-  "p25": 192500,
-  "p75": 217500,
-  "min": 147000,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 200000,
+  "mean": 186667,
+  "p25": 156500,
+  "p75": 214500,
+  "min": 100000,
   "max": 220000
  },
  "listings": [
+  {
+   "pid": 462688522,
+   "title": "부산 DDR4 3200 16GB 2개 32GB 램",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T00:55:14Z",
+   "url": "https://m.bunjang.co.kr/products/462688522",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462122625,
    "title": "삼성 DDR4 16GB PC4-21300 (2666MHz) 데스크탑 램 2개 (총 32GB)",
@@ -56,6 +67,17 @@
    "updated_at": "2026-12-11T09:32:12Z",
    "url": "https://m.bunjang.co.kr/products/455711167",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456894464,
+   "title": "삼성 DDR4 32GB 2666V 판매합니다",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T04:43:41Z",
+   "url": "https://m.bunjang.co.kr/products/456894464",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -150,5 +172,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:06:09+09:00"
 }

@@ -6,28 +6,39 @@
   "고프로13"
  ],
  "search_totals": {
-  "고프로 히어로 13": 11,
+  "고프로 히어로 13": 13,
   "GoPro Hero 13": 4,
-  "고프로13": 35
+  "고프로13": 37
  },
- "fetched": 50,
- "unique": 35,
- "kept": 17,
- "used_for_stats": 14,
+ "fetched": 54,
+ "unique": 37,
+ "kept": 18,
+ "used_for_stats": 15,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 19,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
-  "median": 490000,
-  "mean": 510571,
-  "p25": 422500,
-  "p75": 612500,
-  "min": 380000,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 480000,
+  "mean": 499867,
+  "p25": 400000,
+  "p75": 600000,
+  "min": 350000,
   "max": 650000
  },
  "listings": [
+  {
+   "pid": 462785491,
+   "title": "고프로 히어로13  블랙 액션캠",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T06:29:00Z",
+   "url": "https://m.bunjang.co.kr/products/462785491",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461872741,
    "title": "고프로13 액션캠 풀세트 + 볼타",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T13:57:42Z",
    "url": "https://m.bunjang.co.kr/products/461872741",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -232,5 +243,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:45:46+09:00"
+ "collected_at": "2026-12-21T05:46:51+09:00"
 }

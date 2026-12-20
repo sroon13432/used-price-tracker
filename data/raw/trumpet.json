@@ -4,7 +4,7 @@
   "트럼펫"
  ],
  "search_totals": {
-  "트럼펫": 284
+  "트럼펫": 289
  },
  "fetched": 120,
  "unique": 120,
@@ -16,14 +16,49 @@
  "stats": {
   "count": 33,
   "count_before_iqr": 33,
-  "median": 320000,
-  "mean": 333848,
+  "median": 330000,
+  "mean": 337788,
   "p25": 165000,
-  "p75": 500000,
+  "p75": 495000,
   "min": 62000,
   "max": 760000
  },
  "listings": [
+  {
+   "pid": 457761064,
+   "title": "전자 트럼펫",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T00:07:15Z",
+   "url": "https://m.bunjang.co.kr/products/457761064",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450227124,
+   "title": "트럼펫 마우스피스 바하 골드  corp.8 1/2c",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T23:01:16Z",
+   "url": "https://m.bunjang.co.kr/products/450227124",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445118668,
+   "title": "트럼펫 마우스피스 FOSSETTE 물방울피스ㅡ신품급 입니다",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T23:01:10Z",
+   "url": "https://m.bunjang.co.kr/products/445118668",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 418637617,
    "title": "야마하 트럼펫 YTR-333",
@@ -32,17 +67,6 @@
    "updated_at": "2026-12-19T06:18:23Z",
    "url": "https://m.bunjang.co.kr/products/418637617",
    "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 101689392,
-   "title": "꾸에농 quesnon 트럼펫 쿠에농  꾸에농 1902",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:23:49Z",
-   "url": "https://m.bunjang.co.kr/products/101689392",
-   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -73,46 +97,11 @@
   {
    "pid": 462018545,
    "title": "트럼펫",
-   "price": 225000,
+   "price": 205000,
    "status": "SELLING",
    "updated_at": "2026-12-17T14:58:20Z",
    "url": "https://m.bunjang.co.kr/products/462018545",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445118668,
-   "title": "트럼펫 마우스피스 FOSSETTE 물방울피스ㅡ신품급 입니다",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T23:43:27Z",
-   "url": "https://m.bunjang.co.kr/products/445118668",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 450227124,
-   "title": "트럼펫 마우스피스 바하 골드  corp.8 1/2c",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T23:43:23Z",
-   "url": "https://m.bunjang.co.kr/products/450227124",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461732638,
-   "title": "쥬피터 포켓트럼펫",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T14:39:16Z",
-   "url": "https://m.bunjang.co.kr/products/461732638",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -130,7 +119,7 @@
   {
    "pid": 459098112,
    "title": "Besson 트럼펫",
-   "price": 500000,
+   "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-12-13T09:17:26Z",
    "url": "https://m.bunjang.co.kr/products/459098112",
@@ -189,18 +178,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T07:18:37Z",
    "url": "https://m.bunjang.co.kr/products/457845965",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457761064,
-   "title": "전자 트럼펫",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T04:13:51Z",
-   "url": "https://m.bunjang.co.kr/products/457761064",
-   "favorites": 5,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -279,7 +257,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-04T01:56:58Z",
    "url": "https://m.bunjang.co.kr/products/431562531",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -425,7 +403,29 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 414460946,
+   "title": "야마하 트럼펫--마우스 피스없음",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-06-19T21:07:08Z",
+   "url": "https://m.bunjang.co.kr/products/414460946",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413083729,
+   "title": "야마하 트럼펫 입문용 커스텀",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-06-07T15:46:54Z",
+   "url": "https://m.bunjang.co.kr/products/413083729",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:43:19+09:00"
+ "collected_at": "2026-12-21T06:35:06+09:00"
 }

@@ -6,39 +6,47 @@
  ],
  "search_totals": {
   "린클": 85,
-  "린클 음식물처리기": 16
+  "린클 음식물처리기": 15
  },
- "fetched": 101,
+ "fetched": 100,
  "unique": 83,
  "kept": 19,
- "used_for_stats": 15,
- "excluded_new": 4,
+ "used_for_stats": 16,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 64,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 15,
-  "median": 370000,
-  "mean": 395933,
+  "count": 16,
+  "count_before_iqr": 16,
+  "median": 360000,
+  "mean": 381188,
   "p25": 220000,
-  "p75": 550000,
+  "p75": 517500,
   "min": 159000,
   "max": 790000
  },
  "listings": [
   {
-   "pid": 462562432,
-   "title": "린클 음식물처리기 그래비티W 미개봉 새제품 급처",
-   "price": 560000,
+   "pid": 296514528,
+   "title": "레거시 by 프랭클린클라이밍 고기능 야상/카고팬츠 셋업 올리브L",
+   "price": 380000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T11:53:10Z",
-   "url": "https://m.bunjang.co.kr/products/462562432",
+   "updated_at": "2026-12-20T10:46:04Z",
+   "url": "https://m.bunjang.co.kr/products/296514528",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462688201,
+   "title": "린클 프라임 300",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T00:53:17Z",
+   "url": "https://m.bunjang.co.kr/products/462688201",
    "favorites": 0,
-   "tags": [
-    "급처",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 378086000,
@@ -58,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T06:39:20Z",
    "url": "https://m.bunjang.co.kr/products/225376429",
-   "favorites": 294,
+   "favorites": 295,
    "tags": [],
    "condition": "중고"
   },
@@ -114,17 +122,6 @@
    "updated_at": "2026-11-11T07:19:57Z",
    "url": "https://m.bunjang.co.kr/products/447698016",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 296514528,
-   "title": "레거시 by 프랭클린클라이밍 고기능 야상/카고팬츠 셋업 올리브L",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-11-01T07:04:38Z",
-   "url": "https://m.bunjang.co.kr/products/296514528",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -247,5 +244,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:14:36+09:00"
+ "collected_at": "2026-12-21T06:10:58+09:00"
 }

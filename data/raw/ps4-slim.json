@@ -5,44 +5,33 @@
   "플레이스테이션 4 슬림"
  ],
  "search_totals": {
-  "PS4 슬림": 25,
-  "플레이스테이션 4 슬림": 25
+  "PS4 슬림": 24,
+  "플레이스테이션 4 슬림": 26
  },
  "fetched": 50,
  "unique": 42,
- "kept": 16,
- "used_for_stats": 16,
+ "kept": 15,
+ "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 27,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 197500,
-  "mean": 211771,
-  "p25": 172500,
-  "p75": 257000,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 200000,
+  "mean": 213889,
+  "p25": 170000,
+  "p75": 266000,
   "min": 150000,
   "max": 333333
  },
  "listings": [
   {
-   "pid": 432611029,
-   "title": "ps4 슬림 2218b 펌 6.71 단순개봉 1테라",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:50:41Z",
-   "url": "https://m.bunjang.co.kr/products/432611029",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456265542,
    "title": "ps4 슬림  + 컨트롤러 + 게임시디1",
    "price": 195000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T09:11:18Z",
+   "updated_at": "2026-12-20T16:48:13Z",
    "url": "https://m.bunjang.co.kr/products/456265542",
    "favorites": 0,
    "tags": [],
@@ -53,9 +42,20 @@
    "title": "ps4 슬림 블랙",
    "price": 190000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T08:56:37Z",
+   "updated_at": "2026-12-20T13:45:26Z",
    "url": "https://m.bunjang.co.kr/products/441927925",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432611029,
+   "title": "ps4 슬림 2218b 펌 6.71 단순개봉 1테라",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:20:12Z",
+   "url": "https://m.bunjang.co.kr/products/432611029",
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -100,17 +100,6 @@
    "updated_at": "2026-12-03T11:40:42Z",
    "url": "https://m.bunjang.co.kr/products/456630998",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449166276,
-   "title": "PS4 슬림 화이트 500GB | 펌웨어 8.03 유지 (이후 업데이트 미적용)",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-11-15T12:59:55Z",
-   "url": "https://m.bunjang.co.kr/products/449166276",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -206,5 +195,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:09:42+09:00"
+ "collected_at": "2026-12-21T06:06:09+09:00"
 }

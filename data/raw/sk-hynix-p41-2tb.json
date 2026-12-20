@@ -6,32 +6,54 @@
   "하이닉스 플래티넘 P41"
  ],
  "search_totals": {
-  "P41 2TB": 22,
-  "SK하이닉스 P41": 35,
+  "P41 2TB": 26,
+  "SK하이닉스 P41": 39,
   "하이닉스 플래티넘 P41": 4
  },
- "fetched": 61,
- "unique": 42,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 69,
+ "unique": 47,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 32,
+ "dropped": 35,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 525000,
-  "mean": 523700,
-  "p25": 466750,
-  "p75": 602250,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 500000,
+  "mean": 508917,
+  "p25": 442250,
+  "p75": 582500,
   "min": 420000,
   "max": 619000
  },
  "listings": [
   {
+   "pid": 462869582,
+   "title": "P41 2tb",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T10:30:35Z",
+   "url": "https://m.bunjang.co.kr/products/462869582",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462688420,
+   "title": "sk 하이닉스 p41 m2 nvme 2tb 팝니다",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T00:54:32Z",
+   "url": "https://m.bunjang.co.kr/products/462688420",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462173540,
    "title": "SK하이닉스 Platinum P41 SSD 2TB 팝니다",
-   "price": 530000,
+   "price": 500000,
    "status": "SELLING",
    "updated_at": "2026-12-19T05:43:09Z",
    "url": "https://m.bunjang.co.kr/products/462173540",
@@ -127,7 +149,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-20T07:22:00Z",
    "url": "https://m.bunjang.co.kr/products/424939419",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -145,5 +167,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:36:37+09:00"
+ "collected_at": "2026-12-21T05:37:13+09:00"
 }

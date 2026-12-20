@@ -5,22 +5,22 @@
   "RTX 3080 Ti 12GB"
  ],
  "search_totals": {
-  "RTX 3080 Ti": 231,
+  "RTX 3080 Ti": 230,
   "RTX 3080 Ti 12GB": 99
  },
  "fetched": 219,
- "unique": 169,
+ "unique": 168,
  "kept": 10,
  "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 159,
+ "dropped": 158,
  "stats": {
   "count": 9,
   "count_before_iqr": 10,
   "median": 750000,
-  "mean": 738656,
-  "p25": 700000,
+  "mean": 737544,
+  "p25": 695000,
   "p75": 773950,
   "min": 650000,
   "max": 820000
@@ -29,11 +29,22 @@
   {
    "pid": 455693007,
    "title": "Asus RTX3080TI Tuf gaming 12GB(LHR)팝니다",
-   "price": 700000,
+   "price": 690000,
    "status": "SELLING",
-   "updated_at": "2026-12-17T16:11:48Z",
+   "updated_at": "2026-12-20T17:26:06Z",
    "url": "https://m.bunjang.co.kr/products/455693007",
-   "favorites": 13,
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432821231,
+   "title": "XFX RX6900XT MERC 319 AMD 최상급 그래픽카드 RTX 3080 Ti - 3090",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T04:07:26Z",
+   "url": "https://m.bunjang.co.kr/products/432821231",
+   "favorites": 24,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T01:24:00Z",
    "url": "https://m.bunjang.co.kr/products/460160679",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -93,17 +104,6 @@
    "condition": "중고"
   },
   {
-   "pid": 432821231,
-   "title": "XFX RX6900XT MERC 319 AMD 최상급 그래픽카드 RTX 3080 Ti - 3090",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T02:21:45Z",
-   "url": "https://m.bunjang.co.kr/products/432821231",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 415450969,
    "title": "asus rog strix rtx 3080ti 12gb",
    "price": 750000,
@@ -121,7 +121,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-06T12:31:24Z",
    "url": "https://m.bunjang.co.kr/products/406419401",
-   "favorites": 107,
+   "favorites": 105,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:01:19+09:00"
 }

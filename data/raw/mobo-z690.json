@@ -5,27 +5,38 @@
   "Z690 메인보드"
  ],
  "search_totals": {
-  "Z690": 105,
-  "Z690 메인보드": 15
+  "Z690": 104,
+  "Z690 메인보드": 14
  },
- "fetched": 120,
- "unique": 102,
- "kept": 21,
- "used_for_stats": 19,
+ "fetched": 118,
+ "unique": 101,
+ "kept": 20,
+ "used_for_stats": 18,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 81,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
-  "median": 175000,
-  "mean": 201105,
-  "p25": 150000,
-  "p75": 260000,
+  "count": 17,
+  "count_before_iqr": 18,
+  "median": 170000,
+  "mean": 181882,
+  "p25": 144500,
+  "p75": 210500,
   "min": 100000,
-  "max": 380000
+  "max": 300000
  },
  "listings": [
+  {
+   "pid": 459132037,
+   "title": "기가바이트 Z690 UD DDR4 12세대 14세대 메인보드",
+   "price": 217000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T12:31:51Z",
+   "url": "https://m.bunjang.co.kr/products/459132037",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458853161,
    "title": "MSI MEG Z690 UNIFY 메인보드 팝니다",
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T12:42:36Z",
    "url": "https://m.bunjang.co.kr/products/462580302",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -84,17 +95,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459238164,
-   "title": "MSI z690메인보드 + 인텔 코어 i7-13700K CPU",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T15:30:12Z",
-   "url": "https://m.bunjang.co.kr/products/459238164",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 443779361,
    "title": "i5 13500+Z690+SSD NVME 256G",
    "price": 349000,
@@ -102,17 +102,6 @@
    "updated_at": "2026-12-12T08:10:59Z",
    "url": "https://m.bunjang.co.kr/products/443779361",
    "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459132037,
-   "title": "기가바이트 Z690 UD DDR4 12세대 14세대 메인보드",
-   "price": 217000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T00:17:43Z",
-   "url": "https://m.bunjang.co.kr/products/459132037",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -156,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T13:56:46Z",
    "url": "https://m.bunjang.co.kr/products/444492402",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -200,7 +189,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-16T11:39:05Z",
    "url": "https://m.bunjang.co.kr/products/388163739",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [
     "미개봉/새것"
    ],
@@ -262,5 +251,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:28:58+09:00"
+ "collected_at": "2026-12-21T06:25:27+09:00"
 }

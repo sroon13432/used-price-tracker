@@ -10,18 +10,18 @@
  },
  "fetched": 22,
  "unique": 20,
- "kept": 8,
- "used_for_stats": 7,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 13,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 550000,
-  "mean": 601143,
-  "p25": 420000,
-  "p75": 680000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 614000,
+  "mean": 631333,
+  "p25": 460000,
+  "p75": 760000,
   "min": 400000,
   "max": 1000000
  },
@@ -31,7 +31,7 @@
    "title": "소니 FE PZ 16-35mm F4 G 렌즈 (2026. 11. 25. 신품 구매)",
    "price": 1130000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T07:10:15Z",
+   "updated_at": "2026-12-20T11:48:55Z",
    "url": "https://m.bunjang.co.kr/products/453005503",
    "favorites": 6,
    "tags": [
@@ -40,24 +40,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458201900,
-   "title": "소니 ZEISS FE 16-35mm F4 OSS / SEL1635Z",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:52:31Z",
-   "url": "https://m.bunjang.co.kr/products/458201900",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460982284,
    "title": "SONY 소니 SEL1635Z 렌즈 FE 4/16-35 F4 ZA OSS",
    "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-12-15T02:11:11Z",
    "url": "https://m.bunjang.co.kr/products/460982284",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -117,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:48:06+09:00"
+ "collected_at": "2026-12-21T06:39:55+09:00"
 }

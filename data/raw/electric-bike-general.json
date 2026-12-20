@@ -4,26 +4,616 @@
   "전기자전거"
  ],
  "search_totals": {
-  "전기자전거": 1723
+  "전기자전거": 1730
  },
  "fetched": 120,
  "unique": 118,
- "kept": 67,
- "used_for_stats": 62,
- "excluded_new": 5,
+ "kept": 61,
+ "used_for_stats": 54,
+ "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 51,
+ "dropped": 57,
  "stats": {
-  "count": 62,
-  "count_before_iqr": 62,
-  "median": 905000,
-  "mean": 898935,
-  "p25": 647500,
-  "p75": 1162500,
-  "min": 200000,
+  "count": 54,
+  "count_before_iqr": 54,
+  "median": 870000,
+  "mean": 849241,
+  "p25": 542500,
+  "p75": 1112500,
+  "min": 180000,
   "max": 1500000
  },
  "listings": [
+  {
+   "pid": 418818309,
+   "title": "아폴로 접이식 전기자전거 블랙",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T21:20:31Z",
+   "url": "https://m.bunjang.co.kr/products/418818309",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461850044,
+   "title": "이지베이션 BS슬릭 ST 전기자전거 자토바이",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T20:23:11Z",
+   "url": "https://m.bunjang.co.kr/products/461850044",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439300560,
+   "title": "2026 비아지오 V6 접이식 전기자전거 블랙",
+   "price": 1089000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T19:27:02Z",
+   "url": "https://m.bunjang.co.kr/products/439300560",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463059424,
+   "title": "모토벨로fx20 전기자전거 저토바이",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T19:12:19Z",
+   "url": "https://m.bunjang.co.kr/products/463059424",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456369529,
+   "title": "(부산) 모토벨로 G8 PRO 전기자전거",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T19:12:16Z",
+   "url": "https://m.bunjang.co.kr/products/456369529",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463059240,
+   "title": "모토벨로FX20 전기자전거 자토바이",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T19:07:53Z",
+   "url": "https://m.bunjang.co.kr/products/463059240",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457750522,
+   "title": "전기자전거/팻바이크 배달통 포함 다크그레이자동과수동",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T17:10:46Z",
+   "url": "https://m.bunjang.co.kr/products/457750522",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456368595,
+   "title": "Bs슬릭 전기자전거 자토바이",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T16:20:00Z",
+   "url": "https://m.bunjang.co.kr/products/456368595",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461073863,
+   "title": "타이탄750 전기자전거",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T16:01:36Z",
+   "url": "https://m.bunjang.co.kr/products/461073863",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460931279,
+   "title": "퀄리 Qmax 롱레인지 36V 20Ah 전기자전거 풀세트 (배터리 2개 + 급속충전기)",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T15:56:32Z",
+   "url": "https://m.bunjang.co.kr/products/460931279",
+   "favorites": 3,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 452207924,
+   "title": "27년형v6비아지오프로 전기자전거",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T15:35:34Z",
+   "url": "https://m.bunjang.co.kr/products/452207924",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459191422,
+   "title": "마이클블라스트 레트로 전기자전거 블랙",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T14:57:57Z",
+   "url": "https://m.bunjang.co.kr/products/459191422",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455021776,
+   "title": "전기자전거 휠 모터",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T14:40:52Z",
+   "url": "https://m.bunjang.co.kr/products/455021776",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445164074,
+   "title": "26년식 퀄리 엑스트론 gt 전기자전거 팝니다.(배터리 28.5ah)",
+   "price": 1150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T14:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/445164074",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 447989844,
+   "title": "[새상품] 비아지오 V6 배달용 전기자전거",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:46:44Z",
+   "url": "https://m.bunjang.co.kr/products/447989844",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 447986949,
+   "title": "이지베이션 전기 자전거 전동 스쿠터",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:46:39Z",
+   "url": "https://m.bunjang.co.kr/products/447986949",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447986420,
+   "title": "타이탄 700 전기자전거",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:46:35Z",
+   "url": "https://m.bunjang.co.kr/products/447986420",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462806657,
+   "title": "AU테크 몬스터 XTRACK 전기자전거 A급 싸게 팔아요",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:09:21Z",
+   "url": "https://m.bunjang.co.kr/products/462806657",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433195501,
+   "title": "내일까지만 이가격에 팝니다 신형 이디뚜뚜 고출력 전동스쿠터 전기스쿠터 전기자전거 써론 라이트비 bs슬릭",
+   "price": 490000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T12:40:40Z",
+   "url": "https://m.bunjang.co.kr/products/433195501",
+   "favorites": 40,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445589086,
+   "title": "비아지오 V6 PRO 전기자전거 새상품 직거래시 105만원가능",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T12:24:55Z",
+   "url": "https://m.bunjang.co.kr/products/445589086",
+   "favorites": 2,
+   "tags": [
+    "직거래",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462908631,
+   "title": "퀄리 Q맥스 퍼포먼스 전기자전거 블루(23년식)",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T12:19:37Z",
+   "url": "https://m.bunjang.co.kr/products/462908631",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455322239,
+   "title": "Bs슬릭 전기자전거 자토바이",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T11:59:24Z",
+   "url": "https://m.bunjang.co.kr/products/455322239",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423565211,
+   "title": "전기자전거 전남광주 상태굿 절충사절129만원",
+   "price": 1290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T11:41:39Z",
+   "url": "https://m.bunjang.co.kr/products/423565211",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460667064,
+   "title": "엑스라이더 X50 FS  전기자전거 대차 안함",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T10:48:44Z",
+   "url": "https://m.bunjang.co.kr/products/460667064",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455737501,
+   "title": "레이윙 디스커버리 전기자전거 18.2Ah 스로틀겸용(배달셋팅)",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:25:39Z",
+   "url": "https://m.bunjang.co.kr/products/455737501",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462845801,
+   "title": "비아지오 HX5 전기자전거 부품용",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:19:28Z",
+   "url": "https://m.bunjang.co.kr/products/462845801",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432971778,
+   "title": "전기자전거 베터리 퀄리 스포츠 엑스트론 (미사용)",
+   "price": 370500,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T08:12:01Z",
+   "url": "https://m.bunjang.co.kr/products/432971778",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462678817,
+   "title": "나노휠 14인치 전기자전거 36V 20Ah 판매합니다.",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T07:29:34Z",
+   "url": "https://m.bunjang.co.kr/products/462678817",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462139425,
+   "title": "부릉이 2TB 전기자전거 풀옵션 판매합니다.",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T07:28:42Z",
+   "url": "https://m.bunjang.co.kr/products/462139425",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443788096,
+   "title": "모토벨로   \"TX8 pro3 풀샥\" 전기자전거",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T07:10:43Z",
+   "url": "https://m.bunjang.co.kr/products/443788096",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448637818,
+   "title": "이지베이션 전기자전거 bs슬릭",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T07:00:07Z",
+   "url": "https://m.bunjang.co.kr/products/448637818",
+   "favorites": 29,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456870228,
+   "title": "자토바이 전기자전거 퀄리 엑스트론 볼트s 판매",
+   "price": 640000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T06:42:58Z",
+   "url": "https://m.bunjang.co.kr/products/456870228",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428111760,
+   "title": "전기자전거 1500와트모터 장착",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T06:29:22Z",
+   "url": "https://m.bunjang.co.kr/products/428111760",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456926551,
+   "title": "260키로탄 모토벨로 tx8 pro 36v14.4ah 전기자전거 파스및스로틀형 팔아요.신품가격1240000",
+   "price": 428000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T06:24:11Z",
+   "url": "https://m.bunjang.co.kr/products/456926551",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462782355,
+   "title": "퀄리스포츠 엑스트론 시티맥스 전기자전거 팝니다.(PAS/스트롤 겸용)",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T06:20:05Z",
+   "url": "https://m.bunjang.co.kr/products/462782355",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456696342,
+   "title": "모토벨로 TX8 Pro2 전기자전거",
+   "price": 640000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T05:35:21Z",
+   "url": "https://m.bunjang.co.kr/products/456696342",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461148440,
+   "title": "COOP 26 X-TRACK 블랙 전기자전거",
+   "price": 560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T04:43:32Z",
+   "url": "https://m.bunjang.co.kr/products/461148440",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460867934,
+   "title": "[신품급] 비아지오 V6 48v 20Ah 전기자전거 (파스/스로틀)",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T04:11:15Z",
+   "url": "https://m.bunjang.co.kr/products/460867934",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 441381640,
+   "title": "전기자전거 배터리 20ah",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T03:42:47Z",
+   "url": "https://m.bunjang.co.kr/products/441381640",
+   "favorites": 14,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 462722904,
+   "title": "BESV PSF1 전기자전거",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T03:12:46Z",
+   "url": "https://m.bunjang.co.kr/products/462722904",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440408000,
+   "title": "새상품급 자토바이 모토벨로 FN16 전기자전거 [주행거리]15.5km",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T02:44:14Z",
+   "url": "https://m.bunjang.co.kr/products/440408000",
+   "favorites": 12,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 433518146,
+   "title": "미니벨로 접이식 전기자전거 벨로스타 U22 air 에어 옵션 조절 가능(보조배터리, 페달, 머드가드, 짐받이 등)",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T02:34:30Z",
+   "url": "https://m.bunjang.co.kr/products/433518146",
+   "favorites": 4,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 461056260,
+   "title": "AU테크 에코로 S400 전기자전거 판매합니다",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T02:30:23Z",
+   "url": "https://m.bunjang.co.kr/products/461056260",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447369514,
+   "title": "swap x3 카키 전기자전거 판매합니다",
+   "price": 840000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T01:32:20Z",
+   "url": "https://m.bunjang.co.kr/products/447369514",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421966857,
+   "title": "메리다 전기 자전거 48V 1500W (쓰로틀&파스),배터리x",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T01:15:10Z",
+   "url": "https://m.bunjang.co.kr/products/421966857",
+   "favorites": 17,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 446859142,
+   "title": "비아지오 V6 전기 자전거 팝니다",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T00:54:26Z",
+   "url": "https://m.bunjang.co.kr/products/446859142",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 412989307,
+   "title": "전기자전거 비아지오M7 16인치 48V A급 접이식 고용랑 팜",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T23:48:15Z",
+   "url": "https://m.bunjang.co.kr/products/412989307",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437393807,
+   "title": "전기자전거 삼륜 GSkorea 48V. A급 급처로 팜",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T23:46:08Z",
+   "url": "https://m.bunjang.co.kr/products/437393807",
+   "favorites": 5,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 389539957,
+   "title": "전기자전거 비아지오m7 A급 48V A급 고용량 급처로 팜",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T23:46:05Z",
+   "url": "https://m.bunjang.co.kr/products/389539957",
+   "favorites": 15,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 412659646,
+   "title": "전기자전거 비아지오 M7고용량 접이식 블랙 A급 급처 팜",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T23:44:49Z",
+   "url": "https://m.bunjang.co.kr/products/412659646",
+   "favorites": 6,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 452913414,
+   "title": "레이윙 디스커버리 엔트리 f14e 접이식 전기자전거",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T22:49:32Z",
+   "url": "https://m.bunjang.co.kr/products/452913414",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462662470,
    "title": "퀄리 전기 자전거",
@@ -36,141 +626,16 @@
    "condition": "중고"
   },
   {
-   "pid": 456368595,
-   "title": "Bs슬릭 전기자전거 자토바이",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T16:20:00Z",
-   "url": "https://m.bunjang.co.kr/products/456368595",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460931279,
-   "title": "퀄리 Qmax 롱레인지 36V 20Ah 전기자전거 풀세트 (배터리 2개 + 급속충전기)",
-   "price": 540000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T15:52:37Z",
-   "url": "https://m.bunjang.co.kr/products/460931279",
-   "favorites": 3,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 348381147,
-   "title": "전기 자전거 화이트/블루",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T15:12:04Z",
-   "url": "https://m.bunjang.co.kr/products/348381147",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462627908,
-   "title": "동도s8 자토바이 전기자전거 튜닝차대 대차 판매",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T15:03:45Z",
-   "url": "https://m.bunjang.co.kr/products/462627908",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462612358,
    "title": "(급매)이지베이션 BS슬릭 ST 전기자전거(모던카키)",
    "price": 730000,
    "status": "SELLING",
    "updated_at": "2026-12-19T14:12:59Z",
    "url": "https://m.bunjang.co.kr/products/462612358",
-   "favorites": 3,
+   "favorites": 6,
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 455322239,
-   "title": "Bs슬릭 전기자전거 자토바이",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:55:16Z",
-   "url": "https://m.bunjang.co.kr/products/455322239",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462595724,
-   "title": "이지베이션 BS슬릭 알루미늄 20Ah 전기자전거 팝니다 (1,600km / 온로드 타이어,튜브 교체)",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:25:43Z",
-   "url": "https://m.bunjang.co.kr/products/462595724",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459343691,
-   "title": "모토벨로 tx7 전기자전거  모토벨로 자전거 전기 자전거",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:19:18Z",
-   "url": "https://m.bunjang.co.kr/products/459343691",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441994736,
-   "title": "지오닉스 EV27.5  48v 20A 27.5인치 전기자전거",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T12:22:41Z",
-   "url": "https://m.bunjang.co.kr/products/441994736",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451867477,
-   "title": "킥싸다 Si8 3000W 60v 50ah 전기자전거 자토바이",
-   "price": 1480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T11:18:49Z",
-   "url": "https://m.bunjang.co.kr/products/451867477",
-   "favorites": 27,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455956803,
-   "title": "[신품급 500km탐] 비아지오 V5 500W 20Ah 전기자전거",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T10:41:50Z",
-   "url": "https://m.bunjang.co.kr/products/455956803",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459191422,
-   "title": "마이클블라스트 레트로 전기자전거 블랙",
-   "price": 1500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T10:37:52Z",
-   "url": "https://m.bunjang.co.kr/products/459191422",
-   "favorites": 1,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -183,31 +648,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 448637818,
-   "title": "이지베이션 전기자전거 bs슬릭",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T09:45:09Z",
-   "url": "https://m.bunjang.co.kr/products/448637818",
-   "favorites": 29,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445589086,
-   "title": "비아지오 V6 PRO 전기자전거 새상품 직거래시 105만원가능",
-   "price": 1150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T09:18:29Z",
-   "url": "https://m.bunjang.co.kr/products/445589086",
-   "favorites": 2,
-   "tags": [
-    "직거래",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 462496311,
@@ -227,79 +667,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T08:06:13Z",
    "url": "https://m.bunjang.co.kr/products/462486429",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445164074,
-   "title": "26년식 퀄리 엑스트론 gt 전기자전거 팝니다.(배터리 28.5ah)",
-   "price": 1150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T08:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/445164074",
-   "favorites": 0,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 462083801,
-   "title": "[직거래만] 마이클블라스트 E30 전기 자전거",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:24:02Z",
-   "url": "https://m.bunjang.co.kr/products/462083801",
-   "favorites": 2,
-   "tags": [
-    "직거래"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 461850044,
-   "title": "이지베이션 BS슬릭 ST 전기자전거 자토바이",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:18:47Z",
-   "url": "https://m.bunjang.co.kr/products/461850044",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432971778,
-   "title": "전기자전거 베터리 퀄리 스포츠 엑스트론 (미사용)",
-   "price": 370500,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:42:31Z",
-   "url": "https://m.bunjang.co.kr/products/432971778",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 431013244,
-   "title": "트라이폴드 16인치 전기자전거",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:36:36Z",
-   "url": "https://m.bunjang.co.kr/products/431013244",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 258965593,
-   "title": "balken 발켄 전기자전거",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:18:15Z",
-   "url": "https://m.bunjang.co.kr/products/258965593",
-   "favorites": 6,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -315,28 +683,6 @@
    "condition": "중고"
   },
   {
-   "pid": 353824293,
-   "title": "AU테크 전기자전거 자토바이 전제품 취급합니다 스카닉,엑스트랙,자토바이,",
-   "price": 1090000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T05:52:14Z",
-   "url": "https://m.bunjang.co.kr/products/353824293",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451239999,
-   "title": "퀄리엑스트론 프로맥스 전기자전거",
-   "price": 1250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T05:50:38Z",
-   "url": "https://m.bunjang.co.kr/products/451239999",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462429130,
    "title": "퀄리 엑스트론 전기자전거",
    "price": 1300000,
@@ -344,52 +690,6 @@
    "updated_at": "2026-12-19T05:03:29Z",
    "url": "https://m.bunjang.co.kr/products/462429130",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423565211,
-   "title": "전기자전거 전남광주 상태굿 절충사절129만원",
-   "price": 1290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:20:47Z",
-   "url": "https://m.bunjang.co.kr/products/423565211",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443788096,
-   "title": "모토벨로   \"TX8 pro3 풀샥\" 전기자전거",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:14:03Z",
-   "url": "https://m.bunjang.co.kr/products/443788096",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441846472,
-   "title": "배터리2개 퀄리 엑스트론 풀옵션 전기자전거 자토바이 (BS슬릭 엑스라이더 x200 프로 모토벨로 AU테크 슈퍼몬스터 동도S8 급)",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T03:20:09Z",
-   "url": "https://m.bunjang.co.kr/products/441846472",
-   "favorites": 38,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 456870228,
-   "title": "자토바이 전기자전거 퀄리 엑스트론 볼트s 판매",
-   "price": 640000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T03:17:21Z",
-   "url": "https://m.bunjang.co.kr/products/456870228",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -407,28 +707,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 440198431,
-   "title": "자토바이 이지라이더 올터레인 전기자전거 싸게판매!!",
-   "price": 1350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T03:11:04Z",
-   "url": "https://m.bunjang.co.kr/products/440198431",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413700243,
-   "title": "2026 최신형 비아지오v6 전기자전거 싸게판매!!",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T03:11:04Z",
-   "url": "https://m.bunjang.co.kr/products/413700243",
-   "favorites": 25,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462388820,
    "title": "전기자전거",
    "price": 450000,
@@ -436,39 +714,6 @@
    "updated_at": "2026-12-19T02:38:53Z",
    "url": "https://m.bunjang.co.kr/products/462388820",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460211704,
-   "title": "비아지오 V6 접이식 전기자전거 블랙  새것수준",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T02:26:06Z",
-   "url": "https://m.bunjang.co.kr/products/460211704",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447369514,
-   "title": "swap x3 카키 전기자전거 판매합니다",
-   "price": 840000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T02:23:16Z",
-   "url": "https://m.bunjang.co.kr/products/447369514",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462139425,
-   "title": "부릉이 2TB 전기자전거 풀옵션 판매합니다.",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T02:21:55Z",
-   "url": "https://m.bunjang.co.kr/products/462139425",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -482,309 +727,7 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 446859142,
-   "title": "비아지오 V6 전기 자전거 팝니다",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T01:36:03Z",
-   "url": "https://m.bunjang.co.kr/products/446859142",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460013665,
-   "title": "접이식 전기자전거 마이벨로 쉬리 36V 10.5Ah 378Wh 블랙 브라운",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T01:31:31Z",
-   "url": "https://m.bunjang.co.kr/products/460013665",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 345148852,
-   "title": "커넥티드 라뜨  전기자전거 리밋해제",
-   "price": 980000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T01:24:48Z",
-   "url": "https://m.bunjang.co.kr/products/345148852",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452207924,
-   "title": "27년형v6비아지오프로 전기자전거",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T01:14:34Z",
-   "url": "https://m.bunjang.co.kr/products/452207924",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 394143318,
-   "title": "모토벨로 g5pro 프로 전기자전거",
-   "price": 860000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T01:13:41Z",
-   "url": "https://m.bunjang.co.kr/products/394143318",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424510095,
-   "title": "트렉 FX+2 전기자전거 하이브리드",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T00:20:12Z",
-   "url": "https://m.bunjang.co.kr/products/424510095",
-   "favorites": 30,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461558026,
-   "title": "bs 슬릭 전기자전거 급처분 (이지베이션,자토바이",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T00:14:31Z",
-   "url": "https://m.bunjang.co.kr/products/461558026",
-   "favorites": 4,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 412259488,
-   "title": "[완조립퀵] BS슬릭 전기자전거 자토바이 ST PAS 그레이 10 이지베",
-   "price": 1450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T23:43:24Z",
-   "url": "https://m.bunjang.co.kr/products/412259488",
-   "favorites": 28,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455507883,
-   "title": "(매장정리) 전기자전거 자토바이 슬릭미니 전시품",
-   "price": 1090000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T22:59:40Z",
-   "url": "https://m.bunjang.co.kr/products/455507883",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456369529,
-   "title": "(부산) 모토벨로 G8 PRO 전기자전거",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T22:01:50Z",
-   "url": "https://m.bunjang.co.kr/products/456369529",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458024659,
-   "title": "레이윙 전기자전거",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T21:51:45Z",
-   "url": "https://m.bunjang.co.kr/products/458024659",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462298034,
-   "title": "이지베이션 전기자전거",
-   "price": 920000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T19:13:36Z",
-   "url": "https://m.bunjang.co.kr/products/462298034",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461624860,
-   "title": "미드모터 풀샥 전기자전거",
-   "price": 490000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T14:39:28Z",
-   "url": "https://m.bunjang.co.kr/products/461624860",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462265524,
-   "title": "세임바이크 LO26-FAT 전기자전거 (주행거리 100km 미만)",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T13:21:58Z",
-   "url": "https://m.bunjang.co.kr/products/462265524",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461533662,
-   "title": "니어바이크 블레이드 FS 전기자전거",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T11:29:43Z",
-   "url": "https://m.bunjang.co.kr/products/461533662",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462222943,
-   "title": "(급)다운힐 MTB 전기자전거 (바팡48V750W) 팔아요",
-   "price": 890000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T11:08:49Z",
-   "url": "https://m.bunjang.co.kr/products/462222943",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462181186,
-   "title": "FRIKE MTB 26인치 프라이크 전기자전거 팔아요",
-   "price": 295000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:38:15Z",
-   "url": "https://m.bunjang.co.kr/products/462181186",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462094403,
-   "title": "타이탄800 전기자전거 13ah 500w 팝니다.",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T02:49:31Z",
-   "url": "https://m.bunjang.co.kr/products/462094403",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462056558,
-   "title": "이지베이션 BS슬릭 자토바이/전기자전거",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T22:50:21Z",
-   "url": "https://m.bunjang.co.kr/products/462056558",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461985020,
-   "title": "몬스터쿱 XTRACK 26인치 전기자전거",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T13:05:34Z",
-   "url": "https://m.bunjang.co.kr/products/461985020",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461955069,
-   "title": "킥싸다 Rx7 자토바이 전기자전거",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T11:39:06Z",
-   "url": "https://m.bunjang.co.kr/products/461955069",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461936547,
-   "title": "(신품/급처)비아지오 V6 PRO 20인치 블랙 접이식 전기자전거",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:50:26Z",
-   "url": "https://m.bunjang.co.kr/products/461936547",
-   "favorites": 0,
-   "tags": [
-    "급처",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461902655,
-   "title": "벤틀러스 mp500 전기자전거",
-   "price": 1500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:52:18Z",
-   "url": "https://m.bunjang.co.kr/products/461902655",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461793691,
-   "title": "슈퍼73 전기자전거 블랙 (카피)",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:09:34Z",
-   "url": "https://m.bunjang.co.kr/products/461793691",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461784561,
-   "title": "A급 전기자전거 판매합니다(까미노 볼트)",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T00:06:54Z",
-   "url": "https://m.bunjang.co.kr/products/461784561",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461716172,
-   "title": "에이유테크 스카닉 M20 MAX 전기자전거",
-   "price": 599000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T13:42:07Z",
-   "url": "https://m.bunjang.co.kr/products/461716172",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461533911,
-   "title": "모토벨로 A6 전기자전거",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:28:54Z",
-   "url": "https://m.bunjang.co.kr/products/461533911",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:43:19+09:00"
+ "collected_at": "2026-12-21T06:35:06+09:00"
 }

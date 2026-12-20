@@ -4,26 +4,37 @@
   "철봉"
  ],
  "search_totals": {
-  "철봉": 116
+  "철봉": 115
  },
- "fetched": 116,
- "unique": 116,
- "kept": 34,
- "used_for_stats": 33,
+ "fetched": 115,
+ "unique": 115,
+ "kept": 33,
+ "used_for_stats": 32,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 82,
  "stats": {
-  "count": 33,
-  "count_before_iqr": 33,
+  "count": 32,
+  "count_before_iqr": 32,
   "median": 70000,
-  "mean": 70388,
-  "p25": 50500,
-  "p75": 87500,
+  "mean": 71025,
+  "p25": 51000,
+  "p75": 88750,
   "min": 40000,
   "max": 100000
  },
  "listings": [
+  {
+   "pid": 307865396,
+   "title": "문지방 문걸이 풀업바 철봉 턱걸이 920mm",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T07:35:57Z",
+   "url": "https://m.bunjang.co.kr/products/307865396",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462588177,
    "title": "몬스터철봉2 와이드샤크 캐쳐벨트 포함 판매",
@@ -47,19 +58,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461077416,
-   "title": "철봉 팝니다(직거래만 가능)",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T08:19:59Z",
-   "url": "https://m.bunjang.co.kr/products/461077416",
-   "favorites": 0,
-   "tags": [
-    "직거래"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460658367,
    "title": "베이직 리쌤 철봉",
    "price": 100000,
@@ -78,17 +76,6 @@
    "updated_at": "2026-12-13T15:17:36Z",
    "url": "https://m.bunjang.co.kr/products/460417634",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 307865396,
-   "title": "문지방 문걸이 풀업바 철봉 턱걸이 920mm",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T15:14:27Z",
-   "url": "https://m.bunjang.co.kr/products/307865396",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -404,5 +391,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:52:54+09:00"
+ "collected_at": "2026-12-21T06:44:45+09:00"
 }

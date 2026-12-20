@@ -10,22 +10,33 @@
  },
  "fetched": 120,
  "unique": 60,
- "kept": 1,
- "used_for_stats": 1,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 58,
  "stats": {
-  "count": 1,
-  "median": 970000,
-  "mean": 970000,
-  "p25": 970000,
+  "count": 2,
+  "median": 835000,
+  "mean": 835000,
+  "p25": 700000,
   "p75": 970000,
-  "min": 970000,
+  "min": 700000,
   "max": 970000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462869039,
+   "title": "후지필름 X 100S 빈티지 디카",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T10:28:55Z",
+   "url": "https://m.bunjang.co.kr/products/462869039",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443060835,
    "title": "후지필름X100S",
@@ -33,10 +44,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T07:04:23Z",
    "url": "https://m.bunjang.co.kr/products/443060835",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:48:06+09:00"
+ "collected_at": "2026-12-21T06:39:55+09:00"
 }

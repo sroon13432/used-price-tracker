@@ -6,28 +6,39 @@
   "다이슨 브이12"
  ],
  "search_totals": {
-  "다이슨 V12": 17,
-  "V12 디텍트": 9,
+  "다이슨 V12": 21,
+  "V12 디텍트": 12,
   "다이슨 브이12": 0
  },
- "fetched": 26,
- "unique": 19,
- "kept": 4,
- "used_for_stats": 1,
+ "fetched": 33,
+ "unique": 23,
+ "kept": 5,
+ "used_for_stats": 2,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 18,
  "stats": {
-  "count": 1,
-  "median": 400000,
-  "mean": 400000,
+  "count": 2,
+  "median": 540000,
+  "mean": 540000,
   "p25": 400000,
-  "p75": 400000,
+  "p75": 680000,
   "min": 400000,
-  "max": 400000,
+  "max": 680000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462970549,
+   "title": "다이슨 V12s 디텍트 슬림 서브마린",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T15:26:20Z",
+   "url": "https://m.bunjang.co.kr/products/462970549",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 359673829,
    "title": "다이슨 V12s 디텍트 슬림 서브마린 컴플리트 기트 새제품",
@@ -79,5 +90,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-20T05:55:20+09:00"
+ "collected_at": "2026-12-21T05:51:41+09:00"
 }

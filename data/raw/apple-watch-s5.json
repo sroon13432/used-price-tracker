@@ -5,7 +5,7 @@
   "애플워치 시리즈 5"
  ],
  "search_totals": {
-  "애플워치 5": 806,
+  "애플워치 5": 797,
   "애플워치 시리즈 5": 52
  },
  "fetched": 172,
@@ -16,22 +16,33 @@
  "excluded_variant": 0,
  "dropped": 137,
  "stats": {
-  "count": 13,
+  "count": 12,
   "count_before_iqr": 13,
-  "median": 85000,
-  "mean": 91538,
+  "median": 77500,
+  "mean": 78333,
   "p25": 50000,
-  "p75": 120000,
+  "p75": 100000,
   "min": 48000,
-  "max": 200000
+  "max": 140000
  },
  "listings": [
+  {
+   "pid": 421179919,
+   "title": "애플워치 시리즈 5 44mm 실버 알루미늄",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:55:53Z",
+   "url": "https://m.bunjang.co.kr/products/421179919",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459283230,
    "title": "애플워치5 44mm 배터리77% 나이키 실버 gps wifi 급처 애플워치 5세대",
    "price": 85000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T10:34:12Z",
+   "updated_at": "2026-12-20T08:27:15Z",
    "url": "https://m.bunjang.co.kr/products/459283230",
    "favorites": 2,
    "tags": [
@@ -155,17 +166,6 @@
    "condition": "중고"
   },
   {
-   "pid": 421179919,
-   "title": "애플워치 시리즈 5 44mm 실버 알루미늄",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-08-16T14:32:20Z",
-   "url": "https://m.bunjang.co.kr/products/421179919",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 410801655,
    "title": "애플워치 시리즈 5 44mm",
    "price": 50000,
@@ -177,5 +177,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:01:19+09:00"
 }

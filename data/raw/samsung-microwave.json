@@ -4,26 +4,37 @@
   "삼성 전자레인지"
  ],
  "search_totals": {
-  "삼성 전자레인지": 36
+  "삼성 전자레인지": 34
  },
- "fetched": 36,
- "unique": 36,
- "kept": 26,
- "used_for_stats": 25,
+ "fetched": 34,
+ "unique": 34,
+ "kept": 25,
+ "used_for_stats": 24,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 10,
+ "dropped": 9,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 25,
-  "median": 52450,
-  "mean": 65491,
+  "count": 21,
+  "count_before_iqr": 24,
+  "median": 54900,
+  "mean": 66229,
   "p25": 50000,
-  "p75": 85250,
+  "p75": 85500,
   "min": 40000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 441166631,
+   "title": "삼성 옛날 전자렌지 97년 캡틴큐 전자레인지",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:24:57Z",
+   "url": "https://m.bunjang.co.kr/products/441166631",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462614713,
    "title": "삼성전자 MS23K3523AK 전자레인지 블랙",
@@ -47,17 +58,6 @@
    "condition": "중고"
   },
   {
-   "pid": 441166631,
-   "title": "삼성 옛날 전자렌지 97년 캡틴큐 전자레인지",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:28:41Z",
-   "url": "https://m.bunjang.co.kr/products/441166631",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461680232,
    "title": "삼성전자 전자레인지 블랙",
    "price": 50000,
@@ -76,17 +76,6 @@
    "updated_at": "2026-12-14T03:38:33Z",
    "url": "https://m.bunjang.co.kr/products/401233103",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459773285,
-   "title": "삼성전자 전자레인지 / SK매직 전자레인지",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T00:54:00Z",
-   "url": "https://m.bunjang.co.kr/products/459773285",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -318,5 +307,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:14:36+09:00"
+ "collected_at": "2026-12-21T06:10:58+09:00"
 }

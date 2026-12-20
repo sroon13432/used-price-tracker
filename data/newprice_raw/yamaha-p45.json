@@ -1,15 +1,15 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 629000,
+ "product": "야마하 P-45 [일반]",
+ "malls": 2,
+ "kind": "가격비교 최저가",
  "query": "야마하 P-45",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%95%BC%EB%A7%88%ED%95%98%20P-45"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 1건/중앙값 48,060원",
- "checked_at": "2026-12-20T07:46:06+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/12725089",
+ "note": "이상치 1건 제외 일치 2건/중앙값 338,530원",
+ "checked_at": "2026-12-21T07:38:37+09:00",
  "candidates": [
   {
    "name": "야마하 P-45 P-71 P-125 P-225 PSR-E373 PSR-E463 YPT-260 YPG-235 DGX-660 DGX-..",
@@ -17,6 +17,13 @@
    "offers": 1,
    "sku": "142468586",
    "url": "https://mobile.enuri.com/catalog/142468586"
+  },
+  {
+   "name": "야마하 P-45 [일반]",
+   "price": 629000,
+   "offers": 2,
+   "sku": "12725089",
+   "url": "https://mobile.enuri.com/catalog/12725089"
   }
  ]
 }

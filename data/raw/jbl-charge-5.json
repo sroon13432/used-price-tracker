@@ -6,28 +6,39 @@
   "차지5"
  ],
  "search_totals": {
-  "JBL 차지 5": 11,
+  "JBL 차지 5": 12,
   "JBL Charge 5": 5,
-  "차지5": 161
+  "차지5": 162
  },
- "fetched": 136,
- "unique": 121,
- "kept": 14,
- "used_for_stats": 12,
+ "fetched": 137,
+ "unique": 122,
+ "kept": 15,
+ "used_for_stats": 13,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 107,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 12,
-  "median": 90000,
-  "mean": 90364,
+  "count": 12,
+  "count_before_iqr": 13,
+  "median": 85000,
+  "mean": 89500,
   "p25": 80000,
   "p75": 100000,
   "min": 50000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 463049200,
+   "title": "JBL 차지5",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T16:41:22Z",
+   "url": "https://m.bunjang.co.kr/products/463049200",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 453952393,
    "title": "Jbl CHARGE5 화이트",
@@ -46,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T17:31:10Z",
    "url": "https://m.bunjang.co.kr/products/460053828",
-   "favorites": 10,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -191,5 +202,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:50:33+09:00"
+ "collected_at": "2026-12-21T05:46:51+09:00"
 }

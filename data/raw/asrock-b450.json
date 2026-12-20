@@ -5,24 +5,24 @@
   "에즈락 B450 메인보드"
  ],
  "search_totals": {
-  "에즈락 B450": 24,
-  "에즈락 B450 메인보드": 22
+  "에즈락 B450": 25,
+  "에즈락 B450 메인보드": 23
  },
- "fetched": 46,
- "unique": 24,
- "kept": 12,
- "used_for_stats": 12,
+ "fetched": 48,
+ "unique": 25,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 12,
+  "count": 10,
+  "count_before_iqr": 13,
   "median": 80000,
-  "mean": 79444,
-  "p25": 76500,
-  "p75": 83500,
-  "min": 70000,
+  "mean": 77000,
+  "p25": 73750,
+  "p75": 83250,
+  "min": 55000,
   "max": 85000
  },
  "listings": [
@@ -31,9 +31,20 @@
    "title": "ASRock B450M 스틸레전드 메인보드",
    "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T02:19:11Z",
+   "updated_at": "2026-12-20T08:11:06Z",
    "url": "https://m.bunjang.co.kr/products/451599382",
-   "favorites": 5,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462822137,
+   "title": "ASRock B450M-HDV 메인보드",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T08:10:39Z",
+   "url": "https://m.bunjang.co.kr/products/462822137",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T04:54:08Z",
    "url": "https://m.bunjang.co.kr/products/462123035",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -159,5 +170,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:09:42+09:00"
+ "collected_at": "2026-12-21T06:06:09+09:00"
 }

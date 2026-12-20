@@ -1,22 +1,29 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 93760,
+ "product": "SIE 데이즈 곤 한글판 [PS4]",
+ "malls": 2,
+ "kind": "가격비교 최저가",
  "query": "PS4",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=PS4"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 1건/중앙값 11,490원",
- "checked_at": "2026-12-20T07:26:58+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/37092064",
+ "note": "이상치 1건 제외 일치 2건/중앙값 52,610원",
+ "checked_at": "2026-12-21T07:19:03+09:00",
  "candidates": [
   {
    "name": "반다이남코 아이돌마스터 스탈릿 시즌 PS4 [한글판]",
-   "price": 11490,
+   "price": 11460,
    "offers": 9,
    "sku": "74964064",
    "url": "https://mobile.enuri.com/catalog/74964064"
+  },
+  {
+   "name": "SIE 데이즈 곤 한글판 [PS4]",
+   "price": 93760,
+   "offers": 2,
+   "sku": "37092064",
+   "url": "https://mobile.enuri.com/catalog/37092064"
   }
  ]
 }

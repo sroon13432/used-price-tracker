@@ -4,24 +4,24 @@
   "가민 베뉴"
  ],
  "search_totals": {
-  "가민 베뉴": 22
+  "가민 베뉴": 19
  },
- "fetched": 22,
- "unique": 20,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 19,
+ "unique": 17,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 282500,
-  "mean": 269375,
-  "p25": 198250,
-  "p75": 332250,
-  "min": 160000,
-  "max": 350000
+  "count": 5,
+  "median": 300000,
+  "mean": 287200,
+  "p25": 181000,
+  "p75": 350000,
+  "min": 181000,
+  "max": 350000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -29,7 +29,7 @@
    "title": "가민 베뉴 SQ 워치 구매 하실분 박스에 들은거 다 드려요 가격제시 가능",
    "price": 300000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T11:41:11Z",
+   "updated_at": "2026-12-20T12:39:43Z",
    "url": "https://m.bunjang.co.kr/products/286827466",
    "favorites": 10,
    "tags": [
@@ -49,28 +49,6 @@
    "condition": "중고"
   },
   {
-   "pid": 456314750,
-   "title": "가민 베뉴 SQ2 venu 블랙",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T22:51:27Z",
-   "url": "https://m.bunjang.co.kr/products/456314750",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458944273,
-   "title": "가민 베뉴3 GPS 피트니스 스마트워치 블랙 45mm",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T08:11:39Z",
-   "url": "https://m.bunjang.co.kr/products/458944273",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 433911379,
    "title": "가민 베뉴 2 플러스",
    "price": 181000,
@@ -79,20 +57,6 @@
    "url": "https://m.bunjang.co.kr/products/433911379",
    "favorites": 6,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443813820,
-   "title": "가민 베뉴3 45mm스마트워치 풀박스",
-   "price": 309000,
-   "status": "SELLING",
-   "updated_at": "2026-11-16T06:37:44Z",
-   "url": "https://m.bunjang.co.kr/products/443813820",
-   "favorites": 4,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -118,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:38:32+09:00"
+ "collected_at": "2026-12-21T06:30:16+09:00"
 }

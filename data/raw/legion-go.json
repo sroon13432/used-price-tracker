@@ -6,22 +6,22 @@
   "리전고"
  ],
  "search_totals": {
-  "레노버 리전 고": 21,
-  "Legion Go": 10,
-  "리전고": 117
+  "레노버 리전 고": 19,
+  "Legion Go": 9,
+  "리전고": 116
  },
- "fetched": 148,
- "unique": 122,
+ "fetched": 144,
+ "unique": 121,
  "kept": 21,
  "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 101,
+ "dropped": 100,
  "stats": {
   "count": 21,
   "count_before_iqr": 21,
   "median": 600000,
-  "mean": 620952,
+  "mean": 620476,
   "p25": 500000,
   "p75": 750000,
   "min": 250000,
@@ -29,11 +29,22 @@
  },
  "listings": [
   {
+   "pid": 459281782,
+   "title": "리전고 1세대 z1 extreme 프로세서 한국 정발품. umpc",
+   "price": 510000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T02:37:43Z",
+   "url": "https://m.bunjang.co.kr/products/459281782",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462539354,
    "title": "레노버 Legion Go S 512GB 스팀OS 화이트 판매합니다 (S급)",
    "price": 600000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T10:45:31Z",
+   "updated_at": "2026-12-20T00:09:49Z",
    "url": "https://m.bunjang.co.kr/products/462539354",
    "favorites": 1,
    "tags": [],
@@ -42,22 +53,11 @@
   {
    "pid": 462365351,
    "title": "S급 레노버 리전고 512gb UMPC 국내정발",
-   "price": 580000,
+   "price": 570000,
    "status": "SELLING",
    "updated_at": "2026-12-19T01:01:31Z",
    "url": "https://m.bunjang.co.kr/products/462365351",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459281782,
-   "title": "리전고 1세대 z1 extreme 프로세서 한국 정발품. umpc",
-   "price": 510000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T06:57:41Z",
-   "url": "https://m.bunjang.co.kr/products/459281782",
-   "favorites": 18,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -263,5 +263,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:50:33+09:00"
+ "collected_at": "2026-12-21T05:46:51+09:00"
 }

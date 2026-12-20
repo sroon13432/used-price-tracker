@@ -5,27 +5,38 @@
   "RX 6900 XT 16GB"
  ],
  "search_totals": {
-  "RX 6900 XT": 209,
-  "RX 6900 XT 16GB": 2
+  "RX 6900 XT": 208,
+  "RX 6900 XT 16GB": 1
  },
- "fetched": 122,
+ "fetched": 121,
  "unique": 115,
- "kept": 3,
- "used_for_stats": 3,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 112,
+ "dropped": 113,
  "stats": {
-  "count": 3,
-  "median": 650000,
-  "mean": 628333,
-  "p25": 580000,
+  "count": 2,
+  "median": 652500,
+  "mean": 652500,
+  "p25": 650000,
   "p75": 655000,
-  "min": 580000,
+  "min": 650000,
   "max": 655000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 432821231,
+   "title": "XFX RX6900XT MERC 319 AMD 최상급 그래픽카드 RTX 3080 Ti - 3090",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T04:07:26Z",
+   "url": "https://m.bunjang.co.kr/products/432821231",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458952907,
    "title": "ASUS TUF RX 6900 XT 16GB 그래픽카드",
@@ -33,32 +44,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T08:43:22Z",
    "url": "https://m.bunjang.co.kr/products/458952907",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461847631,
-   "title": "rx6900xt 16gb",
-   "price": 580000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:23:19Z",
-   "url": "https://m.bunjang.co.kr/products/461847631",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432821231,
-   "title": "XFX RX6900XT MERC 319 AMD 최상급 그래픽카드 RTX 3080 Ti - 3090",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T02:21:45Z",
-   "url": "https://m.bunjang.co.kr/products/432821231",
-   "favorites": 23,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:01:19+09:00"
 }

@@ -5,24 +5,24 @@
   "고프로 히어로 7 블랙"
  ],
  "search_totals": {
-  "고프로 히어로7": 9,
-  "고프로 히어로 7 블랙": 4
+  "고프로 히어로7": 11,
+  "고프로 히어로 7 블랙": 5
  },
- "fetched": 13,
- "unique": 9,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 16,
+ "unique": 11,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 6,
  "stats": {
-  "count": 4,
-  "median": 137500,
-  "mean": 131972,
+  "count": 5,
+  "median": 145000,
+  "mean": 138578,
   "p25": 102890,
-  "p75": 150000,
+  "p75": 165000,
   "min": 102890,
-  "max": 150000,
+  "max": 165000,
   "small_sample": true
  },
  "listings": [
@@ -44,8 +44,21 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T08:51:13Z",
    "url": "https://m.bunjang.co.kr/products/459538052",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 375839058,
+   "title": "고프로 히어로 7 액션캠 + 배터리 판매 팝니다",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T23:44:06Z",
+   "url": "https://m.bunjang.co.kr/products/375839058",
+   "favorites": 6,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -71,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:52:54+09:00"
+ "collected_at": "2026-12-21T06:44:45+09:00"
 }

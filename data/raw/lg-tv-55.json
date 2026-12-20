@@ -5,44 +5,46 @@
   "LG TV 55인치"
  ],
  "search_totals": {
-  "LG TV 55": 104,
-  "LG TV 55인치": 64
+  "LG TV 55": 103,
+  "LG TV 55인치": 63
  },
- "fetched": 168,
- "unique": 105,
+ "fetched": 166,
+ "unique": 104,
  "kept": 17,
- "used_for_stats": 17,
- "excluded_new": 0,
+ "used_for_stats": 16,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 88,
+ "dropped": 87,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
-  "median": 500000,
-  "mean": 458824,
-  "p25": 275000,
+  "count": 16,
+  "count_before_iqr": 16,
+  "median": 475000,
+  "mean": 453125,
+  "p25": 262500,
   "p75": 590000,
   "min": 200000,
   "max": 700000
  },
  "listings": [
   {
-   "pid": 462459277,
-   "title": "삼성전자 4K UHD LED 비즈니스 TV LH55BEHHLGFXKR 138.7cm(55인치) 스탠",
-   "price": 550000,
+   "pid": 462927874,
+   "title": "삼성전자 4K UHD LED 비즈니스 TV LH55BEHHLGFXKR 138.7cm 55인치 스탠드  새상품",
+   "price": 540000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T06:41:46Z",
-   "url": "https://m.bunjang.co.kr/products/462459277",
+   "updated_at": "2026-12-20T13:10:12Z",
+   "url": "https://m.bunjang.co.kr/products/462927874",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 455025095,
    "title": "LG_55인치 3D 스마트 TV [55LF6500]",
    "price": 300000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T00:42:24Z",
+   "updated_at": "2026-12-19T23:25:44Z",
    "url": "https://m.bunjang.co.kr/products/455025095",
    "favorites": 2,
    "tags": [],
@@ -216,5 +218,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:38:32+09:00"
+ "collected_at": "2026-12-21T06:30:16+09:00"
 }

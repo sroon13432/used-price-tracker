@@ -5,27 +5,49 @@
   "3600 CPU"
  ],
  "search_totals": {
-  "라이젠 3600": 202,
+  "라이젠 3600": 205,
   "3600 CPU": 17
  },
  "fetched": 137,
- "unique": 58,
- "kept": 6,
- "used_for_stats": 6,
+ "unique": 59,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 52,
  "stats": {
-  "count": 5,
-  "count_before_iqr": 6,
-  "median": 72000,
-  "mean": 72200,
-  "p25": 70000,
-  "p75": 74500,
-  "min": 70000,
-  "max": 75000
+  "count": 6,
+  "count_before_iqr": 7,
+  "median": 73000,
+  "mean": 73167,
+  "p25": 69500,
+  "p75": 76250,
+  "min": 68000,
+  "max": 80000
  },
  "listings": [
+  {
+   "pid": 431137502,
+   "title": "라이젠5 3600",
+   "price": 68000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T04:02:10Z",
+   "url": "https://m.bunjang.co.kr/products/431137502",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414788757,
+   "title": "AMD 라이젠5 3600 (마티스)",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T03:35:35Z",
+   "url": "https://m.bunjang.co.kr/products/414788757",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442167776,
    "title": "AMD 라이젠5 3600 CPU",
@@ -33,17 +55,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T17:18:58Z",
    "url": "https://m.bunjang.co.kr/products/442167776",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450580566,
-   "title": "amd 3600 cpu,5600g cpu, 커세어 수냉쿨러",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T10:12:35Z",
-   "url": "https://m.bunjang.co.kr/products/450580566",
    "favorites": 7,
    "tags": [],
    "condition": "중고"
@@ -96,5 +107,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:50:33+09:00"
+ "collected_at": "2026-12-21T05:51:41+09:00"
 }

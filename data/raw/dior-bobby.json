@@ -8,22 +8,36 @@
  },
  "fetched": 120,
  "unique": 118,
- "kept": 59,
- "used_for_stats": 59,
+ "kept": 58,
+ "used_for_stats": 58,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 60,
  "stats": {
-  "count": 59,
-  "count_before_iqr": 59,
+  "count": 58,
+  "count_before_iqr": 58,
   "median": 1900000,
-  "mean": 1619085,
+  "mean": 1632345,
   "p25": 750000,
   "p75": 2200000,
   "min": 650000,
   "max": 2500000
  },
  "listings": [
+  {
+   "pid": 387007430,
+   "title": "디올 바비백 미디움 블랙 풀박스(정가530만원)",
+   "price": 1990000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T03:20:59Z",
+   "url": "https://m.bunjang.co.kr/products/387007430",
+   "favorites": 30,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 462538112,
    "title": "[S급/정품] 디올 바비 백 미듐 블랙 가방",
@@ -32,17 +46,6 @@
    "updated_at": "2026-12-19T10:41:27Z",
    "url": "https://m.bunjang.co.kr/products/462538112",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 381193120,
-   "title": "디올 Bobby 이어폰 케이스",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T10:02:43Z",
-   "url": "https://m.bunjang.co.kr/products/381193120",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -99,20 +102,6 @@
    "url": "https://m.bunjang.co.kr/products/430772890",
    "favorites": 5,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 387007430,
-   "title": "디올 바비백 미디움 블랙 풀박스(정가530만원)",
-   "price": 1990000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T08:58:48Z",
-   "url": "https://m.bunjang.co.kr/products/387007430",
-   "favorites": 30,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -677,5 +666,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:52:54+09:00"
+ "collected_at": "2026-12-21T06:44:45+09:00"
 }

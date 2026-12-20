@@ -5,34 +5,34 @@
   "WD SN850X 1TB"
  ],
  "search_totals": {
-  "SN850X 1TB": 7,
-  "WD SN850X 1TB": 5
+  "SN850X 1TB": 8,
+  "WD SN850X 1TB": 6
  },
- "fetched": 12,
- "unique": 7,
- "kept": 5,
- "used_for_stats": 3,
+ "fetched": 14,
+ "unique": 8,
+ "kept": 6,
+ "used_for_stats": 4,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 3,
+  "count": 4,
   "median": 330000,
-  "mean": 360000,
-  "p25": 330000,
+  "mean": 345000,
+  "p25": 300000,
   "p75": 420000,
-  "min": 330000,
+  "min": 300000,
   "max": 420000,
   "small_sample": true
  },
  "listings": [
   {
-   "pid": 446993444,
-   "title": "WD BLACK SN850X NVMe SSD 1TB 게이밍",
-   "price": 330000,
+   "pid": 462963963,
+   "title": "WD BLACK SN850X NVMe SSD 1TB 팝니다",
+   "price": 300000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T20:31:44Z",
-   "url": "https://m.bunjang.co.kr/products/446993444",
+   "updated_at": "2026-12-20T15:00:28Z",
+   "url": "https://m.bunjang.co.kr/products/462963963",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -42,9 +42,20 @@
    "title": "히트싱크 M.2 NVMe SSD 1TB Pcie4.0_SN850X , 990PRO , P41",
    "price": 330000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T06:42:22Z",
+   "updated_at": "2026-12-20T07:53:19Z",
    "url": "https://m.bunjang.co.kr/products/446877038",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446993444,
+   "title": "WD BLACK SN850X NVMe SSD 1TB 게이밍",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T00:24:23Z",
+   "url": "https://m.bunjang.co.kr/products/446993444",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -86,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:06:09+09:00"
 }

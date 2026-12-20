@@ -8,22 +8,33 @@
  },
  "fetched": 111,
  "unique": 108,
- "kept": 49,
- "used_for_stats": 48,
+ "kept": 48,
+ "used_for_stats": 47,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 60,
  "stats": {
-  "count": 48,
-  "count_before_iqr": 48,
-  "median": 92500,
-  "mean": 104031,
-  "p25": 72750,
-  "p75": 139750,
+  "count": 47,
+  "count_before_iqr": 47,
+  "median": 95000,
+  "mean": 105360,
+  "p25": 75000,
+  "p75": 140000,
   "min": 40000,
   "max": 199900
  },
  "listings": [
+  {
+   "pid": 455193638,
+   "title": "뉴발란스 998 코어 메이드 인 USA 그레이 실버 250",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T15:01:28Z",
+   "url": "https://m.bunjang.co.kr/products/455193638",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 440262151,
    "title": "뉴발란스 998 U998TA 마블헤드 빈티지 인디고",
@@ -69,17 +80,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460443620,
-   "title": "뉴발란스 998 미국산(Made in USA) '오렌지 / 네이비",
-   "price": 41600,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T15:13:38Z",
-   "url": "https://m.bunjang.co.kr/products/460443620",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459056837,
    "title": "뉴발란스 998 스니커즈 260",
    "price": 86000,
@@ -109,17 +109,6 @@
    "updated_at": "2026-12-14T06:57:02Z",
    "url": "https://m.bunjang.co.kr/products/395220155",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455193638,
-   "title": "뉴발란스 998 코어 메이드 인 USA 그레이 실버 250",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T16:48:12Z",
-   "url": "https://m.bunjang.co.kr/products/455193638",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -566,5 +555,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:52:54+09:00"
+ "collected_at": "2026-12-21T06:44:45+09:00"
 }

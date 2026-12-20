@@ -5,38 +5,27 @@
   "후지필름 X-H2"
  ],
  "search_totals": {
-  "후지 X-H2": 37,
-  "후지필름 X-H2": 37
+  "후지 X-H2": 38,
+  "후지필름 X-H2": 38
  },
- "fetched": 74,
- "unique": 37,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 76,
+ "unique": 38,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 31,
+ "dropped": 33,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1976000,
-  "mean": 2008667,
-  "p25": 1587500,
-  "p75": 2412500,
+  "count": 5,
+  "median": 1875000,
+  "mean": 1940400,
+  "p25": 1550000,
+  "p75": 2600000,
   "min": 1550000,
-  "max": 2600000
+  "max": 2600000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 461650972,
-   "title": "후지필름x-h2, 탐론1770, 니시가변nd필터 일괄팝니다.",
-   "price": 2350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T04:56:48Z",
-   "url": "https://m.bunjang.co.kr/products/461650972",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 300498965,
    "title": "fujifilm 후지필름 x-h2 신동품 x-h2s",
@@ -96,5 +85,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:09:42+09:00"
+ "collected_at": "2026-12-21T06:06:09+09:00"
 }

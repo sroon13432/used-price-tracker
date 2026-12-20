@@ -8,18 +8,18 @@
  },
  "fetched": 9,
  "unique": 9,
- "kept": 8,
- "used_for_stats": 8,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 1,
+ "dropped": 0,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 425000,
-  "mean": 416250,
-  "p25": 362500,
-  "p75": 472500,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 420000,
+  "mean": 414444,
+  "p25": 375000,
+  "p75": 465000,
   "min": 300000,
   "max": 500000
  },
@@ -91,6 +91,17 @@
    "condition": "중고"
   },
   {
+   "pid": 447761010,
+   "title": "자이언트 에스케이프 4 26년식",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-11-11T11:08:40Z",
+   "url": "https://m.bunjang.co.kr/products/447761010",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 442347518,
    "title": "자이언트 에스케이프2 M사이즈 하이브리드 자전거",
    "price": 400000,
@@ -113,5 +124,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:24:10+09:00"
+ "collected_at": "2026-12-21T06:20:38+09:00"
 }

@@ -4,15 +4,15 @@
   "스콰이어 베이스"
  ],
  "search_totals": {
-  "스콰이어 베이스": 26
+  "스콰이어 베이스": 27
  },
- "fetched": 26,
- "unique": 26,
+ "fetched": 27,
+ "unique": 27,
  "kept": 15,
  "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 12,
  "stats": {
   "count": 15,
   "count_before_iqr": 15,
@@ -25,13 +25,24 @@
  },
  "listings": [
   {
+   "pid": 445509261,
+   "title": "스콰이어 클래식바이브 50s 프레시전 베이스",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T12:32:50Z",
+   "url": "https://m.bunjang.co.kr/products/445509261",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462551466,
    "title": "펜더 스콰이어 어피니티 베이스기타 P Jazz",
    "price": 284000,
    "status": "SELLING",
    "updated_at": "2026-12-19T11:22:27Z",
    "url": "https://m.bunjang.co.kr/products/462551466",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -60,17 +71,6 @@
    "condition": "중고"
   },
   {
-   "pid": 445509261,
-   "title": "스콰이어 클래식바이브 50s 프레시전 베이스",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T15:09:19Z",
-   "url": "https://m.bunjang.co.kr/products/445509261",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458305779,
    "title": "스콰이어 클래식바이브 70s 베이스 기타",
    "price": 450000,
@@ -88,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T11:46:07Z",
    "url": "https://m.bunjang.co.kr/products/457505630",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -194,5 +194,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:43:19+09:00"
+ "collected_at": "2026-12-21T06:35:06+09:00"
 }

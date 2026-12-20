@@ -5,27 +5,38 @@
   "ASUS TUF 게이밍 A16"
  ],
  "search_totals": {
-  "ASUS TUF A16": 45,
-  "ASUS TUF 게이밍 A16": 27
+  "ASUS TUF A16": 44,
+  "ASUS TUF 게이밍 A16": 26
  },
- "fetched": 72,
- "unique": 45,
- "kept": 8,
- "used_for_stats": 7,
+ "fetched": 70,
+ "unique": 44,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 35,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 750000,
-  "mean": 803429,
-  "p25": 529000,
-  "p75": 950000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 810000,
+  "mean": 890500,
+  "p25": 560500,
+  "p75": 1325000,
   "min": 420000,
-  "max": 1450000
+  "max": 1500000
  },
  "listings": [
+  {
+   "pid": 462856837,
+   "title": "ASUS TUF GAMING A16",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:51:34Z",
+   "url": "https://m.bunjang.co.kr/products/462856837",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 420670308,
    "title": "ASUS TUF FX505DU 라이젠7 지포스 1660Ti",
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T08:43:22Z",
    "url": "https://m.bunjang.co.kr/products/458952907",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -117,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:01:19+09:00"
 }

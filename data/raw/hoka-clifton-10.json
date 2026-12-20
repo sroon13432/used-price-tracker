@@ -4,26 +4,37 @@
   "호카 클리프톤 10"
  ],
  "search_totals": {
-  "호카 클리프톤 10": 30
+  "호카 클리프톤 10": 29
  },
- "fetched": 30,
- "unique": 30,
+ "fetched": 29,
+ "unique": 29,
  "kept": 26,
  "used_for_stats": 21,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 3,
  "stats": {
   "count": 21,
   "count_before_iqr": 21,
   "median": 130000,
-  "mean": 127221,
+  "mean": 126269,
   "p25": 86500,
   "p75": 160000,
   "min": 60000,
   "max": 199000
  },
  "listings": [
+  {
+   "pid": 455620590,
+   "title": "호카 클리프톤 10 그레이 스타더스트",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T11:19:53Z",
+   "url": "https://m.bunjang.co.kr/products/455620590",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 272434024,
    "title": "[240]호카 클리프톤10 와이드 신발정리 옷장정리 급처",
@@ -35,17 +46,6 @@
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 455620590,
-   "title": "호카 클리프톤 10 그레이 스타더스트",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:15:00Z",
-   "url": "https://m.bunjang.co.kr/products/455620590",
-   "favorites": 0,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -215,7 +215,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-30T05:32:09Z",
    "url": "https://m.bunjang.co.kr/products/435948444",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -235,7 +235,7 @@
   {
    "pid": 432455686,
    "title": "호카 클리프톤10 블랙  240",
-   "price": 159000,
+   "price": 139000,
    "status": "SELLING",
    "updated_at": "2026-09-17T05:16:42Z",
    "url": "https://m.bunjang.co.kr/products/432455686",
@@ -323,5 +323,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:33:45+09:00"
+ "collected_at": "2026-12-21T06:30:16+09:00"
 }

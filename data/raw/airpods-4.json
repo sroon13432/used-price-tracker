@@ -6,58 +6,493 @@
   "AirPods 4"
  ],
  "search_totals": {
-  "에어팟 4": 2457,
-  "에어팟4세대": 1252,
-  "AirPods 4": 2457
+  "에어팟 4": 2442,
+  "에어팟4세대": 1241,
+  "AirPods 4": 2442
  },
  "fetched": 360,
- "unique": 228,
- "kept": 96,
- "used_for_stats": 89,
- "excluded_new": 7,
+ "unique": 229,
+ "kept": 89,
+ "used_for_stats": 83,
+ "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 132,
+ "dropped": 140,
  "stats": {
-  "count": 88,
-  "count_before_iqr": 89,
+  "count": 83,
+  "count_before_iqr": 83,
   "median": 100000,
-  "mean": 100590,
-  "p25": 81250,
-  "p75": 119750,
+  "mean": 101608,
+  "p25": 85000,
+  "p75": 120000,
   "min": 60000,
   "max": 170000
  },
  "listings": [
   {
+   "pid": 463059833,
+   "title": "에어팟 4세대 노캔가능 찍힘있음",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T19:23:58Z",
+   "url": "https://m.bunjang.co.kr/products/463059833",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451071203,
+   "title": "에어팟 4세대 무하자",
+   "price": 82000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T18:52:58Z",
+   "url": "https://m.bunjang.co.kr/products/451071203",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456445598,
+   "title": "에어팟 4세대 미개봉새상품(노캔o)",
+   "price": 183000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T17:29:29Z",
+   "url": "https://m.bunjang.co.kr/products/456445598",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463053184,
+   "title": "애플 에어팟 4세대 노캔",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T17:20:36Z",
+   "url": "https://m.bunjang.co.kr/products/463053184",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451070002,
+   "title": "에어팟 4세대 노캔 풀박스",
+   "price": 108000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T16:20:34Z",
+   "url": "https://m.bunjang.co.kr/products/451070002",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463020358,
+   "title": "에어팟4세대 노캔O 급처",
+   "price": 107000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T16:08:22Z",
+   "url": "https://m.bunjang.co.kr/products/463020358",
+   "favorites": 0,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 458397746,
+   "title": "에어팟4",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T15:14:39Z",
+   "url": "https://m.bunjang.co.kr/products/458397746",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455876822,
+   "title": "에어팟4 노캔 ㅇ 100000",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T15:05:21Z",
+   "url": "https://m.bunjang.co.kr/products/455876822",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462043417,
+   "title": "에어팟4 노캔(anc)",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T14:51:52Z",
+   "url": "https://m.bunjang.co.kr/products/462043417",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462955192,
+   "title": "에어팟4세대 (노캔O)",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T14:29:43Z",
+   "url": "https://m.bunjang.co.kr/products/462955192",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461724025,
+   "title": "에어팟 4세대 노캔x 팝니다",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:46:53Z",
+   "url": "https://m.bunjang.co.kr/products/461724025",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462939988,
+   "title": "에어팟 4세대 풀박스 판매합니다",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:44:12Z",
+   "url": "https://m.bunjang.co.kr/products/462939988",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 435124792,
+   "title": "에어팟4 노캔 ㅍㅍ",
+   "price": 85500,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:30:16Z",
+   "url": "https://m.bunjang.co.kr/products/435124792",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462910947,
+   "title": "에어팟 4세대 노캔x",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T13:20:56Z",
+   "url": "https://m.bunjang.co.kr/products/462910947",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462903891,
+   "title": "에어팟 4 노캔",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T12:06:26Z",
+   "url": "https://m.bunjang.co.kr/products/462903891",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457918482,
+   "title": "애플 에어팟 4세대 c타입 노캔x",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T11:44:39Z",
+   "url": "https://m.bunjang.co.kr/products/457918482",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462893402,
+   "title": "에어팟4",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T11:38:55Z",
+   "url": "https://m.bunjang.co.kr/products/462893402",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462891339,
+   "title": "에어팟 4세대",
+   "price": 94000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T11:33:09Z",
+   "url": "https://m.bunjang.co.kr/products/462891339",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462882693,
+   "title": "애플 에어팟 4 (ANC) 풀박스",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T11:08:38Z",
+   "url": "https://m.bunjang.co.kr/products/462882693",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 358596070,
+   "title": "[단순개봉] 에어팟4세대 / 하나남았음",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T10:43:37Z",
+   "url": "https://m.bunjang.co.kr/products/358596070",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461539678,
+   "title": "에어팟 4세대 노이즈캔슬링 풀박스",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T10:08:54Z",
+   "url": "https://m.bunjang.co.kr/products/461539678",
+   "favorites": 6,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 445970727,
+   "title": "에어팟4 ANC 애플케어",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:39:23Z",
+   "url": "https://m.bunjang.co.kr/products/445970727",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441535184,
+   "title": "S급 에어팟 4세대 노캔 ANC 무선충전 풀박스",
+   "price": 139900,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:33:06Z",
+   "url": "https://m.bunjang.co.kr/products/441535184",
+   "favorites": 7,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 445268433,
+   "title": "에어팟 4 노캔 가능모델",
+   "price": 113050,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:12:07Z",
+   "url": "https://m.bunjang.co.kr/products/445268433",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461566930,
+   "title": "애플 에어팟 4세대 노캔 버전",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T08:07:56Z",
+   "url": "https://m.bunjang.co.kr/products/461566930",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460197905,
+   "title": "애플 에어팟 4세대 화이트 무선충전",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T08:06:23Z",
+   "url": "https://m.bunjang.co.kr/products/460197905",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462134801,
+   "title": "에어팟4 노캔 풀파츠",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T07:43:19Z",
+   "url": "https://m.bunjang.co.kr/products/462134801",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459829183,
+   "title": "에어팟 4세대",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T07:27:50Z",
+   "url": "https://m.bunjang.co.kr/products/459829183",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461677220,
+   "title": "에어팟 4세대 일반형",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T04:35:06Z",
+   "url": "https://m.bunjang.co.kr/products/461677220",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395872940,
+   "title": "에어팟 4세대(노캔X)",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T04:26:41Z",
+   "url": "https://m.bunjang.co.kr/products/395872940",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428668468,
+   "title": "에어팟 4세대 일반 모델",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T03:29:15Z",
+   "url": "https://m.bunjang.co.kr/products/428668468",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462723397,
+   "title": "[A급] 에어팟 4세대 노캔모델 풀박스",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T03:14:43Z",
+   "url": "https://m.bunjang.co.kr/products/462723397",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 462655127,
    "title": "에어팟4 노캔X",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T17:53:17Z",
+   "updated_at": "2026-12-20T03:08:22Z",
    "url": "https://m.bunjang.co.kr/products/462655127",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 435124792,
-   "title": "에어팟4 노캔 ㅍㅍ",
-   "price": 90000,
+   "pid": 462711376,
+   "title": "에어팟4세대",
+   "price": 70000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T16:31:46Z",
-   "url": "https://m.bunjang.co.kr/products/435124792",
-   "favorites": 3,
+   "updated_at": "2026-12-20T02:31:18Z",
+   "url": "https://m.bunjang.co.kr/products/462711376",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 462472928,
-   "title": "에어팟 4세대 노캔 애플케어플러스",
+   "pid": 461654402,
+   "title": "에어팟4미개봉노캔0새상품 판매합니다",
+   "price": 185000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T01:31:16Z",
+   "url": "https://m.bunjang.co.kr/products/461654402",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462135425,
+   "title": "에어팟 4세대 왼쪽유닛, 오른쪽유닛 (노캔, A3055, A3056)",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T01:15:49Z",
+   "url": "https://m.bunjang.co.kr/products/462135425",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457851078,
+   "title": "에어팟 4세대 본체, 왼쪽 노켄O",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T01:05:35Z",
+   "url": "https://m.bunjang.co.kr/products/457851078",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443439240,
+   "title": "애플 에어팟 4세대 ANC 액티브 노이즈 캔슬링 미개봉 풀박스 + 미개봉 보호케이스 + 미개봉 철가루스티커",
+   "price": 177000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T00:14:39Z",
+   "url": "https://m.bunjang.co.kr/products/443439240",
+   "favorites": 7,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 432762336,
+   "title": "에어팟 4세대 노이즈캔슬링 유닛 판매합니다  왼쪽 오른쪽",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T00:14:29Z",
+   "url": "https://m.bunjang.co.kr/products/432762336",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462420789,
+   "title": "에어팟 4세대 Anc 노캔",
    "price": 120000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T16:20:20Z",
-   "url": "https://m.bunjang.co.kr/products/462472928",
-   "favorites": 0,
+   "updated_at": "2026-12-20T00:05:24Z",
+   "url": "https://m.bunjang.co.kr/products/462420789",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -87,50 +522,14 @@
    "condition": "중고"
   },
   {
-   "pid": 462614301,
-   "title": "에어팟 4세대",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T14:18:41Z",
-   "url": "https://m.bunjang.co.kr/products/462614301",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462613660,
    "title": "애플 에어팟 4세대 (노캔x)",
    "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-19T14:16:54Z",
    "url": "https://m.bunjang.co.kr/products/462613660",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459971303,
-   "title": "애플 에어팟 4 노캔",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T14:08:17Z",
-   "url": "https://m.bunjang.co.kr/products/459971303",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441535184,
-   "title": "S급 에어팟 4세대 노캔 ANC 무선충전 풀박스",
-   "price": 139900,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:28:17Z",
-   "url": "https://m.bunjang.co.kr/products/441535184",
-   "favorites": 7,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -140,7 +539,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T12:27:43Z",
    "url": "https://m.bunjang.co.kr/products/462575005",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "풀박스",
     "박스있음"
@@ -148,62 +547,15 @@
    "condition": "중고"
   },
   {
-   "pid": 462043417,
-   "title": "에어팟4 노캔(anc)",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T12:27:26Z",
-   "url": "https://m.bunjang.co.kr/products/462043417",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445970727,
-   "title": "에어팟4 ANC 애플케어",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T12:01:51Z",
-   "url": "https://m.bunjang.co.kr/products/445970727",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462537849,
    "title": "급처! 에어팟4(노캔)",
-   "price": 119000,
+   "price": 109000,
    "status": "SELLING",
    "updated_at": "2026-12-19T10:40:37Z",
    "url": "https://m.bunjang.co.kr/products/462537849",
    "favorites": 0,
    "tags": [
     "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 445387843,
-   "title": "에어팟4 기본모델",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:39:54Z",
-   "url": "https://m.bunjang.co.kr/products/445387843",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462469032,
-   "title": "에어팟4노캔x 상태s 풀박스",
-   "price": 92000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:12:56Z",
-   "url": "https://m.bunjang.co.kr/products/462469032",
-   "favorites": 2,
-   "tags": [
-    "풀박스",
-    "박스있음"
    ],
    "condition": "중고"
   },
@@ -219,49 +571,13 @@
    "condition": "중고"
   },
   {
-   "pid": 461677220,
-   "title": "에어팟 4세대 노캔x",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:25:40Z",
-   "url": "https://m.bunjang.co.kr/products/461677220",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432762336,
-   "title": "에어팟 4세대 노이즈캔슬링 유닛 판매합니다  왼쪽 오른쪽",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:23:53Z",
-   "url": "https://m.bunjang.co.kr/products/432762336",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461539678,
-   "title": "에어팟 4세대 노이즈캔슬링 풀박스",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:04:38Z",
-   "url": "https://m.bunjang.co.kr/products/461539678",
-   "favorites": 4,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 461969249,
    "title": "싸게! 에어팟4(노캔안되는모델)",
    "price": 88000,
    "status": "SELLING",
    "updated_at": "2026-12-19T05:55:42Z",
    "url": "https://m.bunjang.co.kr/products/461969249",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -326,91 +642,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 395872940,
-   "title": "에어팟 4세대(노캔X)",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:41:44Z",
-   "url": "https://m.bunjang.co.kr/products/395872940",
-   "favorites": 20,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 306610241,
-   "title": "<새상품>에어팟4 세대 본체 노캔  케이스 충전기 ANC",
-   "price": 93000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:41:33Z",
-   "url": "https://m.bunjang.co.kr/products/306610241",
-   "favorites": 40,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 305656176,
-   "title": "<새상품>기본형 에어팟4 세대 왼쪽 유닛 한쪽 (노캔x)",
-   "price": 67000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:41:33Z",
-   "url": "https://m.bunjang.co.kr/products/305656176",
-   "favorites": 30,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462420789,
-   "title": "에어팟 4세대 Anc 노캔",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:34:12Z",
-   "url": "https://m.bunjang.co.kr/products/462420789",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416628932,
-   "title": "에어팟4 노캔 가능 본체&왼쪽 유닛",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T02:46:04Z",
-   "url": "https://m.bunjang.co.kr/products/416628932",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456667057,
-   "title": "에어팟 노캔4세대",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T02:41:35Z",
-   "url": "https://m.bunjang.co.kr/products/456667057",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443439240,
-   "title": "애플 에어팟 4세대 ANC 액티브 노이즈 캔슬링 미개봉 풀박스 + 미개봉 보호케이스 + 미개봉 철가루스티커",
-   "price": 177000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T02:41:06Z",
-   "url": "https://m.bunjang.co.kr/products/443439240",
-   "favorites": 7,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 461005365,
    "title": "에어팟 4세대 노캔",
    "price": 110000,
@@ -418,17 +649,6 @@
    "updated_at": "2026-12-19T02:20:12Z",
    "url": "https://m.bunjang.co.kr/products/461005365",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459266105,
-   "title": "에어팟 4 anc 판매합니다 (본체 + 오른쪽 유닛)",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T02:12:01Z",
-   "url": "https://m.bunjang.co.kr/products/459266105",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -457,67 +677,12 @@
    "condition": "중고"
   },
   {
-   "pid": 461674888,
-   "title": "에어팟 4세대 일반모델",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T21:31:24Z",
-   "url": "https://m.bunjang.co.kr/products/461674888",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437730981,
-   "title": "에어팟 4 일반 버전 판매",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T20:57:37Z",
-   "url": "https://m.bunjang.co.kr/products/437730981",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462278887,
    "title": "에어팟 4 싸게팝니다",
-   "price": 100000,
+   "price": 96000,
    "status": "SELLING",
    "updated_at": "2026-12-18T14:06:23Z",
    "url": "https://m.bunjang.co.kr/products/462278887",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462233612,
-   "title": "에어팟4 노캔x 오른쪽유닛+본체",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T11:45:29Z",
-   "url": "https://m.bunjang.co.kr/products/462233612",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458397746,
-   "title": "에어팟4",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T11:42:02Z",
-   "url": "https://m.bunjang.co.kr/products/458397746",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462206680,
-   "title": "에어팟 4세대",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T10:10:55Z",
-   "url": "https://m.bunjang.co.kr/products/462206680",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -534,53 +699,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462177229,
-   "title": "애플 에어팟 4세대 노캔o 무선충전o",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:22:10Z",
-   "url": "https://m.bunjang.co.kr/products/462177229",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462174249,
-   "title": "애플 에어팟 4세대 풀박스 노캔o",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:12:40Z",
-   "url": "https://m.bunjang.co.kr/products/462174249",
-   "favorites": 1,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 462135425,
-   "title": "에어팟 4세대 왼쪽유닛, 오른쪽유닛 (노캔, A3055, A3056)",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T05:45:54Z",
-   "url": "https://m.bunjang.co.kr/products/462135425",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462134801,
-   "title": "에어팟4 노캔 풀파츠",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T05:43:19Z",
-   "url": "https://m.bunjang.co.kr/products/462134801",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 462119167,
@@ -622,7 +740,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T00:07:03Z",
    "url": "https://m.bunjang.co.kr/products/462059990",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -633,7 +751,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T15:00:24Z",
    "url": "https://m.bunjang.co.kr/products/461884204",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "풀박스",
     "박스있음"
@@ -667,22 +785,11 @@
   {
    "pid": 461875146,
    "title": "에어팟 4세대 노캔 ㅇ 무료배송 ㅇ",
-   "price": 98000,
+   "price": 94000,
    "status": "SELLING",
    "updated_at": "2026-12-17T07:13:16Z",
    "url": "https://m.bunjang.co.kr/products/461875146",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461724025,
-   "title": "에어팟 4세대 노캔x 팝니다",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:01:15Z",
-   "url": "https://m.bunjang.co.kr/products/461724025",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -698,45 +805,9 @@
    "condition": "중고"
   },
   {
-   "pid": 461757306,
-   "title": "에어팟 4 액티브 노이즈캔슬링 풀박스",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T17:01:17Z",
-   "url": "https://m.bunjang.co.kr/products/461757306",
-   "favorites": 0,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 461722227,
-   "title": "에어팟 4 노이즈캔슬링",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T14:01:35Z",
-   "url": "https://m.bunjang.co.kr/products/461722227",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461235057,
-   "title": "에어팟4 노이즈캔슬링",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T13:28:47Z",
-   "url": "https://m.bunjang.co.kr/products/461235057",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461168070,
    "title": "에어팟 4세대",
-   "price": 95000,
+   "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-16T12:58:46Z",
    "url": "https://m.bunjang.co.kr/products/461168070",
@@ -746,15 +817,13 @@
   },
   {
    "pid": 461697116,
-   "title": "급처[S급]에어팟4 (노캔o) 팔아요!!",
-   "price": 118000,
+   "title": "[SS급]에어팟4 (노캔o) 팔아요!!",
+   "price": 138000,
    "status": "SELLING",
    "updated_at": "2026-12-16T12:46:47Z",
    "url": "https://m.bunjang.co.kr/products/461697116",
    "favorites": 3,
-   "tags": [
-    "급처"
-   ],
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -808,7 +877,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T00:16:01Z",
    "url": "https://m.bunjang.co.kr/products/461182574",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -863,7 +932,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T10:59:30Z",
    "url": "https://m.bunjang.co.kr/products/461119585",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -879,17 +948,6 @@
    "condition": "중고"
   },
   {
-   "pid": 453019578,
-   "title": "에어팟4세대(ANC), A-급, H240~, A3059",
-   "price": 161000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T08:46:03Z",
-   "url": "https://m.bunjang.co.kr/products/453019578",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460945262,
    "title": "애플 에어팟 4세대 기본형",
    "price": 105000,
@@ -901,26 +959,13 @@
    "condition": "중고"
   },
   {
-   "pid": 460901108,
-   "title": "S 애플 에어팟 4세대 C타입 이어팁 박스없어요",
-   "price": 139000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T14:26:04Z",
-   "url": "https://m.bunjang.co.kr/products/460901108",
-   "favorites": 0,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460890793,
    "title": "애플 에어팟Airpods 4세대 노이즈캔슬링O 풀박",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-14T13:55:19Z",
    "url": "https://m.bunjang.co.kr/products/460890793",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "풀박스"
    ],
@@ -944,98 +989,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T11:23:11Z",
    "url": "https://m.bunjang.co.kr/products/460828717",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460819420,
-   "title": "에어팟 4 노캔",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T10:55:54Z",
-   "url": "https://m.bunjang.co.kr/products/460819420",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460813436,
-   "title": "[급처]에어팟 4세대 엑티브 노이즈켄슬링모델",
-   "price": 225000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T10:41:53Z",
-   "url": "https://m.bunjang.co.kr/products/460813436",
-   "favorites": 0,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 460398681,
-   "title": "에어팟 4세대 풀박 국내 정품",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T06:01:47Z",
-   "url": "https://m.bunjang.co.kr/products/460398681",
-   "favorites": 0,
-   "tags": [
-    "풀박스"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 460197905,
-   "title": "애플 에어팟 4세대 화이트 무선충전",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T03:34:41Z",
-   "url": "https://m.bunjang.co.kr/products/460197905",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460543680,
-   "title": "에어팟 4 기본 모델",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T00:04:49Z",
-   "url": "https://m.bunjang.co.kr/products/460543680",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460484890,
-   "title": "에어팟4 노캔o 본체 오른쪽 유닛",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T19:55:01Z",
-   "url": "https://m.bunjang.co.kr/products/460484890",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460206987,
-   "title": "에어팟 4세대",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T04:26:23Z",
-   "url": "https://m.bunjang.co.kr/products/460206987",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460205030,
-   "title": "에어팟 4세대 노캔x",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T04:19:33Z",
-   "url": "https://m.bunjang.co.kr/products/460205030",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -1066,20 +1019,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460174530,
-   "title": "에어팟 4세대 노캔가능모델풀박스",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T02:33:25Z",
-   "url": "https://m.bunjang.co.kr/products/460174530",
-   "favorites": 4,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460141555,
    "title": "에어팟 4",
    "price": 75000,
@@ -1102,20 +1041,9 @@
    "condition": "중고"
   },
   {
-   "pid": 459831761,
-   "title": "에어팟 4 노캔 ㅇ",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T05:07:28Z",
-   "url": "https://m.bunjang.co.kr/products/459831761",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459531174,
    "title": "에어팟4노캔 풀박스",
-   "price": 100000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-12-11T08:23:57Z",
    "url": "https://m.bunjang.co.kr/products/459531174",
@@ -1147,20 +1075,7 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 458864000,
-   "title": "에어팟4 미개봉 새제품",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:02:32Z",
-   "url": "https://m.bunjang.co.kr/products/458864000",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-20T05:41:12+09:00"
+ "collected_at": "2026-12-21T05:41:58+09:00"
 }

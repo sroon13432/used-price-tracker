@@ -6,28 +6,39 @@
   "라데온 7600"
  ],
  "search_totals": {
-  "RX 7600": 61,
-  "7600 그래픽카드": 4,
-  "라데온 7600": 4
+  "RX 7600": 62,
+  "7600 그래픽카드": 6,
+  "라데온 7600": 6
  },
- "fetched": 69,
- "unique": 49,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 74,
+ "unique": 50,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 47,
  "stats": {
-  "count": 2,
-  "median": 360000,
-  "mean": 360000,
-  "p25": 340000,
+  "count": 3,
+  "median": 340000,
+  "mean": 340000,
+  "p25": 300000,
   "p75": 380000,
-  "min": 340000,
+  "min": 300000,
   "max": 380000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462779003,
+   "title": "ASUS 라데온 rx7600 그래픽카드 판매합니다",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T06:10:10Z",
+   "url": "https://m.bunjang.co.kr/products/462779003",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462490502,
    "title": "그래픽카드 RX7600 게이밍 OC 8GB",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T08:18:51Z",
    "url": "https://m.bunjang.co.kr/products/462490502",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:36:37+09:00"
+ "collected_at": "2026-12-21T05:37:13+09:00"
 }

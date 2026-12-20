@@ -6,28 +6,50 @@
   "helinox chair one"
  ],
  "search_totals": {
-  "헬리녹스 체어원": 84,
-  "체어원 캠핑의자": 76,
-  "helinox chair one": 0
+  "헬리녹스 체어원": 83,
+  "체어원 캠핑의자": 77,
+  "helinox chair one": 1
  },
- "fetched": 160,
+ "fetched": 161,
  "unique": 125,
- "kept": 50,
- "used_for_stats": 36,
+ "kept": 51,
+ "used_for_stats": 37,
  "excluded_new": 14,
  "excluded_variant": 0,
- "dropped": 75,
+ "dropped": 74,
  "stats": {
-  "count": 36,
-  "count_before_iqr": 36,
+  "count": 37,
+  "count_before_iqr": 37,
   "median": 150000,
-  "mean": 143024,
+  "mean": 144023,
   "p25": 85000,
   "p75": 200000,
   "min": 46500,
   "max": 250000
  },
  "listings": [
+  {
+   "pid": 451312697,
+   "title": "헬리녹스 체어원 블랙",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T06:03:50Z",
+   "url": "https://m.bunjang.co.kr/products/451312697",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462710722,
+   "title": "Helinox x Jordan Chair One",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T02:28:57Z",
+   "url": "https://m.bunjang.co.kr/products/462710722",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462653316,
    "title": "헬리녹스 체어 원 2개 (새상품)",
@@ -86,17 +108,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451312697,
-   "title": "헬리녹스 체어원 블랙",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T00:30:21Z",
-   "url": "https://m.bunjang.co.kr/products/451312697",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 183066614,
@@ -607,5 +618,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:00:07+09:00"
+ "collected_at": "2026-12-21T05:56:30+09:00"
 }

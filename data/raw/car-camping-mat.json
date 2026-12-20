@@ -4,26 +4,63 @@
   "차박 매트"
  ],
  "search_totals": {
-  "차박 매트": 117
+  "차박 매트": 118
  },
- "fetched": 117,
- "unique": 117,
- "kept": 66,
- "used_for_stats": 57,
+ "fetched": 118,
+ "unique": 118,
+ "kept": 67,
+ "used_for_stats": 58,
  "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 51,
  "stats": {
-  "count": 57,
-  "count_before_iqr": 57,
+  "count": 58,
+  "count_before_iqr": 58,
   "median": 80000,
-  "mean": 109470,
+  "mean": 108962,
   "p25": 50000,
-  "p75": 165000,
+  "p75": 162500,
   "min": 40000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 411698367,
+   "title": "웨어엑스 경량 에어매트 싱글 새상품 1.1kg 백패킹 차박 캠핑매트",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T15:05:22Z",
+   "url": "https://m.bunjang.co.kr/products/411698367",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 232635156,
+   "title": "팰리세이드(더뉴호환) 캠핑차박 트렁크매트 7인승",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T12:08:00Z",
+   "url": "https://m.bunjang.co.kr/products/232635156",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456882244,
+   "title": "새제품] 5V USB 2인용 전기요 캠핑전기요 USB포트 차박전기매트 캠핑용품 낚시용품",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T07:46:19Z",
+   "url": "https://m.bunjang.co.kr/products/456882244",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 462457664,
    "title": "디 올 싼타페(MX5) 6인승 트렁크 차박매트.",
@@ -146,32 +183,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 411698367,
-   "title": "웨어엑스 경량 에어매트 싱글 새상품 1.1kg 백패킹 차박 캠핑매트",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:55:02Z",
-   "url": "https://m.bunjang.co.kr/products/411698367",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 456882244,
-   "title": "새제품] 5V USB 2인용 전기요 캠핑전기요 USB포트 차박전기매트 캠핑용품 낚시용품",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T08:31:31Z",
-   "url": "https://m.bunjang.co.kr/products/456882244",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 431369259,
@@ -771,5 +782,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:38:32+09:00"
+ "collected_at": "2026-12-21T06:35:06+09:00"
 }

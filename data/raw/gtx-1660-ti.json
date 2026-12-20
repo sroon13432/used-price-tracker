@@ -5,33 +5,44 @@
   "GTX 1660 Ti 6GB"
  ],
  "search_totals": {
-  "GTX 1660 Ti": 30,
-  "GTX 1660 Ti 6GB": 5
+  "GTX 1660 Ti": 29,
+  "GTX 1660 Ti 6GB": 4
  },
- "fetched": 35,
- "unique": 30,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 33,
+ "unique": 29,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 26,
  "stats": {
-  "count": 2,
-  "median": 157500,
-  "mean": 157500,
-  "p25": 150000,
+  "count": 3,
+  "median": 150000,
+  "mean": 153333,
+  "p25": 145000,
   "p75": 165000,
-  "min": 150000,
+  "min": 145000,
   "max": 165000,
   "small_sample": true
  },
  "listings": [
   {
+   "pid": 462919392,
+   "title": "조탁 그래픽카드 지포스 GTX 1660Ti",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T12:48:10Z",
+   "url": "https://m.bunjang.co.kr/products/462919392",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 436011886,
    "title": "중고 gtx1660ti  6g 캘럭시",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-14T01:31:59Z",
+   "updated_at": "2026-12-20T06:44:05Z",
    "url": "https://m.bunjang.co.kr/products/436011886",
    "favorites": 13,
    "tags": [],
@@ -49,5 +60,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:01:19+09:00"
 }

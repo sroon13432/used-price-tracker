@@ -5,16 +5,16 @@
   "코브라 LTDx 드라이버"
  ],
  "search_totals": {
-  "코브라 LTDx": 32,
-  "코브라 LTDx 드라이버": 15
+  "코브라 LTDx": 33,
+  "코브라 LTDx 드라이버": 16
  },
- "fetched": 47,
- "unique": 32,
+ "fetched": 49,
+ "unique": 33,
  "kept": 20,
  "used_for_stats": 18,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 13,
  "stats": {
   "count": 18,
   "count_before_iqr": 18,
@@ -27,13 +27,26 @@
  },
  "listings": [
   {
+   "pid": 361892501,
+   "title": "새상품/코브라 ltdx12도 여성 드라이버",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T05:52:06Z",
+   "url": "https://m.bunjang.co.kr/products/361892501",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 462659400,
    "title": "코브라 LTDx 드라이버 + 헤드커버",
    "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-12-19T19:02:07Z",
    "url": "https://m.bunjang.co.kr/products/462659400",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -47,19 +60,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 361892501,
-   "title": "새상품/코브라 ltdx12도 여성 드라이버",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T15:50:48Z",
-   "url": "https://m.bunjang.co.kr/products/361892501",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 458299376,
@@ -251,5 +251,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:24:10+09:00"
+ "collected_at": "2026-12-21T06:20:38+09:00"
 }

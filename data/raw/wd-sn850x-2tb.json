@@ -6,28 +6,50 @@
   "850X 2테라"
  ],
  "search_totals": {
-  "SN850X 2TB": 19,
-  "WD SN850X": 21,
+  "SN850X 2TB": 21,
+  "WD SN850X": 23,
   "850X 2테라": 2
  },
- "fetched": 42,
- "unique": 31,
- "kept": 8,
- "used_for_stats": 6,
+ "fetched": 46,
+ "unique": 33,
+ "kept": 9,
+ "used_for_stats": 7,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 24,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 397500,
-  "mean": 395833,
-  "p25": 372500,
-  "p75": 427500,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 405000,
+  "mean": 406429,
+  "p25": 390000,
+  "p75": 450000,
   "min": 320000,
-  "max": 450000
+  "max": 460000
  },
  "listings": [
+  {
+   "pid": 460822622,
+   "title": "WD BLACK SN850X NVMe SSD 2TB",
+   "price": 460000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T07:44:03Z",
+   "url": "https://m.bunjang.co.kr/products/460822622",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462741175,
+   "title": "SN850X SSD 2tb",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T05:01:08Z",
+   "url": "https://m.bunjang.co.kr/products/462741175",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461781887,
    "title": "WD BLACK SN850X 2TB NVMe SSD",
@@ -46,18 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T12:41:24Z",
    "url": "https://m.bunjang.co.kr/products/461695319",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460976483,
-   "title": "Sn850x 2tb",
-   "price": 390000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T01:41:16Z",
-   "url": "https://m.bunjang.co.kr/products/460976483",
-   "favorites": 7,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -121,5 +132,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:50:33+09:00"
+ "collected_at": "2026-12-21T05:51:41+09:00"
 }

@@ -6,28 +6,52 @@
   "balmuda toaster"
  ],
  "search_totals": {
-  "발뮤다 더 토스터": 8,
-  "발뮤다 토스터": 11,
+  "발뮤다 더 토스터": 7,
+  "발뮤다 토스터": 9,
   "balmuda toaster": 0
  },
- "fetched": 19,
- "unique": 11,
- "kept": 9,
- "used_for_stats": 6,
+ "fetched": 16,
+ "unique": 9,
+ "kept": 8,
+ "used_for_stats": 5,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 1,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 226500,
-  "mean": 226167,
-  "p25": 174750,
-  "p75": 293750,
+  "count": 5,
+  "median": 213000,
+  "mean": 214400,
+  "p25": 99000,
+  "p75": 320000,
   "min": 99000,
-  "max": 320000
+  "max": 320000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 445482166,
+   "title": "발뮤다 토스터기",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T16:03:12Z",
+   "url": "https://m.bunjang.co.kr/products/445482166",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 385643583,
+   "title": "[미개봉품] 발뮤다 더 토스터 블랙 프로 판매 (+이은주 세라믹 트레이 포함)",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T03:49:24Z",
+   "url": "https://m.bunjang.co.kr/products/385643583",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 462365550,
    "title": "발뮤다 더 토스터 화이트",
@@ -35,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T01:02:19Z",
    "url": "https://m.bunjang.co.kr/products/462365550",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -51,41 +75,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 445482166,
-   "title": "발뮤다 토스터기",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T01:02:52Z",
-   "url": "https://m.bunjang.co.kr/products/445482166",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 385643583,
-   "title": "[미개봉품] 발뮤다 더 토스터 블랙 프로 판매 (+이은주 세라믹 트레이 포함)",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T00:44:25Z",
-   "url": "https://m.bunjang.co.kr/products/385643583",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457857038,
-   "title": "발뮤다 더 토스터 프로 화이트",
-   "price": 285000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T07:41:32Z",
-   "url": "https://m.bunjang.co.kr/products/457857038",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 438655741,
@@ -134,5 +123,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:55:20+09:00"
+ "collected_at": "2026-12-21T05:51:41+09:00"
 }

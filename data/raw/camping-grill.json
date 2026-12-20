@@ -8,24 +8,35 @@
   "캠핑 그릴": 207,
   "캠핑 그릴·바베큐": 83
  },
- "fetched": 190,
- "unique": 144,
- "kept": 52,
- "used_for_stats": 45,
+ "fetched": 203,
+ "unique": 152,
+ "kept": 55,
+ "used_for_stats": 48,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 92,
+ "dropped": 97,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 45,
+  "count": 46,
+  "count_before_iqr": 48,
   "median": 60000,
-  "mean": 79675,
-  "p25": 48250,
-  "p75": 99749,
+  "mean": 76993,
+  "p25": 48750,
+  "p75": 94500,
   "min": 40000,
-  "max": 189000
+  "max": 169000
  },
  "listings": [
+  {
+   "pid": 459230641,
+   "title": "제드 캠핑 올리브가스 BBQ 그릴팬 구이바다",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:34:38Z",
+   "url": "https://m.bunjang.co.kr/products/459230641",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 302526649,
    "title": "바베큐그릴",
@@ -34,17 +45,6 @@
    "updated_at": "2026-12-19T12:04:51Z",
    "url": "https://m.bunjang.co.kr/products/302526649",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459230641,
-   "title": "제드 캠핑 올리브가스 BBQ 그릴팬 구이바다",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T05:02:48Z",
-   "url": "https://m.bunjang.co.kr/products/459230641",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -99,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T16:20:47Z",
    "url": "https://m.bunjang.co.kr/products/461752589",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -308,6 +308,17 @@
    "condition": "중고"
   },
   {
+   "pid": 333433228,
+   "title": "국산 무쇠 주물 숯불 갈비 돼지갈비 캠핑 구이판 무쇠 그릴",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-10-03T09:39:26Z",
+   "url": "https://m.bunjang.co.kr/products/333433228",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 435112830,
    "title": "3웨이 코베아 멀티그릴 3 way 올인원 구이바다 (주의 전골팬 없음) 던캠핑 의자 낚시 등산 야유회",
    "price": 65000,
@@ -407,6 +418,17 @@
    "updated_at": "2026-08-14T04:40:14Z",
    "url": "https://m.bunjang.co.kr/products/424224819",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 340102521,
+   "title": "캠핑 노르딕캠프 구이스타 구이바다 버너 그릴",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-08-13T22:51:32Z",
+   "url": "https://m.bunjang.co.kr/products/340102521",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -523,6 +545,17 @@
    "condition": "중고"
   },
   {
+   "pid": 331537964,
+   "title": "캠핑 휴대용 멀티그릴 국 고기 찌개",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-04-22T22:59:43Z",
+   "url": "https://m.bunjang.co.kr/products/331537964",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 304650730,
    "title": "캠핑용 휴대용 접이식 스토브 바베큐 그릴 오븐 조리기구",
    "price": 169000,
@@ -615,5 +648,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:48:06+09:00"
+ "collected_at": "2026-12-21T06:39:55+09:00"
 }

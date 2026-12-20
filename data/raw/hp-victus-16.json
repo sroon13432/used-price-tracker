@@ -6,11 +6,11 @@
   "Victus 16"
  ],
  "search_totals": {
-  "HP 빅터스 16": 23,
+  "HP 빅터스 16": 22,
   "빅터스 16": 23,
   "Victus 16": 2
  },
- "fetched": 48,
+ "fetched": 47,
  "unique": 25,
  "kept": 18,
  "used_for_stats": 17,
@@ -21,13 +21,24 @@
   "count": 17,
   "count_before_iqr": 17,
   "median": 925000,
-  "mean": 925000,
-  "p25": 785000,
+  "mean": 912647,
+  "p25": 740000,
   "p75": 1100000,
   "min": 500000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 462747705,
+   "title": "빅터스16 3060",
+   "price": 690000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T04:36:16Z",
+   "url": "https://m.bunjang.co.kr/products/462747705",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462535965,
    "title": "[상태최상] HP 빅터스16 게이밍 노트북 (i5-12500H, RTX 3050 Ti, RAM 8GB)",
@@ -35,18 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T10:34:21Z",
    "url": "https://m.bunjang.co.kr/products/462535965",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461624574,
-   "title": "HP 빅터스15 8645H 4050 16GB 1TB",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T08:53:21Z",
-   "url": "https://m.bunjang.co.kr/products/461624574",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -123,7 +123,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-15T08:56:24Z",
    "url": "https://m.bunjang.co.kr/products/434409072",
-   "favorites": 56,
+   "favorites": 57,
    "tags": [],
    "condition": "중고"
   },
@@ -145,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-22T02:53:22Z",
    "url": "https://m.bunjang.co.kr/products/421404766",
-   "favorites": 19,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -229,5 +229,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-20T05:45:46+09:00"
+ "collected_at": "2026-12-21T05:46:51+09:00"
 }

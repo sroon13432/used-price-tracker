@@ -8,24 +8,35 @@
   "테일러메이드 P770": 115,
   "테일러메이드 P770 아이언": 105
  },
- "fetched": 220,
- "unique": 104,
+ "fetched": 212,
+ "unique": 102,
  "kept": 76,
  "used_for_stats": 75,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 26,
  "stats": {
   "count": 71,
   "count_before_iqr": 75,
   "median": 749000,
-  "mean": 788243,
+  "mean": 788172,
   "p25": 650000,
   "p75": 910000,
   "min": 320000,
   "max": 1390000
  },
  "listings": [
+  {
+   "pid": 457323914,
+   "title": "테일러메이드 P770 5세대 아이언 세트 4~p",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T08:02:24Z",
+   "url": "https://m.bunjang.co.kr/products/457323914",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462665178,
    "title": "(중고) 테일러메이드 P770 4-P 아이언세트 950 S강도 M2...",
@@ -49,17 +60,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457323914,
-   "title": "테일러메이드 P770 5세대 아이언 세트 4~p",
-   "price": 905000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:43:32Z",
-   "url": "https://m.bunjang.co.kr/products/457323914",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 423265507,
    "title": "테일러메이드 P770 3세대 포지드 MODUS3 TOUR115 S",
    "price": 670000,
@@ -77,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T01:37:17Z",
    "url": "https://m.bunjang.co.kr/products/462080232",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -407,7 +407,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-31T08:00:24Z",
    "url": "https://m.bunjang.co.kr/products/444603546",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -865,5 +865,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:24:10+09:00"
+ "collected_at": "2026-12-21T06:20:38+09:00"
 }

@@ -5,35 +5,46 @@
   "고프로 히어로 8 블랙"
  ],
  "search_totals": {
-  "고프로 히어로8": 7,
-  "고프로 히어로 8 블랙": 5
+  "고프로 히어로8": 9,
+  "고프로 히어로 8 블랙": 7
  },
- "fetched": 12,
- "unique": 7,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 16,
+ "unique": 9,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 5,
+  "count": 7,
+  "count_before_iqr": 7,
   "median": 200000,
-  "mean": 205800,
-  "p25": 160000,
-  "p75": 300000,
+  "mean": 210571,
+  "p25": 169000,
+  "p75": 250000,
   "min": 160000,
-  "max": 300000,
-  "small_sample": true
+  "max": 300000
  },
  "listings": [
   {
-   "pid": 461030629,
-   "title": "고프로 히어로 8",
-   "price": 160000,
+   "pid": 418504724,
+   "title": "고프로 히어로 8 블랙 (악세사리 포함)",
+   "price": 195000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T05:36:27Z",
-   "url": "https://m.bunjang.co.kr/products/461030629",
+   "updated_at": "2026-12-20T18:37:50Z",
+   "url": "https://m.bunjang.co.kr/products/418504724",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462773859,
+   "title": "고프로 히어로8 블랙",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T05:55:02Z",
+   "url": "https://m.bunjang.co.kr/products/462773859",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -42,9 +53,20 @@
    "title": "고프로 히어로8 블랙 세트 | GoPro Hero 8 Black Set",
    "price": 169000,
    "status": "SELLING",
-   "updated_at": "2026-12-12T02:39:53Z",
+   "updated_at": "2026-12-20T03:32:43Z",
    "url": "https://m.bunjang.co.kr/products/457295100",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461030629,
+   "title": "고프로 히어로 8",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T05:36:27Z",
+   "url": "https://m.bunjang.co.kr/products/461030629",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:48:06+09:00"
+ "collected_at": "2026-12-21T06:39:55+09:00"
 }

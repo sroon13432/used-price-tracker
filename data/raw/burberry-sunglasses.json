@@ -4,22 +4,22 @@
   "버버리 선글라스"
  ],
  "search_totals": {
-  "버버리 선글라스": 85
+  "버버리 선글라스": 86
  },
  "fetched": 86,
- "unique": 84,
- "kept": 72,
- "used_for_stats": 45,
+ "unique": 85,
+ "kept": 73,
+ "used_for_stats": 46,
  "excluded_new": 27,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 45,
-  "count_before_iqr": 45,
+  "count": 46,
+  "count_before_iqr": 46,
   "median": 150000,
-  "mean": 155604,
-  "p25": 100000,
-  "p75": 212000,
+  "mean": 153646,
+  "p25": 99750,
+  "p75": 210000,
   "min": 70000,
   "max": 280000
  },
@@ -27,9 +27,9 @@
   {
    "pid": 411094402,
    "title": "[OS] 버버리 메탈로고 스퀘어 보잉 선글라스 실버 판매합니다",
-   "price": 220000,
+   "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T18:25:17Z",
+   "updated_at": "2026-12-20T18:04:47Z",
    "url": "https://m.bunjang.co.kr/products/411094402",
    "favorites": 2,
    "tags": [],
@@ -40,9 +40,22 @@
    "title": "버버리 선글라스 블랙 새상품",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T14:07:35Z",
+   "updated_at": "2026-12-20T13:56:37Z",
    "url": "https://m.bunjang.co.kr/products/441366841",
    "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 394650774,
+   "title": "새상품급 버버리 Burberry 정품 선글라스 자외선 차단 안경",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T23:58:34Z",
+   "url": "https://m.bunjang.co.kr/products/394650774",
+   "favorites": 7,
    "tags": [
     "미개봉/새것"
    ],
@@ -93,19 +106,6 @@
    "updated_at": "2026-12-13T03:42:34Z",
    "url": "https://m.bunjang.co.kr/products/400332655",
    "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 394650774,
-   "title": "새상품급 버버리 Burberry 정품 선글라스 자외선 차단 안경",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T00:12:24Z",
-   "url": "https://m.bunjang.co.kr/products/394650774",
-   "favorites": 7,
    "tags": [
     "미개봉/새것"
    ],
@@ -201,13 +201,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 455708044,
+   "pid": 455708172,
    "title": "버버리 선글라스",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-01T01:51:34Z",
-   "url": "https://m.bunjang.co.kr/products/455708044",
-   "favorites": 3,
+   "updated_at": "2026-12-01T01:52:22Z",
+   "url": "https://m.bunjang.co.kr/products/455708172",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -636,6 +636,17 @@
    "condition": "중고"
   },
   {
+   "pid": 410249960,
+   "title": "버버리 선글라스 B8874/S WV7",
+   "price": 85500,
+   "status": "SELLING",
+   "updated_at": "2026-08-01T10:32:12Z",
+   "url": "https://m.bunjang.co.kr/products/410249960",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 422168762,
    "title": "버버리(Burberry) 클래식 오벌 캣아이 선글라스",
    "price": 220000,
@@ -877,5 +888,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:38:32+09:00"
+ "collected_at": "2026-12-21T06:30:16+09:00"
 }

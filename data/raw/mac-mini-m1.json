@@ -4,19 +4,19 @@
   "맥 미니 M1"
  ],
  "search_totals": {
-  "맥 미니 M1": 163
+  "맥 미니 M1": 159
  },
  "fetched": 120,
  "unique": 120,
- "kept": 4,
- "used_for_stats": 2,
+ "kept": 6,
+ "used_for_stats": 3,
  "excluded_new": 0,
- "excluded_variant": 2,
- "dropped": 116,
+ "excluded_variant": 3,
+ "dropped": 114,
  "stats": {
-  "count": 2,
-  "median": 469500,
-  "mean": 469500,
+  "count": 3,
+  "median": 470000,
+  "mean": 469667,
   "p25": 399000,
   "p75": 540000,
   "min": 399000,
@@ -25,13 +25,24 @@
  },
  "listings": [
   {
+   "pid": 462884417,
+   "title": "맥미니 M1 실버 8/256",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T11:13:38Z",
+   "url": "https://m.bunjang.co.kr/products/462884417",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462572783,
    "title": "M1 맥미니 8GB / 512GB 팝니다 (24시간 AI 봇 / 자동화 / 서브 PC 강추)",
    "price": 540000,
    "status": "SELLING",
    "updated_at": "2026-12-19T12:21:51Z",
    "url": "https://m.bunjang.co.kr/products/462572783",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -42,9 +53,20 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T05:15:41Z",
    "url": "https://m.bunjang.co.kr/products/462128222",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 433561250,
+   "title": "맥미니 m1/ 8c cpu / 16gb / 8c gpu / 2TB",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-09-21T04:48:45Z",
+   "url": "https://m.bunjang.co.kr/products/433561250",
+   "favorites": 5,
+   "tags": [],
+   "condition": "상위구성"
   },
   {
    "pid": 432716708,
@@ -69,5 +91,5 @@
    "condition": "상위구성"
   }
  ],
- "collected_at": "2026-12-20T06:04:54+09:00"
+ "collected_at": "2026-12-21T06:01:19+09:00"
 }

@@ -4,33 +4,55 @@
   "와인셀러"
  ],
  "search_totals": {
-  "와인셀러": 53
+  "와인셀러": 54
  },
- "fetched": 53,
- "unique": 52,
- "kept": 24,
- "used_for_stats": 15,
+ "fetched": 54,
+ "unique": 53,
+ "kept": 26,
+ "used_for_stats": 17,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 27,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 15,
-  "median": 110000,
-  "mean": 129917,
-  "p25": 102000,
-  "p75": 165750,
+  "count": 15,
+  "count_before_iqr": 17,
+  "median": 120000,
+  "mean": 170600,
+  "p25": 108000,
+  "p75": 200000,
   "min": 90000,
-  "max": 200000
+  "max": 400000
  },
  "listings": [
+  {
+   "pid": 462955708,
+   "title": "빈디스 플러스 M 와인셀러 200구",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T14:31:26Z",
+   "url": "https://m.bunjang.co.kr/products/462955708",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462666068,
    "title": "네고가능)보보스 와인셀러 32병 듀얼 와인냉장고 JC-65A",
    "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T21:38:14Z",
+   "updated_at": "2026-12-20T12:19:15Z",
    "url": "https://m.bunjang.co.kr/products/462666068",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462780139,
+   "title": "LG와인셀러 오브제켈렉션 디오스 W0082GCB",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T06:13:34Z",
+   "url": "https://m.bunjang.co.kr/products/462780139",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -40,7 +62,7 @@
    "title": "캐리어 와인셀러 10구 부산직거래",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T02:25:54Z",
+   "updated_at": "2026-12-20T02:15:54Z",
    "url": "https://m.bunjang.co.kr/products/300796227",
    "favorites": 10,
    "tags": [
@@ -310,5 +332,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T06:38:32+09:00"
+ "collected_at": "2026-12-21T06:30:16+09:00"
 }

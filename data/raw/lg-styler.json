@@ -12,41 +12,87 @@
  },
  "fetched": 253,
  "unique": 129,
- "kept": 80,
- "used_for_stats": 73,
+ "kept": 81,
+ "used_for_stats": 74,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 49,
+ "dropped": 48,
  "stats": {
-  "count": 72,
-  "count_before_iqr": 73,
+  "count": 73,
+  "count_before_iqr": 74,
   "median": 650000,
-  "mean": 716375,
+  "mean": 717932,
   "p25": 500000,
-  "p75": 875000,
+  "p75": 865000,
   "min": 200000,
   "max": 1500000
  },
  "listings": [
   {
-   "pid": 386461019,
-   "title": "엘지 스타일러 3벌 10대 팝니다",
-   "price": 400000,
+   "pid": 178577333,
+   "title": "LG트롬 스타일러 5구 (S5MB)",
+   "price": 1100000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T09:17:54Z",
-   "url": "https://m.bunjang.co.kr/products/386461019",
-   "favorites": 13,
+   "updated_at": "2026-12-20T18:21:36Z",
+   "url": "https://m.bunjang.co.kr/products/178577333",
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 456354720,
+   "title": "LG 스타일러 5벌 오브제컬렉션 (미사용)",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T15:02:45Z",
+   "url": "https://m.bunjang.co.kr/products/456354720",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 439167536,
    "title": "LG 오브제 스타일러 슈스케어",
    "price": 550000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T06:02:00Z",
+   "updated_at": "2026-12-20T08:41:19Z",
    "url": "https://m.bunjang.co.kr/products/439167536",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462831455,
+   "title": "LG 스타일러 5벌+바지 SC5MHR60 에센스 그라파이트",
+   "price": 830000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T08:36:55Z",
+   "url": "https://m.bunjang.co.kr/products/462831455",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462831254,
+   "title": "LG 오브제 스타일러 베이지 S5BBPU",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T08:36:19Z",
+   "url": "https://m.bunjang.co.kr/products/462831254",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 386461019,
+   "title": "엘지 스타일러 3벌 10대 팝니다",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T03:50:35Z",
+   "url": "https://m.bunjang.co.kr/products/386461019",
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -57,17 +103,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T02:34:26Z",
    "url": "https://m.bunjang.co.kr/products/423855286",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452625018,
-   "title": "LG 오브제컬렉션 스타일러 블랙미러",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:02:52Z",
-   "url": "https://m.bunjang.co.kr/products/452625018",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -115,17 +150,6 @@
    "updated_at": "2026-12-14T05:30:37Z",
    "url": "https://m.bunjang.co.kr/products/460648122",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 178577333,
-   "title": "LG트롬 스타일러 5구 (S5MB)",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T14:46:59Z",
-   "url": "https://m.bunjang.co.kr/products/178577333",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -216,19 +240,6 @@
    "favorites": 14,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 456354720,
-   "title": "LG 스타일러 5벌 오브제컬렉션 (미사용)",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T07:25:32Z",
-   "url": "https://m.bunjang.co.kr/products/456354720",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 451682211,
@@ -925,5 +936,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-20T05:55:20+09:00"
+ "collected_at": "2026-12-21T05:51:41+09:00"
 }
