@@ -20,8 +20,8 @@
  "stats": {
   "count": 10,
   "count_before_iqr": 10,
-  "median": 2175000,
-  "mean": 2123000,
+  "median": 2125000,
+  "mean": 2113000,
   "p25": 1882500,
   "p75": 2350000,
   "min": 1500000,
@@ -29,11 +29,22 @@
  },
  "listings": [
   {
+   "pid": 461786343,
+   "title": "브롬톤 C라인 6단 말차그린 판매",
+   "price": 2100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:14:26Z",
+   "url": "https://m.bunjang.co.kr/products/461786343",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 441628290,
    "title": "브롬톤C라인",
    "price": 2150000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T13:48:35Z",
+   "updated_at": "2026-12-21T04:31:58Z",
    "url": "https://m.bunjang.co.kr/products/441628290",
    "favorites": 3,
    "tags": [],
@@ -44,20 +55,9 @@
    "title": "브롬톤 c라인 로우락커 m6r 판매합니다",
    "price": 2050000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T01:03:23Z",
+   "updated_at": "2026-12-21T04:07:16Z",
    "url": "https://m.bunjang.co.kr/products/343678590",
    "favorites": 38,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461786343,
-   "title": "브롬톤 C라인 6단 말차그린 판매",
-   "price": 2200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T10:03:20Z",
-   "url": "https://m.bunjang.co.kr/products/461786343",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -152,5 +152,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:56:30+09:00"
+ "collected_at": "2026-12-22T05:58:31+09:00"
 }

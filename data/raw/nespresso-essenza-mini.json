@@ -5,27 +5,38 @@
   "네스프레소 에센자 미니"
  ],
  "search_totals": {
-  "에센자 미니": 33,
-  "네스프레소 에센자 미니": 17
+  "에센자 미니": 32,
+  "네스프레소 에센자 미니": 16
  },
- "fetched": 50,
- "unique": 33,
- "kept": 14,
- "used_for_stats": 13,
+ "fetched": 48,
+ "unique": 32,
+ "kept": 13,
+ "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 19,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 12,
+  "count_before_iqr": 12,
   "median": 90000,
-  "mean": 90115,
-  "p25": 77250,
+  "mean": 89625,
+  "p25": 73375,
   "p75": 100000,
   "min": 60000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 425534443,
+   "title": "네스프레소 에센자 미니 캡슐 커피머신 레드",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:15:05Z",
+   "url": "https://m.bunjang.co.kr/products/425534443",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 335437862,
    "title": "네스프레소 에센자 미니 C30",
@@ -34,28 +45,6 @@
    "updated_at": "2026-12-20T17:06:08Z",
    "url": "https://m.bunjang.co.kr/products/335437862",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456785861,
-   "title": "네스프레소 오리지널 에센자 미니 커피머신",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:29:41Z",
-   "url": "https://m.bunjang.co.kr/products/456785861",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425534443,
-   "title": "네스프레소 에센자 미니 캡슐 커피머신 레드",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T14:40:30Z",
-   "url": "https://m.bunjang.co.kr/products/425534443",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -186,5 +175,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-21T06:10:58+09:00"
+ "collected_at": "2026-12-22T06:07:55+09:00"
 }

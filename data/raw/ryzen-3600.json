@@ -5,57 +5,57 @@
   "3600 CPU"
  ],
  "search_totals": {
-  "라이젠 3600": 205,
+  "라이젠 3600": 194,
   "3600 CPU": 17
  },
  "fetched": 137,
- "unique": 59,
+ "unique": 61,
  "kept": 7,
  "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 54,
  "stats": {
-  "count": 6,
+  "count": 7,
   "count_before_iqr": 7,
-  "median": 73000,
-  "mean": 73167,
-  "p25": 69500,
-  "p75": 76250,
-  "min": 68000,
-  "max": 80000
+  "median": 74000,
+  "mean": 83000,
+  "p25": 70000,
+  "p75": 100000,
+  "min": 70000,
+  "max": 120000
  },
  "listings": [
-  {
-   "pid": 431137502,
-   "title": "라이젠5 3600",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T04:02:10Z",
-   "url": "https://m.bunjang.co.kr/products/431137502",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414788757,
-   "title": "AMD 라이젠5 3600 (마티스)",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T03:35:35Z",
-   "url": "https://m.bunjang.co.kr/products/414788757",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 442167776,
    "title": "AMD 라이젠5 3600 CPU",
    "price": 74000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T17:18:58Z",
+   "updated_at": "2026-12-21T15:25:08Z",
    "url": "https://m.bunjang.co.kr/products/442167776",
    "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463258053,
+   "title": "Ryzen 3600 a320m 보드셋",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:08:18Z",
+   "url": "https://m.bunjang.co.kr/products/463258053",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463108375,
+   "title": "amd 3600 cpu,5600x cpu,커세어 수냉쿨러",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:20:55Z",
+   "url": "https://m.bunjang.co.kr/products/463108375",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -107,5 +107,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:51:41+09:00"
+ "collected_at": "2026-12-22T05:49:07+09:00"
 }

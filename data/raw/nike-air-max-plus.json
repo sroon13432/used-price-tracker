@@ -10,20 +10,20 @@
  },
  "fetched": 240,
  "unique": 126,
- "kept": 88,
- "used_for_stats": 79,
- "excluded_new": 9,
+ "kept": 89,
+ "used_for_stats": 77,
+ "excluded_new": 12,
  "excluded_variant": 0,
- "dropped": 38,
+ "dropped": 37,
  "stats": {
-  "count": 72,
-  "count_before_iqr": 79,
-  "median": 91000,
-  "mean": 90767,
-  "p25": 75000,
-  "p75": 107250,
+  "count": 73,
+  "count_before_iqr": 77,
+  "median": 90000,
+  "mean": 90893,
+  "p25": 70000,
+  "p75": 105000,
   "min": 40000,
-  "max": 150000
+  "max": 160000
  },
  "listings": [
   {
@@ -31,9 +31,147 @@
    "title": "[255] 나이키 에어맥스 플러스 OG 새상품",
    "price": 89000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T16:52:00Z",
+   "updated_at": "2026-12-21T16:28:29Z",
    "url": "https://m.bunjang.co.kr/products/436589058",
    "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 408915456,
+   "title": "나이키 에어맥스 플러스 240사이즈 새상품",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:27:20Z",
+   "url": "https://m.bunjang.co.kr/products/408915456",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 423133613,
+   "title": "나이키 에어맥스 플러스 라이트 포토그래피 (사이즈 275)",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:48:21Z",
+   "url": "https://m.bunjang.co.kr/products/423133613",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463278248,
+   "title": "나이키 에어맥스 플러스 트리플블랙 250",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:06:07Z",
+   "url": "https://m.bunjang.co.kr/products/463278248",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400685574,
+   "title": "나이키 에어맥스 플러스 tn",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:56:00Z",
+   "url": "https://m.bunjang.co.kr/products/400685574",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407180708,
+   "title": "나이키 에어맥스 플러스 275",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T03:11:08Z",
+   "url": "https://m.bunjang.co.kr/products/407180708",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463105288,
+   "title": "새상품)나이키 280 에어맥스 플러스3 화이트 CW1417 100",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T02:29:42Z",
+   "url": "https://m.bunjang.co.kr/products/463105288",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 433059827,
+   "title": "나이키 에어맥스 플러스 (265)",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T02:19:55Z",
+   "url": "https://m.bunjang.co.kr/products/433059827",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 409855885,
+   "title": "나이키 운동화 에어맥스 플러스 PRM 팬텀 라이트 본 사이즈265앞코",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:48:41Z",
+   "url": "https://m.bunjang.co.kr/products/409855885",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458821814,
+   "title": "슈프림 x 나이키 에어맥스 플러스 러닝 햇 블랙 - 20FW",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:02:36Z",
+   "url": "https://m.bunjang.co.kr/products/458821814",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460833311,
+   "title": "[285] 나이키 에어맥스 플러스 OG",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:51:56Z",
+   "url": "https://m.bunjang.co.kr/products/460833311",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460843305,
+   "title": "[265] 나이키 에어맥스 플러스 울프 그레이",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T22:50:10Z",
+   "url": "https://m.bunjang.co.kr/products/460843305",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 305830796,
+   "title": "(290)신품 나이키운동화 에어맥스 플러스",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T22:13:09Z",
+   "url": "https://m.bunjang.co.kr/products/305830796",
+   "favorites": 18,
    "tags": [
     "미개봉/새것"
    ],
@@ -47,17 +185,6 @@
    "updated_at": "2026-12-20T12:22:35Z",
    "url": "https://m.bunjang.co.kr/products/461695907",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458821814,
-   "title": "슈프림 x 나이키 에어맥스 플러스 러닝 햇 블랙 - 20FW",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:55:25Z",
-   "url": "https://m.bunjang.co.kr/products/458821814",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -84,72 +211,6 @@
    "condition": "중고"
   },
   {
-   "pid": 357655155,
-   "title": "나이키 에어맥스플러스2 하이퍼블루",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T05:42:47Z",
-   "url": "https://m.bunjang.co.kr/products/357655155",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 373404132,
-   "title": "(265) 에어맥스 플러스",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T02:42:29Z",
-   "url": "https://m.bunjang.co.kr/products/373404132",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383018541,
-   "title": "나이키 에어맥스 플러스 TNPO 울프 그레이 앤 블랙",
-   "price": 179000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:07:29Z",
-   "url": "https://m.bunjang.co.kr/products/383018541",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460843305,
-   "title": "[265] 나이키 에어맥스 플러스 울프 그레이",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T23:23:04Z",
-   "url": "https://m.bunjang.co.kr/products/460843305",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433059827,
-   "title": "나이키 에어맥스 플러스 (265)",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T22:14:33Z",
-   "url": "https://m.bunjang.co.kr/products/433059827",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460833311,
-   "title": "[285] 나이키 에어맥스 플러스 OG",
-   "price": 108000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T22:06:57Z",
-   "url": "https://m.bunjang.co.kr/products/460833311",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 452757315,
    "title": "나이키 에어맥스 플러스 티엠포 (285)",
    "price": 125000,
@@ -167,7 +228,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T10:57:17Z",
    "url": "https://m.bunjang.co.kr/products/462543211",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -180,7 +241,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T05:49:43Z",
    "url": "https://m.bunjang.co.kr/products/462443016",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -191,7 +252,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T15:13:40Z",
    "url": "https://m.bunjang.co.kr/products/453254145",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -424,7 +485,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T14:06:01Z",
    "url": "https://m.bunjang.co.kr/products/432436511",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -448,7 +509,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T02:37:10Z",
    "url": "https://m.bunjang.co.kr/products/458023214",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -492,7 +553,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T14:52:47Z",
    "url": "https://m.bunjang.co.kr/products/458420668",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -514,18 +575,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T09:21:49Z",
    "url": "https://m.bunjang.co.kr/products/457437118",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 452734986,
    "title": "나이키 에어맥스 플러스 화이트 260 (새상품)",
-   "price": 90000,
+   "price": 85000,
    "status": "SELLING",
    "updated_at": "2026-12-05T00:45:04Z",
    "url": "https://m.bunjang.co.kr/products/452734986",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "미개봉/새것"
    ],
@@ -635,7 +696,7 @@
   {
    "pid": 453425502,
    "title": "나이키 에어맥스 플러스 티엠포 메탈릭 실버 270",
-   "price": 80000,
+   "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-11-27T15:05:01Z",
    "url": "https://m.bunjang.co.kr/products/453425502",
@@ -683,7 +744,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-23T08:07:25Z",
    "url": "https://m.bunjang.co.kr/products/451577772",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -923,17 +984,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 433300160,
-   "title": "나이키 에어맥스 플러스 280 블랙 실버 그린 스트라이크",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-10-02T06:03:27Z",
-   "url": "https://m.bunjang.co.kr/products/433300160",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 436504573,
    "title": "나이키 에어맥스 플러스 230",
    "price": 50000,
@@ -969,17 +1019,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 433108923,
-   "title": "나이키 에어맥스 플러스 285 팬텀 레이서 블루",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-09-19T12:20:40Z",
-   "url": "https://m.bunjang.co.kr/products/433108923",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 432603413,
    "title": "나이키 에어맥스 플러스 285",
    "price": 99000,
@@ -989,29 +1028,7 @@
    "favorites": 6,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 432601184,
-   "title": "나이키 에어맥스 플러스 OG 285",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-09-17T14:39:47Z",
-   "url": "https://m.bunjang.co.kr/products/432601184",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432599233,
-   "title": "나이키 에어맥스 플러스 흰색 볼트 285",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-09-17T14:30:54Z",
-   "url": "https://m.bunjang.co.kr/products/432599233",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:44:45+09:00"
+ "collected_at": "2026-12-22T06:40:51+09:00"
 }

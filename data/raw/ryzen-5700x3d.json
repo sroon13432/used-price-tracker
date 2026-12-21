@@ -6,21 +6,21 @@
   "5700 x3d"
  ],
  "search_totals": {
-  "5700X3D": 56,
+  "5700X3D": 58,
   "라이젠 5700X3D": 22,
-  "5700 x3d": 56
+  "5700 x3d": 58
  },
- "fetched": 134,
- "unique": 56,
- "kept": 5,
- "used_for_stats": 4,
+ "fetched": 138,
+ "unique": 58,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 51,
+ "dropped": 52,
  "stats": {
-  "count": 4,
-  "median": 505000,
-  "mean": 500000,
+  "count": 5,
+  "median": 500000,
+  "mean": 490000,
   "p25": 410000,
   "p75": 580000,
   "min": 410000,
@@ -28,6 +28,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463226553,
+   "title": "AMD 라이젠7 5700X3D",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:29:33Z",
+   "url": "https://m.bunjang.co.kr/products/463226553",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458807167,
    "title": "[미개봉] AMD 라이젠7 5700X3D 제이씨현 정품",
@@ -48,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T08:30:02Z",
    "url": "https://m.bunjang.co.kr/products/462179472",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -86,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:37:13+09:00"
+ "collected_at": "2026-12-22T05:39:38+09:00"
 }

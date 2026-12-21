@@ -5,35 +5,35 @@
   "캠핑 아이스박스"
  ],
  "search_totals": {
-  "아이스박스": 476,
-  "캠핑 아이스박스": 91
+  "아이스박스": 482,
+  "캠핑 아이스박스": 93
  },
- "fetched": 211,
- "unique": 189,
+ "fetched": 200,
+ "unique": 183,
  "kept": 67,
  "used_for_stats": 63,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 122,
+ "dropped": 116,
  "stats": {
   "count": 59,
   "count_before_iqr": 63,
-  "median": 79000,
-  "mean": 96425,
-  "p25": 53190,
+  "median": 78000,
+  "mean": 95849,
+  "p25": 50000,
   "p75": 125000,
   "min": 40000,
   "max": 245000
  },
  "listings": [
   {
-   "pid": 341061625,
-   "title": "마끼다 198253-4 아이스박스 MAKPAC 맥팩 쿨박스 18L 캠핑",
-   "price": 105000,
+   "pid": 463311500,
+   "title": "펩시 18L 아웃도어 아이스박스 PEP-ICEBO1",
+   "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:20:14Z",
-   "url": "https://m.bunjang.co.kr/products/341061625",
-   "favorites": 27,
+   "updated_at": "2026-12-21T14:47:52Z",
+   "url": "https://m.bunjang.co.kr/products/463311500",
+   "favorites": 0,
    "tags": [
     "박스있음"
    ],
@@ -44,9 +44,35 @@
    "title": "코카콜라 쿨러 아이스박스 빈티지 레드 13L",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T13:50:06Z",
+   "updated_at": "2026-12-21T13:58:10Z",
    "url": "https://m.bunjang.co.kr/products/437346592",
    "favorites": 7,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463252868,
+   "title": "다이와 아이스박스 쿨팩 팝니다",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:53:56Z",
+   "url": "https://m.bunjang.co.kr/products/463252868",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 341061625,
+   "title": "마끼다 198253-4 아이스박스 MAKPAC 맥팩 쿨박스 18L 캠핑",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T15:20:14Z",
+   "url": "https://m.bunjang.co.kr/products/341061625",
+   "favorites": 27,
    "tags": [
     "박스있음"
    ],
@@ -178,6 +204,19 @@
    "updated_at": "2026-12-04T06:51:58Z",
    "url": "https://m.bunjang.co.kr/products/456925400",
    "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456774486,
+   "title": "고전키티 헬로키티 아이스박스 피크닉 캠핑 용품",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T16:06:34Z",
+   "url": "https://m.bunjang.co.kr/products/456774486",
+   "favorites": 2,
    "tags": [
     "박스있음"
    ],
@@ -668,45 +707,6 @@
    "condition": "중고"
   },
   {
-   "pid": 430426972,
-   "title": "이글루 롤링롤러 아이스박스 레드 56L",
-   "price": 66000,
-   "status": "SELLING",
-   "updated_at": "2026-09-09T23:03:52Z",
-   "url": "https://m.bunjang.co.kr/products/430426972",
-   "favorites": 5,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 427159008,
-   "title": "밀카 아이스박스 Milka Duet-Pac picnic ice box",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-08-30T09:46:09Z",
-   "url": "https://m.bunjang.co.kr/products/427159008",
-   "favorites": 2,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 425147649,
-   "title": "62리터 아이스박스 낚시 캥핑",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-08-22T03:38:13Z",
-   "url": "https://m.bunjang.co.kr/products/425147649",
-   "favorites": 1,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 203416445,
    "title": "캠핑 낚시 아이스박스 76L 대장쿨러 갈치쿨러 농어쿨러 참돔쿨러 일본제품",
    "price": 178000,
@@ -765,7 +765,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-03T05:10:58Z",
    "url": "https://m.bunjang.co.kr/products/203522486",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [
     "박스있음"
    ],
@@ -902,5 +902,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:20:38+09:00"
+ "collected_at": "2026-12-22T06:17:20+09:00"
 }

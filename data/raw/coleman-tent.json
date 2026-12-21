@@ -4,45 +4,67 @@
   "콜맨 텐트"
  ],
  "search_totals": {
-  "콜맨 텐트": 42
+  "콜맨 텐트": 43
  },
- "fetched": 42,
- "unique": 42,
- "kept": 34,
- "used_for_stats": 31,
+ "fetched": 43,
+ "unique": 43,
+ "kept": 35,
+ "used_for_stats": 32,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 8,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 31,
-  "median": 110000,
-  "mean": 113080,
-  "p25": 87500,
+  "count": 26,
+  "count_before_iqr": 32,
+  "median": 114500,
+  "mean": 114500,
+  "p25": 88750,
   "p75": 150000,
   "min": 45000,
   "max": 160000
  },
  "listings": [
   {
-   "pid": 440200381,
-   "title": "콜맨 8인용 케빈텐트 외 모두일괄 택포",
-   "price": 154000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:42:02Z",
-   "url": "https://m.bunjang.co.kr/products/440200381",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 292500389,
    "title": "콜맨 타프 헥사타프 캠핑 텐트",
    "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T08:13:15Z",
+   "updated_at": "2026-12-21T16:25:18Z",
    "url": "https://m.bunjang.co.kr/products/292500389",
-   "favorites": 7,
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440200381,
+   "title": "콜맨 8인용 케빈텐트 외 모두일괄 택포",
+   "price": 154000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:49:25Z",
+   "url": "https://m.bunjang.co.kr/products/440200381",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 159207826,
+   "title": "콜맨 텐트",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:40:41Z",
+   "url": "https://m.bunjang.co.kr/products/159207826",
+   "favorites": 32,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463127258,
+   "title": "콜맨 웨더마스터 브리스돔 240 텐트",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:10:08Z",
+   "url": "https://m.bunjang.co.kr/products/463127258",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -89,17 +111,6 @@
    "updated_at": "2026-12-12T09:46:36Z",
    "url": "https://m.bunjang.co.kr/products/292556162",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 159207826,
-   "title": "콜맨 텐트",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T03:50:37Z",
-   "url": "https://m.bunjang.co.kr/products/159207826",
-   "favorites": 32,
    "tags": [],
    "condition": "중고"
   },
@@ -301,7 +312,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-12T14:34:22Z",
    "url": "https://m.bunjang.co.kr/products/55601868",
-   "favorites": 15,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -323,7 +334,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-31T08:09:25Z",
    "url": "https://m.bunjang.co.kr/products/411495855",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -405,5 +416,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:20:38+09:00"
+ "collected_at": "2026-12-22T06:17:20+09:00"
 }

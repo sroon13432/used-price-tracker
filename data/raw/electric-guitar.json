@@ -4,45 +4,843 @@
   "일렉기타"
  ],
  "search_totals": {
-  "일렉기타": 2342
+  "일렉기타": 2351
  },
  "fetched": 120,
  "unique": 120,
- "kept": 90,
- "used_for_stats": 81,
- "excluded_new": 9,
+ "kept": 89,
+ "used_for_stats": 85,
+ "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 30,
+ "dropped": 31,
  "stats": {
-  "count": 73,
-  "count_before_iqr": 81,
+  "count": 75,
+  "count_before_iqr": 85,
   "median": 180000,
-  "mean": 209849,
+  "mean": 200706,
   "p25": 140000,
-  "p75": 245000,
-  "min": 80000,
-  "max": 500000
+  "p75": 250000,
+  "min": 75000,
+  "max": 479000
  },
  "listings": [
   {
-   "pid": 461868783,
-   "title": "제논 텔레캐스터 일렉기타 상태A급 #전국안전택배#",
-   "price": 160000,
+   "pid": 463344203,
+   "title": "보스 카타나 MINI  일렉기타 앰프",
+   "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T21:24:49Z",
-   "url": "https://m.bunjang.co.kr/products/461868783",
+   "updated_at": "2026-12-21T20:27:07Z",
+   "url": "https://m.bunjang.co.kr/products/463344203",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463341962,
+   "title": "바커스 BST-1 올림픽화이트 일렉기타",
+   "price": 224000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T19:10:26Z",
+   "url": "https://m.bunjang.co.kr/products/463341962",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 399959600,
+   "title": "크레머 일렉기타",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T19:00:58Z",
+   "url": "https://m.bunjang.co.kr/products/399959600",
    "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 459471659,
-   "title": "콜트 레스폴 일렉기타 CR100 상태양호 #전국안전택배#",
-   "price": 190000,
+   "pid": 292260025,
+   "title": "SF 일렉기타",
+   "price": 180000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T21:23:38Z",
-   "url": "https://m.bunjang.co.kr/products/459471659",
+   "updated_at": "2026-12-21T19:00:58Z",
+   "url": "https://m.bunjang.co.kr/products/292260025",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 416691586,
+   "title": "볼켄 스튜디오 프러스 일렉기타",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T19:00:58Z",
+   "url": "https://m.bunjang.co.kr/products/416691586",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 396873744,
+   "title": "입문용) Dexter 덱스터 테미스 썬버스트 일렉기타",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T16:23:39Z",
+   "url": "https://m.bunjang.co.kr/products/396873744",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 232601969,
+   "title": "코로나 일렉기타",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:14:26Z",
+   "url": "https://m.bunjang.co.kr/products/232601969",
+   "favorites": 95,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433404138,
+   "title": "디안젤리코 일렉기타 프리미어 아틀란틱 옥스블러드 (경기 동북부) D'Angelico Premier Atlantic",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:11:25Z",
+   "url": "https://m.bunjang.co.kr/products/433404138",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 387896907,
+   "title": "콜트 G110 스트랫 입문용 일렉기타 최근연식 풀셋업 + 15W 앰프",
+   "price": 245000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:57:59Z",
+   "url": "https://m.bunjang.co.kr/products/387896907",
+   "favorites": 35,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421211891,
+   "title": "Hex입문용 일렉기타 앰프포함",
+   "price": 285000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:42:49Z",
+   "url": "https://m.bunjang.co.kr/products/421211891",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463301154,
+   "title": "(초희귀, 판/교) 실버톤 폴 스탠리 소버린 프로 크랙 미러 (Paul Stanley of KISS) 미러탑 일렉기타",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:11:29Z",
+   "url": "https://m.bunjang.co.kr/products/463301154",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461788392,
+   "title": "lndie 일렉기타",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:46:08Z",
+   "url": "https://m.bunjang.co.kr/products/461788392",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463284142,
+   "title": "일렉기타 여성용 앰프 인터페이스 일괄",
+   "price": 212760,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:23:03Z",
+   "url": "https://m.bunjang.co.kr/products/463284142",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460935830,
+   "title": "콜트 솔로시리즈 일렉기타",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:01:30Z",
+   "url": "https://m.bunjang.co.kr/products/460935830",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439330666,
+   "title": "콜트 G200 일렉기타",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/439330666",
+   "favorites": 40,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441218546,
+   "title": "스윙 아이보리 색상 일렉기타",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/441218546",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439333218,
+   "title": "Kimaxe 선베스트 일렉기타",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/439333218",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458109718,
+   "title": "플라임스 아이보리색상 일렉기타",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/458109718",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427736899,
+   "title": "데임 익시드 시리즈 일렉기타 & 가방",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/427736899",
+   "favorites": 36,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454154004,
+   "title": "제논 실버 Triple X 시리즈 일렉기타",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/454154004",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454159449,
+   "title": "소나타 슈퍼스트렛 블랙 일렉기타",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/454159449",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438967049,
+   "title": "베스터 일렉기타 낙원상가구매모델",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/438967049",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448897643,
+   "title": "블랙번 MK II (Blackburn MK II) 슈퍼스트랫 일렉기타",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/448897643",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463262637,
+   "title": "코로나 모던 스탠다드 스트라토 캐스터 일렉기타 팝니다",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:21:23Z",
+   "url": "https://m.bunjang.co.kr/products/463262637",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461770742,
+   "title": "야마하 일렉기타 (신품)",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:19:48Z",
+   "url": "https://m.bunjang.co.kr/products/461770742",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463244484,
+   "title": "Fine 화인 기타 국내 생산 더블컷 셋인넥 PRS 스타일 일렉기타",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:28:00Z",
+   "url": "https://m.bunjang.co.kr/products/463244484",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461080183,
+   "title": "제논 gp-3 일렉기타+앰프",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:56:51Z",
+   "url": "https://m.bunjang.co.kr/products/461080183",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461081370,
+   "title": "벤티볼리오 파라볼릭 디럭스 일렉기타",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:56:43Z",
+   "url": "https://m.bunjang.co.kr/products/461081370",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463233614,
+   "title": "야마하 퍼시피카 Pac112J 구형 일렉기타",
+   "price": 148000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:53:29Z",
+   "url": "https://m.bunjang.co.kr/products/463233614",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 292568531,
+   "title": "콜트 G254 일렉기타",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:46:48Z",
+   "url": "https://m.bunjang.co.kr/products/292568531",
+   "favorites": 107,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463230727,
+   "title": "스윙 SLP-100 일렉 기타 블랙",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:43:55Z",
+   "url": "https://m.bunjang.co.kr/products/463230727",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463226407,
+   "title": "일렉기타 엠프포함",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:29:01Z",
+   "url": "https://m.bunjang.co.kr/products/463226407",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461671684,
+   "title": "헥스 E100 SG / 입문용 일렉 기타 판매합니다 (그레이색)",
+   "price": 186300,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:50:34Z",
+   "url": "https://m.bunjang.co.kr/products/461671684",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 202523766,
+   "title": "{전국택배가능}콜트 g290  액티브 일렉기타",
+   "price": 375000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:11:43Z",
+   "url": "https://m.bunjang.co.kr/products/202523766",
+   "favorites": 94,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 399659472,
+   "title": "데임 묵직한 마호가니 바디 중급형 싱싱험 스트랫 일렉기타",
+   "price": 178000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:11:36Z",
+   "url": "https://m.bunjang.co.kr/products/399659472",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456016214,
+   "title": "a급 상태 국산 가와사미 골드 빈티지 타입 일렉기타",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:11:30Z",
+   "url": "https://m.bunjang.co.kr/products/456016214",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427417673,
+   "title": "제논 GP-3 입문용 일렉기타",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:08:15Z",
+   "url": "https://m.bunjang.co.kr/products/427417673",
+   "favorites": 40,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463165330,
+   "title": "신품급 헥스 E100 아이보리 일렉기타 풀세트",
+   "price": 212000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:49:45Z",
+   "url": "https://m.bunjang.co.kr/products/463165330",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460245783,
+   "title": "콜트 일렉기타",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:17:13Z",
+   "url": "https://m.bunjang.co.kr/products/460245783",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462433839,
+   "title": "콜트 g260 cs 올림픽 화이트 일렉기타",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:08:29Z",
+   "url": "https://m.bunjang.co.kr/products/462433839",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459383718,
+   "title": "코로나 모던 플러스 텔레캐스터 화이트 일렉기타",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:00:12Z",
+   "url": "https://m.bunjang.co.kr/products/459383718",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459489761,
+   "title": "슈퍼스타 일렉기타",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:38:07Z",
+   "url": "https://m.bunjang.co.kr/products/459489761",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441038052,
+   "title": "스윙 일렉기타 Swing S100 스폐셜 에디션",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:23:01Z",
+   "url": "https://m.bunjang.co.kr/products/441038052",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446521767,
+   "title": "덱스터 일렉기타",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:09:01Z",
+   "url": "https://m.bunjang.co.kr/products/446521767",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463136143,
+   "title": "바커스 일렉기타 BST 2 RSM 메이플 / 선버스트 + 콜트 CM15G 앰프",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:49:32Z",
+   "url": "https://m.bunjang.co.kr/products/463136143",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459631375,
+   "title": "벤티볼리오 일렉기타",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:32:50Z",
+   "url": "https://m.bunjang.co.kr/products/459631375",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462440701,
+   "title": "구입후 보관만한 a급 상태 스윙s-2 se 일렉기타",
+   "price": 158000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:15:30Z",
+   "url": "https://m.bunjang.co.kr/products/462440701",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462461120,
+   "title": "헥스 left hand 헤드리스 일렉기타 n400",
+   "price": 245000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:15:24Z",
+   "url": "https://m.bunjang.co.kr/products/462461120",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458225027,
+   "title": "얼마안쓴 상태 깨끗한 콜트 cr-50 레스폴 일렉기타",
+   "price": 133000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:15:03Z",
+   "url": "https://m.bunjang.co.kr/products/458225027",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447665510,
+   "title": "필프로 싱싱싱 3톤 썬버스트 스토라토 일렉기타",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:14:51Z",
+   "url": "https://m.bunjang.co.kr/products/447665510",
+   "favorites": 32,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458617260,
+   "title": "쉑터 쉬데빌 c-1 레드바인딩 던컨디자인 액티브 일렉기타",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:14:47Z",
+   "url": "https://m.bunjang.co.kr/products/458617260",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461019239,
+   "title": "연습용 콜트 싱싱험 일렉기타",
+   "price": 97000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:14:38Z",
+   "url": "https://m.bunjang.co.kr/products/461019239",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 342590104,
+   "title": "고퍼우드 스트랫 일렉기타 S-classic V 블루",
+   "price": 555000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:05:28Z",
+   "url": "https://m.bunjang.co.kr/products/342590104",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 342438212,
+   "title": "고퍼우드 스트랫 일렉기타 S-classic V 화이트",
+   "price": 555000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:05:26Z",
+   "url": "https://m.bunjang.co.kr/products/342438212",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418304424,
+   "title": "헥스 스트랫 일렉기타 E100 TRD MIV",
+   "price": 269000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:05:05Z",
+   "url": "https://m.bunjang.co.kr/products/418304424",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455732527,
+   "title": "헥스 헤드리스 일렉기타 수출용 모델 HiLs HN4 RR",
+   "price": 479000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:04:55Z",
+   "url": "https://m.bunjang.co.kr/products/455732527",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450469191,
+   "title": "헥스 멀티스케일 헤드리스 일렉기타 수출용 모델 HiLs HZ6 MGY",
+   "price": 799000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:04:54Z",
+   "url": "https://m.bunjang.co.kr/products/450469191",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450468384,
+   "title": "헥스 7현 멀티스케일 헤드리스 일렉기타 수출용 모델 HiLs HZ7 HY",
+   "price": 689000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:04:52Z",
+   "url": "https://m.bunjang.co.kr/products/450468384",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432298504,
+   "title": "모노 80 일렉기타 듀얼 케이스 팝니다",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T03:37:11Z",
+   "url": "https://m.bunjang.co.kr/products/432298504",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448135038,
+   "title": "길드 폴라라 SG 일렉기타 옐로우 신품",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T02:30:48Z",
+   "url": "https://m.bunjang.co.kr/products/448135038",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 455979665,
+   "title": "바커스 일렉기타 BST-2-RSM SLPK컬러",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T02:05:30Z",
+   "url": "https://m.bunjang.co.kr/products/455979665",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439637006,
+   "title": "스마트기타  피오즈 일체형 일렉기타 Peoz TR2 텔레캐스터",
+   "price": 288000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:52:37Z",
+   "url": "https://m.bunjang.co.kr/products/439637006",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446689552,
+   "title": "스윙 일렉기타 Smash",
+   "price": 178000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:52:26Z",
+   "url": "https://m.bunjang.co.kr/products/446689552",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451478812,
+   "title": "연습용 일렉기타 노브랜드",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:52:20Z",
+   "url": "https://m.bunjang.co.kr/products/451478812",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450220883,
+   "title": "바커스 일렉기타 스트라토캐스터 BST-2-RSM/R DLPB 로즈우드지판 다크레이크블루",
+   "price": 205000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:34:03Z",
+   "url": "https://m.bunjang.co.kr/products/450220883",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450227747,
+   "title": "워윅 락보드 Duo 2.1 및 일렉기타 이펙터 세트(zoom 구야톤 ocd 등)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:33:51Z",
+   "url": "https://m.bunjang.co.kr/products/450227747",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457134455,
+   "title": "[전국택배가능] shine 일렉기타",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:48:49Z",
+   "url": "https://m.bunjang.co.kr/products/457134455",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455843585,
+   "title": "[전국택배가능] GrassRoots  FOREST G-fr 왼손 일렉기타",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:48:44Z",
+   "url": "https://m.bunjang.co.kr/products/455843585",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450349347,
+   "title": "일괄 판매] 일렉기타 페달보드 + 이펙터 3종 세트 (MXR, Xotic, DigiTech)",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:26:19Z",
+   "url": "https://m.bunjang.co.kr/products/450349347",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431641522,
+   "title": "일렉기타 텔레캐스터 커스텀 페인팅",
+   "price": 315000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:22:21Z",
+   "url": "https://m.bunjang.co.kr/products/431641522",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463081668,
+   "title": "헥스 재즈마스터 일렉기타",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:20:48Z",
+   "url": "https://m.bunjang.co.kr/products/463081668",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451478459,
+   "title": "스윙 일렉기타 & SD 앰프 세트",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:29:58Z",
+   "url": "https://m.bunjang.co.kr/products/451478459",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 245239251,
+   "title": "일렉 기타",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:26:44Z",
+   "url": "https://m.bunjang.co.kr/products/245239251",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463065825,
+   "title": "야마하 퍼시피카 일렉기타",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T22:03:47Z",
+   "url": "https://m.bunjang.co.kr/products/463065825",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -53,7 +851,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T19:55:53Z",
    "url": "https://m.bunjang.co.kr/products/462840581",
-   "favorites": 0,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -69,134 +867,13 @@
    "condition": "중고"
   },
   {
-   "pid": 423389570,
-   "title": "블랙번 일렉기타 MK2 상태양호 입문용 #전국안전택배#",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T18:25:52Z",
-   "url": "https://m.bunjang.co.kr/products/423389570",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396873744,
-   "title": "입문용) Dexter 덱스터 테미스 썬버스트 일렉기타",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T17:36:48Z",
-   "url": "https://m.bunjang.co.kr/products/396873744",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414584915,
-   "title": "야마하 일렉기타 REVSTAR 602 snake eye green",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T16:03:22Z",
-   "url": "https://m.bunjang.co.kr/products/414584915",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 320068276,
-   "title": "코로나 커스텀 일렉기타",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:58:41Z",
-   "url": "https://m.bunjang.co.kr/products/320068276",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 406268471,
-   "title": "슬래머 일렉기타",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:58:41Z",
-   "url": "https://m.bunjang.co.kr/products/406268471",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 342385722,
-   "title": "다이아몬드 레스폴 일렉기타",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:58:41Z",
-   "url": "https://m.bunjang.co.kr/products/342385722",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462336927,
-   "title": "야마하 일렉기타 퍼시피카 112VM 소닉핑크 (+가방, 거치대, 피크)",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:35:11Z",
-   "url": "https://m.bunjang.co.kr/products/462336927",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 232601969,
-   "title": "코로나 일렉기타",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:05:45Z",
-   "url": "https://m.bunjang.co.kr/products/232601969",
-   "favorites": 95,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459569922,
-   "title": "헥스 E100 일렉기타 판매 hex e-100 E100 일렉 기타",
-   "price": 154000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:41:08Z",
-   "url": "https://m.bunjang.co.kr/products/459569922",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460935830,
-   "title": "콜트 솔로시리즈 일렉기타",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:35:44Z",
-   "url": "https://m.bunjang.co.kr/products/460935830",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 387896907,
-   "title": "콜트 G110 스트랫 입문용 일렉기타 최근연식 풀셋업 + 15W 앰프",
-   "price": 245000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:25:31Z",
-   "url": "https://m.bunjang.co.kr/products/387896907",
-   "favorites": 35,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462927071,
    "title": "스윙 일렉기타",
-   "price": 80000,
+   "price": 75000,
    "status": "SELLING",
    "updated_at": "2026-12-20T14:21:20Z",
    "url": "https://m.bunjang.co.kr/products/462927071",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -214,174 +891,14 @@
   {
    "pid": 462950105,
    "title": "[급처] HEX E100 PLUS 일렉기타 판매합니다",
-   "price": 200000,
+   "price": 199900,
    "status": "SELLING",
    "updated_at": "2026-12-20T14:13:35Z",
    "url": "https://m.bunjang.co.kr/products/462950105",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 451758897,
-   "title": "미사용 헥스 일렉기타 T100 텔레캐스터",
-   "price": 219000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:12:54Z",
-   "url": "https://m.bunjang.co.kr/products/451758897",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457733497,
-   "title": "헥스 E100 매트블랙 일렉기타",
-   "price": 222000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:12:48Z",
-   "url": "https://m.bunjang.co.kr/products/457733497",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456396450,
-   "title": "피오즈 올인원 일렉기타 Peoz TR2 텔레캐스터",
-   "price": 278000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:12:39Z",
-   "url": "https://m.bunjang.co.kr/products/456396450",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452356364,
-   "title": "신품급 벤티볼리오 파라볼릭 PS200H 일렉기타",
-   "price": 219000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:12:34Z",
-   "url": "https://m.bunjang.co.kr/products/452356364",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459625377,
-   "title": "신품급 헥스 W300 메탈릭브라운 일렉기타",
-   "price": 188000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:12:30Z",
-   "url": "https://m.bunjang.co.kr/products/459625377",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 439330666,
-   "title": "콜트 G200 일렉기타",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/439330666",
-   "favorites": 40,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441218546,
-   "title": "스윙 아이보리 색상 일렉기타",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/441218546",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439333218,
-   "title": "Kimaxe 선베스트 일렉기타",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/439333218",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458109718,
-   "title": "플라임스 아이보리색상 일렉기타",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/458109718",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427736899,
-   "title": "데임 익시드 시리즈 일렉기타 & 가방",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/427736899",
-   "favorites": 36,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454159449,
-   "title": "소나타 슈퍼스트렛 블랙 일렉기타",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/454159449",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438967049,
-   "title": "베스터 일렉기타 낙원상가구매모델",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/438967049",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454154004,
-   "title": "제논 실버 Triple X 시리즈 일렉기타",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/454154004",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448897643,
-   "title": "블랙번 MK II (Blackburn MK II) 슈퍼스트랫 일렉기타",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/448897643",
-   "favorites": 10,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -396,39 +913,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462912086,
-   "title": "잭슨 딩키 아치탑 일렉기타 퍼플 JS32 Dinky DKA",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:29:08Z",
-   "url": "https://m.bunjang.co.kr/products/462912086",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460666219,
-   "title": "2023 PRS SE Custom 24 차콜 일렉기타 판매합니다",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:11:34Z",
-   "url": "https://m.bunjang.co.kr/products/460666219",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461788392,
-   "title": "lndie 일렉기타",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T11:08:16Z",
-   "url": "https://m.bunjang.co.kr/products/461788392",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462879862,
    "title": "야마하yamaha사일런트 Slg200sNT모델로세련된 브랴운색상 일렉기타입니다",
    "price": 650000,
@@ -436,17 +920,6 @@
    "updated_at": "2026-12-20T11:00:39Z",
    "url": "https://m.bunjang.co.kr/products/462879862",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462873552,
-   "title": "덱스타일렉기타 덴트스크리치없는깨끗하고세련된션버스트색상입니다",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:41:21Z",
-   "url": "https://m.bunjang.co.kr/products/462873552",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -464,50 +937,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 452476278,
-   "title": "[전국택배가능] asline dane 텔레 캐스터 일렉기타",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:48:03Z",
-   "url": "https://m.bunjang.co.kr/products/452476278",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432870298,
-   "title": "[전국택배가능] Vesta 레스폴 일렉기타",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:48:00Z",
-   "url": "https://m.bunjang.co.kr/products/432870298",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419287186,
-   "title": "[전국택배가능] 스매쉬 by swing 일렉기타",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:47:55Z",
-   "url": "https://m.bunjang.co.kr/products/419287186",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451801110,
-   "title": "[전국 택배 가능] 스윙 스매쉬 일렉기타",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:47:47Z",
-   "url": "https://m.bunjang.co.kr/products/451801110",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462838616,
    "title": "헥스 e 100 plus 일렉기타",
    "price": 160000,
@@ -515,63 +944,6 @@
    "updated_at": "2026-12-20T08:58:43Z",
    "url": "https://m.bunjang.co.kr/products/462838616",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461770742,
-   "title": "야마하 일렉기타 (신품)",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:37:42Z",
-   "url": "https://m.bunjang.co.kr/products/461770742",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462119768,
-   "title": "Lunas 일렉기타",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:34:29Z",
-   "url": "https://m.bunjang.co.kr/products/462119768",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434016094,
-   "title": "아리아 프로 일렉 기타 Aria Pro2 FS 일본 생산",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:34:52Z",
-   "url": "https://m.bunjang.co.kr/products/434016094",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448670632,
-   "title": "일제 라르크 앙시엘 페르난데스 시그네춰 일렉기타",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:25:33Z",
-   "url": "https://m.bunjang.co.kr/products/448670632",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437448562,
-   "title": "버니 골드 하드웨어 p90 세미 할로바디 아치탑 일렉기타",
-   "price": 465000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:25:29Z",
-   "url": "https://m.bunjang.co.kr/products/437448562",
-   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -587,105 +959,6 @@
    "condition": "중고"
   },
   {
-   "pid": 445692796,
-   "title": "내추럴 스웜프 애쉬 바디 콜트 g260 일렉기타",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:25:15Z",
-   "url": "https://m.bunjang.co.kr/products/445692796",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461019239,
-   "title": "연습용 콜트 싱싱험 일렉기타",
-   "price": 97000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:24:54Z",
-   "url": "https://m.bunjang.co.kr/products/461019239",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428624602,
-   "title": "국산 콜트 g290 emg ssh 일렉기타",
-   "price": 445000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:24:47Z",
-   "url": "https://m.bunjang.co.kr/products/428624602",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458617260,
-   "title": "쉑터 쉬데빌 c-1 레드바인딩 던컨디자인 액티브 일렉기타",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:24:43Z",
-   "url": "https://m.bunjang.co.kr/products/458617260",
-   "favorites": 22,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447665510,
-   "title": "필프로 싱싱싱 3톤 썬버스트 스토라토 일렉기타",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:24:39Z",
-   "url": "https://m.bunjang.co.kr/products/447665510",
-   "favorites": 31,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458225027,
-   "title": "얼마안쓴 상태 깨끗한 콜트 cr-50 레스폴 일렉기타",
-   "price": 133000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:24:14Z",
-   "url": "https://m.bunjang.co.kr/products/458225027",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462461120,
-   "title": "헥스 left hand 헤드리스 일렉기타 n400",
-   "price": 245000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:23:55Z",
-   "url": "https://m.bunjang.co.kr/products/462461120",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462440701,
-   "title": "구입후 보관만한 a급 상태 스윙s-2 se 일렉기타",
-   "price": 158000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:23:49Z",
-   "url": "https://m.bunjang.co.kr/products/462440701",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459489761,
-   "title": "슈퍼스타 일렉기타",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:10:00Z",
-   "url": "https://m.bunjang.co.kr/products/459489761",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462796332,
    "title": "덱스터(Dexter) D-240 스트랫 타입 일렉기타",
    "price": 125000,
@@ -695,41 +968,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 462795468,
-   "title": "야마하 퍼시피카 112j 일렉기타",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:57:27Z",
-   "url": "https://m.bunjang.co.kr/products/462795468",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460245783,
-   "title": "콜트 일렉기타",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:40:15Z",
-   "url": "https://m.bunjang.co.kr/products/460245783",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461718663,
-   "title": "(신품급)제논 GP-3 일렉기타 +소프트케이스+피크+스트랩",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:27:16Z",
-   "url": "https://m.bunjang.co.kr/products/461718663",
-   "favorites": 6,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 462773513,
@@ -743,47 +981,12 @@
    "condition": "중고"
   },
   {
-   "pid": 458389501,
-   "title": "일렉기타 (세미어쿠스틱) 리누스 공방제작",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T05:31:08Z",
-   "url": "https://m.bunjang.co.kr/products/458389501",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448135038,
-   "title": "길드 폴라라 SG 일렉기타 옐로우 신품",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T04:54:09Z",
-   "url": "https://m.bunjang.co.kr/products/448135038",
-   "favorites": 6,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 462751527,
    "title": "콜트 G110 일렉기타 입문용",
    "price": 125000,
    "status": "SELLING",
    "updated_at": "2026-12-20T04:48:25Z",
    "url": "https://m.bunjang.co.kr/products/462751527",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460909286,
-   "title": "코로나 모던 스탠다드 일렉 기타 판매합니다",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T04:31:05Z",
-   "url": "https://m.bunjang.co.kr/products/460909286",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -800,240 +1003,16 @@
    "condition": "중고"
   },
   {
-   "pid": 451478459,
-   "title": "스윙 일렉기타 & SD 앰프 세트",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T02:55:49Z",
-   "url": "https://m.bunjang.co.kr/products/451478459",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459631375,
-   "title": "벤티볼리오 일렉기타",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T02:25:16Z",
-   "url": "https://m.bunjang.co.kr/products/459631375",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461093056,
-   "title": "바커스 BTE-2-RSM 옐로우 텔레캐스터 일렉기타",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T02:19:23Z",
-   "url": "https://m.bunjang.co.kr/products/461093056",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459383718,
-   "title": "코로나 모던 플러스 텔레캐스터 화이트 일렉기타",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:59:58Z",
-   "url": "https://m.bunjang.co.kr/products/459383718",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 292568531,
-   "title": "콜트 G254 일렉기타",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T00:27:53Z",
-   "url": "https://m.bunjang.co.kr/products/292568531",
-   "favorites": 105,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459171567,
-   "title": "코로나 트래디셔널 스탠다드 스트라토캐스터 일렉기타",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T00:18:10Z",
-   "url": "https://m.bunjang.co.kr/products/459171567",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446521767,
-   "title": "덱스터 일렉기타",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T22:42:35Z",
-   "url": "https://m.bunjang.co.kr/products/446521767",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459475699,
-   "title": "스윙 일렉기타 S100 pro 상태양호 #전국안전택배#",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T22:33:40Z",
-   "url": "https://m.bunjang.co.kr/products/459475699",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462666530,
-   "title": "ESP GrassRoots G-STREAM-Miku 하츠네 미쿠 시그니처 일렉기타(65만,바로 구매x)",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T21:48:01Z",
-   "url": "https://m.bunjang.co.kr/products/462666530",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462660077,
    "title": "스윙 일렉기타",
-   "price": 100000,
+   "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-19T19:18:04Z",
    "url": "https://m.bunjang.co.kr/products/462660077",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462658500,
-   "title": "데임 LP5 일렉기타 레스폴",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T18:45:06Z",
-   "url": "https://m.bunjang.co.kr/products/462658500",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462634719,
-   "title": "엔야 아스트라 스마트 일렉기타 판매합니다!",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T15:30:26Z",
-   "url": "https://m.bunjang.co.kr/products/462634719",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460358391,
-   "title": "마이클켈리 쓰루넥 일렉기타",
-   "price": 474000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T09:57:47Z",
-   "url": "https://m.bunjang.co.kr/products/460358391",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462471857,
-   "title": "코로나 Corona 일렉기타 CST-300P 화이트",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:20:26Z",
-   "url": "https://m.bunjang.co.kr/products/462471857",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462443954,
-   "title": "일렉기타 투맨 STUDY 100 및 레이니앰프 판매",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T05:52:39Z",
-   "url": "https://m.bunjang.co.kr/products/462443954",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462433839,
-   "title": "콜트 g260 cs 올림픽 화이트 일렉기타",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T05:19:19Z",
-   "url": "https://m.bunjang.co.kr/products/462433839",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 354535694,
-   "title": "일제 샤벨 cx 592 리피니쉬 완료 일렉기타",
-   "price": 619000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:05:31Z",
-   "url": "https://m.bunjang.co.kr/products/354535694",
-   "favorites": 22,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450947060,
-   "title": "무광 레릭 댄일렉트로 59xt 일렉기타",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:03:53Z",
-   "url": "https://m.bunjang.co.kr/products/450947060",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462404025,
-   "title": "헥스 일렉기타 W300 신품급",
-   "price": 196000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T03:33:38Z",
-   "url": "https://m.bunjang.co.kr/products/462404025",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462333896,
-   "title": "신품급 콜트 X100 일렉기타",
-   "price": 174000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T20:31:23Z",
-   "url": "https://m.bunjang.co.kr/products/462333896",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462157956,
-   "title": "제논 일렉기타",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T07:10:51Z",
-   "url": "https://m.bunjang.co.kr/products/462157956",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:35:06+09:00"
+ "collected_at": "2026-12-22T06:31:27+09:00"
 }

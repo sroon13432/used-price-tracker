@@ -5,25 +5,25 @@
   "라이젠 7 3700X"
  ],
  "search_totals": {
-  "라이젠 3700X": 25,
-  "라이젠 7 3700X": 25
+  "라이젠 3700X": 26,
+  "라이젠 7 3700X": 26
  },
- "fetched": 50,
- "unique": 25,
- "kept": 11,
- "used_for_stats": 11,
+ "fetched": 52,
+ "unique": 26,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 14,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 11,
+  "count": 11,
+  "count_before_iqr": 12,
   "median": 111000,
-  "mean": 111444,
-  "p25": 105000,
-  "p75": 118500,
-  "min": 100000,
-  "max": 120000
+  "mean": 112091,
+  "p25": 100000,
+  "p75": 120000,
+  "min": 90000,
+  "max": 140000
  },
  "listings": [
   {
@@ -31,9 +31,20 @@
    "title": "라이젠7 3700X와 MSI A520M-A PRO보드 와쿨러",
    "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:50:40Z",
+   "updated_at": "2026-12-21T19:56:59Z",
    "url": "https://m.bunjang.co.kr/products/449790971",
    "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463209703,
+   "title": "AMD 라이젠7 3700X",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:30:19Z",
+   "url": "https://m.bunjang.co.kr/products/463209703",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +53,7 @@
    "title": "[AM4소켓] AMD 라이젠7-3세대 3700X (마티스)",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T11:59:14Z",
+   "updated_at": "2026-12-21T02:28:10Z",
    "url": "https://m.bunjang.co.kr/products/461971861",
    "favorites": 2,
    "tags": [],
@@ -53,7 +64,7 @@
    "title": "라이젠7-3700X + ASUS TUF B450-PLUS GAMING",
    "price": 181000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T18:17:04Z",
+   "updated_at": "2026-12-20T22:34:17Z",
    "url": "https://m.bunjang.co.kr/products/439605895",
    "favorites": 10,
    "tags": [],
@@ -77,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T05:34:00Z",
    "url": "https://m.bunjang.co.kr/products/462132504",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -99,7 +110,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T20:18:06Z",
    "url": "https://m.bunjang.co.kr/products/459106511",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -148,5 +159,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

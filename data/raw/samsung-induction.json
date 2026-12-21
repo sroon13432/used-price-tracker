@@ -5,27 +5,38 @@
   "삼성 비스포크 인덕션"
  ],
  "search_totals": {
-  "비스포크 인덕션": 3,
-  "삼성 비스포크 인덕션": 3
+  "비스포크 인덕션": 4,
+  "삼성 비스포크 인덕션": 4
  },
- "fetched": 6,
- "unique": 3,
- "kept": 2,
- "used_for_stats": 1,
+ "fetched": 8,
+ "unique": 4,
+ "kept": 3,
+ "used_for_stats": 2,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 1,
-  "median": 800000,
-  "mean": 800000,
-  "p25": 800000,
+  "count": 2,
+  "median": 650000,
+  "mean": 650000,
+  "p25": 500000,
   "p75": 800000,
-  "min": 800000,
+  "min": 500000,
   "max": 800000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463147204,
+   "title": "삼성 비스포크 인덕션",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:37:40Z",
+   "url": "https://m.bunjang.co.kr/products/463147204",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 244239023,
    "title": "[새제품]삼성 비스포크 인덕션 플렉스존 글램화이트 팝니다",
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:30:16+09:00"
+ "collected_at": "2026-12-22T06:31:27+09:00"
 }

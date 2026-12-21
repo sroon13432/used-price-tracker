@@ -6,36 +6,58 @@
   "라데온 6600"
  ],
  "search_totals": {
-  "RX 6600": 58,
-  "6600 그래픽카드": 3,
-  "라데온 6600": 6
+  "RX 6600": 60,
+  "6600 그래픽카드": 4,
+  "라데온 6600": 8
  },
- "fetched": 67,
- "unique": 60,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 72,
+ "unique": 62,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 56,
  "stats": {
-  "count": 4,
-  "median": 280000,
-  "mean": 267500,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 270000,
+  "mean": 258333,
   "p25": 220000,
-  "p75": 290000,
+  "p75": 282500,
   "min": 220000,
-  "max": 290000,
-  "small_sample": true
+  "max": 290000
  },
  "listings": [
   {
+   "pid": 463290452,
+   "title": "rx6600",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:40:46Z",
+   "url": "https://m.bunjang.co.kr/products/463290452",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463197138,
+   "title": "XFX 라데온 RX 6600 SWFT 210 D6 8GB 그래픽카드 1660 2060 2070",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:45:40Z",
+   "url": "https://m.bunjang.co.kr/products/463197138",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462115036,
    "title": "MSI 라데온 RX 6600 MECH 2X D6 8GB",
-   "price": 280000,
+   "price": 270000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T07:05:05Z",
+   "updated_at": "2026-12-21T05:47:14Z",
    "url": "https://m.bunjang.co.kr/products/462115036",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -76,5 +98,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:37:13+09:00"
+ "collected_at": "2026-12-22T05:39:38+09:00"
 }

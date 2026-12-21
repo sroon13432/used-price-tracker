@@ -6,36 +6,47 @@
   "wf1000xm4"
  ],
  "search_totals": {
-  "WF-1000XM4": 23,
-  "소니 1000XM4 무선": 21,
-  "wf1000xm4": 23
+  "WF-1000XM4": 22,
+  "소니 1000XM4 무선": 18,
+  "wf1000xm4": 22
  },
- "fetched": 67,
- "unique": 39,
- "kept": 12,
- "used_for_stats": 11,
+ "fetched": 62,
+ "unique": 35,
+ "kept": 11,
+ "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 27,
+ "dropped": 24,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 75000,
-  "mean": 84091,
-  "p25": 75000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 86000,
+  "mean": 85000,
+  "p25": 68750,
   "p75": 110000,
   "min": 40000,
   "max": 120000
  },
  "listings": [
   {
-   "pid": 385385181,
-   "title": "소니WF 1000XM4 이어폰",
+   "pid": 435789432,
+   "title": "소니 WF-1000XM4 이어폰 베이지색",
+   "price": 97000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/435789432",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415001825,
+   "title": "소니 WF 1000XM4 이어폰",
    "price": 75000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T18:51:12Z",
-   "url": "https://m.bunjang.co.kr/products/385385181",
-   "favorites": 17,
+   "updated_at": "2026-12-21T03:38:54Z",
+   "url": "https://m.bunjang.co.kr/products/415001825",
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -47,17 +58,6 @@
    "updated_at": "2026-12-20T14:33:16Z",
    "url": "https://m.bunjang.co.kr/products/462956277",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435789432,
-   "title": "소니 WF-1000XM4 이어폰 베이지색",
-   "price": 97000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/435789432",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -120,17 +120,6 @@
    "condition": "중고"
   },
   {
-   "pid": 415001825,
-   "title": "소니 WF 1000XM4 이어폰",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-11-16T11:24:19Z",
-   "url": "https://m.bunjang.co.kr/products/415001825",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 443578115,
    "title": "소니 블루투스 이어폰 WF-1000XM4 블랙",
    "price": 98000,
@@ -166,5 +155,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:51:41+09:00"
+ "collected_at": "2026-12-22T05:53:49+09:00"
 }

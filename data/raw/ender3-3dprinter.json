@@ -6,26 +6,37 @@
  ],
  "search_totals": {
   "엔더3": 44,
-  "엔더3 3D프린터": 11
+  "엔더3 3D프린터": 12
  },
- "fetched": 55,
+ "fetched": 56,
  "unique": 44,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 38,
+ "dropped": 37,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 139500,
-  "mean": 144833,
-  "p25": 90000,
-  "p75": 207500,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 120000,
+  "mean": 132714,
+  "p25": 60000,
+  "p75": 200000,
   "min": 60000,
   "max": 230000
  },
  "listings": [
+  {
+   "pid": 463090079,
+   "title": "크리에이터 3D 프린터 엔더 3 V2",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:14:45Z",
+   "url": "https://m.bunjang.co.kr/products/463090079",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462460413,
    "title": "엔더3 + bl터치 3D프린터 및 필라멘트 세트",
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:25:27+09:00"
+ "collected_at": "2026-12-22T06:22:02+09:00"
 }

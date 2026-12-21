@@ -8,22 +8,44 @@
  },
  "fetched": 16,
  "unique": 16,
- "kept": 13,
- "used_for_stats": 13,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 3,
+ "dropped": 4,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 13,
-  "median": 327000,
-  "mean": 332727,
-  "p25": 300000,
-  "p75": 350000,
+  "count": 10,
+  "count_before_iqr": 12,
+  "median": 323500,
+  "mean": 331100,
+  "p25": 295000,
+  "p75": 357500,
   "min": 260000,
   "max": 460000
  },
  "listings": [
+  {
+   "pid": 463279776,
+   "title": "아이바네즈 베이스 기타",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:10:38Z",
+   "url": "https://m.bunjang.co.kr/products/463279776",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 386126718,
+   "title": "아이바네즈 SR300 베이스",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:44:25Z",
+   "url": "https://m.bunjang.co.kr/products/386126718",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462405193,
    "title": "아이바네즈 sr300eb wnf 4현 베이스",
@@ -31,29 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T03:38:09Z",
    "url": "https://m.bunjang.co.kr/products/462405193",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461934177,
-   "title": "*민트급* 아이바네즈 sr300e 베이스기타",
-   "price": 349000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T10:44:04Z",
-   "url": "https://m.bunjang.co.kr/products/461934177",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440004986,
-   "title": "아이바네즈 레드 베이스 기타",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:02:36Z",
-   "url": "https://m.bunjang.co.kr/products/440004986",
-   "favorites": 9,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -76,17 +76,6 @@
    "updated_at": "2026-12-09T01:41:50Z",
    "url": "https://m.bunjang.co.kr/products/258449157",
    "favorites": 51,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 386126718,
-   "title": "아이바네즈 SR300 베이스",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T14:40:10Z",
-   "url": "https://m.bunjang.co.kr/products/386126718",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -168,5 +157,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:35:06+09:00"
+ "collected_at": "2026-12-22T06:31:27+09:00"
 }

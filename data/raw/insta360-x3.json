@@ -8,9 +8,9 @@
  "search_totals": {
   "인스타360 X3": 139,
   "Insta360 X3": 139,
-  "X3 액션캠": 74
+  "X3 액션캠": 75
  },
- "fetched": 314,
+ "fetched": 315,
  "unique": 150,
  "kept": 48,
  "used_for_stats": 43,
@@ -21,13 +21,26 @@
   "count": 43,
   "count_before_iqr": 43,
   "median": 270000,
-  "mean": 299460,
+  "mean": 297949,
   "p25": 200000,
   "p75": 410000,
   "min": 90000,
   "max": 550000
  },
  "listings": [
+  {
+   "pid": 428274467,
+   "title": "인스타360 x3 액션캠 새제품 팝니다 ( insta360 x3 )",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:27:42Z",
+   "url": "https://m.bunjang.co.kr/products/428274467",
+   "favorites": 13,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 445950697,
    "title": "인스타360 X3 액션캠 풀박스",
@@ -49,7 +62,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T11:09:20Z",
    "url": "https://m.bunjang.co.kr/products/461036310",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -96,22 +109,9 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T04:42:42Z",
    "url": "https://m.bunjang.co.kr/products/461558515",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 428274467,
-   "title": "인스타360 x3 액션캠 새제품 팝니다 ( insta360 x3 )",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T03:32:08Z",
-   "url": "https://m.bunjang.co.kr/products/428274467",
-   "favorites": 13,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 445296500,
@@ -142,7 +142,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T17:12:32Z",
    "url": "https://m.bunjang.co.kr/products/459394840",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -252,11 +252,11 @@
   {
    "pid": 450549558,
    "title": "인스타360x3",
-   "price": 295000,
+   "price": 230000,
    "status": "SELLING",
    "updated_at": "2026-11-19T10:21:27Z",
    "url": "https://m.bunjang.co.kr/products/450549558",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -360,7 +360,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T13:52:45Z",
    "url": "https://m.bunjang.co.kr/products/440106282",
-   "favorites": 23,
+   "favorites": 24,
    "tags": [],
    "condition": "중고"
   },
@@ -579,5 +579,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:51:41+09:00"
+ "collected_at": "2026-12-22T05:53:49+09:00"
 }

@@ -4,23 +4,23 @@
   "세이코 알피니스트"
  ],
  "search_totals": {
-  "세이코 알피니스트": 26
+  "세이코 알피니스트": 25
  },
- "fetched": 26,
- "unique": 26,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 25,
+ "unique": 25,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 18,
  "stats": {
   "count": 6,
-  "count_before_iqr": 6,
-  "median": 975000,
-  "mean": 960000,
-  "p25": 852500,
+  "count_before_iqr": 7,
+  "median": 1031910,
+  "mean": 1043970,
+  "p25": 950000,
   "p75": 1125000,
-  "min": 560000,
+  "min": 950000,
   "max": 1200000
  },
  "listings": [
@@ -29,9 +29,20 @@
    "title": "세이코 알피니스트 신형",
    "price": 1100000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T00:52:15Z",
+   "updated_at": "2026-12-21T13:18:32Z",
    "url": "https://m.bunjang.co.kr/products/455858462",
    "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462176115,
+   "title": "세이코 알피니스트 SPB507",
+   "price": 1063820,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T03:37:52Z",
+   "url": "https://m.bunjang.co.kr/products/462176115",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-25T02:22:18Z",
    "url": "https://m.bunjang.co.kr/products/434572508",
-   "favorites": 31,
+   "favorites": 30,
    "tags": [],
    "condition": "중고"
   },
@@ -91,5 +102,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:30:16+09:00"
+ "collected_at": "2026-12-22T06:26:44+09:00"
 }

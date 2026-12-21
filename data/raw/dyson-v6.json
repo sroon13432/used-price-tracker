@@ -5,35 +5,57 @@
   "다이슨 V6 무선청소기"
  ],
  "search_totals": {
-  "다이슨 V6": 109,
-  "다이슨 V6 무선청소기": 41
+  "다이슨 V6": 111,
+  "다이슨 V6 무선청소기": 42
  },
- "fetched": 150,
- "unique": 109,
- "kept": 12,
- "used_for_stats": 12,
+ "fetched": 153,
+ "unique": 111,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 97,
+ "dropped": 100,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
+  "count": 10,
+  "count_before_iqr": 11,
   "median": 67500,
-  "mean": 66083,
-  "p25": 52500,
+  "mean": 64900,
+  "p25": 57500,
   "p75": 72000,
-  "min": 48000,
-  "max": 96000
+  "min": 50000,
+  "max": 75000
  },
  "listings": [
+  {
+   "pid": 457926551,
+   "title": "Dyson V6 다이슨 무선청소기세트",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T16:01:41Z",
+   "url": "https://m.bunjang.co.kr/products/457926551",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458860802,
    "title": "dyson V6 다이슨 무선청소기 세트",
    "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:09:41Z",
+   "updated_at": "2026-12-21T11:04:21Z",
    "url": "https://m.bunjang.co.kr/products/458860802",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458613882,
+   "title": "깨끗하게 세척한 다이슨 V6 무선 청소기(11분 연속동작)",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:10:15Z",
+   "url": "https://m.bunjang.co.kr/products/458613882",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -51,17 +73,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457926551,
-   "title": "Dyson V6 다이슨 무선청소기세트",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:10:06Z",
-   "url": "https://m.bunjang.co.kr/products/457926551",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458974052,
    "title": "깨끗하게 세척한 다이슨 V6 무선 청소기(11분 연속동작)",
    "price": 72000,
@@ -70,30 +81,6 @@
    "url": "https://m.bunjang.co.kr/products/458974052",
    "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458613882,
-   "title": "깨끗하게 세척한 다이슨 V6 무선 청소기(11분 연속동작)",
-   "price": 72000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T05:41:40Z",
-   "url": "https://m.bunjang.co.kr/products/458613882",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443354003,
-   "title": "다이슨 무선 청소기용 배터리(V6, V7, V8, V10)",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T05:41:16Z",
-   "url": "https://m.bunjang.co.kr/products/443354003",
-   "favorites": 2,
-   "tags": [
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -163,5 +150,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:10:58+09:00"
+ "collected_at": "2026-12-22T06:07:55+09:00"
 }

@@ -6,47 +6,58 @@
   "3070ti"
  ],
  "search_totals": {
-  "RTX 3070 Ti": 51,
+  "RTX 3070 Ti": 50,
   "3070 Ti 그래픽카드": 6,
-  "3070ti": 68
+  "3070ti": 67
  },
- "fetched": 125,
- "unique": 86,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 123,
+ "unique": 84,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 81,
+ "dropped": 78,
  "stats": {
-  "count": 5,
-  "median": 465000,
-  "mean": 451000,
-  "p25": 300000,
-  "p75": 550000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 477500,
+  "mean": 459166,
+  "p25": 405000,
+  "p75": 519999,
   "min": 300000,
-  "max": 550000,
-  "small_sample": true
+  "max": 550000
  },
  "listings": [
+  {
+   "pid": 456124543,
+   "title": "갤럭시 GALAX 지포스 RTX 3070 Ti EX WHITE OC D6X 8GB",
+   "price": 490000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:58:17Z",
+   "url": "https://m.bunjang.co.kr/products/456124543",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460849252,
+   "title": "RTX 3070 Ti FE 판매합니다.",
+   "price": 509999,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:12:41Z",
+   "url": "https://m.bunjang.co.kr/products/460849252",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 425026697,
    "title": "RTX5060보다좋은 코잇정품  RTX 3070 Ti 그래픽카드",
    "price": 550000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T16:34:35Z",
+   "updated_at": "2026-12-20T22:37:43Z",
    "url": "https://m.bunjang.co.kr/products/425026697",
    "favorites": 32,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456124543,
-   "title": "갤럭시 GALAX 지포스 RTX 3070 Ti EX WHITE OC D6X 8GB",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T04:59:56Z",
-   "url": "https://m.bunjang.co.kr/products/456124543",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -87,5 +98,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:37:13+09:00"
+ "collected_at": "2026-12-22T05:39:38+09:00"
 }

@@ -5,25 +5,25 @@
   "RTX 2080 8GB"
  ],
  "search_totals": {
-  "RTX 2080": 65,
-  "RTX 2080 8GB": 4
+  "RTX 2080": 63,
+  "RTX 2080 8GB": 3
  },
- "fetched": 69,
- "unique": 65,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 66,
+ "unique": 63,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 58,
+ "dropped": 57,
  "stats": {
   "count": 6,
-  "count_before_iqr": 7,
-  "median": 262500,
-  "mean": 286667,
+  "count_before_iqr": 6,
+  "median": 295000,
+  "mean": 335000,
   "p25": 255000,
-  "p75": 336250,
+  "p75": 415000,
   "min": 240000,
-  "max": 370000
+  "max": 550000
  },
  "listings": [
   {
@@ -31,9 +31,20 @@
    "title": "조탁 게이밍 지포스 RTX2080 그래픽카드",
    "price": 265000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T06:22:48Z",
+   "updated_at": "2026-12-21T15:09:59Z",
    "url": "https://m.bunjang.co.kr/products/428607030",
    "favorites": 34,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459182232,
+   "title": "MSI 팰릿 RTX2080 ( RTX4060 급) 고성능 게이밍 그래픽카드 팝니다",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:44:39Z",
+   "url": "https://m.bunjang.co.kr/products/459182232",
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -45,28 +56,6 @@
    "updated_at": "2026-12-18T06:25:20Z",
    "url": "https://m.bunjang.co.kr/products/445949763",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459182232,
-   "title": "MSI 팰릿 RTX2080 ( RTX4060 급) 고성능 게이밍 그래픽카드 팝니다",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T01:20:33Z",
-   "url": "https://m.bunjang.co.kr/products/459182232",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461081608,
-   "title": "조탁 rtx 2080 8기가 그래픽카드 판매합니다. 상태 양호",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:27:39Z",
-   "url": "https://m.bunjang.co.kr/products/461081608",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T10:11:50Z",
    "url": "https://m.bunjang.co.kr/products/435737212",
-   "favorites": 9,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

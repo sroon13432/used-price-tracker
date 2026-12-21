@@ -6,25 +6,25 @@
   "iPhone 15 Pro"
  ],
  "search_totals": {
-  "아이폰 15 프로": 3446,
+  "아이폰 15 프로": 3448,
   "아이폰15프로": 3547,
-  "iPhone 15 Pro": 3446
+  "iPhone 15 Pro": 3448
  },
  "fetched": 360,
- "unique": 121,
- "kept": 46,
- "used_for_stats": 39,
+ "unique": 120,
+ "kept": 58,
+ "used_for_stats": 50,
  "excluded_new": 2,
- "excluded_variant": 5,
- "dropped": 75,
+ "excluded_variant": 6,
+ "dropped": 62,
  "stats": {
-  "count": 39,
-  "count_before_iqr": 39,
-  "median": 650000,
-  "mean": 640308,
-  "p25": 592000,
-  "p75": 693000,
-  "min": 450000,
+  "count": 46,
+  "count_before_iqr": 50,
+  "median": 674500,
+  "mean": 664957,
+  "p25": 628000,
+  "p75": 700000,
+  "min": 500000,
   "max": 816000
  },
  "listings": [
@@ -33,19 +33,61 @@
    "title": "아이폰15프로",
    "price": 630000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T20:25:00Z",
+   "updated_at": "2026-12-21T20:25:00Z",
    "url": "https://m.bunjang.co.kr/products/462315823",
-   "favorites": 6,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 463051890,
+   "pid": 462615804,
+   "title": "(S급) 아이폰 15프로 풀박스",
+   "price": 690000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T19:59:45Z",
+   "url": "https://m.bunjang.co.kr/products/462615804",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 455664201,
+   "title": "[배터리90/풀박스] 아이폰 15 프로 화이트 128GB",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T18:44:05Z",
+   "url": "https://m.bunjang.co.kr/products/455664201",
+   "favorites": 6,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463340320,
+   "title": "S급 애플 아이폰 15 프로 256 배터리88",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T18:27:24Z",
+   "url": "https://m.bunjang.co.kr/products/463340320",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463340135,
    "title": "[07479] 새상품급 아이폰15프로 256GB 블랙 배터리효율 87%",
    "price": 909700,
    "status": "SELLING",
-   "updated_at": "2026-12-20T17:06:36Z",
-   "url": "https://m.bunjang.co.kr/products/463051890",
+   "updated_at": "2026-12-21T18:24:27Z",
+   "url": "https://m.bunjang.co.kr/products/463340135",
    "favorites": 0,
    "tags": [
     "배터리효율",
@@ -54,27 +96,25 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 452022693,
-   "title": "아이폰 15 프로 256GB 네츄럴 티타늄 + 림보 케이스",
-   "price": 550000,
+   "pid": 463145214,
+   "title": "아이폰 15 프로 256gb 81%",
+   "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T16:55:18Z",
-   "url": "https://m.bunjang.co.kr/products/452022693",
-   "favorites": 3,
+   "updated_at": "2026-12-21T17:29:46Z",
+   "url": "https://m.bunjang.co.kr/products/463145214",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 458444518,
-   "title": "S급 아이폰 15pro128GB 블랙 (배터리86%)",
-   "price": 629000,
+   "pid": 463332425,
+   "title": "아이폰15프로",
+   "price": 650000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T16:20:00Z",
-   "url": "https://m.bunjang.co.kr/products/458444518",
-   "favorites": 26,
-   "tags": [
-    "배터리효율"
-   ],
+   "updated_at": "2026-12-21T16:41:42Z",
+   "url": "https://m.bunjang.co.kr/products/463332425",
+   "favorites": 0,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -82,57 +122,97 @@
    "title": "S급 아이폰 15pro 512GB 실버 (배터리87%)",
    "price": 769000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T16:20:00Z",
+   "updated_at": "2026-12-21T16:20:00Z",
    "url": "https://m.bunjang.co.kr/products/458445917",
-   "favorites": 15,
+   "favorites": 16,
    "tags": [
     "배터리효율"
    ],
    "condition": "상위구성"
   },
   {
-   "pid": 463026865,
-   "title": "아이폰 15프로 1테라 1tb 블랙 판매합니다.",
-   "price": 850000,
+   "pid": 458444518,
+   "title": "S급 아이폰 15pro128GB 블랙 (배터리86%)",
+   "price": 629000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T16:13:36Z",
-   "url": "https://m.bunjang.co.kr/products/463026865",
-   "favorites": 1,
+   "updated_at": "2026-12-21T16:20:00Z",
+   "url": "https://m.bunjang.co.kr/products/458444518",
+   "favorites": 27,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459309319,
+   "title": "아이폰 15프로 256gb 블랙",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T16:08:28Z",
+   "url": "https://m.bunjang.co.kr/products/459309319",
+   "favorites": 3,
    "tags": [],
-   "condition": "상위구성"
+   "condition": "중고"
+  },
+  {
+   "pid": 463284723,
+   "title": "아이폰 15PRO 256GB",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:59:21Z",
+   "url": "https://m.bunjang.co.kr/products/463284723",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 458427227,
    "title": "S급 아이폰 15pro128GB 네추럴 티타늄 (배터리87%)",
    "price": 629000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:20:00Z",
+   "updated_at": "2026-12-21T15:20:00Z",
    "url": "https://m.bunjang.co.kr/products/458427227",
-   "favorites": 16,
+   "favorites": 15,
    "tags": [
     "배터리효율"
    ],
    "condition": "중고"
   },
   {
-   "pid": 462897832,
-   "title": "아이폰15pro 256 네츄럴티타늄",
-   "price": 650000,
+   "pid": 431862936,
+   "title": "아이폰15프로 배터리100% 그레이",
+   "price": 843000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:01:52Z",
-   "url": "https://m.bunjang.co.kr/products/462897832",
-   "favorites": 1,
-   "tags": [],
+   "updated_at": "2026-12-21T15:07:22Z",
+   "url": "https://m.bunjang.co.kr/products/431862936",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
+  },
+  {
+   "pid": 463314823,
+   "title": "[07479] 새상품급 아이폰15프로 256GB 블랙 배터리효율 87%",
+   "price": 909700,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:00:13Z",
+   "url": "https://m.bunjang.co.kr/products/463314823",
+   "favorites": 0,
+   "tags": [
+    "배터리효율",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 458428728,
    "title": "S급 아이폰 15pro256GB 블랙 (배터리91%)",
    "price": 699000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:00:00Z",
+   "updated_at": "2026-12-21T15:00:00Z",
    "url": "https://m.bunjang.co.kr/products/458428728",
-   "favorites": 29,
+   "favorites": 30,
    "tags": [
     "배터리효율"
    ],
@@ -143,33 +223,22 @@
    "title": "S급 아이폰 15pro256GB 네추럴 티타늄 (배터리88%)",
    "price": 679000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:00:00Z",
+   "updated_at": "2026-12-21T15:00:00Z",
    "url": "https://m.bunjang.co.kr/products/444117376",
-   "favorites": 23,
+   "favorites": 24,
    "tags": [
     "배터리효율"
    ],
    "condition": "중고"
   },
   {
-   "pid": 462960866,
-   "title": "아이폰 15프로 128GB",
-   "price": 570000,
+   "pid": 451878781,
+   "title": "아이폰15프로 128gb 화이트",
+   "price": 600000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T14:49:12Z",
-   "url": "https://m.bunjang.co.kr/products/462960866",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462519445,
-   "title": "아이폰15프로 128 판매",
-   "price": 580000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:46:58Z",
-   "url": "https://m.bunjang.co.kr/products/462519445",
-   "favorites": 3,
+   "updated_at": "2026-12-21T14:27:05Z",
+   "url": "https://m.bunjang.co.kr/products/451878781",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -178,121 +247,102 @@
    "title": "아이폰15프로 256 네츄럴티타늄 자급제",
    "price": 650000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T14:25:00Z",
+   "updated_at": "2026-12-21T14:24:16Z",
    "url": "https://m.bunjang.co.kr/products/461978329",
-   "favorites": 6,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 421618175,
-   "title": "아이폰 15 프로 내츄럴 티타늄 미국판 (무음) 128",
-   "price": 640000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:51:36Z",
-   "url": "https://m.bunjang.co.kr/products/421618175",
-   "favorites": 28,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454868673,
-   "title": "카메라 무음) 아이폰15프로 블랙 128GB 미국 구매",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:09:31Z",
-   "url": "https://m.bunjang.co.kr/products/454868673",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433302255,
-   "title": "맥세이프 케이스+필름 7개) 아이폰15프로 512기가 화이트티타늄",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:06:11Z",
-   "url": "https://m.bunjang.co.kr/products/433302255",
-   "favorites": 2,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 462894510,
-   "title": "아이폰15프로 256 블루",
+   "pid": 463299211,
+   "title": "아이폰 15프로 화이트 티타늄",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T11:41:44Z",
-   "url": "https://m.bunjang.co.kr/products/462894510",
+   "updated_at": "2026-12-21T14:04:55Z",
+   "url": "https://m.bunjang.co.kr/products/463299211",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 432851207,
-   "title": "아이폰15프로 128GB 배터리 86프로",
-   "price": 688000,
+   "pid": 463295912,
+   "title": "아이폰 15 프로 512gb 화이트 티타늄",
+   "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T11:40:03Z",
-   "url": "https://m.bunjang.co.kr/products/432851207",
-   "favorites": 6,
+   "updated_at": "2026-12-21T13:55:17Z",
+   "url": "https://m.bunjang.co.kr/products/463295912",
+   "favorites": 4,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 463294240,
+   "title": "아이폰15 프로 256GB 화이트 티타늄 풀박스 무수리 외관S급",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:51:51Z",
+   "url": "https://m.bunjang.co.kr/products/463294240",
+   "favorites": 1,
    "tags": [
-    "배터리효율"
+    "풀박스",
+    "박스있음"
    ],
    "condition": "중고"
   },
   {
-   "pid": 461612303,
-   "title": "[액정 멍] 아이폰 15 pro 프로 블루티타늄 128기가 팔아요",
-   "price": 580000,
+   "pid": 461652153,
+   "title": "S급 아이폰 15프로 128GB 화이트 85%",
+   "price": 693000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T11:35:01Z",
-   "url": "https://m.bunjang.co.kr/products/461612303",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462887159,
-   "title": "아이폰 15  프로 내츄럴티타늄 512",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T11:21:18Z",
-   "url": "https://m.bunjang.co.kr/products/462887159",
-   "favorites": 0,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 462883951,
-   "title": "아이폰 15프로 화이트 128",
-   "price": 630000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T11:12:25Z",
-   "url": "https://m.bunjang.co.kr/products/462883951",
+   "updated_at": "2026-12-21T13:46:41Z",
+   "url": "https://m.bunjang.co.kr/products/461652153",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 462184823,
-   "title": "[S급] 아이폰 15프로 256 블랙",
-   "price": 690000,
+   "pid": 463290647,
+   "title": "아이폰15프로 512GB 내추럴티타늄 미국판 무소음카메라",
+   "price": 695000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T11:07:32Z",
-   "url": "https://m.bunjang.co.kr/products/462184823",
-   "favorites": 7,
+   "updated_at": "2026-12-21T13:41:18Z",
+   "url": "https://m.bunjang.co.kr/products/463290647",
+   "favorites": 4,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 463289841,
+   "title": "아이폰15프로 티타늄",
+   "price": 720000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:39:17Z",
+   "url": "https://m.bunjang.co.kr/products/463289841",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 461032587,
-   "title": "아이폰15프로 실버 256기가 배터리85프로 팝니다",
-   "price": 680000,
+   "pid": 433355988,
+   "title": "아이폰 15 프로 256GB 블루 티타늄 (박스까지)",
+   "price": 750000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T11:03:20Z",
-   "url": "https://m.bunjang.co.kr/products/461032587",
+   "updated_at": "2026-12-21T13:28:15Z",
+   "url": "https://m.bunjang.co.kr/products/433355988",
    "favorites": 2,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 461518201,
+   "title": "아이폰15프로 128GB 화이트티타늄 S급/배터리성능100%!즉시사용",
+   "price": 816000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:02:53Z",
+   "url": "https://m.bunjang.co.kr/products/461518201",
+   "favorites": 0,
    "tags": [
     "배터리효율"
    ],
@@ -303,90 +353,31 @@
    "title": "아이폰15프로 256G 내추럴티타늄 A급/즉시사용",
    "price": 592000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T11:03:16Z",
+   "updated_at": "2026-12-21T13:02:39Z",
    "url": "https://m.bunjang.co.kr/products/441287962",
    "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 461518201,
-   "title": "아이폰15프로 128GB 화이트티타늄 S급/배터리성능100%!즉시사용",
-   "price": 816000,
+   "pid": 463274007,
+   "title": "애플 아이폰 15 프로",
+   "price": 430000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T11:03:01Z",
-   "url": "https://m.bunjang.co.kr/products/461518201",
-   "favorites": 0,
-   "tags": [
-    "배터리효율"
-   ],
+   "updated_at": "2026-12-21T12:53:45Z",
+   "url": "https://m.bunjang.co.kr/products/463274007",
+   "favorites": 1,
+   "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 456182042,
-   "title": "아이폰15프로 128 배터리100",
+   "pid": 463272051,
+   "title": "아이폰15프로 256기가",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T10:44:32Z",
-   "url": "https://m.bunjang.co.kr/products/456182042",
-   "favorites": 1,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 462862099,
-   "title": "아이폰 15프로 블랙 256G",
-   "price": 670000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:07:35Z",
-   "url": "https://m.bunjang.co.kr/products/462862099",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461929614,
-   "title": "(실사용9개월)아이폰 15 프로 256GB 블랙 96%",
-   "price": 770000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:21:11Z",
-   "url": "https://m.bunjang.co.kr/products/461929614",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460578166,
-   "title": "아이폰15 프로 128gb 내츄럴티타늄",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:17:45Z",
-   "url": "https://m.bunjang.co.kr/products/460578166",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462841192,
-   "title": "상태SS) 아이폰 15 프로 256 화이트 / i phone 15 pro",
-   "price": 690000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:06:02Z",
-   "url": "https://m.bunjang.co.kr/products/462841192",
+   "updated_at": "2026-12-21T12:48:14Z",
+   "url": "https://m.bunjang.co.kr/products/463272051",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457748671,
-   "title": "iphone 아이폰15 pro 화이트티타늄 256GB아이폰15 프로 256gb",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:49:24Z",
-   "url": "https://m.bunjang.co.kr/products/457748671",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -395,7 +386,7 @@
    "title": "아이폰 15 프로 512GB 내추럴 티타늄 (배터리성능 86%)",
    "price": 600000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T08:44:38Z",
+   "updated_at": "2026-12-21T11:18:27Z",
    "url": "https://m.bunjang.co.kr/products/442800933",
    "favorites": 7,
    "tags": [
@@ -404,36 +395,155 @@
    "condition": "상위구성"
   },
   {
-   "pid": 462722951,
-   "title": "[급처] 애플 아이폰 15프로 256기가 화이트 아15pro 256gb",
-   "price": 640000,
+   "pid": 462184823,
+   "title": "[S급] 아이폰 15프로 256 블랙",
+   "price": 670000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T07:18:43Z",
-   "url": "https://m.bunjang.co.kr/products/462722951",
-   "favorites": 0,
-   "tags": [
-    "급처"
-   ],
+   "updated_at": "2026-12-21T11:15:00Z",
+   "url": "https://m.bunjang.co.kr/products/462184823",
+   "favorites": 11,
+   "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 460931299,
-   "title": "아이폰 15프로 256기가 화이트",
-   "price": 750000,
+   "pid": 462519445,
+   "title": "아이폰15프로 128 판매",
+   "price": 580000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T07:17:37Z",
-   "url": "https://m.bunjang.co.kr/products/460931299",
+   "updated_at": "2026-12-21T10:41:05Z",
+   "url": "https://m.bunjang.co.kr/products/462519445",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462897832,
+   "title": "아이폰15pro 256 네츄럴티타늄",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:16:55Z",
+   "url": "https://m.bunjang.co.kr/products/462897832",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 461522672,
-   "title": "아이폰 15프로 128기가 배터리 79% 외관 깔끔 1인소유",
-   "price": 570000,
+   "pid": 458791778,
+   "title": "아이폰 15 Pro 내추럴 티타늄 (512G)",
+   "price": 900000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T07:06:02Z",
-   "url": "https://m.bunjang.co.kr/products/461522672",
+   "updated_at": "2026-12-21T09:24:51Z",
+   "url": "https://m.bunjang.co.kr/products/458791778",
+   "favorites": 1,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 460552584,
+   "title": "애플 아이폰 15 프로 네추럴티타튬 256GB",
+   "price": 608000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:23:19Z",
+   "url": "https://m.bunjang.co.kr/products/460552584",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463199579,
+   "title": "아이폰 15pro 128",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:54:12Z",
+   "url": "https://m.bunjang.co.kr/products/463199579",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463190123,
+   "title": "아이폰 15프로 내추럴티타늄 128기가",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:20:29Z",
+   "url": "https://m.bunjang.co.kr/products/463190123",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463189415,
+   "title": "아이폰15프로  128g",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:18:17Z",
+   "url": "https://m.bunjang.co.kr/products/463189415",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461215241,
+   "title": "아이폰15프로 128GB",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:04:05Z",
+   "url": "https://m.bunjang.co.kr/products/461215241",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463173301,
+   "title": "아이폰 15프로 스페이스그레이 128g",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:20:16Z",
+   "url": "https://m.bunjang.co.kr/products/463173301",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463172983,
+   "title": "아이폰15프로 256 블랙 팝니다",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:19:05Z",
+   "url": "https://m.bunjang.co.kr/products/463172983",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460453153,
+   "title": "아이폰15프로 256GB내추럴 티타늄",
+   "price": 660000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:11:00Z",
+   "url": "https://m.bunjang.co.kr/products/460453153",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463168110,
+   "title": "아이폰 15 프로 내추럴 티타늄 128GB",
+   "price": 660000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:00:21Z",
+   "url": "https://m.bunjang.co.kr/products/463168110",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463160365,
+   "title": "아이폰15프로 256기가 배터리 88%",
+   "price": 730000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:35:01Z",
+   "url": "https://m.bunjang.co.kr/products/463160365",
    "favorites": 0,
    "tags": [
     "배터리효율"
@@ -441,81 +551,57 @@
    "condition": "중고"
   },
   {
-   "pid": 462138000,
-   "title": "아이폰15프로 128기가  판매합니다",
-   "price": 450000,
+   "pid": 461155475,
+   "title": "아이폰 iphone 15pro 15프로 128기가 팔아요",
+   "price": 625000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T07:04:30Z",
-   "url": "https://m.bunjang.co.kr/products/462138000",
-   "favorites": 8,
+   "updated_at": "2026-12-21T05:20:50Z",
+   "url": "https://m.bunjang.co.kr/products/461155475",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 461816457,
-   "title": "아이폰15프로 128기가",
-   "price": 450000,
+   "pid": 463140554,
+   "title": "아이폰15프로, 애플워치 울트라, 에어팟",
+   "price": 950000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T07:04:19Z",
-   "url": "https://m.bunjang.co.kr/products/461816457",
-   "favorites": 9,
+   "updated_at": "2026-12-21T05:09:25Z",
+   "url": "https://m.bunjang.co.kr/products/463140554",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 462577964,
-   "title": "아이폰 15 프로 내추럴 티타늄 128gb",
+   "pid": 463138376,
+   "title": "아이폰15프로 256gb 블랙",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T07:04:07Z",
-   "url": "https://m.bunjang.co.kr/products/462577964",
+   "updated_at": "2026-12-21T04:59:43Z",
+   "url": "https://m.bunjang.co.kr/products/463138376",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 461652153,
-   "title": "S급 아이폰 15프로 128GB 화이트 85%",
-   "price": 693000,
+   "pid": 463133279,
+   "title": "아이폰15프로 홍콩판 512GB",
+   "price": 720000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T06:02:07Z",
-   "url": "https://m.bunjang.co.kr/products/461652153",
-   "favorites": 1,
+   "updated_at": "2026-12-21T04:37:09Z",
+   "url": "https://m.bunjang.co.kr/products/463133279",
+   "favorites": 2,
    "tags": [],
-   "condition": "중고"
+   "condition": "상위구성"
   },
   {
-   "pid": 462746050,
-   "title": "[미사용/새상품] 아이폰15프로 재고정리 할인 [13,14,16,17]",
-   "price": 590000,
+   "pid": 463129697,
+   "title": "아이폰15프로 256기가 블루",
+   "price": 500000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T04:31:04Z",
-   "url": "https://m.bunjang.co.kr/products/462746050",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461691135,
-   "title": "아이폰 15 프로 128GB 내추럴 티타늄 판매합니다",
-   "price": 607000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T02:28:16Z",
-   "url": "https://m.bunjang.co.kr/products/461691135",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462654465,
-   "title": "아이폰 15PRO 화이트 128GB S급",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:21:19Z",
-   "url": "https://m.bunjang.co.kr/products/462654465",
-   "favorites": 1,
+   "updated_at": "2026-12-21T04:21:09Z",
+   "url": "https://m.bunjang.co.kr/products/463129697",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -524,19 +610,63 @@
    "title": "아이폰15프로 판매합니다",
    "price": 650000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T01:20:30Z",
+   "updated_at": "2026-12-21T03:34:11Z",
    "url": "https://m.bunjang.co.kr/products/462084952",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 462534512,
-   "title": "아이폰15프로 256기가",
-   "price": 740000,
+   "pid": 463106033,
+   "title": "(009) 아이폰15프로 128G 화이트 A급",
+   "price": 705000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T00:08:44Z",
-   "url": "https://m.bunjang.co.kr/products/462534512",
+   "updated_at": "2026-12-21T02:33:47Z",
+   "url": "https://m.bunjang.co.kr/products/463106033",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461612303,
+   "title": "[액정 멍] 아이폰 15 pro 프로 블루티타늄 128기가 팔아요",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T02:22:06Z",
+   "url": "https://m.bunjang.co.kr/products/461612303",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463102941,
+   "title": "(010) 아이폰15프로 128G 내추럴티타늄 A+급",
+   "price": 683000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T02:20:01Z",
+   "url": "https://m.bunjang.co.kr/products/463102941",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462308191,
+   "title": "아이폰 15프로 듀얼유심 카메라무음 128기가",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T02:08:46Z",
+   "url": "https://m.bunjang.co.kr/products/462308191",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462132139,
+   "title": "아이폰15프로 256gb 네추럴 티타늄",
+   "price": 720000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:25:23Z",
+   "url": "https://m.bunjang.co.kr/products/462132139",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -546,25 +676,34 @@
    "title": "아이폰15프로(88%",
    "price": 660000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T23:42:17Z",
+   "updated_at": "2026-12-20T22:56:22Z",
    "url": "https://m.bunjang.co.kr/products/462446435",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 461514963,
-   "title": "아이폰15프로 256 배터리성능88 ss급",
-   "price": 700000,
+   "pid": 461551988,
+   "title": "아이폰15프로256 자급제",
+   "price": 750000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T23:21:56Z",
-   "url": "https://m.bunjang.co.kr/products/461514963",
-   "favorites": 6,
-   "tags": [
-    "배터리효율"
-   ],
+   "updated_at": "2026-12-20T22:56:07Z",
+   "url": "https://m.bunjang.co.kr/products/461551988",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462293844,
+   "title": "아이폰 15프로 128 자급제 내츄럴 티타늄 미국에서 구매",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T21:47:48Z",
+   "url": "https://m.bunjang.co.kr/products/462293844",
+   "favorites": 0,
+   "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:41:58+09:00"
+ "collected_at": "2026-12-22T05:44:22+09:00"
 }

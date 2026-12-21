@@ -4,26 +4,48 @@
   "와인셀러"
  ],
  "search_totals": {
-  "와인셀러": 54
+  "와인셀러": 55
  },
- "fetched": 54,
- "unique": 53,
- "kept": 26,
- "used_for_stats": 17,
+ "fetched": 55,
+ "unique": 54,
+ "kept": 27,
+ "used_for_stats": 18,
  "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 27,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 17,
-  "median": 120000,
-  "mean": 170600,
-  "p25": 108000,
+  "count": 16,
+  "count_before_iqr": 18,
+  "median": 135000,
+  "mean": 188062,
+  "p25": 108500,
   "p75": 200000,
   "min": 90000,
-  "max": 400000
+  "max": 500000
  },
  "listings": [
+  {
+   "pid": 463231882,
+   "title": "와인셀러",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:47:41Z",
+   "url": "https://m.bunjang.co.kr/products/463231882",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462780139,
+   "title": "LG와인셀러 오브제켈렉션 디오스 W0082GCB",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:07:04Z",
+   "url": "https://m.bunjang.co.kr/products/462780139",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462955708,
    "title": "빈디스 플러스 M 와인셀러 200구",
@@ -31,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T14:31:26Z",
    "url": "https://m.bunjang.co.kr/products/462955708",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -42,17 +64,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T12:19:15Z",
    "url": "https://m.bunjang.co.kr/products/462666068",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462780139,
-   "title": "LG와인셀러 오브제켈렉션 디오스 W0082GCB",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:13:34Z",
-   "url": "https://m.bunjang.co.kr/products/462780139",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -73,7 +84,7 @@
   {
    "pid": 460661184,
    "title": "하이얼 아쿠아 듀얼 와인셀러 80병",
-   "price": 400000,
+   "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-14T06:10:56Z",
    "url": "https://m.bunjang.co.kr/products/460661184",
@@ -332,5 +343,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:30:16+09:00"
+ "collected_at": "2026-12-22T06:31:27+09:00"
 }

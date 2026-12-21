@@ -12,22 +12,33 @@
  },
  "fetched": 100,
  "unique": 48,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 42,
+ "dropped": 41,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 490000,
-  "mean": 480000,
-  "p25": 460000,
-  "p75": 505000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 480000,
+  "mean": 475714,
+  "p25": 450000,
+  "p75": 500000,
   "min": 400000,
   "max": 520000
  },
  "listings": [
+  {
+   "pid": 463254296,
+   "title": "야마하 p-125 Yamaha 피아노 키보드",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:58:04Z",
+   "url": "https://m.bunjang.co.kr/products/463254296",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 377507987,
    "title": "야마하 p125",
@@ -95,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:56:30+09:00"
+ "collected_at": "2026-12-22T05:58:31+09:00"
 }

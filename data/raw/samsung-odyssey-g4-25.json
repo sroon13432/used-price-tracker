@@ -5,23 +5,38 @@
   "삼성 오디세이 G4 25인치"
  ],
  "search_totals": {
-  "오디세이 G4 25": 3,
+  "오디세이 G4 25": 4,
   "삼성 오디세이 G4 25인치": 0
  },
- "fetched": 3,
- "unique": 3,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 4,
+ "unique": 4,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 99000,
+  "mean": 99000,
+  "p25": 99000,
+  "p75": 99000,
+  "min": 99000,
+  "max": 99000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-21T06:06:09+09:00"
+ "listings": [
+  {
+   "pid": 463227661,
+   "title": "S25BG400EK 삼성 오디세이 모니터",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:33:26Z",
+   "url": "https://m.bunjang.co.kr/products/463227661",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

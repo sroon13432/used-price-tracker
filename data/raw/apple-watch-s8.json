@@ -5,27 +5,38 @@
   "애플워치 시리즈 8"
  ],
  "search_totals": {
-  "애플워치 8": 575,
+  "애플워치 8": 574,
   "애플워치 시리즈 8": 46
  },
  "fetched": 166,
- "unique": 148,
+ "unique": 150,
  "kept": 16,
  "used_for_stats": 14,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 132,
+ "dropped": 134,
  "stats": {
   "count": 13,
   "count_before_iqr": 14,
   "median": 165000,
-  "mean": 185231,
+  "mean": 184077,
   "p25": 134500,
   "p75": 237500,
   "min": 100000,
-  "max": 300000
+  "max": 285000
  },
  "listings": [
+  {
+   "pid": 445685793,
+   "title": "A급 애플워치 시리즈8 45mm GPS 블루투스 판매합니다",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T03:08:25Z",
+   "url": "https://m.bunjang.co.kr/products/445685793",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462460349,
    "title": "애플워치 시리즈8 실버 41mm GPS 실버 알루미늄",
@@ -40,11 +51,11 @@
   {
    "pid": 459256969,
    "title": "애플워치 시리즈8 45mm 스테인리스 그레파이트 배터리 100%",
-   "price": 300000,
+   "price": 285000,
    "status": "SELLING",
    "updated_at": "2026-12-19T03:02:41Z",
    "url": "https://m.bunjang.co.kr/products/459256969",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "배터리효율"
    ],
@@ -68,17 +79,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T07:03:34Z",
    "url": "https://m.bunjang.co.kr/products/462155615",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445685793,
-   "title": "A급 애플워치 시리즈8 45mm GPS 블루투스 판매합니다",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:43:00Z",
-   "url": "https://m.bunjang.co.kr/products/445685793",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -138,7 +138,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T11:41:13Z",
    "url": "https://m.bunjang.co.kr/products/455269149",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -214,5 +214,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T05:58:31+09:00"
 }

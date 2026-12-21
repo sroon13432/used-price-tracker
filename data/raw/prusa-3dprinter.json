@@ -6,32 +6,43 @@
  ],
  "search_totals": {
   "프루사": 466,
-  "프루사 3D프린터": 5
+  "프루사 3D프린터": 6
  },
- "fetched": 125,
+ "fetched": 126,
  "unique": 120,
- "kept": 4,
- "used_for_stats": 4,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 116,
+ "dropped": 115,
  "stats": {
-  "count": 4,
-  "median": 235000,
-  "mean": 317500,
+  "count": 5,
+  "median": 270000,
+  "mean": 414000,
   "p25": 200000,
-  "p75": 600000,
+  "p75": 800000,
   "min": 200000,
-  "max": 600000,
+  "max": 800000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463323467,
+   "title": "프루사 PRUSA MK4S 3D 프린터 개조버전",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:36:52Z",
+   "url": "https://m.bunjang.co.kr/products/463323467",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462164527,
    "title": "프루사 정품 3D 프린터 PRUSA i3 MK3S+ / 필라멘트 8만원 치 증정",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T08:32:32Z",
+   "updated_at": "2026-12-21T10:14:31Z",
    "url": "https://m.bunjang.co.kr/products/462164527",
    "favorites": 1,
    "tags": [],
@@ -71,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:25:27+09:00"
+ "collected_at": "2026-12-22T06:22:02+09:00"
 }

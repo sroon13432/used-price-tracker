@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "GTX 1660 Ti": 29,
-  "GTX 1660 Ti 6GB": 4
+  "GTX 1660 Ti 6GB": 5
  },
- "fetched": 33,
+ "fetched": 34,
  "unique": 29,
  "kept": 3,
  "used_for_stats": 3,
@@ -18,14 +18,25 @@
  "stats": {
   "count": 3,
   "median": 150000,
-  "mean": 153333,
+  "mean": 155000,
   "p25": 145000,
-  "p75": 165000,
+  "p75": 170000,
   "min": 145000,
-  "max": 165000,
+  "max": 170000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463076207,
+   "title": "이엠텍 NVIDIA GeForce GTX 1660 Ti 6GB",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:31:52Z",
+   "url": "https://m.bunjang.co.kr/products/463076207",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462919392,
    "title": "조탁 그래픽카드 지포스 GTX 1660Ti",
@@ -47,18 +58,7 @@
    "favorites": 13,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451036774,
-   "title": "기가바이트 gtx 1660ti 그래픽카드",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-11-21T08:51:10Z",
-   "url": "https://m.bunjang.co.kr/products/451036774",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

@@ -4,76 +4,26 @@
   "니콘 D850"
  ],
  "search_totals": {
-  "니콘 D850": 20
+  "니콘 D850": 16
  },
- "fetched": 20,
- "unique": 20,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 16,
+ "unique": 16,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 1800000,
-  "mean": 1835375,
-  "p25": 1725000,
-  "p75": 2012250,
+  "count": 4,
+  "median": 1991500,
+  "mean": 1895750,
+  "p25": 1500000,
+  "p75": 2100000,
   "min": 1500000,
-  "max": 2100000
+  "max": 2100000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 459846025,
-   "title": "니콘 D850 DSLR 바디(직거래만)",
-   "price": 1800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:25:23Z",
-   "url": "https://m.bunjang.co.kr/products/459846025",
-   "favorites": 5,
-   "tags": [
-    "직거래"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 455586036,
-   "title": "니콘 D850 바디 단품(네고문의시 즉시차단)",
-   "price": 1800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:24:55Z",
-   "url": "https://m.bunjang.co.kr/products/455586036",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459845386,
-   "title": "니콘 D850 셔터 수 6805(직거래 만)",
-   "price": 1800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:24:33Z",
-   "url": "https://m.bunjang.co.kr/products/459845386",
-   "favorites": 3,
-   "tags": [
-    "직거래"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459844429,
-   "title": "니콘 D850 셔터카운트 14573(직거래만)",
-   "price": 1700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:24:25Z",
-   "url": "https://m.bunjang.co.kr/products/459844429",
-   "favorites": 3,
-   "tags": [
-    "직거래"
-   ],
-   "condition": "중고"
-  },
   {
    "pid": 461750964,
    "title": "니콘 d850, 세로그립 스트로보 등 일괄",
@@ -81,7 +31,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T16:08:27Z",
    "url": "https://m.bunjang.co.kr/products/461750964",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -119,5 +69,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:06:09+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

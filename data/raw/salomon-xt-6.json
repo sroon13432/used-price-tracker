@@ -11,53 +11,518 @@
   "salomon xt-6": 634
  },
  "fetched": 360,
- "unique": 119,
+ "unique": 118,
  "kept": 108,
- "used_for_stats": 92,
- "excluded_new": 16,
+ "used_for_stats": 94,
+ "excluded_new": 14,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 10,
  "stats": {
-  "count": 90,
-  "count_before_iqr": 92,
-  "median": 144000,
-  "mean": 153384,
-  "p25": 107250,
-  "p75": 187500,
-  "min": 60000,
+  "count": 89,
+  "count_before_iqr": 94,
+  "median": 150000,
+  "mean": 158366,
+  "p25": 109000,
+  "p75": 200000,
+  "min": 70000,
   "max": 300000
  },
  "listings": [
   {
-   "pid": 451516730,
-   "title": "살로몬 xt-6 익스펜스 블랙 에보니",
+   "pid": 462788680,
+   "title": "살로몬 XT-6 고어텍스 베링씨 285mm",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T18:32:14Z",
+   "url": "https://m.bunjang.co.kr/products/462788680",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 377279588,
+   "title": "살로몬 xt6 셰일 초콜렛 플럼 300사이즈",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:21:37Z",
+   "url": "https://m.bunjang.co.kr/products/377279588",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463318242,
+   "title": "살로몬 XT-6 올블랙 280mm 새상품 판매합니다.",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:15:45Z",
+   "url": "https://m.bunjang.co.kr/products/463318242",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460369294,
+   "title": "살로몬 XT-6 익스팬스 알로이 콰이엇 쉐이드 (280)",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:07:33Z",
+   "url": "https://m.bunjang.co.kr/products/460369294",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417788968,
+   "title": "살로몬 xt-6 팬텀바닐라 아이스 280",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:02:47Z",
+   "url": "https://m.bunjang.co.kr/products/417788968",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459826973,
+   "title": "살로몬 XT-6 GTX 블랙에보니 285 신품급",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:52:56Z",
+   "url": "https://m.bunjang.co.kr/products/459826973",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 404719886,
+   "title": "살로몬 XT-6 익스펜스 캐슬락 아스팔트",
+   "price": 209000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:59:41Z",
+   "url": "https://m.bunjang.co.kr/products/404719886",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446791370,
+   "title": "살로몬 xt6 랩 트레일 러닝화 카키/화이트 260",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:35:27Z",
+   "url": "https://m.bunjang.co.kr/products/446791370",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462105311,
+   "title": "살로몬 XT-6 SHADOW 운동화 235 다크브라운",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:15:03Z",
+   "url": "https://m.bunjang.co.kr/products/462105311",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438258666,
+   "title": "살로몬 XT-6 ADV 화이트 255",
+   "price": 103600,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:13:41Z",
+   "url": "https://m.bunjang.co.kr/products/438258666",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 387884639,
+   "title": "살로몬 xt-6 바닐라 아이스 그레이프",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:31:46Z",
+   "url": "https://m.bunjang.co.kr/products/387884639",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462957405,
+   "title": "살로몬 XT 6 270",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:27:42Z",
+   "url": "https://m.bunjang.co.kr/products/462957405",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463232342,
+   "title": "(95점) L41741300 / 240 / 살로몬 XT-6 익스팬스 블랙 에보니",
+   "price": 179000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:49:11Z",
+   "url": "https://m.bunjang.co.kr/products/463232342",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463231296,
+   "title": "살로몬 x 엔드 콜라보 XT-6 에메랄드 285사이즈",
+   "price": 364000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:45:49Z",
+   "url": "https://m.bunjang.co.kr/products/463231296",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463225922,
+   "title": "살로몬 XT-6 블랙",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:27:10Z",
+   "url": "https://m.bunjang.co.kr/products/463225922",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448234510,
+   "title": "살로몬 XT-6 GTX 아이시핑크 240",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:15:25Z",
+   "url": "https://m.bunjang.co.kr/products/448234510",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442270978,
+   "title": "[245] 살로몬 XT-6 고스트 그레이 새상품",
+   "price": 235000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:15:05Z",
+   "url": "https://m.bunjang.co.kr/products/442270978",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 395054440,
+   "title": "살로몬X앤드원더 XT-6 230",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:13:39Z",
+   "url": "https://m.bunjang.co.kr/products/395054440",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 398825226,
+   "title": "살로몬 XT-6 틸 바이킹레드 275 (박스포함)",
    "price": 210000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T18:14:52Z",
-   "url": "https://m.bunjang.co.kr/products/451516730",
+   "updated_at": "2026-12-21T10:13:29Z",
+   "url": "https://m.bunjang.co.kr/products/398825226",
+   "favorites": 8,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 445624557,
+   "title": "살로몬 x 샌디 리앙 XT-6 핑크 230사이즈 팔아용",
+   "price": 399000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:18:39Z",
+   "url": "https://m.bunjang.co.kr/products/445624557",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454072688,
+   "title": "살로몬 XT-6 gtx 고어텍스 285 판매합니다!",
+   "price": 275000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:13:00Z",
+   "url": "https://m.bunjang.co.kr/products/454072688",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443958913,
+   "title": "살로몬 XT6 네이비 정품",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:14:45Z",
+   "url": "https://m.bunjang.co.kr/products/443958913",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446519472,
+   "title": "살로몬 Xt-6 화이트 정품",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:13:39Z",
+   "url": "https://m.bunjang.co.kr/products/446519472",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457540678,
+   "title": "새상품 살로몬 xt-6",
+   "price": 225000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:06:40Z",
+   "url": "https://m.bunjang.co.kr/products/457540678",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462098975,
+   "title": "(275) 살로몬 XT-6 화이트 루나락 새상품 정품 (정가 30만원)",
+   "price": 118000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:00:42Z",
+   "url": "https://m.bunjang.co.kr/products/462098975",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 205525922,
+   "title": "[구매가격보다저렴하게] 정가이하 살로몬 마르지엘라 xt-6 salomon mm",
+   "price": 408000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:57:16Z",
+   "url": "https://m.bunjang.co.kr/products/205525922",
+   "favorites": 38,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452979132,
+   "title": "[270] 살로몬 XT-6 GTX 고어텍스 스니커즈 블랙",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:41:16Z",
+   "url": "https://m.bunjang.co.kr/products/452979132",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447132178,
+   "title": "살로몬 XT-6 블랙 235",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:20:31Z",
+   "url": "https://m.bunjang.co.kr/products/447132178",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463140772,
+   "title": "살로몬 xt6 터틀도브 280",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:10:20Z",
+   "url": "https://m.bunjang.co.kr/products/463140772",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455677326,
+   "title": "[295] 살로몬 XT-6 화이트 신발 (새상품)",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:43:22Z",
+   "url": "https://m.bunjang.co.kr/products/455677326",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 436013900,
+   "title": "살로몬 XT-6",
+   "price": 235000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:37:01Z",
+   "url": "https://m.bunjang.co.kr/products/436013900",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 291387432,
+   "title": "살로몬 xt-6 블랙민트리프",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T03:52:31Z",
+   "url": "https://m.bunjang.co.kr/products/291387432",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450664350,
+   "title": "살로몬 xt-6 케세이 스파이스 컬러",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T03:30:44Z",
+   "url": "https://m.bunjang.co.kr/products/450664350",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463116372,
+   "title": "[270]살로몬 XT-6 고어텍스 블랙에보니",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T03:21:40Z",
+   "url": "https://m.bunjang.co.kr/products/463116372",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 406399079,
+   "title": "[285] 살로몬 XT-6 터틀도브 스니커즈",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:44:55Z",
+   "url": "https://m.bunjang.co.kr/products/406399079",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 416133916,
+   "title": "[240] 살로몬 XT-6 바닐라 아이스 그래닛 그린 검",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:44:55Z",
+   "url": "https://m.bunjang.co.kr/products/416133916",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 451099365,
    "title": "살로몬 XT-6 희귀 색상 270!!",
-   "price": 125000,
+   "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:42:40Z",
+   "updated_at": "2026-12-21T01:11:29Z",
    "url": "https://m.bunjang.co.kr/products/451099365",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 379728572,
-   "title": "[265] 살로몬 XT-6 익스팬스 알로이 콰이엇 쉐이드",
-   "price": 180000,
+   "pid": 461160200,
+   "title": "살로몬 XT-6 익스팬스 알로이 콰이엇 쉐이드",
+   "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:36:36Z",
-   "url": "https://m.bunjang.co.kr/products/379728572",
-   "favorites": 8,
+   "updated_at": "2026-12-21T00:11:35Z",
+   "url": "https://m.bunjang.co.kr/products/461160200",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456544943,
+   "title": "살로몬 xt-6 adv 화이트 270",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:08:55Z",
+   "url": "https://m.bunjang.co.kr/products/456544943",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462413287,
+   "title": "살로몬 xt-6 280",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:25:20Z",
+   "url": "https://m.bunjang.co.kr/products/462413287",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420782164,
+   "title": "살로몬 xt6",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:00:33Z",
+   "url": "https://m.bunjang.co.kr/products/420782164",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452506378,
+   "title": "살로몬 XT-6 L41086600 265사이즈",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T22:44:17Z",
+   "url": "https://m.bunjang.co.kr/products/452506378",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 290063431,
+   "title": "살로몬 xt-6 275mm",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T22:19:17Z",
+   "url": "https://m.bunjang.co.kr/products/290063431",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444136506,
+   "title": "살로몬 XT-6 운동화 화이트 260 SALOMON",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T21:50:08Z",
+   "url": "https://m.bunjang.co.kr/products/444136506",
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -69,63 +534,6 @@
    "updated_at": "2026-12-20T15:10:54Z",
    "url": "https://m.bunjang.co.kr/products/455185709",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436106573,
-   "title": "살로몬 S-LAB XT-6 화이트 225",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:08:43Z",
-   "url": "https://m.bunjang.co.kr/products/436106573",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457540678,
-   "title": "새상품 살로몬 xt-6",
-   "price": 225000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:52:22Z",
-   "url": "https://m.bunjang.co.kr/products/457540678",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462957405,
-   "title": "살로몬 XT 6 270",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:37:15Z",
-   "url": "https://m.bunjang.co.kr/products/462957405",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454072688,
-   "title": "살로몬 XT-6 gtx 고어텍스 285 판매합니다!",
-   "price": 275000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:11:15Z",
-   "url": "https://m.bunjang.co.kr/products/454072688",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 387884639,
-   "title": "살로몬 xt-6 바닐라 아이스 그레이프",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:02:04Z",
-   "url": "https://m.bunjang.co.kr/products/387884639",
-   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -174,30 +582,6 @@
    "condition": "중고"
   },
   {
-   "pid": 442270978,
-   "title": "[245] 살로몬 XT-6 고스트 그레이 새상품",
-   "price": 235000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:01:56Z",
-   "url": "https://m.bunjang.co.kr/products/442270978",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461838511,
-   "title": "살로몬 xt-6 gtx 블랙 에보니 280",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T11:57:19Z",
-   "url": "https://m.bunjang.co.kr/products/461838511",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462897537,
    "title": "살로몬 XT-6 블랙 270",
    "price": 180000,
@@ -205,17 +589,6 @@
    "updated_at": "2026-12-20T11:49:57Z",
    "url": "https://m.bunjang.co.kr/products/462897537",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413450768,
-   "title": "[280]살로몬 XT-6 익스펜스 다크사파이어, 인디아 잉크, 로즈 크라",
-   "price": 156000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T11:38:10Z",
-   "url": "https://m.bunjang.co.kr/products/413450768",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -231,72 +604,6 @@
    "condition": "중고"
   },
   {
-   "pid": 438258666,
-   "title": "살로몬 XT-6 ADV 화이트 255",
-   "price": 103600,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T11:05:28Z",
-   "url": "https://m.bunjang.co.kr/products/438258666",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424063849,
-   "title": "살로몬 XT6 고스트 그레이 285사이즈",
-   "price": 98000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:59:29Z",
-   "url": "https://m.bunjang.co.kr/products/424063849",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462878962,
-   "title": "살로몬 xt-6 블랙",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:57:55Z",
-   "url": "https://m.bunjang.co.kr/products/462878962",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462105311,
-   "title": "살로몬 XT-6 SHADOW 운동화 235 다크브라운",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:50:10Z",
-   "url": "https://m.bunjang.co.kr/products/462105311",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415780870,
-   "title": "살로몬 XT-6 ADV 블랙",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:39:03Z",
-   "url": "https://m.bunjang.co.kr/products/415780870",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433742524,
-   "title": "살로몬 XT-6 고어텍스 블랙 에보니 285",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:14:52Z",
-   "url": "https://m.bunjang.co.kr/products/433742524",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462839138,
    "title": "살로몬 XT 6 275 Recut Phantom Vanilla Ice",
    "price": 90000,
@@ -304,144 +611,6 @@
    "updated_at": "2026-12-20T09:00:14Z",
    "url": "https://m.bunjang.co.kr/products/462839138",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462105652,
-   "title": "살로몬 XT-6 고어텍스 블랙 에보니 [270]",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:34:04Z",
-   "url": "https://m.bunjang.co.kr/products/462105652",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448234510,
-   "title": "살로몬 XT-6 GTX 아이시핑크 240",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:17:39Z",
-   "url": "https://m.bunjang.co.kr/products/448234510",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428259415,
-   "title": "살로몬 XT-6 ADV 화이트 255",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:02:02Z",
-   "url": "https://m.bunjang.co.kr/products/428259415",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414845048,
-   "title": "살로몬 XT-6 ADV 블랙 285 새상품 판매합니다.",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:33:25Z",
-   "url": "https://m.bunjang.co.kr/products/414845048",
-   "favorites": 12,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 436013900,
-   "title": "살로몬 XT-6",
-   "price": 235000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:13:24Z",
-   "url": "https://m.bunjang.co.kr/products/436013900",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462788680,
-   "title": "살로몬 XT-6 고어텍스 베링씨 285mm",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:38:12Z",
-   "url": "https://m.bunjang.co.kr/products/462788680",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 330020707,
-   "title": "살로몬 XT-6 바닐라아이스 아몬드밀크 280",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:32:58Z",
-   "url": "https://m.bunjang.co.kr/products/330020707",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 213956044,
-   "title": "[새상품] 살로몬 xt6 아틱 아이스 275",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:26:15Z",
-   "url": "https://m.bunjang.co.kr/products/213956044",
-   "favorites": 30,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 446174858,
-   "title": "살로몬 XT-6 고어텍스 블랙 에보니 280 새상품",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:01:52Z",
-   "url": "https://m.bunjang.co.kr/products/446174858",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 445624557,
-   "title": "살로몬 x 샌디 리앙 XT-6 핑크 230사이즈 팔아용",
-   "price": 399000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T05:33:48Z",
-   "url": "https://m.bunjang.co.kr/products/445624557",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456544943,
-   "title": "살로몬 xt-6 adv 화이트 270",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T04:58:35Z",
-   "url": "https://m.bunjang.co.kr/products/456544943",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404719886,
-   "title": "살로몬 XT-6 익스펜스 캐슬락 아스팔트",
-   "price": 209000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T04:58:20Z",
-   "url": "https://m.bunjang.co.kr/products/404719886",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -459,111 +628,12 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 408569618,
-   "title": "살로몬 xt-6  데저트 세이지 235",
-   "price": 132000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T03:31:45Z",
-   "url": "https://m.bunjang.co.kr/products/408569618",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444136506,
-   "title": "살로몬 XT-6 운동화 화이트 260 SALOMON",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T02:02:20Z",
-   "url": "https://m.bunjang.co.kr/products/444136506",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442369074,
-   "title": "살로몬 XT-6 리컷 팬텀 바닐라 아이스 265",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:59:53Z",
-   "url": "https://m.bunjang.co.kr/products/442369074",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462088936,
    "title": "[265] 살로몬 XT-6 마인드풀 3 바닐라 아이스 클라우드 핑크",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-20T01:55:24Z",
    "url": "https://m.bunjang.co.kr/products/462088936",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462697461,
-   "title": "살로몬xt-6 260mm",
-   "price": 83000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:39:58Z",
-   "url": "https://m.bunjang.co.kr/products/462697461",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 406399079,
-   "title": "[285] 살로몬 XT-6 터틀도브 스니커즈",
-   "price": 265000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:05:15Z",
-   "url": "https://m.bunjang.co.kr/products/406399079",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416133916,
-   "title": "[240] 살로몬 XT-6 바닐라 아이스 그래닛 그린 검",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:05:15Z",
-   "url": "https://m.bunjang.co.kr/products/416133916",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420782164,
-   "title": "살로몬 xt6",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T23:26:43Z",
-   "url": "https://m.bunjang.co.kr/products/420782164",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462413287,
-   "title": "살로몬 xt-6 280",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T23:06:58Z",
-   "url": "https://m.bunjang.co.kr/products/462413287",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460369294,
-   "title": "살로몬 XT-6 익스팬스 알로이 콰이엇 쉐이드 (280)",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T21:39:47Z",
-   "url": "https://m.bunjang.co.kr/products/460369294",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -580,43 +650,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462099434,
-   "title": "(280) 살로몬 XT-6 GTX 화이트 새상품 정품 (정가 34만원)",
-   "price": 88000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:19:43Z",
-   "url": "https://m.bunjang.co.kr/products/462099434",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462098975,
-   "title": "(275) 살로몬 XT-6 화이트 루나락 새상품 정품 (정가 30만원)",
-   "price": 88000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:19:29Z",
-   "url": "https://m.bunjang.co.kr/products/462098975",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462588139,
-   "title": "살로몬 XT-6 초콜렛 퐁당 275",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:04:32Z",
-   "url": "https://m.bunjang.co.kr/products/462588139",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459978003,
    "title": "[275] 살로몬 XT-6 바닐라 아이스",
    "price": 100000,
@@ -628,35 +661,13 @@
    "condition": "중고"
   },
   {
-   "pid": 462507324,
-   "title": "살로몬 xt-6 루나락 마그넷",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T09:13:18Z",
-   "url": "https://m.bunjang.co.kr/products/462507324",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462459153,
-   "title": "살로몬 XT-6 고어텍스 클라우드버스트 실버 270",
-   "price": 214000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:41:19Z",
-   "url": "https://m.bunjang.co.kr/products/462459153",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457449989,
    "title": "255 살로몬 XT-6 고어텍스 블랙",
    "price": 270000,
    "status": "SELLING",
    "updated_at": "2026-12-19T05:02:35Z",
    "url": "https://m.bunjang.co.kr/products/457449989",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -683,12 +694,12 @@
    "condition": "중고"
   },
   {
-   "pid": 462095350,
-   "title": "살로몬 xt-6 280",
-   "price": 100000,
+   "pid": 454974872,
+   "title": "살로몬 xt6 XT6 운동화 신발 스니커즈 230 화이트",
+   "price": 230000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T15:44:45Z",
-   "url": "https://m.bunjang.co.kr/products/462095350",
+   "updated_at": "2026-12-18T15:06:18Z",
+   "url": "https://m.bunjang.co.kr/products/454974872",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -711,7 +722,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T10:54:56Z",
    "url": "https://m.bunjang.co.kr/products/457717289",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -768,7 +779,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T11:39:54Z",
    "url": "https://m.bunjang.co.kr/products/461955342",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -784,17 +795,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461160200,
-   "title": "살로몬 XT-6 익스팬스 알로이 콰이엇 쉐이드",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T04:57:08Z",
-   "url": "https://m.bunjang.co.kr/products/461160200",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457296959,
    "title": "살로몬 XT-6 GTX 마멀레이드",
    "price": 100000,
@@ -804,19 +804,6 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 455677326,
-   "title": "[295] 살로몬 XT-6 화이트 신발 (새상품)",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T22:18:39Z",
-   "url": "https://m.bunjang.co.kr/products/455677326",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 461660824,
@@ -836,18 +823,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T07:58:54Z",
    "url": "https://m.bunjang.co.kr/products/459029139",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461606990,
-   "title": "살로몬 XT-6 화이트 220mm",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:52:49Z",
-   "url": "https://m.bunjang.co.kr/products/461606990",
-   "favorites": 1,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -858,7 +834,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T02:38:16Z",
    "url": "https://m.bunjang.co.kr/products/459944361",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -885,19 +861,6 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 460766567,
-   "title": "살로몬  XT-6 섀도우 240 새상품",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T09:42:02Z",
-   "url": "https://m.bunjang.co.kr/products/460766567",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 460560489,
@@ -928,41 +891,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T07:15:26Z",
    "url": "https://m.bunjang.co.kr/products/459802955",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459826973,
-   "title": "살로몬 XT-6 GTX 블랙에보니 285 신품급",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T04:52:09Z",
-   "url": "https://m.bunjang.co.kr/products/459826973",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459247498,
-   "title": "살로몬 XT-6 GTX",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:28:45Z",
-   "url": "https://m.bunjang.co.kr/products/459247498",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458961099,
-   "title": "살로몬 xt-6 고어텍스 (240)",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:19:17Z",
-   "url": "https://m.bunjang.co.kr/products/458961099",
    "favorites": 9,
    "tags": [],
    "condition": "중고"
@@ -986,6 +914,17 @@
    "updated_at": "2026-12-10T05:03:58Z",
    "url": "https://m.bunjang.co.kr/products/459191066",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457059455,
+   "title": "살로몬 XT-6 익스팬스 바닐라 아이스 화이트 알로이(L41741400)",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T15:01:25Z",
+   "url": "https://m.bunjang.co.kr/products/457059455",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1115,6 +1054,19 @@
    "condition": "중고"
   },
   {
+   "pid": 457997501,
+   "title": "살로몬 XT-6 바닐라 래더 그레이 로즈 클라우드 280 사이즈 새제품",
+   "price": 171000,
+   "status": "SELLING",
+   "updated_at": "2026-12-06T12:18:27Z",
+   "url": "https://m.bunjang.co.kr/products/457997501",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 457997077,
    "title": "살로몬 XT-6 화이트 화이트 루나 락 280 사이즈 새제품",
    "price": 213000,
@@ -1150,9 +1102,20 @@
    "condition": "중고"
   },
   {
+   "pid": 457645723,
+   "title": "살로몬 XT-6 바닐라 아이스 러닝화 L49211300 (남여공용)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T20:07:26Z",
+   "url": "https://m.bunjang.co.kr/products/457645723",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 457373485,
    "title": "살로몬 XT-6 터틀도브 266",
-   "price": 300000,
+   "price": 270000,
    "status": "SELLING",
    "updated_at": "2026-12-05T07:00:20Z",
    "url": "https://m.bunjang.co.kr/products/457373485",
@@ -1172,6 +1135,19 @@
    "condition": "중고"
   },
   {
+   "pid": 456921106,
+   "title": "[새상품] 살로몬 XT-6 ADV 블랙 L41086600 275",
+   "price": 194000,
+   "status": "SELLING",
+   "updated_at": "2026-12-04T06:37:04Z",
+   "url": "https://m.bunjang.co.kr/products/456921106",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 456907828,
    "title": "살로몬 xt-6 초콜렛 255",
    "price": 150000,
@@ -1189,7 +1165,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T07:54:16Z",
    "url": "https://m.bunjang.co.kr/products/453551722",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -1216,6 +1192,17 @@
    "condition": "중고"
   },
   {
+   "pid": 455765013,
+   "title": "[230] 살로몬 XT-6 다크 블루 아몬드 밀크",
+   "price": 234000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T06:30:04Z",
+   "url": "https://m.bunjang.co.kr/products/455765013",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455662598,
    "title": "[310] 살로몬 XT-6 루나락",
    "price": 192000,
@@ -1223,6 +1210,17 @@
    "updated_at": "2026-11-30T15:49:18Z",
    "url": "https://m.bunjang.co.kr/products/455662598",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453742535,
+   "title": "살로몬 메종 마르지엘라 XT-6 블랙 실버(245)",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T06:04:58Z",
+   "url": "https://m.bunjang.co.kr/products/453742535",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -1249,5 +1247,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:56:30+09:00"
+ "collected_at": "2026-12-22T05:53:49+09:00"
 }

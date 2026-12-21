@@ -10,22 +10,55 @@
  },
  "fetched": 34,
  "unique": 29,
- "kept": 13,
- "used_for_stats": 13,
+ "kept": 14,
+ "used_for_stats": 14,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 16,
+ "dropped": 15,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 250000,
-  "mean": 239115,
-  "p25": 205000,
-  "p75": 280250,
+  "count": 14,
+  "count_before_iqr": 14,
+  "median": 252000,
+  "mean": 243536,
+  "p25": 207500,
+  "p75": 281875,
   "min": 110000,
-  "max": 300000
+  "max": 301000
  },
  "listings": [
+  {
+   "pid": 461061853,
+   "title": "인텔 코어 i9-9900K CPU ..",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:36:06Z",
+   "url": "https://m.bunjang.co.kr/products/461061853",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463084198,
+   "title": "인텔 코어 i9-9900K 9세대 커피레이크-R LGA1151v2 CPU 중고",
+   "price": 301000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:39:22Z",
+   "url": "https://m.bunjang.co.kr/products/463084198",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447238583,
+   "title": "i9 9900kf z390 판매합니다",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T22:40:56Z",
+   "url": "https://m.bunjang.co.kr/products/447238583",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 357304746,
    "title": "i9 9900k cpu",
@@ -56,28 +89,6 @@
    "updated_at": "2026-12-19T08:01:52Z",
    "url": "https://m.bunjang.co.kr/products/457377975",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447238583,
-   "title": "i9 9900kf z390 판매합니다",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T15:30:54Z",
-   "url": "https://m.bunjang.co.kr/products/447238583",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461061853,
-   "title": "인텔 코어 i9-9900K CPU ..",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T01:26:04Z",
-   "url": "https://m.bunjang.co.kr/products/461061853",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -170,5 +181,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

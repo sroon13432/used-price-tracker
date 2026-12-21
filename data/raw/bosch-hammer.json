@@ -5,27 +5,38 @@
   "보쉬 함마드릴"
  ],
  "search_totals": {
-  "보쉬 함마": 132,
-  "보쉬 함마드릴": 127
+  "보쉬 함마": 129,
+  "보쉬 함마드릴": 124
  },
- "fetched": 240,
+ "fetched": 233,
  "unique": 124,
- "kept": 92,
- "used_for_stats": 91,
+ "kept": 90,
+ "used_for_stats": 89,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 32,
+ "dropped": 34,
  "stats": {
-  "count": 91,
-  "count_before_iqr": 91,
+  "count": 89,
+  "count_before_iqr": 89,
   "median": 170000,
-  "mean": 166121,
-  "p25": 105000,
-  "p75": 200000,
+  "mean": 167045,
+  "p25": 107500,
+  "p75": 205000,
   "min": 40000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 442603166,
+   "title": "보쉬 함마드릴 GBH 2-23 REA 케이스 포함",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T22:51:59Z",
+   "url": "https://m.bunjang.co.kr/products/442603166",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461156757,
    "title": "보쉬 전문가용 함마드릴 GBH 36V-LI Plus",
@@ -400,17 +411,6 @@
    "condition": "중고"
   },
   {
-   "pid": 442603166,
-   "title": "보쉬 함마드릴 GBH 2-23 REA 케이스 포함",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-11-26T01:45:33Z",
-   "url": "https://m.bunjang.co.kr/products/442603166",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 413511393,
    "title": "보쉬  함마드릴 GBH36V-LI PLUS 배터리포함 no.50G",
    "price": 210000,
@@ -421,17 +421,6 @@
    "tags": [
     "배터리효율"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 452059158,
-   "title": "보쉬 GSH 388 X 함마드릴",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T05:02:07Z",
-   "url": "https://m.bunjang.co.kr/products/452059158",
-   "favorites": 0,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -1006,17 +995,6 @@
    "condition": "중고"
   },
   {
-   "pid": 403058395,
-   "title": "보쉬 GBH 3-28E 함마드릴",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-04-21T04:56:57Z",
-   "url": "https://m.bunjang.co.kr/products/403058395",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 376979864,
    "title": "보쉬 함마드릴 GBH 18V-EC  배터리포함 NO.85R",
    "price": 180000,
@@ -1085,5 +1063,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:44:45+09:00"
+ "collected_at": "2026-12-22T06:40:51+09:00"
 }

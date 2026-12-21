@@ -1,19 +1,19 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 209620,
+ "product": "달벨로 주니어 스키 부츠 2026 CX 2.0 카브리오 GW D2410302.10",
+ "malls": 3,
+ "kind": "가격비교 최저가",
  "query": "스키 부츠",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%8A%A4%ED%82%A4%20%EB%B6%80%EC%B8%A0"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 27건/중앙값 327,000원",
- "checked_at": "2026-12-21T07:38:37+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/140014961",
+ "note": "이상치 7건 제외 일치 27건/중앙값 279,280원",
+ "checked_at": "2026-12-22T07:37:18+09:00",
  "candidates": [
   {
    "name": "노르디카 20/21 스피드머신 주니어 3 걸 스키부츠 블랙",
-   "price": 114710,
+   "price": 112630,
    "offers": 17,
    "sku": "100342618",
    "url": "https://mobile.enuri.com/catalog/100342618"
@@ -27,10 +27,17 @@
   },
   {
    "name": "헤드 HEAD 주니어 스키 부츠 2026 J1 603565 603566 603567",
-   "price": 151580,
+   "price": 141580,
    "offers": 3,
    "sku": "140014759",
    "url": "https://mobile.enuri.com/catalog/140014759"
+  },
+  {
+   "name": "달벨로 주니어 스키 부츠 2025 CX 3.0 카브리오 GW D2410304.10",
+   "price": 175420,
+   "offers": 3,
+   "sku": "140014770",
+   "url": "https://mobile.enuri.com/catalog/140014770"
   },
   {
    "name": "살로몬 S 레이스 60T 스키 부츠 2022 23 L47049400",
@@ -38,13 +45,6 @@
    "offers": 1,
    "sku": "114642816",
    "url": "https://mobile.enuri.com/catalog/114642816"
-  },
-  {
-   "name": "달벨로 주니어 스키 부츠 2025 CX 3.0 카브리오 GW D2410304.10",
-   "price": 185420,
-   "offers": 3,
-   "sku": "140014770",
-   "url": "https://mobile.enuri.com/catalog/140014770"
   },
   {
    "name": "헤드 HEAD 스키 부츠 2026 RAPTOR40 랩터 605515",
@@ -55,17 +55,24 @@
   },
   {
    "name": "헤드 HEAD 주니어 스키 부츠 2026 KORE 40 코어 KORE 604507",
-   "price": 209360,
+   "price": 199360,
    "offers": 3,
    "sku": "140014639",
    "url": "https://mobile.enuri.com/catalog/140014639"
   },
   {
    "name": "달벨로 주니어 스키 부츠 2026 CX 2.0 카브리오 GW D2410302.10",
-   "price": 219620,
+   "price": 209620,
    "offers": 3,
    "sku": "140014961",
    "url": "https://mobile.enuri.com/catalog/140014961"
+  },
+  {
+   "name": "로시뇰 주니어 스키 부츠 2026 히어로 HERO J3 RBN5100",
+   "price": 229210,
+   "offers": 3,
+   "sku": "140014726",
+   "url": "https://mobile.enuri.com/catalog/140014726"
   },
   {
    "name": "살로몬 15/16 MISSION60 남성 스키부츠",
@@ -76,24 +83,17 @@
   },
   {
    "name": "로시뇰 스키 부츠 여성용 2026 퓨어 컴포트 60 RBN8230",
-   "price": 269230,
+   "price": 259230,
    "offers": 3,
    "sku": "139992016",
    "url": "https://mobile.enuri.com/catalog/139992016"
   },
   {
    "name": "헤드 HEAD 스키 부츠 2026 RAPTOR 60 랩터 605513",
-   "price": 272310,
+   "price": 262310,
    "offers": 3,
    "sku": "140014635",
    "url": "https://mobile.enuri.com/catalog/140014635"
-  },
-  {
-   "name": "테크니카 23/24 마하1 TEAM TD GW 스키부츠",
-   "price": 277200,
-   "offers": 5,
-   "sku": "132239406",
-   "url": "https://mobile.enuri.com/catalog/132239406"
   }
  ]
 }

@@ -4,22 +4,22 @@
   "아이패드 에어 2"
  ],
  "search_totals": {
-  "아이패드 에어 2": 997
+  "아이패드 에어 2": 998
  },
  "fetched": 120,
  "unique": 120,
- "kept": 31,
- "used_for_stats": 31,
+ "kept": 30,
+ "used_for_stats": 30,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 90,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
-  "median": 85500,
-  "mean": 97163,
+  "count": 30,
+  "count_before_iqr": 30,
+  "median": 82750,
+  "mean": 94735,
   "p25": 70000,
-  "p75": 130000,
+  "p75": 122500,
   "min": 40000,
   "max": 180000
  },
@@ -29,9 +29,22 @@
    "title": "아이패드 에어2 셀룰러 실버 64GB 배터리효율 100%",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T09:20:05Z",
+   "updated_at": "2026-12-21T11:38:58Z",
    "url": "https://m.bunjang.co.kr/products/461879023",
-   "favorites": 0,
+   "favorites": 3,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456083820,
+   "title": "아이패드 에어2 64기가 셀룰러 배터리성능95프로",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:45:11Z",
+   "url": "https://m.bunjang.co.kr/products/456083820",
+   "favorites": 7,
    "tags": [
     "배터리효율"
    ],
@@ -51,35 +64,11 @@
   {
    "pid": 462620634,
    "title": "애플 아이패드 에어2 셀룰러 64GB",
-   "price": 50000,
+   "price": 42000,
    "status": "SELLING",
    "updated_at": "2026-12-19T14:38:11Z",
    "url": "https://m.bunjang.co.kr/products/462620634",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456083820,
-   "title": "아이패드 에어2 64기가 셀룰러 배터리성능95프로",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:00:07Z",
-   "url": "https://m.bunjang.co.kr/products/456083820",
-   "favorites": 7,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 462251154,
-   "title": "아이패드 에어 2",
-   "price": 82000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T12:39:28Z",
-   "url": "https://m.bunjang.co.kr/products/462251154",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -176,7 +165,7 @@
   {
    "pid": 448254142,
    "title": "애플 아이패드 골드 에어 2",
-   "price": 150000,
+   "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-11-13T08:16:24Z",
    "url": "https://m.bunjang.co.kr/products/448254142",
@@ -377,5 +366,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:25:27+09:00"
+ "collected_at": "2026-12-22T06:26:44+09:00"
 }

@@ -11,15 +11,15 @@
  "fetched": 170,
  "unique": 86,
  "kept": 71,
- "used_for_stats": 66,
- "excluded_new": 5,
+ "used_for_stats": 67,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 65,
-  "count_before_iqr": 66,
+  "count": 66,
+  "count_before_iqr": 67,
   "median": 75000,
-  "mean": 85832,
+  "mean": 86092,
   "p25": 55000,
   "p75": 110000,
   "min": 40000,
@@ -27,17 +27,26 @@
  },
  "listings": [
   {
-   "pid": 450943542,
-   "title": "230) 아식스 젤 카야노 14 블랙 퓨어 실버 미실착 새상품",
-   "price": 160000,
+   "pid": 463127225,
+   "title": "아식스 젤카야노 30 블랙 275사이즈",
+   "price": 55000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T08:53:28Z",
-   "url": "https://m.bunjang.co.kr/products/450943542",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
+   "updated_at": "2026-12-21T04:09:59Z",
+   "url": "https://m.bunjang.co.kr/products/463127225",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437480439,
+   "title": "ASICS 아식스 젤 카야노 32 블랙 운동화 런닝화 안정화 여성용 사이즈230",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:52:57Z",
+   "url": "https://m.bunjang.co.kr/products/437480439",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 259389928,
@@ -245,17 +254,6 @@
    "updated_at": "2026-11-24T06:33:09Z",
    "url": "https://m.bunjang.co.kr/products/250894336",
    "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447622667,
-   "title": "아식스 젤카야노 30 블랙 (285)",
-   "price": 82000,
-   "status": "SELLING",
-   "updated_at": "2026-11-22T13:00:58Z",
-   "url": "https://m.bunjang.co.kr/products/447622667",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -818,5 +816,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:15:48+09:00"
+ "collected_at": "2026-12-22T06:12:37+09:00"
 }

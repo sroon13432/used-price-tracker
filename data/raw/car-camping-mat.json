@@ -4,26 +4,48 @@
   "차박 매트"
  ],
  "search_totals": {
-  "차박 매트": 118
+  "차박 매트": 117
  },
- "fetched": 118,
- "unique": 118,
- "kept": 67,
- "used_for_stats": 58,
+ "fetched": 117,
+ "unique": 117,
+ "kept": 66,
+ "used_for_stats": 57,
  "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 51,
  "stats": {
-  "count": 58,
-  "count_before_iqr": 58,
+  "count": 57,
+  "count_before_iqr": 57,
   "median": 80000,
-  "mean": 108962,
+  "mean": 112488,
   "p25": 50000,
-  "p75": 162500,
+  "p75": 180000,
   "min": 40000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 463205245,
+   "title": "윤스캠퍼 카니발3세대 차박매트",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:14:11Z",
+   "url": "https://m.bunjang.co.kr/products/463205245",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 237718254,
+   "title": "차박매트 카라반 평탄화매트",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:04:37Z",
+   "url": "https://m.bunjang.co.kr/products/237718254",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 411698367,
    "title": "웨어엑스 경량 에어매트 싱글 새상품 1.1kg 백패킹 차박 캠핑매트",
@@ -95,17 +117,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462452512,
-   "title": "팰리세이드 7인승(LX2) 트렁크 차박매트. 풀세트",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:20:28Z",
-   "url": "https://m.bunjang.co.kr/products/462452512",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462446469,
    "title": "제네시스 GV80 5인승(페리)트렁크 차박매트(자체벌크로)",
    "price": 80000,
@@ -148,28 +159,6 @@
    "updated_at": "2026-12-18T20:32:20Z",
    "url": "https://m.bunjang.co.kr/products/410062151",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 237718254,
-   "title": "차박매트 카라반 평탄화매트",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T04:27:50Z",
-   "url": "https://m.bunjang.co.kr/products/237718254",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460764207,
-   "title": "꼼지락 차박매트 블랙",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T07:14:59Z",
-   "url": "https://m.bunjang.co.kr/products/460764207",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -224,7 +213,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T05:33:25Z",
    "url": "https://m.bunjang.co.kr/products/459840075",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -279,7 +268,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-22T16:16:26Z",
    "url": "https://m.bunjang.co.kr/products/451430038",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -782,5 +771,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:35:06+09:00"
+ "collected_at": "2026-12-22T06:31:27+09:00"
 }

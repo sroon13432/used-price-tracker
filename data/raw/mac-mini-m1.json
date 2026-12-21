@@ -4,7 +4,7 @@
   "맥 미니 M1"
  ],
  "search_totals": {
-  "맥 미니 M1": 159
+  "맥 미니 M1": 156
  },
  "fetched": 120,
  "unique": 120,
@@ -15,15 +15,26 @@
  "dropped": 114,
  "stats": {
   "count": 3,
-  "median": 470000,
-  "mean": 469667,
-  "p25": 399000,
+  "median": 500000,
+  "mean": 503333,
+  "p25": 470000,
   "p75": 540000,
-  "min": 399000,
+  "min": 470000,
   "max": 540000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463183627,
+   "title": "맥미니 m1 8GB 1TB",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:58:39Z",
+   "url": "https://m.bunjang.co.kr/products/463183627",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462884417,
    "title": "맥미니 M1 실버 8/256",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T11:13:38Z",
    "url": "https://m.bunjang.co.kr/products/462884417",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -42,18 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T12:21:51Z",
    "url": "https://m.bunjang.co.kr/products/462572783",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462128222,
-   "title": "[A급중고] 애플 맥미니 M1 2020 (A2348 / 8GB / SSD 256GB / 초기화 완료 바로사용)",
-   "price": 399000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T05:15:41Z",
-   "url": "https://m.bunjang.co.kr/products/462128222",
-   "favorites": 12,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -75,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-18T04:49:42Z",
    "url": "https://m.bunjang.co.kr/products/432716708",
-   "favorites": 30,
+   "favorites": 31,
    "tags": [],
    "condition": "상위구성"
   },
@@ -91,5 +91,5 @@
    "condition": "상위구성"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T05:58:31+09:00"
 }

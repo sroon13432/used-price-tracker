@@ -8,22 +8,33 @@
  },
  "fetched": 13,
  "unique": 13,
- "kept": 9,
- "used_for_stats": 9,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 3,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 70000,
-  "mean": 72222,
-  "p25": 42500,
-  "p75": 100000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 77500,
+  "mean": 79000,
+  "p25": 43750,
+  "p75": 110000,
   "min": 40000,
-  "max": 110000
+  "max": 140000
  },
  "listings": [
+  {
+   "pid": 408316472,
+   "title": "커세어 k65 plus 풀 커스텀 키보드 판매합니다!",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:36:42Z",
+   "url": "https://m.bunjang.co.kr/products/408316472",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 445669293,
    "title": "커세어 K65 PLUS",
@@ -126,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:25:27+09:00"
+ "collected_at": "2026-12-22T06:22:02+09:00"
 }

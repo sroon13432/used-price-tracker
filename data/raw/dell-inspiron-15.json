@@ -4,26 +4,37 @@
   "델 인스피론 15"
  ],
  "search_totals": {
-  "델 인스피론 15": 9
+  "델 인스피론 15": 10
  },
- "fetched": 9,
- "unique": 9,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 10,
+ "unique": 10,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 5,
-  "median": 400000,
-  "mean": 372000,
-  "p25": 190000,
-  "p75": 590000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 340000,
+  "mean": 351667,
+  "p25": 235000,
+  "p75": 447500,
   "min": 190000,
-  "max": 590000,
-  "small_sample": true
+  "max": 590000
  },
  "listings": [
+  {
+   "pid": 463188327,
+   "title": "델 inspiron 15 노트북",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:14:51Z",
+   "url": "https://m.bunjang.co.kr/products/463188327",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462754749,
    "title": "델 인스피론 15 3525 (DELL Inspiron 15 3525) 모델",
@@ -80,5 +91,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

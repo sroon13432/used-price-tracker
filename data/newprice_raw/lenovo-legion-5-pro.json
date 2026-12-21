@@ -1,16 +1,23 @@
 {
- "price": 3970000,
- "product": "레노버 LEGION Pro 5 16IRX10 i9 5060 WIN11 [SSD 1TB]",
- "malls": 2,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "레노버 리전 5 프로",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EB%A0%88%EB%85%B8%EB%B2%84%20%EB%A6%AC%EC%A0%84%205%20%ED%94%84%EB%A1%9C"
  ],
- "product_url": "https://mobile.enuri.com/catalog/137324195",
- "note": "일치 21건/중앙값 6,798,990원",
- "checked_at": "2026-12-21T06:54:41+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 22건/중앙값 6,332,300원",
+ "checked_at": "2026-12-22T06:50:17+09:00",
  "candidates": [
+  {
+   "name": "레노버 LEGION Pro 5i 83F3007DKR [SSD 1TB]",
+   "price": 3904078,
+   "offers": 1,
+   "sku": "139966585",
+   "url": "https://mobile.enuri.com/catalog/139966585"
+  },
   {
    "name": "레노버 LEGION Pro 5 16IRX10 i9 5060 WIN11 [SSD 1TB]",
    "price": 3970000,
@@ -48,14 +55,14 @@
   },
   {
    "name": "레노버 LEGION Pro 5 16IAX10H U9 5070Ti Plus W11P [SSD 1TB]",
-   "price": 4669440,
+   "price": 4617600,
    "offers": 2,
    "sku": "136257221",
    "url": "https://mobile.enuri.com/catalog/136257221"
   },
   {
    "name": "레노버 LEGION Pro 5 16IAX10H U9 5070Ti Plus W11 [SSD 1TB]",
-   "price": 4744320,
+   "price": 4691520,
    "offers": 2,
    "sku": "135647636",
    "url": "https://mobile.enuri.com/catalog/135647636"
@@ -75,25 +82,18 @@
    "url": "https://mobile.enuri.com/catalog/133054688"
   },
   {
-   "name": "레노버 LEGION Pro 7i 83F5007JKR WIN11 [SSD 1TB]",
-   "price": 6768660,
-   "offers": 2,
-   "sku": "141170034",
-   "url": "https://mobile.enuri.com/catalog/141170034"
+   "name": "레노버 LEGION Pro 5 16IAX10H U9 5070Ti Plus W11P 64GB램 [SSD 2TB]",
+   "price": 5865600,
+   "offers": 4,
+   "sku": "136257180",
+   "url": "https://mobile.enuri.com/catalog/136257180"
   },
   {
    "name": "레노버 LEGION Pro 7 16IAX10 U9 5080 Plus W11 64GB램 [SSD 1TB]",
-   "price": 6798990,
+   "price": 6799000,
    "offers": 3,
    "sku": "133941295",
    "url": "https://mobile.enuri.com/catalog/133941295"
-  },
-  {
-   "name": "레노버 LEGION Pro 7 16IAX10 U9 5070Ti Plus WIN11 [SSD 1TB]",
-   "price": 6816000,
-   "offers": 2,
-   "sku": "135149677",
-   "url": "https://mobile.enuri.com/catalog/135149677"
   }
  ]
 }

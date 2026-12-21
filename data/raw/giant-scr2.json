@@ -6,28 +6,39 @@
   "giant scr 2"
  ],
  "search_totals": {
-  "자이언트 SCR2": 51,
-  "자이언트 SCR 2": 51,
-  "giant scr 2": 51
+  "자이언트 SCR2": 52,
+  "자이언트 SCR 2": 52,
+  "giant scr 2": 52
  },
- "fetched": 153,
- "unique": 51,
+ "fetched": 156,
+ "unique": 52,
  "kept": 38,
  "used_for_stats": 37,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 13,
+ "dropped": 14,
  "stats": {
   "count": 37,
   "count_before_iqr": 37,
   "median": 250000,
-  "mean": 263757,
+  "mean": 259432,
   "p25": 200000,
-  "p75": 330000,
+  "p75": 322500,
   "min": 90000,
   "max": 450000
  },
  "listings": [
+  {
+   "pid": 455419140,
+   "title": "자이언트 scr2+",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:45:25Z",
+   "url": "https://m.bunjang.co.kr/products/455419140",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442660412,
    "title": "[입문최강/신품급] 자이언트 SCR2 로드자전거",
@@ -59,7 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T02:19:29Z",
    "url": "https://m.bunjang.co.kr/products/442140899",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -93,17 +104,6 @@
    "updated_at": "2026-12-17T04:46:13Z",
    "url": "https://m.bunjang.co.kr/products/458541925",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455419140,
-   "title": "자이언트 scr2+",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T15:35:24Z",
-   "url": "https://m.bunjang.co.kr/products/455419140",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -176,11 +176,11 @@
   {
    "pid": 447344220,
    "title": "자이언트 SCR2 로드자전거 판매 (급처)",
-   "price": 330000,
+   "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-11-10T00:31:41Z",
    "url": "https://m.bunjang.co.kr/products/447344220",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "급처"
    ],
@@ -325,7 +325,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-02T09:27:30Z",
    "url": "https://m.bunjang.co.kr/products/417494757",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -451,5 +451,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:56:30+09:00"
+ "collected_at": "2026-12-22T05:58:31+09:00"
 }

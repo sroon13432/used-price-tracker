@@ -5,27 +5,38 @@
   "GTX 1080 8GB"
  ],
  "search_totals": {
-  "GTX 1080": 68,
+  "GTX 1080": 71,
   "GTX 1080 8GB": 5
  },
- "fetched": 73,
- "unique": 65,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 76,
+ "unique": 68,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 61,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 173000,
-  "mean": 173167,
-  "p25": 157500,
-  "p75": 188250,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 166000,
+  "mean": 171286,
+  "p25": 160000,
+  "p75": 185000,
   "min": 150000,
   "max": 198000
  },
  "listings": [
+  {
+   "pid": 463150331,
+   "title": "앤비디아 msi gtx1080 중고",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:50:29Z",
+   "url": "https://m.bunjang.co.kr/products/463150331",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452282289,
    "title": "조탁 GTX1080 8GB DDR5 그래픽카드",
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:25:27+09:00"
+ "collected_at": "2026-12-22T06:22:02+09:00"
 }

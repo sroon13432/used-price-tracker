@@ -8,13 +8,13 @@
   "4060 8GB"
  ],
  "search_totals": {
-  "RTX 4060": 467,
-  "RTX4060": 483,
-  "지포스 4060": 9,
+  "RTX 4060": 453,
+  "RTX4060": 469,
+  "지포스 4060": 8,
   "4060 그래픽카드": 21,
-  "4060 8GB": 14
+  "4060 8GB": 13
  },
- "fetched": 284,
+ "fetched": 259,
  "unique": 90,
  "kept": 7,
  "used_for_stats": 7,
@@ -24,8 +24,8 @@
  "stats": {
   "count": 6,
   "count_before_iqr": 7,
-  "median": 480000,
-  "mean": 476755,
+  "median": 490000,
+  "mean": 480088,
   "p25": 462632,
   "p75": 500000,
   "min": 425530,
@@ -33,13 +33,24 @@
  },
  "listings": [
   {
+   "pid": 455552393,
+   "title": "이엠텍 RTX4060 STORM DUAL OC",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:17:19Z",
+   "url": "https://m.bunjang.co.kr/products/455552393",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459182232,
    "title": "MSI 팰릿 RTX2080 ( RTX4060 급) 고성능 게이밍 그래픽카드 팝니다",
    "price": 240000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T01:20:33Z",
+   "updated_at": "2026-12-21T00:44:39Z",
    "url": "https://m.bunjang.co.kr/products/459182232",
-   "favorites": 10,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -55,24 +66,13 @@
    "condition": "중고"
   },
   {
-   "pid": 455552393,
-   "title": "이엠텍 RTX4060 STORM DUAL OC",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T02:07:49Z",
-   "url": "https://m.bunjang.co.kr/products/455552393",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 453458843,
    "title": "rtx4060팔아요",
    "price": 475000,
    "status": "SELLING",
    "updated_at": "2026-11-27T16:04:04Z",
    "url": "https://m.bunjang.co.kr/products/453458843",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -110,5 +110,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:37:13+09:00"
+ "collected_at": "2026-12-22T05:39:38+09:00"
 }

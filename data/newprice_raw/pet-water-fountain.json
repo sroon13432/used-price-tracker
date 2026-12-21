@@ -1,15 +1,15 @@
 {
- "price": 48690,
- "product": "보니렌 퓨어냥 4세대 자동 급수기",
- "malls": 8,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "자동급수기",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%9E%90%EB%8F%99%EA%B8%89%EC%88%98%EA%B8%B0"
  ],
- "product_url": "https://mobile.enuri.com/catalog/148436306",
- "note": "이상치 6건 제외 일치 13건/중앙값 48,690원",
- "checked_at": "2026-12-21T08:07:58+09:00",
+ "product_url": null,
+ "note": "새제품 최저가가 중고 중앙값(50,000원)의 70% 미만 — 다른 모델·사이즈로 보고 제외 이상치 5건 제외 일치 14건/중앙값 42,495원",
+ "checked_at": "2026-12-22T08:10:14+09:00",
  "candidates": [
   {
    "name": "골드벙커 고양이 자동 급수기 GW-16 전용필터",
@@ -20,7 +20,7 @@
   },
   {
    "name": "수퍼디자인 수퍼펫 하이그로시 급수기",
-   "price": 7850,
+   "price": 8320,
    "offers": 97,
    "sku": "22055975",
    "url": "https://mobile.enuri.com/catalog/22055975"
@@ -54,6 +54,13 @@
    "url": "https://mobile.enuri.com/catalog/101726658"
   },
   {
+   "name": "로제코 자동 급수기 2L",
+   "price": 36300,
+   "offers": 3,
+   "sku": "142190023",
+   "url": "https://mobile.enuri.com/catalog/142190023"
+  },
+  {
    "name": "보니렌 퓨어냥 4세대 자동 급수기",
    "price": 48690,
    "offers": 8,
@@ -61,18 +68,18 @@
    "url": "https://mobile.enuri.com/catalog/148436306"
   },
   {
-   "name": "로제코 자동 급식기&급수기 세트",
-   "price": 67010,
-   "offers": 6,
-   "sku": "148447677",
-   "url": "https://mobile.enuri.com/catalog/148447677"
-  },
-  {
    "name": "로제코 2in1 자동 급식기&자동 리필 급수기",
    "price": 67320,
-   "offers": 9,
+   "offers": 8,
    "sku": "148437204",
    "url": "https://mobile.enuri.com/catalog/148437204"
+  },
+  {
+   "name": "로제코 자동 급식기&급수기 세트",
+   "price": 68410,
+   "offers": 5,
+   "sku": "148447677",
+   "url": "https://mobile.enuri.com/catalog/148447677"
   },
   {
    "name": "펫케어 플로우 자동급수기",
@@ -87,13 +94,6 @@
    "offers": 19,
    "sku": "64870169",
    "url": "https://mobile.enuri.com/catalog/64870169"
-  },
-  {
-   "name": "펫마블 스마트 대용량 급수기 F2 V2",
-   "price": 112600,
-   "offers": 7,
-   "sku": "148437805",
-   "url": "https://mobile.enuri.com/catalog/148437805"
   }
  ]
 }

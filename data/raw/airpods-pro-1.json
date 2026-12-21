@@ -9,23 +9,570 @@
   "에어팟 프로 1세대": 863
  },
  "fetched": 240,
- "unique": 237,
- "kept": 123,
- "used_for_stats": 111,
- "excluded_new": 12,
+ "unique": 238,
+ "kept": 129,
+ "used_for_stats": 123,
+ "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 114,
+ "dropped": 109,
  "stats": {
-  "count": 110,
-  "count_before_iqr": 111,
-  "median": 60000,
-  "mean": 63531,
-  "p25": 49000,
-  "p75": 80000,
+  "count": 122,
+  "count_before_iqr": 123,
+  "median": 59500,
+  "mean": 61011,
+  "p25": 45000,
+  "p75": 74625,
   "min": 40000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 453456826,
+   "title": "케이스티파이 체인소맨 포치타 에어팟 프로 1 2 케이스",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T18:54:10Z",
+   "url": "https://m.bunjang.co.kr/products/453456826",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463339339,
+   "title": "애플 에어팟 프로1세대",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T18:10:14Z",
+   "url": "https://m.bunjang.co.kr/products/463339339",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463334756,
+   "title": "에어팟 프로1",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T17:06:27Z",
+   "url": "https://m.bunjang.co.kr/products/463334756",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460686941,
+   "title": "에어팟프로 1세대",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T16:18:38Z",
+   "url": "https://m.bunjang.co.kr/products/460686941",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463318555,
+   "title": "에어팟 프로 1 중고",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:17:11Z",
+   "url": "https://m.bunjang.co.kr/products/463318555",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462289994,
+   "title": "에어팟 프로 1",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:12:52Z",
+   "url": "https://m.bunjang.co.kr/products/462289994",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463315499,
+   "title": "에어팟 프로 1세대",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T15:03:01Z",
+   "url": "https://m.bunjang.co.kr/products/463315499",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417890695,
+   "title": "에어팟 프로 1세대",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:50:01Z",
+   "url": "https://m.bunjang.co.kr/products/417890695",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 368942142,
+   "title": "[ 번장인증 ] 에어팟 프로 1세대 오른쪽 유닛 s급",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:45:25Z",
+   "url": "https://m.bunjang.co.kr/products/368942142",
+   "favorites": 45,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 328471898,
+   "title": "[번장인증] 에어팟 프로 1세대 왼쪽 유닛 s급",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:45:19Z",
+   "url": "https://m.bunjang.co.kr/products/328471898",
+   "favorites": 60,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463303027,
+   "title": "[S급]에어팟 프로1 박스포함",
+   "price": 52900,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:17:59Z",
+   "url": "https://m.bunjang.co.kr/products/463303027",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463187407,
+   "title": "에어팟 프로 1 하자X",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:10:00Z",
+   "url": "https://m.bunjang.co.kr/products/463187407",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463291021,
+   "title": "애플 에어팟 프로 1세대 본체+이어팁+박스 (S급)",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:43:16Z",
+   "url": "https://m.bunjang.co.kr/products/463291021",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463290295,
+   "title": "애플 에어팟 프로 1세대",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:40:22Z",
+   "url": "https://m.bunjang.co.kr/products/463290295",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463283481,
+   "title": "에어팟 프로1 본체, 오른쪽 유닛",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:21:06Z",
+   "url": "https://m.bunjang.co.kr/products/463283481",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 351845995,
+   "title": "에어팟프로 1세대 본체",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:48:01Z",
+   "url": "https://m.bunjang.co.kr/products/351845995",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 271742631,
+   "title": "[정품/당일발송] 에어팟 프로 1세대 왼쪽 유닛",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:43:10Z",
+   "url": "https://m.bunjang.co.kr/products/271742631",
+   "favorites": 38,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462713408,
+   "title": "에어팟 프로1",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:04:10Z",
+   "url": "https://m.bunjang.co.kr/products/462713408",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463255288,
+   "title": "에어팟 프로1 본체",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:00:57Z",
+   "url": "https://m.bunjang.co.kr/products/463255288",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431470548,
+   "title": "애플 에어팟 프로 1세대",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:55:41Z",
+   "url": "https://m.bunjang.co.kr/products/431470548",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423190077,
+   "title": "에어팟프로1 풀박스",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:35:09Z",
+   "url": "https://m.bunjang.co.kr/products/423190077",
+   "favorites": 7,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463237278,
+   "title": "(급처) 에어팟 프로 1 (노캔 x)",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:04:40Z",
+   "url": "https://m.bunjang.co.kr/products/463237278",
+   "favorites": 0,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463236863,
+   "title": "(급처) 에어팟 프로 1 (노캔 정상 작동)",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T11:03:32Z",
+   "url": "https://m.bunjang.co.kr/products/463236863",
+   "favorites": 0,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463229630,
+   "title": "애플 에어팟 프로 1세대 풀박스",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:40:12Z",
+   "url": "https://m.bunjang.co.kr/products/463229630",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 428227211,
+   "title": "애플 에어팟 프로 1세대",
+   "price": 53000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T10:25:19Z",
+   "url": "https://m.bunjang.co.kr/products/428227211",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463211330,
+   "title": "에어팟 프로1",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:35:56Z",
+   "url": "https://m.bunjang.co.kr/products/463211330",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462367281,
+   "title": "에어팟 프로 1",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:21:28Z",
+   "url": "https://m.bunjang.co.kr/products/462367281",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462367441,
+   "title": "에어팟 프로1세대",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:21:26Z",
+   "url": "https://m.bunjang.co.kr/products/462367441",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463191818,
+   "title": "에어팟 프로 1",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:25:42Z",
+   "url": "https://m.bunjang.co.kr/products/463191818",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443214287,
+   "title": "애플 에어팟 프로1 오른쪽유닛(모든기능정상",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:03:08Z",
+   "url": "https://m.bunjang.co.kr/products/443214287",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443214377,
+   "title": "애플 에어팟 프로 1세대 왼쪽 유닛 (모든기능정상",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:03:08Z",
+   "url": "https://m.bunjang.co.kr/products/443214377",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461950084,
+   "title": "에어팟 프로1 풀박",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:26:17Z",
+   "url": "https://m.bunjang.co.kr/products/461950084",
+   "favorites": 5,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 402997411,
+   "title": "에어팟 프로1",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:24:12Z",
+   "url": "https://m.bunjang.co.kr/products/402997411",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443216905,
+   "title": "애플 에어팟 프로1 왼쪽 유닛",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:06:27Z",
+   "url": "https://m.bunjang.co.kr/products/443216905",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443217165,
+   "title": "에어팟 프로 1세대 오른쪽유닛",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T07:06:27Z",
+   "url": "https://m.bunjang.co.kr/products/443217165",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463152681,
+   "title": "에어팟 프로 1 판매",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:00:22Z",
+   "url": "https://m.bunjang.co.kr/products/463152681",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463148316,
+   "title": "에어팟 프로 1",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:42:20Z",
+   "url": "https://m.bunjang.co.kr/products/463148316",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 355020831,
+   "title": "에어팟프로1 본체+오른쪽유닛",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:40:52Z",
+   "url": "https://m.bunjang.co.kr/products/355020831",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457718575,
+   "title": "애플 에어팟 프로 1세대",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:38:47Z",
+   "url": "https://m.bunjang.co.kr/products/457718575",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456462049,
+   "title": "애플 에어팟 프로 1세대 본체",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:27:13Z",
+   "url": "https://m.bunjang.co.kr/products/456462049",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463132829,
+   "title": "에어팟프로 1세대",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T04:35:21Z",
+   "url": "https://m.bunjang.co.kr/products/463132829",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423190004,
+   "title": "에어팟프로1 풀박스",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T02:42:38Z",
+   "url": "https://m.bunjang.co.kr/products/423190004",
+   "favorites": 6,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 446920808,
+   "title": "에어팟 프로 1세대 8핀(케이스,양쪽 포함)",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:31:35Z",
+   "url": "https://m.bunjang.co.kr/products/446920808",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462692090,
+   "title": "애플 에어팟 프로 1세대",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:49:28Z",
+   "url": "https://m.bunjang.co.kr/products/462692090",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440951757,
+   "title": "A급 애플 에어팟 프로 1세대",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:44:28Z",
+   "url": "https://m.bunjang.co.kr/products/440951757",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451912235,
+   "title": "에어팟 프로1세대 판매",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:18:17Z",
+   "url": "https://m.bunjang.co.kr/products/451912235",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 348893835,
+   "title": "에어팟 프로1",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T23:06:43Z",
+   "url": "https://m.bunjang.co.kr/products/348893835",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383620742,
+   "title": "아더에러 케이스티파이 에어팟 프로1, 2 케이스 팝니다.",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T21:56:42Z",
+   "url": "https://m.bunjang.co.kr/products/383620742",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463055274,
    "title": "에어팟 프로1세대 풀박스",
@@ -43,11 +590,11 @@
   {
    "pid": 463049873,
    "title": "에어팟 프로 1 풀세트 (거의 새상품)",
-   "price": 95000,
+   "price": 75000,
    "status": "SELLING",
    "updated_at": "2026-12-20T16:47:13Z",
    "url": "https://m.bunjang.co.kr/products/463049873",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -60,7 +607,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T16:42:49Z",
    "url": "https://m.bunjang.co.kr/products/461243262",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -72,39 +619,6 @@
    "updated_at": "2026-12-20T16:42:36Z",
    "url": "https://m.bunjang.co.kr/products/461247459",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453456826,
-   "title": "케이스티파이 체인소맨 포치타 에어팟 프로 1 2 케이스",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T16:19:24Z",
-   "url": "https://m.bunjang.co.kr/products/453456826",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462289994,
-   "title": "에어팟 프로 1",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:59:31Z",
-   "url": "https://m.bunjang.co.kr/products/462289994",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462289092,
-   "title": "에어팟 프로1",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:59:22Z",
-   "url": "https://m.bunjang.co.kr/products/462289092",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -122,7 +636,7 @@
   {
    "pid": 462965371,
    "title": "(급처)에어팟 프로1세대 8핀 풀구성",
-   "price": 70000,
+   "price": 60000,
    "status": "SELLING",
    "updated_at": "2026-12-20T15:12:15Z",
    "url": "https://m.bunjang.co.kr/products/462965371",
@@ -130,31 +644,6 @@
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 423190004,
-   "title": "에어팟프로1 풀박스",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:07:57Z",
-   "url": "https://m.bunjang.co.kr/products/423190004",
-   "favorites": 6,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 433048139,
-   "title": "애플 에어팟 프로 1세대",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:21:59Z",
-   "url": "https://m.bunjang.co.kr/products/433048139",
-   "favorites": 2,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -166,41 +655,6 @@
    "url": "https://m.bunjang.co.kr/products/462926219",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 328471898,
-   "title": "[번장인증] 에어팟 프로 1세대 왼쪽 유닛 s급",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:59:06Z",
-   "url": "https://m.bunjang.co.kr/products/328471898",
-   "favorites": 60,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 368942142,
-   "title": "[ 번장인증 ] 에어팟 프로 1세대 오른쪽 유닛 s급",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:59:06Z",
-   "url": "https://m.bunjang.co.kr/products/368942142",
-   "favorites": 45,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421968987,
-   "title": "에어팟 프로 1 급처합니다!",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:49:22Z",
-   "url": "https://m.bunjang.co.kr/products/421968987",
-   "favorites": 5,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -226,17 +680,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462898173,
-   "title": "에어팟 프로 1 A급",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T11:51:37Z",
-   "url": "https://m.bunjang.co.kr/products/462898173",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462892845,
    "title": "에어팟 1세대 프로",
    "price": 54000,
@@ -254,7 +697,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T11:15:51Z",
    "url": "https://m.bunjang.co.kr/products/462885229",
-   "favorites": 2,
+   "favorites": 5,
    "tags": [
     "미개봉/새것"
    ],
@@ -267,33 +710,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T11:07:19Z",
    "url": "https://m.bunjang.co.kr/products/462882255",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431470548,
-   "title": "애플 에어팟 프로 1세대",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:46:16Z",
-   "url": "https://m.bunjang.co.kr/products/431470548",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423190077,
-   "title": "에어팟프로1 풀박스",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:07:19Z",
-   "url": "https://m.bunjang.co.kr/products/423190077",
-   "favorites": 7,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -308,100 +726,12 @@
    "condition": "중고"
   },
   {
-   "pid": 271742631,
-   "title": "[정품/당일발송] 에어팟 프로 1세대 왼쪽 유닛",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:13:35Z",
-   "url": "https://m.bunjang.co.kr/products/271742631",
-   "favorites": 38,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462834413,
-   "title": "에어팟 프로1 8핀",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:46:05Z",
-   "url": "https://m.bunjang.co.kr/products/462834413",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462367441,
-   "title": "에어팟 프로1세대",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:03:04Z",
-   "url": "https://m.bunjang.co.kr/products/462367441",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462367281,
-   "title": "에어팟 프로 1",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:02:59Z",
-   "url": "https://m.bunjang.co.kr/products/462367281",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443076228,
-   "title": "에어팟 프로 1 (노이즈 캔술링 가능) 판매/교신",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:53:52Z",
-   "url": "https://m.bunjang.co.kr/products/443076228",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455927630,
-   "title": "에어팟 프로1 왼쪽 유닛",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:37:26Z",
-   "url": "https://m.bunjang.co.kr/products/455927630",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455927368,
-   "title": "에어팟 프로1 오른쪽 유닛",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:37:22Z",
-   "url": "https://m.bunjang.co.kr/products/455927368",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462809793,
    "title": "에어팟 프로1",
    "price": 85000,
    "status": "SELLING",
    "updated_at": "2026-12-20T07:37:07Z",
    "url": "https://m.bunjang.co.kr/products/462809793",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456462049,
-   "title": "애플 에어팟 프로 1세대 본체",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:47:15Z",
-   "url": "https://m.bunjang.co.kr/products/456462049",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -420,25 +750,14 @@
   {
    "pid": 462784435,
    "title": "에어팟 프로1 8핀 급처",
-   "price": 60000,
+   "price": 40000,
    "status": "SELLING",
    "updated_at": "2026-12-20T06:33:24Z",
    "url": "https://m.bunjang.co.kr/products/462784435",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 462758868,
-   "title": "애플 에어팟 프로 1세대(하트 각인)",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T05:11:15Z",
-   "url": "https://m.bunjang.co.kr/products/462758868",
-   "favorites": 2,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -492,7 +811,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T02:44:07Z",
    "url": "https://m.bunjang.co.kr/products/461895236",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -503,17 +822,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T02:44:00Z",
    "url": "https://m.bunjang.co.kr/products/461880968",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462713408,
-   "title": "에어팟 프로1",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T02:38:36Z",
-   "url": "https://m.bunjang.co.kr/products/462713408",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -555,28 +863,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460686941,
-   "title": "에어팟프로 1세대",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:26:41Z",
-   "url": "https://m.bunjang.co.kr/products/460686941",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462692090,
-   "title": "애플 에어팟 프로 1세대",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:16:24Z",
-   "url": "https://m.bunjang.co.kr/products/462692090",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462689217,
    "title": "에어팟 프로 1세대 정품 정상작동",
    "price": 50000,
@@ -584,28 +870,6 @@
    "updated_at": "2026-12-20T00:59:03Z",
    "url": "https://m.bunjang.co.kr/products/462689217",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383620742,
-   "title": "아더에러 케이스티파이 에어팟 프로1, 2 케이스 팝니다.",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T23:07:45Z",
-   "url": "https://m.bunjang.co.kr/products/383620742",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440951757,
-   "title": "A급 애플 에어팟 프로 1세대",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T21:59:10Z",
-   "url": "https://m.bunjang.co.kr/products/440951757",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -640,7 +904,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T10:03:51Z",
    "url": "https://m.bunjang.co.kr/products/462526014",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -651,7 +915,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T09:15:11Z",
    "url": "https://m.bunjang.co.kr/products/462507879",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -666,32 +930,6 @@
    "tags": [
     "풀박스",
     "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 462463975,
-   "title": "에어팟 프로1 급처 선착 판매",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T06:56:38Z",
-   "url": "https://m.bunjang.co.kr/products/462463975",
-   "favorites": 3,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 461950084,
-   "title": "에어팟 프로1 풀박",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T05:32:29Z",
-   "url": "https://m.bunjang.co.kr/products/461950084",
-   "favorites": 5,
-   "tags": [
-    "풀박스"
    ],
    "condition": "중고"
   },
@@ -735,17 +973,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462379667,
-   "title": "애플 에어팟 프로 1세대",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T02:04:28Z",
-   "url": "https://m.bunjang.co.kr/products/462379667",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462372790,
    "title": "에어팟 프로1세대 풀박",
    "price": 60000,
@@ -770,20 +997,9 @@
    "condition": "중고"
   },
   {
-   "pid": 462258986,
-   "title": "에어팟 프로1 오른쪽(8핀)",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T13:02:15Z",
-   "url": "https://m.bunjang.co.kr/products/462258986",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462244084,
    "title": "에어팟  프로 1세대 풀박팔아요",
-   "price": 100000,
+   "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-18T12:16:48Z",
    "url": "https://m.bunjang.co.kr/products/462244084",
@@ -805,13 +1021,24 @@
    "condition": "중고"
   },
   {
+   "pid": 318782944,
+   "title": "에어팟프로1세대 왼쪽, 음질A급, 6F21(H2YF~), A2084",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T08:24:27Z",
+   "url": "https://m.bunjang.co.kr/products/318782944",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462158166,
    "title": "애플 에어팟 프로 1세대 (아이폰 8핀충전)",
    "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-18T07:11:40Z",
    "url": "https://m.bunjang.co.kr/products/462158166",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -847,33 +1074,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T14:55:30Z",
    "url": "https://m.bunjang.co.kr/products/459175471",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462010605,
-   "title": "애플 에어팟 프로 1세대 (A급)",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T14:27:17Z",
-   "url": "https://m.bunjang.co.kr/products/462010605",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459599056,
-   "title": "[100%정품] 에어팟프로1 풀박스 8핀",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T14:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/459599056",
-   "favorites": 15,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -891,13 +1093,24 @@
    "condition": "중고"
   },
   {
+   "pid": 341147835,
+   "title": "에어팟프로1세대 오른쪽, 음질A급, 6F21(H2XF~), A2083",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:34:05Z",
+   "url": "https://m.bunjang.co.kr/products/341147835",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461893337,
    "title": "에어팟 프로 1세대",
    "price": 74500,
    "status": "SELLING",
    "updated_at": "2026-12-17T08:17:38Z",
    "url": "https://m.bunjang.co.kr/products/461893337",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -946,24 +1159,13 @@
    "condition": "중고"
   },
   {
-   "pid": 458026838,
-   "title": "애플 에어팟 프로 1",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:14:47Z",
-   "url": "https://m.bunjang.co.kr/products/458026838",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461647478,
    "title": "에어팟 프로 1세대",
    "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-16T10:14:20Z",
    "url": "https://m.bunjang.co.kr/products/461647478",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -1001,6 +1203,17 @@
    "condition": "중고"
   },
   {
+   "pid": 283444768,
+   "title": "에어팟프로1세대 오른쪽, 준A-급, 6F21(H2XF~), A2083",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T08:14:04Z",
+   "url": "https://m.bunjang.co.kr/products/283444768",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461577055,
    "title": "에어팟 프로1",
    "price": 50000,
@@ -1008,17 +1221,6 @@
    "updated_at": "2026-12-16T05:58:52Z",
    "url": "https://m.bunjang.co.kr/products/461577055",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457718575,
-   "title": "애플 에어팟 프로 1세대",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T02:26:57Z",
-   "url": "https://m.bunjang.co.kr/products/457718575",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -1036,7 +1238,7 @@
   {
    "pid": 263184523,
    "title": "에어팟프로1세대 세트, A2083 A2084 A2190",
-   "price": 97000,
+   "price": 96000,
    "status": "SELLING",
    "updated_at": "2026-12-15T08:47:05Z",
    "url": "https://m.bunjang.co.kr/products/263184523",
@@ -1091,39 +1293,15 @@
    "condition": "중고"
   },
   {
-   "pid": 283440178,
-   "title": "에어팟프로1세대 왼쪽, 준A-급, 6F21(H1FJ~), A2084",
-   "price": 41000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T08:22:32Z",
-   "url": "https://m.bunjang.co.kr/products/283440178",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460429725,
    "title": "[급처] 상태 매우깔끔한 에어팟 프로 1 팝니다!!",
    "price": 69900,
    "status": "SELLING",
    "updated_at": "2026-12-13T15:59:23Z",
    "url": "https://m.bunjang.co.kr/products/460429725",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 460386750,
-   "title": "상태 SS급) 에어팟 프로1세대 박스+ 오른쪽 유닛",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T13:35:35Z",
-   "url": "https://m.bunjang.co.kr/products/460386750",
-   "favorites": 1,
-   "tags": [
-    "박스있음"
    ],
    "condition": "중고"
   },
@@ -1134,7 +1312,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T15:35:34Z",
    "url": "https://m.bunjang.co.kr/products/460024904",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1156,23 +1334,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T13:44:23Z",
    "url": "https://m.bunjang.co.kr/products/459992835",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459926880,
-   "title": "[정품/풀박스] 에어팟 프로 1세대 (오른쪽, 본체 정상 / 왼쪽 배터리 이슈)",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T10:07:03Z",
-   "url": "https://m.bunjang.co.kr/products/459926880",
-   "favorites": 0,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -1228,7 +1391,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T16:01:52Z",
    "url": "https://m.bunjang.co.kr/products/459659539",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1293,32 +1456,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 459028099,
-   "title": "새상품) 에어팟프로 1세대 왼쪽 오른쪽 양쪽 유닛 한쪽 낱개",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T12:32:16Z",
-   "url": "https://m.bunjang.co.kr/products/459028099",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459012340,
-   "title": "에어팟 유닛 새상품 1 2 3 4 세대 프로 1 2 낱개 왼쪽 오른쪽",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T11:50:20Z",
-   "url": "https://m.bunjang.co.kr/products/459012340",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 458982796,
    "title": "에어팟 유닛 새상품 1 2 3 4 세대 프로 1 2 낱개 왼쪽 오른쪽",
    "price": 65000,
@@ -1343,45 +1480,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458976173,
-   "title": "새상품) 에어팟프로 1세대 왼쪽 오른쪽 양쪽 유닛 한쪽 낱개",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T10:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/458976173",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458973555,
-   "title": "새상품) 에어팟프로 1세대 왼쪽 오른쪽 양쪽 유닛 한쪽 낱개",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:51:07Z",
-   "url": "https://m.bunjang.co.kr/products/458973555",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458963000,
-   "title": "새상품) 에어팟프로 1세대 왼쪽 오른쪽 양쪽 유닛 한쪽 낱개",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:14:07Z",
-   "url": "https://m.bunjang.co.kr/products/458963000",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 458943832,
    "title": "에어팟 유닛 새상품 1 2 3 4 세대 프로 1 2 낱개 왼쪽 오른쪽",
    "price": 65000,
@@ -1389,19 +1487,6 @@
    "updated_at": "2026-12-09T08:10:13Z",
    "url": "https://m.bunjang.co.kr/products/458943832",
    "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458919402,
-   "title": "새상품) 에어팟프로 1세대 왼쪽 오른쪽 양쪽 유닛 한쪽 낱개",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T06:44:02Z",
-   "url": "https://m.bunjang.co.kr/products/458919402",
-   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -1422,39 +1507,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458290335,
-   "title": "애플 에어팟 프로 세대1",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T08:37:09Z",
-   "url": "https://m.bunjang.co.kr/products/458290335",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457937878,
-   "title": "애플 에어팟 프로 1세대",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T10:27:55Z",
-   "url": "https://m.bunjang.co.kr/products/457937878",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457509673,
-   "title": "애플 에어팟 프로 1세대",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T11:53:16Z",
-   "url": "https://m.bunjang.co.kr/products/457509673",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 444859843,
    "title": "[풀박스] 에어팟 프로 1세대 처분 Airpods Pro",
    "price": 50000,
@@ -1469,5 +1521,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

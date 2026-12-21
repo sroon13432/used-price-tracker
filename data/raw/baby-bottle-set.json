@@ -8,19 +8,19 @@
  },
  "fetched": 50,
  "unique": 50,
- "kept": 10,
- "used_for_stats": 7,
+ "kept": 9,
+ "used_for_stats": 6,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 40,
+ "dropped": 41,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 6,
+  "count_before_iqr": 6,
   "median": 50000,
-  "mean": 65857,
-  "p25": 45000,
-  "p75": 85000,
-  "min": 41000,
+  "mean": 70000,
+  "p25": 48750,
+  "p75": 98750,
+  "min": 45000,
   "max": 140000
  },
  "listings": [
@@ -29,7 +29,7 @@
    "title": "(박스 새상품)닥터브라운 네로우 유리 젖병4 ,젖꼭지 세트",
    "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T06:40:26Z",
+   "updated_at": "2026-12-21T12:31:05Z",
    "url": "https://m.bunjang.co.kr/products/462789459",
    "favorites": 0,
    "tags": [
@@ -39,6 +39,17 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 462183954,
+   "title": "더블하트 ,베베그로우 젖병 세트 6개 + 젖꼭지 SS,S",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:31:05Z",
+   "url": "https://m.bunjang.co.kr/products/462183954",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 450939632,
    "title": "(일괄!)더블하트젖병22개세트,꼭지60여개,쪽쪽이12개등",
    "price": 50000,
@@ -46,17 +57,6 @@
    "updated_at": "2026-12-20T01:30:48Z",
    "url": "https://m.bunjang.co.kr/products/450939632",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462183954,
-   "title": "더블하트 ,베베그로우 젖병 세트 6개 + 젖꼭지 SS,S",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:48:33Z",
-   "url": "https://m.bunjang.co.kr/products/462183954",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -72,17 +72,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 450356954,
-   "title": "젖병 세트 종류별로 팝니다",
-   "price": 41000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T20:34:28Z",
-   "url": "https://m.bunjang.co.kr/products/450356954",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 444647773,
@@ -142,5 +131,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:20:38+09:00"
+ "collected_at": "2026-12-22T06:22:02+09:00"
 }

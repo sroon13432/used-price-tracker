@@ -4,26 +4,39 @@
   "플루트"
  ],
  "search_totals": {
-  "플루트": 384
+  "플루트": 385
  },
  "fetched": 120,
  "unique": 119,
- "kept": 37,
- "used_for_stats": 35,
+ "kept": 35,
+ "used_for_stats": 33,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 82,
+ "dropped": 84,
  "stats": {
-  "count": 35,
-  "count_before_iqr": 35,
+  "count": 33,
+  "count_before_iqr": 33,
   "median": 170000,
-  "mean": 207857,
-  "p25": 99000,
-  "p75": 300000,
+  "mean": 207758,
+  "p25": 97500,
+  "p75": 310000,
   "min": 65000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 425316055,
+   "title": "플로르 플루트백 미니 카멜 새상품 (164000원)",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:00:10Z",
+   "url": "https://m.bunjang.co.kr/products/425316055",
+   "favorites": 18,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 463055697,
    "title": "바카랏 로한 샴페인 플루트잔세트",
@@ -32,28 +45,6 @@
    "updated_at": "2026-12-20T17:54:54Z",
    "url": "https://m.bunjang.co.kr/products/463055697",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 373009317,
-   "title": "루에브르 삭 드 플루트 크로스백",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:51:22Z",
-   "url": "https://m.bunjang.co.kr/products/373009317",
-   "favorites": 60,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423339912,
-   "title": "꼼데가르송걸 꼼데걸 리본 플루트 백",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:01:25Z",
-   "url": "https://m.bunjang.co.kr/products/423339912",
-   "favorites": 36,
    "tags": [],
    "condition": "중고"
   },
@@ -71,7 +62,7 @@
   {
    "pid": 462816879,
    "title": "야드로 도자기 천사 플루트 연주",
-   "price": 150000,
+   "price": 130000,
    "status": "SELLING",
    "updated_at": "2026-12-20T07:56:24Z",
    "url": "https://m.bunjang.co.kr/products/462816879",
@@ -82,7 +73,7 @@
   {
    "pid": 462811123,
    "title": "야드로 아기 천사 도자기 인형 플루트 연주",
-   "price": 150000,
+   "price": 130000,
    "status": "SELLING",
    "updated_at": "2026-12-20T07:40:48Z",
    "url": "https://m.bunjang.co.kr/products/462811123",
@@ -111,19 +102,6 @@
    "favorites": 13,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 425316055,
-   "title": "플로르 플루트백 미니 카멜 새상품 (164000원)",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T07:18:39Z",
-   "url": "https://m.bunjang.co.kr/products/425316055",
-   "favorites": 18,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 437073860,
@@ -209,7 +187,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-30T11:29:25Z",
    "url": "https://m.bunjang.co.kr/products/455587330",
-   "favorites": 2,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -441,5 +419,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:35:06+09:00"
+ "collected_at": "2026-12-22T06:31:27+09:00"
 }

@@ -5,27 +5,38 @@
   "테니스 라켓 가방"
  ],
  "search_totals": {
-  "테니스 가방": 171,
-  "테니스 라켓 가방": 46
+  "테니스 가방": 172,
+  "테니스 라켓 가방": 47
  },
- "fetched": 166,
+ "fetched": 167,
  "unique": 133,
- "kept": 32,
- "used_for_stats": 29,
+ "kept": 30,
+ "used_for_stats": 27,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 101,
+ "dropped": 103,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 29,
+  "count": 27,
+  "count_before_iqr": 27,
   "median": 65000,
-  "mean": 68138,
+  "mean": 65407,
   "p25": 50000,
-  "p75": 86000,
+  "p75": 80000,
   "min": 40000,
-  "max": 120000
+  "max": 108000
  },
  "listings": [
+  {
+   "pid": 420100452,
+   "title": "TCO 테니스 라켓 가방",
+   "price": 103000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:51:09Z",
+   "url": "https://m.bunjang.co.kr/products/420100452",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 401069104,
    "title": "디아도라 테니스 가방 판매",
@@ -49,28 +60,6 @@
    "condition": "중고"
   },
   {
-   "pid": 420100452,
-   "title": "TCO 테니스 라켓 가방",
-   "price": 103000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:12:47Z",
-   "url": "https://m.bunjang.co.kr/products/420100452",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461108021,
-   "title": "룰루레몬 테니스라켓 가방 아이보라",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T10:01:32Z",
-   "url": "https://m.bunjang.co.kr/products/461108021",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 439733373,
    "title": "던롭 골프가방골프백보스턴백캐리어테니스가방배드민턴여행가방캠핑용 나이키아디다스뉴발란스노스페이스버버리폴로빈폴",
    "price": 49000,
@@ -78,17 +67,6 @@
    "updated_at": "2026-12-15T03:53:55Z",
    "url": "https://m.bunjang.co.kr/products/439733373",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460036568,
-   "title": "윌슨 테니스가방",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T16:21:43Z",
-   "url": "https://m.bunjang.co.kr/products/460036568",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -385,5 +363,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:44:45+09:00"
+ "collected_at": "2026-12-22T06:40:51+09:00"
 }

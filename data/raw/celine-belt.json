@@ -16,8 +16,8 @@
  "stats": {
   "count": 91,
   "count_before_iqr": 93,
-  "median": 1290000,
-  "mean": 1245154,
+  "median": 1280000,
+  "mean": 1239659,
   "p25": 1000000,
   "p75": 1430000,
   "min": 420000,
@@ -29,9 +29,31 @@
    "title": "셀린느 벨트백 나노 블루",
    "price": 1130000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T14:51:18Z",
+   "updated_at": "2026-12-21T14:59:11Z",
    "url": "https://m.bunjang.co.kr/products/361827371",
-   "favorites": 99,
+   "favorites": 101,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 385121981,
+   "title": "셀린느 벨트백 라이트토프 미니",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:16:54Z",
+   "url": "https://m.bunjang.co.kr/products/385121981",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418743795,
+   "title": "셀린느 벨트백 피코 그레이 셀린느 가방",
+   "price": 1290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:01:51Z",
+   "url": "https://m.bunjang.co.kr/products/418743795",
+   "favorites": 31,
    "tags": [],
    "condition": "중고"
   },
@@ -47,35 +69,13 @@
    "condition": "중고"
   },
   {
-   "pid": 385121981,
-   "title": "셀린느 벨트백 라이트토프 미니",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:17:42Z",
-   "url": "https://m.bunjang.co.kr/products/385121981",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462776804,
    "title": "셀린느 벨트백 나노",
-   "price": 1300000,
+   "price": 1200000,
    "status": "SELLING",
    "updated_at": "2026-12-20T06:03:38Z",
    "url": "https://m.bunjang.co.kr/products/462776804",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418743795,
-   "title": "셀린느 벨트백 피코 그레이 셀린느 가방",
-   "price": 1290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T00:46:01Z",
-   "url": "https://m.bunjang.co.kr/products/418743795",
-   "favorites": 31,
    "tags": [],
    "condition": "중고"
   },
@@ -212,17 +212,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459541871,
-   "title": "[패피스] 셀린느 피코 벨트백 그레인드 카프스킨 그레이",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:05:29Z",
-   "url": "https://m.bunjang.co.kr/products/459541871",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 271649886,
    "title": "셀린느 오렌지 카프스킨 금장 마이크로 벨트백",
    "price": 700000,
@@ -240,7 +229,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T03:07:04Z",
    "url": "https://m.bunjang.co.kr/products/459451923",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -285,6 +274,17 @@
    "updated_at": "2026-12-10T09:55:29Z",
    "url": "https://m.bunjang.co.kr/products/459272445",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455734727,
+   "title": "셀린느 벨트백 미니",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T07:54:12Z",
+   "url": "https://m.bunjang.co.kr/products/455734727",
+   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
@@ -449,7 +449,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-17T05:36:00Z",
    "url": "https://m.bunjang.co.kr/products/367104995",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -482,7 +482,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-06T03:30:44Z",
    "url": "https://m.bunjang.co.kr/products/436834228",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -724,7 +724,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-13T06:10:57Z",
    "url": "https://m.bunjang.co.kr/products/419644820",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -1061,5 +1061,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:15:48+09:00"
+ "collected_at": "2026-12-22T06:12:37+09:00"
 }

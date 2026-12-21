@@ -7,49 +7,50 @@
  ],
  "search_totals": {
   "소니 24-105": 31,
-  "FE 24-105 F4": 31,
-  "24-105g": 17
+  "FE 24-105 F4": 30,
+  "24-105g": 19
  },
- "fetched": 79,
- "unique": 57,
- "kept": 20,
- "used_for_stats": 20,
+ "fetched": 80,
+ "unique": 59,
+ "kept": 19,
+ "used_for_stats": 19,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 40,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 20,
-  "median": 950000,
-  "mean": 987053,
-  "p25": 900000,
-  "p75": 1050000,
+  "count": 18,
+  "count_before_iqr": 19,
+  "median": 960000,
+  "mean": 989667,
+  "p25": 907500,
+  "p75": 1055750,
   "min": 850000,
   "max": 1290000
  },
  "listings": [
   {
+   "pid": 460162065,
+   "title": "(급처) 소니 24-105 G OSS F4 (직거래 80)",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:10:39Z",
+   "url": "https://m.bunjang.co.kr/products/460162065",
+   "favorites": 1,
+   "tags": [
+    "급처",
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 391993457,
    "title": "소니 24-105 g 렌즈 팜니다",
    "price": 1000000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T01:44:32Z",
+   "updated_at": "2026-12-21T02:21:17Z",
    "url": "https://m.bunjang.co.kr/products/391993457",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460162065,
-   "title": "소니 24-105 G OSS F4 (직거래 84)",
-   "price": 890000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T10:24:46Z",
-   "url": "https://m.bunjang.co.kr/products/460162065",
-   "favorites": 0,
-   "tags": [
-    "직거래"
-   ],
    "condition": "중고"
   },
   {
@@ -89,24 +90,13 @@
    "condition": "중고"
   },
   {
-   "pid": 461562589,
-   "title": "소니 FE 24-105mm F4 G OSS 렌즈 판매합니다",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:00:20Z",
-   "url": "https://m.bunjang.co.kr/products/461562589",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461230392,
    "title": "소니 24-105 f4 렌즈 판매합니다",
    "price": 850000,
    "status": "SELLING",
    "updated_at": "2026-12-15T15:37:50Z",
    "url": "https://m.bunjang.co.kr/products/461230392",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -256,5 +246,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:46:51+09:00"
+ "collected_at": "2026-12-22T05:49:07+09:00"
 }

@@ -4,26 +4,37 @@
   "오클리 홀브룩"
  ],
  "search_totals": {
-  "오클리 홀브룩": 74
+  "오클리 홀브룩": 75
  },
- "fetched": 74,
- "unique": 74,
- "kept": 35,
- "used_for_stats": 23,
+ "fetched": 75,
+ "unique": 75,
+ "kept": 36,
+ "used_for_stats": 24,
  "excluded_new": 12,
  "excluded_variant": 0,
  "dropped": 39,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
-  "median": 132000,
-  "mean": 121783,
+  "count": 24,
+  "count_before_iqr": 24,
+  "median": 127500,
+  "mean": 120583,
   "p25": 100000,
-  "p75": 143000,
+  "p75": 147500,
   "min": 50000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 463302519,
+   "title": "오클리 편광 홀브룩 믹스 선글래스",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T14:16:13Z",
+   "url": "https://m.bunjang.co.kr/products/463302519",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 434330899,
    "title": "오클리 홀브룩(Oakley Holbrook) 선글라스",
@@ -157,7 +168,7 @@
   {
    "pid": 366474188,
    "title": "오클리 홀브룩 OX8100F 56사이즈 블랙",
-   "price": 132000,
+   "price": 149990,
    "status": "SELLING",
    "updated_at": "2026-11-14T14:19:20Z",
    "url": "https://m.bunjang.co.kr/products/366474188",
@@ -399,7 +410,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-08T01:02:12Z",
    "url": "https://m.bunjang.co.kr/products/394486405",
-   "favorites": 55,
+   "favorites": 54,
    "tags": [],
    "condition": "중고"
   },
@@ -437,5 +448,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:30:16+09:00"
+ "collected_at": "2026-12-22T06:26:44+09:00"
 }

@@ -6,28 +6,39 @@
   "인텔 14600K"
  ],
  "search_totals": {
-  "14600K": 151,
+  "14600K": 152,
   "i5 14600K": 19,
   "인텔 14600K": 124
  },
- "fetched": 239,
- "unique": 134,
- "kept": 10,
- "used_for_stats": 9,
+ "fetched": 259,
+ "unique": 144,
+ "kept": 11,
+ "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 124,
+ "dropped": 133,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 292600,
-  "mean": 331533,
-  "p25": 275000,
-  "p75": 400000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 296300,
+  "mean": 328380,
+  "p25": 277500,
+  "p75": 390000,
   "min": 255000,
   "max": 480000
  },
  "listings": [
+  {
+   "pid": 458430014,
+   "title": "인텔 i5-14600K CPU 팝니다",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:15:36Z",
+   "url": "https://m.bunjang.co.kr/products/458430014",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462390857,
    "title": "인텔 i5-14600K와 기가바이트 Z790M AORUS ELITE AX ICE",
@@ -36,17 +47,6 @@
    "updated_at": "2026-12-19T02:46:21Z",
    "url": "https://m.bunjang.co.kr/products/462390857",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458430014,
-   "title": "인텔 i5-14600K CPU 팝니다",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T12:53:46Z",
-   "url": "https://m.bunjang.co.kr/products/458430014",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -69,6 +69,17 @@
    "updated_at": "2026-12-17T01:46:58Z",
    "url": "https://m.bunjang.co.kr/products/459698533",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460457812,
+   "title": "i5-14600KF",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T17:54:30Z",
+   "url": "https://m.bunjang.co.kr/products/460457812",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -142,5 +153,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T05:37:13+09:00"
+ "collected_at": "2026-12-22T05:39:38+09:00"
 }

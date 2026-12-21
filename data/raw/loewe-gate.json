@@ -4,26 +4,37 @@
   "로에베 게이트"
  ],
  "search_totals": {
-  "로에베 게이트": 59
+  "로에베 게이트": 60
  },
- "fetched": 59,
- "unique": 57,
- "kept": 37,
- "used_for_stats": 37,
+ "fetched": 60,
+ "unique": 58,
+ "kept": 38,
+ "used_for_stats": 38,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 20,
  "stats": {
-  "count": 37,
-  "count_before_iqr": 37,
+  "count": 38,
+  "count_before_iqr": 38,
   "median": 1000000,
-  "mean": 1058216,
-  "p25": 825000,
-  "p75": 1350000,
+  "mean": 1049316,
+  "p25": 780000,
+  "p75": 1325000,
   "min": 480000,
   "max": 1650000
  },
  "listings": [
+  {
+   "pid": 393571950,
+   "title": "로에베 게이트백 미니",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T00:35:20Z",
+   "url": "https://m.bunjang.co.kr/products/393571950",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 419578164,
    "title": "로에베 게이트 듀얼 미니백",
@@ -80,17 +91,6 @@
    "condition": "중고"
   },
   {
-   "pid": 393571950,
-   "title": "로에베 게이트백 미니",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T01:54:33Z",
-   "url": "https://m.bunjang.co.kr/products/393571950",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459593196,
    "title": "[패피스] 로에베 미니 게이트백 탄",
    "price": 1404000,
@@ -131,6 +131,17 @@
    "updated_at": "2026-11-28T18:31:25Z",
    "url": "https://m.bunjang.co.kr/products/423280496",
    "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448301843,
+   "title": "로에베 A650N 게이트 듀얼백 미니 라이트 고스트 YQALWR3M",
+   "price": 720000,
+   "status": "SELLING",
+   "updated_at": "2026-11-13T10:57:31Z",
+   "url": "https://m.bunjang.co.kr/products/448301843",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -432,5 +443,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:39:55+09:00"
+ "collected_at": "2026-12-22T06:36:09+09:00"
 }

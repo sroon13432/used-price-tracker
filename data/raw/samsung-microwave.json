@@ -4,22 +4,22 @@
   "삼성 전자레인지"
  ],
  "search_totals": {
-  "삼성 전자레인지": 34
+  "삼성 전자레인지": 33
  },
- "fetched": 34,
- "unique": 34,
- "kept": 25,
- "used_for_stats": 24,
+ "fetched": 33,
+ "unique": 33,
+ "kept": 23,
+ "used_for_stats": 22,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 9,
+ "dropped": 10,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 24,
-  "median": 54900,
-  "mean": 66229,
+  "count": 19,
+  "count_before_iqr": 22,
+  "median": 55000,
+  "mean": 67989,
   "p25": 50000,
-  "p75": 85500,
+  "p75": 86000,
   "min": 40000,
   "max": 120000
  },
@@ -42,28 +42,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T15:05:20Z",
    "url": "https://m.bunjang.co.kr/products/462614713",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462410139,
-   "title": "삼성전자 전자레인지 RE-C2345",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T03:56:18Z",
-   "url": "https://m.bunjang.co.kr/products/462410139",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461680232,
-   "title": "삼성전자 전자레인지 블랙",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T12:01:24Z",
-   "url": "https://m.bunjang.co.kr/products/461680232",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -104,7 +82,7 @@
   {
    "pid": 441774306,
    "title": "삼성 전자레인지 23L 버튼식 급처",
-   "price": 64900,
+   "price": 65900,
    "status": "SELLING",
    "updated_at": "2026-11-24T20:26:54Z",
    "url": "https://m.bunjang.co.kr/products/441774306",
@@ -200,7 +178,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-15T05:50:02Z",
    "url": "https://m.bunjang.co.kr/products/420010196",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -307,5 +285,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:10:58+09:00"
+ "collected_at": "2026-12-22T06:07:55+09:00"
 }

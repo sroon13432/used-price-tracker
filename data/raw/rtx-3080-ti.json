@@ -16,27 +16,16 @@
  "excluded_variant": 0,
  "dropped": 158,
  "stats": {
-  "count": 9,
+  "count": 10,
   "count_before_iqr": 10,
-  "median": 750000,
-  "mean": 737544,
-  "p25": 695000,
-  "p75": 773950,
-  "min": 650000,
+  "median": 725000,
+  "mean": 706790,
+  "p25": 650000,
+  "p75": 761975,
+  "min": 500000,
   "max": 820000
  },
  "listings": [
-  {
-   "pid": 455693007,
-   "title": "Asus RTX3080TI Tuf gaming 12GB(LHR)팝니다",
-   "price": 690000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T17:26:06Z",
-   "url": "https://m.bunjang.co.kr/products/455693007",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 432821231,
    "title": "XFX RX6900XT MERC 319 AMD 최상급 그래픽카드 RTX 3080 Ti - 3090",
@@ -77,14 +66,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T01:24:00Z",
    "url": "https://m.bunjang.co.kr/products/460160679",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 459484576,
    "title": "GEFORCE RTX 그래픽카드 3080ti 12G",
-   "price": 730000,
+   "price": 700000,
    "status": "SELLING",
    "updated_at": "2026-12-11T05:31:43Z",
    "url": "https://m.bunjang.co.kr/products/459484576",
@@ -110,7 +99,18 @@
    "status": "SELLING",
    "updated_at": "2026-07-19T04:34:23Z",
    "url": "https://m.bunjang.co.kr/products/415450969",
-   "favorites": 47,
+   "favorites": 48,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 392498304,
+   "title": "Gainward RTX 3080 Ti 피닉스 12GB",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-07-13T16:34:36Z",
+   "url": "https://m.bunjang.co.kr/products/392498304",
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

@@ -5,27 +5,38 @@
   "헤드 스피드 테니스 라켓"
  ],
  "search_totals": {
-  "헤드 스피드": 88,
-  "헤드 스피드 테니스 라켓": 11
+  "헤드 스피드": 87,
+  "헤드 스피드 테니스 라켓": 12
  },
  "fetched": 99,
- "unique": 88,
- "kept": 6,
- "used_for_stats": 5,
+ "unique": 87,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 82,
+ "dropped": 80,
  "stats": {
-  "count": 5,
-  "median": 150000,
-  "mean": 173700,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 170000,
+  "mean": 176417,
   "p25": 110000,
-  "p75": 280000,
+  "p75": 233875,
   "min": 110000,
-  "max": 280000,
-  "small_sample": true
+  "max": 280000
  },
  "listings": [
+  {
+   "pid": 463210323,
+   "title": "2026 헤드 스피드 mp 3그립 300g",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:32:30Z",
+   "url": "https://m.bunjang.co.kr/products/463210323",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 420827867,
    "title": "2026 헤드 스피드 MP 300G 팝니다.",
@@ -95,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:20:38+09:00"
+ "collected_at": "2026-12-22T06:17:20+09:00"
 }

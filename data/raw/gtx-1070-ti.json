@@ -5,25 +5,25 @@
   "GTX 1070 Ti 8GB"
  ],
  "search_totals": {
-  "GTX 1070 Ti": 24,
+  "GTX 1070 Ti": 22,
   "GTX 1070 Ti 8GB": 2
  },
- "fetched": 26,
- "unique": 24,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 24,
+ "unique": 22,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 17,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 5,
   "median": 140000,
-  "mean": 122983,
-  "p25": 81500,
-  "p75": 146975,
+  "mean": 117600,
+  "p25": 80000,
+  "p75": 146000,
   "min": 80000,
-  "max": 149900
+  "max": 146000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -31,20 +31,9 @@
    "title": "MSI 1070TI 판매합니다",
    "price": 82000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T00:45:05Z",
+   "updated_at": "2026-12-21T07:43:41Z",
    "url": "https://m.bunjang.co.kr/products/446785713",
    "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461061131,
-   "title": "Colorful 브랜드의 GTX 1070Ti Twin 모델이에요. 상태 좋아요. 전주시",
-   "price": 149900,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T00:39:23Z",
-   "url": "https://m.bunjang.co.kr/products/461061131",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T09:37:18Z",
    "url": "https://m.bunjang.co.kr/products/461100584",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }

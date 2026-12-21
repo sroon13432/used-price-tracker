@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 119,
- "kept": 35,
- "used_for_stats": 22,
- "excluded_new": 13,
+ "kept": 33,
+ "used_for_stats": 21,
+ "excluded_new": 12,
  "excluded_variant": 0,
- "dropped": 84,
+ "dropped": 86,
  "stats": {
   "count": 21,
-  "count_before_iqr": 22,
+  "count_before_iqr": 21,
   "median": 68000,
-  "mean": 73676,
+  "mean": 78057,
   "p25": 50000,
-  "p75": 85000,
+  "p75": 95000,
   "min": 40000,
-  "max": 150000
+  "max": 160000
  },
  "listings": [
+  {
+   "pid": 462331614,
+   "title": "맥선(맥스) MS-100 캠핑용, 휴대용 가스버너 판매",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:50:09Z",
+   "url": "https://m.bunjang.co.kr/products/462331614",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 444209215,
    "title": "[미사용 새상품] 썬터치 국민강염버너 4구 ST-DS1F 캠핑버너",
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-20T13:05:50Z",
    "url": "https://m.bunjang.co.kr/products/462926227",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462331614,
-   "title": "맥선(맥스) MS-100 캠핑용, 휴대용 가스버너 판매",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T19:27:10Z",
-   "url": "https://m.bunjang.co.kr/products/462331614",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -89,17 +89,6 @@
    "updated_at": "2026-12-14T10:03:50Z",
    "url": "https://m.bunjang.co.kr/products/360531183",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458145871,
-   "title": "소토 30주년 기념 캠핑 버너",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T21:03:29Z",
-   "url": "https://m.bunjang.co.kr/products/458145871",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -249,19 +238,6 @@
    "updated_at": "2026-09-14T14:20:24Z",
    "url": "https://m.bunjang.co.kr/products/348260019",
    "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 402643214,
-   "title": "데코라인 클래식 2구 휴대용 캠핑 가스버너 (레드)_미사용",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-09-13T06:54:32Z",
-   "url": "https://m.bunjang.co.kr/products/402643214",
-   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -436,5 +412,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:35:06+09:00"
+ "collected_at": "2026-12-22T06:31:27+09:00"
 }

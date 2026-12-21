@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "RTX 2080 SUPER": 17,
-  "RTX 2080 SUPER 8GB": 4
+  "RTX 2080 SUPER 8GB": 3
  },
- "fetched": 21,
+ "fetched": 20,
  "unique": 17,
  "kept": 10,
  "used_for_stats": 10,
@@ -18,14 +18,36 @@
  "stats": {
   "count": 10,
   "count_before_iqr": 10,
-  "median": 320000,
-  "mean": 315193,
+  "median": 325000,
+  "mean": 320193,
   "p25": 292196,
-  "p75": 335000,
+  "p75": 350000,
   "min": 230000,
   "max": 389000
  },
  "listings": [
+  {
+   "pid": 463339476,
+   "title": "RTX2080super",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T18:12:39Z",
+   "url": "https://m.bunjang.co.kr/products/463339476",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 374791422,
+   "title": "MSI 지포스 RTX 2080 SUPER OC D6 8GB 그래픽카드",
+   "price": 389000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:26:52Z",
+   "url": "https://m.bunjang.co.kr/products/374791422",
+   "favorites": 22,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462290615,
    "title": "MSI RTX 2080 Super TRIO D6 8GB",
@@ -55,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T02:44:22Z",
    "url": "https://m.bunjang.co.kr/products/459141080",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -67,28 +89,6 @@
    "updated_at": "2026-12-19T11:36:33Z",
    "url": "https://m.bunjang.co.kr/products/462556578",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460131049,
-   "title": "MSI RTX 2080 SUPER 8GB 그래픽카드",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:45:31Z",
-   "url": "https://m.bunjang.co.kr/products/460131049",
-   "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 374791422,
-   "title": "MSI 지포스 RTX 2080 SUPER OC D6 8GB 그래픽카드",
-   "price": 389000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T06:21:09Z",
-   "url": "https://m.bunjang.co.kr/products/374791422",
-   "favorites": 22,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-21T06:01:19+09:00"
+ "collected_at": "2026-12-22T06:03:13+09:00"
 }
