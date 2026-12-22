@@ -5,27 +5,49 @@
   "포커스라이트 스칼렛 2i2"
  ],
  "search_totals": {
-  "스칼렛 2i2": 23,
-  "포커스라이트 스칼렛 2i2": 10
+  "스칼렛 2i2": 24,
+  "포커스라이트 스칼렛 2i2": 9
  },
  "fetched": 33,
- "unique": 23,
- "kept": 7,
- "used_for_stats": 6,
+ "unique": 24,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 16,
+ "dropped": 18,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 165000,
-  "mean": 189667,
-  "p25": 140000,
-  "p75": 266000,
+  "count": 5,
+  "median": 160000,
+  "mean": 193600,
+  "p25": 110000,
+  "p75": 290000,
   "min": 110000,
-  "max": 290000
+  "max": 290000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 394341117,
+   "title": "포커스라이트 스칼렛 2i2 2세대",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:51:27Z",
+   "url": "https://m.bunjang.co.kr/products/394341117",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410537493,
+   "title": "포커스라이트 스칼렛 2i2 4세대",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:51:27Z",
+   "url": "https://m.bunjang.co.kr/products/410537493",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462126744,
    "title": "포커스라이트 스칼렛 2i2 3세대 오디오 인터페이스",
@@ -51,39 +73,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 410537493,
-   "title": "포커스라이트 스칼렛 2i2 4세대",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T05:45:07Z",
-   "url": "https://m.bunjang.co.kr/products/410537493",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 394341117,
-   "title": "포커스라이트 스칼렛 2i2 2세대",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T05:45:07Z",
-   "url": "https://m.bunjang.co.kr/products/394341117",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459583527,
-   "title": "스칼렛2i2 2세대 스튜디오 레코딩패키지 포커스라이트 스칼렛 2I2 2세대 레코딩 패키지",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T11:26:00Z",
-   "url": "https://m.bunjang.co.kr/products/459583527",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451358292,
    "title": "포커스라이트 스칼렛 2i2 3세대",
    "price": 160000,
@@ -106,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:22:02+09:00"
+ "collected_at": "2026-12-23T06:15:54+09:00"
 }

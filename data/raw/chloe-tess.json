@@ -8,22 +8,44 @@
  },
  "fetched": 30,
  "unique": 30,
- "kept": 18,
- "used_for_stats": 18,
+ "kept": 19,
+ "used_for_stats": 19,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 11,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 18,
-  "median": 470000,
-  "mean": 473529,
-  "p25": 355000,
-  "p75": 610000,
+  "count": 18,
+  "count_before_iqr": 19,
+  "median": 485000,
+  "mean": 491667,
+  "p25": 357500,
+  "p75": 622500,
   "min": 230000,
-  "max": 750000
+  "max": 800000
  },
  "listings": [
+  {
+   "pid": 342174130,
+   "title": "끌로에 라지 테스백",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:57:00Z",
+   "url": "https://m.bunjang.co.kr/products/342174130",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463357753,
+   "title": "끌로에 테스백 버건디 스몰",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T23:31:32Z",
+   "url": "https://m.bunjang.co.kr/products/463357753",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 451252516,
    "title": "끌로에 테스백 라이트블루 (택포)",
@@ -31,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T10:39:08Z",
    "url": "https://m.bunjang.co.kr/products/451252516",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -65,17 +87,6 @@
    "updated_at": "2026-12-14T22:53:13Z",
    "url": "https://m.bunjang.co.kr/products/417857931",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 342174130,
-   "title": "끌로에 라지 테스백",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T13:12:58Z",
-   "url": "https://m.bunjang.co.kr/products/342174130",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -119,7 +130,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T08:52:50Z",
    "url": "https://m.bunjang.co.kr/products/437228669",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -223,5 +234,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:36:09+09:00"
+ "collected_at": "2026-12-23T06:25:19+09:00"
 }

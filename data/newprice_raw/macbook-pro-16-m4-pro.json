@@ -1,29 +1,29 @@
 {
- "price": 5810300,
- "product": "APPLE 맥북프로16 M4프로 14코어 CPU, 20코어 GPU 블랙 [램48GB, SSD 512GB]",
- "malls": 9,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "맥북프로 16 M4 Pro",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C%2016%20M4%20Pro"
  ],
- "product_url": "https://mobile.enuri.com/catalog/129469737",
- "note": "일치 2건/중앙값 6,155,145원",
- "checked_at": "2026-12-22T06:55:00+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 2건/중앙값 5,590,525원",
+ "checked_at": "2026-12-23T07:03:32+09:00",
  "candidates": [
+  {
+   "name": "APPLE 맥북프로16 M4프로 14코어 CPU, 20코어 GPU 실버 [램24GB, SSD 512GB]",
+   "price": 5370750,
+   "offers": 1,
+   "sku": "129469709",
+   "url": "https://mobile.enuri.com/catalog/129469709"
+  },
   {
    "name": "APPLE 맥북프로16 M4프로 14코어 CPU, 20코어 GPU 블랙 [램48GB, SSD 512GB]",
    "price": 5810300,
    "offers": 9,
    "sku": "129469737",
    "url": "https://mobile.enuri.com/catalog/129469737"
-  },
-  {
-   "name": "APPLE 맥북프로16 M4프로 14코어 CPU, 20코어 GPU 실버 [램48GB, SSD 512GB]",
-   "price": 6499990,
-   "offers": 2,
-   "sku": "129469745",
-   "url": "https://mobile.enuri.com/catalog/129469745"
   }
  ]
 }

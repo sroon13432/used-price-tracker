@@ -6,38 +6,73 @@
   "인텔 14700K"
  ],
  "search_totals": {
-  "14700K": 157,
-  "i7 14700K": 34,
+  "14700K": 156,
+  "i7 14700K": 33,
   "인텔 14700K": 129
  },
- "fetched": 274,
- "unique": 153,
+ "fetched": 273,
+ "unique": 152,
  "kept": 14,
  "used_for_stats": 11,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 139,
+ "dropped": 138,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 465500,
-  "mean": 499209,
+  "mean": 498300,
   "p25": 430000,
   "p75": 600000,
-  "min": 414900,
+  "min": 410000,
   "max": 650000
  },
  "listings": [
+  {
+   "pid": 462883127,
+   "title": "인텔 코어 i7 14700KF CPU",
+   "price": 410000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T12:32:31Z",
+   "url": "https://m.bunjang.co.kr/products/462883127",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462482820,
    "title": "i7 14700kf + MSI B760M",
    "price": 465500,
    "status": "SELLING",
-   "updated_at": "2026-12-21T02:48:09Z",
+   "updated_at": "2026-12-22T12:02:55Z",
    "url": "https://m.bunjang.co.kr/products/462482820",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 462399178,
+   "title": "Intel Core i7 14700KF",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:41:38Z",
+   "url": "https://m.bunjang.co.kr/products/462399178",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458272545,
+   "title": "인텔 코어 i7-14700K 정품 미개봉 신품 인텍엔컴퍼니",
+   "price": 510700,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:36:50Z",
+   "url": "https://m.bunjang.co.kr/products/458272545",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 451805922,
@@ -73,41 +108,6 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 462883127,
-   "title": "인텔 코어 i7 14700KF CPU",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T23:22:04Z",
-   "url": "https://m.bunjang.co.kr/products/462883127",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462399178,
-   "title": "Intel Core i7 14700KF",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T03:17:01Z",
-   "url": "https://m.bunjang.co.kr/products/462399178",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458272545,
-   "title": "인텔 코어 i7-14700K 정품 미개봉 신품 인텍엔컴퍼니",
-   "price": 521300,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T01:47:20Z",
-   "url": "https://m.bunjang.co.kr/products/458272545",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 461082679,
@@ -194,5 +194,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:39:38+09:00"
+ "collected_at": "2026-12-23T05:33:26+09:00"
 }

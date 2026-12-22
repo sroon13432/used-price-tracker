@@ -10,30 +10,52 @@
  },
  "fetched": 212,
  "unique": 106,
- "kept": 13,
- "used_for_stats": 13,
+ "kept": 14,
+ "used_for_stats": 14,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 93,
+ "dropped": 92,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 14,
+  "count_before_iqr": 14,
   "median": 1100000,
-  "mean": 1113077,
+  "mean": 1119214,
   "p25": 1050000,
-  "p75": 1215000,
+  "p75": 1235000,
   "min": 870000,
-  "max": 1270000
+  "max": 1299000
  },
  "listings": [
   {
    "pid": 460976328,
    "title": "후지필름 xe4 27mm렌즈킷",
-   "price": 1200000,
+   "price": 1100000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T14:56:25Z",
+   "updated_at": "2026-12-22T14:44:12Z",
    "url": "https://m.bunjang.co.kr/products/460976328",
-   "favorites": 5,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458199400,
+   "title": "후지필름 X-E4 블랙 + XF 27mm f2.8",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:50:12Z",
+   "url": "https://m.bunjang.co.kr/products/458199400",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460652653,
+   "title": "후지필름 X-E4 블랙 카메라 + 렌즈",
+   "price": 1299000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:23:15Z",
+   "url": "https://m.bunjang.co.kr/products/460652653",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -44,18 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T12:27:21Z",
    "url": "https://m.bunjang.co.kr/products/448772593",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458199400,
-   "title": "후지필름 X-E4 블랙 + XF 27mm f2.8",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T03:52:17Z",
-   "url": "https://m.bunjang.co.kr/products/458199400",
-   "favorites": 14,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T02:45:54Z",
    "url": "https://m.bunjang.co.kr/products/460989317",
-   "favorites": 6,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -91,7 +102,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T13:28:24Z",
    "url": "https://m.bunjang.co.kr/products/459617232",
-   "favorites": 9,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -176,5 +187,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "collected_at": "2026-12-23T05:57:02+09:00"
 }

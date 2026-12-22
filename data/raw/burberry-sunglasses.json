@@ -4,21 +4,21 @@
   "버버리 선글라스"
  ],
  "search_totals": {
-  "버버리 선글라스": 86
+  "버버리 선글라스": 87
  },
- "fetched": 86,
- "unique": 85,
- "kept": 73,
- "used_for_stats": 46,
+ "fetched": 87,
+ "unique": 86,
+ "kept": 74,
+ "used_for_stats": 47,
  "excluded_new": 27,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 46,
-  "count_before_iqr": 46,
+  "count": 47,
+  "count_before_iqr": 47,
   "median": 150000,
-  "mean": 153646,
-  "p25": 99750,
+  "mean": 152504,
+  "p25": 100000,
   "p75": 210000,
   "min": 70000,
   "max": 280000
@@ -29,9 +29,20 @@
    "title": "[OS] 버버리 메탈로고 스퀘어 보잉 선글라스 실버 판매합니다",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T16:49:26Z",
+   "updated_at": "2026-12-22T11:10:39Z",
    "url": "https://m.bunjang.co.kr/products/411094402",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463428120,
+   "title": "버버리 B4001 오버사이즈 스퀘어 아세테이트 선글라스 AC9BB71T",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T05:41:23Z",
+   "url": "https://m.bunjang.co.kr/products/463428120",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -194,20 +205,20 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T11:02:32Z",
    "url": "https://m.bunjang.co.kr/products/453198985",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 455708172,
+   "pid": 455708044,
    "title": "버버리 선글라스",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-01T01:52:22Z",
-   "url": "https://m.bunjang.co.kr/products/455708172",
-   "favorites": 4,
+   "updated_at": "2026-12-01T01:51:34Z",
+   "url": "https://m.bunjang.co.kr/products/455708044",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -888,5 +899,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:26:44+09:00"
+ "collected_at": "2026-12-23T06:20:36+09:00"
 }

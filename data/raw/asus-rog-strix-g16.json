@@ -5,23 +5,38 @@
   "ROG 스트릭스 G16"
  ],
  "search_totals": {
-  "ASUS ROG 스트릭스 G16": 2,
-  "ROG 스트릭스 G16": 2
+  "ASUS ROG 스트릭스 G16": 3,
+  "ROG 스트릭스 G16": 3
  },
- "fetched": 4,
- "unique": 2,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 6,
+ "unique": 3,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 1499900,
+  "mean": 1499900,
+  "p25": 1499900,
+  "p75": 1499900,
+  "min": 1499900,
+  "max": 1499900,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "listings": [
+  {
+   "pid": 463597811,
+   "title": "게이밍 노트북 ASUS ROG 스트릭스 G16 G614JVR i9-14900HX/16G/RTX4060",
+   "price": 1499900,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:51:17Z",
+   "url": "https://m.bunjang.co.kr/products/463597811",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-23T05:57:02+09:00"
 }

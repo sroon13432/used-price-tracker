@@ -5,27 +5,40 @@
   "나이키 에어 허라치"
  ],
  "search_totals": {
-  "에어 허라치": 64,
-  "나이키 에어 허라치": 63
+  "에어 허라치": 63,
+  "나이키 에어 허라치": 62
  },
- "fetched": 127,
- "unique": 64,
- "kept": 28,
- "used_for_stats": 21,
+ "fetched": 125,
+ "unique": 63,
+ "kept": 27,
+ "used_for_stats": 20,
  "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 36,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 21,
+  "count": 20,
+  "count_before_iqr": 20,
   "median": 89000,
-  "mean": 87857,
-  "p25": 65000,
-  "p75": 103500,
+  "mean": 89250,
+  "p25": 71250,
+  "p75": 104250,
   "min": 45000,
   "max": 145000
  },
  "listings": [
+  {
+   "pid": 394448859,
+   "title": "(새상품 290) 나이키 에어 플라이트 허라치 (285 추천)",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T14:10:33Z",
+   "url": "https://m.bunjang.co.kr/products/394448859",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 456805236,
    "title": "나이키 에어 허라취 허라치 화이트 230 235 (새상품급)",
@@ -47,30 +60,6 @@
    "updated_at": "2026-12-17T11:52:58Z",
    "url": "https://m.bunjang.co.kr/products/297197602",
    "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 394448859,
-   "title": "(새상품 290) 나이키 에어 플라이트 허라치 (285 추천)",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T11:26:43Z",
-   "url": "https://m.bunjang.co.kr/products/394448859",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451385142,
-   "title": "나이키 에어 허라치 남성 블랙 260 (사용감 제로)",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T18:01:45Z",
-   "url": "https://m.bunjang.co.kr/products/451385142",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -351,5 +340,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:40:51+09:00"
+ "collected_at": "2026-12-23T06:34:46+09:00"
 }

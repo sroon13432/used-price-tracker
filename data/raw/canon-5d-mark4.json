@@ -10,22 +10,35 @@
  },
  "fetched": 78,
  "unique": 73,
- "kept": 30,
- "used_for_stats": 30,
+ "kept": 31,
+ "used_for_stats": 31,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 43,
+ "dropped": 42,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 30,
-  "median": 1330000,
-  "mean": 1289517,
-  "p25": 1110000,
-  "p75": 1475000,
+  "count": 30,
+  "count_before_iqr": 31,
+  "median": 1315000,
+  "mean": 1289867,
+  "p25": 1115000,
+  "p75": 1462500,
   "min": 849000,
   "max": 1800000
  },
  "listings": [
+  {
+   "pid": 335189576,
+   "title": "캐논 5dmark4 오막포 바디 풀박 양도",
+   "price": 1180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T05:55:10Z",
+   "url": "https://m.bunjang.co.kr/products/335189576",
+   "favorites": 17,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 463297417,
    "title": "캐논 5d mark4 오막포 바디 풀박스 판매합니다",
@@ -37,19 +50,6 @@
    "tags": [
     "풀박스",
     "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 335189576,
-   "title": "캐논 5dmark4 오막포 바디 풀박 양도",
-   "price": 1180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T07:35:35Z",
-   "url": "https://m.bunjang.co.kr/products/335189576",
-   "favorites": 17,
-   "tags": [
-    "풀박스"
    ],
    "condition": "중고"
   },
@@ -82,7 +82,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T12:10:15Z",
    "url": "https://m.bunjang.co.kr/products/459056167",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -142,6 +142,17 @@
    "condition": "중고"
   },
   {
+   "pid": 459323366,
+   "title": "캐논 EOS 5D Mark IV 오막포 바디 + 쩜팔 렌즈 팝니다",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T12:32:57Z",
+   "url": "https://m.bunjang.co.kr/products/459323366",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 238397963,
    "title": "캐논 dslr 5d mark4",
    "price": 1500000,
@@ -170,7 +181,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T04:25:33Z",
    "url": "https://m.bunjang.co.kr/products/342765163",
-   "favorites": 30,
+   "favorites": 31,
    "tags": [],
    "condition": "중고"
   },
@@ -225,7 +236,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-11T02:30:24Z",
    "url": "https://m.bunjang.co.kr/products/447626824",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -367,5 +378,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "collected_at": "2026-12-23T05:57:02+09:00"
 }

@@ -6,28 +6,39 @@
   "지포스 5090"
  ],
  "search_totals": {
-  "RTX 5090": 286,
-  "5090 그래픽카드": 32,
+  "RTX 5090": 289,
+  "5090 그래픽카드": 39,
   "지포스 5090": 13
  },
- "fetched": 154,
+ "fetched": 161,
  "unique": 118,
- "kept": 53,
- "used_for_stats": 50,
+ "kept": 51,
+ "used_for_stats": 48,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 65,
+ "dropped": 67,
  "stats": {
-  "count": 45,
-  "count_before_iqr": 50,
+  "count": 43,
+  "count_before_iqr": 48,
   "median": 7850000,
-  "mean": 8072778,
-  "p25": 7695000,
-  "p75": 8415000,
+  "mean": 8062558,
+  "p25": 7685000,
+  "p75": 8355000,
   "min": 7535000,
   "max": 9000000
  },
  "listings": [
+  {
+   "pid": 463611628,
+   "title": "그래픽카드 5090",
+   "price": 8000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T17:03:38Z",
+   "url": "https://m.bunjang.co.kr/products/463611628",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 448159336,
    "title": "기가바이트 지포스 RTX 5090 WINDFORCE OC 32G 그래픽카드",
@@ -539,45 +550,12 @@
    "condition": "중고"
   },
   {
-   "pid": 410339399,
-   "title": "7900X3D/a620/RTX5090/1TB",
-   "price": 8105000,
-   "status": "SELLING",
-   "updated_at": "2026-05-26T03:03:51Z",
-   "url": "https://m.bunjang.co.kr/products/410339399",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 410337194,
    "title": "7900X3D/a620/RTX5090/512GB",
    "price": 8105000,
    "status": "SELLING",
    "updated_at": "2026-05-26T02:47:38Z",
    "url": "https://m.bunjang.co.kr/products/410337194",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410158919,
-   "title": "9950X3D/a620/RTX5090/1TB",
-   "price": 8655000,
-   "status": "SELLING",
-   "updated_at": "2026-05-25T04:21:37Z",
-   "url": "https://m.bunjang.co.kr/products/410158919",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 409600732,
-   "title": "14500/h810/RTX5090/1TB",
-   "price": 7825000,
-   "status": "SELLING",
-   "updated_at": "2026-05-22T09:07:37Z",
-   "url": "https://m.bunjang.co.kr/products/409600732",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -618,5 +596,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-22T05:39:38+09:00"
+ "collected_at": "2026-12-23T05:33:26+09:00"
 }

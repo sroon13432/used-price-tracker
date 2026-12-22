@@ -8,41 +8,52 @@
  },
  "fetched": 120,
  "unique": 119,
- "kept": 28,
- "used_for_stats": 26,
+ "kept": 29,
+ "used_for_stats": 27,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 91,
+ "dropped": 90,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 26,
-  "median": 730000,
-  "mean": 661600,
-  "p25": 560000,
-  "p75": 752500,
-  "min": 280000,
+  "count": 27,
+  "count_before_iqr": 27,
+  "median": 700000,
+  "mean": 627963,
+  "p25": 500000,
+  "p75": 750000,
+  "min": 170000,
   "max": 800000
  },
  "listings": [
+  {
+   "pid": 463622482,
+   "title": "에르메스 H벨트 34사이즈",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T19:58:29Z",
+   "url": "https://m.bunjang.co.kr/products/463622482",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 308765986,
+   "title": "에르메스벨트 여성용 가죽리본묶기 가죽벨트",
+   "price": 255000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T16:43:09Z",
+   "url": "https://m.bunjang.co.kr/products/308765986",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447486078,
    "title": "에르메스 H 버클 벨트 브라운 실버",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T15:05:02Z",
+   "updated_at": "2026-12-22T15:30:10Z",
    "url": "https://m.bunjang.co.kr/products/447486078",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 224095873,
-   "title": "에르메스 샹달 셰인 금장벨트,  명품감정서 포함",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:42:45Z",
-   "url": "https://m.bunjang.co.kr/products/224095873",
-   "favorites": 51,
    "tags": [],
    "condition": "중고"
   },
@@ -51,7 +62,7 @@
    "title": "에르메스 켈리 포켓 벨트(새상품)",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T06:57:44Z",
+   "updated_at": "2026-12-22T01:52:22Z",
    "url": "https://m.bunjang.co.kr/products/460943061",
    "favorites": 2,
    "tags": [
@@ -62,7 +73,7 @@
   {
    "pid": 462173449,
    "title": "에르메스 H 벨트 블랙/블루 양면 95 정품",
-   "price": 480000,
+   "price": 470000,
    "status": "SELLING",
    "updated_at": "2026-12-21T03:23:32Z",
    "url": "https://m.bunjang.co.kr/products/462173449",
@@ -156,7 +167,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T08:39:43Z",
    "url": "https://m.bunjang.co.kr/products/459898203",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -337,5 +348,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:12:37+09:00"
+ "collected_at": "2026-12-23T06:06:28+09:00"
 }

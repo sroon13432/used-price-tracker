@@ -5,24 +5,24 @@
   "롱샴 르 플리아지"
  ],
  "search_totals": {
-  "롱샴": 999,
+  "롱샴": 1007,
   "롱샴 르 플리아지": 1
  },
  "fetched": 121,
- "unique": 120,
- "kept": 42,
- "used_for_stats": 35,
- "excluded_new": 7,
+ "unique": 121,
+ "kept": 38,
+ "used_for_stats": 28,
+ "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 78,
+ "dropped": 83,
  "stats": {
-  "count": 35,
-  "count_before_iqr": 35,
+  "count": 28,
+  "count_before_iqr": 28,
   "median": 85000,
-  "mean": 98929,
-  "p25": 55000,
-  "p75": 132000,
-  "min": 40000,
+  "mean": 101116,
+  "p25": 59250,
+  "p75": 149750,
+  "min": 50000,
   "max": 200000
  },
  "listings": [
@@ -31,33 +31,309 @@
    "title": "(정품)롱샴 르 플리아쥬 가방 미니 S M 사이즈",
    "price": 69000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T20:00:00Z",
+   "updated_at": "2026-12-22T20:00:00Z",
    "url": "https://m.bunjang.co.kr/products/447940049",
-   "favorites": 56,
+   "favorites": 60,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 446516357,
-   "title": "롱샴 르 플리아쥬 그린 백팩 브라운 M 새상품 미사용 무료배송 데일리가방 출근가방",
-   "price": 89000,
+   "pid": 431651115,
+   "title": "앤틱프랑스접시 프렌치접시 떼르드페 떼흐드페 앤틱접시 빈티지접시 롱샹 롱샴 라운드접시 플레이트",
+   "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T15:38:36Z",
-   "url": "https://m.bunjang.co.kr/products/446516357",
-   "favorites": 45,
+   "updated_at": "2026-12-22T16:41:33Z",
+   "url": "https://m.bunjang.co.kr/products/431651115",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459010524,
+   "title": "롱샴 르 플리아쥬 미니백 시티 레더",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:20:53Z",
+   "url": "https://m.bunjang.co.kr/products/459010524",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404720896,
+   "title": "롱샴 백팩 화이트   나일론 소가죽 스몰 사이즈 여성",
+   "price": 138000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T14:39:23Z",
+   "url": "https://m.bunjang.co.kr/products/404720896",
+   "favorites": 41,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453436251,
+   "title": "롱샴미니-크로스",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T12:17:55Z",
+   "url": "https://m.bunjang.co.kr/products/453436251",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453413546,
+   "title": "롱샴백팩-그레이",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T12:17:54Z",
+   "url": "https://m.bunjang.co.kr/products/453413546",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419723586,
+   "title": "롱샴 네오플라네뜨 라피아백 말 패턴 브라운 미니",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T10:55:36Z",
+   "url": "https://m.bunjang.co.kr/products/419723586",
+   "favorites": 27,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428330316,
+   "title": "롱샴 미니",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:42:52Z",
+   "url": "https://m.bunjang.co.kr/products/428330316",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456886159,
+   "title": "롱샴네트백미니",
+   "price": 51500,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:07:03Z",
+   "url": "https://m.bunjang.co.kr/products/456886159",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463475620,
+   "title": "롱샴   르플리아주 라지 숄더",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T08:45:45Z",
+   "url": "https://m.bunjang.co.kr/products/463475620",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 289883354,
+   "title": "[미사용] 여성 미니백 롱샴 르 플리아쥬 오리지널 페이퍼",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T08:01:49Z",
+   "url": "https://m.bunjang.co.kr/products/289883354",
+   "favorites": 122,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 455744853,
-   "title": "롱샴 르 플리아쥬 넥스트탑 핸드백무료배송 롱샴 르 플리아쥬XS 엑스트라 가죽 그레이 숄더스트랩 더스트백 포함",
-   "price": 130000,
+   "pid": 402977585,
+   "title": "새싱품)롱샴 르 플리아쥬 네오 스몰 블랙 도트백",
+   "price": 149000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T15:38:36Z",
-   "url": "https://m.bunjang.co.kr/products/455744853",
-   "favorites": 17,
+   "updated_at": "2026-12-22T07:18:03Z",
+   "url": "https://m.bunjang.co.kr/products/402977585",
+   "favorites": 48,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433734406,
+   "title": "새제품)롱샴 르 플리아쥬 백팩 M 블랙",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T07:18:00Z",
+   "url": "https://m.bunjang.co.kr/products/433734406",
+   "favorites": 20,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 433738405,
+   "title": "새제품)롱샴 르 플리아쥬 도트백 브라운S",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T07:17:43Z",
+   "url": "https://m.bunjang.co.kr/products/433738405",
+   "favorites": 18,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 433738088,
+   "title": "새제품)롱샴 르 플리아쥬 도트백S",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T07:17:33Z",
+   "url": "https://m.bunjang.co.kr/products/433738088",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 450923197,
+   "title": "롱샴르플리아쥬그린트래블백",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T07:17:27Z",
+   "url": "https://m.bunjang.co.kr/products/450923197",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463450437,
+   "title": "Longchamp 롱샴 미니백",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T07:10:58Z",
+   "url": "https://m.bunjang.co.kr/products/463450437",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 405391177,
+   "title": "롱샴 르 플리아쥬 페이퍼 + 스트랩",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:06:52Z",
+   "url": "https://m.bunjang.co.kr/products/405391177",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440471617,
+   "title": "당일배송   롱샴 르 플리아쥬 에너지 탑 핸들백 블랙",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:57:05Z",
+   "url": "https://m.bunjang.co.kr/products/440471617",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440243430,
+   "title": "롱샴 송치 미니백",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:35:43Z",
+   "url": "https://m.bunjang.co.kr/products/440243430",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459031568,
+   "title": "롱샴일괄",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:03:37Z",
+   "url": "https://m.bunjang.co.kr/products/459031568",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443322060,
+   "title": "롱샴 르플리아쥬 오리지날 라지",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:59:13Z",
+   "url": "https://m.bunjang.co.kr/products/443322060",
+   "favorites": 49,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 386552914,
+   "title": "[새상품/100%정품]롱샴 르플리아쥬 오리지널, 그린 미니백 스트랩증정",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:53:07Z",
+   "url": "https://m.bunjang.co.kr/products/386552914",
+   "favorites": 138,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 394894659,
+   "title": "[새상품/바배/100%정품]롱샴 르플리아쥬 오리지널, 그린 S 탑 핸들백",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:52:59Z",
+   "url": "https://m.bunjang.co.kr/products/394894659",
+   "favorites": 67,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 390400405,
+   "title": "[새상품/바배/100%정품] 롱샴 르 플리아쥬 오리지널, 그린 M 백팩",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:52:52Z",
+   "url": "https://m.bunjang.co.kr/products/390400405",
+   "favorites": 146,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 355987354,
+   "title": "롱샴가죽복주머니가방",
+   "price": 154740,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T23:23:21Z",
+   "url": "https://m.bunjang.co.kr/products/355987354",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381858181,
+   "title": "(정품) 롱샴 르 플리아쥬 가방 판매",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T23:05:00Z",
+   "url": "https://m.bunjang.co.kr/products/381858181",
+   "favorites": 988,
    "tags": [],
    "condition": "중고"
   },
@@ -75,118 +351,17 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 346816243,
-   "title": "롱샴 미니백",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:09:06Z",
-   "url": "https://m.bunjang.co.kr/products/346816243",
-   "favorites": 96,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440243430,
-   "title": "롱샴 송치 미니백",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T14:03:49Z",
-   "url": "https://m.bunjang.co.kr/products/440243430",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463292439,
    "title": "(정품, 새상품)롱샴 르 플리아쥬 미니 블랙 스트랩, 이너백 포함",
    "price": 117000,
    "status": "SELLING",
    "updated_at": "2026-12-21T13:46:50Z",
    "url": "https://m.bunjang.co.kr/products/463292439",
-   "favorites": 0,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 289883354,
-   "title": "[미사용] 여성 미니백 롱샴 르 플리아쥬 오리지널 페이퍼",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T12:17:50Z",
-   "url": "https://m.bunjang.co.kr/products/289883354",
-   "favorites": 122,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 381858181,
-   "title": "(정품) 롱샴 르 플리아쥬 가방 판매",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:05:00Z",
-   "url": "https://m.bunjang.co.kr/products/381858181",
-   "favorites": 988,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425141642,
-   "title": "롱샴 라인 반팔 카라티",
-   "price": 44000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:01:29Z",
-   "url": "https://m.bunjang.co.kr/products/425141642",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453436251,
-   "title": "롱샴미니-크로스",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:56:34Z",
-   "url": "https://m.bunjang.co.kr/products/453436251",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453413546,
-   "title": "롱샴백팩-그레이",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:56:32Z",
-   "url": "https://m.bunjang.co.kr/products/453413546",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453584513,
-   "title": "롱샴 가방",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:47:47Z",
-   "url": "https://m.bunjang.co.kr/products/453584513",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436498100,
-   "title": "롱샴가방 미듐",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:47:47Z",
-   "url": "https://m.bunjang.co.kr/products/436498100",
-   "favorites": 33,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 463199138,
@@ -196,131 +371,6 @@
    "updated_at": "2026-12-21T08:52:35Z",
    "url": "https://m.bunjang.co.kr/products/463199138",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 390400405,
-   "title": "[새상품/바배/100%정품] 롱샴 르 플리아쥬 오리지널, 그린 M 백팩",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T07:06:08Z",
-   "url": "https://m.bunjang.co.kr/products/390400405",
-   "favorites": 146,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 394894659,
-   "title": "[새상품/바배/100%정품]롱샴 르플리아쥬 오리지널, 그린 S 탑 핸들백",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T07:06:00Z",
-   "url": "https://m.bunjang.co.kr/products/394894659",
-   "favorites": 67,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 440471617,
-   "title": "당일배송   롱샴 르 플리아쥬 에너지 탑 핸들백 블랙",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:54:54Z",
-   "url": "https://m.bunjang.co.kr/products/440471617",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404721899,
-   "title": "롱샴 백팩 진그레이  나일론 소가죽 스몰 사이즈 여성",
-   "price": 132000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:36:11Z",
-   "url": "https://m.bunjang.co.kr/products/404721899",
-   "favorites": 73,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 320713203,
-   "title": "롱샴가방",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:09:54Z",
-   "url": "https://m.bunjang.co.kr/products/320713203",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459564642,
-   "title": "롱샴 르 플리아쥬 미니백 블랙",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:45:16Z",
-   "url": "https://m.bunjang.co.kr/products/459564642",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419723586,
-   "title": "롱샴 네오플라네뜨 라피아백 말 패턴 브라운 미니",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:39:11Z",
-   "url": "https://m.bunjang.co.kr/products/419723586",
-   "favorites": 27,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457946022,
-   "title": "롱샴 르플리아쥬 백팩",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:14:22Z",
-   "url": "https://m.bunjang.co.kr/products/457946022",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459031568,
-   "title": "롱샴일괄",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T02:03:28Z",
-   "url": "https://m.bunjang.co.kr/products/459031568",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444213694,
-   "title": "롱샴 미니백 핑크",
-   "price": 40500,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T22:46:07Z",
-   "url": "https://m.bunjang.co.kr/products/444213694",
-   "favorites": 30,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459838406,
-   "title": "롱샴 르플리아쥬M브라운",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:36:50Z",
-   "url": "https://m.bunjang.co.kr/products/459838406",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -344,7 +394,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T02:33:19Z",
    "url": "https://m.bunjang.co.kr/products/434097402",
-   "favorites": 49,
+   "favorites": 50,
    "tags": [],
    "condition": "중고"
   },
@@ -404,72 +454,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459863844,
-   "title": "롱샴 르 플리아쥬 가방",
-   "price": 74000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T02:13:53Z",
-   "url": "https://m.bunjang.co.kr/products/459863844",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459345472,
-   "title": "롱샴 여행용 가먼트 슈트가방",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T13:34:25Z",
-   "url": "https://m.bunjang.co.kr/products/459345472",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459297163,
-   "title": "롱샴 플립 백팩 네이비",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T11:18:54Z",
-   "url": "https://m.bunjang.co.kr/products/459297163",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459241949,
-   "title": "롱샴 르 플리아쥬 오리지널 M 백팩",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:11:26Z",
-   "url": "https://m.bunjang.co.kr/products/459241949",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458963252,
-   "title": "롱샴 플립 백팩 핑크",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T09:15:06Z",
-   "url": "https://m.bunjang.co.kr/products/458963252",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458534466,
-   "title": "롱샴 플립백팩",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:35:50Z",
-   "url": "https://m.bunjang.co.kr/products/458534466",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 376562647,
    "title": "롱샴 르플리아쥬   스몰, 미니백 2가지",
    "price": 190000,
@@ -479,29 +463,7 @@
    "favorites": 17,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 450373889,
-   "title": "Longchamp 롱샴 레더 브리프케이스 보스턴백 <213>",
-   "price": 138000,
-   "status": "SELLING",
-   "updated_at": "2026-11-18T14:43:36Z",
-   "url": "https://m.bunjang.co.kr/products/450373889",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450371901,
-   "title": "Longchamp 롱샴 르 플리아쥬 백팩 레드 <214>",
-   "price": 58000,
-   "status": "SELLING",
-   "updated_at": "2026-11-18T14:35:40Z",
-   "url": "https://m.bunjang.co.kr/products/450371901",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:12:37+09:00"
+ "collected_at": "2026-12-23T06:06:28+09:00"
 }

@@ -1,15 +1,15 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 172800,
+ "product": "DJI 네오 [일반]",
+ "malls": 6,
+ "kind": "가격비교 최저가",
  "query": "DJI 네오",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=DJI%20%EB%84%A4%EC%98%A4"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 3건/중앙값 27,900원",
- "checked_at": "2026-12-22T07:18:30+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/128414073",
+ "note": "이상치 3건 제외 일치 5건/중앙값 35,000원",
+ "checked_at": "2026-12-23T07:27:11+09:00",
  "candidates": [
   {
    "name": "DJI 네오 프로펠러 가드",
@@ -31,6 +31,20 @@
    "offers": 1,
    "sku": "143528690",
    "url": "https://mobile.enuri.com/catalog/143528690"
+  },
+  {
+   "name": "DJI 네오 [일반]",
+   "price": 172800,
+   "offers": 6,
+   "sku": "128414073",
+   "url": "https://mobile.enuri.com/catalog/128414073"
+  },
+  {
+   "name": "DJI 네오2 [기체단품]",
+   "price": 255690,
+   "offers": 56,
+   "sku": "139731313",
+   "url": "https://mobile.enuri.com/catalog/139731313"
   }
  ]
 }

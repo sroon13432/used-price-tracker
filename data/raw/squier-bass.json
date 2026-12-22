@@ -4,34 +4,56 @@
   "스콰이어 베이스"
  ],
  "search_totals": {
-  "스콰이어 베이스": 28
+  "스콰이어 베이스": 29
  },
- "fetched": 28,
- "unique": 28,
- "kept": 16,
- "used_for_stats": 16,
+ "fetched": 29,
+ "unique": 29,
+ "kept": 17,
+ "used_for_stats": 17,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 315000,
-  "mean": 337938,
-  "p25": 273500,
+  "count": 17,
+  "count_before_iqr": 17,
+  "median": 300000,
+  "mean": 337471,
+  "p25": 292000,
   "p75": 440000,
   "min": 200000,
   "max": 463000
  },
  "listings": [
   {
-   "pid": 463329503,
-   "title": "스콰이어 프레시전 PJ베이스",
-   "price": 270000,
+   "pid": 463614568,
+   "title": "스콰이어 재즈베이스 블루",
+   "price": 300000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T16:16:26Z",
-   "url": "https://m.bunjang.co.kr/products/463329503",
+   "updated_at": "2026-12-22T17:43:47Z",
+   "url": "https://m.bunjang.co.kr/products/463614568",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463614431,
+   "title": "스콰이어 재즈베이스 핑크",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T17:41:57Z",
+   "url": "https://m.bunjang.co.kr/products/463614431",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462551466,
+   "title": "펜더 스콰이어 어피니티 베이스기타 P Jazz",
+   "price": 284000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:21:57Z",
+   "url": "https://m.bunjang.co.kr/products/462551466",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -42,17 +64,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T12:32:50Z",
    "url": "https://m.bunjang.co.kr/products/445509261",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462551466,
-   "title": "펜더 스콰이어 어피니티 베이스기타 P Jazz",
-   "price": 284000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T11:22:27Z",
-   "url": "https://m.bunjang.co.kr/products/462551466",
    "favorites": 7,
    "tags": [],
    "condition": "중고"
@@ -88,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T09:25:49Z",
    "url": "https://m.bunjang.co.kr/products/458305779",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -205,5 +216,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:31:27+09:00"
+ "collected_at": "2026-12-23T06:25:19+09:00"
 }

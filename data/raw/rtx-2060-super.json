@@ -7,38 +7,27 @@
  ],
  "search_totals": {
   "RTX 2060 SUPER": 18,
-  "2060 슈퍼": 3,
+  "2060 슈퍼": 2,
   "2060super": 24
  },
- "fetched": 45,
- "unique": 27,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 44,
+ "unique": 26,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 20,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 249000,
-  "mean": 234857,
-  "p25": 200000,
-  "p75": 250000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 249500,
+  "mean": 240667,
+  "p25": 222500,
+  "p75": 253750,
   "min": 200000,
   "max": 265000
  },
  "listings": [
-  {
-   "pid": 463152059,
-   "title": "이엠텍 그래픽카드 gtx 2060 슈퍼",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:57:54Z",
-   "url": "https://m.bunjang.co.kr/products/463152059",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 439882654,
    "title": "nvidia rtx 2060 super",
@@ -46,7 +35,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T05:47:06Z",
    "url": "https://m.bunjang.co.kr/products/439882654",
-   "favorites": 22,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -108,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:39:38+09:00"
+ "collected_at": "2026-12-23T05:33:26+09:00"
 }

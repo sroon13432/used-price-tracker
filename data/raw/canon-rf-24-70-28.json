@@ -5,25 +5,25 @@
   "캐논 RF 24-70mm F2.8 L"
  ],
  "search_totals": {
-  "캐논 RF 24-70 2.8": 10,
-  "캐논 RF 24-70mm F2.8 L": 7
+  "캐논 RF 24-70 2.8": 11,
+  "캐논 RF 24-70mm F2.8 L": 8
  },
- "fetched": 17,
- "unique": 10,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 19,
+ "unique": 11,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 5,
+  "count": 6,
+  "count_before_iqr": 6,
   "median": 2200000,
-  "mean": 2274000,
-  "p25": 2200000,
-  "p75": 2470000,
-  "min": 2200000,
-  "max": 2470000,
-  "small_sample": true
+  "mean": 2228333,
+  "p25": 2150000,
+  "p75": 2342500,
+  "min": 2000000,
+  "max": 2470000
  },
  "listings": [
   {
@@ -31,9 +31,9 @@
    "title": "캐논 RF 24-70mm F2.8 L IS USM 렌즈",
    "price": 2200000,
    "status": "SELLING",
-   "updated_at": "2026-12-16T23:56:00Z",
+   "updated_at": "2026-12-22T08:39:13Z",
    "url": "https://m.bunjang.co.kr/products/460869872",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -60,6 +60,17 @@
    "condition": "중고"
   },
   {
+   "pid": 445724792,
+   "title": "캐논 RF 24-70mm F2.8 L IS USM 렌즈",
+   "price": 2000000,
+   "status": "SELLING",
+   "updated_at": "2026-11-04T07:10:45Z",
+   "url": "https://m.bunjang.co.kr/products/445724792",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 437966825,
    "title": "캐논 EOS R5 RF 24-70mm F2.8 L IS USM",
    "price": 2200000,
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:07:55+09:00"
+ "collected_at": "2026-12-23T06:01:45+09:00"
 }

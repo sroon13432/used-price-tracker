@@ -5,35 +5,35 @@
   "애플 TV 4K"
  ],
  "search_totals": {
-  "애플 TV": 22,
-  "애플 TV 4K": 7
+  "애플 TV": 21,
+  "애플 TV 4K": 6
  },
- "fetched": 29,
- "unique": 22,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 27,
+ "unique": 21,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
   "count": 5,
-  "count_before_iqr": 6,
   "median": 150000,
-  "mean": 134000,
-  "p25": 110000,
-  "p75": 150000,
+  "mean": 164600,
+  "p25": 75000,
+  "p75": 298000,
   "min": 75000,
-  "max": 150000
+  "max": 298000,
+  "small_sample": true
  },
  "listings": [
   {
-   "pid": 463315885,
-   "title": "애플TV 4K 3세대 128gb 이더넷",
-   "price": 298000,
+   "pid": 451028358,
+   "title": "Apple TV 4K 애플티비 2세대 32GB A2169 15만에 팝니다",
+   "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T15:04:40Z",
-   "url": "https://m.bunjang.co.kr/products/463315885",
-   "favorites": 0,
+   "updated_at": "2026-12-22T00:53:03Z",
+   "url": "https://m.bunjang.co.kr/products/451028358",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -42,20 +42,20 @@
    "title": "애플 TV 4K 2세대 32g",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T10:11:47Z",
+   "updated_at": "2026-12-22T00:18:40Z",
    "url": "https://m.bunjang.co.kr/products/444414358",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 451028358,
-   "title": "Apple TV 4K 애플티비 2세대 32GB A2169 15만에 팝니다",
-   "price": 150000,
+   "pid": 463315885,
+   "title": "애플TV 4K 3세대 128gb 이더넷",
+   "price": 298000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T23:37:48Z",
-   "url": "https://m.bunjang.co.kr/products/451028358",
-   "favorites": 4,
+   "updated_at": "2026-12-21T15:04:40Z",
+   "url": "https://m.bunjang.co.kr/products/463315885",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -71,17 +71,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461923703,
-   "title": "애플 TV 4K 32GB 2세대 판매합니다.",
-   "price": 145000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T15:01:17Z",
-   "url": "https://m.bunjang.co.kr/products/461923703",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 450396751,
@@ -109,5 +98,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:40:51+09:00"
+ "collected_at": "2026-12-23T06:30:02+09:00"
 }

@@ -5,33 +5,55 @@
   "마샬 스탠모어 3"
  ],
  "search_totals": {
-  "마샬 스탠모어3": 20,
-  "마샬 스탠모어 3": 18
+  "마샬 스탠모어3": 22,
+  "마샬 스탠모어 3": 20
  },
- "fetched": 38,
- "unique": 20,
- "kept": 17,
- "used_for_stats": 10,
+ "fetched": 42,
+ "unique": 22,
+ "kept": 19,
+ "used_for_stats": 12,
  "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
+  "count": 11,
+  "count_before_iqr": 12,
   "median": 400000,
-  "mean": 422900,
-  "p25": 395000,
-  "p75": 460000,
+  "mean": 412909,
+  "p25": 400000,
+  "p75": 450000,
   "min": 349000,
-  "max": 540000
+  "max": 490000
  },
  "listings": [
+  {
+   "pid": 463550008,
+   "title": "스탠모어 3 마샬 스피커",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T12:53:33Z",
+   "url": "https://m.bunjang.co.kr/products/463550008",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463453867,
+   "title": "마샬 스탠모어 3 블루투스 스피커",
+   "price": 453000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T07:24:46Z",
+   "url": "https://m.bunjang.co.kr/products/463453867",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456429520,
    "title": "마샬 미개봉 스탠모어 3 크림",
    "price": 380000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T06:12:06Z",
+   "updated_at": "2026-12-22T01:17:38Z",
    "url": "https://m.bunjang.co.kr/products/456429520",
    "favorites": 13,
    "tags": [
@@ -44,7 +66,7 @@
    "title": "마샬 스탠모어3 스탠드 포함",
    "price": 490000,
    "status": "SELLING",
-   "updated_at": "2026-12-18T11:50:06Z",
+   "updated_at": "2026-12-21T22:17:36Z",
    "url": "https://m.bunjang.co.kr/products/448837559",
    "favorites": 16,
    "tags": [],
@@ -230,5 +252,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:07:55+09:00"
+ "collected_at": "2026-12-23T06:01:45+09:00"
 }

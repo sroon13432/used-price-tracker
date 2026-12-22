@@ -6,24 +6,24 @@
   "다이슨 브이11"
  ],
  "search_totals": {
-  "다이슨 V11": 86,
+  "다이슨 V11": 87,
   "V11 토크드라이브": 0,
   "다이슨 브이11": 0
  },
- "fetched": 86,
- "unique": 85,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 87,
+ "unique": 86,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 76,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 225000,
-  "mean": 230889,
-  "p25": 189500,
-  "p75": 255000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 217500,
+  "mean": 224300,
+  "p25": 176250,
+  "p75": 247500,
   "min": 165000,
   "max": 350000
  },
@@ -33,10 +33,23 @@
    "title": "다이슨 V11 청소기 풀세트(부산)",
    "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T09:30:57Z",
+   "updated_at": "2026-12-22T08:43:11Z",
    "url": "https://m.bunjang.co.kr/products/443309384",
    "favorites": 3,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463375223,
+   "title": "깨끗하게 세척한 다이슨 V11 무선 청소기 본체와 배터리(66분 연속동작)",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:38:56Z",
+   "url": "https://m.bunjang.co.kr/products/463375223",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -44,7 +57,7 @@
    "title": "다이슨V11무선청소기",
    "price": 239000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T05:21:52Z",
+   "updated_at": "2026-12-22T01:18:38Z",
    "url": "https://m.bunjang.co.kr/products/423851078",
    "favorites": 12,
    "tags": [],
@@ -130,5 +143,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:53:49+09:00"
+ "collected_at": "2026-12-23T05:47:35+09:00"
 }

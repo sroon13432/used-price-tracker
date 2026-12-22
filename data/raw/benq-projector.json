@@ -4,26 +4,37 @@
   "벤큐 프로젝터"
  ],
  "search_totals": {
-  "벤큐 프로젝터": 137
+  "벤큐 프로젝터": 136
  },
  "fetched": 120,
  "unique": 17,
- "kept": 12,
- "used_for_stats": 11,
- "excluded_new": 1,
+ "kept": 10,
+ "used_for_stats": 10,
+ "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 7,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 287000,
-  "mean": 357000,
-  "p25": 160000,
-  "p75": 470000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 293500,
+  "mean": 377700,
+  "p25": 167500,
+  "p75": 540000,
   "min": 150000,
   "max": 850000
  },
  "listings": [
+  {
+   "pid": 416754878,
+   "title": "BenQ RX401C 프로젝터",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:22:54Z",
+   "url": "https://m.bunjang.co.kr/products/416754878",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447132197,
    "title": "벤큐 풀hd 최고급 4000안시 빔프로젝터",
@@ -32,28 +43,6 @@
    "updated_at": "2026-12-21T13:43:02Z",
    "url": "https://m.bunjang.co.kr/products/447132197",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416754878,
-   "title": "BenQ RX401C 프로젝터",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:36:21Z",
-   "url": "https://m.bunjang.co.kr/products/416754878",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461663167,
-   "title": "벤큐 프로젝터 MW526",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:06:50Z",
-   "url": "https://m.bunjang.co.kr/products/461663167",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -80,19 +69,6 @@
     "AS/보증"
    ],
    "condition": "중고"
-  },
-  {
-   "pid": 445130092,
-   "title": "벤큐 휴대용 빔프로젝터 GV50 (미개봉)",
-   "price": 640000,
-   "status": "SELLING",
-   "updated_at": "2026-11-21T00:23:07Z",
-   "url": "https://m.bunjang.co.kr/products/445130092",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 448220663,
@@ -161,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:12:37+09:00"
+ "collected_at": "2026-12-23T06:01:45+09:00"
 }

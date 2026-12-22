@@ -5,25 +5,25 @@
   "라이젠 5700X"
  ],
  "search_totals": {
-  "5700X": 181,
-  "라이젠 5700X": 59
+  "5700X": 177,
+  "라이젠 5700X": 57
  },
- "fetched": 179,
- "unique": 141,
- "kept": 11,
- "used_for_stats": 6,
+ "fetched": 177,
+ "unique": 138,
+ "kept": 10,
+ "used_for_stats": 5,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 130,
+ "dropped": 128,
  "stats": {
   "count": 5,
-  "count_before_iqr": 6,
   "median": 180000,
-  "mean": 176000,
+  "mean": 234000,
   "p25": 170000,
-  "p75": 180000,
+  "p75": 350000,
   "min": 170000,
-  "max": 180000
+  "max": 350000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -31,31 +31,44 @@
    "title": "AMD 라이젠7 5700X CPU",
    "price": 170000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T20:00:00Z",
+   "updated_at": "2026-12-22T20:00:00Z",
    "url": "https://m.bunjang.co.kr/products/402939284",
    "favorites": 310,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 304457819,
-   "title": "라이젠 5700x",
+   "pid": 463619880,
+   "title": "AMD 라이젠 7 5700X CPU팝니다",
    "price": 180000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T01:05:43Z",
-   "url": "https://m.bunjang.co.kr/products/304457819",
-   "favorites": 12,
+   "updated_at": "2026-12-22T18:47:44Z",
+   "url": "https://m.bunjang.co.kr/products/463619880",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 456870143,
-   "title": "AMD 라이젠7 5700X CPU팝니다",
-   "price": 180000,
+   "pid": 448372237,
+   "title": "(미개봉)(CPU) 라이젠 5700X 팝니다.",
+   "price": 220000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T21:36:11Z",
-   "url": "https://m.bunjang.co.kr/products/456870143",
-   "favorites": 6,
+   "updated_at": "2026-12-22T12:36:48Z",
+   "url": "https://m.bunjang.co.kr/products/448372237",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463198596,
+   "title": "AMD 라이젠 7 5700X CPU ddr4 pc4 25600 8gb 두개  b550m 보드팜",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T08:50:56Z",
+   "url": "https://m.bunjang.co.kr/products/463198596",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -67,30 +80,6 @@
    "updated_at": "2026-12-20T14:54:45Z",
    "url": "https://m.bunjang.co.kr/products/451437313",
    "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462091586,
-   "title": "amd 5700x",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T02:35:41Z",
-   "url": "https://m.bunjang.co.kr/products/462091586",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448372237,
-   "title": "(미개봉)(CPU) 라이젠 5700X 팝니다.",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T14:18:35Z",
-   "url": "https://m.bunjang.co.kr/products/448372237",
-   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -158,5 +147,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-22T05:49:07+09:00"
+ "collected_at": "2026-12-23T05:42:53+09:00"
 }

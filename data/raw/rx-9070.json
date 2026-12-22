@@ -6,25 +6,25 @@
   "라데온 9070"
  ],
  "search_totals": {
-  "RX 9070": 446,
-  "9070 그래픽카드": 20,
+  "RX 9070": 448,
+  "9070 그래픽카드": 19,
   "라데온 9070": 28
  },
- "fetched": 168,
+ "fetched": 167,
  "unique": 125,
- "kept": 1,
- "used_for_stats": 1,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 124,
+ "dropped": 122,
  "stats": {
-  "count": 1,
+  "count": 3,
   "median": 872900,
-  "mean": 872900,
-  "p25": 872900,
-  "p75": 872900,
-  "min": 872900,
-  "max": 872900,
+  "mean": 890967,
+  "p25": 780000,
+  "p75": 1020000,
+  "min": 780000,
+  "max": 1020000,
   "small_sample": true
  },
  "listings": [
@@ -33,12 +33,34 @@
    "title": "사파이어 PULSE 라데온 RX 9070 GRE D6 12GB",
    "price": 872900,
    "status": "SELLING",
-   "updated_at": "2026-12-19T08:33:09Z",
+   "updated_at": "2026-12-22T15:40:13Z",
    "url": "https://m.bunjang.co.kr/products/445716428",
-   "favorites": 3,
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463415350,
+   "title": "Asrock rx9070(노멀) 16GB 첼린저 팝니다",
+   "price": 1020000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:48:21Z",
+   "url": "https://m.bunjang.co.kr/products/463415350",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463398999,
+   "title": "기가바이트 라데온 RX 9070 GRE",
+   "price": 780000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:34:42Z",
+   "url": "https://m.bunjang.co.kr/products/463398999",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:49:07+09:00"
+ "collected_at": "2026-12-23T05:42:53+09:00"
 }

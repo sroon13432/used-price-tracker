@@ -5,23 +5,23 @@
   "카시오 지샥 GA-110"
  ],
  "search_totals": {
-  "지샥 GA-110": 121,
-  "카시오 지샥 GA-110": 64
+  "지샥 GA-110": 122,
+  "카시오 지샥 GA-110": 65
  },
- "fetched": 184,
- "unique": 121,
- "kept": 77,
- "used_for_stats": 75,
+ "fetched": 174,
+ "unique": 118,
+ "kept": 76,
+ "used_for_stats": 74,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 44,
+ "dropped": 42,
  "stats": {
-  "count": 75,
-  "count_before_iqr": 75,
+  "count": 74,
+  "count_before_iqr": 74,
   "median": 60000,
-  "mean": 69107,
-  "p25": 50000,
-  "p75": 85000,
+  "mean": 69635,
+  "p25": 49875,
+  "p75": 90125,
   "min": 40000,
   "max": 130000
  },
@@ -31,9 +31,42 @@
    "title": "지샥 GA-110RG",
    "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T10:49:43Z",
+   "updated_at": "2026-12-22T06:39:56Z",
    "url": "https://m.bunjang.co.kr/products/462813846",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463406298,
+   "title": "지샥 GA-110LP 빅페이즈 시계",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:07:08Z",
+   "url": "https://m.bunjang.co.kr/products/463406298",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459799927,
+   "title": "카시오 지샥 GA-110-1B",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:22:31Z",
+   "url": "https://m.bunjang.co.kr/products/459799927",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455293828,
+   "title": "카시오 G-SHOCK GA-110RG 블랙 금장 시계",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:44:17Z",
+   "url": "https://m.bunjang.co.kr/products/455293828",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -45,28 +78,6 @@
    "updated_at": "2026-12-21T03:54:22Z",
    "url": "https://m.bunjang.co.kr/products/394041976",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455293828,
-   "title": "카시오 G-SHOCK GA-110RG 블랙 금장 시계",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:29:59Z",
-   "url": "https://m.bunjang.co.kr/products/455293828",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459799927,
-   "title": "카시오 지샥 GA-110-1B",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T02:56:10Z",
-   "url": "https://m.bunjang.co.kr/products/459799927",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -100,17 +111,6 @@
    "updated_at": "2026-12-20T07:58:35Z",
    "url": "https://m.bunjang.co.kr/products/451339056",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462815961,
-   "title": "지샥 GA-110LP 빅페이즈 시계",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:53:46Z",
-   "url": "https://m.bunjang.co.kr/products/462815961",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -176,7 +176,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T13:16:21Z",
    "url": "https://m.bunjang.co.kr/products/460380426",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -474,28 +474,6 @@
    "condition": "중고"
   },
   {
-   "pid": 240423772,
-   "title": "[지샥] 스카이콕핏 ga-1100 항공시계",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-10-13T07:26:08Z",
-   "url": "https://m.bunjang.co.kr/products/240423772",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 247734259,
-   "title": "[지샥]  남성 블랙 그린 그래비티마스터 스카이콕핏 GA-1100-1A3",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-10-11T14:43:07Z",
-   "url": "https://m.bunjang.co.kr/products/247734259",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 291464861,
    "title": "지샥 시계 (G-shock ga-110fc)",
    "price": 55000,
@@ -738,6 +716,17 @@
    "condition": "중고"
   },
   {
+   "pid": 354397745,
+   "title": "지샥 빅페이스 (GA-110) 청화백자 청룡 한정판 (S+급)",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-07-05T15:08:54Z",
+   "url": "https://m.bunjang.co.kr/products/354397745",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 375372523,
    "title": "[지샥] GA-110RG 커스텀 빅페이스 손목시계",
    "price": 100000,
@@ -886,5 +875,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:36:09+09:00"
+ "collected_at": "2026-12-23T06:30:02+09:00"
 }

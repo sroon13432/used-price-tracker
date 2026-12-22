@@ -6,28 +6,39 @@
   "액션5프로"
  ],
  "search_totals": {
-  "오즈모 액션 5 프로": 18,
+  "오즈모 액션 5 프로": 19,
   "DJI Action 5 Pro": 2,
-  "액션5프로": 42
+  "액션5프로": 43
  },
- "fetched": 62,
- "unique": 43,
- "kept": 20,
- "used_for_stats": 20,
+ "fetched": 64,
+ "unique": 44,
+ "kept": 21,
+ "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 23,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 475000,
-  "mean": 482850,
-  "p25": 426250,
-  "p75": 550000,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 480000,
+  "mean": 490810,
+  "p25": 432500,
+  "p75": 560000,
   "min": 342000,
   "max": 655000
  },
  "listings": [
+  {
+   "pid": 463361032,
+   "title": "오즈모 액션 5 프로 어드벤처 콤보",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:00:54Z",
+   "url": "https://m.bunjang.co.kr/products/463361032",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462666814,
    "title": "DJI 오즈모 액션 5 프로 풀세트 (방수 케이스, 연장 로드, 플로팅 손잡이)",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T21:54:08Z",
    "url": "https://m.bunjang.co.kr/products/462666814",
-   "favorites": 5,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -252,5 +263,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:49:07+09:00"
+ "collected_at": "2026-12-23T05:42:53+09:00"
 }

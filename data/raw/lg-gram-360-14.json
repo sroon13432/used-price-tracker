@@ -5,27 +5,49 @@
   "LG 그램 360 14인치"
  ],
  "search_totals": {
-  "LG 그램 360 14": 11,
-  "LG 그램 360 14인치": 10
+  "LG 그램 360 14": 13,
+  "LG 그램 360 14인치": 11
  },
- "fetched": 21,
- "unique": 11,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 24,
+ "unique": 13,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 8,
  "stats": {
-  "count": 3,
+  "count": 5,
   "median": 580000,
-  "mean": 676667,
-  "p25": 500000,
+  "mean": 600000,
+  "p25": 370000,
   "p75": 950000,
-  "min": 500000,
+  "min": 370000,
   "max": 950000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463623048,
+   "title": "LG 그램 360 14T90P 깔끔한 노트북",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T20:15:01Z",
+   "url": "https://m.bunjang.co.kr/products/463623048",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463553413,
+   "title": "LG그램 360 14인치 2in1 노트북",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T13:03:44Z",
+   "url": "https://m.bunjang.co.kr/products/463553413",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 419016643,
    "title": "LG 그램360 14T90P i5 8 256",
@@ -60,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "collected_at": "2026-12-23T05:52:19+09:00"
 }

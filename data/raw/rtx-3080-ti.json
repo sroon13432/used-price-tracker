@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "RTX 3080 Ti": 230,
-  "RTX 3080 Ti 12GB": 99
+  "RTX 3080 Ti 12GB": 100
  },
- "fetched": 219,
+ "fetched": 220,
  "unique": 168,
  "kept": 10,
  "used_for_stats": 10,
@@ -18,14 +18,47 @@
  "stats": {
   "count": 10,
   "count_before_iqr": 10,
-  "median": 725000,
-  "mean": 706790,
+  "median": 700000,
+  "mean": 693260,
   "p25": 650000,
-  "p75": 761975,
+  "p75": 750000,
   "min": 500000,
-  "max": 820000
+  "max": 792600
  },
  "listings": [
+  {
+   "pid": 450256978,
+   "title": "기가바이트 RTX 3080Ti 어로스마스터",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:27:30Z",
+   "url": "https://m.bunjang.co.kr/products/450256978",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460160679,
+   "title": "MSI 지포스 RTX 3080 Ti 슈프림 X D6X 12GB 트라이프로져2S",
+   "price": 792600,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:24:54Z",
+   "url": "https://m.bunjang.co.kr/products/460160679",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455693007,
+   "title": "Asus RTX3080TI Tuf gaming 12GB(LHR)팝니다",
+   "price": 690000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T17:26:06Z",
+   "url": "https://m.bunjang.co.kr/products/455693007",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 432821231,
    "title": "XFX RX6900XT MERC 319 AMD 최상급 그래픽카드 RTX 3080 Ti - 3090",
@@ -38,46 +71,13 @@
    "condition": "중고"
   },
   {
-   "pid": 450256978,
-   "title": "기가바이트 RTX 3080Ti 어로스마스터",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T02:12:44Z",
-   "url": "https://m.bunjang.co.kr/products/450256978",
-   "favorites": 22,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460578770,
-   "title": "RTX3080ti + oculink 독 판매.",
-   "price": 820000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T02:15:07Z",
-   "url": "https://m.bunjang.co.kr/products/460578770",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460160679,
-   "title": "MSI 지포스 RTX 3080 Ti 슈프림 X D6X 12GB 트라이프로져2S",
-   "price": 797900,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T01:24:00Z",
-   "url": "https://m.bunjang.co.kr/products/460160679",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459484576,
    "title": "GEFORCE RTX 그래픽카드 3080ti 12G",
    "price": 700000,
    "status": "SELLING",
    "updated_at": "2026-12-11T05:31:43Z",
    "url": "https://m.bunjang.co.kr/products/459484576",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T17:08:36Z",
    "url": "https://m.bunjang.co.kr/products/459394485",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -110,7 +110,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-13T16:34:36Z",
    "url": "https://m.bunjang.co.kr/products/392498304",
-   "favorites": 17,
+   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "collected_at": "2026-12-23T05:57:02+09:00"
 }

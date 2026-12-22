@@ -6,21 +6,21 @@
   "XPS13"
  ],
  "search_totals": {
-  "델 XPS 13": 5,
-  "Dell XPS 13": 1,
-  "XPS13": 9
+  "델 XPS 13": 6,
+  "Dell XPS 13": 3,
+  "XPS13": 11
  },
- "fetched": 15,
- "unique": 9,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 20,
+ "unique": 11,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 7,
  "stats": {
-  "count": 3,
-  "median": 580000,
-  "mean": 793000,
+  "count": 4,
+  "median": 540000,
+  "mean": 719750,
   "p25": 499000,
   "p75": 1300000,
   "min": 499000,
@@ -28,6 +28,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463374893,
+   "title": "Dell Xps13 9310 노트북 (델 최고급라인 노트북)",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:37:01Z",
+   "url": "https://m.bunjang.co.kr/products/463374893",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 421538875,
    "title": "A급 외관 델 XPS 13  i7 10세대 16G 512G  13인치 노트북",
@@ -62,5 +73,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:44:22+09:00"
+ "collected_at": "2026-12-23T05:38:09+09:00"
 }

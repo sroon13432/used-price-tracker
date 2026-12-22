@@ -4,26 +4,39 @@
   "고야드 생루이"
  ],
  "search_totals": {
-  "고야드 생루이": 113
+  "고야드 생루이": 112
  },
- "fetched": 113,
- "unique": 112,
- "kept": 37,
- "used_for_stats": 30,
+ "fetched": 112,
+ "unique": 111,
+ "kept": 36,
+ "used_for_stats": 29,
  "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 75,
  "stats": {
-  "count": 30,
-  "count_before_iqr": 30,
+  "count": 29,
+  "count_before_iqr": 29,
   "median": 1800000,
-  "mean": 1784667,
-  "p25": 1575000,
+  "mean": 1801379,
+  "p25": 1625000,
   "p75": 2100000,
   "min": 1030000,
   "max": 2350000
  },
  "listings": [
+  {
+   "pid": 445066719,
+   "title": "(급처)고야드 생루이 PM 옐로우",
+   "price": 1030000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T22:05:06Z",
+   "url": "https://m.bunjang.co.kr/products/445066719",
+   "favorites": 16,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 455634218,
    "title": "고야드 생루이백 그린 gm",
@@ -112,7 +125,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T01:22:10Z",
    "url": "https://m.bunjang.co.kr/products/459141988",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -123,7 +136,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T13:00:49Z",
    "url": "https://m.bunjang.co.kr/products/460225485",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "미개봉/새것"
    ],
@@ -138,19 +151,6 @@
    "url": "https://m.bunjang.co.kr/products/438854147",
    "favorites": 23,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445066719,
-   "title": "(급처)고야드 생루이 PM 옐로우",
-   "price": 1030000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T23:50:31Z",
-   "url": "https://m.bunjang.co.kr/products/445066719",
-   "favorites": 16,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -259,17 +259,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457483885,
-   "title": "고야드 생루이",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T11:04:31Z",
-   "url": "https://m.bunjang.co.kr/products/457483885",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 421975417,
    "title": "고야드 생루이pm",
    "price": 1500000,
@@ -342,7 +331,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-25T03:39:26Z",
    "url": "https://m.bunjang.co.kr/products/408848637",
-   "favorites": 23,
+   "favorites": 22,
    "tags": [
     "미개봉/새것"
    ],
@@ -366,7 +355,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-27T14:51:57Z",
    "url": "https://m.bunjang.co.kr/products/443701458",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -448,5 +437,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:12:37+09:00"
+ "collected_at": "2026-12-23T06:06:28+09:00"
 }

@@ -8,30 +8,338 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 70,
- "used_for_stats": 49,
- "excluded_new": 21,
+ "kept": 77,
+ "used_for_stats": 53,
+ "excluded_new": 24,
  "excluded_variant": 0,
- "dropped": 50,
+ "dropped": 43,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 49,
+  "count": 47,
+  "count_before_iqr": 53,
   "median": 85000,
-  "mean": 81942,
-  "p25": 49250,
+  "mean": 81094,
+  "p25": 55000,
   "p75": 99000,
   "min": 40000,
-  "max": 174000
+  "max": 164000
  },
  "listings": [
   {
-   "pid": 445937185,
-   "title": "미개봉 한경희 무타공 초저소음 PTC 욕실난방기 전기 온풍기 팝니다",
-   "price": 63000,
+   "pid": 462053478,
+   "title": "벽난로 불멍 온풍기",
+   "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T21:24:29Z",
-   "url": "https://m.bunjang.co.kr/products/445937185",
+   "updated_at": "2026-12-22T18:32:29Z",
+   "url": "https://m.bunjang.co.kr/products/462053478",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 384312861,
+   "title": "스위스밀리터리 발히터 발온풍기 ((무료배송)",
+   "price": 43000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:23:36Z",
+   "url": "https://m.bunjang.co.kr/products/384312861",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462747235,
+   "title": "한일 욕실 온풍기 급처",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T13:33:05Z",
+   "url": "https://m.bunjang.co.kr/products/462747235",
+   "favorites": 0,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 421498131,
+   "title": "버뮤다 무드등 온풍기 리모컨 세트(화이트+ 핑크색상)",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T13:24:17Z",
+   "url": "https://m.bunjang.co.kr/products/421498131",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445525712,
+   "title": "키친플라워 코지브릭 PTC 온풍기",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T11:49:17Z",
+   "url": "https://m.bunjang.co.kr/products/445525712",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 371844926,
+   "title": "무타공 PTC 욕실온풍기  전기난로 전기히터",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T11:20:24Z",
+   "url": "https://m.bunjang.co.kr/products/371844926",
+   "favorites": 27,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 369087971,
+   "title": "새제품 리모컨 온풍기 8h 타이머 전기히터 전기난로 벽걸이히터",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T11:20:24Z",
+   "url": "https://m.bunjang.co.kr/products/369087971",
+   "favorites": 30,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 140110628,
+   "title": "전기히터/전기 카본히터/전기 온풍기/카본난로/전기난로  FNEH-4900F 새상품",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T08:34:05Z",
+   "url": "https://m.bunjang.co.kr/products/140110628",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 167257080,
+   "title": "정품)리젠트컴팩트레트로다이얼휴대용히터/온풍기미개봉REZENT Retro",
+   "price": 52000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:34:03Z",
+   "url": "https://m.bunjang.co.kr/products/167257080",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 167303426,
+   "title": "정품리젠트)스투파 플래임 PTC 온풍기 미개봉REZENT STUFA F",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:33:29Z",
+   "url": "https://m.bunjang.co.kr/products/167303426",
    "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 453059577,
+   "title": "디라이프 날개없는 온풍기 가정용 전기히터(새상품)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:20:34Z",
+   "url": "https://m.bunjang.co.kr/products/453059577",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 312845516,
+   "title": "보네이도 온풍기 히터 전기 공기순환기 써큘레이터 욕실 캠핑 웃풍",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:18:08Z",
+   "url": "https://m.bunjang.co.kr/products/312845516",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376838027,
+   "title": "드롱기 이태리제 온풍기 탁상용 팬히터 사무실 써큘레이터 캠핑",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:18:02Z",
+   "url": "https://m.bunjang.co.kr/products/376838027",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457800782,
+   "title": "위닉스 이동식 온풍기 난로 FFS300-W3 화이트",
+   "price": 106380,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:05:30Z",
+   "url": "https://m.bunjang.co.kr/products/457800782",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463431556,
+   "title": "한일 온풍기 히터 20평형 HEF-3150R 새제품 (정가 19만원)",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T05:55:20Z",
+   "url": "https://m.bunjang.co.kr/products/463431556",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 454091175,
+   "title": "새제품,미개봉)한경희생활과학 전기온풍기",
+   "price": 138000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T05:38:00Z",
+   "url": "https://m.bunjang.co.kr/products/454091175",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 452210235,
+   "title": "27년형 온풍기 신일전자 SEH-CL501 화이트[미개봉",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:30:29Z",
+   "url": "https://m.bunjang.co.kr/products/452210235",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 452210700,
+   "title": "27년형 온풍기 신일전자 SEH-CL501 화이트[개봉]",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:30:21Z",
+   "url": "https://m.bunjang.co.kr/products/452210700",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448176074,
+   "title": "새상품 스테들러폼 팬히터 전기난로 미니온풍기 욕실난방 캠핑히터",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:27:58Z",
+   "url": "https://m.bunjang.co.kr/products/448176074",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463384357,
+   "title": "보떼 가정용 리모컨 PTC 온풍기 ALP-K4629T",
+   "price": 71500,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:25:07Z",
+   "url": "https://m.bunjang.co.kr/products/463384357",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463384354,
+   "title": "홈바이홈 리빙웜 날개없는 PTC히터 온풍기 HBH-HT2000W",
+   "price": 97500,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:25:06Z",
+   "url": "https://m.bunjang.co.kr/products/463384354",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450565686,
+   "title": "전기온풍기 리모컨PTC 인더스타워형미개봉세제품",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:24:27Z",
+   "url": "https://m.bunjang.co.kr/products/450565686",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 375190439,
+   "title": "바툼 온에어 욕실 온풍기",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:23:05Z",
+   "url": "https://m.bunjang.co.kr/products/375190439",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 388723177,
+   "title": "루메나 욕실 온풍기, 난로 입니다",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:03:24Z",
+   "url": "https://m.bunjang.co.kr/products/388723177",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 136135956,
+   "title": "11만원대 온풍기 5만원에 판매합니다",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:22:03Z",
+   "url": "https://m.bunjang.co.kr/products/136135956",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462719423,
+   "title": "보트콤의 바툼 욕실 온풍기 4.0 힘펠 온열 온열 스토브 온풍 히터 히타 히팅 샤워",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T22:27:11Z",
+   "url": "https://m.bunjang.co.kr/products/462719423",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461917848,
+   "title": "[새제품] DI:P 디프 휴대용 가습기 겸용 온풍기 (DF-HT5950PC1)",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T22:09:02Z",
+   "url": "https://m.bunjang.co.kr/products/461917848",
+   "favorites": 0,
    "tags": [
     "미개봉/새것"
    ],
@@ -62,17 +370,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 462053478,
-   "title": "벽난로 불멍 온풍기",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:23:14Z",
-   "url": "https://m.bunjang.co.kr/products/462053478",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463292472,
    "title": "코멜리 PTC 미니 온풍기 히터",
    "price": 40000,
@@ -84,104 +381,12 @@
    "condition": "중고"
   },
   {
-   "pid": 416425431,
-   "title": "다이슨 핫앤쿨 제트 포커스냉.온풍기",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T12:58:49Z",
-   "url": "https://m.bunjang.co.kr/products/416425431",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462747235,
-   "title": "한일 욕실 온풍기 급처",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:53:12Z",
-   "url": "https://m.bunjang.co.kr/products/462747235",
-   "favorites": 0,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 448308300,
-   "title": "[무료배송] 헬로키티 한일 전기 온풍기",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:23:16Z",
-   "url": "https://m.bunjang.co.kr/products/448308300",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457800782,
-   "title": "위닉스 이동식 온풍기 난로 FFS300-W3 화이트",
-   "price": 106380,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:20:16Z",
-   "url": "https://m.bunjang.co.kr/products/457800782",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463221124,
    "title": "큐오레 전기 온풍기 CH-20H (가습기 겸용)",
    "price": 89000,
    "status": "SELLING",
    "updated_at": "2026-12-21T10:10:27Z",
    "url": "https://m.bunjang.co.kr/products/463221124",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446906048,
-   "title": "(미사용) 바튬 3.0 욕실 온풍기 BTF-1500 그린",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T08:52:04Z",
-   "url": "https://m.bunjang.co.kr/products/446906048",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451796746,
-   "title": "한경희 벽걸이 PTC 욕실 온풍기 HA-MP600C",
-   "price": 46000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T08:33:14Z",
-   "url": "https://m.bunjang.co.kr/products/451796746",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 246208581,
-   "title": "라스코 울트라 세라믹 모션 히터 코스트코 스탠드 캠핑용 전기온풍기 BLA",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T08:00:11Z",
-   "url": "https://m.bunjang.co.kr/products/246208581",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 311826069,
-   "title": "온풍기 딜팩토리 DF-002",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T07:11:52Z",
-   "url": "https://m.bunjang.co.kr/products/311826069",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -211,43 +416,6 @@
    "condition": "중고"
   },
   {
-   "pid": 388723177,
-   "title": "루메나 욕실 온풍기, 난로 입니다",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:32:20Z",
-   "url": "https://m.bunjang.co.kr/products/388723177",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454091175,
-   "title": "새제품,미개봉)한경희생활과학 전기온풍기",
-   "price": 138000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:27:06Z",
-   "url": "https://m.bunjang.co.kr/products/454091175",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 140110628,
-   "title": "전기히터/전기 카본히터/전기 온풍기/카본난로/전기난로  FNEH-4900F 새상품",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:01:24Z",
-   "url": "https://m.bunjang.co.kr/products/140110628",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 463120797,
    "title": "한경희 가정용 온풍기",
    "price": 55000,
@@ -257,30 +425,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 457289249,
-   "title": "(신일) SHE-CH20 PTC 히터 전기온풍기 리모컨포함 여름엔 선풍기",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:21:12Z",
-   "url": "https://m.bunjang.co.kr/products/457289249",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450569652,
-   "title": "전기온풍기 리모컨PTC 인더스타워형미개봉세제품",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:19:11Z",
-   "url": "https://m.bunjang.co.kr/products/450569652",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 447379401,
@@ -307,78 +451,6 @@
    "condition": "중고"
   },
   {
-   "pid": 242710271,
-   "title": "타워형 전기히터 전기난로 온풍기 난방기 리모컨용(미개봉 새제품 무료배송)",
-   "price": 54900,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T02:01:09Z",
-   "url": "https://m.bunjang.co.kr/products/242710271",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 375190439,
-   "title": "바툼 온에어 욕실 온풍기",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T00:40:47Z",
-   "url": "https://m.bunjang.co.kr/products/375190439",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450565686,
-   "title": "전기온풍기 리모컨PTC 인더스타워형미개봉세제품",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T00:32:13Z",
-   "url": "https://m.bunjang.co.kr/products/450565686",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 381914414,
-   "title": "보국 전기히터 전기스토브 온풍기",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T22:44:03Z",
-   "url": "https://m.bunjang.co.kr/products/381914414",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462719423,
-   "title": "보트콤의 바툼 욕실 온풍기 4.0 힘펠 온열 온열 스토브 온풍 히터 히타 히팅 샤워",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T22:25:29Z",
-   "url": "https://m.bunjang.co.kr/products/462719423",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461917848,
-   "title": "[새제품] DI:P 디프 휴대용 가습기 겸용 온풍기 (DF-HT5950PC1)",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T21:59:17Z",
-   "url": "https://m.bunjang.co.kr/products/461917848",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 463011870,
    "title": "다이슨 핫앤쿨 공기청정기 선풍기 온풍기",
    "price": 199000,
@@ -401,6 +473,17 @@
    "condition": "중고"
   },
   {
+   "pid": 459594414,
+   "title": "바툼 욕실 온풍기 3.0 그레이 화장실 히터",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T14:37:07Z",
+   "url": "https://m.bunjang.co.kr/products/459594414",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462571602,
    "title": "셰퍼 바스온 욕실 온풍기 새제품",
    "price": 55000,
@@ -408,30 +491,6 @@
    "updated_at": "2026-12-20T10:03:11Z",
    "url": "https://m.bunjang.co.kr/products/462571602",
    "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 371844926,
-   "title": "무타공 PTC 욕실온풍기  전기난로 전기히터",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:26:07Z",
-   "url": "https://m.bunjang.co.kr/products/371844926",
-   "favorites": 27,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 369087971,
-   "title": "새제품 리모컨 온풍기 8h 타이머 전기히터 전기난로 벽걸이히터",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:26:07Z",
-   "url": "https://m.bunjang.co.kr/products/369087971",
-   "favorites": 30,
    "tags": [
     "미개봉/새것"
    ],
@@ -600,7 +659,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T02:04:57Z",
    "url": "https://m.bunjang.co.kr/products/462379812",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -613,6 +672,19 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T00:38:21Z",
    "url": "https://m.bunjang.co.kr/products/462360609",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459742573,
+   "title": "새상품 에어보나 하이라이트 전기히터 화이트 난방기 온풍기 미니히터",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T23:28:34Z",
+   "url": "https://m.bunjang.co.kr/products/459742573",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
@@ -705,7 +777,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T17:52:48Z",
    "url": "https://m.bunjang.co.kr/products/462041438",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -741,7 +813,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T11:43:28Z",
    "url": "https://m.bunjang.co.kr/products/371707500",
-   "favorites": 7,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
@@ -754,17 +826,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T02:58:41Z",
    "url": "https://m.bunjang.co.kr/products/461535916",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461159836,
-   "title": "한경희생활과학 초저소음 그래핀 PTC 타워형 온풍기 전기히터 (HAAN-P7000a)",
-   "price": 83000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T12:27:03Z",
-   "url": "https://m.bunjang.co.kr/products/461159836",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -803,17 +864,50 @@
    "condition": "중고"
   },
   {
+   "pid": 460330153,
+   "title": "레이나 스탠드형 PTC 온풍기 슬림한 타워형. 리모컨+LED 무드등+타이머",
+   "price": 44000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T10:44:19Z",
+   "url": "https://m.bunjang.co.kr/products/460330153",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459870426,
    "title": "[새상품]  한일 -가습 겸용 온풍기 화이트",
    "price": 40000,
    "status": "SELLING",
    "updated_at": "2026-12-12T07:12:01Z",
    "url": "https://m.bunjang.co.kr/products/459870426",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459697373,
+   "title": "SHINIL 신일전자 PTC 온풍기 SEH-BZ3000PT 그레이",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T18:25:43Z",
+   "url": "https://m.bunjang.co.kr/products/459697373",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459667384,
+   "title": "원적외선 전기히터(+온풍기)  판니다 99000원",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:34:48Z",
+   "url": "https://m.bunjang.co.kr/products/459667384",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 459299798,
@@ -827,18 +921,7 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458572727,
-   "title": "스벤 써큘레이터형 TPC 온풍기",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T05:06:47Z",
-   "url": "https://m.bunjang.co.kr/products/458572727",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:31:27+09:00"
+ "collected_at": "2026-12-23T06:20:36+09:00"
 }

@@ -5,27 +5,49 @@
   "샤크 무선청소기"
  ],
  "search_totals": {
-  "샤크 청소기": 26,
-  "샤크 무선청소기": 21
+  "샤크 청소기": 25,
+  "샤크 무선청소기": 22
  },
  "fetched": 47,
  "unique": 25,
  "kept": 7,
- "used_for_stats": 5,
- "excluded_new": 2,
+ "used_for_stats": 6,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 5,
-  "median": 300000,
-  "mean": 271400,
-  "p25": 107000,
-  "p75": 400000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 275000,
+  "mean": 267833,
+  "p25": 214250,
+  "p75": 325000,
   "min": 107000,
-  "max": 400000,
-  "small_sample": true
+  "max": 400000
  },
  "listings": [
+  {
+   "pid": 463579099,
+   "title": "샤크 디텍트 Clean&Empty 무선 스틱 청소기",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T14:26:15Z",
+   "url": "https://m.bunjang.co.kr/products/463579099",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459990149,
+   "title": "샤크 무선 스틱 청소기",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T13:37:17Z",
+   "url": "https://m.bunjang.co.kr/products/459990149",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462458900,
    "title": "[미개봉 새제품] 샤크 클린 앤 엠티 자동먼지비움 무선청소기 (BU3521KR)",
@@ -40,17 +62,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 459990149,
-   "title": "샤크 무선 스틱 청소기",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:00:36Z",
-   "url": "https://m.bunjang.co.kr/products/459990149",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458512701,
    "title": "샤크닌자 에보파워 시스템 STD+ 무선청소기 (CS151KRGYAE) - 먼지비움 스테이션 포함",
    "price": 250000,
@@ -60,19 +71,6 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 458479500,
-   "title": "<미개봉새상품>샤크 에보파워 시스템 청소기",
-   "price": 379000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T19:56:07Z",
-   "url": "https://m.bunjang.co.kr/products/458479500",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 449117894,
@@ -108,5 +106,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:12:37+09:00"
+ "collected_at": "2026-12-23T06:06:28+09:00"
 }

@@ -10,22 +10,33 @@
  },
  "fetched": 131,
  "unique": 68,
- "kept": 33,
- "used_for_stats": 31,
+ "kept": 34,
+ "used_for_stats": 32,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 35,
+ "dropped": 34,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
-  "median": 150000,
-  "mean": 142423,
-  "p25": 100000,
+  "count": 32,
+  "count_before_iqr": 32,
+  "median": 154500,
+  "mean": 143597,
+  "p25": 102500,
   "p75": 180000,
   "min": 65000,
   "max": 220000
  },
  "listings": [
+  {
+   "pid": 463530802,
+   "title": "호카 카하2GTX 그레이",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T11:58:47Z",
+   "url": "https://m.bunjang.co.kr/products/463530802",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 409496160,
    "title": "새상품) 호카 카하 GTX 2 블루코랄 245",
@@ -301,7 +312,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-10T02:13:54Z",
    "url": "https://m.bunjang.co.kr/products/358979515",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -394,5 +405,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:36:09+09:00"
+ "collected_at": "2026-12-23T06:25:19+09:00"
 }

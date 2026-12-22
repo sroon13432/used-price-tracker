@@ -5,27 +5,40 @@
   "슈어 SM7B 마이크"
  ],
  "search_totals": {
-  "슈어 SM7B": 9,
-  "슈어 SM7B 마이크": 6
+  "슈어 SM7B": 10,
+  "슈어 SM7B 마이크": 7
  },
- "fetched": 15,
- "unique": 9,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 17,
+ "unique": 10,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
   "count": 7,
-  "count_before_iqr": 7,
+  "count_before_iqr": 8,
   "median": 500000,
-  "mean": 491429,
-  "p25": 450000,
+  "mean": 527143,
+  "p25": 500000,
   "p75": 590000,
-  "min": 250000,
+  "min": 450000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 391635973,
+   "title": "Sm7b 슈어 마이크 풀박",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T11:12:09Z",
+   "url": "https://m.bunjang.co.kr/products/391635973",
+   "favorites": 6,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 461063263,
    "title": "슈어 SM7B 마이크 삼아정품 트라이톤 펫헤드",
@@ -33,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T15:23:24Z",
    "url": "https://m.bunjang.co.kr/products/461063263",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -80,7 +93,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-21T15:46:25Z",
    "url": "https://m.bunjang.co.kr/products/451151369",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -109,5 +122,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:22:02+09:00"
+ "collected_at": "2026-12-23T06:15:54+09:00"
 }

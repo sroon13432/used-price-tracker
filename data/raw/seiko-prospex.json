@@ -6,36 +6,47 @@
   "프로스펙스 다이버"
  ],
  "search_totals": {
-  "세이코 프로스펙스": 46,
+  "세이코 프로스펙스": 48,
   "seiko prospex": 9,
-  "프로스펙스 다이버": 18
+  "프로스펙스 다이버": 19
  },
- "fetched": 73,
- "unique": 49,
- "kept": 37,
- "used_for_stats": 34,
- "excluded_new": 3,
+ "fetched": 76,
+ "unique": 51,
+ "kept": 39,
+ "used_for_stats": 35,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 33,
-  "count_before_iqr": 34,
-  "median": 725000,
-  "mean": 858590,
-  "p25": 600000,
-  "p75": 1175000,
+  "count": 34,
+  "count_before_iqr": 35,
+  "median": 721000,
+  "mean": 844955,
+  "p25": 565000,
+  "p75": 1162500,
   "min": 115000,
   "max": 1600000
  },
  "listings": [
   {
+   "pid": 463613731,
+   "title": "세이코 프로스펙스 오토매틱 다이버 200m 터틀 모델(SRPE93K1)",
+   "price": 535000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T17:30:59Z",
+   "url": "https://m.bunjang.co.kr/products/463613731",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 463227787,
    "title": "세이코 프로스펙스(Seiko Prospex) 다이버 200m(SBDC051 / SPB051)",
    "price": 550000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T16:17:38Z",
+   "updated_at": "2026-12-22T16:43:21Z",
    "url": "https://m.bunjang.co.kr/products/463227787",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -44,20 +55,33 @@
    "title": "세이코 프로스펙스 SPB545J1(26년9월)",
    "price": 1500000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T16:17:35Z",
+   "updated_at": "2026-12-22T16:43:18Z",
    "url": "https://m.bunjang.co.kr/products/462960113",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 463267668,
-   "title": "주우재 시계 세이코 프로스펙스 SNE573 다이버 솔라 (단품)",
-   "price": 680000,
+   "pid": 463575956,
+   "title": "[새상품] 세이코 프로스펙스 SRPE93 블랙 시계 미개봉",
+   "price": 799000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T12:35:39Z",
-   "url": "https://m.bunjang.co.kr/products/463267668",
-   "favorites": 2,
+   "updated_at": "2026-12-22T14:14:45Z",
+   "url": "https://m.bunjang.co.kr/products/463575956",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 444932991,
+   "title": "세이코 프로스펙스 SPB183 캡틴 윌라드 블루 한정판",
+   "price": 1400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:39:13Z",
+   "url": "https://m.bunjang.co.kr/products/444932991",
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -66,16 +90,51 @@
    "title": "세이코 Seiko 프로스펙스 SSC965 스피드타이머 세이토나",
    "price": 700000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T08:01:07Z",
+   "updated_at": "2026-12-22T06:03:50Z",
    "url": "https://m.bunjang.co.kr/products/452232233",
    "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
   {
+   "pid": 462739041,
+   "title": "세이코 PADI 프로스펙스 솔라 다이버 튜나 sne499j1",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:28:22Z",
+   "url": "https://m.bunjang.co.kr/products/462739041",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417385782,
+   "title": "(새제품급) 세이코 터틀[프로스펙스 파디 콜라보 한정판]",
+   "price": 990000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:07:14Z",
+   "url": "https://m.bunjang.co.kr/products/417385782",
+   "favorites": 19,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463267668,
+   "title": "주우재 시계 세이코 프로스펙스 SNE573 다이버 솔라 (단품)",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T12:35:39Z",
+   "url": "https://m.bunjang.co.kr/products/463267668",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 463177727,
    "title": "세이코 프로스펙스 터틀 SRP777K1",
-   "price": 700000,
+   "price": 580000,
    "status": "SELLING",
    "updated_at": "2026-12-21T07:37:10Z",
    "url": "https://m.bunjang.co.kr/products/463177727",
@@ -91,17 +150,6 @@
    "updated_at": "2026-12-21T03:34:58Z",
    "url": "https://m.bunjang.co.kr/products/457793737",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462739041,
-   "title": "세이코 PADI 프로스펙스 솔라 다이버 튜나 sne499j1",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T01:14:39Z",
-   "url": "https://m.bunjang.co.kr/products/462739041",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -172,30 +220,6 @@
    "condition": "중고"
   },
   {
-   "pid": 444932991,
-   "title": "세이코 프로스펙스 SPB183 캡틴 윌라드 블루 한정판",
-   "price": 1400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T07:10:26Z",
-   "url": "https://m.bunjang.co.kr/products/444932991",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417385782,
-   "title": "(새제품급) 세이코 터틀[프로스펙스 파디 콜라보 한정판]",
-   "price": 990000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:41:21Z",
-   "url": "https://m.bunjang.co.kr/products/417385782",
-   "favorites": 19,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 444848885,
    "title": "세이코 프로스펙스 다이버 시계 SRPE93k1 새상품",
    "price": 660000,
@@ -251,7 +275,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T04:44:10Z",
    "url": "https://m.bunjang.co.kr/products/442398890",
-   "favorites": 15,
+   "favorites": 16,
    "tags": [
     "풀박스",
     "박스있음"
@@ -294,11 +318,11 @@
   {
    "pid": 452763429,
    "title": "세이코 프로스펙스 알피니스트 SPB121J1/SBDC091 브라운 그린",
-   "price": 1350000,
+   "price": 1330000,
    "status": "SELLING",
    "updated_at": "2026-11-26T21:09:46Z",
    "url": "https://m.bunjang.co.kr/products/452763429",
-   "favorites": 5,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -448,5 +472,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:53:49+09:00"
+ "collected_at": "2026-12-23T05:47:35+09:00"
 }

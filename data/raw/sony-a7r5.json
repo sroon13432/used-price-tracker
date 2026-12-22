@@ -7,22 +7,22 @@
  ],
  "search_totals": {
   "A7R5": 283,
-  "소니 A7R5": 41,
-  "A7R V": 100
+  "소니 A7R5": 40,
+  "A7R V": 102
  },
- "fetched": 261,
- "unique": 213,
+ "fetched": 262,
+ "unique": 210,
  "kept": 12,
  "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 201,
+ "dropped": 198,
  "stats": {
   "count": 12,
   "count_before_iqr": 12,
-  "median": 2950000,
-  "mean": 3031083,
-  "p25": 2787000,
+  "median": 3000000,
+  "mean": 3043583,
+  "p25": 2793750,
   "p75": 3400000,
   "min": 2500000,
   "max": 3400000
@@ -31,11 +31,22 @@
   {
    "pid": 460884665,
    "title": "소니 A7R5",
-   "price": 2850000,
+   "price": 3000000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T10:07:42Z",
+   "updated_at": "2026-12-22T16:37:13Z",
    "url": "https://m.bunjang.co.kr/products/460884665",
-   "favorites": 2,
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429184793,
+   "title": "소니 알파 a7R5 미러리스 카메라",
+   "price": 3400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T05:06:21Z",
+   "url": "https://m.bunjang.co.kr/products/429184793",
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -44,10 +55,23 @@
    "title": "소니 정품 A7R5 판매합니다..",
    "price": 3400000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T03:05:55Z",
+   "updated_at": "2026-12-22T04:34:07Z",
    "url": "https://m.bunjang.co.kr/products/422628912",
    "favorites": 19,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434404992,
+   "title": "[보증남음] a7r5(20만원 상당 서비스 포함)",
+   "price": 3400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:21:03Z",
+   "url": "https://m.bunjang.co.kr/products/434404992",
+   "favorites": 7,
+   "tags": [
+    "AS/보증"
+   ],
    "condition": "중고"
   },
   {
@@ -58,17 +82,6 @@
    "updated_at": "2026-12-21T02:17:55Z",
    "url": "https://m.bunjang.co.kr/products/451895133",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 429184793,
-   "title": "소니 알파 a7R5 미러리스 카메라",
-   "price": 3400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T01:16:45Z",
-   "url": "https://m.bunjang.co.kr/products/429184793",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -92,19 +105,6 @@
    "url": "https://m.bunjang.co.kr/products/462774259",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434404992,
-   "title": "[보증남음] a7r5(20만원 상당 서비스 포함)",
-   "price": 3400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:25:14Z",
-   "url": "https://m.bunjang.co.kr/products/434404992",
-   "favorites": 7,
-   "tags": [
-    "AS/보증"
-   ],
    "condition": "중고"
   },
   {
@@ -166,5 +166,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:44:22+09:00"
+ "collected_at": "2026-12-23T05:38:09+09:00"
 }

@@ -10,22 +10,35 @@
  },
  "fetched": 121,
  "unique": 103,
- "kept": 22,
- "used_for_stats": 20,
+ "kept": 21,
+ "used_for_stats": 19,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 81,
+ "dropped": 82,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 20,
-  "median": 162000,
-  "mean": 173579,
+  "count": 18,
+  "count_before_iqr": 19,
+  "median": 166000,
+  "mean": 173111,
   "p25": 130000,
-  "p75": 204000,
+  "p75": 204250,
   "min": 100000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 458758544,
+   "title": "MSI MAG Z690 TORPEDO DDR5 메인보드 신품",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T17:30:59Z",
+   "url": "https://m.bunjang.co.kr/products/458758544",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 463297983,
    "title": "MSI MPG Z690 FORCE WIFI 화이트(실버) DDR5 메인보드",
@@ -34,17 +47,6 @@
    "updated_at": "2026-12-21T14:01:14Z",
    "url": "https://m.bunjang.co.kr/products/463297983",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463163434,
-   "title": "Z690M Snow dream-w",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T06:42:55Z",
-   "url": "https://m.bunjang.co.kr/products/463163434",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -62,11 +64,11 @@
   {
    "pid": 459132037,
    "title": "기가바이트 Z690 UD DDR4 12세대 14세대 메인보드",
-   "price": 217000,
+   "price": 205000,
    "status": "SELLING",
    "updated_at": "2026-12-20T12:31:51Z",
    "url": "https://m.bunjang.co.kr/products/459132037",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -104,22 +106,9 @@
    "condition": "중고"
   },
   {
-   "pid": 458758544,
-   "title": "MSI MAG Z690 TORPEDO DDR5 메인보드 신품",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T22:49:49Z",
-   "url": "https://m.bunjang.co.kr/products/458758544",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 455761961,
    "title": "애즈락 Z690 PRO RS 인텔 메인보드",
-   "price": 150000,
+   "price": 130000,
    "status": "SELLING",
    "updated_at": "2026-12-17T08:54:20Z",
    "url": "https://m.bunjang.co.kr/products/455761961",
@@ -163,11 +152,11 @@
   {
    "pid": 455767012,
    "title": "기가바이트 Z690 AORUS ELITE D4 인텔 1700소켓 메인보드",
-   "price": 290000,
+   "price": 240000,
    "status": "SELLING",
    "updated_at": "2026-12-01T06:37:39Z",
    "url": "https://m.bunjang.co.kr/products/455767012",
-   "favorites": 6,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -246,7 +235,7 @@
    "status": "SELLING",
    "updated_at": "2026-04-30T05:36:24Z",
    "url": "https://m.bunjang.co.kr/products/404943126",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -257,7 +246,7 @@
    "status": "SELLING",
    "updated_at": "2026-03-24T04:14:52Z",
    "url": "https://m.bunjang.co.kr/products/397102498",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -273,5 +262,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:22:02+09:00"
+ "collected_at": "2026-12-23T06:15:54+09:00"
 }

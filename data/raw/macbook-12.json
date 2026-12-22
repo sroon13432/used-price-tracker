@@ -6,26 +6,37 @@
  ],
  "search_totals": {
   "맥북 12": 711,
-  "맥북 12인치": 344
+  "맥북 12인치": 348
  },
- "fetched": 240,
- "unique": 187,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 214,
+ "unique": 163,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 177,
+ "dropped": 152,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 255000,
-  "mean": 269800,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 260000,
+  "mean": 269818,
   "p25": 200000,
-  "p75": 324750,
+  "p75": 300000,
   "min": 190000,
   "max": 420000
  },
  "listings": [
+  {
+   "pid": 455245682,
+   "title": "뉴맥북 12인치 핑크 8g 256g",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:03:24Z",
+   "url": "https://m.bunjang.co.kr/products/455245682",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 451343785,
    "title": "뉴맥북 2015 12인치 골드 256기가 충전기, 잭 포함",
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T00:06:10Z",
    "url": "https://m.bunjang.co.kr/products/432942269",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -77,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-21T15:20:50Z",
    "url": "https://m.bunjang.co.kr/products/442015838",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +148,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:26:44+09:00"
+ "collected_at": "2026-12-23T06:20:36+09:00"
 }

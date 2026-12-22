@@ -5,27 +5,49 @@
   "LG 시네빔 프로젝터"
  ],
  "search_totals": {
-  "LG 시네빔": 57,
-  "LG 시네빔 프로젝터": 35
+  "LG 시네빔": 56,
+  "LG 시네빔 프로젝터": 34
  },
- "fetched": 92,
- "unique": 56,
- "kept": 38,
+ "fetched": 90,
+ "unique": 55,
+ "kept": 37,
  "used_for_stats": 31,
- "excluded_new": 7,
+ "excluded_new": 6,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
   "count": 31,
   "count_before_iqr": 31,
-  "median": 410000,
-  "mean": 531516,
+  "median": 400000,
+  "mean": 501355,
   "p25": 250000,
-  "p75": 850000,
+  "p75": 684000,
   "min": 180000,
-  "max": 1200000
+  "max": 1070000
  },
  "listings": [
+  {
+   "pid": 434831475,
+   "title": "LG 시네빔큐브",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T10:46:19Z",
+   "url": "https://m.bunjang.co.kr/products/434831475",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463479860,
+   "title": "시네빔 LG HF65LA 빔프로젝터 상태좋음",
+   "price": 315000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:01:58Z",
+   "url": "https://m.bunjang.co.kr/products/463479860",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 433161038,
    "title": "LG 시네빔 큐브 - 박스미개봉 새상품",
@@ -47,7 +69,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T13:24:48Z",
    "url": "https://m.bunjang.co.kr/products/463284746",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -63,19 +85,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462229594,
-   "title": "(미개봉) LG전자 시네빔 PU615U 4K 초단초점 빔프로젝터",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T21:43:27Z",
-   "url": "https://m.bunjang.co.kr/products/462229594",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 462896768,
    "title": "LG 시네빔 PF50KS + 크롬캐스트 + 삼각대 + 스크린 일괄",
    "price": 290000,
@@ -89,7 +98,7 @@
   {
    "pid": 462732678,
    "title": "엘지 시네빔 hu70la",
-   "price": 600000,
+   "price": 550000,
    "status": "SELLING",
    "updated_at": "2026-12-20T03:46:37Z",
    "url": "https://m.bunjang.co.kr/products/462732678",
@@ -120,17 +129,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 434831475,
-   "title": "LG 시네빔큐브",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T16:09:08Z",
-   "url": "https://m.bunjang.co.kr/products/434831475",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 381827327,
@@ -168,17 +166,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 446504783,
-   "title": "LG 시네빔 HU810PW 4K프로젝터",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T03:40:28Z",
-   "url": "https://m.bunjang.co.kr/products/446504783",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 422743795,
    "title": "LG 시네빔 PF50KS 빔프로젝터",
    "price": 370000,
@@ -209,7 +196,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-09T13:41:19Z",
    "url": "https://m.bunjang.co.kr/products/447275997",
-   "favorites": 23,
+   "favorites": 24,
    "tags": [
     "풀박스",
     "박스있음"
@@ -469,5 +456,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:12:37+09:00"
+ "collected_at": "2026-12-23T06:01:45+09:00"
 }

@@ -5,21 +5,21 @@
   "RTX 2070 SUPER 8GB"
  ],
  "search_totals": {
-  "RTX 2070 SUPER": 32,
+  "RTX 2070 SUPER": 31,
   "RTX 2070 SUPER 8GB": 4
  },
- "fetched": 36,
- "unique": 32,
+ "fetched": 35,
+ "unique": 31,
  "kept": 11,
  "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 20,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 250000,
-  "mean": 276818,
+  "mean": 276364,
   "p25": 240000,
   "p75": 300000,
   "min": 230000,
@@ -27,24 +27,35 @@
  },
  "listings": [
   {
-   "pid": 430531725,
-   "title": "RTX2070SUPER ( RTX3060 보다 성능좋음) 그래픽카드 팝니다",
-   "price": 230000,
+   "pid": 463463540,
+   "title": "조텍 RTX 2070 SUPER MINI 8GB 그래픽카드 2060 1660 1080",
+   "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T01:25:16Z",
-   "url": "https://m.bunjang.co.kr/products/430531725",
-   "favorites": 86,
+   "updated_at": "2026-12-22T08:04:06Z",
+   "url": "https://m.bunjang.co.kr/products/463463540",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 460121264,
    "title": "기가바이트 AORUS RTX 2070 SUPER 8GB 그래픽카드",
-   "price": 295000,
+   "price": 290000,
    "status": "SELLING",
-   "updated_at": "2026-12-15T08:12:12Z",
+   "updated_at": "2026-12-22T05:20:17Z",
    "url": "https://m.bunjang.co.kr/products/460121264",
    "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430531725,
+   "title": "RTX2070SUPER ( RTX3060 보다 성능좋음) 그래픽카드 팝니다",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:10:41Z",
+   "url": "https://m.bunjang.co.kr/products/430531725",
+   "favorites": 86,
    "tags": [],
    "condition": "중고"
   },
@@ -88,21 +99,10 @@
    "status": "SELLING",
    "updated_at": "2026-10-17T04:47:01Z",
    "url": "https://m.bunjang.co.kr/products/440754694",
-   "favorites": 32,
+   "favorites": 33,
    "tags": [
     "직거래"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 392974911,
-   "title": "RTX 2070 super 3펜 8gb 팝니다",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-09-26T05:35:05Z",
-   "url": "https://m.bunjang.co.kr/products/392974911",
-   "favorites": 29,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -150,5 +150,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "collected_at": "2026-12-23T05:57:02+09:00"
 }

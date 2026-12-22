@@ -5,27 +5,38 @@
   "후지필름 X-T10"
  ],
  "search_totals": {
-  "후지 X-T10": 32,
-  "후지필름 X-T10": 32
+  "후지 X-T10": 31,
+  "후지필름 X-T10": 31
  },
- "fetched": 64,
- "unique": 32,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 62,
+ "unique": 31,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 25,
+ "dropped": 23,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 550000,
-  "mean": 578571,
-  "p25": 500000,
-  "p75": 640000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 535000,
+  "mean": 560000,
+  "p25": 447500,
+  "p75": 632500,
   "min": 430000,
   "max": 800000
  },
  "listings": [
+  {
+   "pid": 463454496,
+   "title": "후지필름 X-T100 TTArtisan 50mm F2.0 렌즈 블랙",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T07:27:27Z",
+   "url": "https://m.bunjang.co.kr/products/463454496",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462903402,
    "title": "후지필름 미러리스 카메라 X-T100 다크실버",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T12:05:10Z",
    "url": "https://m.bunjang.co.kr/products/462903402",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T18:11:24Z",
    "url": "https://m.bunjang.co.kr/products/456311455",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +115,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:36:09+09:00"
+ "collected_at": "2026-12-23T06:30:02+09:00"
 }

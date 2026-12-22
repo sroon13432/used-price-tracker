@@ -4,34 +4,45 @@
   "오메가 컨스텔레이션"
  ],
  "search_totals": {
-  "오메가 컨스텔레이션": 116
+  "오메가 컨스텔레이션": 113
  },
- "fetched": 107,
- "unique": 106,
- "kept": 86,
- "used_for_stats": 86,
+ "fetched": 113,
+ "unique": 112,
+ "kept": 84,
+ "used_for_stats": 84,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 28,
  "stats": {
-  "count": 86,
-  "count_before_iqr": 86,
-  "median": 1600000,
-  "mean": 1802919,
-  "p25": 1240000,
-  "p75": 2225000,
+  "count": 84,
+  "count_before_iqr": 84,
+  "median": 1610000,
+  "mean": 1815726,
+  "p25": 1242500,
+  "p75": 2275000,
   "min": 700000,
   "max": 3650000
  },
  "listings": [
   {
-   "pid": 440194411,
-   "title": "오메가 컨스텔레이션 만하탄 18K 콤비 (1448/431 / 쿼츠)",
-   "price": 990000,
+   "pid": 461553835,
+   "title": "오메가 컨스텔레이션 점보 자동시계",
+   "price": 1400000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T13:37:36Z",
-   "url": "https://m.bunjang.co.kr/products/440194411",
-   "favorites": 15,
+   "updated_at": "2026-12-22T15:01:12Z",
+   "url": "https://m.bunjang.co.kr/products/461553835",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448366963,
+   "title": "오메가 컨스텔레이션 작은 사이즈",
+   "price": 1240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T13:14:17Z",
+   "url": "https://m.bunjang.co.kr/products/448366963",
+   "favorites": 27,
    "tags": [],
    "condition": "중고"
   },
@@ -40,8 +51,19 @@
    "title": "오메가 (Omega) 컨스틸레이션/컨스텔레이션 18k 콤비 드레스워치",
    "price": 1400000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T09:01:48Z",
+   "updated_at": "2026-12-22T04:13:16Z",
    "url": "https://m.bunjang.co.kr/products/444175774",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440194411,
+   "title": "오메가 컨스텔레이션 만하탄 18K 콤비 (1448/431 / 쿼츠)",
+   "price": 990000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T13:37:36Z",
+   "url": "https://m.bunjang.co.kr/products/440194411",
    "favorites": 15,
    "tags": [],
    "condition": "중고"
@@ -75,7 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T05:35:51Z",
    "url": "https://m.bunjang.co.kr/products/463146778",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -86,29 +108,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T19:41:29Z",
    "url": "https://m.bunjang.co.kr/products/439935274",
-   "favorites": 40,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461553835,
-   "title": "오메가 컨스텔레이션 점보 자동시계",
-   "price": 1500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:31:30Z",
-   "url": "https://m.bunjang.co.kr/products/461553835",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448366963,
-   "title": "오메가 컨스텔레이션 작은 사이즈",
-   "price": 1240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:42:36Z",
-   "url": "https://m.bunjang.co.kr/products/448366963",
-   "favorites": 27,
+   "favorites": 41,
    "tags": [],
    "condition": "중고"
   },
@@ -141,7 +141,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T23:31:15Z",
    "url": "https://m.bunjang.co.kr/products/462676520",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -177,7 +177,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T04:29:26Z",
    "url": "https://m.bunjang.co.kr/products/459616100",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -210,7 +210,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T03:24:54Z",
    "url": "https://m.bunjang.co.kr/products/461821132",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -245,7 +245,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T10:50:31Z",
    "url": "https://m.bunjang.co.kr/products/461658167",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -305,17 +305,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461033590,
-   "title": "오메가 컨스텔레이션 오토매틱",
-   "price": 1400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T05:48:20Z",
-   "url": "https://m.bunjang.co.kr/products/461033590",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461032532,
    "title": "오메가 컨스텔레이션 오토매틱",
    "price": 1400000,
@@ -351,11 +340,11 @@
   {
    "pid": 459302582,
    "title": "오메가 컨스텔레이션 실버 쿼츠 35mm(정식 오버홀)",
-   "price": 2650000,
+   "price": 2600000,
    "status": "SELLING",
    "updated_at": "2026-12-10T11:35:05Z",
    "url": "https://m.bunjang.co.kr/products/459302582",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -393,24 +382,13 @@
    "condition": "중고"
   },
   {
-   "pid": 458594562,
-   "title": "오메가 컨스텔레이션 애프터 다이아 세팅 쿼츠",
-   "price": 880000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T06:24:45Z",
-   "url": "https://m.bunjang.co.kr/products/458594562",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 449604675,
    "title": "올제치 70's 오버홀 오메가 컨스텔레이션 데이데이트 오토매틱 (Rare 168.045)18k 화이트 골드 베젤",
    "price": 1400000,
    "status": "SELLING",
    "updated_at": "2026-12-08T02:59:41Z",
    "url": "https://m.bunjang.co.kr/products/449604675",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -476,7 +454,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T13:11:33Z",
    "url": "https://m.bunjang.co.kr/products/454156503",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -516,7 +494,7 @@
   {
    "pid": 446665682,
    "title": "오메가 컨스텔레이션 크로노미터 백금베젤 빈티지",
-   "price": 1350000,
+   "price": 1250000,
    "status": "SELLING",
    "updated_at": "2026-11-23T15:15:01Z",
    "url": "https://m.bunjang.co.kr/products/446665682",
@@ -795,7 +773,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-01T01:56:25Z",
    "url": "https://m.bunjang.co.kr/products/427819358",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -973,10 +951,10 @@
    "status": "SELLING",
    "updated_at": "2026-01-06T09:17:01Z",
    "url": "https://m.bunjang.co.kr/products/380622185",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:26:44+09:00"
+ "collected_at": "2026-12-23T06:20:36+09:00"
 }

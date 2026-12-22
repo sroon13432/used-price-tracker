@@ -5,49 +5,27 @@
   "RTX 2070 8GB"
  ],
  "search_totals": {
-  "RTX 2070": 328,
-  "RTX 2070 8GB": 15
+  "RTX 2070": 326,
+  "RTX 2070 8GB": 14
  },
- "fetched": 135,
- "unique": 102,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 134,
+ "unique": 101,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 97,
+ "dropped": 98,
  "stats": {
-  "count": 5,
+  "count": 3,
   "median": 220000,
-  "mean": 228400,
+  "mean": 216000,
   "p25": 190000,
-  "p75": 279000,
+  "p75": 238000,
   "min": 190000,
-  "max": 279000,
+  "max": 238000,
   "small_sample": true
  },
  "listings": [
-  {
-   "pid": 463300728,
-   "title": "RTX2070 중고 판매",
-   "price": 215000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T14:10:04Z",
-   "url": "https://m.bunjang.co.kr/products/463300728",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462358688,
-   "title": "PALIT 지포스 RTX 2070 8GB 그래픽카드 중고",
-   "price": 279000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T00:27:33Z",
-   "url": "https://m.bunjang.co.kr/products/462358688",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 422766398,
    "title": "nvidia rtx 2070 8GB 그래픽카드",
@@ -82,5 +60,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "collected_at": "2026-12-23T05:57:02+09:00"
 }

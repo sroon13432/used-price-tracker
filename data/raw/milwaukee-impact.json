@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "밀워키 임팩트": 14,
-  "밀워키 임팩트 드라이버": 5
+  "밀워키 임팩트 드라이버": 4
  },
- "fetched": 19,
+ "fetched": 18,
  "unique": 14,
  "kept": 10,
  "used_for_stats": 8,
@@ -16,22 +16,35 @@
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 8,
+  "count": 7,
   "count_before_iqr": 8,
-  "median": 275000,
-  "mean": 238500,
-  "p25": 123750,
-  "p75": 297500,
-  "min": 78000,
+  "median": 280000,
+  "mean": 283571,
+  "p25": 250000,
+  "p75": 300000,
+  "min": 210000,
   "max": 385000
  },
  "listings": [
+  {
+   "pid": 463466655,
+   "title": "밀워키 임팩트 렌치 충전기 배터리 세트",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T08:15:23Z",
+   "url": "https://m.bunjang.co.kr/products/463466655",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 460875009,
    "title": "밀워키 임팩트 밀워키 임팩본체",
    "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T03:07:45Z",
+   "updated_at": "2026-12-22T04:28:18Z",
    "url": "https://m.bunjang.co.kr/products/460875009",
    "favorites": 2,
    "tags": [],
@@ -49,19 +62,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451749999,
-   "title": "18V 밀워키 전동 임팩트 드라이버 호완용 베어툴 배터리 미포함",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:20:47Z",
-   "url": "https://m.bunjang.co.kr/products/451749999",
-   "favorites": 7,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
   },
   {
    "pid": 461573599,
@@ -145,5 +145,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:22:02+09:00"
+ "collected_at": "2026-12-23T06:15:54+09:00"
 }

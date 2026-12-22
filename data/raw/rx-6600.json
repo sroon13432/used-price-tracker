@@ -6,36 +6,47 @@
   "라데온 6600"
  ],
  "search_totals": {
-  "RX 6600": 60,
+  "RX 6600": 58,
   "6600 그래픽카드": 4,
   "라데온 6600": 8
  },
- "fetched": 72,
- "unique": 62,
+ "fetched": 70,
+ "unique": 60,
  "kept": 6,
  "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 56,
+ "dropped": 54,
  "stats": {
   "count": 6,
   "count_before_iqr": 6,
-  "median": 270000,
-  "mean": 258333,
-  "p25": 220000,
-  "p75": 282500,
+  "median": 275000,
+  "mean": 271667,
+  "p25": 253750,
+  "p75": 293750,
   "min": 220000,
-  "max": 290000
+  "max": 305000
  },
  "listings": [
   {
-   "pid": 463290452,
-   "title": "rx6600",
-   "price": 220000,
+   "pid": 461892594,
+   "title": "ASUS 그래픽카드 DUAL RX6600 8G V2",
+   "price": 305000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T13:40:46Z",
-   "url": "https://m.bunjang.co.kr/products/463290452",
-   "favorites": 4,
+   "updated_at": "2026-12-22T10:14:36Z",
+   "url": "https://m.bunjang.co.kr/products/461892594",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462115036,
+   "title": "MSI 라데온 RX 6600 MECH 2X D6 8GB",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:07:33Z",
+   "url": "https://m.bunjang.co.kr/products/462115036",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -47,17 +58,6 @@
    "updated_at": "2026-12-21T08:45:40Z",
    "url": "https://m.bunjang.co.kr/products/463197138",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462115036,
-   "title": "MSI 라데온 RX 6600 MECH 2X D6 8GB",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:47:14Z",
-   "url": "https://m.bunjang.co.kr/products/462115036",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -98,5 +98,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:39:38+09:00"
+ "collected_at": "2026-12-23T05:33:26+09:00"
 }

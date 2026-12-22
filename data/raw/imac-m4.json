@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "아이맥 M4": 62,
-  "아이맥 M4 24인치": 26
+  "아이맥 M4 24인치": 25
  },
- "fetched": 88,
+ "fetched": 87,
  "unique": 53,
  "kept": 27,
  "used_for_stats": 23,
@@ -18,14 +18,38 @@
  "stats": {
   "count": 23,
   "count_before_iqr": 23,
-  "median": 1635000,
-  "mean": 1694924,
+  "median": 1744000,
+  "mean": 1731880,
   "p25": 1500000,
   "p75": 1900000,
   "min": 1000000,
-  "max": 2270000
+  "max": 2300000
  },
  "listings": [
+  {
+   "pid": 463600018,
+   "title": "애플 아이맥 M4 24GB 1TB 실버 CTO 고급형 S급 애플케어",
+   "price": 2300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T16:05:37Z",
+   "url": "https://m.bunjang.co.kr/products/463600018",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462040204,
+   "title": "애플 아이맥 24인치 M4 블루 16GB / 256GB (보증 2027.03)",
+   "price": 1450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:27:01Z",
+   "url": "https://m.bunjang.co.kr/products/462040204",
+   "favorites": 5,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 459432957,
    "title": "애플 아이맥 24인치 m4 16기가 256GB 상태 SS급",
@@ -33,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T15:24:06Z",
    "url": "https://m.bunjang.co.kr/products/459432957",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -73,30 +97,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462626544,
-   "title": "아이맥 24인치 m4 16g 512g 마지막 가격인하입니다.",
-   "price": 1450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T14:58:46Z",
-   "url": "https://m.bunjang.co.kr/products/462626544",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462040204,
-   "title": "애플 아이맥 24인치 M4 블루 16GB / 256GB (보증 2027.03)",
-   "price": 1450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T17:34:29Z",
-   "url": "https://m.bunjang.co.kr/products/462040204",
-   "favorites": 5,
-   "tags": [
-    "AS/보증"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 461808878,
    "title": "아이맥 m4 24 cpu/gpu 10 24기가 용량 256기가 실버",
    "price": 1500000,
@@ -114,7 +114,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T07:26:25Z",
    "url": "https://m.bunjang.co.kr/products/461599945",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -334,5 +334,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:58:31+09:00"
+ "collected_at": "2026-12-23T05:52:19+09:00"
 }

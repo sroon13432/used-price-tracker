@@ -17,15 +17,26 @@
  "dropped": 11,
  "stats": {
   "count": 2,
-  "median": 97500,
-  "mean": 97500,
+  "median": 95000,
+  "mean": 95000,
   "p25": 95000,
-  "p75": 100000,
+  "p75": 95000,
   "min": 95000,
-  "max": 100000,
+  "max": 95000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 456845402,
+   "title": "GIGABYTE B550M DS3H 듀러블에디션",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:06:38Z",
+   "url": "https://m.bunjang.co.kr/products/456845402",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 438673456,
    "title": "(미개봉) 기가바이트 B550 Gaming X V2 메인보드 팝니다.",
@@ -40,17 +51,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 456845402,
-   "title": "GIGABYTE B550M DS3H 듀러블에디션",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T01:51:45Z",
-   "url": "https://m.bunjang.co.kr/products/456845402",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 441889088,
    "title": "GIGABYTE B550M AORUS ELITE 메인보드",
    "price": 95000,
@@ -62,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "collected_at": "2026-12-23T05:57:02+09:00"
 }

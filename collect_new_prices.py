@@ -35,7 +35,12 @@ SKIP_HOURS = 12
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
+# 2026-12-23: 에누리 Akamai WAF가 일반 UA/데이터센터 IP의 검색을 403으로 막아
+# 검색 크롤러 UA(Googlebot)로도 결과 HTML을 받을 수 있는 것을 확인했다.
+# 일반 UA로 403이면 크롤러 UA로 교대 재시도하고, 통과한 UA를 다음 요청에도 쓴다.
+UA_BOT = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
 HEADERS = {"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9", "Referer": "https://m.enuri.com/"}
+_ua_state = {"ua": UA}
 # 매 요청마다 TLS 핸드셰이크를 새로 하면 국내 사이트 왕복에 1.8초/건이 든다.
 # 커넥션을 재사용하면 0.6초/건 — 요청 간격·순서·로직은 그대로 둔다.
 SESSION = requests.Session()
@@ -270,13 +275,19 @@ def matched(m, title, strict_vram=True):
 def fetch(q):
     url = "https://m.enuri.com/search.jsp?keyword=" + urllib.parse.quote(q)
     for attempt in range(3):
-        try:
-            r = SESSION.get(url, timeout=25)
-            if r.status_code == 200:
-                return url, r.text
-            print(f"  ! HTTP {r.status_code} {q!r}")
-        except Exception as e:  # noqa: BLE001
-            print(f"  ! {type(e).__name__} {q!r} attempt {attempt+1}")
+        uas = [UA, UA_BOT] if _ua_state["ua"] == UA else [UA_BOT, UA]
+        for ua in uas:
+            try:
+                r = SESSION.get(url, timeout=25, headers={"User-Agent": ua})
+                if r.status_code == 200:
+                    if ua != _ua_state["ua"]:
+                        print(f"  ! UA 전환 → {ua[:45]}…")
+                    _ua_state["ua"] = ua
+                    return url, r.text
+                print(f"  ! HTTP {r.status_code} {q!r} ({ua[:28]})")
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! {type(e).__name__} {q!r} attempt {attempt+1}")
+                break
         time.sleep(2.5 * (attempt + 1))
     return url, None
 

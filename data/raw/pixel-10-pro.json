@@ -5,23 +5,38 @@
   "구글 픽셀 10 프로"
  ],
  "search_totals": {
-  "픽셀 10 프로": 1,
-  "구글 픽셀 10 프로": 0
+  "픽셀 10 프로": 2,
+  "구글 픽셀 10 프로": 1
  },
- "fetched": 1,
- "unique": 1,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 3,
+ "unique": 2,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 1170000,
+  "mean": 1170000,
+  "p25": 1170000,
+  "p75": 1170000,
+  "min": 1170000,
+  "max": 1170000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-22T05:58:31+09:00"
+ "listings": [
+  {
+   "pid": 463431946,
+   "title": "구글 픽셀 10 프로 폴드, 정품케이스",
+   "price": 1170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T05:56:49Z",
+   "url": "https://m.bunjang.co.kr/products/463431946",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-23T05:52:19+09:00"
 }

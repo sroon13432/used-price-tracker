@@ -5,7 +5,7 @@
   "타이틀리스트 TS2 드라이버"
  ],
  "search_totals": {
-  "타이틀리스트 TS2": 837,
+  "타이틀리스트 TS2": 834,
   "타이틀리스트 TS2 드라이버": 324
  },
  "fetched": 240,
@@ -18,14 +18,25 @@
  "stats": {
   "count": 130,
   "count_before_iqr": 130,
-  "median": 218500,
-  "mean": 227861,
-  "p25": 184350,
+  "median": 218300,
+  "mean": 227576,
+  "p25": 182400,
   "p75": 278050,
   "min": 85000,
   "max": 348000
  },
  "listings": [
+  {
+   "pid": 391723702,
+   "title": "타이틀리스트 TS2 드라이버  여성드라이버 11.5도40g샤프트",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T23:49:45Z",
+   "url": "https://m.bunjang.co.kr/products/391723702",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463344118,
    "title": "타이틀리스트 TS2 9.5도 5S 드라이버(36619)",
@@ -434,17 +445,6 @@
    "condition": "중고"
   },
   {
-   "pid": 391723702,
-   "title": "타이틀리스트 TS2 드라이버  여성드라이버 11.5도40g샤프트",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T09:02:40Z",
-   "url": "https://m.bunjang.co.kr/products/391723702",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457267113,
    "title": "타이틀리스트 TS2 5번 18도 남성용 중고 우드",
    "price": 190000,
@@ -610,12 +610,12 @@
    "condition": "중고"
   },
   {
-   "pid": 453487967,
+   "pid": 453487573,
    "title": "중고 타이틀리스트 TS2 5번우드 헤드 18도 중고",
    "price": 139000,
    "status": "SELLING",
-   "updated_at": "2026-11-27T20:18:14Z",
-   "url": "https://m.bunjang.co.kr/products/453487967",
+   "updated_at": "2026-11-27T20:12:24Z",
+   "url": "https://m.bunjang.co.kr/products/453487573",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -1129,7 +1129,7 @@
   {
    "pid": 440426748,
    "title": "타이틀리스트 TS2 4번 16.5도 우드 스피더 SR20024033...",
-   "price": 217000,
+   "price": 180000,
    "status": "SELLING",
    "updated_at": "2026-10-15T22:48:20Z",
    "url": "https://m.bunjang.co.kr/products/440426748",
@@ -1457,5 +1457,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:36:09+09:00"
+ "collected_at": "2026-12-23T06:30:02+09:00"
 }

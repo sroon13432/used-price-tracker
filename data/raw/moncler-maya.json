@@ -4,26 +4,37 @@
   "몽클레르 마야"
  ],
  "search_totals": {
-  "몽클레르 마야": 643
+  "몽클레르 마야": 629
  },
  "fetched": 120,
  "unique": 120,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 114,
+ "dropped": 116,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 2090000,
-  "mean": 2095000,
-  "p25": 1535000,
-  "p75": 2537500,
+  "count": 4,
+  "median": 2300000,
+  "mean": 2260000,
+  "p25": 1490000,
+  "p75": 2950000,
   "min": 1490000,
-  "max": 2950000
+  "max": 2950000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 462069370,
+   "title": "25FW 몽클레르 마야 후드 쇼트 다운 자켓 블랙",
+   "price": 1490000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T08:58:35Z",
+   "url": "https://m.bunjang.co.kr/products/462069370",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462373236,
    "title": "[4] 몽클레르 마야 70 후드 숏 다운 자켓 블랙",
@@ -32,39 +43,6 @@
    "updated_at": "2026-12-21T19:57:10Z",
    "url": "https://m.bunjang.co.kr/products/462373236",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460182778,
-   "title": "[6사이즈/매장판] 몽클레어 마야프 패딩 판매합니다. 몽클레르",
-   "price": 1980000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:54:02Z",
-   "url": "https://m.bunjang.co.kr/products/460182778",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462069370,
-   "title": "25FW 몽클레르 마야 후드 쇼트 다운 자켓 블랙",
-   "price": 1490000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:40:49Z",
-   "url": "https://m.bunjang.co.kr/products/462069370",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450894674,
-   "title": "(최종가격) 몽클레르 마야 쇼트 다운 자켓 블랙 - 24FW 사이즈 4",
-   "price": 1550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T23:52:49Z",
-   "url": "https://m.bunjang.co.kr/products/450894674",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -91,5 +69,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:17:20+09:00"
+ "collected_at": "2026-12-23T06:06:28+09:00"
 }

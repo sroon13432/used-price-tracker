@@ -5,27 +5,38 @@
   "WD SN850X 1TB"
  ],
  "search_totals": {
-  "SN850X 1TB": 7,
-  "WD SN850X 1TB": 5
+  "SN850X 1TB": 8,
+  "WD SN850X 1TB": 6
  },
- "fetched": 12,
- "unique": 7,
- "kept": 5,
- "used_for_stats": 3,
+ "fetched": 14,
+ "unique": 8,
+ "kept": 6,
+ "used_for_stats": 4,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 3,
-  "median": 330000,
-  "mean": 350000,
-  "p25": 300000,
+  "count": 4,
+  "median": 315000,
+  "mean": 336250,
+  "p25": 295000,
   "p75": 420000,
-  "min": 300000,
+  "min": 295000,
   "max": 420000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463592736,
+   "title": "샌디스크 WD_BLACK SN850X NVMe SSD 1TB",
+   "price": 295000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:21:51Z",
+   "url": "https://m.bunjang.co.kr/products/463592736",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462963963,
    "title": "WD BLACK SN850X NVMe SSD 1TB 팝니다",
@@ -86,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "collected_at": "2026-12-23T05:57:02+09:00"
 }

@@ -5,27 +5,739 @@
   "나이키 에어 조던 1 미드"
  ],
  "search_totals": {
-  "조던 1 미드": 2125,
-  "나이키 에어 조던 1 미드": 1283
+  "조던 1 미드": 2130,
+  "나이키 에어 조던 1 미드": 1289
  },
  "fetched": 240,
- "unique": 174,
- "kept": 147,
- "used_for_stats": 135,
- "excluded_new": 12,
+ "unique": 166,
+ "kept": 133,
+ "used_for_stats": 128,
+ "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 27,
+ "dropped": 33,
  "stats": {
-  "count": 132,
-  "count_before_iqr": 135,
-  "median": 70500,
-  "mean": 88523,
+  "count": 125,
+  "count_before_iqr": 128,
+  "median": 71000,
+  "mean": 88962,
   "p25": 55000,
-  "p75": 109250,
+  "p75": 105000,
   "min": 40000,
-  "max": 200000
+  "max": 215000
  },
  "listings": [
+  {
+   "pid": 463621541,
+   "title": "[W275/남270] 조던1 미드 라이트 멀베리 DC7267-500",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T19:30:07Z",
+   "url": "https://m.bunjang.co.kr/products/463621541",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462168547,
+   "title": "조던1 미드 라이트 스모크 그레이",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T19:22:18Z",
+   "url": "https://m.bunjang.co.kr/products/462168547",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463425477,
+   "title": "나이키 조던 1 미드 SE 블랙 다크 콩코드",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T16:59:45Z",
+   "url": "https://m.bunjang.co.kr/products/463425477",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 228830570,
+   "title": "조던1 미드라이트 스모크 그레이 280",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T16:41:24Z",
+   "url": "https://m.bunjang.co.kr/products/228830570",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450203136,
+   "title": "나이키 조던 1 미드 울프그레이 240",
+   "price": 43700,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T16:24:19Z",
+   "url": "https://m.bunjang.co.kr/products/450203136",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443636940,
+   "title": "나이키 조던1 미드시카고 250",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:52:37Z",
+   "url": "https://m.bunjang.co.kr/products/443636940",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463073059,
+   "title": "나이키 조던1 미드 게임 로얄화이트 판매합니다",
+   "price": 238000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:47:25Z",
+   "url": "https://m.bunjang.co.kr/products/463073059",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 289671190,
+   "title": "나이키 에어 조던 1 미드 SE",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:03:35Z",
+   "url": "https://m.bunjang.co.kr/products/289671190",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 371486324,
+   "title": "조던 1 미드 화이트 짐레드 (260)",
+   "price": 67000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:02:21Z",
+   "url": "https://m.bunjang.co.kr/products/371486324",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450285855,
+   "title": "나이키 조던 1 미드 라이트 스모크 그레이 앤트러사이트",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:00:01Z",
+   "url": "https://m.bunjang.co.kr/products/450285855",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433078252,
+   "title": "조던1 미드 세일 앤 원 블루 (W280)",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T14:59:51Z",
+   "url": "https://m.bunjang.co.kr/products/433078252",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463581631,
+   "title": "(W) 조던 1 미드 블랙 앤 짐레드",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T14:36:05Z",
+   "url": "https://m.bunjang.co.kr/products/463581631",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 389861806,
+   "title": "조던1 미드 라이트 스모크 그레이 285",
+   "price": 88000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T14:33:38Z",
+   "url": "https://m.bunjang.co.kr/products/389861806",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449654779,
+   "title": "(새제품) 나이키 에어 조던 1 미드 SE 280mm 서밋 화이트",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T14:33:01Z",
+   "url": "https://m.bunjang.co.kr/products/449654779",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 425263705,
+   "title": "나이키 에어조던 1 미드 로얄블루",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T13:54:32Z",
+   "url": "https://m.bunjang.co.kr/products/425263705",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444647887,
+   "title": "새거 220 나이키 에어 조던 1 미드 바스트 그레이 고스트 그린 230",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T13:46:32Z",
+   "url": "https://m.bunjang.co.kr/products/444647887",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 223083773,
+   "title": "나이키 조던 1 미드 노블레드 240 여성용",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T13:39:43Z",
+   "url": "https://m.bunjang.co.kr/products/223083773",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424124234,
+   "title": "에어 조던 1 미드 검흰 스니커즈",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T13:34:52Z",
+   "url": "https://m.bunjang.co.kr/products/424124234",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463544388,
+   "title": "조던 1 미드 SE 다이아몬드 (270)",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T12:37:34Z",
+   "url": "https://m.bunjang.co.kr/products/463544388",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463543431,
+   "title": "조던 1 미드 화이트 스텔스 (280)",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T12:34:51Z",
+   "url": "https://m.bunjang.co.kr/products/463543431",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408945353,
+   "title": "나이키 에어 조던 1 미드 280 다크 콩코드 택시",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T12:29:43Z",
+   "url": "https://m.bunjang.co.kr/products/408945353",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415807917,
+   "title": "조던1 미드 라이트 스모크 그레이 255",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T12:09:26Z",
+   "url": "https://m.bunjang.co.kr/products/415807917",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437105654,
+   "title": "나이키 에어조던1 미드 라이트 스모크 그레이275사이즈",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T11:06:42Z",
+   "url": "https://m.bunjang.co.kr/products/437105654",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463512565,
+   "title": "나이키 에어 조던 1 미드 270",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T11:01:33Z",
+   "url": "https://m.bunjang.co.kr/products/463512565",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395660925,
+   "title": "나이키 에어 조던 1 미드 화이트/그레이 상태 좋음",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T10:59:42Z",
+   "url": "https://m.bunjang.co.kr/products/395660925",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413742143,
+   "title": "나이키 에어 조던 1 미드 트리플 화이트(새상품)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T10:58:40Z",
+   "url": "https://m.bunjang.co.kr/products/413742143",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 412492071,
+   "title": "나이키 에어 조던 1 미드 판매합니다",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T10:47:11Z",
+   "url": "https://m.bunjang.co.kr/products/412492071",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456622125,
+   "title": "에어조던 1 미드 그레이 화이트 블랙260",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:52:00Z",
+   "url": "https://m.bunjang.co.kr/products/456622125",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437734886,
+   "title": "조던 1 미드 다크 콩코드 택시 270",
+   "price": 68000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:48:06Z",
+   "url": "https://m.bunjang.co.kr/products/437734886",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395681259,
+   "title": "에어조던1 미드블랙파이어레드 /레드 280mm",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:44:14Z",
+   "url": "https://m.bunjang.co.kr/products/395681259",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 310453118,
+   "title": "나이키 조던 1 미드 라이트 스모크 그레이 [280]",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:23:09Z",
+   "url": "https://m.bunjang.co.kr/products/310453118",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461031058,
+   "title": "조던 1 미드 다크틸 265",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:22:58Z",
+   "url": "https://m.bunjang.co.kr/products/461031058",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 311547937,
+   "title": "나이키 조던1 미드 옵시디언 280",
+   "price": 123000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:10:17Z",
+   "url": "https://m.bunjang.co.kr/products/311547937",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382326904,
+   "title": "조던1 미드 럭키그린",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:01:57Z",
+   "url": "https://m.bunjang.co.kr/products/382326904",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 280453416,
+   "title": "(265) 나이키 조던1 미드 컬리지 그레이",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T08:35:22Z",
+   "url": "https://m.bunjang.co.kr/products/280453416",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 190070980,
+   "title": "270 나이키 조던1 미드 브레드 토 노블 레드",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T08:33:34Z",
+   "url": "https://m.bunjang.co.kr/products/190070980",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413183675,
+   "title": "나이키 에어 조던 1 미드 울프그레이 245",
+   "price": 47000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T07:28:24Z",
+   "url": "https://m.bunjang.co.kr/products/413183675",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 236848174,
+   "title": "[W290] 조던 1 미드 블랙 짐레드",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T07:23:11Z",
+   "url": "https://m.bunjang.co.kr/products/236848174",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450150880,
+   "title": "(235)조던 1 미드 울프 그레이",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:53:08Z",
+   "url": "https://m.bunjang.co.kr/products/450150880",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413189414,
+   "title": "조던 1 미드 라이트 스모크 그레이 265",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:41:06Z",
+   "url": "https://m.bunjang.co.kr/products/413189414",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458432873,
+   "title": "조던 1 미드 짐레드",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:34:59Z",
+   "url": "https://m.bunjang.co.kr/products/458432873",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421784232,
+   "title": "(W) 조던 1 미드 울프 그레이 290",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:31:01Z",
+   "url": "https://m.bunjang.co.kr/products/421784232",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 367800256,
+   "title": "나이키 에어 조던1 미드 오프 느와르 9911-001 신발 선물",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T06:30:36Z",
+   "url": "https://m.bunjang.co.kr/products/367800256",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 329655115,
+   "title": "조던1 미드 옐로우토 280",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T05:01:56Z",
+   "url": "https://m.bunjang.co.kr/products/329655115",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382998291,
+   "title": "나이키 조던 1 미드 브레드 밴드 255",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:28:41Z",
+   "url": "https://m.bunjang.co.kr/products/382998291",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446194404,
+   "title": "조던 1 미드 라이트 스모크 그레이 앤트러사이트310",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:08:38Z",
+   "url": "https://m.bunjang.co.kr/products/446194404",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463405642,
+   "title": "나이키 에어조던1 미드브레드 블랙파이어레드 운동화 농구화",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:04:05Z",
+   "url": "https://m.bunjang.co.kr/products/463405642",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459348143,
+   "title": "나이키 조던1 미드 스모크 라이트 그레이 270",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:51:59Z",
+   "url": "https://m.bunjang.co.kr/products/459348143",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 279915070,
+   "title": "[270]조던1 블랙토 미드",
+   "price": 129800,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:51:01Z",
+   "url": "https://m.bunjang.co.kr/products/279915070",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 370575415,
+   "title": "나이키(정품) 여성 조던1 미드",
+   "price": 98000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:40:55Z",
+   "url": "https://m.bunjang.co.kr/products/370575415",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 334159651,
+   "title": "나이키 에어조던 1 미드 베얼리 오렌지 220",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:18:21Z",
+   "url": "https://m.bunjang.co.kr/products/334159651",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438493647,
+   "title": "나이키 에어조던1 미드 카멜레온 브라운 퍼",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:58:35Z",
+   "url": "https://m.bunjang.co.kr/products/438493647",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 267746470,
+   "title": "조던1 미드 아크틱 오렌지 235 2회착용",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:55:43Z",
+   "url": "https://m.bunjang.co.kr/products/267746470",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463389587,
+   "title": "(새상품) 나이키 nike 조던 1 미드 짐레드 블랙 554724-610",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T02:47:14Z",
+   "url": "https://m.bunjang.co.kr/products/463389587",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462606204,
+   "title": "조던 1 미드 레이서 블루 상급",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:56:10Z",
+   "url": "https://m.bunjang.co.kr/products/462606204",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 235424911,
+   "title": "조던1 미드 260사이즈 팝니다.무배",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:17:31Z",
+   "url": "https://m.bunjang.co.kr/products/235424911",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439946894,
+   "title": "(새제품) W 조던1 미드 파티클 그레이 285",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T01:09:19Z",
+   "url": "https://m.bunjang.co.kr/products/439946894",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 452206561,
+   "title": "나이키 에어 조던 1 미드 블랙 레드 275",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:42:38Z",
+   "url": "https://m.bunjang.co.kr/products/452206561",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 341482992,
+   "title": "조던1 미드 더치그린",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:23:12Z",
+   "url": "https://m.bunjang.co.kr/products/341482992",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410822681,
+   "title": "조던 1 미드 라이트 스모크 그레이 265",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:21:40Z",
+   "url": "https://m.bunjang.co.kr/products/410822681",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437497735,
+   "title": "에어 조던1 미드 트리플블랙",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T23:41:44Z",
+   "url": "https://m.bunjang.co.kr/products/437497735",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 257208669,
+   "title": "조던 1 미드 라이트 스모크 그레이 팝니다 255",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T23:40:54Z",
+   "url": "https://m.bunjang.co.kr/products/257208669",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 238890116,
+   "title": "나이키 조던1 280 그린토 미드",
+   "price": 84000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T23:28:54Z",
+   "url": "https://m.bunjang.co.kr/products/238890116",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 369093658,
+   "title": "조던 1 미드 SE 크레이터 블랙 275",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T22:36:43Z",
+   "url": "https://m.bunjang.co.kr/products/369093658",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463341438,
    "title": "조던 1 미드 라이트 스모크 그레이 (260)",
@@ -38,218 +750,12 @@
    "condition": "중고"
   },
   {
-   "pid": 331196843,
-   "title": "조던1 미드 브레드 2020 260사이즈",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T16:03:17Z",
-   "url": "https://m.bunjang.co.kr/products/331196843",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443711840,
-   "title": "나이키 에어 조던 1 미드 라이트 스모크 그레이 260",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:58:54Z",
-   "url": "https://m.bunjang.co.kr/products/443711840",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463073059,
-   "title": "나이키 조던1 미드 게임 로얄화이트 판매합니다",
-   "price": 238000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:53:12Z",
-   "url": "https://m.bunjang.co.kr/products/463073059",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 186429865,
-   "title": "(W) 조던 1 미드 SE 시스터후드 265사이즈",
-   "price": 199000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:45:20Z",
-   "url": "https://m.bunjang.co.kr/products/186429865",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442756167,
-   "title": "새상품 나이키 에어 조던1 미드 270mm",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:32:53Z",
-   "url": "https://m.bunjang.co.kr/products/442756167",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 250048888,
-   "title": "조던1 미드 스모크그레이 280",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:29:01Z",
-   "url": "https://m.bunjang.co.kr/products/250048888",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 227590242,
-   "title": "조던1미드 짐레드 270",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:22:38Z",
-   "url": "https://m.bunjang.co.kr/products/227590242",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 245688749,
-   "title": "[새제품]에어조던1 미드(검빨) 275(270실사이즈 추천) 나이키코리아",
-   "price": 189425,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:15:09Z",
-   "url": "https://m.bunjang.co.kr/products/245688749",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 303800554,
-   "title": "에어조던1 미드 SE(화이트/블랙/세일/블루그레이)280사이즈",
-   "price": 148886,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:14:52Z",
-   "url": "https://m.bunjang.co.kr/products/303800554",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 261082041,
-   "title": "에어조던1 미드(브라이트콩코드) 275(270추천)",
-   "price": 148991,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:14:49Z",
-   "url": "https://m.bunjang.co.kr/products/261082041",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 248525264,
-   "title": "[새제품]에어조던1 미드(브라운 퍼플) 275(270실사이즈 추천)",
-   "price": 148972,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:14:46Z",
-   "url": "https://m.bunjang.co.kr/products/248525264",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 461590384,
    "title": "나이키 에어조던1 미드 라이트 스모크 그레이 앤트러사이트",
    "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-21T15:13:28Z",
    "url": "https://m.bunjang.co.kr/products/461590384",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463316569,
-   "title": "조던1 미드 화이트 쉐도우",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:07:49Z",
-   "url": "https://m.bunjang.co.kr/products/463316569",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 259752156,
-   "title": "조던1 미드 SE 트랙 레드 /285사이즈 (가격인하)",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:01:09Z",
-   "url": "https://m.bunjang.co.kr/products/259752156",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 382326904,
-   "title": "조던1 미드 럭키그린",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T14:58:48Z",
-   "url": "https://m.bunjang.co.kr/products/382326904",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 352176270,
-   "title": "나이키(W) 조던1미드코코넛밀크 250 새제품 판매합니다.",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T14:47:35Z",
-   "url": "https://m.bunjang.co.kr/products/352176270",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 440328029,
-   "title": "조던1 미드 스모크 그레이 285",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T14:00:18Z",
-   "url": "https://m.bunjang.co.kr/products/440328029",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 341482992,
-   "title": "조던1 미드 더치그린",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T13:53:55Z",
-   "url": "https://m.bunjang.co.kr/products/341482992",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396614447,
-   "title": "조던 1 미드 그레이 포그 여성용",
-   "price": 46000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T13:52:38Z",
-   "url": "https://m.bunjang.co.kr/products/396614447",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -266,199 +772,6 @@
    "condition": "중고"
   },
   {
-   "pid": 450194927,
-   "title": "나이키 조던 1 미드 체리우드 레드",
-   "price": 76500,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T12:52:18Z",
-   "url": "https://m.bunjang.co.kr/products/450194927",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 401590875,
-   "title": "[260] 조던 1 미드 라이트 스모크 그레이",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T12:47:09Z",
-   "url": "https://m.bunjang.co.kr/products/401590875",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449654779,
-   "title": "(새제품) 나이키 에어 조던 1 미드 SE 280mm 서밋 화이트",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T12:46:49Z",
-   "url": "https://m.bunjang.co.kr/products/449654779",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 444601582,
-   "title": "조던 1 미드 시카고 블랙토",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T12:38:38Z",
-   "url": "https://m.bunjang.co.kr/products/444601582",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 220147857,
-   "title": "[240] 조던1 미드 SE 더치 그린",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T12:24:03Z",
-   "url": "https://m.bunjang.co.kr/products/220147857",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436005553,
-   "title": "조던1 미드 화이트 쉐도우 240",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T12:14:42Z",
-   "url": "https://m.bunjang.co.kr/products/436005553",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441615264,
-   "title": "조던 1 미드 시멘트 그레이 트루 블루 270 팝니다",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:31:31Z",
-   "url": "https://m.bunjang.co.kr/products/441615264",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447975257,
-   "title": "나이키 조던1 미드 라이트 스모크 그레이 265 사이즈",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:08:46Z",
-   "url": "https://m.bunjang.co.kr/products/447975257",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 412492071,
-   "title": "나이키 에어 조던 1 미드 판매합니다",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:05:25Z",
-   "url": "https://m.bunjang.co.kr/products/412492071",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444995759,
-   "title": "나이키 에어 조던 1 미드 그레이 블루 290",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:53:05Z",
-   "url": "https://m.bunjang.co.kr/products/444995759",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437105654,
-   "title": "나이키 에어조던1 미드 라이트 스모크 그레이275사이즈",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:51:20Z",
-   "url": "https://m.bunjang.co.kr/products/437105654",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462606204,
-   "title": "조던 1 미드 레이서 블루 상급",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:40:21Z",
-   "url": "https://m.bunjang.co.kr/products/462606204",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 314602162,
-   "title": "나이키 조던1 미드 라이트 스모크그레이 265",
-   "price": 64000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:22:51Z",
-   "url": "https://m.bunjang.co.kr/products/314602162",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 287473657,
-   "title": "나이키 조던1 시카고 미드 블랙토",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:19:27Z",
-   "url": "https://m.bunjang.co.kr/products/287473657",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 373497027,
-   "title": "나이키 에어 조던1 미드 다크 틸",
-   "price": 64000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:11:23Z",
-   "url": "https://m.bunjang.co.kr/products/373497027",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 182578539,
-   "title": "조던1 미드 컬리지 그레이 250 새상품",
-   "price": 239000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:08:16Z",
-   "url": "https://m.bunjang.co.kr/products/182578539",
-   "favorites": 12,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 413742143,
-   "title": "나이키 에어 조던 1 미드 트리플 화이트(새상품)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:01:20Z",
-   "url": "https://m.bunjang.co.kr/products/413742143",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 342055856,
    "title": "나이키 조던 1 미드",
    "price": 40000,
@@ -470,336 +783,12 @@
    "condition": "중고"
   },
   {
-   "pid": 440148261,
-   "title": "조던 1 미드 라이트 스모크 그레이",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:38:00Z",
-   "url": "https://m.bunjang.co.kr/products/440148261",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408945353,
-   "title": "나이키 에어 조던 1 미드 280 다크 콩코드 택시",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:04:15Z",
-   "url": "https://m.bunjang.co.kr/products/408945353",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456622125,
-   "title": "에어조던 1 미드 그레이 화이트 블랙260",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:01:26Z",
-   "url": "https://m.bunjang.co.kr/products/456622125",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451110966,
-   "title": "나이키 에어 조던 1 미드 짐레드 250",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T08:23:29Z",
-   "url": "https://m.bunjang.co.kr/products/451110966",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450150880,
-   "title": "(235)조던 1 미드 울프 그레이",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T08:10:58Z",
-   "url": "https://m.bunjang.co.kr/products/450150880",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 250367916,
-   "title": "[새제품]에어조던1 미드(스카이블루 블랙) 275(270실사이즈 추천)",
-   "price": 148890,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T07:57:35Z",
-   "url": "https://m.bunjang.co.kr/products/250367916",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 256841196,
-   "title": "[1회착용]에어조던1 미드(블루 블랙) 275사이즈",
-   "price": 122992,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T07:57:31Z",
-   "url": "https://m.bunjang.co.kr/products/256841196",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463179965,
    "title": "나이키 에어 조던 1 미드 럭키 그린 스니커즈 ( 260mm )  / 14649",
    "price": 116000,
    "status": "SELLING",
    "updated_at": "2026-12-21T07:45:10Z",
    "url": "https://m.bunjang.co.kr/products/463179965",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449142567,
-   "title": "나이키 조던 1 미드 SE 라이트 270",
-   "price": 107000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T07:18:23Z",
-   "url": "https://m.bunjang.co.kr/products/449142567",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 368487746,
-   "title": "조던1 미드 블랙칠리레드 240",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T06:50:09Z",
-   "url": "https://m.bunjang.co.kr/products/368487746",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423660276,
-   "title": "나이키 (W) 조던 1 미드 울프 그레이 235",
-   "price": 43000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T06:22:45Z",
-   "url": "https://m.bunjang.co.kr/products/423660276",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 370575415,
-   "title": "나이키(정품) 여성 조던1 미드",
-   "price": 98000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:57:58Z",
-   "url": "https://m.bunjang.co.kr/products/370575415",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446194404,
-   "title": "조던 1 미드 라이트 스모크 그레이 앤트러사이트310",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:49:42Z",
-   "url": "https://m.bunjang.co.kr/products/446194404",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 380054221,
-   "title": "조던 1 미드 라이트 스모크 그레이 앤트러사이트(250)",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:37:58Z",
-   "url": "https://m.bunjang.co.kr/products/380054221",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459348143,
-   "title": "나이키 조던1 미드 스모크 라이트 그레이 270",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:53:32Z",
-   "url": "https://m.bunjang.co.kr/products/459348143",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 391882928,
-   "title": "나이키 조던1 미드 SE 라이트 멀베리 245",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:33:48Z",
-   "url": "https://m.bunjang.co.kr/products/391882928",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 329655115,
-   "title": "조던1 미드 옐로우토 280",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:29:38Z",
-   "url": "https://m.bunjang.co.kr/products/329655115",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459031448,
-   "title": "에어 조던 1 미드 그린 화이트",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:20:14Z",
-   "url": "https://m.bunjang.co.kr/products/459031448",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460153895,
-   "title": "조던1 미드 se 다크 콩코드 280 극미중고",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:12:03Z",
-   "url": "https://m.bunjang.co.kr/products/460153895",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421486580,
-   "title": "[새상품] 235 나이키 여성 운동화 에어 조던 1 미드 SE DV0427-100 박스훼손품",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:18:40Z",
-   "url": "https://m.bunjang.co.kr/products/421486580",
-   "favorites": 1,
-   "tags": [
-    "박스있음",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 339499904,
-   "title": "조던1 미드(Mid) 블랙 짐레드/그레이 260",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:14:32Z",
-   "url": "https://m.bunjang.co.kr/products/339499904",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 339494597,
-   "title": "조던1 미드(Mid) 블랙 짐레드/화이트 260",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:14:06Z",
-   "url": "https://m.bunjang.co.kr/products/339494597",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 235424911,
-   "title": "조던1 미드 260사이즈 팝니다.무배",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T02:30:07Z",
-   "url": "https://m.bunjang.co.kr/products/235424911",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392250729,
-   "title": "조던1 미드 SE 프렌치 블루 파이어 레드",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T01:00:19Z",
-   "url": "https://m.bunjang.co.kr/products/392250729",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451991657,
-   "title": "나이키 조던1 미드 스케매틱 운동화 240",
-   "price": 41000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T00:13:59Z",
-   "url": "https://m.bunjang.co.kr/products/451991657",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442453116,
-   "title": "조던 1 미드 라이트 스모크 그레이",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T00:11:09Z",
-   "url": "https://m.bunjang.co.kr/products/442453116",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438493647,
-   "title": "나이키 에어조던1 미드 카멜레온 브라운 퍼",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T23:41:01Z",
-   "url": "https://m.bunjang.co.kr/products/438493647",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 369093658,
-   "title": "조던 1 미드 SE 크레이터 블랙 275",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T22:27:25Z",
-   "url": "https://m.bunjang.co.kr/products/369093658",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 398328867,
-   "title": "[정품]나이키 에어조던1 미드 파이어레드 260",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T21:53:51Z",
-   "url": "https://m.bunjang.co.kr/products/398328867",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462168547,
-   "title": "조던1 미드 라이트 스모크 그레이",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T18:32:28Z",
-   "url": "https://m.bunjang.co.kr/products/462168547",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -840,7 +829,7 @@
   {
    "pid": 461758724,
    "title": "나이키 에어 조던 1 미드 라이트 스모크 그레이  노박스",
-   "price": 55000,
+   "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-20T15:09:45Z",
    "url": "https://m.bunjang.co.kr/products/461758724",
@@ -1049,41 +1038,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461725407,
-   "title": "조던1 미드 라이트 스모크 그레이",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T12:15:00Z",
-   "url": "https://m.bunjang.co.kr/products/461725407",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462228052,
-   "title": "275 [새상품/미착용] 조던 1 미드 SE 운동화 화이트 블루 그레이 (FQ7831-142)",
-   "price": 98000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T11:26:54Z",
-   "url": "https://m.bunjang.co.kr/products/462228052",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460833867,
-   "title": "에어조던1 미드 옐로우 블루",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T11:18:21Z",
-   "url": "https://m.bunjang.co.kr/products/460833867",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 282203159,
    "title": "나이키 에어 조던 1 미드 SE (290) DZ4129-102",
    "price": 100000,
@@ -1161,17 +1115,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461605956,
-   "title": "나이키 조던 1 미드 SE 크래프트 블랙 시멘트 그레이",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:49:19Z",
-   "url": "https://m.bunjang.co.kr/products/461605956",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461603518,
    "title": "(야구)나이키 에어조던 1 미드 타입 인조잔디화.포인트 야구화 블랙/골드 270mm",
    "price": 180000,
@@ -1234,17 +1177,6 @@
    "updated_at": "2026-12-16T00:26:07Z",
    "url": "https://m.bunjang.co.kr/products/461508288",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460971285,
-   "title": "o 에어조던1 스네이크 스킨 미드 245",
-   "price": 59900,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T01:14:17Z",
-   "url": "https://m.bunjang.co.kr/products/460971285",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1370,17 +1302,6 @@
    "condition": "중고"
   },
   {
-   "pid": 452206561,
-   "title": "나이키 에어 조던 1 미드 블랙 레드 275",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T01:07:31Z",
-   "url": "https://m.bunjang.co.kr/products/452206561",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458133099,
    "title": "ㅇ새상품 나이키 에어 조던 1 미드 SE 베이지 블루 여성운동화 급처분합니다",
    "price": 100000,
@@ -1423,17 +1344,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T14:09:33Z",
    "url": "https://m.bunjang.co.kr/products/457579569",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451398573,
-   "title": "나이키 에어조던1 미드 다크틸 280",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T07:04:13Z",
-   "url": "https://m.bunjang.co.kr/products/451398573",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -1562,34 +1472,12 @@
    "condition": "중고"
   },
   {
-   "pid": 454054075,
-   "title": "(야구)나이키 에어조던 1 미드 타입 인조잔디화.포인트 야구화 블랙/레드 295mm",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T11:25:07Z",
-   "url": "https://m.bunjang.co.kr/products/454054075",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 453150318,
    "title": "나이키 에어조던 1 미드 라이트 스모크",
    "price": 60000,
    "status": "SELLING",
    "updated_at": "2026-11-27T08:39:32Z",
    "url": "https://m.bunjang.co.kr/products/453150318",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453097573,
-   "title": "[275] 나이키 에어 조던 1 미드 블랙 칠리 레드 화이트",
-   "price": 94000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T07:26:09Z",
-   "url": "https://m.bunjang.co.kr/products/453097573",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -1606,17 +1494,6 @@
    "condition": "중고"
   },
   {
-   "pid": 452028968,
-   "title": "나이키 260mm 에어 조던 1 미드 검빨 신발 농구화 운동화",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T02:26:26Z",
-   "url": "https://m.bunjang.co.kr/products/452028968",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451657032,
    "title": "나이키 에어 조던 1 미드 라이트 애쉬",
    "price": 55000,
@@ -1626,53 +1503,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451310331,
-   "title": "나이키 에어 조던 1 미드 블랙 화이트",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-11-22T08:54:01Z",
-   "url": "https://m.bunjang.co.kr/products/451310331",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451060544,
-   "title": "나이키 에어조던 1미드 260 새상품 판매합니다.",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-11-21T10:01:37Z",
-   "url": "https://m.bunjang.co.kr/products/451060544",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451009839,
-   "title": "나이키 에어 조던 1 미드 레드 블랙",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-11-21T07:00:02Z",
-   "url": "https://m.bunjang.co.kr/products/451009839",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450888919,
-   "title": "나이키 에어 조던 1 미드 브레드밴드",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T16:15:12Z",
-   "url": "https://m.bunjang.co.kr/products/450888919",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:12:37+09:00"
+ "collected_at": "2026-12-23T06:06:28+09:00"
 }

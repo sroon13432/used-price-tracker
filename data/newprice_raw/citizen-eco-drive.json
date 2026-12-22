@@ -1,20 +1,27 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 367580,
+ "product": "시티즌 여성 에코드라이브_EW2318-73E",
+ "malls": 3,
+ "kind": "가격비교 최저가",
  "query": "시티즌 에코드라이브",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%8B%9C%ED%8B%B0%EC%A6%8C%20%EC%97%90%EC%BD%94%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 38건/중앙값 494,595원",
- "checked_at": "2026-12-22T07:51:25+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/104458539",
+ "note": "이상치 11건 제외 일치 38건/중앙값 482,695원",
+ "checked_at": "2026-12-23T08:00:19+09:00",
  "candidates": [
+  {
+   "name": "시티즌 에코드라이브 Corso 여성용 로즈 골드 Accents Calendar 36MM EV1036-51Y 350 Eco-Drive",
+   "price": 152820,
+   "offers": 1,
+   "sku": "126442730",
+   "url": "https://mobile.enuri.com/catalog/126442730"
+  },
   {
    "name": "시티즌 남성 시계 에코드라이브_BM8550-81A",
    "price": 197620,
-   "offers": 42,
+   "offers": 41,
    "sku": "101653083",
    "url": "https://mobile.enuri.com/catalog/101653083"
   },
@@ -76,24 +83,17 @@
   },
   {
    "name": "시티즌 남성 에코드라이브 골드메탈_AW1786-88A",
-   "price": 344400,
+   "price": 336960,
    "offers": 6,
    "sku": "127065918",
    "url": "https://mobile.enuri.com/catalog/127065918"
   },
   {
    "name": "시티즌 여성 에코드라이브_EW2318-73E",
-   "price": 367610,
+   "price": 367580,
    "offers": 3,
    "sku": "104458539",
    "url": "https://mobile.enuri.com/catalog/104458539"
-  },
-  {
-   "name": "시티즌 남성 에코드라이브 블루투스 우레탄시계_BZ4005-03E",
-   "price": 387000,
-   "offers": 1,
-   "sku": "30460099",
-   "url": "https://mobile.enuri.com/catalog/30460099"
   }
  ]
 }

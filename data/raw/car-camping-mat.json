@@ -4,34 +4,45 @@
   "차박 매트"
  ],
  "search_totals": {
-  "차박 매트": 117
+  "차박 매트": 116
  },
- "fetched": 117,
- "unique": 117,
- "kept": 66,
- "used_for_stats": 57,
+ "fetched": 116,
+ "unique": 116,
+ "kept": 65,
+ "used_for_stats": 56,
  "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 51,
  "stats": {
-  "count": 57,
-  "count_before_iqr": 57,
+  "count": 56,
+  "count_before_iqr": 56,
   "median": 80000,
-  "mean": 112488,
+  "mean": 113604,
   "p25": 50000,
-  "p75": 180000,
+  "p75": 185000,
   "min": 40000,
   "max": 290000
  },
  "listings": [
   {
-   "pid": 463205245,
-   "title": "윤스캠퍼 카니발3세대 차박매트",
-   "price": 190000,
+   "pid": 410062151,
+   "title": "셀토스 D4 차박 텐트 평탄화 매트 풀세트 블랙",
+   "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T09:14:11Z",
-   "url": "https://m.bunjang.co.kr/products/463205245",
-   "favorites": 0,
+   "updated_at": "2026-12-22T20:37:03Z",
+   "url": "https://m.bunjang.co.kr/products/410062151",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 232635156,
+   "title": "팰리세이드(더뉴호환) 캠핑차박 트렁크매트 7인승",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T09:16:45Z",
+   "url": "https://m.bunjang.co.kr/products/232635156",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -40,9 +51,20 @@
    "title": "차박매트 카라반 평탄화매트",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T06:04:37Z",
+   "updated_at": "2026-12-22T04:29:02Z",
    "url": "https://m.bunjang.co.kr/products/237718254",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463205245,
+   "title": "윤스캠퍼 카니발3세대 차박매트",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:14:11Z",
+   "url": "https://m.bunjang.co.kr/products/463205245",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -58,17 +80,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 232635156,
-   "title": "팰리세이드(더뉴호환) 캠핑차박 트렁크매트 7인승",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:08:00Z",
-   "url": "https://m.bunjang.co.kr/products/232635156",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 456882244,
@@ -152,17 +163,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 410062151,
-   "title": "셀토스 D4 차박 텐트 평탄화 매트 풀세트 블랙",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T20:32:20Z",
-   "url": "https://m.bunjang.co.kr/products/410062151",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461804039,
    "title": "차량용 에어매트 캠핑 차박 매트",
    "price": 63000,
@@ -209,11 +209,11 @@
   {
    "pid": 459840075,
    "title": "팰리세이드 7인승 트렁크 차박매트(자체벌크로)",
-   "price": 40000,
+   "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-12T05:33:25Z",
    "url": "https://m.bunjang.co.kr/products/459840075",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -224,17 +224,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T11:11:26Z",
    "url": "https://m.bunjang.co.kr/products/447391023",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414467662,
-   "title": "차박 평탄화 매트",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T08:25:23Z",
-   "url": "https://m.bunjang.co.kr/products/414467662",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -771,5 +760,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:31:27+09:00"
+ "collected_at": "2026-12-23T06:25:19+09:00"
 }

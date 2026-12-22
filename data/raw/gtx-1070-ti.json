@@ -5,27 +5,38 @@
   "GTX 1070 Ti 8GB"
  ],
  "search_totals": {
-  "GTX 1070 Ti": 22,
+  "GTX 1070 Ti": 23,
   "GTX 1070 Ti 8GB": 2
  },
- "fetched": 24,
- "unique": 22,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 25,
+ "unique": 23,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 5,
-  "median": 140000,
-  "mean": 117600,
-  "p25": 80000,
-  "p75": 146000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 130000,
+  "mean": 118000,
+  "p25": 81500,
+  "p75": 141500,
   "min": 80000,
-  "max": 146000,
-  "small_sample": true
+  "max": 146000
  },
  "listings": [
+  {
+   "pid": 463504776,
+   "title": "GTX 1070Ti",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T10:34:15Z",
+   "url": "https://m.bunjang.co.kr/products/463504776",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 446785713,
    "title": "MSI 1070TI 판매합니다",
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T09:37:18Z",
    "url": "https://m.bunjang.co.kr/products/461100584",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:03:13+09:00"
+ "collected_at": "2026-12-23T05:57:02+09:00"
 }

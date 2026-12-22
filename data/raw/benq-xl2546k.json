@@ -6,26 +6,26 @@
   "조위 XL2546K"
  ],
  "search_totals": {
-  "XL2546K": 9,
-  "벤큐 XL2546K": 8,
+  "XL2546K": 7,
+  "벤큐 XL2546K": 6,
   "조위 XL2546K": 2
  },
- "fetched": 19,
- "unique": 9,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 15,
+ "unique": 7,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 5,
   "median": 400000,
-  "mean": 420000,
-  "p25": 400000,
+  "mean": 408000,
+  "p25": 340000,
   "p75": 500000,
   "min": 340000,
-  "max": 500000
+  "max": 500000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -36,28 +36,6 @@
    "updated_at": "2026-12-21T08:56:12Z",
    "url": "https://m.bunjang.co.kr/products/462006178",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458178147,
-   "title": "벤큐 xl2546k (상태S급)",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:12:57Z",
-   "url": "https://m.bunjang.co.kr/products/458178147",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462099531,
-   "title": "벤큐 XL2546K 모니터",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T03:14:07Z",
-   "url": "https://m.bunjang.co.kr/products/462099531",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -106,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T05:39:38+09:00"
+ "collected_at": "2026-12-23T05:33:26+09:00"
 }

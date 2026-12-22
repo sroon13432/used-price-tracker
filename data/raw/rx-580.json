@@ -5,21 +5,21 @@
   "RX 580 8GB"
  ],
  "search_totals": {
-  "RX 580": 47,
+  "RX 580": 48,
   "RX 580 8GB": 10
  },
- "fetched": 57,
- "unique": 47,
+ "fetched": 58,
+ "unique": 48,
  "kept": 19,
  "used_for_stats": 18,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 29,
  "stats": {
   "count": 18,
   "count_before_iqr": 18,
-  "median": 85000,
-  "mean": 81383,
+  "median": 82500,
+  "mean": 81106,
   "p25": 69675,
   "p75": 98000,
   "min": 40000,
@@ -29,11 +29,22 @@
   {
    "pid": 462084058,
    "title": "사파이어 라데온 RX 580 니트로 4gb",
-   "price": 85000,
+   "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T11:34:12Z",
+   "updated_at": "2026-12-22T05:55:27Z",
    "url": "https://m.bunjang.co.kr/products/462084058",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460335588,
+   "title": "라데온 사파이어 RX580 4G",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T04:28:35Z",
+   "url": "https://m.bunjang.co.kr/products/460335588",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -42,9 +53,9 @@
    "title": "Asus 듀얼 RX580 8GB O.C 신품급",
    "price": 95000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T11:26:27Z",
+   "updated_at": "2026-12-22T02:17:49Z",
    "url": "https://m.bunjang.co.kr/products/381472579",
-   "favorites": 18,
+   "favorites": 19,
    "tags": [
     "미개봉/새것"
    ],
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T00:28:10Z",
    "url": "https://m.bunjang.co.kr/products/463082661",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -90,18 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T16:13:36Z",
    "url": "https://m.bunjang.co.kr/products/463026866",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460335588,
-   "title": "라데온 사파이어 RX580 4G",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T14:34:09Z",
-   "url": "https://m.bunjang.co.kr/products/460335588",
-   "favorites": 7,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -238,5 +238,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:22:02+09:00"
+ "collected_at": "2026-12-23T06:15:54+09:00"
 }

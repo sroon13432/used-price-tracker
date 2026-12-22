@@ -4,7 +4,7 @@
   "전자드럼"
  ],
  "search_totals": {
-  "전자드럼": 171
+  "전자드럼": 170
  },
  "fetched": 120,
  "unique": 119,
@@ -17,13 +17,35 @@
   "count": 44,
   "count_before_iqr": 44,
   "median": 469500,
-  "mean": 556545,
+  "mean": 554500,
   "p25": 328750,
   "p75": 745000,
   "min": 120000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 449285761,
+   "title": "알레시스 크림슨 2 전자드럼",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T16:45:46Z",
+   "url": "https://m.bunjang.co.kr/products/449285761",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461857193,
+   "title": "칼스브로 전자드럼310",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:15:21Z",
+   "url": "https://m.bunjang.co.kr/products/461857193",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 430518660,
    "title": "알레시스 전자드럼 TURBO MAX",
@@ -32,17 +54,6 @@
    "updated_at": "2026-12-21T04:04:59Z",
    "url": "https://m.bunjang.co.kr/products/430518660",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461857193,
-   "title": "칼스브로 전자드럼310",
-   "price": 670000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:56:07Z",
-   "url": "https://m.bunjang.co.kr/products/461857193",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -177,7 +188,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T23:13:12Z",
    "url": "https://m.bunjang.co.kr/products/459415271",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -316,17 +327,6 @@
    "condition": "중고"
   },
   {
-   "pid": 449285761,
-   "title": "알레시스 크림슨 2 전자드럼",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-11-15T17:32:19Z",
-   "url": "https://m.bunjang.co.kr/products/449285761",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 448997071,
    "title": "알레시스 전자드럼 세트",
    "price": 650000,
@@ -391,7 +391,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-19T02:43:32Z",
    "url": "https://m.bunjang.co.kr/products/432954494",
-   "favorites": 59,
+   "favorites": 60,
    "tags": [],
    "condition": "중고"
   },
@@ -554,5 +554,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-22T06:31:27+09:00"
+ "collected_at": "2026-12-23T06:25:19+09:00"
 }
