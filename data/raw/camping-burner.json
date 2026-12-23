@@ -8,22 +8,46 @@
  },
  "fetched": 120,
  "unique": 119,
- "kept": 33,
- "used_for_stats": 20,
+ "kept": 34,
+ "used_for_stats": 21,
  "excluded_new": 13,
  "excluded_variant": 0,
- "dropped": 86,
+ "dropped": 85,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 20,
-  "median": 68000,
-  "mean": 75221,
-  "p25": 55000,
+  "count": 20,
+  "count_before_iqr": 21,
+  "median": 65500,
+  "mean": 72860,
+  "p25": 47500,
   "p75": 80000,
-  "min": 42500,
+  "min": 40000,
   "max": 150000
  },
  "listings": [
+  {
+   "pid": 458195400,
+   "title": "(제드) 기가 올리브 트윈 스토브 2구 강염버너 강력 화력 액출 가능 캠핑버너",
+   "price": 58000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T04:50:36Z",
+   "url": "https://m.bunjang.co.kr/products/458195400",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 173937697,
+   "title": "원버너 다용도캠핑박스",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:54:19Z",
+   "url": "https://m.bunjang.co.kr/products/173937697",
+   "favorites": 10,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 462331614,
    "title": "맥선(맥스) MS-100 캠핑용, 휴대용 가스버너 판매",
@@ -51,22 +75,11 @@
   {
    "pid": 462926227,
    "title": "스노우픽 캠핑 버너",
-   "price": 80000,
+   "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-20T13:05:50Z",
    "url": "https://m.bunjang.co.kr/products/462926227",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458195400,
-   "title": "(제드) 기가 올리브 트윈 스토브 2구 강염버너 강력 화력 액출 가능 캠핑버너",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T03:18:51Z",
-   "url": "https://m.bunjang.co.kr/products/458195400",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -414,5 +427,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:25:19+09:00"
+ "collected_at": "2026-12-24T06:25:05+09:00"
 }

@@ -5,31 +5,55 @@
   "마샬 스탠모어 3"
  ],
  "search_totals": {
-  "마샬 스탠모어3": 22,
-  "마샬 스탠모어 3": 20
+  "마샬 스탠모어3": 23,
+  "마샬 스탠모어 3": 21
  },
- "fetched": 42,
- "unique": 22,
- "kept": 19,
- "used_for_stats": 12,
+ "fetched": 44,
+ "unique": 23,
+ "kept": 20,
+ "used_for_stats": 13,
  "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 12,
+  "count": 13,
+  "count_before_iqr": 13,
   "median": 400000,
-  "mean": 412909,
-  "p25": 400000,
-  "p75": 450000,
-  "min": 349000,
-  "max": 490000
+  "mean": 415462,
+  "p25": 389500,
+  "p75": 451500,
+  "min": 320000,
+  "max": 540000
  },
  "listings": [
   {
+   "pid": 463819522,
+   "title": "마샬 스탠모어 3 블루투스 스피커",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:32:40Z",
+   "url": "https://m.bunjang.co.kr/products/463819522",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456429520,
+   "title": "마샬 미개봉 스탠모어 3 크림",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:32:21Z",
+   "url": "https://m.bunjang.co.kr/products/456429520",
+   "favorites": 15,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 463550008,
    "title": "스탠모어 3 마샬 스피커",
-   "price": 400000,
+   "price": 399000,
    "status": "SELLING",
    "updated_at": "2026-12-22T12:53:33Z",
    "url": "https://m.bunjang.co.kr/products/463550008",
@@ -47,19 +71,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 456429520,
-   "title": "마샬 미개봉 스탠모어 3 크림",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T01:17:38Z",
-   "url": "https://m.bunjang.co.kr/products/456429520",
-   "favorites": 13,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 448837559,
@@ -151,7 +162,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-27T00:50:21Z",
    "url": "https://m.bunjang.co.kr/products/286930847",
-   "favorites": 49,
+   "favorites": 50,
    "tags": [
     "미개봉/새것"
    ],
@@ -252,5 +263,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:01:45+09:00"
+ "collected_at": "2026-12-24T06:02:42+09:00"
 }

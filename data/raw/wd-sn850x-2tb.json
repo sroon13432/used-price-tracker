@@ -6,28 +6,39 @@
   "850X 2테라"
  ],
  "search_totals": {
-  "SN850X 2TB": 22,
-  "WD SN850X": 22,
+  "SN850X 2TB": 20,
+  "WD SN850X": 21,
   "850X 2테라": 1
  },
- "fetched": 45,
- "unique": 32,
- "kept": 9,
- "used_for_stats": 7,
+ "fetched": 42,
+ "unique": 30,
+ "kept": 8,
+ "used_for_stats": 6,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 22,
  "stats": {
   "count": 6,
-  "count_before_iqr": 7,
-  "median": 407500,
-  "mean": 408333,
-  "p25": 397500,
-  "p75": 421250,
-  "min": 390000,
+  "count_before_iqr": 6,
+  "median": 402000,
+  "mean": 391500,
+  "p25": 372500,
+  "p75": 413750,
+  "min": 320000,
   "max": 425000
  },
  "listings": [
+  {
+   "pid": 443268044,
+   "title": "WD Sn850X 2TB 히트싱크 SSD",
+   "price": 399000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T04:59:36Z",
+   "url": "https://m.bunjang.co.kr/products/443268044",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460822622,
    "title": "WD BLACK SN850X NVMe SSD 2TB",
@@ -35,18 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T15:20:02Z",
    "url": "https://m.bunjang.co.kr/products/460822622",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462741175,
-   "title": "SN850X SSD 2tb",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T05:01:08Z",
-   "url": "https://m.bunjang.co.kr/products/462741175",
-   "favorites": 7,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -79,22 +79,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T07:34:22Z",
    "url": "https://m.bunjang.co.kr/products/460679865",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 443268044,
-   "title": "WD Sn850X 2TB 히트싱크 SSD",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T17:07:24Z",
-   "url": "https://m.bunjang.co.kr/products/443268044",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 452049790,
@@ -132,5 +121,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:42:53+09:00"
+ "collected_at": "2026-12-24T05:44:52+09:00"
 }

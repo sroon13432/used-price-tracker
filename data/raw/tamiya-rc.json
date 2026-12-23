@@ -5,21 +5,21 @@
   "타미야 RC카"
  ],
  "search_totals": {
-  "타미야 RC": 59,
+  "타미야 RC": 57,
   "타미야 RC카": 32
  },
- "fetched": 91,
- "unique": 61,
+ "fetched": 89,
+ "unique": 59,
  "kept": 22,
  "used_for_stats": 17,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 39,
+ "dropped": 37,
  "stats": {
   "count": 17,
   "count_before_iqr": 17,
   "median": 300000,
-  "mean": 297588,
+  "mean": 297000,
   "p25": 200000,
   "p75": 390000,
   "min": 70000,
@@ -27,11 +27,22 @@
  },
  "listings": [
   {
+   "pid": 451739991,
+   "title": "타미야 1/14 탱크로리 RC 완성품",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T20:56:12Z",
+   "url": "https://m.bunjang.co.kr/products/451739991",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 422634685,
    "title": "*각종교신가능*1/10타미야RC카(밀봉새제품)M-07셰시킷+산와송수신기박스셋&일괄판매~바람에언덕에서",
    "price": 260000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T22:19:09Z",
+   "updated_at": "2026-12-23T15:09:06Z",
    "url": "https://m.bunjang.co.kr/products/422634685",
    "favorites": 6,
    "tags": [
@@ -39,6 +50,17 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462301522,
+   "title": "슈프림 x 타미야 호넷 RC카",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:46:51Z",
+   "url": "https://m.bunjang.co.kr/products/462301522",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 332146763,
@@ -67,35 +89,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 462301522,
-   "title": "슈프림 x 타미야 호넷 RC카",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:26:16Z",
-   "url": "https://m.bunjang.co.kr/products/462301522",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451739991,
-   "title": "타미야 1/14 탱크로리 RC 완성품",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:10:35Z",
-   "url": "https://m.bunjang.co.kr/products/451739991",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462154302,
    "title": "타미야 포드 머스탱 GT4 TT-02 RC카",
    "price": 149000,
    "status": "SELLING",
    "updated_at": "2026-12-18T06:58:50Z",
    "url": "https://m.bunjang.co.kr/products/462154302",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -106,7 +106,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T14:22:45Z",
    "url": "https://m.bunjang.co.kr/products/451040914",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -270,7 +270,7 @@
    "status": "SELLING",
    "updated_at": "2026-02-18T14:43:23Z",
    "url": "https://m.bunjang.co.kr/products/353001645",
-   "favorites": 19,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -286,5 +286,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:15:54+09:00"
+ "collected_at": "2026-12-24T06:16:11+09:00"
 }

@@ -10,22 +10,55 @@
  },
  "fetched": 105,
  "unique": 73,
- "kept": 11,
- "used_for_stats": 10,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 62,
+ "dropped": 61,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 990000,
-  "mean": 1068890,
-  "p25": 959250,
-  "p75": 1225000,
-  "min": 899900,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 980000,
+  "mean": 1041718,
+  "p25": 899900,
+  "p75": 1200000,
+  "min": 790000,
   "max": 1400000
  },
  "listings": [
+  {
+   "pid": 460260166,
+   "title": "삼성 신형 초경량 고성능 갤럭시북3 프로/램16G,512G",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T17:36:47Z",
+   "url": "https://m.bunjang.co.kr/products/460260166",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463827515,
+   "title": "삼성 갤럭시북3 프로 16인치 (NT960XFG-KC51G) 판매합니다",
+   "price": 790000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:57:21Z",
+   "url": "https://m.bunjang.co.kr/products/463827515",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463171268,
+   "title": "삼성 갤럭시북 3 프로 (i5-1340P / 16GB / SSD 512GB) 판매합니다",
+   "price": 880000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:18:00Z",
+   "url": "https://m.bunjang.co.kr/products/463171268",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459092020,
    "title": "삼성 갤럭시북3 프로 NT940XFG i5-1340P/램16/SSD256",
@@ -33,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T09:00:43Z",
    "url": "https://m.bunjang.co.kr/products/459092020",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -44,18 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T08:55:52Z",
    "url": "https://m.bunjang.co.kr/products/463478285",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463171268,
-   "title": "삼성 갤럭시북 3 프로 (i5-1340P / 16GB / SSD 512GB) 판매합니다",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T07:12:29Z",
-   "url": "https://m.bunjang.co.kr/products/463171268",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -78,17 +100,6 @@
    "updated_at": "2026-12-16T09:55:16Z",
    "url": "https://m.bunjang.co.kr/products/461641933",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460260166,
-   "title": "삼성 신형 초경량 고성능 갤럭시북3 프로/램16G,512G",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T07:16:12Z",
-   "url": "https://m.bunjang.co.kr/products/460260166",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -150,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:57:02+09:00"
+ "collected_at": "2026-12-24T05:58:14+09:00"
 }

@@ -6,21 +6,21 @@
  "search_totals": {
   "전동킥보드": 510
  },
- "fetched": 120,
- "unique": 119,
- "kept": 60,
- "used_for_stats": 56,
+ "fetched": 107,
+ "unique": 106,
+ "kept": 51,
+ "used_for_stats": 47,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 55,
  "stats": {
-  "count": 56,
-  "count_before_iqr": 56,
-  "median": 290000,
-  "mean": 362820,
-  "p25": 154750,
-  "p75": 550000,
-  "min": 99900,
+  "count": 47,
+  "count_before_iqr": 47,
+  "median": 350000,
+  "mean": 393681,
+  "p25": 160000,
+  "p75": 600000,
+  "min": 100000,
   "max": 900000
  },
  "listings": [
@@ -29,9 +29,20 @@
    "title": "레드윙 전동킥보드  36V12A",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T20:03:28Z",
+   "updated_at": "2026-12-23T20:19:42Z",
    "url": "https://m.bunjang.co.kr/products/347868791",
    "favorites": 28,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462569678,
+   "title": "모토벨로 전동킥보드",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:26:17Z",
+   "url": "https://m.bunjang.co.kr/products/462569678",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -40,9 +51,34 @@
    "title": "듀얼트론 미니 듀얼 아미니아 전동킥보드",
    "price": 650000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T13:39:42Z",
+   "updated_at": "2026-12-23T12:10:15Z",
    "url": "https://m.bunjang.co.kr/products/463565066",
-   "favorites": 3,
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 379298403,
+   "title": "전기자전거 배터리 24V 20Ah(20A) 전동킥보드 배터리 충전기포함 새제품",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:05:22Z",
+   "url": "https://m.bunjang.co.kr/products/379298403",
+   "favorites": 4,
+   "tags": [
+    "배터리효율",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463750563,
+   "title": "전동킥보드 레드윙 판매",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T08:30:05Z",
+   "url": "https://m.bunjang.co.kr/products/463750563",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -51,10 +87,167 @@
    "title": "듀얼전동킥보드 중고",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T12:49:01Z",
+   "updated_at": "2026-12-23T08:26:03Z",
    "url": "https://m.bunjang.co.kr/products/448737545",
    "favorites": 10,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463467797,
+   "title": "초급속충전기 72v22a 전동킥보드 전기스쿠터 전기자전거 충전기.보노2 전기스쿠터 충전기신품 400000",
+   "price": 218000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T07:38:22Z",
+   "url": "https://m.bunjang.co.kr/products/463467797",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 362107095,
+   "title": "아이나비 로드기어 gt2000 전동킥보드 급처",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:15:27Z",
+   "url": "https://m.bunjang.co.kr/products/362107095",
+   "favorites": 0,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 453868391,
+   "title": "듀얼트론 전동킥보드",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T04:21:38Z",
+   "url": "https://m.bunjang.co.kr/products/453868391",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442987903,
+   "title": "듀얼트론 울트라 전동킥보드",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T04:21:38Z",
+   "url": "https://m.bunjang.co.kr/products/442987903",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463654793,
+   "title": "듀얼모터 전동킥보드 ,스쿠터 60v",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:39:08Z",
+   "url": "https://m.bunjang.co.kr/products/463654793",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448374532,
+   "title": "[미자 O] 아이나비 로드기어 XT 전동킥보드",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:19:56Z",
+   "url": "https://m.bunjang.co.kr/products/448374532",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 377201395,
+   "title": "아이드라이브 NEO 전동 킥보드 팝니다",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:33:36Z",
+   "url": "https://m.bunjang.co.kr/products/377201395",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451398430,
+   "title": "듀얼트론 전동킥보드",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T22:16:49Z",
+   "url": "https://m.bunjang.co.kr/products/451398430",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 347817600,
+   "title": "전동킥보드 알콘10인치 듀얼 21Ah(신형)기함급 A급 급처로 팜",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T21:40:53Z",
+   "url": "https://m.bunjang.co.kr/products/347817600",
+   "favorites": 22,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 423904908,
+   "title": "전동킥보드 쿠루즈 DE2000 52V듀얼 기함급 급처 팜",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T21:39:06Z",
+   "url": "https://m.bunjang.co.kr/products/423904908",
+   "favorites": 8,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 445847994,
+   "title": "전동킥보드 타이탄 (듀얼13인치)에코드라이브 배터리:21Ah 분리형 TOP 팜",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T21:38:54Z",
+   "url": "https://m.bunjang.co.kr/products/445847994",
+   "favorites": 4,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 351654940,
+   "title": "전동킥보드 트라이크 코리아 듀얼비트 A급 기함 급처 팜",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T21:37:34Z",
+   "url": "https://m.bunjang.co.kr/products/351654940",
+   "favorites": 14,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 441407934,
+   "title": "전동킥보드 썬더AU테크 엑스트랙(신형)20Ah A급 급처팜",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T21:37:31Z",
+   "url": "https://m.bunjang.co.kr/products/441407934",
+   "favorites": 9,
+   "tags": [
+    "급처"
+   ],
    "condition": "중고"
   },
   {
@@ -69,66 +262,17 @@
    "condition": "중고"
   },
   {
-   "pid": 379298403,
-   "title": "전기자전거 배터리 24V 20Ah(20A) 전동킥보드 배터리 충전기포함 새제품",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:04:59Z",
-   "url": "https://m.bunjang.co.kr/products/379298403",
-   "favorites": 4,
-   "tags": [
-    "배터리효율",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457085627,
-   "title": "전동킥보드 (부품용) 팝니다",
-   "price": 99900,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T09:15:09Z",
-   "url": "https://m.bunjang.co.kr/products/457085627",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463467797,
-   "title": "초급속충전기 72v22a 전동킥보드 전기스쿠터 전기자전거 충전기.신품 400000",
-   "price": 218000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:19:08Z",
-   "url": "https://m.bunjang.co.kr/products/463467797",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 463409327,
    "title": "많이안탄 목흔들림없는 듀얼트론 이글 60v18.2ah 듀얼모터 전동킥보드.듀트시리즈 완성도 높음유명함. 신품148만원",
    "price": 748000,
    "status": "SELLING",
    "updated_at": "2026-12-22T07:01:07Z",
    "url": "https://m.bunjang.co.kr/products/463409327",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 419385103,
-   "title": "iwheel JT9600전동 킥보드(풀세트)",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:12:00Z",
-   "url": "https://m.bunjang.co.kr/products/419385103",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 463156306,
@@ -153,95 +297,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459173458,
-   "title": "스피드웨이4 프로 지문 전동킥보드",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:02:28Z",
-   "url": "https://m.bunjang.co.kr/products/459173458",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 250879816,
-   "title": "전동킥보드 타우러스 60V 배터리팩 A급 45Ah 팜",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T21:39:28Z",
-   "url": "https://m.bunjang.co.kr/products/250879816",
-   "favorites": 43,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 347817600,
-   "title": "전동킥보드 알콘10인치 듀얼 21Ah(신형)기함급 A급 급처로 팜",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T21:39:22Z",
-   "url": "https://m.bunjang.co.kr/products/347817600",
-   "favorites": 22,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 441407934,
-   "title": "전동킥보드 썬더AU테크 엑스트랙(신형)20Ah A급 급처팜",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T21:37:48Z",
-   "url": "https://m.bunjang.co.kr/products/441407934",
-   "favorites": 9,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 351654940,
-   "title": "전동킥보드 트라이크 코리아 듀얼비트 A급 기함 급처 팜",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T21:37:46Z",
-   "url": "https://m.bunjang.co.kr/products/351654940",
-   "favorites": 14,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 445847994,
-   "title": "전동킥보드 타이탄 (듀얼13인치)에코드라이브 배터리:21Ah 분리형 TOP 팜",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T21:36:23Z",
-   "url": "https://m.bunjang.co.kr/products/445847994",
-   "favorites": 4,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 423904908,
-   "title": "전동킥보드 쿠루즈 DE2000 52V듀얼 기함급 급처 팜",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T21:36:12Z",
-   "url": "https://m.bunjang.co.kr/products/423904908",
-   "favorites": 8,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 459115012,
    "title": "모노벨로 아이보트 D18 전동킥보드 듀얼모터",
    "price": 450000,
@@ -253,35 +308,13 @@
    "condition": "중고"
   },
   {
-   "pid": 451398430,
-   "title": "듀얼트론 전동킥보드",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T13:33:31Z",
-   "url": "https://m.bunjang.co.kr/products/451398430",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463123882,
    "title": "레드윙 블랙 전동 킥보드 + 엠보싱 시트",
    "price": 150000,
    "status": "SELLING",
    "updated_at": "2026-12-21T03:55:15Z",
    "url": "https://m.bunjang.co.kr/products/463123882",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453868391,
-   "title": "듀얼트론 전동킥보드",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T00:07:56Z",
-   "url": "https://m.bunjang.co.kr/products/453868391",
-   "favorites": 9,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -292,7 +325,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T12:59:36Z",
    "url": "https://m.bunjang.co.kr/products/460846974",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -305,41 +338,6 @@
    "url": "https://m.bunjang.co.kr/products/447479407",
    "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462803882,
-   "title": "GYRO CORP 전동 킥보드 블랙",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T07:20:38Z",
-   "url": "https://m.bunjang.co.kr/products/462803882",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462569678,
-   "title": "모토벨로 전동킥보드",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:28:01Z",
-   "url": "https://m.bunjang.co.kr/products/462569678",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462602134,
-   "title": "전동킥보드 배터리팩 36V 21ah",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:43:54Z",
-   "url": "https://m.bunjang.co.kr/products/462602134",
-   "favorites": 0,
-   "tags": [
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -398,19 +396,6 @@
    "condition": "중고"
   },
   {
-   "pid": 453480076,
-   "title": "전동킥보드 전기자전거 배터리 72v 10a/15a 급속 가변 충전기",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T23:31:41Z",
-   "url": "https://m.bunjang.co.kr/products/453480076",
-   "favorites": 0,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 455399511,
    "title": "스피드웨이5 듀얼전동 킥보드",
    "price": 350000,
@@ -428,7 +413,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T09:58:55Z",
    "url": "https://m.bunjang.co.kr/products/461921183",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "배터리효율"
    ],
@@ -492,19 +477,6 @@
    "condition": "중고"
   },
   {
-   "pid": 450076392,
-   "title": "74v 55ah 배터리  전동 킥보드 자전거 써론",
-   "price": 660000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T07:51:16Z",
-   "url": "https://m.bunjang.co.kr/products/450076392",
-   "favorites": 10,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460246795,
    "title": "타우러스 미니 전동 킥보드 팝니다",
    "price": 580000,
@@ -549,20 +521,9 @@
    "condition": "중고"
   },
   {
-   "pid": 445458919,
-   "title": "레드윙 전동 킥보드. 실사용 100km 미만. 삼성셀 새밧데리",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T13:52:29Z",
-   "url": "https://m.bunjang.co.kr/products/445458919",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459505689,
    "title": "기함급 전동킥보드",
-   "price": 450000,
+   "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-11T06:45:06Z",
    "url": "https://m.bunjang.co.kr/products/459505689",
@@ -593,34 +554,12 @@
    "condition": "중고"
   },
   {
-   "pid": 448374532,
-   "title": "[미자 O] 아이나비 로드기어 XT 전동킥보드",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T10:56:28Z",
-   "url": "https://m.bunjang.co.kr/products/448374532",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450822997,
    "title": "HX 전동 킥보드 블랙",
    "price": 250000,
    "status": "SELLING",
    "updated_at": "2026-11-20T11:47:15Z",
    "url": "https://m.bunjang.co.kr/products/450822997",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447719665,
-   "title": "삼천리전동 킥보드 팬텀시터20",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-11-18T05:20:15Z",
-   "url": "https://m.bunjang.co.kr/products/447719665",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -670,51 +609,7 @@
    "favorites": 14,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 446849276,
-   "title": "투비 전동킥보드 판매",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-11-08T07:38:47Z",
-   "url": "https://m.bunjang.co.kr/products/446849276",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446206025,
-   "title": "X TRACK 듀얼 전동 킥보드",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-11-06T03:11:31Z",
-   "url": "https://m.bunjang.co.kr/products/446206025",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446153409,
-   "title": "휠러너 전동킥보드 팝니다",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-11-05T17:43:40Z",
-   "url": "https://m.bunjang.co.kr/products/446153409",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446015418,
-   "title": "나노휠 전동 킥보드 흰색",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-11-05T09:02:27Z",
-   "url": "https://m.bunjang.co.kr/products/446015418",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:25:19+09:00"
+ "collected_at": "2026-12-24T06:29:33+09:00"
 }

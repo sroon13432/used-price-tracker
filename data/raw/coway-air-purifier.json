@@ -8,18 +8,18 @@
  },
  "fetched": 103,
  "unique": 103,
- "kept": 69,
+ "kept": 70,
  "used_for_stats": 67,
- "excluded_new": 2,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 34,
+ "dropped": 33,
  "stats": {
   "count": 67,
   "count_before_iqr": 67,
-  "median": 120000,
-  "mean": 170606,
+  "median": 123456,
+  "mean": 175531,
   "p25": 70000,
-  "p75": 279000,
+  "p75": 280000,
   "min": 40000,
   "max": 500000
  },
@@ -29,9 +29,31 @@
    "title": "코웨이 노블 공기청정기 AP-1521B 펫모델  A급",
    "price": 280000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T07:33:48Z",
+   "updated_at": "2026-12-23T12:12:02Z",
    "url": "https://m.bunjang.co.kr/products/404679147",
    "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450457199,
+   "title": "코웨이 노블 공기청정기 AP-2021A",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:26:24Z",
+   "url": "https://m.bunjang.co.kr/products/450457199",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463655575,
+   "title": "코웨이 제습기 공기청정기  두가지기능재품입니다  결로방지예방 물잘빨립니다 빨래 잘말립니다",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:43:50Z",
+   "url": "https://m.bunjang.co.kr/products/463655575",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T02:06:07Z",
    "url": "https://m.bunjang.co.kr/products/462599825",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -58,17 +80,6 @@
    "condition": "중고"
   },
   {
-   "pid": 447102083,
-   "title": "코웨이 공기청정기",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:30:57Z",
-   "url": "https://m.bunjang.co.kr/products/447102083",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462483560,
    "title": "코웨이 공기청정기 화이트",
    "price": 70000,
@@ -76,17 +87,6 @@
    "updated_at": "2026-12-21T04:24:12Z",
    "url": "https://m.bunjang.co.kr/products/462483560",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450457199,
-   "title": "코웨이 노블 공기청정기 AP-2021A",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T00:39:51Z",
-   "url": "https://m.bunjang.co.kr/products/450457199",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -124,6 +124,19 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 462542136,
+   "title": "코웨이 노블 공기청정기2 새상품",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T10:54:15Z",
+   "url": "https://m.bunjang.co.kr/products/462542136",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 462495480,
@@ -187,7 +200,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T13:07:19Z",
    "url": "https://m.bunjang.co.kr/products/460541988",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -218,7 +231,7 @@
   {
    "pid": 460867799,
    "title": "코웨이 노블 공기청정기 AP-1521B",
-   "price": 320000,
+   "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-12-14T12:59:23Z",
    "url": "https://m.bunjang.co.kr/products/460867799",
@@ -369,7 +382,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-09T15:00:13Z",
    "url": "https://m.bunjang.co.kr/products/425856350",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -796,5 +809,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:01:45+09:00"
+ "collected_at": "2026-12-24T06:02:42+09:00"
 }

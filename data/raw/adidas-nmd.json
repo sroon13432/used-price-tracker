@@ -9,15 +9,15 @@
  "fetched": 120,
  "unique": 120,
  "kept": 36,
- "used_for_stats": 31,
- "excluded_new": 5,
+ "used_for_stats": 30,
+ "excluded_new": 6,
  "excluded_variant": 0,
  "dropped": 84,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
-  "median": 68000,
-  "mean": 73868,
+  "count": 30,
+  "count_before_iqr": 30,
+  "median": 66500,
+  "mean": 73330,
   "p25": 55000,
   "p75": 90000,
   "min": 40000,
@@ -25,11 +25,24 @@
  },
  "listings": [
   {
+   "pid": 425243065,
+   "title": "[새상품] 아디다스 NMD XR1 화이트덕 카모",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:26:40Z",
+   "url": "https://m.bunjang.co.kr/products/425243065",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 429404498,
    "title": "아디다스 바조우 NMD 블랙",
    "price": 72000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T02:33:50Z",
+   "updated_at": "2026-12-23T02:33:10Z",
    "url": "https://m.bunjang.co.kr/products/429404498",
    "favorites": 5,
    "tags": [],
@@ -40,7 +53,7 @@
    "title": "아디다스 NMD  부스터폼 운동화 새제품 박스풀",
    "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T02:05:51Z",
+   "updated_at": "2026-12-23T00:48:11Z",
    "url": "https://m.bunjang.co.kr/products/222187741",
    "favorites": 1,
    "tags": [
@@ -48,6 +61,17 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 370343320,
+   "title": "아디다스  NMD  FZ3201(250size)",
+   "price": 56000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:19:41Z",
+   "url": "https://m.bunjang.co.kr/products/370343320",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 435393389,
@@ -168,17 +192,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T05:01:59Z",
    "url": "https://m.bunjang.co.kr/products/447136104",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 370343320,
-   "title": "아디다스  NMD  FZ3201(250size)",
-   "price": 56000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T14:17:56Z",
-   "url": "https://m.bunjang.co.kr/products/370343320",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -375,17 +388,6 @@
    "condition": "중고"
   },
   {
-   "pid": 426343797,
-   "title": "아디다스 x 인빈시블 x 네이버후드 NMD R1",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-09-23T23:16:07Z",
-   "url": "https://m.bunjang.co.kr/products/426343797",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 432850291,
    "title": "아디다스 빌리네어보이 보이즈 클럽 퍼렐 윌리엄스 hu NMD 280",
    "price": 99000,
@@ -432,5 +434,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-23T06:20:36+09:00"
+ "collected_at": "2026-12-24T06:20:37+09:00"
 }

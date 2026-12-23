@@ -5,34 +5,45 @@
   "알렉산더 맥퀸 오버사이즈"
  ],
  "search_totals": {
-  "맥퀸 오버사이즈": 85,
-  "알렉산더 맥퀸 오버사이즈": 85
+  "맥퀸 오버사이즈": 86,
+  "알렉산더 맥퀸 오버사이즈": 86
  },
- "fetched": 170,
- "unique": 85,
+ "fetched": 172,
+ "unique": 86,
  "kept": 27,
  "used_for_stats": 23,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 58,
+ "dropped": 59,
  "stats": {
   "count": 23,
   "count_before_iqr": 23,
-  "median": 360000,
-  "mean": 365043,
+  "median": 350000,
+  "mean": 360696,
   "p25": 189000,
   "p75": 500000,
   "min": 120000,
-  "max": 650000
+  "max": 620000
  },
  "listings": [
   {
    "pid": 463219309,
    "title": "알렉산더 맥퀸 오버사이즈드 스니커즈 화이트 280",
-   "price": 400000,
+   "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T07:46:55Z",
+   "updated_at": "2026-12-23T00:44:12Z",
    "url": "https://m.bunjang.co.kr/products/463219309",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463629635,
+   "title": "[EU35/220] 알렉산더 맥퀸 오버사이즈드 스니커즈 클리어 솔",
+   "price": 345000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T22:18:15Z",
+   "url": "https://m.bunjang.co.kr/products/463629635",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-22T06:55:39Z",
    "url": "https://m.bunjang.co.kr/products/391053558",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463368009,
-   "title": "[EU35/220] 알렉산더 맥퀸 오버사이즈드 스니커즈 클리어 솔",
-   "price": 345000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:55:14Z",
-   "url": "https://m.bunjang.co.kr/products/463368009",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -73,7 +73,7 @@
   {
    "pid": 451690447,
    "title": "알렉산더 맥퀸 오버사이즈 스니커즈 화이트 블랙",
-   "price": 650000,
+   "price": 600000,
    "status": "SELLING",
    "updated_at": "2026-12-17T18:44:58Z",
    "url": "https://m.bunjang.co.kr/products/451690447",
@@ -99,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T01:13:47Z",
    "url": "https://m.bunjang.co.kr/products/459430076",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -332,5 +332,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:06:28+09:00"
+ "collected_at": "2026-12-24T06:07:10+09:00"
 }

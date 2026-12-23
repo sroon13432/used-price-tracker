@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "i7-12700": 43,
-  "인텔 코어 i7-12700": 6
+  "인텔 코어 i7-12700": 7
  },
- "fetched": 49,
+ "fetched": 50,
  "unique": 43,
  "kept": 9,
  "used_for_stats": 9,
@@ -19,19 +19,30 @@
   "count": 9,
   "count_before_iqr": 9,
   "median": 287300,
-  "mean": 293289,
-  "p25": 273500,
-  "p75": 310000,
+  "mean": 294178,
+  "p25": 278500,
+  "p75": 313000,
   "min": 270000,
-  "max": 348000
+  "max": 320000
  },
  "listings": [
+  {
+   "pid": 463737764,
+   "title": "인텔 코어 i7-12700K CPU",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T07:38:00Z",
+   "url": "https://m.bunjang.co.kr/products/463737764",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458016392,
    "title": "i7 12700 cpu",
    "price": 277000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T10:26:26Z",
+   "updated_at": "2026-12-23T00:45:43Z",
    "url": "https://m.bunjang.co.kr/products/458016392",
    "favorites": 6,
    "tags": [],
@@ -82,20 +93,9 @@
    "condition": "중고"
   },
   {
-   "pid": 458300533,
-   "title": "i7-12700",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:19:22Z",
-   "url": "https://m.bunjang.co.kr/products/458300533",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 439175406,
    "title": "인텔 코어 i7-12700 CPU",
-   "price": 348000,
+   "price": 316000,
    "status": "SELLING",
    "updated_at": "2026-12-10T00:27:35Z",
    "url": "https://m.bunjang.co.kr/products/439175406",
@@ -126,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:15:54+09:00"
+ "collected_at": "2026-12-24T06:20:37+09:00"
 }

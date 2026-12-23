@@ -6,24 +6,39 @@
   "라데온 6600"
  ],
  "search_totals": {
-  "RX 6600 XT": 24,
-  "6600xt": 24,
+  "RX 6600 XT": 25,
+  "6600xt": 25,
   "라데온 6600": 8
  },
- "fetched": 56,
- "unique": 32,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 58,
+ "unique": 33,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 32,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 330000,
+  "mean": 330000,
+  "p25": 330000,
+  "p75": 330000,
+  "min": 330000,
+  "max": 330000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-23T05:42:53+09:00"
+ "listings": [
+  {
+   "pid": 463639767,
+   "title": "Powercolor rx6600xt 2팬",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:57:17Z",
+   "url": "https://m.bunjang.co.kr/products/463639767",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-24T05:44:52+09:00"
 }

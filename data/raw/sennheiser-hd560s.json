@@ -11,14 +11,14 @@
  "fetched": 17,
  "unique": 13,
  "kept": 4,
- "used_for_stats": 4,
- "excluded_new": 0,
+ "used_for_stats": 3,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 9,
  "stats": {
-  "count": 4,
-  "median": 134000,
-  "mean": 132000,
+  "count": 3,
+  "median": 128000,
+  "mean": 129333,
   "p25": 100000,
   "p75": 160000,
   "min": 100000,
@@ -27,25 +27,11 @@
  },
  "listings": [
   {
-   "pid": 463232896,
-   "title": "젠하이저 HD560S 헤드폰(2회 사용, 풀박스)",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:51:04Z",
-   "url": "https://m.bunjang.co.kr/products/463232896",
-   "favorites": 0,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 463225801,
    "title": "젠하이저 HD560S 헤드폰 풀박스",
    "price": 128000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T10:26:43Z",
+   "updated_at": "2026-12-23T02:07:15Z",
    "url": "https://m.bunjang.co.kr/products/463225801",
    "favorites": 0,
    "tags": [
@@ -75,7 +61,20 @@
    "favorites": 5,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 425515945,
+   "title": "젠하이저 hd560s 미개봉 팝니다",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-09-03T08:02:00Z",
+   "url": "https://m.bunjang.co.kr/products/425515945",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-23T06:20:36+09:00"
+ "collected_at": "2026-12-24T06:20:37+09:00"
 }

@@ -5,60 +5,35 @@
   "갤럭시 탭 A9+"
  ],
  "search_totals": {
-  "갤럭시 탭 A9": 47,
-  "갤럭시 탭 A9+": 47
+  "갤럭시 탭 A9": 49,
+  "갤럭시 탭 A9+": 49
  },
- "fetched": 94,
- "unique": 47,
- "kept": 9,
- "used_for_stats": 6,
+ "fetched": 98,
+ "unique": 49,
+ "kept": 7,
+ "used_for_stats": 4,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 38,
+ "dropped": 42,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 165000,
-  "mean": 165000,
-  "p25": 145000,
-  "p75": 185000,
-  "min": 130000,
-  "max": 200000
+  "count": 4,
+  "median": 175000,
+  "mean": 177500,
+  "p25": 160000,
+  "p75": 200000,
+  "min": 160000,
+  "max": 200000,
+  "small_sample": true
  },
  "listings": [
   {
-   "pid": 463460518,
-   "title": "삼성 갤럭시탭 A9 wifi전용 64G",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T07:52:06Z",
-   "url": "https://m.bunjang.co.kr/products/463460518",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463449077,
-   "title": "갤럭시탭 A9 LTE 64GB 풀박스",
+   "pid": 463845356,
+   "title": "삼성 갤럭시 탭 A9",
    "price": 160000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T07:05:12Z",
-   "url": "https://m.bunjang.co.kr/products/463449077",
-   "favorites": 1,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 463438314,
-   "title": "삼성 SM-X110 갤럭시탭 A9 와이파이 64G",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:22:44Z",
-   "url": "https://m.bunjang.co.kr/products/463438314",
-   "favorites": 1,
+   "updated_at": "2026-12-23T13:51:57Z",
+   "url": "https://m.bunjang.co.kr/products/463845356",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -80,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-25T08:07:42Z",
    "url": "https://m.bunjang.co.kr/products/452104461",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -115,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-25T03:12:00Z",
    "url": "https://m.bunjang.co.kr/products/410146548",
-   "favorites": 17,
+   "favorites": 18,
    "tags": [
     "미개봉/새것"
    ],
@@ -135,5 +110,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-23T05:52:19+09:00"
+ "collected_at": "2026-12-24T05:53:47+09:00"
 }

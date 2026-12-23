@@ -10,18 +10,18 @@
  },
  "fetched": 126,
  "unique": 124,
- "kept": 85,
- "used_for_stats": 78,
+ "kept": 84,
+ "used_for_stats": 77,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 39,
+ "dropped": 40,
  "stats": {
-  "count": 78,
-  "count_before_iqr": 78,
+  "count": 77,
+  "count_before_iqr": 77,
   "median": 150000,
-  "mean": 155031,
-  "p25": 93750,
-  "p75": 198500,
+  "mean": 155226,
+  "p25": 92500,
+  "p75": 199000,
   "min": 45000,
   "max": 350000
  },
@@ -941,17 +941,6 @@
    "condition": "중고"
   },
   {
-   "pid": 420653288,
-   "title": "요넥스 이존XPG 3번 15도 SR M26052161",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-07-18T09:12:19Z",
-   "url": "https://m.bunjang.co.kr/products/420653288",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 400598046,
    "title": "2025 요넥스 이존(미개봉 새상품)",
    "price": 200000,
@@ -976,5 +965,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:11:11+09:00"
+ "collected_at": "2026-12-24T06:16:11+09:00"
 }

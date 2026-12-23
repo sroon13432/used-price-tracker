@@ -4,26 +4,37 @@
   "보스 QC35"
  ],
  "search_totals": {
-  "보스 QC35": 59
+  "보스 QC35": 60
  },
- "fetched": 59,
- "unique": 59,
- "kept": 42,
- "used_for_stats": 40,
+ "fetched": 60,
+ "unique": 60,
+ "kept": 43,
+ "used_for_stats": 41,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 40,
-  "count_before_iqr": 40,
+  "count": 41,
+  "count_before_iqr": 41,
   "median": 100000,
-  "mean": 113148,
+  "mean": 114754,
   "p25": 90000,
-  "p75": 148000,
+  "p75": 150000,
   "min": 50000,
-  "max": 165000
+  "max": 180000
  },
  "listings": [
+  {
+   "pid": 463756969,
+   "title": "LF-056 보스(BOSE) 무선 노이즈 캔슬링 헤드폰 QuietComfort 35 II (QC35 II) 실버",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T08:54:42Z",
+   "url": "https://m.bunjang.co.kr/products/463756969",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459054247,
    "title": "보스 QC35 II 헤드폰 블랙",
@@ -95,7 +106,7 @@
   {
    "pid": 462633373,
    "title": "보스 QC35 노이즈캔슬링 헤드셋",
-   "price": 100000,
+   "price": 99000,
    "status": "SELLING",
    "updated_at": "2026-12-20T23:27:35Z",
    "url": "https://m.bunjang.co.kr/products/462633373",
@@ -154,7 +165,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T17:04:27Z",
    "url": "https://m.bunjang.co.kr/products/457155826",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -242,7 +253,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T14:05:22Z",
    "url": "https://m.bunjang.co.kr/products/456693562",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -497,5 +508,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:20:36+09:00"
+ "collected_at": "2026-12-24T06:20:37+09:00"
 }

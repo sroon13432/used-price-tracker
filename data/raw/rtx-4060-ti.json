@@ -6,28 +6,50 @@
   "4060ti"
  ],
  "search_totals": {
-  "RTX 4060 Ti": 242,
+  "RTX 4060 Ti": 244,
   "4060 Ti 그래픽카드": 7,
-  "4060ti": 285
+  "4060ti": 288
  },
  "fetched": 247,
  "unique": 144,
- "kept": 12,
- "used_for_stats": 12,
+ "kept": 14,
+ "used_for_stats": 14,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 132,
+ "dropped": 130,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 12,
+  "count": 12,
+  "count_before_iqr": 14,
   "median": 530000,
-  "mean": 525500,
-  "p25": 515000,
-  "p75": 536250,
+  "mean": 525583,
+  "p25": 520000,
+  "p75": 534250,
   "min": 500000,
   "max": 550000
  },
  "listings": [
+  {
+   "pid": 463852307,
+   "title": "갤럭시 4060ti 8gb",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:12:03Z",
+   "url": "https://m.bunjang.co.kr/products/463852307",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463722238,
+   "title": "기가바이트 RTX 4060 Ti 윈드포스 OC 8GB",
+   "price": 532000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T06:36:29Z",
+   "url": "https://m.bunjang.co.kr/products/463722238",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459139100,
    "title": "MSI 지포스 RTX 4060 Ti 벤투스 2X 블랙 OC D6 8GB (보증 2027년 5월까지)",
@@ -35,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T08:06:20Z",
    "url": "https://m.bunjang.co.kr/products/459139100",
-   "favorites": 8,
+   "favorites": 10,
    "tags": [
     "AS/보증"
    ],
@@ -94,7 +116,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T21:54:34Z",
    "url": "https://m.bunjang.co.kr/products/458487815",
-   "favorites": 14,
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457351588,
+   "title": "MSI RTX 4060Ti 16gb",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T06:12:20Z",
+   "url": "https://m.bunjang.co.kr/products/457351588",
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -106,17 +139,6 @@
    "updated_at": "2026-11-30T05:01:20Z",
    "url": "https://m.bunjang.co.kr/products/455495482",
    "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455432018,
-   "title": "Zotac RTX4060Ti 8GB twin edge white",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T04:53:00Z",
-   "url": "https://m.bunjang.co.kr/products/455432018",
-   "favorites": 45,
    "tags": [],
    "condition": "중고"
   },
@@ -165,5 +187,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:33:26+09:00"
+ "collected_at": "2026-12-24T05:35:52+09:00"
 }

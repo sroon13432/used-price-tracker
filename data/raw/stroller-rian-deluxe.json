@@ -5,25 +5,25 @@
   "리안 디럭스 유모차"
  ],
  "search_totals": {
-  "리안 디럭스": 43,
+  "리안 디럭스": 41,
   "리안 디럭스 유모차": 32
  },
- "fetched": 75,
- "unique": 43,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 73,
+ "unique": 41,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 36,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 385000,
-  "mean": 427429,
-  "p25": 302000,
-  "p75": 550000,
+  "count": 5,
+  "median": 480000,
+  "mean": 470000,
+  "p25": 295000,
+  "p75": 640000,
   "min": 295000,
-  "max": 640000
+  "max": 640000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -71,17 +71,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463061657,
-   "title": "핫토이 만달로리안 디럭스 tms052 보부상",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T20:22:56Z",
-   "url": "https://m.bunjang.co.kr/products/463061657",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 379902819,
    "title": "핫토이 만달로리안 디럭스 보부상 스타워즈",
    "price": 550000,
@@ -91,18 +80,7 @@
    "favorites": 18,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 322003457,
-   "title": "TMS015 스타워즈 만달로리안 차일드 디럭스 버전 피규어 1/6",
-   "price": 302000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T01:21:55Z",
-   "url": "https://m.bunjang.co.kr/products/322003457",
-   "favorites": 27,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:11:11+09:00"
+ "collected_at": "2026-12-24T06:16:11+09:00"
 }

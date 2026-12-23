@@ -5,27 +5,562 @@
   "나이키 에어포스 1 07"
  ],
  "search_totals": {
-  "에어포스 1 07": 1340,
-  "나이키 에어포스 1 07": 1297
+  "에어포스 1 07": 1342,
+  "나이키 에어포스 1 07": 1300
  },
  "fetched": 240,
- "unique": 123,
- "kept": 90,
- "used_for_stats": 79,
+ "unique": 120,
+ "kept": 95,
+ "used_for_stats": 84,
  "excluded_new": 11,
  "excluded_variant": 0,
- "dropped": 33,
+ "dropped": 25,
  "stats": {
-  "count": 77,
-  "count_before_iqr": 79,
-  "median": 73000,
-  "mean": 83771,
-  "p25": 52500,
-  "p75": 104500,
+  "count": 82,
+  "count_before_iqr": 84,
+  "median": 79750,
+  "mean": 83584,
+  "p25": 50000,
+  "p75": 101250,
   "min": 40000,
-  "max": 179000
+  "max": 175000
  },
  "listings": [
+  {
+   "pid": 417174825,
+   "title": "나이키 에어포스 1 07M 블랙화이트 250",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T20:33:56Z",
+   "url": "https://m.bunjang.co.kr/products/417174825",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 406999425,
+   "title": "나이키 에어포스1 07 lv8",
+   "price": 98000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T18:15:23Z",
+   "url": "https://m.bunjang.co.kr/products/406999425",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446937049,
+   "title": "나이키 에어 포스 1 '07 프레시 280mm",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T17:41:56Z",
+   "url": "https://m.bunjang.co.kr/products/446937049",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456359361,
+   "title": "나이키 에어 포스 1 '07 WB 블랙/블랙",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T17:23:19Z",
+   "url": "https://m.bunjang.co.kr/products/456359361",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463894381,
+   "title": "[240] 나이키 에어포스 1 07 WB 플랙스 (된장포스)",
+   "price": 64000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T17:22:33Z",
+   "url": "https://m.bunjang.co.kr/products/463894381",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 371028853,
+   "title": "265 나이키 X NBA 에어포스1 07 LV8 EMB 블랙 앤 칠리",
+   "price": 43000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T16:37:28Z",
+   "url": "https://m.bunjang.co.kr/products/371028853",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463869443,
+   "title": "나이키 에어포스 1 07 된장포스 미착용 새상품 280",
+   "price": 118000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:22:38Z",
+   "url": "https://m.bunjang.co.kr/products/463869443",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 458120661,
+   "title": "ㅇ새상품 나이키 에어포스 1 '07 크래프트 화이트 운동화 급처분합니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:08:53Z",
+   "url": "https://m.bunjang.co.kr/products/458120661",
+   "favorites": 0,
+   "tags": [
+    "급처",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 457958024,
+   "title": "국내매장 새상품) 255 나이키 에어포스1 07",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:05:04Z",
+   "url": "https://m.bunjang.co.kr/products/457958024",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 384657504,
+   "title": "국내매장 새상품) 255 나이키 에어포스1 07 운동화",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:02:21Z",
+   "url": "https://m.bunjang.co.kr/products/384657504",
+   "favorites": 11,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 347626286,
+   "title": "[260] 나이키 에어포스 1 '07 로우 화이트",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:02:00Z",
+   "url": "https://m.bunjang.co.kr/products/347626286",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443591077,
+   "title": "[300] 나이키 에어포스 1  07 레더 엠블럼 팩 네이비",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:36:26Z",
+   "url": "https://m.bunjang.co.kr/products/443591077",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463851399,
+   "title": "[270] 나이키 에어포스1 미드 07 달마시안 블랙 스투시포스 맛",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:08:45Z",
+   "url": "https://m.bunjang.co.kr/products/463851399",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 354794011,
+   "title": "나이키 에어포스 1로우'07 LX 크롬 럭스",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:50:21Z",
+   "url": "https://m.bunjang.co.kr/products/354794011",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463796681,
+   "title": "나이키 에어포스 1 미드 '07 LX 카카오 와우 앤 페일 아이보리",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:37:44Z",
+   "url": "https://m.bunjang.co.kr/products/463796681",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401167922,
+   "title": "240 245 ) (W) 나이키 에어포스 1 '07 세일 앤 모슬린",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:37:05Z",
+   "url": "https://m.bunjang.co.kr/products/401167922",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382097656,
+   "title": "나이키 에어포스 1 미드 07 QS 초콜릿 290",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:32:37Z",
+   "url": "https://m.bunjang.co.kr/products/382097656",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456854367,
+   "title": "[270] 나이키 에어포스 1 07 화이트 올백 스니커즈",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:26:49Z",
+   "url": "https://m.bunjang.co.kr/products/456854367",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460199001,
+   "title": "NIKE AIR FORCE 1 '07 CK7663-102",
+   "price": 119000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:22:02Z",
+   "url": "https://m.bunjang.co.kr/products/460199001",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457970338,
+   "title": "새상품) 265 나이키 에어포스1 07 LV8",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:20:44Z",
+   "url": "https://m.bunjang.co.kr/products/457970338",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 399174535,
+   "title": "나이키 에어포스 1 '07 LX   DV0791-200",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T11:09:46Z",
+   "url": "https://m.bunjang.co.kr/products/399174535",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463777616,
+   "title": "나이키 에어포스 1 07 LV8 DO5220 161",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:09:26Z",
+   "url": "https://m.bunjang.co.kr/products/463777616",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463777193,
+   "title": "나이키 에어포스 1 07 LV8 DO7195 025",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:08:03Z",
+   "url": "https://m.bunjang.co.kr/products/463777193",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463776794,
+   "title": "나이키 에어포스 1 07 CT2302 100",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:06:37Z",
+   "url": "https://m.bunjang.co.kr/products/463776794",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438790656,
+   "title": "나이키 에어 포스 1 미드 07 컬러 오브 더 먼스 서밋 화이트",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:02:37Z",
+   "url": "https://m.bunjang.co.kr/products/438790656",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463771273,
+   "title": "[270] 나이키 에어포스1로우07 프레쉬 트리플화이트 ㅡ단종매물",
+   "price": 49500,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:46:00Z",
+   "url": "https://m.bunjang.co.kr/products/463771273",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456826100,
+   "title": "(새 상품) 나이키 에어포스 1 '07 블랙 화이트 DV0788-001 270mm",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:10:56Z",
+   "url": "https://m.bunjang.co.kr/products/456826100",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418926236,
+   "title": "나이키 에어포스 1 미드 '07 QS 올리브 그린 앤 토탈 오렌지 265",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T07:29:21Z",
+   "url": "https://m.bunjang.co.kr/products/418926236",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 253660050,
+   "title": "나이키 에어포스1 연두색Nike Air Force 1 '07 LV8 Next Nature 새거급",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:30:09Z",
+   "url": "https://m.bunjang.co.kr/products/253660050",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395546615,
+   "title": "[275] 나이키 에어포스 1 '07 LV8 다크 옵시디언 블랙",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:26:16Z",
+   "url": "https://m.bunjang.co.kr/products/395546615",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422278655,
+   "title": "나이키 에어포스 1 미드 '07 WB 플랙스 (DJ9158-200) 245",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:15:02Z",
+   "url": "https://m.bunjang.co.kr/products/422278655",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463700400,
+   "title": "(신품)급처 나이키 에어포스 1 '07 화이트 275 공홈구매 정품",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:04:53Z",
+   "url": "https://m.bunjang.co.kr/products/463700400",
+   "favorites": 0,
+   "tags": [
+    "급처",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 309859118,
+   "title": "[나이키245] 에어포스 1 '07 카카오 와우",
+   "price": 159000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T04:16:46Z",
+   "url": "https://m.bunjang.co.kr/products/309859118",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420816076,
+   "title": "[나이키225/새상품/미개봉] 에어포스 1 '07 WB 플랙스 위트",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T04:16:46Z",
+   "url": "https://m.bunjang.co.kr/products/420816076",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462779635,
+   "title": "나이키 에어포스1 '07 커스텀 (오렌지/옐로우 스플래터)",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:34:35Z",
+   "url": "https://m.bunjang.co.kr/products/462779635",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395837349,
+   "title": "(새상품) 나이키 W 우먼 에어포스1 '07 로우 화이트 235 사이즈",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:22:09Z",
+   "url": "https://m.bunjang.co.kr/products/395837349",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 453531564,
+   "title": "나이키 에어포스 1 '07 LV8 애슬레틱 클럽 라이트 스모크 그레이 마리나 285",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:12:22Z",
+   "url": "https://m.bunjang.co.kr/products/453531564",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463670328,
+   "title": "(W) 나이키 에어포스 1 '07 SE 퍼스트 유즈 오렌지 세일",
+   "price": 112000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/463670328",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438083060,
+   "title": "나이키 에어포스 1 '07 LX 화이트 라이트 브리티시 탄 FN5757-100 250사이즈",
+   "price": 109000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:58:13Z",
+   "url": "https://m.bunjang.co.kr/products/438083060",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447768003,
+   "title": "[250] 나이키 에어포스 1 '07 컷 아웃 스우시 미드나잇 네이비",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:45:14Z",
+   "url": "https://m.bunjang.co.kr/products/447768003",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458753468,
+   "title": "나이키 x 스투시 에어포스 1 '07 미드 SP 블랙 앤 라이트 본",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:20:18Z",
+   "url": "https://m.bunjang.co.kr/products/458753468",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439466565,
+   "title": "(W) 우먼 나이키 에어포스 1 '07 화이트 스타디움 그린 235사이즈((사이즈 235",
+   "price": 68000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:47:17Z",
+   "url": "https://m.bunjang.co.kr/products/439466565",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431342491,
+   "title": "나이키 에어포스1 07 LV8 스모크 그레이 마리나 240",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:51:02Z",
+   "url": "https://m.bunjang.co.kr/products/431342491",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462176139,
+   "title": "[255] 나이키 에어포스 1 '07 화이트 팝니다",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:32:42Z",
+   "url": "https://m.bunjang.co.kr/products/462176139",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456392816,
+   "title": "아 마 마니에르 x 나이키 에어포스1 07 W Y W S",
+   "price": 93000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:20:18Z",
+   "url": "https://m.bunjang.co.kr/products/456392816",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447207418,
+   "title": "(285) 나이키 NIKE 에어포스 1 07 LX 넥스트 네이쳐 팬텀 씨폼",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:06:08Z",
+   "url": "https://m.bunjang.co.kr/products/447207418",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 340836588,
+   "title": "270 나이키 에어포스1 미드 '07 프리미엄 컬쳐 데이",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T21:50:09Z",
+   "url": "https://m.bunjang.co.kr/products/340836588",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463614310,
    "title": "나이키 에어 포스 1 '07 WB",
@@ -33,39 +568,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T17:40:09Z",
    "url": "https://m.bunjang.co.kr/products/463614310",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456359361,
-   "title": "나이키 에어 포스 1 '07 WB 블랙/블랙",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T16:34:30Z",
-   "url": "https://m.bunjang.co.kr/products/456359361",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455868441,
-   "title": "[265]나이키 x 스투시 에어포스 1 '07 미드 SP 블랙 앤 라이트 본",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:55:54Z",
-   "url": "https://m.bunjang.co.kr/products/455868441",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463558926,
-   "title": "[270] 나이키 에어포스1 미드 07 달마시안 블랙 스투시포스 맛",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:20:42Z",
-   "url": "https://m.bunjang.co.kr/products/463558926",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -104,130 +606,6 @@
    "condition": "중고"
   },
   {
-   "pid": 382097656,
-   "title": "나이키 에어포스 1 미드 07 QS 초콜릿 290",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:46:07Z",
-   "url": "https://m.bunjang.co.kr/products/382097656",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446937049,
-   "title": "나이키 에어 포스 1 '07 프레시 280mm",
-   "price": 83000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:25:22Z",
-   "url": "https://m.bunjang.co.kr/products/446937049",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419071655,
-   "title": "나이키 에어포스 1 '07 크래프트 만트라 오렌지",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:12:45Z",
-   "url": "https://m.bunjang.co.kr/products/419071655",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460335729,
-   "title": "나이키 x 스투시 에어포스 1 '07 미드 SP 파슬",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:15:52Z",
-   "url": "https://m.bunjang.co.kr/products/460335729",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421393796,
-   "title": "나이키 운동화 에어 포스 1 07 W - 화이트 판매합니다",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:47:11Z",
-   "url": "https://m.bunjang.co.kr/products/421393796",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463107542,
-   "title": "(신품)급처 나이키 에어포스 1 '07 화이트 275 나코공홈구매 정품",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:44:23Z",
-   "url": "https://m.bunjang.co.kr/products/463107542",
-   "favorites": 0,
-   "tags": [
-    "급처",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463496959,
-   "title": "나이키 에어포스 1 07 LV8 DO5220 161",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:06:19Z",
-   "url": "https://m.bunjang.co.kr/products/463496959",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463496599,
-   "title": "나이키 에어포스 1 07 LV8 DO7195 025",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:05:08Z",
-   "url": "https://m.bunjang.co.kr/products/463496599",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463496292,
-   "title": "나이키 에어포스 1 07 CT2302 100",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:03:57Z",
-   "url": "https://m.bunjang.co.kr/products/463496292",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 429800221,
-   "title": "나이키 에어포스 1  07 오프화이트. 235mm",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T07:15:46Z",
-   "url": "https://m.bunjang.co.kr/products/429800221",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459748936,
-   "title": "나이키 에어포스1 07 로우 된장포스 팝니다",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:32:48Z",
-   "url": "https://m.bunjang.co.kr/products/459748936",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463409943,
    "title": "새상품 나이키 에어포스 1 '07 QS 르브론 제임스",
    "price": 150000,
@@ -241,155 +619,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 451848731,
-   "title": "나이키 에어포스 1 미드 07 QS 초콜릿",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:44:41Z",
-   "url": "https://m.bunjang.co.kr/products/451848731",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 403321404,
-   "title": "[255] 나이키 에어포스1 로우 07 화이트",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:43:46Z",
-   "url": "https://m.bunjang.co.kr/products/403321404",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462779635,
-   "title": "나이키 에어포스1 '07 커스텀 (오렌지/옐로우 스플래터)",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:36:15Z",
-   "url": "https://m.bunjang.co.kr/products/462779635",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451831126,
-   "title": "[220~245] 나이키 에어 포스 1 07 여성 운동화 흰핑 [무배/새상품]",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:22:51Z",
-   "url": "https://m.bunjang.co.kr/products/451831126",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 456392816,
-   "title": "아 마 마니에르 x 나이키 에어포스1 07 W Y W S",
-   "price": 93000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:32:38Z",
-   "url": "https://m.bunjang.co.kr/products/456392816",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453531564,
-   "title": "나이키 에어포스 1 '07 LV8 애슬레틱 클럽 라이트 스모크 그레이 마리나 285",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:11:07Z",
-   "url": "https://m.bunjang.co.kr/products/453531564",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 372476921,
-   "title": "나이키 에어포스1 '07",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:01:37Z",
-   "url": "https://m.bunjang.co.kr/products/372476921",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421611376,
-   "title": "[240,245] (W) 나이키 에어포스 1 '07 세일 페일 바닐라",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T01:58:02Z",
-   "url": "https://m.bunjang.co.kr/products/421611376",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463371166,
    "title": "나이키 에어포스 1 '07 화이트 라이트 스모크 그레이",
-   "price": 100000,
+   "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-22T01:22:07Z",
    "url": "https://m.bunjang.co.kr/products/463371166",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463364990,
-   "title": "(새상품급) 나이키 에어포스 1 '07 LV8 블랙 울프 그레이 풀박스 280",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:33:35Z",
-   "url": "https://m.bunjang.co.kr/products/463364990",
-   "favorites": 1,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457958024,
-   "title": "국내매장 새상품) 255 나이키 에어포스1 07",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T22:24:54Z",
-   "url": "https://m.bunjang.co.kr/products/457958024",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457970338,
-   "title": "새상품) 265 나이키 에어포스1 07 LV8",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T22:10:06Z",
-   "url": "https://m.bunjang.co.kr/products/457970338",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 418926236,
-   "title": "나이키 에어포스 1 미드 '07 QS 올리브 그린 앤 토탈 오렌지 265",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T21:37:03Z",
-   "url": "https://m.bunjang.co.kr/products/418926236",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -442,7 +678,7 @@
   {
    "pid": 461965197,
    "title": "나이키 에어포스 1 '07 로우 트리플 블랙",
-   "price": 73000,
+   "price": 72000,
    "status": "SELLING",
    "updated_at": "2026-12-21T09:25:06Z",
    "url": "https://m.bunjang.co.kr/products/461965197",
@@ -462,35 +698,13 @@
    "condition": "중고"
   },
   {
-   "pid": 462176139,
-   "title": "[255] 나이키 에어포스 1 '07 화이트 팝니다",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:01:59Z",
-   "url": "https://m.bunjang.co.kr/products/462176139",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460618909,
-   "title": "나이키 에어포스 1 '07 화이트 270",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:46:45Z",
-   "url": "https://m.bunjang.co.kr/products/460618909",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463124496,
    "title": "275) 나이키 에어포스 1 07 LV8 3M 화이트 메탈릭 실버 CT2299-100 스카치 로우탑 운동화",
    "price": 58000,
    "status": "SELLING",
    "updated_at": "2026-12-21T03:57:56Z",
    "url": "https://m.bunjang.co.kr/products/463124496",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -501,7 +715,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T02:59:56Z",
    "url": "https://m.bunjang.co.kr/products/462478592",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -594,17 +808,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458753468,
-   "title": "나이키 x 스투시 에어포스 1 '07 미드 SP 블랙 앤 라이트 본",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:53:50Z",
-   "url": "https://m.bunjang.co.kr/products/458753468",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462654914,
    "title": "구제짱짱맨 260 나이키 에어포스1 07 스니커즈",
    "price": 40000,
@@ -622,30 +825,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T10:30:27Z",
    "url": "https://m.bunjang.co.kr/products/462534623",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 384657504,
-   "title": "국내매장 새상품) 255 나이키 에어포스1 07 운동화",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T22:56:36Z",
-   "url": "https://m.bunjang.co.kr/products/384657504",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461580523,
-   "title": "나이키 에어포스 1 미드 '07 QS 초콜릿 [275]",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T16:56:18Z",
-   "url": "https://m.bunjang.co.kr/products/461580523",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -734,7 +913,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T13:16:00Z",
    "url": "https://m.bunjang.co.kr/products/450523568",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -800,7 +979,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T13:04:13Z",
    "url": "https://m.bunjang.co.kr/products/462186746",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -844,7 +1023,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T15:35:40Z",
    "url": "https://m.bunjang.co.kr/products/462026525",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -873,39 +1052,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461645887,
-   "title": "나이키 에어포스1 07 로우 화이트 팀레드 260 (gr-7069)",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T10:09:26Z",
-   "url": "https://m.bunjang.co.kr/products/461645887",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461597567,
-   "title": "나이키 에어포스 1 로우 07 핑크/민트 230",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:18:19Z",
-   "url": "https://m.bunjang.co.kr/products/461597567",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461567640,
-   "title": "(230) 나이키 우먼 에어포스 1 07 SE",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:21:40Z",
-   "url": "https://m.bunjang.co.kr/products/461567640",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461216774,
    "title": "[NIKE] 2023 AIR FORCE 1 MID '07 JEWEL \"Color of the Month\"",
    "price": 140000,
@@ -917,76 +1063,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460434095,
-   "title": "나이키 에어포스 1 '07 새제품입니다",
-   "price": 41300,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T16:15:12Z",
-   "url": "https://m.bunjang.co.kr/products/460434095",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 452810734,
-   "title": "나이키 에어 포스 1 07 에지 (새상품265)",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T08:38:51Z",
-   "url": "https://m.bunjang.co.kr/products/452810734",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460199001,
-   "title": "NIKE AIR FORCE 1 '07 CK7663-102",
-   "price": 179000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T03:58:57Z",
-   "url": "https://m.bunjang.co.kr/products/460199001",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459931105,
-   "title": "[290] 나이키 NIKE 에어포스1 07 로우 AF1 8.5",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T10:20:59Z",
-   "url": "https://m.bunjang.co.kr/products/459931105",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450334815,
-   "title": "나이키 에어 포스 1 '07 로우 블랙 운동화(245)",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T14:16:30Z",
-   "url": "https://m.bunjang.co.kr/products/450334815",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459552366,
-   "title": "275) NIKE 나이키 에어포스 1 '07 로우 화이트",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:42:00Z",
-   "url": "https://m.bunjang.co.kr/products/459552366",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 455874314,
    "title": "Nike Air Force 1 '07 LV8 Snakeskin Sz 13(310)",
    "price": 80000,
@@ -994,17 +1070,6 @@
    "updated_at": "2026-12-11T08:49:47Z",
    "url": "https://m.bunjang.co.kr/products/455874314",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447677159,
-   "title": "[240] 나이키 에어 포스 1 '07 LV8 아머리 네이비 검 라이트 브라운",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T05:54:01Z",
-   "url": "https://m.bunjang.co.kr/products/447677159",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -1029,18 +1094,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 448750804,
-   "title": "Nike Air Force 1 Mid '07 Pearl White 280",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-11-21T03:58:01Z",
-   "url": "https://m.bunjang.co.kr/products/448750804",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:06:28+09:00"
+ "collected_at": "2026-12-24T06:07:10+09:00"
 }

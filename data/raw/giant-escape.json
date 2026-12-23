@@ -4,26 +4,59 @@
   "자이언트 에스케이프"
  ],
  "search_totals": {
-  "자이언트 에스케이프": 10
+  "자이언트 에스케이프": 11
  },
- "fetched": 10,
- "unique": 10,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 11,
+ "unique": 11,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 10,
-  "median": 420000,
-  "mean": 414444,
-  "p25": 375000,
-  "p75": 465000,
+  "count": 10,
+  "count_before_iqr": 11,
+  "median": 410000,
+  "mean": 408000,
+  "p25": 350000,
+  "p75": 457500,
   "min": 300000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 463775060,
+   "title": "자이언트 에스케이프3",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:00:24Z",
+   "url": "https://m.bunjang.co.kr/products/463775060",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449435200,
+   "title": "자이언트 패스트로드 SL1 카본 포크 (에스케이프 상위 경량 하이브리드 자전드",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:55:39Z",
+   "url": "https://m.bunjang.co.kr/products/449435200",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451410265,
+   "title": "자이언트 에스케이프2 M 이스케이프 하이브리드 자전거",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:53:25Z",
+   "url": "https://m.bunjang.co.kr/products/451410265",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463453982,
    "title": "자이언트 에스케이프 1 디스크 하이브리드 자전거 (정가 99만 / 딱 2번 탐)",
@@ -43,28 +76,6 @@
    "updated_at": "2026-12-17T13:10:08Z",
    "url": "https://m.bunjang.co.kr/products/430666474",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451410265,
-   "title": "자이언트 에스케이프2 M 이스케이프 하이브리드 자전거",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T12:30:27Z",
-   "url": "https://m.bunjang.co.kr/products/451410265",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449435200,
-   "title": "자이언트 패스트로드 SL1 카본 포크 (에스케이프 상위 경량 하이브리드 자전드",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T11:24:43Z",
-   "url": "https://m.bunjang.co.kr/products/449435200",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -135,5 +146,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:11:11+09:00"
+ "collected_at": "2026-12-24T06:16:11+09:00"
 }

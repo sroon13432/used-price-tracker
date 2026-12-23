@@ -8,37 +8,48 @@
  "search_totals": {
   "RX 7900 GRE": 5,
   "7900 GRE 그래픽카드": 1,
-  "라데온 7900gre": 2
+  "라데온 7900gre": 3
  },
- "fetched": 8,
+ "fetched": 9,
  "unique": 6,
- "kept": 1,
- "used_for_stats": 1,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 4,
  "stats": {
-  "count": 1,
-  "median": 670000,
-  "mean": 670000,
+  "count": 2,
+  "median": 710000,
+  "mean": 710000,
   "p25": 670000,
-  "p75": 670000,
+  "p75": 750000,
   "min": 670000,
-  "max": 670000,
+  "max": 750000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463768549,
+   "title": "XFX 라데온 RX 7900 GRE 16G 블랙",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:36:32Z",
+   "url": "https://m.bunjang.co.kr/products/463768549",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 444114951,
    "title": "XFX RX 7900GRE 16GB 거의 사용안함",
    "price": 670000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T05:17:12Z",
+   "updated_at": "2026-12-23T01:39:50Z",
    "url": "https://m.bunjang.co.kr/products/444114951",
-   "favorites": 47,
+   "favorites": 48,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:33:26+09:00"
+ "collected_at": "2026-12-24T05:35:52+09:00"
 }

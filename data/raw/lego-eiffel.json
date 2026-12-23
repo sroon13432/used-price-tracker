@@ -5,37 +5,39 @@
   "레고 에펠탑 10307"
  ],
  "search_totals": {
-  "레고 에펠탑": 14,
-  "레고 에펠탑 10307": 3
+  "레고 에펠탑": 13,
+  "레고 에펠탑 10307": 2
  },
- "fetched": 17,
- "unique": 14,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 15,
+ "unique": 13,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 7,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 300000,
-  "mean": 340000,
-  "p25": 157500,
-  "p75": 472500,
+  "count": 5,
+  "median": 290000,
+  "mean": 332000,
+  "p25": 150000,
+  "p75": 750000,
   "min": 150000,
-  "max": 750000
+  "max": 750000,
+  "small_sample": true
  },
  "listings": [
   {
-   "pid": 459501221,
-   "title": "레고 아이콘 10307 에펠탑 10001pcs 정품 판매합니다.",
-   "price": 380000,
+   "pid": 264168217,
+   "title": "새제품 미개봉) 레고 아키텍쳐 에펠탑 21019",
+   "price": 152000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T06:53:39Z",
-   "url": "https://m.bunjang.co.kr/products/459501221",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
+   "updated_at": "2026-12-23T15:37:31Z",
+   "url": "https://m.bunjang.co.kr/products/264168217",
+   "favorites": 16,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 430574604,
@@ -71,19 +73,6 @@
    "condition": "중고"
   },
   {
-   "pid": 264168217,
-   "title": "새제품 미개봉) 레고 아키텍쳐 에펠탑 21019",
-   "price": 152000,
-   "status": "SELLING",
-   "updated_at": "2026-07-17T01:52:15Z",
-   "url": "https://m.bunjang.co.kr/products/264168217",
-   "favorites": 16,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 417430141,
    "title": "에펠탑(레고 호환 동일제품)",
    "price": 150000,
@@ -106,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:15:54+09:00"
+ "collected_at": "2026-12-24T06:16:11+09:00"
 }

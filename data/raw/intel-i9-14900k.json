@@ -6,39 +6,28 @@
   "인텔 14900K"
  ],
  "search_totals": {
-  "14900K": 187,
-  "i9 14900K": 72,
-  "인텔 14900K": 166
+  "14900K": 186,
+  "i9 14900K": 71,
+  "인텔 14900K": 165
  },
- "fetched": 312,
- "unique": 172,
- "kept": 8,
- "used_for_stats": 6,
+ "fetched": 311,
+ "unique": 171,
+ "kept": 7,
+ "used_for_stats": 5,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 164,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 715000,
-  "mean": 691667,
-  "p25": 572500,
-  "p75": 807500,
-  "min": 490000,
-  "max": 830000
+  "count": 5,
+  "median": 720000,
+  "mean": 732000,
+  "p25": 600000,
+  "p75": 830000,
+  "min": 600000,
+  "max": 830000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 456706768,
-   "title": "인텔 i9-14900K CPU (실사용 13일)",
-   "price": 490000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T05:08:18Z",
-   "url": "https://m.bunjang.co.kr/products/456706768",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 461542476,
    "title": "i9-14900KF 정품 + MSI Z790 엣지 TI 맥스 + 잘만 800W 골드 + 잘만 2열 수냉 일괄 판매",
@@ -57,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T09:42:09Z",
    "url": "https://m.bunjang.co.kr/products/461102236",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -121,5 +110,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:33:26+09:00"
+ "collected_at": "2026-12-24T05:35:52+09:00"
 }

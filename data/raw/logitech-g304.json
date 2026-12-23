@@ -8,22 +8,46 @@
  },
  "fetched": 77,
  "unique": 75,
- "kept": 30,
- "used_for_stats": 21,
- "excluded_new": 9,
+ "kept": 32,
+ "used_for_stats": 22,
+ "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 45,
+ "dropped": 43,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 21,
-  "median": 75000,
-  "mean": 66214,
+  "count": 22,
+  "count_before_iqr": 22,
+  "median": 77500,
+  "mean": 67536,
   "p25": 47000,
   "p75": 80000,
   "min": 40000,
-  "max": 90000
+  "max": 95300
  },
  "listings": [
+  {
+   "pid": 463816139,
+   "title": "로지텍 G304X 슈퍼라이트 .미개봉",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:22:51Z",
+   "url": "https://m.bunjang.co.kr/products/463816139",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 409208088,
+   "title": "로지텍 G304 무선 마우스 블랙/화이트/라일락/민트",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T11:47:53Z",
+   "url": "https://m.bunjang.co.kr/products/409208088",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463449667,
    "title": "로지텍 g304 x superlight 무선 게이밍 마우스",
@@ -65,17 +89,6 @@
    "updated_at": "2026-12-08T00:20:58Z",
    "url": "https://m.bunjang.co.kr/products/408331125",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 409208088,
-   "title": "로지텍 G304 무선 마우스 블랙/화이트/라일락/민트",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T09:55:41Z",
-   "url": "https://m.bunjang.co.kr/products/409208088",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -179,6 +192,17 @@
    "updated_at": "2026-10-12T02:10:28Z",
    "url": "https://m.bunjang.co.kr/products/439402266",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438766231,
+   "title": "로지텍 G304 LIGHTSPEED 무선 마우스 + 마우스패드 화이트 +",
+   "price": 95300,
+   "status": "SELLING",
+   "updated_at": "2026-10-10T00:30:55Z",
+   "url": "https://m.bunjang.co.kr/products/438766231",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -376,5 +400,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:57:02+09:00"
+ "collected_at": "2026-12-24T06:02:42+09:00"
 }

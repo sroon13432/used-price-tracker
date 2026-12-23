@@ -4,26 +4,37 @@
   "스노우피크 체어"
  ],
  "search_totals": {
-  "스노우피크 체어": 15
+  "스노우피크 체어": 16
  },
- "fetched": 15,
- "unique": 14,
- "kept": 8,
- "used_for_stats": 7,
+ "fetched": 16,
+ "unique": 15,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 8,
+  "count_before_iqr": 8,
   "median": 210000,
-  "mean": 211429,
-  "p25": 160000,
-  "p75": 265000,
+  "mean": 211250,
+  "p25": 163750,
+  "p75": 255000,
   "min": 135000,
   "max": 310000
  },
  "listings": [
+  {
+   "pid": 463820430,
+   "title": "스노우피크 X 헬리녹스 노가체어",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:35:19Z",
+   "url": "https://m.bunjang.co.kr/products/463820430",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 434740522,
    "title": "스노우피크 fd체어 블랙 메쉬 (별도구매한 다리 커버 포함)",
@@ -115,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:11:11+09:00"
+ "collected_at": "2026-12-24T06:11:44+09:00"
 }

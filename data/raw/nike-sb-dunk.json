@@ -5,69 +5,535 @@
   "나이키 SB 덩크"
  ],
  "search_totals": {
-  "SB 덩크": 951,
-  "나이키 SB 덩크": 524
+  "SB 덩크": 949,
+  "나이키 SB 덩크": 523
  },
  "fetched": 240,
- "unique": 169,
+ "unique": 166,
  "kept": 104,
- "used_for_stats": 99,
- "excluded_new": 5,
+ "used_for_stats": 96,
+ "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 65,
+ "dropped": 62,
  "stats": {
-  "count": 95,
-  "count_before_iqr": 99,
+  "count": 96,
+  "count_before_iqr": 96,
   "median": 120000,
-  "mean": 137253,
-  "p25": 90000,
-  "p75": 180000,
+  "mean": 149885,
+  "p25": 91500,
+  "p75": 200000,
   "min": 45000,
-  "max": 330000
+  "max": 350000
  },
  "listings": [
-  {
-   "pid": 334523082,
-   "title": "300  나이키 SB 덩크 코끼리 제이드",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T18:53:34Z",
-   "url": "https://m.bunjang.co.kr/products/334523082",
-   "favorites": 26,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 305264940,
-   "title": "[250,280] 나이키 x 스팅워터 SB 덩크 로우 매직 머쉬룸",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T17:16:03Z",
-   "url": "https://m.bunjang.co.kr/products/305264940",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 437306400,
    "title": "나이키 덩크 sb 하이 인버트 셀틱스 280",
    "price": 180000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T15:37:19Z",
+   "updated_at": "2026-12-23T19:58:28Z",
    "url": "https://m.bunjang.co.kr/products/437306400",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 396227136,
-   "title": "한정판 나이키 x 건담 SB 덩크 하이 프로 QS 유니콘 밴시 255cm",
-   "price": 127000,
+   "pid": 433746592,
+   "title": "나이키 SB 덩크 로우 프로 셀레셜 골드 앤 다크 팀 레드 270",
+   "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T15:37:18Z",
-   "url": "https://m.bunjang.co.kr/products/396227136",
-   "favorites": 12,
+   "updated_at": "2026-12-23T17:28:29Z",
+   "url": "https://m.bunjang.co.kr/products/433746592",
+   "favorites": 1,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 327003264,
+   "title": "[280] 나이키 SB 덩크 로우 프로 사파리",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:56:50Z",
+   "url": "https://m.bunjang.co.kr/products/327003264",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 403904946,
+   "title": "나이키 SB 덩크 하이 엘리트 스니커즈, 270 mm",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:45:20Z",
+   "url": "https://m.bunjang.co.kr/products/403904946",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 390652168,
+   "title": "나이키 SB 덩크 하이 엘리트 스니커즈 베이지, 270 mm",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:45:20Z",
+   "url": "https://m.bunjang.co.kr/products/390652168",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 367572477,
+   "title": "슈프림x나이키 SB 덩크 로우 265",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:43:02Z",
+   "url": "https://m.bunjang.co.kr/products/367572477",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 362238556,
+   "title": "270) 나이키 sb 덩크 하리토스 덩크 로우 새상품",
+   "price": 287550,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:16:42Z",
+   "url": "https://m.bunjang.co.kr/products/362238556",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 434368762,
+   "title": "나이키 SB 덩크 로우 프로 핑크",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:00:26Z",
+   "url": "https://m.bunjang.co.kr/products/434368762",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456217032,
+   "title": "[270] 나이키 SB 덩크 로우 프로 코트 퍼플",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:33:41Z",
+   "url": "https://m.bunjang.co.kr/products/456217032",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435443737,
+   "title": "나이키 x 슈프림 SB 덩크 로우 오션 포그",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:48:30Z",
+   "url": "https://m.bunjang.co.kr/products/435443737",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422228497,
+   "title": "나이키 덩크 SB 데라소울 255",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:35:33Z",
+   "url": "https://m.bunjang.co.kr/products/422228497",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 384992367,
+   "title": "[250] 나이키 SB 덩크 로우 컨셉트 퍼플 랍스터 레귤러 박스",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:40:30Z",
+   "url": "https://m.bunjang.co.kr/products/384992367",
+   "favorites": 7,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 397789486,
+   "title": "[275]나이키 SB 덩크 로우 프로 일렉트릭 팬텀 앤 블랙",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:30:29Z",
+   "url": "https://m.bunjang.co.kr/products/397789486",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 397790776,
+   "title": "[270]나이키 x 슈프림 SB 덩크 로우 블랙",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:29:54Z",
+   "url": "https://m.bunjang.co.kr/products/397790776",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460295389,
+   "title": "나이키 SB 덩크 레이저오렌지",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:18:07Z",
+   "url": "https://m.bunjang.co.kr/products/460295389",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445498565,
+   "title": "나이키 SB 덩크 로우 시카고 바이유 커스텀 280",
+   "price": 132000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T11:53:37Z",
+   "url": "https://m.bunjang.co.kr/products/445498565",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419273035,
+   "title": "나이키 x 데어 SB 덩크 로우 프로 앤트러사이트 앤 골지 그린",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T11:49:22Z",
+   "url": "https://m.bunjang.co.kr/products/419273035",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432010782,
+   "title": "나이키 x 데어 SB 덩크 로우 프로 (290)",
+   "price": 107000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T11:40:00Z",
+   "url": "https://m.bunjang.co.kr/products/432010782",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 233366102,
+   "title": "[275] 나이키 SB 덩크 오렌지 에메랄드",
+   "price": 119000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T11:22:45Z",
+   "url": "https://m.bunjang.co.kr/products/233366102",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 325718077,
+   "title": "티파니 덩크하이 SB 265 판매",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T11:03:01Z",
+   "url": "https://m.bunjang.co.kr/products/325718077",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438916382,
+   "title": "나이키 슈프림 sb 덩크 로우 블랙 290",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:44:17Z",
+   "url": "https://m.bunjang.co.kr/products/438916382",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 313451173,
+   "title": "나이키 SB 덩크 로우 프로 시카고",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:02:11Z",
+   "url": "https://m.bunjang.co.kr/products/313451173",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 334096284,
+   "title": "나이키 덩크 SB 하이 캘리포니아 2014 남성 운동화 (255mm)",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:13:25Z",
+   "url": "https://m.bunjang.co.kr/products/334096284",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463745324,
+   "title": "나이키 sb 덩크 로우 왓더폴 255 7.5사이즈",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T08:09:12Z",
+   "url": "https://m.bunjang.co.kr/products/463745324",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452083626,
+   "title": "나이키 SB 덩크 로우 프로 블랙 앤 스모크 그레이265",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T07:50:00Z",
+   "url": "https://m.bunjang.co.kr/products/452083626",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458346398,
+   "title": "나이키 SB 덩크 로우 프로 샴록",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T07:41:35Z",
+   "url": "https://m.bunjang.co.kr/products/458346398",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450454301,
+   "title": "나이키 x 슈프림 SB 덩크 로우 블랙 265팝니다",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T06:36:51Z",
+   "url": "https://m.bunjang.co.kr/products/450454301",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401319820,
+   "title": "[245] 나이키 SB 덩크 로우 프로",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T06:20:05Z",
+   "url": "https://m.bunjang.co.kr/products/401319820",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422835259,
+   "title": "나이키 SB 덩크 로우 프로 흰빨",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T06:17:07Z",
+   "url": "https://m.bunjang.co.kr/products/422835259",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439574989,
+   "title": "[280] 나이키 SB 덩크 로우 프로 프리미엄 딥 로얄 블루",
+   "price": 215000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T06:10:36Z",
+   "url": "https://m.bunjang.co.kr/products/439574989",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395577855,
+   "title": "[280] 나이키 SB 덩크 로우 프로 크림슨 틴트 앤 엠버 브라운 새제품",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:26:16Z",
+   "url": "https://m.bunjang.co.kr/products/395577855",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 337875960,
+   "title": "[275] 나이키 SB 덩크 로우 프로 세서미 앤 피어 새제품",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:25:35Z",
+   "url": "https://m.bunjang.co.kr/products/337875960",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 440488804,
+   "title": "나이키 SB 덩크 로우 프로 X 유토 호리고메",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:16:00Z",
+   "url": "https://m.bunjang.co.kr/products/440488804",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422136861,
+   "title": "나이키 ACG SB 덩크 로우 프로 트레일",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T04:49:12Z",
+   "url": "https://m.bunjang.co.kr/products/422136861",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457498374,
+   "title": "나이키 덩크 로우 프로 SB 시카고 255",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:41:29Z",
+   "url": "https://m.bunjang.co.kr/products/457498374",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 184274307,
+   "title": "[275] 나이키 SB 덩크 하이 오스키 샤크 블랙",
+   "price": 338000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:10:37Z",
+   "url": "https://m.bunjang.co.kr/products/184274307",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407154113,
+   "title": "260 나이키 SB 덩크 로우 블랙/쿨 그레이",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:22:53Z",
+   "url": "https://m.bunjang.co.kr/products/407154113",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463291669,
+   "title": "[290] 나이키 덩크 SB 넵튠(2006)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:17:37Z",
+   "url": "https://m.bunjang.co.kr/products/463291669",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458024781,
+   "title": "[290] 나이키 덩크 SB 베이퍼(2007)",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:17:34Z",
+   "url": "https://m.bunjang.co.kr/products/458024781",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431259503,
+   "title": "나이키 덩크 시카고 sb 270판매 중고 박스풀 직거래10만",
+   "price": 107000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:48:56Z",
+   "url": "https://m.bunjang.co.kr/products/431259503",
+   "favorites": 10,
+   "tags": [
+    "박스있음",
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 441371217,
+   "title": "나이키 SB 덩크로우 프로 PRM 핑크피그 255",
+   "price": 57000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:36:04Z",
+   "url": "https://m.bunjang.co.kr/products/441371217",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461812798,
+   "title": "나이키 SB 덩크 로우 페이즐리 브라운/핑크 295",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:04:15Z",
+   "url": "https://m.bunjang.co.kr/products/461812798",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 331434898,
+   "title": "나이키 SB 덩크 로우 프로빅머니세이빙 새상품 275",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:34:32Z",
+   "url": "https://m.bunjang.co.kr/products/331434898",
+   "favorites": 11,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 377415233,
+   "title": "나이키 x 슈프림 SB 덩크 로우 쥬얼 스우시 골드 280",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:04:31Z",
+   "url": "https://m.bunjang.co.kr/products/377415233",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460874983,
+   "title": "나이키 SB 덩크 로우 이쇼드 웨어 씨 크리스탈 265mm (박스 O)",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T22:51:32Z",
+   "url": "https://m.bunjang.co.kr/products/460874983",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
    "condition": "중고"
   },
   {
@@ -82,158 +548,13 @@
    "condition": "중고"
   },
   {
-   "pid": 384992367,
-   "title": "[250] 나이키 SB 덩크 로우 컨셉트 퍼플 랍스터 레귤러 박스",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:34:19Z",
-   "url": "https://m.bunjang.co.kr/products/384992367",
-   "favorites": 7,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 319123586,
-   "title": "[265] 나이키 SB 덩크 로우 프로 시카고",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:27:05Z",
-   "url": "https://m.bunjang.co.kr/products/319123586",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 147108594,
-   "title": "나이키 sb 덩크 베르디 verdy 키링 스케이트보드",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:53:30Z",
-   "url": "https://m.bunjang.co.kr/products/147108594",
-   "favorites": 34,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432010782,
-   "title": "나이키 x 데어 SB 덩크 로우 프로 (290)",
-   "price": 107000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:40:00Z",
-   "url": "https://m.bunjang.co.kr/products/432010782",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 397789956,
-   "title": "[270]나이키 SB 덩크 로우 프로 클리어 제이드",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:24:00Z",
-   "url": "https://m.bunjang.co.kr/products/397789956",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418656618,
-   "title": "나이키 덩크 로우 SB 오렌지 민트 260",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:23:21Z",
-   "url": "https://m.bunjang.co.kr/products/418656618",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438916382,
-   "title": "나이키 슈프림 sb 덩크 로우 블랙 290",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:18:34Z",
-   "url": "https://m.bunjang.co.kr/products/438916382",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445498565,
-   "title": "나이키 SB 덩크 로우 시카고 바이유 커스텀 280",
-   "price": 132000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:17:48Z",
-   "url": "https://m.bunjang.co.kr/products/445498565",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447204897,
-   "title": "나이키 덩크 로우 프로 SB 울프 그레이 화이트 275",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:17:22Z",
-   "url": "https://m.bunjang.co.kr/products/447204897",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 354577543,
-   "title": "나이키 x 스케이트 라이크 어 걸 SB 덩크 로우 QS 베얼리 로즈270",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T09:37:24Z",
-   "url": "https://m.bunjang.co.kr/products/354577543",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463096194,
    "title": "(280) 나이키 x 파라 SB 덩크 로우 프로 앱스트랙트 아트",
    "price": 96000,
    "status": "SELLING",
    "updated_at": "2026-12-22T09:16:37Z",
    "url": "https://m.bunjang.co.kr/products/463096194",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458346398,
-   "title": "나이키 SB 덩크 로우 프로 샴록",
-   "price": 149000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T09:09:57Z",
-   "url": "https://m.bunjang.co.kr/products/458346398",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463476108,
-   "title": "나이키 sb 덩크 로우 왓더폴 255 7.5사이즈",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:47:36Z",
-   "url": "https://m.bunjang.co.kr/products/463476108",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 327329911,
-   "title": "나이키 SB 덩크로우 딥로얄 블루 270",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:21:50Z",
-   "url": "https://m.bunjang.co.kr/products/327329911",
-   "favorites": 14,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -251,33 +572,11 @@
   {
    "pid": 463427280,
    "title": "나이키 SB 덩크 로우 벤앤제리스 청키던키",
-   "price": 350000,
+   "price": 320000,
    "status": "SELLING",
    "updated_at": "2026-12-22T05:38:00Z",
    "url": "https://m.bunjang.co.kr/products/463427280",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 313451173,
-   "title": "나이키 SB 덩크 로우 프로 시카고",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T04:43:24Z",
-   "url": "https://m.bunjang.co.kr/products/313451173",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 230007795,
-   "title": "[265] 나이키 SB 덩크 로우 프로 클래식 그린",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:19:06Z",
-   "url": "https://m.bunjang.co.kr/products/230007795",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -289,83 +588,6 @@
    "updated_at": "2026-12-22T03:02:58Z",
    "url": "https://m.bunjang.co.kr/products/384914336",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410114531,
-   "title": "나이키 SB 덩크 로우 프로 크림슨 틴트 앤 엠버 브라운",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:42:49Z",
-   "url": "https://m.bunjang.co.kr/products/410114531",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458024781,
-   "title": "[290] 나이키 덩크 SB 베이퍼(2007)",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:34:45Z",
-   "url": "https://m.bunjang.co.kr/products/458024781",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463291669,
-   "title": "[290] 나이키 덩크 SB 넵튠(2006)",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:34:43Z",
-   "url": "https://m.bunjang.co.kr/products/463291669",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444876908,
-   "title": "[240] 나이키 x 레이사 릴 SB 덩크 로우 프리미엄 퓨어 플래티넘 비비드 퍼플",
-   "price": 207000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:31:25Z",
-   "url": "https://m.bunjang.co.kr/products/444876908",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422136861,
-   "title": "나이키 ACG SB 덩크 로우 프로 트레일",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:09:54Z",
-   "url": "https://m.bunjang.co.kr/products/422136861",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450454301,
-   "title": "나이키 x 슈프림 SB 덩크 로우 블랙 265팝니다",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T01:51:54Z",
-   "url": "https://m.bunjang.co.kr/products/450454301",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 257687614,
-   "title": "나이키 SB 덩크 로우 베일러 블루 앤 팀 마룬 260",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T01:21:36Z",
-   "url": "https://m.bunjang.co.kr/products/257687614",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -383,20 +605,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 431259503,
-   "title": "나이키 덩크 시카고 sb 270판매 중고 박스풀 직거래10만",
-   "price": 107000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:45:04Z",
-   "url": "https://m.bunjang.co.kr/products/431259503",
-   "favorites": 10,
-   "tags": [
-    "박스있음",
-    "직거래"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 456592630,
    "title": "나이키 SB 덩크 로우 프로 프리미엄 딥 로얄 블루",
    "price": 300000,
@@ -404,76 +612,6 @@
    "updated_at": "2026-12-22T00:43:46Z",
    "url": "https://m.bunjang.co.kr/products/456592630",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 331434898,
-   "title": "나이키 SB 덩크 로우 프로빅머니세이빙 새상품 275",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:49:00Z",
-   "url": "https://m.bunjang.co.kr/products/331434898",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 355689903,
-   "title": "나이키 280 x 브루클린 SB 덩크 파파라치",
-   "price": 132000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:28:54Z",
-   "url": "https://m.bunjang.co.kr/products/355689903",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460874983,
-   "title": "나이키 SB 덩크 로우 이쇼드 웨어 씨 크리스탈 265mm (박스 O)",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T22:51:46Z",
-   "url": "https://m.bunjang.co.kr/products/460874983",
-   "favorites": 1,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 457498374,
-   "title": "나이키 덩크 로우 프로 SB 시카고 255",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T22:46:56Z",
-   "url": "https://m.bunjang.co.kr/products/457498374",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 385253391,
-   "title": "[275] 나이키X브롱크스 걸스 스케이트 SB 덩크 로우 블랙 앤 첼린지",
-   "price": 199000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T22:41:47Z",
-   "url": "https://m.bunjang.co.kr/products/385253391",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456217032,
-   "title": "[270] 나이키 SB 덩크 로우 프로 코트 퍼플",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T14:38:13Z",
-   "url": "https://m.bunjang.co.kr/products/456217032",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -500,17 +638,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461812798,
-   "title": "나이키 SB 덩크 로우 페이즐리 브라운/핑크 295",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T23:01:53Z",
-   "url": "https://m.bunjang.co.kr/products/461812798",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462944375,
    "title": "나이키 x 라이엇 스케이트샵 SB 덩크 로우 프로 마호가니 앤 팀 레드 스케이트 보드 신발 285mm",
    "price": 90000,
@@ -522,17 +649,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461225178,
-   "title": "나이키 sb 덩크로우 핑크피그",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T00:04:37Z",
-   "url": "https://m.bunjang.co.kr/products/461225178",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459927839,
    "title": "나이키 SB 덩크 로우 프로 클리어 제이드 285mm",
    "price": 110000,
@@ -540,28 +656,6 @@
    "updated_at": "2026-12-19T12:48:44Z",
    "url": "https://m.bunjang.co.kr/products/459927839",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460295389,
-   "title": "나이키 SB 덩크 레이저오렌지",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T12:38:05Z",
-   "url": "https://m.bunjang.co.kr/products/460295389",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440630314,
-   "title": "나이키 SB 덩크 로우 프로 시카고 240",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T09:54:14Z",
-   "url": "https://m.bunjang.co.kr/products/440630314",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -610,17 +704,6 @@
    "condition": "중고"
   },
   {
-   "pid": 441371217,
-   "title": "나이키 SB 덩크로우 프로 PRM 핑크피그 255",
-   "price": 57000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T01:43:26Z",
-   "url": "https://m.bunjang.co.kr/products/441371217",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461892672,
    "title": "(235) 나이키 x 타이트부스 SB 덩크 로우 프로 블랙 앤 화이트",
    "price": 190000,
@@ -628,17 +711,6 @@
    "updated_at": "2026-12-17T08:15:44Z",
    "url": "https://m.bunjang.co.kr/products/461892672",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444302813,
-   "title": "나이키 SB 덩크 로우 프로 시카고 235 사이즈 (US5) 판매",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:22:59Z",
-   "url": "https://m.bunjang.co.kr/products/444302813",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -926,17 +998,6 @@
    "condition": "중고"
   },
   {
-   "pid": 452083626,
-   "title": "나이키 SB 덩크 로우 프로 블랙 앤 스모크 그레이265",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-02T04:02:31Z",
-   "url": "https://m.bunjang.co.kr/products/452083626",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451280857,
    "title": "나이키 SB 덩크 로우 프로 그린",
    "price": 80000,
@@ -977,17 +1038,6 @@
    "updated_at": "2026-11-27T09:23:53Z",
    "url": "https://m.bunjang.co.kr/products/453181569",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452314698,
-   "title": "12 나이키 덩크 하이 SB 멀티 하이탑 270",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-11-26T03:47:45Z",
-   "url": "https://m.bunjang.co.kr/products/452314698",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1144,51 +1194,7 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 442350196,
-   "title": "남성 나이키 SB 덩크 로우 프로 코트 퍼플(사이즈:270)",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-10-23T04:20:13Z",
-   "url": "https://m.bunjang.co.kr/products/442350196",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441171955,
-   "title": "나이키 SB 덩크 로우 275",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-10-18T11:47:25Z",
-   "url": "https://m.bunjang.co.kr/products/441171955",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440488804,
-   "title": "나이키 SB 덩크 로우 프로 X 유토 호리고메",
-   "price": 342000,
-   "status": "SELLING",
-   "updated_at": "2026-10-16T04:58:25Z",
-   "url": "https://m.bunjang.co.kr/products/440488804",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439877514,
-   "title": "나이키 SB 덩크 로우 시카고 285",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-10-13T15:57:24Z",
-   "url": "https://m.bunjang.co.kr/products/439877514",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:34:46+09:00"
+ "collected_at": "2026-12-24T06:34:00+09:00"
 }

@@ -8,18 +8,18 @@
  },
  "fetched": 19,
  "unique": 19,
- "kept": 9,
- "used_for_stats": 8,
+ "kept": 8,
+ "used_for_stats": 7,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 10,
+ "dropped": 11,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 469000,
-  "mean": 586625,
-  "p25": 327500,
-  "p75": 937500,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 600000,
+  "mean": 623714,
+  "p25": 329000,
+  "p75": 950000,
   "min": 259000,
   "max": 990000
  },
@@ -47,17 +47,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462196991,
-   "title": "아수스 젠북 UX425EA-KI117 i5 16GB 512GB 14인치",
-   "price": 327000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T09:35:32Z",
-   "url": "https://m.bunjang.co.kr/products/462196991",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 460126621,
@@ -91,7 +80,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-18T00:43:29Z",
    "url": "https://m.bunjang.co.kr/products/428165972",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -102,7 +91,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-01T10:08:55Z",
    "url": "https://m.bunjang.co.kr/products/344798351",
-   "favorites": 21,
+   "favorites": 22,
    "tags": [],
    "condition": "중고"
   },
@@ -129,5 +118,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:57:02+09:00"
+ "collected_at": "2026-12-24T05:58:14+09:00"
 }

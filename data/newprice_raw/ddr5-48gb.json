@@ -1,29 +1,36 @@
 {
- "price": 2890000,
- "product": "G.SKILL DDR5-5200 CL40 RIPJAWS S5 J 블랙 패키지 [96GB(48Gx2)]",
- "malls": 53,
+ "price": 2330000,
+ "product": "G.SKILL DDR5-5600 CL46 G5 ECC/REG [48GB]",
+ "malls": 28,
  "kind": "가격비교 최저가",
  "query": "DDR5 48GB",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=DDR5%2048GB"
  ],
- "product_url": "https://mobile.enuri.com/catalog/124251119",
- "note": "이상치 10건 제외 일치 26건/중앙값 2,940,000원",
- "checked_at": "2026-12-23T07:50:53+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/147102247",
+ "note": "이상치 10건 제외 일치 28건/중앙값 2,890,000원",
+ "checked_at": "2026-12-24T07:39:52+09:00",
  "candidates": [
   {
    "name": "BIWIN DDR5-6000 CL28 DW100 RGB 블랙 패키지 [48GB(24Gx2)]",
    "price": 990000,
-   "offers": 89,
+   "offers": 93,
    "sku": "136968937",
    "url": "https://mobile.enuri.com/catalog/136968937"
   },
   {
    "name": "BIWIN DDR5-6000 CL28 DW100 RGB 화이트 패키지 [48GB(24Gx2)]",
    "price": 990000,
-   "offers": 85,
+   "offers": 90,
    "sku": "136968960",
    "url": "https://mobile.enuri.com/catalog/136968960"
+  },
+  {
+   "name": "ESSENCORE KLEVV DDR5-6400 CL32 URBANE V RGB 패키지 서린 [48GB(24Gx2)]",
+   "price": 1115000,
+   "offers": 5,
+   "sku": "133272605",
+   "url": "https://mobile.enuri.com/catalog/133272605"
   },
   {
    "name": "ADATA DDR5-6000 CL30 LANCER BLADE RGB 블랙 패키지 파인인포 [48GB(24Gx2)]",
@@ -40,16 +47,9 @@
    "url": "https://mobile.enuri.com/catalog/135931102"
   },
   {
-   "name": "ESSENCORE KLEVV DDR5-6400 CL32 URBANE V RGB 패키지 서린 [48GB(24Gx2)]",
-   "price": 1135000,
-   "offers": 5,
-   "sku": "133272605",
-   "url": "https://mobile.enuri.com/catalog/133272605"
-  },
-  {
    "name": "ESSENCORE KLEVV DDR5-6000 CL30 URBANE V RGB 패키지 서린 [48GB(24Gx2)]",
    "price": 1200000,
-   "offers": 62,
+   "offers": 63,
    "sku": "133272639",
    "url": "https://mobile.enuri.com/catalog/133272639"
   },
@@ -59,13 +59,6 @@
    "offers": 60,
    "sku": "120367338",
    "url": "https://mobile.enuri.com/catalog/120367338"
-  },
-  {
-   "name": "ESSENCORE KLEVV DDR5-6400 CL32 CRAS V RGB WHITE 패키지 서린 [48GB(24Gx2)]",
-   "price": 1250000,
-   "offers": 64,
-   "sku": "120367389",
-   "url": "https://mobile.enuri.com/catalog/120367389"
   },
   {
    "name": "ESSENCORE KLEVV DDR5-6000 CL30 CRAS V RGB 패키지 서린 [48GB(24Gx2)]",
@@ -82,18 +75,25 @@
    "url": "https://mobile.enuri.com/catalog/115101188"
   },
   {
-   "name": "G.SKILL DDR5-5200 CL40 RIPJAWS S5 J 블랙 패키지 [96GB(48Gx2)]",
-   "price": 2890000,
-   "offers": 53,
-   "sku": "124251119",
-   "url": "https://mobile.enuri.com/catalog/124251119"
+   "name": "ESSENCORE KLEVV DDR5-6400 CL32 CRAS V RGB WHITE 패키지 서린 [48GB(24Gx2)]",
+   "price": 1250000,
+   "offers": 64,
+   "sku": "120367389",
+   "url": "https://mobile.enuri.com/catalog/120367389"
   },
   {
-   "name": "G.SKILL DDR5-5200 CL40 FLARE X5 J 패키지 [96GB(48Gx2)]",
-   "price": 2890000,
-   "offers": 57,
-   "sku": "124250936",
-   "url": "https://mobile.enuri.com/catalog/124250936"
+   "name": "G.SKILL DDR5-5600 CL46 G5 ECC/REG [48GB]",
+   "price": 2330000,
+   "offers": 28,
+   "sku": "147102247",
+   "url": "https://mobile.enuri.com/catalog/147102247"
+  },
+  {
+   "name": "G.SKILL DDR5-6400 CL52 G5 ECC/REG [48GB]",
+   "price": 2540000,
+   "offers": 30,
+   "sku": "147102294",
+   "url": "https://mobile.enuri.com/catalog/147102294"
   }
  ]
 }

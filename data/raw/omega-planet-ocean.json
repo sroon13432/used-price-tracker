@@ -16,14 +16,14 @@
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 43,
+  "count": 44,
   "count_before_iqr": 45,
-  "median": 4300000,
-  "mean": 4589302,
-  "p25": 3850000,
-  "p75": 5290000,
+  "median": 4375000,
+  "mean": 4630455,
+  "p25": 3862500,
+  "p75": 5297500,
   "min": 3300000,
-  "max": 6500000
+  "max": 6600000
  },
  "listings": [
   {
@@ -31,9 +31,42 @@
    "title": "오메가 씨마스터 600 플래닛 오션 43.5mm 청판",
    "price": 5400000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T19:42:34Z",
+   "updated_at": "2026-12-23T13:57:10Z",
    "url": "https://m.bunjang.co.kr/products/455216963",
-   "favorites": 3,
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 344314989,
+   "title": "오메가 씨마스터 플래닛 오션 600M 크로노",
+   "price": 6600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:15:27Z",
+   "url": "https://m.bunjang.co.kr/products/344314989",
+   "favorites": 103,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 338330299,
+   "title": "오메가 씨마스터 플래닛 오션 600M 45.5mm",
+   "price": 5500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:22:35Z",
+   "url": "https://m.bunjang.co.kr/products/338330299",
+   "favorites": 46,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455280378,
+   "title": "오메가 씨마스터 플래닛오션PO 오렌지 42mm",
+   "price": 3700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T22:25:15Z",
+   "url": "https://m.bunjang.co.kr/products/455280378",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -66,51 +99,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T01:56:53Z",
    "url": "https://m.bunjang.co.kr/products/386575215",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455280378,
-   "title": "오메가 씨마스터 플래닛오션PO 오렌지 42mm",
-   "price": 3700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:45:58Z",
-   "url": "https://m.bunjang.co.kr/products/455280378",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 338330299,
-   "title": "오메가 씨마스터 플래닛 오션 600M 45.5mm",
-   "price": 5500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T01:30:01Z",
-   "url": "https://m.bunjang.co.kr/products/338330299",
-   "favorites": 46,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 344314989,
-   "title": "오메가 씨마스터 플래닛 오션 600M 크로노",
-   "price": 7498000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T05:34:44Z",
-   "url": "https://m.bunjang.co.kr/products/344314989",
-   "favorites": 102,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 462391808,
    "title": "오메가 씨마스터 플래닛 오션 PO 600M 남자 스틸 시계 2015년 보증서 박스 포함",
-   "price": 4100000,
+   "price": 3900000,
    "status": "SELLING",
    "updated_at": "2026-12-19T02:50:08Z",
    "url": "https://m.bunjang.co.kr/products/462391808",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "박스있음",
     "AS/보증"
@@ -124,7 +124,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T23:27:57Z",
    "url": "https://m.bunjang.co.kr/products/395500580",
-   "favorites": 35,
+   "favorites": 36,
    "tags": [],
    "condition": "중고"
   },
@@ -248,7 +248,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T07:26:57Z",
    "url": "https://m.bunjang.co.kr/products/451835940",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -533,5 +533,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:20:36+09:00"
+ "collected_at": "2026-12-24T06:25:05+09:00"
 }

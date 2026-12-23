@@ -4,24 +4,24 @@
   "코치 백팩"
  ],
  "search_totals": {
-  "코치 백팩": 195
+  "코치 백팩": 197
  },
- "fetched": 120,
- "unique": 119,
- "kept": 93,
- "used_for_stats": 88,
+ "fetched": 107,
+ "unique": 106,
+ "kept": 85,
+ "used_for_stats": 80,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 21,
  "stats": {
-  "count": 88,
-  "count_before_iqr": 88,
+  "count": 78,
+  "count_before_iqr": 80,
   "median": 120000,
-  "mean": 137527,
-  "p25": 86250,
+  "mean": 137325,
+  "p25": 94500,
   "p75": 174000,
   "min": 45000,
-  "max": 300000
+  "max": 290000
  },
  "listings": [
   {
@@ -29,7 +29,7 @@
    "title": "코치백팩새상품",
    "price": 190000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T15:16:40Z",
+   "updated_at": "2026-12-23T15:28:10Z",
    "url": "https://m.bunjang.co.kr/products/415000329",
    "favorites": 23,
    "tags": [
@@ -38,13 +38,24 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 462934684,
-   "title": "코치 - 정품 편한 백팩",
-   "price": 70000,
+   "pid": 459904411,
+   "title": "코치.CACCH   백팩",
+   "price": 84000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T13:43:23Z",
-   "url": "https://m.bunjang.co.kr/products/462934684",
-   "favorites": 5,
+   "updated_at": "2026-12-23T14:46:11Z",
+   "url": "https://m.bunjang.co.kr/products/459904411",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463708861,
+   "title": "코치 아이보리 로고패턴 천연가죽 백팩",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:41:38Z",
+   "url": "https://m.bunjang.co.kr/products/463708861",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -56,17 +67,6 @@
    "updated_at": "2026-12-22T13:41:45Z",
    "url": "https://m.bunjang.co.kr/products/422773836",
    "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459904411,
-   "title": "코치.CACCH   백팩",
-   "price": 84000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:17:29Z",
-   "url": "https://m.bunjang.co.kr/products/459904411",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -121,14 +121,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T01:54:38Z",
    "url": "https://m.bunjang.co.kr/products/463378278",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 461005961,
    "title": "코치 백팩 블랙",
-   "price": 58000,
+   "price": 49000,
    "status": "SELLING",
    "updated_at": "2026-12-21T23:41:34Z",
    "url": "https://m.bunjang.co.kr/products/461005961",
@@ -138,19 +138,19 @@
   },
   {
    "pid": 463060248,
-   "title": "Coach 코치 남성 스프린트 가죽백팩",
+   "title": "Coach 코치 남성 허드슨 가죽백팩",
    "price": 250000,
    "status": "SELLING",
    "updated_at": "2026-12-20T19:36:49Z",
    "url": "https://m.bunjang.co.kr/products/463060248",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 462936632,
    "title": "코치 가방 검정색 가죽 믹스 백팩",
-   "price": 75000,
+   "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-20T13:34:48Z",
    "url": "https://m.bunjang.co.kr/products/462936632",
@@ -218,7 +218,7 @@
   {
    "pid": 462273119,
    "title": "코치백팩",
-   "price": 75000,
+   "price": 68000,
    "status": "SELLING",
    "updated_at": "2026-12-18T23:29:23Z",
    "url": "https://m.bunjang.co.kr/products/462273119",
@@ -240,11 +240,11 @@
   {
    "pid": 456976775,
    "title": "코치 자카드 플랩 백팩 (No.469)",
-   "price": 100000,
+   "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-17T11:57:18Z",
    "url": "https://m.bunjang.co.kr/products/456976775",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -376,7 +376,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T14:16:38Z",
    "url": "https://m.bunjang.co.kr/products/459359333",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -392,20 +392,9 @@
    "condition": "중고"
   },
   {
-   "pid": 459035915,
-   "title": "코치 백팩",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T12:51:33Z",
-   "url": "https://m.bunjang.co.kr/products/459035915",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456971725,
    "title": "코치 자카드 플랩 백팩 (No.469)",
-   "price": 100000,
+   "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-09T10:54:58Z",
    "url": "https://m.bunjang.co.kr/products/456971725",
@@ -456,17 +445,6 @@
    "updated_at": "2026-12-07T09:49:19Z",
    "url": "https://m.bunjang.co.kr/products/458312808",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 409578901,
-   "title": "B-10713/코치 정품 여성용 투포켓 가죽 백팩",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T07:09:16Z",
-   "url": "https://m.bunjang.co.kr/products/409578901",
-   "favorites": 29,
    "tags": [],
    "condition": "중고"
   },
@@ -869,7 +847,7 @@
   {
    "pid": 424262270,
    "title": "코치 CV922 웨스트 백팩 시그니처 캔버스 바시티 스트라이프",
-   "price": 130000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-08-14T10:03:43Z",
    "url": "https://m.bunjang.co.kr/products/424262270",
@@ -981,28 +959,6 @@
    "condition": "중고"
   },
   {
-   "pid": 415027440,
-   "title": "코치 백팩 18 22 9 (새)가방",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-06-19T15:51:47Z",
-   "url": "https://m.bunjang.co.kr/products/415027440",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414305774,
-   "title": "구제토토 코치 보야지 남성용 백팩 배낭 정품 중고가방 명품 61506",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-06-15T06:13:03Z",
-   "url": "https://m.bunjang.co.kr/products/414305774",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 413590940,
    "title": "Old coach 올드 코치 가죽 백팩",
    "price": 220000,
@@ -1012,51 +968,7 @@
    "favorites": 16,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 413476105,
-   "title": "코치 백팩 세로 29  27 12",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-06-10T08:46:25Z",
-   "url": "https://m.bunjang.co.kr/products/413476105",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413421775,
-   "title": "코치 백팩 26 22 11 (새)가방",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-06-10T01:57:51Z",
-   "url": "https://m.bunjang.co.kr/products/413421775",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 412758243,
-   "title": "Coach 백팩",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-06-06T07:50:58Z",
-   "url": "https://m.bunjang.co.kr/products/412758243",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410989288,
-   "title": "COCCINELLE 코치넬리 천연가죽 백팩",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-05-29T10:37:55Z",
-   "url": "https://m.bunjang.co.kr/products/410989288",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:34:46+09:00"
+ "collected_at": "2026-12-24T06:38:27+09:00"
 }

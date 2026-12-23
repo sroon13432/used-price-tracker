@@ -1,20 +1,20 @@
 {
- "price": 237500,
- "product": "휴롬 HD-RBF09 [일반구매]",
- "malls": 1,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "휴롬",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%ED%9C%B4%EB%A1%AC"
  ],
- "product_url": "https://mobile.enuri.com/catalog/10716307",
- "note": "이상치 16건 제외 일치 38건/중앙값 299,970원",
- "checked_at": "2026-12-23T07:31:54+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 36건/중앙값 322,760원",
+ "checked_at": "2026-12-24T07:17:36+09:00",
  "candidates": [
   {
    "name": "휴롬 요아이 YMB-232FWH",
    "price": 47920,
-   "offers": 20,
+   "offers": 21,
    "sku": "136100700",
    "url": "https://mobile.enuri.com/catalog/136100700"
   },
@@ -28,7 +28,7 @@
   {
    "name": "휴롬 요아이 두유메이커 YSM-242FWH",
    "price": 54630,
-   "offers": 21,
+   "offers": 19,
    "sku": "125793019",
    "url": "https://mobile.enuri.com/catalog/125793019"
   },
@@ -77,23 +77,23 @@
   {
    "name": "휴롬 TM-HB1F [화이트]",
    "price": 125270,
-   "offers": 47,
+   "offers": 43,
    "sku": "55131420",
    "url": "https://mobile.enuri.com/catalog/55131420"
   },
   {
    "name": "휴롬 티마스터 핑크에디션 TM-B03FPK",
    "price": 127000,
-   "offers": 58,
+   "offers": 60,
    "sku": "31265666",
    "url": "https://mobile.enuri.com/catalog/31265666"
   },
   {
-   "name": "휴롬 TM-HB2FWH",
-   "price": 129270,
-   "offers": 12,
-   "sku": "115661439",
-   "url": "https://mobile.enuri.com/catalog/115661439"
+   "name": "휴롬 TM-B22",
+   "price": 149000,
+   "offers": 14,
+   "sku": "126939379",
+   "url": "https://mobile.enuri.com/catalog/126939379"
   }
  ]
 }

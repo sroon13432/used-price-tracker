@@ -5,27 +5,38 @@
   "코베아 가스버너"
  ],
  "search_totals": {
-  "코베아 버너": 21,
+  "코베아 버너": 22,
   "코베아 가스버너": 7
  },
- "fetched": 28,
- "unique": 21,
- "kept": 11,
- "used_for_stats": 8,
+ "fetched": 29,
+ "unique": 22,
+ "kept": 12,
+ "used_for_stats": 9,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 58500,
-  "mean": 82438,
-  "p25": 41875,
-  "p75": 138750,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 55000,
+  "mean": 79389,
+  "p25": 43750,
+  "p75": 137500,
   "min": 40000,
   "max": 140000
  },
  "listings": [
+  {
+   "pid": 463832235,
+   "title": "코베아 올인원 버너M",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:11:25Z",
+   "url": "https://m.bunjang.co.kr/products/463832235",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 314849364,
    "title": "코베아 미니 버너 새상품",
@@ -79,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-07T09:35:08Z",
    "url": "https://m.bunjang.co.kr/products/412038500",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -154,5 +165,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:11:11+09:00"
+ "collected_at": "2026-12-24T06:11:44+09:00"
 }

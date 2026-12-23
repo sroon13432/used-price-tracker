@@ -9,21 +9,43 @@
  "fetched": 60,
  "unique": 60,
  "kept": 44,
- "used_for_stats": 42,
- "excluded_new": 2,
+ "used_for_stats": 43,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 16,
  "stats": {
-  "count": 42,
-  "count_before_iqr": 42,
+  "count": 43,
+  "count_before_iqr": 43,
   "median": 70000,
-  "mean": 78370,
-  "p25": 48250,
-  "p75": 107000,
+  "mean": 78059,
+  "p25": 49000,
+  "p75": 106000,
   "min": 40000,
   "max": 158000
  },
  "listings": [
+  {
+   "pid": 444413153,
+   "title": "버켄스탁 취리히",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:00:30Z",
+   "url": "https://m.bunjang.co.kr/products/444413153",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463712785,
+   "title": "버켄스탁 취리히 소프트 풋베드 토프 (40)",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:57:31Z",
+   "url": "https://m.bunjang.co.kr/products/463712785",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443108083,
    "title": "버켄스탁 취리히 블랙 250 (39)",
@@ -133,17 +155,6 @@
    "updated_at": "2026-12-11T14:18:42Z",
    "url": "https://m.bunjang.co.kr/products/428690693",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444413153,
-   "title": "버켄스탁 취리히",
-   "price": 54000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T09:07:44Z",
-   "url": "https://m.bunjang.co.kr/products/444413153",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -335,19 +346,6 @@
    "condition": "중고"
   },
   {
-   "pid": 425184388,
-   "title": "새상품)버켄스탁 취리히 스웨이드 샌들 브라운",
-   "price": 46000,
-   "status": "SELLING",
-   "updated_at": "2026-08-22T08:46:39Z",
-   "url": "https://m.bunjang.co.kr/products/425184388",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 425098713,
    "title": "버켄스탁 취리히 스웨이드 레더 타우페 - 레귤러 EU43 (280)",
    "price": 150000,
@@ -475,7 +473,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-03T00:13:39Z",
    "url": "https://m.bunjang.co.kr/products/270414342",
-   "favorites": 35,
+   "favorites": 34,
    "tags": [],
    "condition": "중고"
   },
@@ -513,5 +511,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:34:46+09:00"
+ "collected_at": "2026-12-24T06:34:00+09:00"
 }

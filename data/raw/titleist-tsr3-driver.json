@@ -13,21 +13,76 @@
  "fetched": 255,
  "unique": 150,
  "kept": 58,
- "used_for_stats": 58,
- "excluded_new": 0,
+ "used_for_stats": 57,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 92,
  "stats": {
-  "count": 58,
-  "count_before_iqr": 58,
-  "median": 428500,
-  "mean": 427376,
-  "p25": 366750,
+  "count": 57,
+  "count_before_iqr": 57,
+  "median": 428000,
+  "mean": 425095,
+  "p25": 364500,
   "p75": 480700,
   "min": 270000,
   "max": 620000
  },
  "listings": [
+  {
+   "pid": 410160665,
+   "title": "타이틀리스트 TSR3 10도 드라이버",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:22:39Z",
+   "url": "https://m.bunjang.co.kr/products/410160665",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446965438,
+   "title": "타이틀리스트 TSR3 10도 드라이버 헤드",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:22:39Z",
+   "url": "https://m.bunjang.co.kr/products/446965438",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428321679,
+   "title": "타이틀리스트 TSR3 9도 드라이버 헤드",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:22:39Z",
+   "url": "https://m.bunjang.co.kr/products/428321679",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446245524,
+   "title": "타이틀리스트  TSR3 9도 드라이버 헤드",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:50:30Z",
+   "url": "https://m.bunjang.co.kr/products/446245524",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463624789,
+   "title": "인기 ) 타이틀리스트 TSR3 9도 드라이버 헤드",
+   "price": 432600,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T21:00:26Z",
+   "url": "https://m.bunjang.co.kr/products/463624789",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 446808794,
    "title": "타이틀리스트 TSR3 10도 드라이버",
@@ -42,7 +97,7 @@
   {
    "pid": 420619212,
    "title": "타이틀리스트 TSR3 9도 드라이버",
-   "price": 420000,
+   "price": 410000,
    "status": "SELLING",
    "updated_at": "2026-12-20T11:37:57Z",
    "url": "https://m.bunjang.co.kr/products/420619212",
@@ -52,14 +107,16 @@
   },
   {
    "pid": 415006401,
-   "title": "타이틀리스트 TSR3 9도 드라이버",
-   "price": 430000,
+   "title": "(새상품급) 타이틀리스트 TSR3 9도 드라이버",
+   "price": 420000,
    "status": "SELLING",
    "updated_at": "2026-12-20T11:37:57Z",
    "url": "https://m.bunjang.co.kr/products/415006401",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 420789757,
@@ -69,17 +126,6 @@
    "updated_at": "2026-12-20T08:14:06Z",
    "url": "https://m.bunjang.co.kr/products/420789757",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446245524,
-   "title": "타이틀리스트  TSR3 9도 드라이버 헤드",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T06:29:33Z",
-   "url": "https://m.bunjang.co.kr/products/446245524",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -101,39 +147,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T21:06:16Z",
    "url": "https://m.bunjang.co.kr/products/462664702",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410160665,
-   "title": "타이틀리스트 TSR3 10도 드라이버",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:49:46Z",
-   "url": "https://m.bunjang.co.kr/products/410160665",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428321679,
-   "title": "타이틀리스트 TSR3 9도 드라이버 헤드",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:49:46Z",
-   "url": "https://m.bunjang.co.kr/products/428321679",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446965438,
-   "title": "타이틀리스트 TSR3 10도 드라이버 헤드",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:48:30Z",
-   "url": "https://m.bunjang.co.kr/products/446965438",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -502,17 +515,6 @@
    "condition": "중고"
   },
   {
-   "pid": 406963476,
-   "title": "Titleist TSR3 10도 드라이버 헤드+ 커버",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-07-29T10:20:40Z",
-   "url": "https://m.bunjang.co.kr/products/406963476",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 422020806,
    "title": "타이틀리스트 TSR3 9도 드라이버헤드",
    "price": 330000,
@@ -667,5 +669,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:47:35+09:00"
+ "collected_at": "2026-12-24T05:53:47+09:00"
 }

@@ -6,22 +6,22 @@
   "히어로11"
  ],
  "search_totals": {
-  "고프로 히어로 11": 28,
+  "고프로 히어로 11": 29,
   "GoPro Hero 11": 1,
   "히어로11": 223
  },
- "fetched": 149,
- "unique": 120,
- "kept": 19,
- "used_for_stats": 19,
+ "fetched": 139,
+ "unique": 110,
+ "kept": 20,
+ "used_for_stats": 20,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 101,
+ "dropped": 90,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
+  "count": 20,
+  "count_before_iqr": 20,
   "median": 330000,
-  "mean": 342382,
+  "mean": 340013,
   "p25": 300000,
   "p75": 400000,
   "min": 212760,
@@ -31,14 +31,25 @@
   {
    "pid": 462718529,
    "title": "고프로 히어로11 풀세트 (배터리2 올란지볼타)",
-   "price": 285000,
+   "price": 280000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T01:51:27Z",
+   "updated_at": "2026-12-23T11:17:19Z",
    "url": "https://m.bunjang.co.kr/products/462718529",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [
     "배터리효율"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463661546,
+   "title": "고프로 히어로 11",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:16:59Z",
+   "url": "https://m.bunjang.co.kr/products/463661546",
+   "favorites": 0,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -116,7 +127,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-01T14:20:42Z",
    "url": "https://m.bunjang.co.kr/products/445009249",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -242,5 +253,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:47:35+09:00"
+ "collected_at": "2026-12-24T05:49:19+09:00"
 }

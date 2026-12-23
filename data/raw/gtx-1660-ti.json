@@ -5,27 +5,60 @@
   "GTX 1660 Ti 6GB"
  ],
  "search_totals": {
-  "GTX 1660 Ti": 30,
-  "GTX 1660 Ti 6GB": 5
+  "GTX 1660 Ti": 33,
+  "GTX 1660 Ti 6GB": 8
  },
- "fetched": 35,
- "unique": 30,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 41,
+ "unique": 33,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 27,
  "stats": {
-  "count": 3,
-  "median": 150000,
-  "mean": 153333,
-  "p25": 145000,
-  "p75": 165000,
-  "min": 145000,
-  "max": 165000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 155000,
+  "mean": 156500,
+  "p25": 133750,
+  "p75": 178500,
+  "min": 100000,
+  "max": 219000
  },
  "listings": [
+  {
+   "pid": 463788534,
+   "title": "갤럭시 GALAX 지포스 GTX 1660 Ti BLACK D D6 6GB",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:48:51Z",
+   "url": "https://m.bunjang.co.kr/products/463788534",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463670170,
+   "title": "GTX1080 gtx1070TI gtx1660TI GTX1660SUPER gtx1650 그래픽카드 싸게 팝니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:59:08Z",
+   "url": "https://m.bunjang.co.kr/products/463670170",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463639834,
+   "title": "[중고] 제조사랜덤 지포스 GTX 1660 Ti 6GB GDDR6 그래픽카드",
+   "price": 219000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:57:53Z",
+   "url": "https://m.bunjang.co.kr/products/463639834",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463076207,
    "title": "이엠텍 NVIDIA GeForce GTX 1660 Ti 6GB",
@@ -33,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T23:11:34Z",
    "url": "https://m.bunjang.co.kr/products/463076207",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -60,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:57:02+09:00"
+ "collected_at": "2026-12-24T05:58:14+09:00"
 }

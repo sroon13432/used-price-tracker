@@ -4,43 +4,32 @@
   "스키 부츠"
  ],
  "search_totals": {
-  "스키 부츠": 513
+  "스키 부츠": 490
  },
  "fetched": 120,
- "unique": 119,
- "kept": 60,
- "used_for_stats": 59,
- "excluded_new": 1,
+ "unique": 120,
+ "kept": 52,
+ "used_for_stats": 49,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 68,
  "stats": {
-  "count": 55,
-  "count_before_iqr": 59,
-  "median": 120000,
-  "mean": 148000,
-  "p25": 90000,
-  "p75": 190000,
+  "count": 49,
+  "count_before_iqr": 49,
+  "median": 180000,
+  "mean": 207612,
+  "p25": 120000,
+  "p75": 280000,
   "min": 41000,
-  "max": 380000
+  "max": 500000
  },
  "listings": [
-  {
-   "pid": 463392459,
-   "title": "2627 랑게 스키 부츠백",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:02:15Z",
-   "url": "https://m.bunjang.co.kr/products/463392459",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 358204415,
    "title": "헤드 스키 부츠 백팩 65리터 스키 부츠 가방 부츠백 부츠 배낭 헤드스키",
    "price": 125000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T11:38:24Z",
+   "updated_at": "2026-12-23T04:36:28Z",
    "url": "https://m.bunjang.co.kr/products/358204415",
    "favorites": 26,
    "tags": [],
@@ -51,13 +40,24 @@
    "title": "테그니카 스키 부츠 가방 85리터 미사용 새상품 스키 부츠 백",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T11:38:24Z",
+   "updated_at": "2026-12-23T04:36:28Z",
    "url": "https://m.bunjang.co.kr/products/383445008",
    "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463392459,
+   "title": "2627 랑게 스키 부츠백",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T03:02:15Z",
+   "url": "https://m.bunjang.co.kr/products/463392459",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 462821676,
@@ -99,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T13:04:27Z",
    "url": "https://m.bunjang.co.kr/products/461174939",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -113,6 +113,19 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 373098141,
+   "title": "테크니카 스키 부츠 신품(225)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-09T17:14:45Z",
+   "url": "https://m.bunjang.co.kr/products/373098141",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 458912750,
@@ -170,17 +183,6 @@
    "condition": "중고"
   },
   {
-   "pid": 452523412,
-   "title": "살로몬 스키 부츠 235mm 네이비",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T10:06:49Z",
-   "url": "https://m.bunjang.co.kr/products/452523412",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 385315303,
    "title": "살로몬 스키 부츠 블루블랙",
    "price": 250000,
@@ -199,17 +201,6 @@
    "updated_at": "2026-11-26T10:06:37Z",
    "url": "https://m.bunjang.co.kr/products/452577658",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451897397,
-   "title": "노르디카 스키 부츠 flex110",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-11-24T11:07:36Z",
-   "url": "https://m.bunjang.co.kr/products/451897397",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -258,17 +249,6 @@
    "condition": "중고"
   },
   {
-   "pid": 451147131,
-   "title": "헤드 스키 부츠 폴 세트",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-11-21T15:23:33Z",
-   "url": "https://m.bunjang.co.kr/products/451147131",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451058740,
    "title": "NORDICA 스키 부츠 블랙 255mm",
    "price": 64000,
@@ -276,6 +256,17 @@
    "updated_at": "2026-11-21T09:54:38Z",
    "url": "https://m.bunjang.co.kr/products/451058740",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 368612712,
+   "title": "노르디카 스키 부츠 블랙/레드220_225",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-11-12T23:20:02Z",
+   "url": "https://m.bunjang.co.kr/products/368612712",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -297,7 +288,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-10T13:03:13Z",
    "url": "https://m.bunjang.co.kr/products/392348657",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -381,6 +372,17 @@
    "condition": "중고"
   },
   {
+   "pid": 213574893,
+   "title": "250 39 나이키 줌포스 블랙 스노우 보드 스키 부츠",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-09-29T05:01:30Z",
+   "url": "https://m.bunjang.co.kr/products/213574893",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 430691541,
    "title": "살로몬 스키 부츠 화이트 235mm",
    "price": 150000,
@@ -436,28 +438,6 @@
    "condition": "중고"
   },
   {
-   "pid": 383431082,
-   "title": "살로몬 스키 부츠 Atomic~최상급득템 *",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-02-18T09:06:45Z",
-   "url": "https://m.bunjang.co.kr/products/383431082",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383530189,
-   "title": "랑게 RSJ 60 스키 부츠",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-02-11T11:27:34Z",
-   "url": "https://m.bunjang.co.kr/products/383530189",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 388296988,
    "title": "아토믹 Hawx Ultra 110 스키 부츠",
    "price": 100000,
@@ -480,6 +460,19 @@
    "condition": "중고"
   },
   {
+   "pid": 385385835,
+   "title": "달벨로 RX1.8 주니어 스키 부츠 250mm새상품 저렴하게 판매합니다!",
+   "price": 44000,
+   "status": "SELLING",
+   "updated_at": "2026-01-28T07:25:59Z",
+   "url": "https://m.bunjang.co.kr/products/385385835",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 385273744,
    "title": "달벨로  ILMORO 스키 부츠 FLEX120 240-255mm 팝니다.",
    "price": 300000,
@@ -487,17 +480,6 @@
    "updated_at": "2026-01-27T14:51:44Z",
    "url": "https://m.bunjang.co.kr/products/385273744",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 384987171,
-   "title": "달벨로 스키 부츠 여성용",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-01-26T09:43:43Z",
-   "url": "https://m.bunjang.co.kr/products/384987171",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -524,105 +506,6 @@
    "condition": "중고"
   },
   {
-   "pid": 384256091,
-   "title": "살로몬 스키 부츠",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-01-23T04:28:40Z",
-   "url": "https://m.bunjang.co.kr/products/384256091",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 384237095,
-   "title": "살로몬 팔콘 스키 부츠",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-01-23T02:50:17Z",
-   "url": "https://m.bunjang.co.kr/products/384237095",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 384205776,
-   "title": "Rossignol 스키 부츠~최상급득템 *",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-01-22T20:43:23Z",
-   "url": "https://m.bunjang.co.kr/products/384205776",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 384204466,
-   "title": "달벨로 스키 부츠~*득템*",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-01-22T19:42:20Z",
-   "url": "https://m.bunjang.co.kr/products/384204466",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383994906,
-   "title": "살로몬 스키 부츠",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-01-21T22:58:30Z",
-   "url": "https://m.bunjang.co.kr/products/383994906",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383533309,
-   "title": "랑게 스키 부츠 파란색 레이스",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-01-19T15:06:35Z",
-   "url": "https://m.bunjang.co.kr/products/383533309",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383532802,
-   "title": "살로몬 스키 부츠 230mm",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-01-19T15:03:41Z",
-   "url": "https://m.bunjang.co.kr/products/383532802",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383532074,
-   "title": "핑크색 스키 부츠 여성용",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-01-19T14:59:42Z",
-   "url": "https://m.bunjang.co.kr/products/383532074",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383530963,
-   "title": "ROCES 록스 스키 부츠 블랙/형광",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-01-19T14:54:27Z",
-   "url": "https://m.bunjang.co.kr/products/383530963",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 383227221,
    "title": "살로몬 스키 부츠 화이트",
    "price": 180000,
@@ -645,49 +528,82 @@
    "condition": "중고"
   },
   {
-   "pid": 383154077,
-   "title": "스키 부츠 블루/라임 2개",
-   "price": 99000,
+   "pid": 382874236,
+   "title": "노르디카 스키 부츠 레드 발볼편한 110플렉스",
+   "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-01-18T04:26:37Z",
-   "url": "https://m.bunjang.co.kr/products/383154077",
+   "updated_at": "2026-01-16T22:17:36Z",
+   "url": "https://m.bunjang.co.kr/products/382874236",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382036185,
+   "title": "피셔 Cruzar 90 스키 부츠 265mm + 헬멧, 가방",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-01-13T00:00:41Z",
+   "url": "https://m.bunjang.co.kr/products/382036185",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376824883,
+   "title": "달벨로 Tango 여성 스키 부츠",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-01-11T00:08:48Z",
+   "url": "https://m.bunjang.co.kr/products/376824883",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 383151973,
-   "title": "핑크색 스키 부츠",
-   "price": 80000,
+   "pid": 381179340,
+   "title": "피셔 RC4 스키 부츠 화이트/핑크/250",
+   "price": 380000,
    "status": "SELLING",
-   "updated_at": "2026-01-18T04:17:42Z",
-   "url": "https://m.bunjang.co.kr/products/383151973",
-   "favorites": 0,
+   "updated_at": "2026-01-09T05:00:35Z",
+   "url": "https://m.bunjang.co.kr/products/381179340",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 383131999,
-   "title": "Rossignol 로시뇰 스키 부츠",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-01-18T02:41:36Z",
-   "url": "https://m.bunjang.co.kr/products/383131999",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383130514,
-   "title": "달벨로 스키 부츠~*득템*",
+   "pid": 380900523,
+   "title": "스키 부츠 235mm",
    "price": 120000,
    "status": "SELLING",
-   "updated_at": "2026-01-18T02:34:02Z",
-   "url": "https://m.bunjang.co.kr/products/383130514",
-   "favorites": 0,
+   "updated_at": "2026-01-07T14:58:11Z",
+   "url": "https://m.bunjang.co.kr/products/380900523",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 379039965,
+   "title": "phenom페놈 프리스타일 스키 부츠 fs01 90플렉스",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2025-12-29T11:54:43Z",
+   "url": "https://m.bunjang.co.kr/products/379039965",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 378020044,
+   "title": "Rossignol 데모 125 스키 부츠 25.5",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2025-12-24T06:42:11Z",
+   "url": "https://m.bunjang.co.kr/products/378020044",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:11:11+09:00"
+ "collected_at": "2026-12-24T06:16:11+09:00"
 }

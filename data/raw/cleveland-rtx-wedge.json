@@ -9,23 +9,34 @@
   "클리브랜드 RTX 웨지": 260
  },
  "fetched": 240,
- "unique": 131,
+ "unique": 132,
  "kept": 127,
  "used_for_stats": 124,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
   "count": 121,
   "count_before_iqr": 124,
   "median": 105000,
-  "mean": 105558,
+  "mean": 105764,
   "p25": 80000,
   "p75": 128500,
   "min": 40000,
   "max": 196000
  },
  "listings": [
+  {
+   "pid": 351915941,
+   "title": "클리브랜드 Rtx6 52도",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T06:27:20Z",
+   "url": "https://m.bunjang.co.kr/products/351915941",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463384341,
    "title": "정품 클리브랜드 RTX 딥포지드 블랙 56도 웨지 뉴다골S200",
@@ -1307,17 +1318,6 @@
    "condition": "중고"
   },
   {
-   "pid": 441616268,
-   "title": "클리브랜드 RTX4 52도 10바운스 MID 경량스틸 S",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-10-20T06:52:38Z",
-   "url": "https://m.bunjang.co.kr/products/441616268",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 441614875,
    "title": "클리브랜드 RTX4 56도 10바운스 MID 경량스틸 S",
    "price": 80000,
@@ -1430,5 +1430,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:11:11+09:00"
+ "collected_at": "2026-12-24T06:11:44+09:00"
 }

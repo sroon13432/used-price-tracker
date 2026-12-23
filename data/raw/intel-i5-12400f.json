@@ -6,34 +6,45 @@
   "인텔 12400F"
  ],
  "search_totals": {
-  "12400F": 279,
-  "i5 12400F": 62,
-  "인텔 12400F": 93
+  "12400F": 292,
+  "i5 12400F": 64,
+  "인텔 12400F": 98
  },
- "fetched": 275,
- "unique": 73,
+ "fetched": 282,
+ "unique": 75,
  "kept": 20,
  "used_for_stats": 20,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 53,
+ "dropped": 55,
  "stats": {
   "count": 20,
   "count_before_iqr": 20,
-  "median": 136645,
-  "mean": 143064,
-  "p25": 116250,
-  "p75": 165000,
+  "median": 139145,
+  "mean": 145214,
+  "p25": 120000,
+  "p75": 165750,
   "min": 105000,
   "max": 213000
  },
  "listings": [
   {
+   "pid": 463873847,
+   "title": "[중고] 인텔 코어 i5-12400F CPU (엘더레이크)",
+   "price": 153000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:48:13Z",
+   "url": "https://m.bunjang.co.kr/products/463873847",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 446100429,
    "title": "인텔 12세대 CPU i5-12400F 판매",
    "price": 145000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T10:44:52Z",
+   "updated_at": "2026-12-23T03:03:31Z",
    "url": "https://m.bunjang.co.kr/products/446100429",
    "favorites": 6,
    "tags": [],
@@ -57,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T02:17:02Z",
    "url": "https://m.bunjang.co.kr/products/463382416",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -80,17 +91,6 @@
    "updated_at": "2026-12-18T12:25:11Z",
    "url": "https://m.bunjang.co.kr/products/443904767",
    "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459464813,
-   "title": "[정상작동] 인텔 코어 i5-12400F 중고 CPU 단품 (12세대 엘더레이크 / LGA1700 / 가성비 게이밍)",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T01:37:29Z",
-   "url": "https://m.bunjang.co.kr/products/459464813",
-   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -134,7 +134,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T11:58:02Z",
    "url": "https://m.bunjang.co.kr/products/459592707",
-   "favorites": 15,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -145,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T08:04:44Z",
    "url": "https://m.bunjang.co.kr/products/459526231",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -249,5 +249,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:33:26+09:00"
+ "collected_at": "2026-12-24T05:35:52+09:00"
 }

@@ -10,14 +10,14 @@
  },
  "fetched": 43,
  "unique": 28,
- "kept": 18,
- "used_for_stats": 18,
+ "kept": 19,
+ "used_for_stats": 19,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 10,
+ "dropped": 9,
  "stats": {
   "count": 18,
-  "count_before_iqr": 18,
+  "count_before_iqr": 19,
   "median": 113550,
   "mean": 115767,
   "p25": 93750,
@@ -26,6 +26,17 @@
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 459241845,
+   "title": "i5-13600KF + MSI MAG B760M 박격포2 메인보드 CPU 세트 판매합니다.",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:23:00Z",
+   "url": "https://m.bunjang.co.kr/products/459241845",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458430624,
    "title": "MSI B760 토마호크 WIFI 메인보드 팝니다",
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T03:00:03Z",
    "url": "https://m.bunjang.co.kr/products/458141690",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -232,5 +243,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:57:02+09:00"
+ "collected_at": "2026-12-24T06:02:42+09:00"
 }

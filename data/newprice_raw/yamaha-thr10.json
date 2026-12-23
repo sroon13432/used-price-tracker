@@ -1,29 +1,22 @@
 {
- "price": 322890,
- "product": "야마하 기타용 앰프 THR10II",
- "malls": 3,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "야마하 THR10",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%95%BC%EB%A7%88%ED%95%98%20THR10"
  ],
- "product_url": "https://mobile.enuri.com/catalog/109250287",
- "note": "일치 4건/중앙값 429,125원",
- "checked_at": "2026-12-23T07:08:18+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 4건/중앙값 507,000원",
+ "checked_at": "2026-12-24T06:59:39+09:00",
  "candidates": [
   {
    "name": "야마하 기타용 앰프 THR10II",
-   "price": 322890,
-   "offers": 3,
+   "price": 399500,
+   "offers": 1,
    "sku": "109250287",
    "url": "https://mobile.enuri.com/catalog/109250287"
-  },
-  {
-   "name": "야마하 THR-10 [일반구매]",
-   "price": 364250,
-   "offers": 4,
-   "sku": "137577245",
-   "url": "https://mobile.enuri.com/catalog/137577245"
   },
   {
    "name": "야마하 THR-10II [일반]",
@@ -33,9 +26,16 @@
    "url": "https://mobile.enuri.com/catalog/50697644"
   },
   {
+   "name": "야마하 THR-10 [일반구매]",
+   "price": 520000,
+   "offers": 3,
+   "sku": "137577245",
+   "url": "https://mobile.enuri.com/catalog/137577245"
+  },
+  {
    "name": "야마하 THR10II Wireless [일반]",
    "price": 700000,
-   "offers": 8,
+   "offers": 9,
    "sku": "61366171",
    "url": "https://mobile.enuri.com/catalog/61366171"
   }

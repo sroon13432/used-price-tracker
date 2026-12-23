@@ -8,30 +8,54 @@
   "4060 8GB"
  ],
  "search_totals": {
-  "RTX 4060": 459,
-  "RTX4060": 474,
-  "지포스 4060": 9,
-  "4060 그래픽카드": 21,
-  "4060 8GB": 13
+  "RTX 4060": 467,
+  "RTX4060": 483,
+  "지포스 4060": 10,
+  "4060 그래픽카드": 23,
+  "4060 8GB": 16
  },
- "fetched": 283,
- "unique": 94,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 289,
+ "unique": 93,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 87,
+ "dropped": 84,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
-  "median": 490000,
-  "mean": 480088,
-  "p25": 462632,
+  "count": 8,
+  "count_before_iqr": 9,
+  "median": 477500,
+  "mean": 472941,
+  "p25": 439750,
   "p75": 500000,
   "min": 425530,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 463638710,
+   "title": "컬러풀 RTX 4060 8G 그래픽카드",
+   "price": 475000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T18:13:14Z",
+   "url": "https://m.bunjang.co.kr/products/463638710",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463878608,
+   "title": "기가바이트 지포스 RTX 4060 OC 8GB 그래픽카드 보증o",
+   "price": 428000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T16:15:12Z",
+   "url": "https://m.bunjang.co.kr/products/463878608",
+   "favorites": 1,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 455552393,
    "title": "이엠텍 RTX4060 STORM DUAL OC",
@@ -50,7 +74,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T00:44:39Z",
    "url": "https://m.bunjang.co.kr/products/459182232",
-   "favorites": 12,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -61,7 +85,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T06:53:31Z",
    "url": "https://m.bunjang.co.kr/products/458602424",
-   "favorites": 9,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -110,5 +134,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:33:26+09:00"
+ "collected_at": "2026-12-24T05:35:52+09:00"
 }

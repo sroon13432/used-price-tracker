@@ -7,50 +7,61 @@
  ],
  "search_totals": {
   "발뮤다 더 토스터": 7,
-  "발뮤다 토스터": 9,
+  "발뮤다 토스터": 10,
   "balmuda toaster": 0
  },
- "fetched": 16,
- "unique": 9,
- "kept": 8,
- "used_for_stats": 5,
+ "fetched": 17,
+ "unique": 10,
+ "kept": 9,
+ "used_for_stats": 6,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 5,
-  "median": 213000,
-  "mean": 214400,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 206500,
+  "mean": 195167,
   "p25": 99000,
-  "p75": 320000,
+  "p75": 260000,
   "min": 99000,
-  "max": 320000,
-  "small_sample": true
+  "max": 320000
  },
  "listings": [
-  {
-   "pid": 445482166,
-   "title": "발뮤다 토스터기",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T16:03:12Z",
-   "url": "https://m.bunjang.co.kr/products/445482166",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 385643583,
    "title": "[미개봉품] 발뮤다 더 토스터 블랙 프로 판매 (+이은주 세라믹 트레이 포함)",
    "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T03:49:24Z",
+   "updated_at": "2026-12-23T15:04:31Z",
    "url": "https://m.bunjang.co.kr/products/385643583",
    "favorites": 8,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463762574,
+   "title": "발뮤다 토스터기",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:15:37Z",
+   "url": "https://m.bunjang.co.kr/products/463762574",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445482166,
+   "title": "발뮤다 토스터기",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:09:29Z",
+   "url": "https://m.bunjang.co.kr/products/445482166",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 462365550,
@@ -123,5 +134,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:47:35+09:00"
+ "collected_at": "2026-12-24T05:49:19+09:00"
 }

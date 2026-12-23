@@ -10,22 +10,68 @@
  },
  "fetched": 66,
  "unique": 33,
- "kept": 29,
- "used_for_stats": 25,
+ "kept": 28,
+ "used_for_stats": 24,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 25,
-  "median": 115000,
-  "mean": 112860,
+  "count": 24,
+  "count_before_iqr": 24,
+  "median": 112500,
+  "mean": 111979,
   "p25": 100000,
-  "p75": 128999,
+  "p75": 129499,
   "min": 70000,
   "max": 140000
  },
  "listings": [
+  {
+   "pid": 461003741,
+   "title": "jbl 플립7 스피커 판매 오늘만 이 가격",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:56:06Z",
+   "url": "https://m.bunjang.co.kr/products/461003741",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461643249,
+   "title": "JBL FLIP7 블루투스 스피커 미개봉 새상품",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:23:41Z",
+   "url": "https://m.bunjang.co.kr/products/461643249",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459508245,
+   "title": "JBL 플립7 스피커",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:38:45Z",
+   "url": "https://m.bunjang.co.kr/products/459508245",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430157192,
+   "title": "JBL플립7",
+   "price": 128000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:12:16Z",
+   "url": "https://m.bunjang.co.kr/products/430157192",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449579623,
    "title": "JBL FLIP7 블루투스 스피커 퍼플",
@@ -44,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T12:45:12Z",
    "url": "https://m.bunjang.co.kr/products/463166788",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -60,52 +106,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461643249,
-   "title": "JBL FLIP7 블루투스 스피커 미개봉 새상품",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:20:47Z",
-   "url": "https://m.bunjang.co.kr/products/461643249",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463356859,
-   "title": "JBL 플립7 판매",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:23:35Z",
-   "url": "https://m.bunjang.co.kr/products/463356859",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459508245,
-   "title": "JBL 플립7 스피커",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:21:14Z",
-   "url": "https://m.bunjang.co.kr/products/459508245",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 430157192,
-   "title": "JBL플립7",
-   "price": 128000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T22:43:13Z",
-   "url": "https://m.bunjang.co.kr/products/430157192",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 414807699,
@@ -126,28 +126,6 @@
    "updated_at": "2026-12-21T13:31:29Z",
    "url": "https://m.bunjang.co.kr/products/445820480",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461003741,
-   "title": "jbl 플립7 스피커 판매",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T06:32:16Z",
-   "url": "https://m.bunjang.co.kr/products/461003741",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462638516,
-   "title": "JBL FLIP7 블루투스 스피커",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T15:47:56Z",
-   "url": "https://m.bunjang.co.kr/products/462638516",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -180,7 +158,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T11:43:24Z",
    "url": "https://m.bunjang.co.kr/products/451145240",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -202,7 +180,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T01:11:11Z",
    "url": "https://m.bunjang.co.kr/products/455538618",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -242,6 +220,17 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 440821789,
+   "title": "JBL플립7 팝니다",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-10-17T08:41:22Z",
+   "url": "https://m.bunjang.co.kr/products/440821789",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 440479201,
    "title": "jbl flip7 핑크",
    "price": 110000,
@@ -272,7 +261,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-17T10:29:41Z",
    "url": "https://m.bunjang.co.kr/products/424409742",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -356,5 +345,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:01:45+09:00"
+ "collected_at": "2026-12-24T06:02:42+09:00"
 }

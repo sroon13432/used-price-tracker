@@ -10,18 +10,18 @@
  },
  "fetched": 39,
  "unique": 39,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 33,
+ "dropped": 32,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 441500,
-  "mean": 450500,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 399000,
+  "mean": 441714,
   "p25": 310000,
-  "p75": 575000,
+  "p75": 550000,
   "min": 310000,
   "max": 650000
  },
@@ -31,9 +31,20 @@
    "title": "후지필름 18-55 렌즈 판매합니다",
    "price": 399000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T00:27:57Z",
+   "updated_at": "2026-12-23T06:16:21Z",
    "url": "https://m.bunjang.co.kr/products/447084766",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463664733,
+   "title": "후지필름 XF 18-55mm F2.8-4 OIS (1414)",
+   "price": 389000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:32:27Z",
+   "url": "https://m.bunjang.co.kr/products/463664733",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +53,7 @@
    "title": "후지필름 XF 18-55mm F2.8-4 R LM OIS 렌즈 후드",
    "price": 310000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T23:10:28Z",
+   "updated_at": "2026-12-22T22:51:55Z",
    "url": "https://m.bunjang.co.kr/products/459980574",
    "favorites": 14,
    "tags": [],
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:30:02+09:00"
+ "collected_at": "2026-12-24T06:34:00+09:00"
 }

@@ -8,22 +8,22 @@
  "search_totals": {
   "14700K": 156,
   "i7 14700K": 33,
-  "인텔 14700K": 129
+  "인텔 14700K": 128
  },
  "fetched": 273,
  "unique": 152,
- "kept": 14,
- "used_for_stats": 11,
+ "kept": 13,
+ "used_for_stats": 10,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 138,
+ "dropped": 139,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 465500,
-  "mean": 498300,
-  "p25": 430000,
-  "p75": 600000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 482750,
+  "mean": 502130,
+  "p25": 426225,
+  "p75": 605000,
   "min": 410000,
   "max": 650000
  },
@@ -110,20 +110,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461082679,
-   "title": "[일괄/각개] 인텔 i7-14700KF (인텍 정품) + GIGABYTE Z790 AORUS ELITE AX 풀박스",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T08:38:04Z",
-   "url": "https://m.bunjang.co.kr/products/461082679",
-   "favorites": 3,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 420451428,
    "title": "i7-14700KF + AORUS Z790 ELITE",
    "price": 620000,
@@ -194,5 +180,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:33:26+09:00"
+ "collected_at": "2026-12-24T05:35:52+09:00"
 }

@@ -5,19 +5,19 @@
   "SK하이닉스 P41 1TB"
  ],
  "search_totals": {
-  "하이닉스 P41 1TB": 17,
-  "SK하이닉스 P41 1TB": 13
+  "하이닉스 P41 1TB": 18,
+  "SK하이닉스 P41 1TB": 14
  },
- "fetched": 30,
- "unique": 17,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 32,
+ "unique": 18,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 7,
  "stats": {
   "count": 10,
-  "count_before_iqr": 10,
+  "count_before_iqr": 11,
   "median": 275000,
   "mean": 275500,
   "p25": 250000,
@@ -27,13 +27,37 @@
  },
  "listings": [
   {
+   "pid": 462747589,
+   "title": "SK하이닉스 Platinum P41 1TB (M.2 NVMe) (건강상태 99% / 보증 28년까지)",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:01:46Z",
+   "url": "https://m.bunjang.co.kr/products/462747589",
+   "favorites": 1,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463626205,
+   "title": "SK하이닉스 P41 SSD 1TB PCIe 4.0 NVMe M.24",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T21:32:16Z",
+   "url": "https://m.bunjang.co.kr/products/463626205",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462531601,
    "title": "SK하이닉스 플래티넘 P41 NVMe SSD 1tb",
    "price": 260000,
    "status": "SELLING",
    "updated_at": "2026-12-22T14:36:13Z",
    "url": "https://m.bunjang.co.kr/products/462531601",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -44,21 +68,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T15:11:50Z",
    "url": "https://m.bunjang.co.kr/products/437940624",
-   "favorites": 23,
+   "favorites": 22,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462747589,
-   "title": "SK하이닉스 Platinum P41 1TB (M.2 NVMe) (건강상태 99% / 보증 28년까지)",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:24:09Z",
-   "url": "https://m.bunjang.co.kr/products/462747589",
-   "favorites": 1,
-   "tags": [
-    "AS/보증"
-   ],
    "condition": "중고"
   },
   {
@@ -103,7 +114,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T06:17:03Z",
    "url": "https://m.bunjang.co.kr/products/462451445",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -141,5 +152,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:57:02+09:00"
+ "collected_at": "2026-12-24T05:58:14+09:00"
 }

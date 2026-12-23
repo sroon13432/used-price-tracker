@@ -5,46 +5,46 @@
   "애플 TV 4K"
  ],
  "search_totals": {
-  "애플 TV": 21,
+  "애플 TV": 22,
   "애플 TV 4K": 6
  },
- "fetched": 27,
- "unique": 21,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 28,
+ "unique": 22,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 5,
+  "count": 6,
+  "count_before_iqr": 6,
   "median": 150000,
-  "mean": 164600,
-  "p25": 75000,
-  "p75": 298000,
-  "min": 75000,
-  "max": 298000,
-  "small_sample": true
+  "mean": 145500,
+  "p25": 68750,
+  "p75": 187000,
+  "min": 50000,
+  "max": 298000
  },
  "listings": [
-  {
-   "pid": 451028358,
-   "title": "Apple TV 4K 애플티비 2세대 32GB A2169 15만에 팝니다",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:53:03Z",
-   "url": "https://m.bunjang.co.kr/products/451028358",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 444414358,
    "title": "애플 TV 4K 2세대 32g",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T00:18:40Z",
+   "updated_at": "2026-12-23T15:06:08Z",
    "url": "https://m.bunjang.co.kr/products/444414358",
    "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463774490,
+   "title": "애플TV 시리 리모컨 USB-C",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:58:10Z",
+   "url": "https://m.bunjang.co.kr/products/463774490",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -53,9 +53,20 @@
    "title": "애플TV 4K 3세대 128gb 이더넷",
    "price": 298000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T15:04:40Z",
+   "updated_at": "2026-12-23T02:30:02Z",
    "url": "https://m.bunjang.co.kr/products/463315885",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451028358,
+   "title": "Apple TV 4K 애플티비 2세대 32GB A2169 15만에 팝니다",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:53:03Z",
+   "url": "https://m.bunjang.co.kr/products/451028358",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -98,5 +109,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:30:02+09:00"
+ "collected_at": "2026-12-24T06:34:00+09:00"
 }

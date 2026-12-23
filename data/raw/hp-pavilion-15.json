@@ -4,24 +4,24 @@
   "HP 파빌리온 15"
  ],
  "search_totals": {
-  "HP 파빌리온 15": 38
+  "HP 파빌리온 15": 36
  },
- "fetched": 38,
- "unique": 35,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 36,
+ "unique": 33,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 28,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 205000,
-  "mean": 221500,
-  "p25": 157500,
-  "p75": 281750,
+  "count": 5,
+  "median": 180000,
+  "mean": 219800,
+  "p25": 150000,
+  "p75": 350000,
   "min": 150000,
-  "max": 350000
+  "max": 350000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -78,18 +78,7 @@
    "favorites": 6,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 377874322,
-   "title": "[가성비 노트북] HP 파빌리온 15-cc150TX 256GB",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2025-12-23T09:52:03Z",
-   "url": "https://m.bunjang.co.kr/products/377874322",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:57:02+09:00"
+ "collected_at": "2026-12-24T05:58:14+09:00"
 }

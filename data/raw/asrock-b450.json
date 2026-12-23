@@ -6,26 +6,37 @@
  ],
  "search_totals": {
   "에즈락 B450": 24,
-  "에즈락 B450 메인보드": 22
+  "에즈락 B450 메인보드": 21
  },
- "fetched": 46,
+ "fetched": 45,
  "unique": 24,
- "kept": 12,
- "used_for_stats": 12,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 13,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 12,
-  "median": 79000,
-  "mean": 74900,
-  "p25": 67500,
-  "p75": 82500,
+  "count": 9,
+  "count_before_iqr": 11,
+  "median": 78000,
+  "mean": 73778,
+  "p25": 65000,
+  "p75": 81000,
   "min": 55000,
-  "max": 85000
+  "max": 84000
  },
  "listings": [
+  {
+   "pid": 451599382,
+   "title": "ASRock B450M 스틸레전드 메인보드",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:47:57Z",
+   "url": "https://m.bunjang.co.kr/products/451599382",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 346790792,
    "title": "메인보드+CPU 에즈락 B450 Gaming+Ryzen5 2400G",
@@ -56,17 +67,6 @@
    "updated_at": "2026-12-21T21:13:52Z",
    "url": "https://m.bunjang.co.kr/products/442875504",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451599382,
-   "title": "ASRock B450M 스틸레전드 메인보드",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T01:37:27Z",
-   "url": "https://m.bunjang.co.kr/products/451599382",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -143,21 +143,10 @@
    "status": "SELLING",
    "updated_at": "2026-10-23T06:33:41Z",
    "url": "https://m.bunjang.co.kr/products/442380133",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 411884480,
-   "title": "ASROCK B450 STEEL LEGEND",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-06-02T06:47:16Z",
-   "url": "https://m.bunjang.co.kr/products/411884480",
-   "favorites": 4,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:57:02+09:00"
+ "collected_at": "2026-12-24T06:02:42+09:00"
 }

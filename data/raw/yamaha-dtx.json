@@ -5,27 +5,38 @@
   "야마하 DTX 전자드럼"
  ],
  "search_totals": {
-  "야마하 DTX": 20,
-  "야마하 DTX 전자드럼": 18
+  "야마하 DTX": 21,
+  "야마하 DTX 전자드럼": 19
  },
- "fetched": 38,
- "unique": 19,
- "kept": 13,
- "used_for_stats": 13,
+ "fetched": 40,
+ "unique": 20,
+ "kept": 14,
+ "used_for_stats": 14,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 500000,
-  "mean": 616923,
+  "count": 14,
+  "count_before_iqr": 14,
+  "median": 490000,
+  "mean": 597857,
   "p25": 450000,
-  "p75": 825000,
+  "p75": 787500,
   "min": 350000,
   "max": 1000000
  },
  "listings": [
+  {
+   "pid": 463724259,
+   "title": "야마하 DTX400K 전자 드럼",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T06:44:51Z",
+   "url": "https://m.bunjang.co.kr/products/463724259",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 451579363,
    "title": "야마하 DTX450K 전자드럼 세트",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T21:00:52Z",
    "url": "https://m.bunjang.co.kr/products/451579363",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -172,5 +183,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:15:54+09:00"
+ "collected_at": "2026-12-24T06:16:11+09:00"
 }

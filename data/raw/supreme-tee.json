@@ -4,24 +4,24 @@
   "슈프림 티셔츠"
  ],
  "search_totals": {
-  "슈프림 티셔츠": 2322
+  "슈프림 티셔츠": 2317
  },
- "fetched": 108,
- "unique": 108,
- "kept": 95,
- "used_for_stats": 84,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 109,
+ "used_for_stats": 98,
  "excluded_new": 11,
  "excluded_variant": 0,
- "dropped": 13,
+ "dropped": 11,
  "stats": {
-  "count": 79,
-  "count_before_iqr": 84,
+  "count": 98,
+  "count_before_iqr": 98,
   "median": 100000,
-  "mean": 105785,
-  "p25": 75000,
-  "p75": 129000,
+  "mean": 106518,
+  "p25": 64750,
+  "p75": 140000,
   "min": 40000,
-  "max": 220000
+  "max": 250000
  },
  "listings": [
   {
@@ -29,11 +29,855 @@
    "title": "슈프림 요지 야마모토 티셔츠",
    "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T21:09:51Z",
+   "updated_at": "2026-12-23T21:28:33Z",
    "url": "https://m.bunjang.co.kr/products/444676565",
    "favorites": 7,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 459015122,
+   "title": "M) 슈프림 위티스 티셔츠 블랙/슈프림 반팔티/슈프림 티셔츠",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T21:21:09Z",
+   "url": "https://m.bunjang.co.kr/products/459015122",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 409943534,
+   "title": "슈프림 스몰 박스 롱슬리브 티셔츠 라이트 탄 - 24SS",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T20:40:43Z",
+   "url": "https://m.bunjang.co.kr/products/409943534",
+   "favorites": 6,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 360546800,
+   "title": "슈프림 클래식 로고 티셔츠",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T20:20:51Z",
+   "url": "https://m.bunjang.co.kr/products/360546800",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 397884389,
+   "title": "슈프림 티셔츠 라지 105 후드 스웨트셔츠 아우터 블랙 맨투맨 자켓 등산 골프",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T19:02:07Z",
+   "url": "https://m.bunjang.co.kr/products/397884389",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425276665,
+   "title": "새상품 슈프림 플레이보이 카티 티셔츠 우드랜드 카모 25FW",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T17:03:53Z",
+   "url": "https://m.bunjang.co.kr/products/425276665",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 431237317,
+   "title": "슈프림 랄프 스테드먼 박스로고 티셔츠 블랙 22SS",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T17:03:53Z",
+   "url": "https://m.bunjang.co.kr/products/431237317",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 437778165,
+   "title": "슈프림 스몰 박스 롱슬리브 티셔츠 애쉬그레이",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T16:16:05Z",
+   "url": "https://m.bunjang.co.kr/products/437778165",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 285959920,
+   "title": "슈프림 타일러 티셔츠 페일민트 XL사이즈",
+   "price": 179000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T16:13:30Z",
+   "url": "https://m.bunjang.co.kr/products/285959920",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 301801450,
+   "title": "slawn X 슈프림 티셔츠 화이트 새상품 2XL사이즈 팝니다",
+   "price": 92000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T16:13:30Z",
+   "url": "https://m.bunjang.co.kr/products/301801450",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 423245497,
+   "title": "[m] 슈프림 밀라노 티셔츠",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T16:03:06Z",
+   "url": "https://m.bunjang.co.kr/products/423245497",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460067706,
+   "title": "슈프림 스몰 박스 티셔츠 네이비 24FW M",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:13:58Z",
+   "url": "https://m.bunjang.co.kr/products/460067706",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 400847890,
+   "title": "슈프림 퍼킹 블로우아웃 티셔츠 블랙 s",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T15:11:54Z",
+   "url": "https://m.bunjang.co.kr/products/400847890",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442500753,
+   "title": "[M] 슈프림 SS20 이치 더 킬러 스플릿 티셔츠",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:51:27Z",
+   "url": "https://m.bunjang.co.kr/products/442500753",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436656109,
+   "title": "슈프림 x 마리떼 프랑소와 저버 티셔츠 L",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:51:17Z",
+   "url": "https://m.bunjang.co.kr/products/436656109",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418668317,
+   "title": "슈프림 스켈레톤 티셔츠 블랙 - 23FW",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:41:28Z",
+   "url": "https://m.bunjang.co.kr/products/418668317",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418399485,
+   "title": "슈프림 x 트레셔 백 테일 티셔츠 화이트 - 24FW",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:41:28Z",
+   "url": "https://m.bunjang.co.kr/products/418399485",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423406424,
+   "title": "L)슈프림 비기 반팔티셔츠 판매합니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:27:58Z",
+   "url": "https://m.bunjang.co.kr/products/423406424",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448947767,
+   "title": "슈프림 터널 티셔츠",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T14:20:34Z",
+   "url": "https://m.bunjang.co.kr/products/448947767",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 285494128,
+   "title": "(XL)슈프림 닐영 티셔츠 블랙-15ss",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:44:49Z",
+   "url": "https://m.bunjang.co.kr/products/285494128",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 283094425,
+   "title": "(XL)슈프림 마스크 티셔츠 블랙 - 22SS",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:44:47Z",
+   "url": "https://m.bunjang.co.kr/products/283094425",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425445994,
+   "title": "[L] 24ss 슈프림 마라도나 티셔츠 블랙",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:39:58Z",
+   "url": "https://m.bunjang.co.kr/products/425445994",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427363763,
+   "title": "[XL] 24SS 슈프림 퓨추라 박스로고 티셔츠 헤더 그레이",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:39:37Z",
+   "url": "https://m.bunjang.co.kr/products/427363763",
+   "favorites": 2,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 426920165,
+   "title": "(XL) 슈프림 티셔츠 4종 일괄판매",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:38:05Z",
+   "url": "https://m.bunjang.co.kr/products/426920165",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423844492,
+   "title": "슈프림 반팔티셔츠 105 정품",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:22:46Z",
+   "url": "https://m.bunjang.co.kr/products/423844492",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420336961,
+   "title": "슈프림 마르지엘라 supreme mm6 split top 프린트 티셔츠",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:16:42Z",
+   "url": "https://m.bunjang.co.kr/products/420336961",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413743192,
+   "title": "[M]슈프림 23FW 카모 박스로고 반팔 티셔츠 블랙",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T13:16:06Z",
+   "url": "https://m.bunjang.co.kr/products/413743192",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 349375882,
+   "title": "슈프림 아메리카 이츠 잇츠 영 티셔츠 블랙 - 21FW",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:51:49Z",
+   "url": "https://m.bunjang.co.kr/products/349375882",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462185506,
+   "title": "나이키X슈프림 단가라 럭비티셔츠 (No.525)",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:43:00Z",
+   "url": "https://m.bunjang.co.kr/products/462185506",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 360166035,
+   "title": "M 슈프림 음양 티셔츠",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T11:59:53Z",
+   "url": "https://m.bunjang.co.kr/products/360166035",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434299736,
+   "title": "슈프림 반팔 티셔츠 m 두 장 일괄",
+   "price": 47000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T11:22:26Z",
+   "url": "https://m.bunjang.co.kr/products/434299736",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441190254,
+   "title": "[최종가] 슈프림 롱 슬리브 티셔츠 그레이 XL",
+   "price": 128000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:58:08Z",
+   "url": "https://m.bunjang.co.kr/products/441190254",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433481326,
+   "title": "슈프림 티셔츠",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:58:07Z",
+   "url": "https://m.bunjang.co.kr/products/433481326",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453664005,
+   "title": "슈프림 보틀 캡 티셔츠 브라이트 블루 티셔츠 m 팝니다!",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:56:41Z",
+   "url": "https://m.bunjang.co.kr/products/453664005",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418661403,
+   "title": "[M] 슈프림 위시 티셔츠 블랙",
+   "price": 82000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:52:56Z",
+   "url": "https://m.bunjang.co.kr/products/418661403",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425358986,
+   "title": "[L] 슈프림 반다나 박스로고 티셔츠 블랙",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:52:56Z",
+   "url": "https://m.bunjang.co.kr/products/425358986",
+   "favorites": 5,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 351532695,
+   "title": "[XL]슈프림 마틴로즈 티셔츠 블랙",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T10:19:48Z",
+   "url": "https://m.bunjang.co.kr/products/351532695",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428118116,
+   "title": "슈프림 하트 인타르시아 링거 티셔츠 화이트 26SS L사이즈 판매",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:56:45Z",
+   "url": "https://m.bunjang.co.kr/products/428118116",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443669643,
+   "title": "[XXL] 슈프림 x 마틴 로즈 챔피온 티셔츠 블랙 새제품",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:38:52Z",
+   "url": "https://m.bunjang.co.kr/products/443669643",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 421677419,
+   "title": "슈프림 백로고 프린팅 반팔 티셔츠 [화이트] M/95",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:29:32Z",
+   "url": "https://m.bunjang.co.kr/products/421677419",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421071228,
+   "title": "슈프림 이탈리아 빅로고 프린팅 반팔 티셔츠 [블랙] L/100",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:29:28Z",
+   "url": "https://m.bunjang.co.kr/products/421071228",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424260083,
+   "title": "(XL)슈프림x어니반스 티셔츠  -25ss",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:09:07Z",
+   "url": "https://m.bunjang.co.kr/products/424260083",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422361746,
+   "title": "슈프림 스켈레톤 티셔츠 머스타드 - 23FW",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T08:48:52Z",
+   "url": "https://m.bunjang.co.kr/products/422361746",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422843475,
+   "title": "(M)슈프림 22SS Naomi 티셔츠 라이트퍼플",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T08:45:38Z",
+   "url": "https://m.bunjang.co.kr/products/422843475",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404849480,
+   "title": "슈프림 x 헤인즈 스파이더맨 태그리스 티셔츠 화이트 (2개입)",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T08:40:39Z",
+   "url": "https://m.bunjang.co.kr/products/404849480",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463748197,
+   "title": "슈프림 세일보트 티셔츠 (블랙 20ss(",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T08:20:55Z",
+   "url": "https://m.bunjang.co.kr/products/463748197",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463203658,
+   "title": "25F/W 슈프림 조크 티셔츠 화이트 L",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T07:54:18Z",
+   "url": "https://m.bunjang.co.kr/products/463203658",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434465600,
+   "title": "마티슈프림 X 사파리스팟 폴로 티셔츠 블랙",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:44:57Z",
+   "url": "https://m.bunjang.co.kr/products/434465600",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443504255,
+   "title": "슈프림 반다나 로고 박스 티셔츠 M",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:44:31Z",
+   "url": "https://m.bunjang.co.kr/products/443504255",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 334940159,
+   "title": "[SST08] Supreme 슈프림 X 카우스 초크 로고 티셔츠 판매합니다",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:21:58Z",
+   "url": "https://m.bunjang.co.kr/products/334940159",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 402366665,
+   "title": "[L] 슈프림 19SS  Shears 그래픽 후드 티셔츠",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T05:10:53Z",
+   "url": "https://m.bunjang.co.kr/products/402366665",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449057546,
+   "title": "[L] 슈프림 22FW Milford Graves 반팔 티셔츠",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T04:34:46Z",
+   "url": "https://m.bunjang.co.kr/products/449057546",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427608647,
+   "title": "슈프림 어나운싱 티셔츠 카모",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T04:12:10Z",
+   "url": "https://m.bunjang.co.kr/products/427608647",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457139203,
+   "title": "슈프림 스몰 박스 롱슬리브 티셔츠 화이트 L",
+   "price": 85900,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:58:35Z",
+   "url": "https://m.bunjang.co.kr/products/457139203",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 419752262,
+   "title": "슈프림 클라이언텔 티셔츠 반팔 새상품",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:48:12Z",
+   "url": "https://m.bunjang.co.kr/products/419752262",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 438564910,
+   "title": "슈프림 베스트 위시스 반팔 티셔츠 퍼플",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:44:24Z",
+   "url": "https://m.bunjang.co.kr/products/438564910",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461580233,
+   "title": "슈프림 컨텍트 숏슬리브 브라운 반팔 티셔츠 L사이즈 24ss 풀구성",
+   "price": 53000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:05:52Z",
+   "url": "https://m.bunjang.co.kr/products/461580233",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 336506614,
+   "title": "슈프림 tv 티셔츠 라지",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:01:57Z",
+   "url": "https://m.bunjang.co.kr/products/336506614",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421733093,
+   "title": "새상품)슈프림 반팔티셔츠 마이크 켈리 배너 티셔츠 초콜릿 칩 카모- 26SS",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:57:04Z",
+   "url": "https://m.bunjang.co.kr/products/421733093",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 405698527,
+   "title": "슈프림 너티 티셔츠 블랙 25FW L",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:08:33Z",
+   "url": "https://m.bunjang.co.kr/products/405698527",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 285661819,
+   "title": "[L] 슈프림 x 언더커버 퍼블릭 에너미 화이트 하우스 티셔츠",
+   "price": 249000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:03:18Z",
+   "url": "https://m.bunjang.co.kr/products/285661819",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458835443,
+   "title": "슈프림 플레이데드 티셔츠",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:59:13Z",
+   "url": "https://m.bunjang.co.kr/products/458835443",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 384011612,
+   "title": "슈프림 베드룸 티셔츠 화이트 - 25SS M",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:28:10Z",
+   "url": "https://m.bunjang.co.kr/products/384011612",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 384011738,
+   "title": "슈프림 베드룸 티셔츠 블랙 - 25SS 미듐사이즈",
+   "price": 118000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:28:10Z",
+   "url": "https://m.bunjang.co.kr/products/384011738",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 426072011,
+   "title": "[XXL]슈프림 올 독스 고 투 헤븐 티셔츠 화이트 - 25FW",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:13:15Z",
+   "url": "https://m.bunjang.co.kr/products/426072011",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410858742,
+   "title": "L 슈프림 딘 블런트 티셔츠",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T01:09:05Z",
+   "url": "https://m.bunjang.co.kr/products/410858742",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419220837,
+   "title": "슈프림 퓨추라 맨투맨 티셔츠 카모 20FW",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:28:00Z",
+   "url": "https://m.bunjang.co.kr/products/419220837",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451093995,
+   "title": "일괄판매 가격) 슈프림 반팔티 티셔츠 FML 핑크& 오버프린트 놀리지 크림",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:24:33Z",
+   "url": "https://m.bunjang.co.kr/products/451093995",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425558082,
+   "title": "슈프림 반팔 티셔츠 블랙",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T00:03:07Z",
+   "url": "https://m.bunjang.co.kr/products/425558082",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436671797,
+   "title": "슈프림 반팔 티셔츠 네이비",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:51:22Z",
+   "url": "https://m.bunjang.co.kr/products/436671797",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436083605,
+   "title": "18s 마이크 켈리 x 슈프림 티셔츠",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:41:30Z",
+   "url": "https://m.bunjang.co.kr/products/436083605",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 326724369,
+   "title": "슈프림 제임스에딕션 티셔츠 블랙 L",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:30:47Z",
+   "url": "https://m.bunjang.co.kr/products/326724369",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462964670,
+   "title": "슈프림 반팔 티셔츠 블랙 L 후쿠오카매장 구매제품 네고가능",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:26:01Z",
+   "url": "https://m.bunjang.co.kr/products/462964670",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437569885,
+   "title": "크림구매) 슈프림 24SS 핀라인 티셔츠 화이트 L",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T23:13:23Z",
+   "url": "https://m.bunjang.co.kr/products/437569885",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423482461,
+   "title": "[미개봉/L] 슈프림 릭 루빈 티셔츠 그린 (Supreme Rick Rubin Tee 21FW)",
+   "price": 109000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T22:44:08Z",
+   "url": "https://m.bunjang.co.kr/products/423482461",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 463624102,
@@ -49,39 +893,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 382139295,
-   "title": "슈프림 에이펙스 트윈 윈도우리커 티셔츠 화이트 XL",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T17:45:45Z",
-   "url": "https://m.bunjang.co.kr/products/382139295",
-   "favorites": 31,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 400847890,
-   "title": "슈프림 퍼킹 블로우아웃 티셔츠 블랙 s",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T17:45:05Z",
-   "url": "https://m.bunjang.co.kr/products/400847890",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 366097067,
-   "title": "L 슈프림x챔피온 라벨 후드 티셔츠 블랙",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T17:15:13Z",
-   "url": "https://m.bunjang.co.kr/products/366097067",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459718160,
    "title": "[M] 슈프림 Wu-Tang Clan RZA 티셔츠",
    "price": 100000,
@@ -89,65 +900,6 @@
    "updated_at": "2026-12-22T17:12:34Z",
    "url": "https://m.bunjang.co.kr/products/459718160",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452167443,
-   "title": "슈프림 카모 박스로고 티셔츠 반팔티 화이트 23FW L",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T17:00:21Z",
-   "url": "https://m.bunjang.co.kr/products/452167443",
-   "favorites": 5,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 425358986,
-   "title": "[L] 슈프림 반다나 박스로고 티셔츠 블랙",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T16:39:02Z",
-   "url": "https://m.bunjang.co.kr/products/425358986",
-   "favorites": 5,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 424636657,
-   "title": "Supreme 슈프림 하트 인타르시아 링거티셔츠 화이트 M사이즈",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T16:09:17Z",
-   "url": "https://m.bunjang.co.kr/products/424636657",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423245497,
-   "title": "[m] 슈프림 밀라노 티셔츠",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T15:42:55Z",
-   "url": "https://m.bunjang.co.kr/products/423245497",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436697228,
-   "title": "슈프림 아라빅 티셔츠 [M]",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T15:34:59Z",
-   "url": "https://m.bunjang.co.kr/products/436697228",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -174,267 +926,6 @@
    "condition": "중고"
   },
   {
-   "pid": 321509307,
-   "title": "[S] slawn 슈프림 박스로고 티셔츠 블랙",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T15:03:11Z",
-   "url": "https://m.bunjang.co.kr/products/321509307",
-   "favorites": 8,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 226041289,
-   "title": "슈프림 23SS 포켓 티셔츠 블랙 L 새상품",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T14:54:27Z",
-   "url": "https://m.bunjang.co.kr/products/226041289",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 425214674,
-   "title": "[XL] 슈프림 하드 티셔츠 라이트 핑크",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T14:24:44Z",
-   "url": "https://m.bunjang.co.kr/products/425214674",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436656109,
-   "title": "슈프림 x 마리떼 프랑소와 저버 티셔츠 L",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T14:06:01Z",
-   "url": "https://m.bunjang.co.kr/products/436656109",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 412411171,
-   "title": "[XL] 슈프림 크리스마스악몽 티셔츠 23FW",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:55:19Z",
-   "url": "https://m.bunjang.co.kr/products/412411171",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423844492,
-   "title": "슈프림 반팔티셔츠 105 정품",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:54:51Z",
-   "url": "https://m.bunjang.co.kr/products/423844492",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463203658,
-   "title": "25F/W 슈프림 조크 티셔츠 화이트 L",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:46:13Z",
-   "url": "https://m.bunjang.co.kr/products/463203658",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428118116,
-   "title": "슈프림 하트 인타르시아 링거 티셔츠 화이트 26SS L사이즈 판매",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:42:30Z",
-   "url": "https://m.bunjang.co.kr/products/428118116",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 263804713,
-   "title": "슈프림 페인트 티셔츠XL",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:13:51Z",
-   "url": "https://m.bunjang.co.kr/products/263804713",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 412823448,
-   "title": "슈프림 스몰 박스 티셔츠 브라운 반팔 - 26SS XL",
-   "price": 155000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:55:28Z",
-   "url": "https://m.bunjang.co.kr/products/412823448",
-   "favorites": 4,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 412824141,
-   "title": "슈프림 웜 업 워시드 숏슬리브 탑 티셔츠 XL 25SS",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:55:28Z",
-   "url": "https://m.bunjang.co.kr/products/412824141",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 361771606,
-   "title": "슈프림 플레이보이 카티 카모 포토티셔츠",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:51:25Z",
-   "url": "https://m.bunjang.co.kr/products/361771606",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 262679621,
-   "title": "슈프림 퍼스트 티셔츠 화이트 - 24SS",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:44:15Z",
-   "url": "https://m.bunjang.co.kr/products/262679621",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416286143,
-   "title": "슈프림 x 히스테릭 글래머 핀 업 티셔츠 블랙 - 24FW",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:44:15Z",
-   "url": "https://m.bunjang.co.kr/products/416286143",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453664005,
-   "title": "슈프림 보틀 캡 티셔츠 브라이트 블루 티셔츠 m 팝니다!",
-   "price": 54000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:39:04Z",
-   "url": "https://m.bunjang.co.kr/products/453664005",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420336961,
-   "title": "슈프림 마르지엘라 supreme mm6 split top 프린트 티셔츠",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:37:34Z",
-   "url": "https://m.bunjang.co.kr/products/420336961",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448562751,
-   "title": "슈프림 챔피온 스웻 스웨트 맨투맨 티셔츠 L",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:07:07Z",
-   "url": "https://m.bunjang.co.kr/products/448562751",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422803240,
-   "title": "슈프림 마이크 힐 반팔 티셔츠",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:44:39Z",
-   "url": "https://m.bunjang.co.kr/products/422803240",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 411713156,
-   "title": "[L] 슈프림 시가렛 티셔츠 블랙 22FW",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:38:48Z",
-   "url": "https://m.bunjang.co.kr/products/411713156",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448283498,
-   "title": "23ss 슈프림 아나토미 카모 반팔 티셔츠",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:34:40Z",
-   "url": "https://m.bunjang.co.kr/products/448283498",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404849361,
-   "title": "슈프림 x 헤인즈 스파이더맨 태그리스 티셔츠 블랙 (2개입)",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:30:41Z",
-   "url": "https://m.bunjang.co.kr/products/404849361",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462185506,
-   "title": "나이키X슈프림 단가라 럭비티셔츠 (No.525)",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:27:17Z",
-   "url": "https://m.bunjang.co.kr/products/462185506",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427363763,
-   "title": "[XL] 24SS 슈프림 퓨추라 박스로고 티셔츠 헤더 그레이",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:23:42Z",
-   "url": "https://m.bunjang.co.kr/products/427363763",
-   "favorites": 2,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 460331357,
    "title": "슈프림 플레이보이 카티 티셔츠",
    "price": 120000,
@@ -453,480 +944,6 @@
    "updated_at": "2026-12-22T11:13:39Z",
    "url": "https://m.bunjang.co.kr/products/460330748",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460417699,
-   "title": "슈프림 x MF 둠 티셔츠 블랙 - 23FW XL",
-   "price": 73000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:30:31Z",
-   "url": "https://m.bunjang.co.kr/products/460417699",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443071504,
-   "title": "마티슈프림 사파리 스팟 티셔츠",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:27:11Z",
-   "url": "https://m.bunjang.co.kr/products/443071504",
-   "favorites": 40,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435022700,
-   "title": "슈프림 퓨추라 박스로고 티셔츠 블랙 - 24SS XL",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:03:04Z",
-   "url": "https://m.bunjang.co.kr/products/435022700",
-   "favorites": 1,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 434299736,
-   "title": "슈프림 반팔 티셔츠 m 두 장 일괄",
-   "price": 47000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T09:28:10Z",
-   "url": "https://m.bunjang.co.kr/products/434299736",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 285494128,
-   "title": "(XL)슈프림 닐영 티셔츠 블랙-15ss",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T09:19:02Z",
-   "url": "https://m.bunjang.co.kr/products/285494128",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 283094425,
-   "title": "(XL)슈프림 마스크 티셔츠 블랙 - 22SS",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T09:19:00Z",
-   "url": "https://m.bunjang.co.kr/products/283094425",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 345465168,
-   "title": "슈프림 파리 티셔츠 브라이트 블루 - 24SS XL (새상품)",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:36:26Z",
-   "url": "https://m.bunjang.co.kr/products/345465168",
-   "favorites": 6,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 345466513,
-   "title": "슈프림 미스 피기 티셔츠 블랙 - 24SS XL (새상품)",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:36:26Z",
-   "url": "https://m.bunjang.co.kr/products/345466513",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 419024804,
-   "title": "슈프림 캐피탈 후드 티셔츠 블랙 22FW",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:19:25Z",
-   "url": "https://m.bunjang.co.kr/products/419024804",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443669643,
-   "title": "[XXL] 슈프림 x 마틴 로즈 챔피온 티셔츠 블랙 새제품",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:00:07Z",
-   "url": "https://m.bunjang.co.kr/products/443669643",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 314546892,
-   "title": "[L]슈프림 아이시 아크 후드 티셔츠",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T07:45:59Z",
-   "url": "https://m.bunjang.co.kr/products/314546892",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 310374963,
-   "title": "[XL/XXL]Slawn x Supreme 슈프림 박스로고 티셔츠 새상품",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T07:04:40Z",
-   "url": "https://m.bunjang.co.kr/products/310374963",
-   "favorites": 56,
-   "tags": [
-    "박스있음",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 408649815,
-   "title": "[L] 올라올루 슬론 X 슈프림 박스로고 티셔츠 화이트",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:46:26Z",
-   "url": "https://m.bunjang.co.kr/products/408649815",
-   "favorites": 5,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 461129812,
-   "title": "정품 슈프림 x 로이 데카라바 티셔츠 - 블랙 M",
-   "price": 107000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:39:35Z",
-   "url": "https://m.bunjang.co.kr/products/461129812",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 115936985,
-   "title": "슈프림 soccer polo 티셔츠",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T05:22:09Z",
-   "url": "https://m.bunjang.co.kr/products/115936985",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 256360408,
-   "title": "슈프림 뮤턴트 티셔츠",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T04:51:47Z",
-   "url": "https://m.bunjang.co.kr/products/256360408",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431237317,
-   "title": "슈프림 랄프 스테드먼 박스로고 티셔츠 블랙 22SS",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T04:26:33Z",
-   "url": "https://m.bunjang.co.kr/products/431237317",
-   "favorites": 0,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 424440903,
-   "title": "슈프림 갓 세이브 어스 티셔츠 올리브",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T04:20:32Z",
-   "url": "https://m.bunjang.co.kr/products/424440903",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445590065,
-   "title": "슈프림 x 코르테이즈 룰즈 더 월드 티셔츠 블랙 - 23FW",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T04:13:45Z",
-   "url": "https://m.bunjang.co.kr/products/445590065",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433926884,
-   "title": "슈프림 박스로고 티셔츠",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T04:08:10Z",
-   "url": "https://m.bunjang.co.kr/products/433926884",
-   "favorites": 6,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 423406424,
-   "title": "L)슈프림 비기 반팔티셔츠 판매합니다",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:45:03Z",
-   "url": "https://m.bunjang.co.kr/products/423406424",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431175747,
-   "title": "슈프림 성수 익스클루시브 반팔 티셔츠 S사이즈",
-   "price": 191000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:33:22Z",
-   "url": "https://m.bunjang.co.kr/products/431175747",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422211009,
-   "title": "슈프림 FTW Fuck the world 자수 티셔츠 (100)",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:12:23Z",
-   "url": "https://m.bunjang.co.kr/products/422211009",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 395235621,
-   "title": "슈프림페인트티셔츠화이트 XL",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:38:28Z",
-   "url": "https://m.bunjang.co.kr/products/395235621",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 397932727,
-   "title": "슈프림 - 바스키아 후드 티셔츠 13fw",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:19:01Z",
-   "url": "https://m.bunjang.co.kr/products/397932727",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 241755427,
-   "title": "슈프림 헬 티셔츠 카키 xl",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:14:15Z",
-   "url": "https://m.bunjang.co.kr/products/241755427",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435476201,
-   "title": "슈프림 빈티지 반팔 티셔츠 2017 CRASH TEE",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T01:53:33Z",
-   "url": "https://m.bunjang.co.kr/products/435476201",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 409517392,
-   "title": "슈프림 에볼루션 티셔츠 블랙 XL사이즈 (슈프림반팔)26SS",
-   "price": 146000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T01:22:01Z",
-   "url": "https://m.bunjang.co.kr/products/409517392",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427438943,
-   "title": "슈프림 블랙 고담 티셔츠",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T01:15:58Z",
-   "url": "https://m.bunjang.co.kr/products/427438943",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415589453,
-   "title": "슈프림 티셔츠 (슈프림 비즈니스 반팔 티셔츠 XXL)",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T01:07:44Z",
-   "url": "https://m.bunjang.co.kr/products/415589453",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392642864,
-   "title": "[L] 슈프림 타일러 더 크리에이터 포토 티셔츠 레드 새상품",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:59:21Z",
-   "url": "https://m.bunjang.co.kr/products/392642864",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 438536457,
-   "title": "슈프림 숏슬리브 포켓 티셔츠 블랙 m",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:50:59Z",
-   "url": "https://m.bunjang.co.kr/products/438536457",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419753031,
-   "title": "슈프림 파로아 샌더스 티셔츠 네이비 새상품",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:40:17Z",
-   "url": "https://m.bunjang.co.kr/products/419753031",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 419752262,
-   "title": "슈프림 클라이언텔 티셔츠 반팔 새상품",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:40:17Z",
-   "url": "https://m.bunjang.co.kr/products/419752262",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 336506614,
-   "title": "슈프림 tv 티셔츠 라지",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:32:20Z",
-   "url": "https://m.bunjang.co.kr/products/336506614",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461580233,
-   "title": "슈프림 컨텍트 숏슬리브 브라운 반팔 티셔츠 L사이즈 24ss 풀구성",
-   "price": 53000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:06:20Z",
-   "url": "https://m.bunjang.co.kr/products/461580233",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448063631,
-   "title": "슈프림 릭 루빈 티셔츠 네이비 XL",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T00:04:19Z",
-   "url": "https://m.bunjang.co.kr/products/448063631",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424651851,
-   "title": "Supreme 슈프림 티셔츠",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:52:03Z",
-   "url": "https://m.bunjang.co.kr/products/424651851",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439688522,
-   "title": "슈프림 플레이보이 카티 티셔츠 레드 XXL - 25FW",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:50:24Z",
-   "url": "https://m.bunjang.co.kr/products/439688522",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436671797,
-   "title": "슈프림 반팔 티셔츠 네이비",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:25:24Z",
-   "url": "https://m.bunjang.co.kr/products/436671797",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 349067307,
-   "title": "XL) 슈프림 아나토미 티셔츠 블랙",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:22:23Z",
-   "url": "https://m.bunjang.co.kr/products/349067307",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -953,30 +970,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458164344,
-   "title": "슈프림 스몰 박스 롱슬리브 티셔츠 리얼트리 AP 카모 - 25FW",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T21:42:57Z",
-   "url": "https://m.bunjang.co.kr/products/458164344",
-   "favorites": 0,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 462964670,
-   "title": "슈프림 반팔 티셔츠 블랙 L 후쿠오카매장 구매제품 네고가능",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T17:14:23Z",
-   "url": "https://m.bunjang.co.kr/products/462964670",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456280567,
    "title": "슈프림x에밀리오푸치 박스로고 티셔츠",
    "price": 110000,
@@ -996,17 +989,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T10:35:11Z",
    "url": "https://m.bunjang.co.kr/products/462187429",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402366665,
-   "title": "[L] 슈프림 19SS  Shears 그래픽 후드 티셔츠",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T03:01:13Z",
-   "url": "https://m.bunjang.co.kr/products/402366665",
    "favorites": 4,
    "tags": [],
    "condition": "중고"
@@ -1043,6 +1025,17 @@
    "updated_at": "2026-12-19T08:27:57Z",
    "url": "https://m.bunjang.co.kr/products/462493395",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461976196,
+   "title": "슈프림 퍼킹 블로우아웃 티셔츠 화이트",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T00:50:40Z",
+   "url": "https://m.bunjang.co.kr/products/461976196",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -1091,12 +1084,84 @@
    "condition": "중고"
   },
   {
+   "pid": 462021860,
+   "title": "슈프림 찰리브라운 락커 티셔츠 xl",
+   "price": 72000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T15:13:01Z",
+   "url": "https://m.bunjang.co.kr/products/462021860",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461902264,
+   "title": "슈프림 리쉬 반팔 티셔츠 블랙 M - 26SS 숏슬리브",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:50:54Z",
+   "url": "https://m.bunjang.co.kr/products/461902264",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450520292,
+   "title": "슈프림 스몰박스 로고 롱슬리브 긴팔티셔츠",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:57:18Z",
+   "url": "https://m.bunjang.co.kr/products/450520292",
+   "favorites": 3,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 370536215,
+   "title": "슈프림 박스로고 럭비 티셔츠",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T01:57:10Z",
+   "url": "https://m.bunjang.co.kr/products/370536215",
+   "favorites": 6,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 439769889,
+   "title": "슈프림 모션로고 반팔 티셔츠 XL",
+   "price": 56000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T23:35:27Z",
+   "url": "https://m.bunjang.co.kr/products/439769889",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461710437,
    "title": "[정품](새상품) 슈프림 SUPREME 고딕 그래픽 프린팅 반팔 티셔츠(화이트)",
    "price": 190000,
    "status": "SELLING",
    "updated_at": "2026-12-16T13:24:33Z",
    "url": "https://m.bunjang.co.kr/products/461710437",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 461710193,
+   "title": "[정품](새상품)슈프림 SUPREME 고딕 그래픽 프린팅 반팔 티셔츠(녹색)",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T13:23:52Z",
+   "url": "https://m.bunjang.co.kr/products/461710193",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
@@ -1115,7 +1180,99 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 461594068,
+   "title": "슈프림 빅로고 프린팅 반팔 티셔츠 [화이트] M/95",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T07:04:58Z",
+   "url": "https://m.bunjang.co.kr/products/461594068",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460421995,
+   "title": "[M] 슈프림 스노우 화이트 티셔츠 백설공주",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T15:30:09Z",
+   "url": "https://m.bunjang.co.kr/products/460421995",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460133961,
+   "title": "슈프림 마르지엘라 반팔 티셔츠",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T23:04:16Z",
+   "url": "https://m.bunjang.co.kr/products/460133961",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459999981,
+   "title": "슈프림티셔츠 (L, 새상품)",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T14:09:43Z",
+   "url": "https://m.bunjang.co.kr/products/459999981",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459905947,
+   "title": "슈프림 Supreme 헤인즈 무지 기본 티셔츠 블랙 (3개입) 판매 블랙 XL",
+   "price": 59900,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T09:03:05Z",
+   "url": "https://m.bunjang.co.kr/products/459905947",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459771952,
+   "title": "슈프림 인타르시아 티셔츠 xxl",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T01:37:49Z",
+   "url": "https://m.bunjang.co.kr/products/459771952",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459668319,
+   "title": "슈프림 스몰 박스 티셔츠 XL",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-11T16:38:22Z",
+   "url": "https://m.bunjang.co.kr/products/459668319",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456492727,
+   "title": "[XL] 슈프림 두카티 Supreme X Ducati 반팔 티셔츠",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T04:41:19Z",
+   "url": "https://m.bunjang.co.kr/products/456492727",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:30:02+09:00"
+ "collected_at": "2026-12-24T06:29:33+09:00"
 }

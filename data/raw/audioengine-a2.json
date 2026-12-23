@@ -5,20 +5,20 @@
   "오디오엔진 A2+"
  ],
  "search_totals": {
-  "오디오엔진 A2": 3,
-  "오디오엔진 A2+": 3
+  "오디오엔진 A2": 4,
+  "오디오엔진 A2+": 4
  },
- "fetched": 6,
- "unique": 3,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 8,
+ "unique": 4,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 2,
-  "median": 210000,
-  "mean": 210000,
+  "count": 3,
+  "median": 220000,
+  "mean": 213333,
   "p25": 170000,
   "p75": 250000,
   "min": 170000,
@@ -26,6 +26,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463816445,
+   "title": "오디오엔진 A2+ Wireless",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T12:23:44Z",
+   "url": "https://m.bunjang.co.kr/products/463816445",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447655140,
    "title": "오디오엔진 A2+ NEXT GEN 스피커 & 스탠드",
@@ -49,5 +60,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T06:20:36+09:00"
+ "collected_at": "2026-12-24T06:20:37+09:00"
 }

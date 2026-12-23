@@ -5,27 +5,38 @@
   "B550M 메인보드"
  ],
  "search_totals": {
-  "B550M": 277,
+  "B550M": 282,
   "B550M 메인보드": 35
  },
  "fetched": 155,
- "unique": 122,
+ "unique": 123,
  "kept": 19,
  "used_for_stats": 18,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 103,
+ "dropped": 104,
  "stats": {
   "count": 17,
   "count_before_iqr": 18,
   "median": 95000,
-  "mean": 94519,
-  "p25": 87000,
-  "p75": 99135,
-  "min": 76550,
+  "mean": 92813,
+  "p25": 85000,
+  "p75": 97135,
+  "min": 70000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 463108375,
+   "title": "amd 3600,5600x,5700x3d cpu,a520, b550m 메인보드,공랭쿨러",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:56:39Z",
+   "url": "https://m.bunjang.co.kr/products/463108375",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456845402,
    "title": "GIGABYTE B550M DS3H 듀러블에디션",
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T06:34:46Z",
    "url": "https://m.bunjang.co.kr/products/463161240",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -90,18 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T10:41:41Z",
    "url": "https://m.bunjang.co.kr/products/451024359",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462064770,
-   "title": "ASUS TUF GAMING B550M-PLUS AMD 메인보드 판매",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T23:05:45Z",
-   "url": "https://m.bunjang.co.kr/products/462064770",
-   "favorites": 2,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -240,5 +240,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-23T06:15:54+09:00"
+ "collected_at": "2026-12-24T06:20:37+09:00"
 }

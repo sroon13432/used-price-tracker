@@ -6,28 +6,39 @@
   "스타일러 의류관리기"
  ],
  "search_totals": {
-  "LG 스타일러": 113,
-  "엘지 스타일러": 113,
+  "LG 스타일러": 111,
+  "엘지 스타일러": 111,
   "스타일러 의류관리기": 20
  },
- "fetched": 246,
- "unique": 126,
- "kept": 80,
- "used_for_stats": 73,
- "excluded_new": 7,
+ "fetched": 242,
+ "unique": 124,
+ "kept": 78,
+ "used_for_stats": 72,
+ "excluded_new": 6,
  "excluded_variant": 0,
  "dropped": 46,
  "stats": {
-  "count": 72,
-  "count_before_iqr": 73,
+  "count": 71,
+  "count_before_iqr": 72,
   "median": 650000,
-  "mean": 711931,
+  "mean": 710268,
   "p25": 500000,
-  "p75": 882500,
+  "p75": 900000,
   "min": 200000,
   "max": 1500000
  },
  "listings": [
+  {
+   "pid": 386461019,
+   "title": "엘지 스타일러 3벌 10대 팝니다",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T08:51:54Z",
+   "url": "https://m.bunjang.co.kr/products/386461019",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462831254,
    "title": "LG 오브제 스타일러 베이지 S5BBPU",
@@ -84,17 +95,6 @@
    "condition": "중고"
   },
   {
-   "pid": 386461019,
-   "title": "엘지 스타일러 3벌 10대 팝니다",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:15:02Z",
-   "url": "https://m.bunjang.co.kr/products/386461019",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 431569669,
    "title": "LG스타일러 SC5MRR42",
    "price": 700000,
@@ -113,30 +113,6 @@
    "updated_at": "2026-12-20T18:21:36Z",
    "url": "https://m.bunjang.co.kr/products/178577333",
    "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456354720,
-   "title": "LG 스타일러 5벌 오브제컬렉션 (미사용)",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:02:45Z",
-   "url": "https://m.bunjang.co.kr/products/456354720",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462831455,
-   "title": "LG 스타일러 5벌+바지 SC5MHR60 에센스 그라파이트",
-   "price": 830000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T08:36:55Z",
-   "url": "https://m.bunjang.co.kr/products/462831455",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -925,5 +901,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-23T05:47:35+09:00"
+ "collected_at": "2026-12-24T05:49:19+09:00"
 }
