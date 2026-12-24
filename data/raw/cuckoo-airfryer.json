@@ -4,26 +4,48 @@
   "쿠쿠 에어프라이어"
  ],
  "search_totals": {
-  "쿠쿠 에어프라이어": 16
+  "쿠쿠 에어프라이어": 17
  },
- "fetched": 16,
- "unique": 16,
- "kept": 13,
- "used_for_stats": 11,
- "excluded_new": 2,
+ "fetched": 17,
+ "unique": 17,
+ "kept": 14,
+ "used_for_stats": 13,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 11,
+  "count": 12,
+  "count_before_iqr": 13,
   "median": 49000,
-  "mean": 51500,
-  "p25": 40000,
-  "p75": 61250,
+  "mean": 52083,
+  "p25": 40500,
+  "p75": 63750,
   "min": 40000,
   "max": 70000
  },
  "listings": [
+  {
+   "pid": 464059518,
+   "title": "쿠쿠 에어프라이어",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:15:34Z",
+   "url": "https://m.bunjang.co.kr/products/464059518",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463952736,
+   "title": "쿠쿠 에어프라이어 8L CAF-E0810TW 후면 변색",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:52:09Z",
+   "url": "https://m.bunjang.co.kr/products/463952736",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458271018,
    "title": "쿠쿠 에어프라이어 5.5L",
@@ -34,19 +56,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 462088481,
-   "title": "새제품 쿠쿠 오븐형 에어프라이어 판매합니다",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T02:19:52Z",
-   "url": "https://m.bunjang.co.kr/products/462088481",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 461574459,
@@ -172,5 +181,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-24T06:07:10+09:00"
+ "collected_at": "2026-12-25T06:06:57+09:00"
 }

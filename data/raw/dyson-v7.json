@@ -6,26 +6,26 @@
   "다이슨 브이7"
  ],
  "search_totals": {
-  "다이슨 V7": 117,
+  "다이슨 V7": 112,
   "V7 플러피": 5,
   "다이슨 브이7": 0
  },
- "fetched": 122,
- "unique": 120,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 117,
+ "unique": 115,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 114,
+ "dropped": 110,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 83500,
-  "mean": 86333,
-  "p25": 57500,
-  "p75": 116250,
-  "min": 50000,
-  "max": 129000
+  "count": 5,
+  "median": 92000,
+  "mean": 90200,
+  "p25": 60000,
+  "p75": 129000,
+  "min": 60000,
+  "max": 129000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -33,7 +33,7 @@
    "title": "[dyson] 다이슨 무선청소기 v7 fluffy",
    "price": 129000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T13:00:18Z",
+   "updated_at": "2026-12-24T13:00:19Z",
    "url": "https://m.bunjang.co.kr/products/375435002",
    "favorites": 6,
    "tags": [],
@@ -46,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T06:11:26Z",
    "url": "https://m.bunjang.co.kr/products/449588418",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -64,22 +64,11 @@
   {
    "pid": 460304665,
    "title": "깨끗하게 세척한 다이슨 무선 청소기 V7(19분 연속동작)",
-   "price": 112000,
+   "price": 95000,
    "status": "SELLING",
    "updated_at": "2026-12-22T01:16:53Z",
    "url": "https://m.bunjang.co.kr/products/460304665",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438259582,
-   "title": "다이슨 V7 무선 청소기 본체",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T07:22:34Z",
-   "url": "https://m.bunjang.co.kr/products/438259582",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:53:47+09:00"
+ "collected_at": "2026-12-25T05:52:20+09:00"
 }

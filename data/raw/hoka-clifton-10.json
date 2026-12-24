@@ -4,26 +4,37 @@
   "호카 클리프톤 10"
  ],
  "search_totals": {
-  "호카 클리프톤 10": 33
+  "호카 클리프톤 10": 32
  },
- "fetched": 33,
- "unique": 33,
- "kept": 31,
- "used_for_stats": 26,
+ "fetched": 32,
+ "unique": 32,
+ "kept": 30,
+ "used_for_stats": 25,
  "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 26,
-  "median": 129500,
-  "mean": 126208,
-  "p25": 88725,
+  "count": 25,
+  "count_before_iqr": 25,
+  "median": 130000,
+  "mean": 128096,
+  "p25": 95000,
   "p75": 160000,
   "min": 59500,
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 455620590,
+   "title": "호카 클리프톤 10 그레이 스타더스트",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:34:07Z",
+   "url": "https://m.bunjang.co.kr/products/455620590",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 383999929,
    "title": "호카 클리프톤10 와이드 285",
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-23T20:43:02Z",
    "url": "https://m.bunjang.co.kr/products/383999929",
    "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455620590,
-   "title": "호카 클리프톤 10 그레이 스타더스트",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T11:32:57Z",
-   "url": "https://m.bunjang.co.kr/products/455620590",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -192,17 +192,6 @@
    "updated_at": "2026-11-28T04:49:50Z",
    "url": "https://m.bunjang.co.kr/products/445741208",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452745461,
-   "title": "호카 클리프톤10 블루 스카이워드 블루  280사이즈",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-11-26T16:00:51Z",
-   "url": "https://m.bunjang.co.kr/products/452745461",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -378,5 +367,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:20:37+09:00"
+ "collected_at": "2026-12-25T06:26:30+09:00"
 }

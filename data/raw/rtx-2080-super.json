@@ -5,27 +5,38 @@
   "RTX 2080 SUPER 8GB"
  ],
  "search_totals": {
-  "RTX 2080 SUPER": 16,
+  "RTX 2080 SUPER": 15,
   "RTX 2080 SUPER 8GB": 3
  },
- "fetched": 19,
- "unique": 16,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 18,
+ "unique": 15,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 325000,
-  "mean": 320193,
-  "p25": 292196,
+  "count": 8,
+  "count_before_iqr": 9,
+  "median": 330000,
+  "mean": 335241,
+  "p25": 320000,
   "p75": 350000,
-  "min": 230000,
+  "min": 292929,
   "max": 389000
  },
  "listings": [
+  {
+   "pid": 463476340,
+   "title": "MSI GeForce RTX 2080 SUPER Ventus XS OC(3060ti 급)",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T20:55:23Z",
+   "url": "https://m.bunjang.co.kr/products/463476340",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462290615,
    "title": "MSI RTX 2080 Super TRIO D6 8GB",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T00:50:39Z",
    "url": "https://m.bunjang.co.kr/products/462290615",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-23T00:43:00Z",
    "url": "https://m.bunjang.co.kr/products/459141080",
    "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463476340,
-   "title": "MSI GeForce RTX 2080 SUPER Ventus XS OC(3060ti 급)",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:48:31Z",
-   "url": "https://m.bunjang.co.kr/products/463476340",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -78,17 +78,6 @@
    "updated_at": "2026-12-21T09:26:52Z",
    "url": "https://m.bunjang.co.kr/products/374791422",
    "favorites": 22,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455816940,
-   "title": "msi Rtx 2080super",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T05:47:16Z",
-   "url": "https://m.bunjang.co.kr/products/455816940",
-   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -137,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:58:14+09:00"
+ "collected_at": "2026-12-25T05:57:13+09:00"
 }

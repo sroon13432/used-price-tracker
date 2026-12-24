@@ -5,27 +5,49 @@
   "고양이 자동 화장실"
  ],
  "search_totals": {
-  "자동 화장실": 34,
-  "고양이 자동 화장실": 22
+  "자동 화장실": 35,
+  "고양이 자동 화장실": 23
  },
- "fetched": 56,
- "unique": 34,
+ "fetched": 58,
+ "unique": 35,
  "kept": 13,
  "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 22,
  "stats": {
-  "count": 10,
+  "count": 11,
   "count_before_iqr": 12,
-  "median": 225000,
-  "mean": 244000,
-  "p25": 191250,
-  "p75": 317500,
+  "median": 250000,
+  "mean": 267273,
+  "p25": 200000,
+  "p75": 370000,
   "min": 95000,
-  "max": 400000
+  "max": 500000
  },
  "listings": [
+  {
+   "pid": 463442687,
+   "title": "코오롱 펫테토 캣링크 자동 화장실",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:25:29Z",
+   "url": "https://m.bunjang.co.kr/products/463442687",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451155159,
+   "title": "고양이 모래 자동화장실 및 급수기 세트",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:09:42Z",
+   "url": "https://m.bunjang.co.kr/products/451155159",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463676853,
    "title": "신품급 페테토 26년형 런칭할인 고양이 자동 화장실",
@@ -38,28 +60,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463442687,
-   "title": "코오롱 펫테토 캣링크 자동 화장실",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:39:55Z",
-   "url": "https://m.bunjang.co.kr/products/463442687",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451155159,
-   "title": "고양이 모래 자동화장실 및 급수기 세트",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:43:07Z",
-   "url": "https://m.bunjang.co.kr/products/451155159",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 461621574,
@@ -172,5 +172,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:29:33+09:00"
+ "collected_at": "2026-12-25T06:31:23+09:00"
 }

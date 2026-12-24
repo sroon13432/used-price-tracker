@@ -8,22 +8,33 @@
  },
  "fetched": 67,
  "unique": 66,
- "kept": 7,
- "used_for_stats": 5,
+ "kept": 8,
+ "used_for_stats": 6,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 58,
  "stats": {
-  "count": 5,
-  "median": 80000,
-  "mean": 105400,
-  "p25": 67000,
-  "p75": 200000,
-  "min": 67000,
-  "max": 200000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 75000,
+  "mean": 98667,
+  "p25": 66500,
+  "p75": 132500,
+  "min": 65000,
+  "max": 200000
  },
  "listings": [
+  {
+   "pid": 464031780,
+   "title": "애플 아이패드미니3 셀룰러 골드 64기가",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:21:22Z",
+   "url": "https://m.bunjang.co.kr/products/464031780",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458392743,
    "title": "아이패드 미니 3 셀룰러 미개봉",
@@ -75,7 +86,7 @@
   {
    "pid": 437396190,
    "title": "애플 아이패드 미니3 실버",
-   "price": 70000,
+   "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-10-04T22:57:07Z",
    "url": "https://m.bunjang.co.kr/products/437396190",
@@ -90,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-03T10:31:49Z",
    "url": "https://m.bunjang.co.kr/products/424990112",
-   "favorites": 19,
+   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -108,5 +119,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-24T06:38:27+09:00"
+ "collected_at": "2026-12-25T06:41:11+09:00"
 }

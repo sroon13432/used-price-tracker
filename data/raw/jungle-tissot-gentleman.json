@@ -5,27 +5,38 @@
   "티쏘 르로크 클래식"
  ],
  "search_totals": {
-  "티쏘 클래식": 27,
+  "티쏘 클래식": 25,
   "티쏘 르로크 클래식": 0
  },
- "fetched": 27,
- "unique": 27,
- "kept": 25,
- "used_for_stats": 22,
+ "fetched": 25,
+ "unique": 25,
+ "kept": 23,
+ "used_for_stats": 20,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 22,
-  "median": 190000,
-  "mean": 255619,
+  "count": 20,
+  "count_before_iqr": 20,
+  "median": 209999,
+  "mean": 280650,
   "p25": 150000,
-  "p75": 310000,
+  "p75": 365000,
   "min": 128000,
-  "max": 590000
+  "max": 630000
  },
  "listings": [
+  {
+   "pid": 445731746,
+   "title": "티쏘 T 클래식 티타늄 오토매틱 시계",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:18:01Z",
+   "url": "https://m.bunjang.co.kr/products/445731746",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 209749174,
    "title": "[새제품] 티쏘 T Classic 르로끌 쁘띠 세컨드 오토매틱 시계",
@@ -66,17 +77,6 @@
    "condition": "중고"
   },
   {
-   "pid": 449564222,
-   "title": "티쏘 크로노그래프 XL 클래식 로즈골드 쿼츠 시계 TISSOT",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T22:18:51Z",
-   "url": "https://m.bunjang.co.kr/products/449564222",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460682401,
    "title": "티쏘(TISSOT) 클래식 드림 여성용 메탈 시계 T033.210.11.013.00",
    "price": 150000,
@@ -95,17 +95,6 @@
    "updated_at": "2026-12-10T01:27:46Z",
    "url": "https://m.bunjang.co.kr/products/459143067",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445731746,
-   "title": "티쏘 T 클래식 티타늄 오토매틱 시계",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T01:24:20Z",
-   "url": "https://m.bunjang.co.kr/products/445731746",
-   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -178,24 +167,13 @@
    "condition": "중고"
   },
   {
-   "pid": 429391355,
-   "title": "267004035 티쏘 시계 클래식 발라드 III 오토매틱 T41.1",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-09-06T07:25:34Z",
-   "url": "https://m.bunjang.co.kr/products/429391355",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 428868964,
    "title": "티쏘 클래식 드림 여성 시계",
    "price": 128000,
    "status": "SELLING",
    "updated_at": "2026-09-05T02:32:04Z",
    "url": "https://m.bunjang.co.kr/products/428868964",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -315,5 +293,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:29:33+09:00"
+ "collected_at": "2026-12-25T06:31:23+09:00"
 }

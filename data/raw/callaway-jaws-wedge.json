@@ -5,27 +5,38 @@
   "캘러웨이 조스 웨지"
  ],
  "search_totals": {
-  "캘러웨이 조스": 9,
-  "캘러웨이 조스 웨지": 8
+  "캘러웨이 조스": 10,
+  "캘러웨이 조스 웨지": 9
  },
- "fetched": 17,
- "unique": 9,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 19,
+ "unique": 10,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
+  "count": 7,
+  "count_before_iqr": 8,
   "median": 100000,
-  "mean": 103333,
-  "p25": 95000,
+  "mean": 99286,
+  "p25": 80000,
   "p75": 120000,
-  "min": 80000,
+  "min": 75000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 464028063,
+   "title": "캘러웨이 조스 MD5 50도 S200 웨지, 001102",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:09:09Z",
+   "url": "https://m.bunjang.co.kr/products/464028063",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 430376605,
    "title": "캘러웨이 조스 맥대디5 S200 58도 웨지, 000897",
@@ -104,5 +115,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:11:44+09:00"
+ "collected_at": "2026-12-25T06:11:49+09:00"
 }

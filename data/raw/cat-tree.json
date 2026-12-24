@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 39,
+ "kept": 38,
  "used_for_stats": 34,
- "excluded_new": 5,
+ "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 81,
+ "dropped": 82,
  "stats": {
-  "count": 34,
+  "count": 33,
   "count_before_iqr": 34,
-  "median": 62500,
-  "mean": 114882,
+  "median": 60000,
+  "mean": 101970,
   "p25": 59000,
-  "p75": 170000,
+  "p75": 125000,
   "min": 50000,
-  "max": 300000
+  "max": 280000
  },
  "listings": [
+  {
+   "pid": 264244127,
+   "title": "(무료배송) 고양이 캣 타워 해먹 선인장 집사",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:43:41Z",
+   "url": "https://m.bunjang.co.kr/products/264244127",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 427713193,
    "title": "(거의 미사용) 멍냥이랑 캣타워",
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-23T05:45:42Z",
    "url": "https://m.bunjang.co.kr/products/462362979",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 45031366,
-   "title": "고양이 젤리에 매일 심쿵 캣타워 캣폴 고양이 놀이터",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T00:24:38Z",
-   "url": "https://m.bunjang.co.kr/products/45031366",
-   "favorites": 159,
    "tags": [],
    "condition": "중고"
   },
@@ -451,20 +451,7 @@
    "favorites": 8,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 395107645,
-   "title": "캣타워 미개봉",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-03-14T08:30:37Z",
-   "url": "https://m.bunjang.co.kr/products/395107645",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-24T06:16:11+09:00"
+ "collected_at": "2026-12-25T06:16:43+09:00"
 }

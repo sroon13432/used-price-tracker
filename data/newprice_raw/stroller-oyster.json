@@ -1,15 +1,15 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 670000,
+ "product": "오이스터 미니2 [색상선택]",
+ "malls": 16,
+ "kind": "가격비교 최저가",
  "query": "오이스터",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%98%A4%EC%9D%B4%EC%8A%A4%ED%84%B0"
  ],
- "product_url": null,
- "note": "새제품 최저가가 중고 중앙값(356,500원)의 70% 미만 — 다른 모델·사이즈로 보고 제외 이상치 10건 제외 일치 23건/중앙값 275,420원",
- "checked_at": "2026-12-24T07:30:58+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/141824001",
+ "note": "이상치 11건 제외 일치 24건/중앙값 686,000원",
+ "checked_at": "2026-12-25T07:34:47+09:00",
  "candidates": [
   {
    "name": "루전 오이스터 블루 구오메 원형접시 소 16.5",
@@ -26,15 +26,8 @@
    "url": "https://mobile.enuri.com/catalog/30535852"
   },
   {
-   "name": "팀버랜드 남성 오이스터 리버 폴로 셔츠 블랙_TB0A24H2X651",
-   "price": 29020,
-   "offers": 40,
-   "sku": "135806384",
-   "url": "https://mobile.enuri.com/catalog/135806384"
-  },
-  {
    "name": "잔스포츠 슈퍼브레이크 플러스 랩탑_JS0A85VZ88T [오이스터 머쉬룸]",
-   "price": 60750,
+   "price": 58180,
    "offers": 5,
    "sku": "137762625",
    "url": "https://mobile.enuri.com/catalog/137762625"
@@ -94,6 +87,13 @@
    "offers": 1,
    "sku": "143101401",
    "url": "https://mobile.enuri.com/catalog/143101401"
+  },
+  {
+   "name": "오이스터 미니2 [색상선택]",
+   "price": 670000,
+   "offers": 16,
+   "sku": "141824001",
+   "url": "https://mobile.enuri.com/catalog/141824001"
   }
  ]
 }

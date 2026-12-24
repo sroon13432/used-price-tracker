@@ -1,15 +1,15 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 1078800,
+ "product": "해밀턴 재즈마스터 시계_H32565735",
+ "malls": 2,
+ "kind": "가격비교 최저가",
  "query": "해밀턴 재즈마스터",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%ED%95%B4%EB%B0%80%ED%84%B4%20%EC%9E%AC%EC%A6%88%EB%A7%88%EC%8A%A4%ED%84%B0"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 36건/중앙값 1,437,125원",
- "checked_at": "2026-12-24T07:48:47+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/9150434",
+ "note": "이상치 6건 제외 일치 36건/중앙값 1,402,520원",
+ "checked_at": "2026-12-25T07:44:33+09:00",
  "candidates": [
   {
    "name": "해밀턴 재즈마스터 시계_H32451581",
@@ -40,6 +40,13 @@
    "url": "https://mobile.enuri.com/catalog/29853722"
   },
   {
+   "name": "해밀턴 재즈마스터 시계_H42535140",
+   "price": 825210,
+   "offers": 2,
+   "sku": "51591785",
+   "url": "https://mobile.enuri.com/catalog/51591785"
+  },
+  {
    "name": "해밀턴 재즈마스터 시계_H42615153",
    "price": 948700,
    "offers": 1,
@@ -47,32 +54,25 @@
    "url": "https://mobile.enuri.com/catalog/11264908"
   },
   {
-   "name": "해밀턴 재즈마스터 가죽시계_H42525551",
-   "price": 1023110,
-   "offers": 1,
-   "sku": "23768167",
-   "url": "https://mobile.enuri.com/catalog/23768167"
-  },
-  {
    "name": "해밀턴 재즈마스터 시계_H32565735",
-   "price": 1067200,
+   "price": 1078800,
    "offers": 2,
    "sku": "9150434",
    "url": "https://mobile.enuri.com/catalog/9150434"
   },
   {
-   "name": "해밀턴 재즈마스터 씬라인 가죽시계_H38525541",
-   "price": 1095660,
-   "offers": 1,
-   "sku": "29853716",
-   "url": "https://mobile.enuri.com/catalog/29853716"
-  },
-  {
    "name": "해밀턴 재즈마스터 오픈하트 시계_H32565121",
-   "price": 1138090,
+   "price": 1146590,
    "offers": 4,
    "sku": "33799111",
    "url": "https://mobile.enuri.com/catalog/33799111"
+  },
+  {
+   "name": "해밀턴 재즈마스터 가죽시계_H42525551",
+   "price": 1149560,
+   "offers": 1,
+   "sku": "23768167",
+   "url": "https://mobile.enuri.com/catalog/23768167"
   },
   {
    "name": "해밀턴 재즈마스터 H32705551",
@@ -83,7 +83,7 @@
   },
   {
    "name": "해밀턴 남성 재즈마스터 오픈하트_H32675151",
-   "price": 1248340,
+   "price": 1248330,
    "offers": 163,
    "sku": "137577493",
    "url": "https://mobile.enuri.com/catalog/137577493"

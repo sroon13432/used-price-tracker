@@ -5,27 +5,40 @@
   "라이젠 9600X"
  ],
  "search_totals": {
-  "9600X": 342,
-  "라이젠 9600X": 70
+  "9600X": 340,
+  "라이젠 9600X": 68
  },
- "fetched": 190,
- "unique": 148,
- "kept": 22,
- "used_for_stats": 12,
+ "fetched": 188,
+ "unique": 145,
+ "kept": 21,
+ "used_for_stats": 11,
  "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 126,
+ "dropped": 124,
  "stats": {
   "count": 11,
-  "count_before_iqr": 12,
+  "count_before_iqr": 11,
   "median": 200000,
-  "mean": 202455,
-  "p25": 190000,
-  "p75": 220000,
-  "min": 165000,
-  "max": 250000
+  "mean": 213818,
+  "p25": 191000,
+  "p75": 231000,
+  "min": 170000,
+  "max": 290000
  },
  "listings": [
+  {
+   "pid": 296357368,
+   "title": "AMD 라이젠5 6세대 9600X 미개봉 새제품 팝니다.",
+   "price": 245000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T22:24:52Z",
+   "url": "https://m.bunjang.co.kr/products/296357368",
+   "favorites": 58,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 452764100,
    "title": "AMD Ryzen 라이젠5 9600X CPU",
@@ -33,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T18:15:44Z",
    "url": "https://m.bunjang.co.kr/products/452764100",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T06:16:57Z",
    "url": "https://m.bunjang.co.kr/products/462180293",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +92,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T02:27:25Z",
    "url": "https://m.bunjang.co.kr/products/450238308",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
@@ -93,30 +106,6 @@
    "updated_at": "2026-12-17T23:53:53Z",
    "url": "https://m.bunjang.co.kr/products/128491206",
    "favorites": 30,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 296357368,
-   "title": "AMD 라이젠5 6세대 9600X 미개봉 새제품 팝니다.",
-   "price": 245000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T23:13:52Z",
-   "url": "https://m.bunjang.co.kr/products/296357368",
-   "favorites": 58,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459959826,
-   "title": "라이젠5 9600 x아님",
-   "price": 165000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T11:54:00Z",
-   "url": "https://m.bunjang.co.kr/products/459959826",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -167,7 +156,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-18T14:39:33Z",
    "url": "https://m.bunjang.co.kr/products/450372914",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -191,7 +180,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T12:34:46Z",
    "url": "https://m.bunjang.co.kr/products/448333704",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -294,5 +283,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:44:52+09:00"
+ "collected_at": "2026-12-25T05:42:32+09:00"
 }

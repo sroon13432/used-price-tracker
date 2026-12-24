@@ -5,27 +5,38 @@
   "슈어 SM7B 마이크"
  ],
  "search_totals": {
-  "슈어 SM7B": 10,
-  "슈어 SM7B 마이크": 7
+  "슈어 SM7B": 11,
+  "슈어 SM7B 마이크": 8
  },
- "fetched": 17,
- "unique": 10,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 19,
+ "unique": 11,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 8,
-  "median": 500000,
-  "mean": 527143,
+  "count": 8,
+  "count_before_iqr": 9,
+  "median": 525000,
+  "mean": 536250,
   "p25": 500000,
-  "p75": 590000,
+  "p75": 597500,
   "min": 450000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 464003918,
+   "title": "슈어 SM7B 다이나믹 마이크",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:39:17Z",
+   "url": "https://m.bunjang.co.kr/products/464003918",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 391635973,
    "title": "Sm7b 슈어 마이크 풀박",
@@ -82,7 +93,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T06:29:04Z",
    "url": "https://m.bunjang.co.kr/products/455764765",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -93,7 +104,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-21T15:46:25Z",
    "url": "https://m.bunjang.co.kr/products/451151369",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -122,5 +133,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:16:11+09:00"
+ "collected_at": "2026-12-25T06:16:43+09:00"
 }

@@ -12,30 +12,41 @@
  },
  "fetched": 61,
  "unique": 21,
- "kept": 13,
- "used_for_stats": 13,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 8,
+ "dropped": 9,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 350000,
-  "mean": 336769,
-  "p25": 230000,
-  "p75": 415000,
-  "min": 128000,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 375000,
+  "mean": 334417,
+  "p25": 213750,
+  "p75": 422500,
+  "min": 118000,
   "max": 480000
  },
  "listings": [
   {
-   "pid": 463594088,
-   "title": "나인봇 맥스 G30 2세대 전동 킥보드(주행거리 100km미만)",
-   "price": 350000,
+   "pid": 448435136,
+   "title": "세그웨이 나인봇 킥스쿠터 맥스 G30P 킥보드",
+   "price": 255000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T15:29:20Z",
-   "url": "https://m.bunjang.co.kr/products/463594088",
-   "favorites": 2,
+   "updated_at": "2026-12-24T15:06:32Z",
+   "url": "https://m.bunjang.co.kr/products/448435136",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463067335,
+   "title": "나인봇 맥스 g30l 전동킥보드  타이어 교체 필요.싸게팜",
+   "price": 118000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:32:28Z",
+   "url": "https://m.bunjang.co.kr/products/463067335",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -46,29 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T07:40:08Z",
    "url": "https://m.bunjang.co.kr/products/462794270",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448435136,
-   "title": "세그웨이 나인봇 킥스쿠터 맥스 G30P 킥보드",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:18:36Z",
-   "url": "https://m.bunjang.co.kr/products/448435136",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463067335,
-   "title": "나인봇 맥스 g30l 전동킥보드  타이어 교체 필요.싸게팜",
-   "price": 128000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T22:17:19Z",
-   "url": "https://m.bunjang.co.kr/products/463067335",
-   "favorites": 0,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -172,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:53:47+09:00"
+ "collected_at": "2026-12-25T05:52:20+09:00"
 }

@@ -6,28 +6,39 @@
   "yamaha f310"
  ],
  "search_totals": {
-  "야마하 F310": 2,
-  "F310 통기타": 1,
-  "yamaha f310": 2
+  "야마하 F310": 3,
+  "F310 통기타": 2,
+  "yamaha f310": 3
  },
- "fetched": 5,
- "unique": 2,
- "kept": 2,
- "used_for_stats": 1,
+ "fetched": 8,
+ "unique": 3,
+ "kept": 3,
+ "used_for_stats": 2,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 1,
-  "median": 130000,
-  "mean": 130000,
+  "count": 2,
+  "median": 132500,
+  "mean": 132500,
   "p25": 130000,
-  "p75": 130000,
+  "p75": 135000,
   "min": 130000,
-  "max": 130000,
+  "max": 135000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464006992,
+   "title": "야마하 f310 통기타",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:58:49Z",
+   "url": "https://m.bunjang.co.kr/products/464006992",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463476920,
    "title": "야마하 F310 어쿠스틱 기타 판매합니다",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T08:50:42Z",
    "url": "https://m.bunjang.co.kr/products/463476920",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -53,5 +64,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-24T05:53:47+09:00"
+ "collected_at": "2026-12-25T05:52:20+09:00"
 }

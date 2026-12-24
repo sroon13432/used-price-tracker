@@ -10,33 +10,22 @@
  },
  "fetched": 31,
  "unique": 17,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 12,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 154785,
-  "mean": 144928,
-  "p25": 130000,
+  "count": 5,
+  "median": 150000,
+  "mean": 141914,
+  "p25": 100000,
   "p75": 160000,
   "min": 100000,
-  "max": 160000
+  "max": 160000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 463852248,
-   "title": "알파스캔 AOC 27인치 QHD 180Hz 게이밍 모니터 (Q27G4F / 무결점)",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:11:50Z",
-   "url": "https://m.bunjang.co.kr/products/463852248",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 458823598,
    "title": "AOC 27G2 게이밍 모니터",
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:58:14+09:00"
+ "collected_at": "2026-12-25T06:02:06+09:00"
 }

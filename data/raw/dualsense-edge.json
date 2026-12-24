@@ -5,24 +5,24 @@
   "플레이스테이션 듀얼센스 엣지"
  ],
  "search_totals": {
-  "듀얼센스 엣지": 25,
-  "플레이스테이션 듀얼센스 엣지": 1
+  "듀얼센스 엣지": 26,
+  "플레이스테이션 듀얼센스 엣지": 2
  },
- "fetched": 26,
- "unique": 25,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 28,
+ "unique": 26,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 23,
  "stats": {
-  "count": 2,
-  "median": 155000,
-  "mean": 155000,
+  "count": 3,
+  "median": 200000,
+  "mean": 183333,
   "p25": 110000,
-  "p75": 200000,
+  "p75": 240000,
   "min": 110000,
-  "max": 200000,
+  "max": 240000,
   "small_sample": true
  },
  "listings": [
@@ -38,6 +38,17 @@
    "condition": "중고"
   },
   {
+   "pid": 454317259,
+   "title": "플스5 PS5 듀얼센스 엣지 무선 컨트롤러 팝니다",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T16:02:56Z",
+   "url": "https://m.bunjang.co.kr/products/454317259",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 443280114,
    "title": "듀얼센스 엣지 한달전구매",
    "price": 200000,
@@ -49,5 +60,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:02:42+09:00"
+ "collected_at": "2026-12-25T06:02:06+09:00"
 }

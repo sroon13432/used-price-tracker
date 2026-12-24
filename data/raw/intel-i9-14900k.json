@@ -7,27 +7,38 @@
  ],
  "search_totals": {
   "14900K": 186,
-  "i9 14900K": 71,
-  "인텔 14900K": 165
+  "i9 14900K": 72,
+  "인텔 14900K": 166
  },
- "fetched": 311,
- "unique": 171,
- "kept": 7,
- "used_for_stats": 5,
+ "fetched": 312,
+ "unique": 170,
+ "kept": 8,
+ "used_for_stats": 6,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 164,
+ "dropped": 162,
  "stats": {
-  "count": 5,
-  "median": 720000,
-  "mean": 732000,
-  "p25": 600000,
-  "p75": 830000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 715000,
+  "mean": 716667,
+  "p25": 630000,
+  "p75": 807500,
   "min": 600000,
-  "max": 830000,
-  "small_sample": true
+  "max": 830000
  },
  "listings": [
+  {
+   "pid": 464012682,
+   "title": "인텔 i9-14900K CPU 14세대 Asus prime pZ790",
+   "price": 640000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:12:10Z",
+   "url": "https://m.bunjang.co.kr/products/464012682",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461542476,
    "title": "i9-14900KF 정품 + MSI Z790 엣지 TI 맥스 + 잘만 800W 골드 + 잘만 2열 수냉 일괄 판매",
@@ -110,5 +121,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:35:52+09:00"
+ "collected_at": "2026-12-25T05:33:02+09:00"
 }

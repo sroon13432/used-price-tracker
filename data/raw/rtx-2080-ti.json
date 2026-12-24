@@ -7,8 +7,8 @@
  ],
  "search_totals": {
   "RTX 2080 Ti": 20,
-  "2080ti": 33,
-  "지포스 2080 Ti": 7
+  "2080ti": 32,
+  "지포스 2080 Ti": 8
  },
  "fetched": 60,
  "unique": 42,
@@ -20,33 +20,44 @@
  "stats": {
   "count": 10,
   "count_before_iqr": 10,
-  "median": 367500,
-  "mean": 368109,
-  "p25": 338250,
+  "median": 387045,
+  "mean": 376109,
+  "p25": 330750,
   "p75": 402000,
   "min": 310000,
-  "max": 402000
+  "max": 450000
  },
  "listings": [
   {
-   "pid": 463807106,
-   "title": "부산 RTX 2080 Ti 11GB 갤럭시 팝니다.",
-   "price": 360000,
+   "pid": 458954027,
+   "title": "조텍 RTX 2080 Ti 11GB 그래픽카드",
+   "price": 375000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T11:52:44Z",
-   "url": "https://m.bunjang.co.kr/products/463807106",
-   "favorites": 0,
+   "updated_at": "2026-12-24T11:11:26Z",
+   "url": "https://m.bunjang.co.kr/products/458954027",
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 461615193,
-   "title": "rtx2080ti팝니다 당근거래시32",
-   "price": 341000,
+   "title": "rtx2080ti팝니다 당근택배 안전거래시31",
+   "price": 331000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T04:23:51Z",
+   "updated_at": "2026-12-24T08:34:55Z",
    "url": "https://m.bunjang.co.kr/products/461615193",
-   "favorites": 8,
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463943094,
+   "title": "GIGABYTE 지포스 RTX 2080 Ti GAMING D6 11GB",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:00:24Z",
+   "url": "https://m.bunjang.co.kr/products/463943094",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -84,24 +95,13 @@
    "condition": "중고"
   },
   {
-   "pid": 458954027,
-   "title": "조텍 RTX 2080 Ti 11GB 그래픽카드",
-   "price": 375000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:44:22Z",
-   "url": "https://m.bunjang.co.kr/products/458954027",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451558999,
    "title": "갤럭시 GALAX 지포스 RTX 2080 Ti SG V2 D6 11GB",
    "price": 310000,
    "status": "SELLING",
    "updated_at": "2026-12-12T23:59:29Z",
    "url": "https://m.bunjang.co.kr/products/451558999",
-   "favorites": 19,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -112,7 +112,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T17:26:16Z",
    "url": "https://m.bunjang.co.kr/products/457146785",
-   "favorites": 14,
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -139,5 +139,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:44:52+09:00"
+ "collected_at": "2026-12-25T05:42:32+09:00"
 }

@@ -5,27 +5,60 @@
   "복싱 샌드백"
  ],
  "search_totals": {
-  "샌드백": 112,
-  "복싱 샌드백": 38
+  "샌드백": 114,
+  "복싱 샌드백": 39
  },
- "fetched": 150,
- "unique": 110,
- "kept": 50,
- "used_for_stats": 50,
+ "fetched": 153,
+ "unique": 112,
+ "kept": 51,
+ "used_for_stats": 51,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 60,
+ "dropped": 61,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 50,
+  "count": 45,
+  "count_before_iqr": 51,
   "median": 50000,
-  "mean": 59614,
+  "mean": 59844,
   "p25": 45000,
-  "p75": 68750,
+  "p75": 70000,
   "min": 40000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 456304151,
+   "title": "펀치코어 샌드백",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T14:51:49Z",
+   "url": "https://m.bunjang.co.kr/products/456304151",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459174728,
+   "title": "이주미 문달 에코백 샌드백",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:52:10Z",
+   "url": "https://m.bunjang.co.kr/products/459174728",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463925051,
+   "title": "링사이드 복싱 샌드백 블랙",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:07:02Z",
+   "url": "https://m.bunjang.co.kr/products/463925051",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456616376,
    "title": "AIBEIJIAN 샌드백 X R6 170 블랙",
@@ -38,17 +71,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459174728,
-   "title": "이주미 문달 에코백 샌드백",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:24:28Z",
-   "url": "https://m.bunjang.co.kr/products/459174728",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463395392,
    "title": "타이어 샌드백 4단",
    "price": 50000,
@@ -56,17 +78,6 @@
    "updated_at": "2026-12-22T03:17:39Z",
    "url": "https://m.bunjang.co.kr/products/463395392",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456304151,
-   "title": "펀치코어 샌드백",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:23:53Z",
-   "url": "https://m.bunjang.co.kr/products/456304151",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -579,5 +590,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:29:33+09:00"
+ "collected_at": "2026-12-25T06:31:23+09:00"
 }

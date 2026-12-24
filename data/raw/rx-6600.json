@@ -6,47 +6,69 @@
   "라데온 6600"
  ],
  "search_totals": {
-  "RX 6600": 59,
-  "6600 그래픽카드": 4,
-  "라데온 6600": 8
+  "RX 6600": 62,
+  "6600 그래픽카드": 7,
+  "라데온 6600": 9
  },
- "fetched": 71,
- "unique": 61,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 78,
+ "unique": 64,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 55,
+ "dropped": 56,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 8,
+  "count_before_iqr": 8,
   "median": 270000,
-  "mean": 270000,
-  "p25": 253750,
-  "p75": 293750,
+  "mean": 266250,
+  "p25": 255000,
+  "p75": 282500,
   "min": 220000,
-  "max": 305000
+  "max": 290000
  },
  "listings": [
   {
+   "pid": 464085311,
+   "title": "ASRock rx6600 (25년 1월)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:47:38Z",
+   "url": "https://m.bunjang.co.kr/products/464085311",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461892594,
    "title": "ASUS 그래픽카드 DUAL RX6600 8G V2",
-   "price": 305000,
+   "price": 285000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T16:18:56Z",
+   "updated_at": "2026-12-24T09:33:17Z",
    "url": "https://m.bunjang.co.kr/products/461892594",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 462115036,
-   "title": "MSI 라데온 RX 6600 MECH 2X D6 8GB",
-   "price": 265000,
+   "pid": 464041270,
+   "title": "ASRock 라데온 RX6600 8GB 팔아여",
+   "price": 270000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T01:07:33Z",
-   "url": "https://m.bunjang.co.kr/products/462115036",
-   "favorites": 6,
+   "updated_at": "2026-12-24T08:57:04Z",
+   "url": "https://m.bunjang.co.kr/products/464041270",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463952104,
+   "title": "ASUS rx6600 8G 듀얼 그래픽카드",
+   "price": 275000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:48:53Z",
+   "url": "https://m.bunjang.co.kr/products/463952104",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -98,5 +120,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:35:52+09:00"
+ "collected_at": "2026-12-25T05:33:02+09:00"
 }

@@ -6,26 +6,794 @@
  ],
  "search_totals": {
   "프레데터": 2358,
-  "아디다스 프레데터 축구화": 733
+  "아디다스 프레데터 축구화": 738
  },
  "fetched": 240,
- "unique": 211,
- "kept": 132,
- "used_for_stats": 121,
- "excluded_new": 11,
+ "unique": 220,
+ "kept": 137,
+ "used_for_stats": 123,
+ "excluded_new": 14,
  "excluded_variant": 0,
- "dropped": 79,
+ "dropped": 83,
  "stats": {
-  "count": 121,
-  "count_before_iqr": 121,
-  "median": 100000,
-  "mean": 107206,
-  "p25": 65000,
-  "p75": 142500,
+  "count": 123,
+  "count_before_iqr": 123,
+  "median": 109000,
+  "mean": 112284,
+  "p25": 70000,
+  "p75": 150000,
   "min": 40000,
   "max": 250000
  },
  "listings": [
+  {
+   "pid": 441396588,
+   "title": "아디다스 프레데터 엘리트 ft 2g3g ag 275(교신 ㄱㄴ)",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T16:26:09Z",
+   "url": "https://m.bunjang.co.kr/products/441396588",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463835682,
+   "title": "일괄 히야토이즈 1/18 에일리언 - 에그 페이스허거 프레데터 핫토이 피규어",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:28:21Z",
+   "url": "https://m.bunjang.co.kr/products/463835682",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437585368,
+   "title": "아디다스 프레데터 풋살화 팝니다",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:13:12Z",
+   "url": "https://m.bunjang.co.kr/products/437585368",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459281867,
+   "title": "아디다스 프레데터25 엘리트 ft ag 260mm 글로리팩",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:12:42Z",
+   "url": "https://m.bunjang.co.kr/products/459281867",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460661736,
+   "title": "프레데터 리셀존 한정판",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:07:46Z",
+   "url": "https://m.bunjang.co.kr/products/460661736",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461739601,
+   "title": "아디다스 프레데터 26 LL 엘리트 AG",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T13:47:11Z",
+   "url": "https://m.bunjang.co.kr/products/461739601",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 341467785,
+   "title": "아디다스 프레데터 엘리트 ft year of the snake",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T13:38:04Z",
+   "url": "https://m.bunjang.co.kr/products/341467785",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 279148406,
+   "title": "(260)아디다스 프레데터 앱솔루트2006 베컴 지단",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:59:11Z",
+   "url": "https://m.bunjang.co.kr/products/279148406",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383635068,
+   "title": "아디다스 프레데터 축구화 [285]",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:46:27Z",
+   "url": "https://m.bunjang.co.kr/products/383635068",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 326621419,
+   "title": "아디다스 프레데터 FG 최상급 축구화 새상품 (월드컵 에디션)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:43:28Z",
+   "url": "https://m.bunjang.co.kr/products/326621419",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462475556,
+   "title": "아디다스 프레데터 엘리트 FT FG",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:42:59Z",
+   "url": "https://m.bunjang.co.kr/products/462475556",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 300353782,
+   "title": "아디다스 프레데터 에큐러시+ FG 245 (신품급)",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:42:57Z",
+   "url": "https://m.bunjang.co.kr/products/300353782",
+   "favorites": 29,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 435535852,
+   "title": "아디다스 프레데터 fg 축구화 280",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:29:24Z",
+   "url": "https://m.bunjang.co.kr/products/435535852",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450180708,
+   "title": "새제품,10호)프레데터 프로 골키퍼 장갑 아디다스",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:25:14Z",
+   "url": "https://m.bunjang.co.kr/products/450180708",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 441949738,
+   "title": "(새상품) 아디다스 프레데터 리그 TF 축구화",
+   "price": 52000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:16:14Z",
+   "url": "https://m.bunjang.co.kr/products/441949738",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 385780863,
+   "title": "[타임세일]아디다스 프레데터 엘리트 FT FG Immortal DNA팩",
+   "price": 179000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:12:18Z",
+   "url": "https://m.bunjang.co.kr/products/385780863",
+   "favorites": 29,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441401772,
+   "title": "[260mm] 아디다스 프레데터 엘리트 FG 축구화(김민재 컬러)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:24:00Z",
+   "url": "https://m.bunjang.co.kr/products/441401772",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436074430,
+   "title": "아디다스 프레데터 프리스타일 인도어 245",
+   "price": 47000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:14:07Z",
+   "url": "https://m.bunjang.co.kr/products/436074430",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436073493,
+   "title": "아디다스 프레데터 리그 폴드오버 텅 FG 245",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:14:07Z",
+   "url": "https://m.bunjang.co.kr/products/436073493",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461927879,
+   "title": "(새상품) 아디다스 축구화 프레데터 25 엘리트 LL 245mm",
+   "price": 89580,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T09:25:01Z",
+   "url": "https://m.bunjang.co.kr/products/461927879",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 457350865,
+   "title": "아드다스 프레데터 엘리트 풋살화",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T09:24:31Z",
+   "url": "https://m.bunjang.co.kr/products/457350865",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461665170,
+   "title": "아디다스 프레데터 레이스리스 엘리트 축구화",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T09:17:00Z",
+   "url": "https://m.bunjang.co.kr/products/461665170",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422145798,
+   "title": "프레데터 20+ 뮤테이터 245사이즈",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T09:12:48Z",
+   "url": "https://m.bunjang.co.kr/products/422145798",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 403392273,
+   "title": "[255]아디다스 프레데터 tf",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:29:59Z",
+   "url": "https://m.bunjang.co.kr/products/403392273",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422781102,
+   "title": "(265) 아디다스 프레데터 18.1 부스트 운동화",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:20:27Z",
+   "url": "https://m.bunjang.co.kr/products/422781102",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400904894,
+   "title": "아디다스 프레데터 아디파워 FG 검빨 270",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:10:52Z",
+   "url": "https://m.bunjang.co.kr/products/400904894",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437052212,
+   "title": "아디다스 프레데터 인스팅트 FG 260",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:10:52Z",
+   "url": "https://m.bunjang.co.kr/products/437052212",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 397632698,
+   "title": "[새제품] 아디다스 프레데터 엣지.1 FG 265",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:10:52Z",
+   "url": "https://m.bunjang.co.kr/products/397632698",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 399060941,
+   "title": "아디다스 프레데터 18.1 FG 검빨 265",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:10:52Z",
+   "url": "https://m.bunjang.co.kr/products/399060941",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462294500,
+   "title": "아디다스 프레데터 리걸 TF 축구화 275mm",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:05:10Z",
+   "url": "https://m.bunjang.co.kr/products/462294500",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447434947,
+   "title": "아디다스 프레데터 엘리트 ft hg/ag 월드컵팩 핑크색 260",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:35:32Z",
+   "url": "https://m.bunjang.co.kr/products/447434947",
+   "favorites": 29,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439862835,
+   "title": "[희귀/소장용] 아디다스 프레데터 앱솔루트 DB 베컴 SG 250 (최상급)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:16:07Z",
+   "url": "https://m.bunjang.co.kr/products/439862835",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 332761541,
+   "title": "아디다스 프레데터 인스팅트 LZ FG M17643 엘리트 레드",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:09:21Z",
+   "url": "https://m.bunjang.co.kr/products/332761541",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427575088,
+   "title": "[255] 아디다스 프레데터 엘리트 FT FG 솔라 레드 코어 블랙",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:01:36Z",
+   "url": "https://m.bunjang.co.kr/products/427575088",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454207477,
+   "title": "아디다스 프레데터 벨링엄 시그니처 fg",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:52:20Z",
+   "url": "https://m.bunjang.co.kr/products/454207477",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443832477,
+   "title": "(9호) 아디다스 프레데터 프로 하이브리드 골키퍼장갑",
+   "price": 98000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:20:27Z",
+   "url": "https://m.bunjang.co.kr/products/443832477",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461619625,
+   "title": "아디다스 프레데터 275 Fg축구화",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:04:04Z",
+   "url": "https://m.bunjang.co.kr/products/461619625",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463990880,
+   "title": "아디다스 프레데터26 엘리트 fg",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:52:58Z",
+   "url": "https://m.bunjang.co.kr/products/463990880",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457734299,
+   "title": "아디다스 프레데터 엘리트 FT HG/AG 재팬 270mm",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:26:38Z",
+   "url": "https://m.bunjang.co.kr/products/457734299",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463581469,
+   "title": "아디다스 프레데터 엘리트 FG 265",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:23:59Z",
+   "url": "https://m.bunjang.co.kr/products/463581469",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463580611,
+   "title": "아디다스 프레데터 엘리트 FG 265",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:23:54Z",
+   "url": "https://m.bunjang.co.kr/products/463580611",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 334122039,
+   "title": "프레데터 축구화 260 팝니당",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:20:20Z",
+   "url": "https://m.bunjang.co.kr/products/334122039",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463982010,
+   "title": "아디다스 프레데터 뮤테이터 20.1 AG",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:14:38Z",
+   "url": "https://m.bunjang.co.kr/products/463982010",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446706022,
+   "title": "[타임세일]아디다스 프레데터 엘리트 FT AG Chaos & Control팩 250 255 260",
+   "price": 249000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:09:46Z",
+   "url": "https://m.bunjang.co.kr/products/446706022",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 378785650,
+   "title": "아디다스 프레데터 클라이마쿨 긴팔 티셔츠 회색",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:03:11Z",
+   "url": "https://m.bunjang.co.kr/products/378785650",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 352815884,
+   "title": "(새상품) 아디다스 프레데터 러셀존 TRX HG [255] 축구화",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:01:41Z",
+   "url": "https://m.bunjang.co.kr/products/352815884",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 430730347,
+   "title": "아디다스 프레데터25 엘리트 AG",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:53:56Z",
+   "url": "https://m.bunjang.co.kr/products/430730347",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404914242,
+   "title": "아디다스 프레데터 엘리트 FG 새상품 팝니다",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:48:02Z",
+   "url": "https://m.bunjang.co.kr/products/404914242",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 404914559,
+   "title": "아디다스 프레데터 엘리트 LL fg  새상품 팝니다",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:45:22Z",
+   "url": "https://m.bunjang.co.kr/products/404914559",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 439663359,
+   "title": "아디다스 프레데터 GL 프로모 골키퍼장갑 선수지급용(판매용X)팝니다",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:44:48Z",
+   "url": "https://m.bunjang.co.kr/products/439663359",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 326336942,
+   "title": "아디다스 프레데터 PRO GL 하이브리드 2.0  골키퍼장갑 팝니다",
+   "price": 119000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:44:45Z",
+   "url": "https://m.bunjang.co.kr/products/326336942",
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459616991,
+   "title": "아디다스 프레데터 GL 프로 프로모(선수지급용) 골키퍼장갑",
+   "price": 169000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:44:42Z",
+   "url": "https://m.bunjang.co.kr/products/459616991",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436527592,
+   "title": "아디다스 프레데터 GL 프로 골키퍼장갑 새상품 팝니다",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:44:38Z",
+   "url": "https://m.bunjang.co.kr/products/436527592",
+   "favorites": 23,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 433639533,
+   "title": "아디다스 프레데터 살라 스니커즈 280",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:41:51Z",
+   "url": "https://m.bunjang.co.kr/products/433639533",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 426496222,
+   "title": "아디다스 프레데터 축구화 275",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:30:29Z",
+   "url": "https://m.bunjang.co.kr/products/426496222",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455742167,
+   "title": "아디다스 프레데터 리그 tf 255",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:28:50Z",
+   "url": "https://m.bunjang.co.kr/products/455742167",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 190132199,
+   "title": "아디다스 프레데터 엑셀레이터(250에서260으로)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:18:41Z",
+   "url": "https://m.bunjang.co.kr/products/190132199",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443558100,
+   "title": "아디다스 프레데터 ag축구화 포함 파우",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:51:24Z",
+   "url": "https://m.bunjang.co.kr/products/443558100",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457496667,
+   "title": "아디다스 프레데터 26 엘리트 ft ag",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:59:55Z",
+   "url": "https://m.bunjang.co.kr/products/457496667",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463947544,
+   "title": "아디다스 프레데터 엘리트 텅",
+   "price": 109000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:25:34Z",
+   "url": "https://m.bunjang.co.kr/products/463947544",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 384351742,
+   "title": "아디다스 프레데터 프릭 275",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:38:25Z",
+   "url": "https://m.bunjang.co.kr/products/384351742",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383734891,
+   "title": "아디다스 프레데터 FT 270",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:38:22Z",
+   "url": "https://m.bunjang.co.kr/products/383734891",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422995237,
+   "title": "최상급 아디다스 프레데터 인스팅트 FG WC [250] 축구화",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:34:42Z",
+   "url": "https://m.bunjang.co.kr/products/422995237",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461070625,
+   "title": "아디다스 프레데터 엘리트 fg",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T23:46:37Z",
+   "url": "https://m.bunjang.co.kr/products/461070625",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 330104740,
+   "title": "키스 아디다스 프레데터 2002 IC [265 사이즈 판매] kith",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T23:34:44Z",
+   "url": "https://m.bunjang.co.kr/products/330104740",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451854885,
+   "title": "아디다스 프레데터 엘리트 LL AG 255 (최상급 모델)",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T23:16:06Z",
+   "url": "https://m.bunjang.co.kr/products/451854885",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449299589,
+   "title": "아디다스 프레데터 엘리트 fg 275",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T23:09:42Z",
+   "url": "https://m.bunjang.co.kr/products/449299589",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422902867,
+   "title": "265 아디다스 프레데터 메가라이드 클라우드 화이트 코어 블랙",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T23:01:54Z",
+   "url": "https://m.bunjang.co.kr/products/422902867",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463899924,
    "title": "아디다스 프레데터 tf 프로 255",
@@ -40,67 +808,10 @@
   {
    "pid": 463887541,
    "title": "아디다스 프레데터26 fg 260",
-   "price": 130000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-12-23T16:33:17Z",
    "url": "https://m.bunjang.co.kr/products/463887541",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 274057397,
-   "title": "프레데터 엘리트 FT FG 260판매",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T16:29:32Z",
-   "url": "https://m.bunjang.co.kr/products/274057397",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459281867,
-   "title": "아디다스 프레데터25 엘리트 ft ag 260mm 글로리팩",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T15:56:02Z",
-   "url": "https://m.bunjang.co.kr/products/459281867",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438455381,
-   "title": "아디다스 프레데터 ag 255",
-   "price": 177000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T15:30:18Z",
-   "url": "https://m.bunjang.co.kr/products/438455381",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463555845,
-   "title": "(미개봉) 에이서 프레데터 GM7000-1TB   m.2  NvmeSSD 팝니다.",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T15:25:30Z",
-   "url": "https://m.bunjang.co.kr/products/463555845",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463150498,
-   "title": "아디다스 프레데터 엘리트 ag",
-   "price": 108000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T15:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/463150498",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -116,50 +827,6 @@
    "tags": [
     "직거래"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 463849068,
-   "title": "아디다스 프레데터 엘리트 폴드오버 텅 FG 클라우드 화이트 루시드 핑크",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:02:28Z",
-   "url": "https://m.bunjang.co.kr/products/463849068",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424517603,
-   "title": "프레데터 엣지3 240",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:26:06Z",
-   "url": "https://m.bunjang.co.kr/products/424517603",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463835682,
-   "title": "일괄 히야토이즈 1/18 에일리언 - 에그 페이스허거 프레데터 핫토이 피규어",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:22:37Z",
-   "url": "https://m.bunjang.co.kr/products/463835682",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463830741,
-   "title": "아디다스 프레데터 엘리트 축구화 280 ag",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:20:56Z",
-   "url": "https://m.bunjang.co.kr/products/463830741",
-   "favorites": 2,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -180,7 +847,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T10:55:29Z",
    "url": "https://m.bunjang.co.kr/products/463790287",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -196,17 +863,6 @@
    "condition": "중고"
   },
   {
-   "pid": 446139735,
-   "title": "프레데터 25 프로 tf 255사이즈",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:35:14Z",
-   "url": "https://m.bunjang.co.kr/products/446139735",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463778727,
    "title": "아디다스 프레데터 엘리트 FT 2g3g 인조잔디용 축구화 265 새제품",
    "price": 180000,
@@ -218,300 +874,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 422781102,
-   "title": "(265) 아디다스 프레데터 18.1 부스트 운동화",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T09:52:31Z",
-   "url": "https://m.bunjang.co.kr/products/422781102",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 400904894,
-   "title": "아디다스 프레데터 아디파워 FG 검빨 270",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T09:29:52Z",
-   "url": "https://m.bunjang.co.kr/products/400904894",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437052212,
-   "title": "아디다스 프레데터 인스팅트 FG 260",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T09:29:52Z",
-   "url": "https://m.bunjang.co.kr/products/437052212",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 399060941,
-   "title": "아디다스 프레데터 18.1 FG 검빨 265",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T09:29:52Z",
-   "url": "https://m.bunjang.co.kr/products/399060941",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 397632518,
-   "title": "[새제품] 아디다스 프레데터 애큐러시.1 FG 260",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T09:29:52Z",
-   "url": "https://m.bunjang.co.kr/products/397632518",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463581469,
-   "title": "아디다스 프레데터 엘리트 FG 265",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:58:08Z",
-   "url": "https://m.bunjang.co.kr/products/463581469",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463580611,
-   "title": "아디다스 프레데터 엘리트 FG 265",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:58:04Z",
-   "url": "https://m.bunjang.co.kr/products/463580611",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 326621419,
-   "title": "아디다스 프레데터 FG 최상급 축구화 새상품 (월드컵 에디션)",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T07:56:35Z",
-   "url": "https://m.bunjang.co.kr/products/326621419",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 450180708,
-   "title": "새제품,10호)프레데터 프로 골키퍼 장갑 아디다스",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T07:05:21Z",
-   "url": "https://m.bunjang.co.kr/products/450180708",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 300353782,
-   "title": "아디다스 프레데터 에큐러시+ FG 245 (신품급)",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T06:55:18Z",
-   "url": "https://m.bunjang.co.kr/products/300353782",
-   "favorites": 29,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463540027,
-   "title": "아디다스 PREDATOR EDGE",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T06:42:50Z",
-   "url": "https://m.bunjang.co.kr/products/463540027",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463713756,
-   "title": "아이다스 프레데터",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T06:01:46Z",
-   "url": "https://m.bunjang.co.kr/products/463713756",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461665170,
-   "title": "아디다스 프레데터 레이스리스 엘리트 축구화",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:13:02Z",
-   "url": "https://m.bunjang.co.kr/products/461665170",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435535852,
-   "title": "아디다스 프레데터 fg 축구화 280",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:12:41Z",
-   "url": "https://m.bunjang.co.kr/products/435535852",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457350865,
-   "title": "아드다스 프레데터 엘리트 풋살화",
-   "price": 54000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:04:08Z",
-   "url": "https://m.bunjang.co.kr/products/457350865",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460660251,
-   "title": "프레데터 엘리트",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T03:35:54Z",
-   "url": "https://m.bunjang.co.kr/products/460660251",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460661736,
-   "title": "프레데터 리셀존 한정판",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T03:35:54Z",
-   "url": "https://m.bunjang.co.kr/products/460661736",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461619625,
-   "title": "아디다스 프레데터 275 Fg축구화",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T03:05:33Z",
-   "url": "https://m.bunjang.co.kr/products/461619625",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 430730347,
-   "title": "아디다스 프레데터25 엘리트 AG",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:54:22Z",
-   "url": "https://m.bunjang.co.kr/products/430730347",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446706022,
-   "title": "[타임세일]아디다스 프레데터 엘리트 FT AG Chaos & Control팩 250 255 260",
-   "price": 249000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:51:02Z",
-   "url": "https://m.bunjang.co.kr/products/446706022",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456834974,
-   "title": "90s 빈티지 레이벤 바슈롬 프레데터 PS7 선글라스 (Ray-Ban B&L Predator PS7)",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T01:05:45Z",
-   "url": "https://m.bunjang.co.kr/products/456834974",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 367851655,
-   "title": "아디다스 프레데터 엘리트 bsr (리미티드에디션)",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T00:16:05Z",
-   "url": "https://m.bunjang.co.kr/products/367851655",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451855751,
-   "title": "네카 프레데터2 포스터 버전 피규어",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T23:22:22Z",
-   "url": "https://m.bunjang.co.kr/products/451855751",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449299589,
-   "title": "아디다스 프레데터 엘리트 fg 275",
-   "price": 78000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T23:09:27Z",
-   "url": "https://m.bunjang.co.kr/products/449299589",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463152220,
-   "title": "아디다스 프레데터  tf",
-   "price": 84000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T23:02:07Z",
-   "url": "https://m.bunjang.co.kr/products/463152220",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463631725,
-   "title": "(SIZE 10) 아디다스 프레데터 리그 골키퍼 글러브 화이트 루시드 레몬 JH3820",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T22:40:37Z",
-   "url": "https://m.bunjang.co.kr/products/463631725",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 463630724,
@@ -547,17 +909,6 @@
    "condition": "중고"
   },
   {
-   "pid": 330104740,
-   "title": "키스 아디다스 프레데터 2002 IC [265 사이즈 판매] kith",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T22:02:00Z",
-   "url": "https://m.bunjang.co.kr/products/330104740",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 454208172,
    "title": "아디다스 프레데터 벨링엄 시그니처 fg 축구화",
    "price": 155000,
@@ -565,50 +916,6 @@
    "updated_at": "2026-12-22T13:28:02Z",
    "url": "https://m.bunjang.co.kr/products/454208172",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463548781,
-   "title": "아디다스 프레데터 엘리트FG 270",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:49:51Z",
-   "url": "https://m.bunjang.co.kr/products/463548781",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462783107,
-   "title": "아디다스 프레데터 엘리트 폴드 오버 텅 2G/3G AG - 루시드 레드 코어 블랙",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:05:50Z",
-   "url": "https://m.bunjang.co.kr/products/462783107",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462475556,
-   "title": "아디다스 프레데터 엘리트 FT FG",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:53:09Z",
-   "url": "https://m.bunjang.co.kr/products/462475556",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463450671,
-   "title": "아디다스 프레데터 엘리트 TF 풋살화 250mm",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T07:11:56Z",
-   "url": "https://m.bunjang.co.kr/products/463450671",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -657,30 +964,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463359948,
-   "title": "[새상품] 아디다스 프레데터 16 엘리트 LL FG 275",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:51:07Z",
-   "url": "https://m.bunjang.co.kr/products/463359948",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 344033681,
-   "title": "아디다스 프레데터 풋살화 255mm",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T23:22:27Z",
-   "url": "https://m.bunjang.co.kr/products/344033681",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 424270087,
    "title": "아디다스 프레데터 프릭.2 MG(AG/HG) 축구화 270mm",
    "price": 145000,
@@ -698,7 +981,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T22:21:07Z",
    "url": "https://m.bunjang.co.kr/products/463350403",
-   "favorites": 0,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -709,17 +992,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T14:15:52Z",
    "url": "https://m.bunjang.co.kr/products/463302412",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463302201,
-   "title": "아디다스 프레데터 풋살화",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T14:15:09Z",
-   "url": "https://m.bunjang.co.kr/products/463302201",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -736,68 +1008,13 @@
    "condition": "중고"
   },
   {
-   "pid": 463233137,
-   "title": "아디다스 프레데터 애큐러시 TF 풋살화/남성(265mm)/S2650",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:51:49Z",
-   "url": "https://m.bunjang.co.kr/products/463233137",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463225605,
-   "title": "아디다스 프레데터 애큐러시 TF 풋살화/남성(265mm)/S2650",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:25:55Z",
-   "url": "https://m.bunjang.co.kr/products/463225605",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447424790,
-   "title": "아디다스 프레데터 천연잔디 축구화 280",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:02:30Z",
-   "url": "https://m.bunjang.co.kr/products/447424790",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463149739,
-   "title": "아디다스 프레데터  엘리트fg",
-   "price": 114000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T05:48:07Z",
-   "url": "https://m.bunjang.co.kr/products/463149739",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462591842,
    "title": "아디다스 프레데터 축구화 255",
    "price": 51000,
    "status": "SELLING",
    "updated_at": "2026-12-21T05:30:24Z",
    "url": "https://m.bunjang.co.kr/products/462591842",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462294500,
-   "title": "아디다스 프레데터 리걸 TF 축구화 275mm",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:22:33Z",
-   "url": "https://m.bunjang.co.kr/products/462294500",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -832,18 +1049,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T23:40:27Z",
    "url": "https://m.bunjang.co.kr/products/460358499",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 298014917,
-   "title": "아디다스 프레데터 에큐러시3 L 풋살화 255mm",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T23:32:29Z",
-   "url": "https://m.bunjang.co.kr/products/298014917",
-   "favorites": 2,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -855,17 +1061,6 @@
    "updated_at": "2026-12-20T15:21:07Z",
    "url": "https://m.bunjang.co.kr/products/424644852",
    "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448691766,
-   "title": "최상급 아디다스 프레데터 19.1 AG[255] 축구화",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:44:56Z",
-   "url": "https://m.bunjang.co.kr/products/448691766",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -905,17 +1100,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 462726243,
-   "title": "아디다스 프레데터 LL FG 280",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T03:24:52Z",
-   "url": "https://m.bunjang.co.kr/products/462726243",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462636582,
    "title": "아디다스 프레데터 앱솔리온 PS TRX AG [280] 축구화",
    "price": 150000,
@@ -923,17 +1107,6 @@
    "updated_at": "2026-12-19T15:38:55Z",
    "url": "https://m.bunjang.co.kr/products/462636582",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462597769,
-   "title": "아디다스 프레데터 프로tf 265mm",
-   "price": 81000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T13:31:10Z",
-   "url": "https://m.bunjang.co.kr/products/462597769",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -960,28 +1133,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462418956,
-   "title": "아디다스 프레데터 엘리트 fg 월드컵 팩",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T04:27:59Z",
-   "url": "https://m.bunjang.co.kr/products/462418956",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462378053,
-   "title": "아디다스 프레데터 리그 풋살화 ID3770",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T01:57:35Z",
-   "url": "https://m.bunjang.co.kr/products/462378053",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462305047,
    "title": "아디다스 프레데터 20.1 축구화 레드",
    "price": 43000,
@@ -999,7 +1150,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T14:44:04Z",
    "url": "https://m.bunjang.co.kr/products/462015071",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1021,7 +1172,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T13:09:03Z",
    "url": "https://m.bunjang.co.kr/products/461705482",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -1360,42 +1511,6 @@
    "condition": "중고"
   },
   {
-   "pid": 450853481,
-   "title": "ㅇ새상품 아디다스 프레데터 프릭+ FG 블루 블랙 300 축구화 급처분합니다",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T13:25:22Z",
-   "url": "https://m.bunjang.co.kr/products/450853481",
-   "favorites": 3,
-   "tags": [
-    "급처",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 446783915,
-   "title": "아디다스 프레데터 축구화",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T04:36:34Z",
-   "url": "https://m.bunjang.co.kr/products/446783915",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450570416,
-   "title": "아디다스 프레데터 리그 폴드오버 텅 AG 인조잔디 축구화 IH7163",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-11-19T11:33:56Z",
-   "url": "https://m.bunjang.co.kr/products/450570416",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 450277972,
    "title": "아디다스 프레데터 축구화",
    "price": 43000,
@@ -1414,17 +1529,6 @@
    "updated_at": "2026-11-16T23:31:35Z",
    "url": "https://m.bunjang.co.kr/products/449583731",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449579827,
-   "title": "아디다스 프레데터 엣지 지오메트릭 축구화 245mm",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-11-16T22:50:46Z",
-   "url": "https://m.bunjang.co.kr/products/449579827",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1460,51 +1564,7 @@
    "favorites": 9,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 447768369,
-   "title": "아디다스 프레데터 축구화 화이트 280",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-11-11T11:32:40Z",
-   "url": "https://m.bunjang.co.kr/products/447768369",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447549079,
-   "title": "아디다스 프레데터 엘리트 270 LL AG 축구화",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-11-10T14:17:44Z",
-   "url": "https://m.bunjang.co.kr/products/447549079",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447073554,
-   "title": "아디다스 프레데터 엘리트 축구화 265mm",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-11-09T00:16:55Z",
-   "url": "https://m.bunjang.co.kr/products/447073554",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446613048,
-   "title": "아디다스 프레데터 축구화250",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-11-07T11:04:18Z",
-   "url": "https://m.bunjang.co.kr/products/446613048",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:07:10+09:00"
+ "collected_at": "2026-12-25T06:06:57+09:00"
 }

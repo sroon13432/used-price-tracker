@@ -1,14 +1,29 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 1709990,
+ "product": "후지필름 X-S20 바디 [정품]",
+ "malls": 30,
+ "kind": "가격비교 최저가",
  "query": "후지 X-S20",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%ED%9B%84%EC%A7%80%20X-S20"
  ],
- "product_url": null,
- "note": "새제품 판매처 확인 안 됨(검색 8건)",
- "checked_at": "2026-12-24T06:50:46+09:00",
- "candidates": []
+ "product_url": "https://mobile.enuri.com/catalog/106406128",
+ "note": "이상치 1건 제외 일치 2건/중앙값 934,460원",
+ "checked_at": "2026-12-25T06:50:42+09:00",
+ "candidates": [
+  {
+   "name": "Fujifilm X S20 카메라용 셔터 릴리즈 버튼 전원 1PCS",
+   "price": 158930,
+   "offers": 2,
+   "sku": "150017772",
+   "url": "https://mobile.enuri.com/catalog/150017772"
+  },
+  {
+   "name": "후지필름 X-S20 바디 [정품]",
+   "price": 1709990,
+   "offers": 30,
+   "sku": "106406128",
+   "url": "https://mobile.enuri.com/catalog/106406128"
+  }
+ ]
 }

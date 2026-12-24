@@ -5,27 +5,60 @@
   "인텔 코어 i9-9900K"
  ],
  "search_totals": {
-  "i9-9900K": 30,
+  "i9-9900K": 32,
   "인텔 코어 i9-9900K": 5
  },
- "fetched": 35,
- "unique": 30,
- "kept": 15,
- "used_for_stats": 15,
+ "fetched": 37,
+ "unique": 32,
+ "kept": 17,
+ "used_for_stats": 17,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 15,
-  "median": 254000,
-  "mean": 257577,
-  "p25": 239500,
-  "p75": 282750,
+  "count": 15,
+  "count_before_iqr": 17,
+  "median": 259000,
+  "mean": 258567,
+  "p25": 240000,
+  "p75": 280500,
   "min": 200000,
   "max": 301000
  },
  "listings": [
+  {
+   "pid": 463973103,
+   "title": "i9 9900kf Z390 AORUS PRO",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:30:42Z",
+   "url": "https://m.bunjang.co.kr/products/463973103",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463973031,
+   "title": "MSI Z390-A PRO i9 9900kf",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:30:15Z",
+   "url": "https://m.bunjang.co.kr/products/463973031",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447238583,
+   "title": "i9 9900kf z390 판매합니다",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:15:44Z",
+   "url": "https://m.bunjang.co.kr/products/447238583",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447365252,
    "title": "인텔 코어 i9-9900K CPU",
@@ -45,17 +78,6 @@
    "updated_at": "2026-12-23T09:05:55Z",
    "url": "https://m.bunjang.co.kr/products/463760019",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447238583,
-   "title": "i9 9900kf z390 판매합니다",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T01:09:28Z",
-   "url": "https://m.bunjang.co.kr/products/447238583",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -192,5 +214,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:58:14+09:00"
+ "collected_at": "2026-12-25T05:57:13+09:00"
 }

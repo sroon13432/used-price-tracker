@@ -4,26 +4,37 @@
   "HP 파빌리온 15"
  ],
  "search_totals": {
-  "HP 파빌리온 15": 36
+  "HP 파빌리온 15": 37
  },
- "fetched": 36,
- "unique": 33,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 37,
+ "unique": 34,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 28,
  "stats": {
-  "count": 5,
-  "median": 180000,
-  "mean": 219800,
-  "p25": 150000,
-  "p75": 350000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 170000,
+  "mean": 209833,
+  "p25": 157500,
+  "p75": 281750,
   "min": 150000,
-  "max": 350000,
-  "small_sample": true
+  "max": 350000
  },
  "listings": [
+  {
+   "pid": 422404613,
+   "title": "HP 파빌리온 15 [ i5 10세대 / MX250 ] 베어본",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:13:01Z",
+   "url": "https://m.bunjang.co.kr/products/422404613",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 409181533,
    "title": "[854]2018 HP 파빌리온 15 0/8GB/512GB Fine급",
@@ -80,5 +91,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:58:14+09:00"
+ "collected_at": "2026-12-25T05:57:13+09:00"
 }

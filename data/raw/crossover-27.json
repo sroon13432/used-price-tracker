@@ -5,27 +5,38 @@
   "크로스오버 27인치 모니터"
  ],
  "search_totals": {
-  "크로스오버 27": 12,
+  "크로스오버 27": 13,
   "크로스오버 27인치 모니터": 6
  },
- "fetched": 18,
- "unique": 12,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 19,
+ "unique": 13,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 7,
  "stats": {
-  "count": 5,
-  "median": 165000,
-  "mean": 151000,
-  "p25": 90000,
-  "p75": 180000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 157500,
+  "mean": 145833,
+  "p25": 112500,
+  "p75": 172500,
   "min": 90000,
-  "max": 180000,
-  "small_sample": true
+  "max": 180000
  },
  "listings": [
+  {
+   "pid": 464007588,
+   "title": "크로스오버 27인치 QHD IPS  75hz (1048)",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:52:39Z",
+   "url": "https://m.bunjang.co.kr/products/464007588",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442363449,
    "title": "핑 G425 크로스오버 4번 22도 MODUS3 105R 커버X, 002757",
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:16:11+09:00"
+ "collected_at": "2026-12-25T06:21:36+09:00"
 }

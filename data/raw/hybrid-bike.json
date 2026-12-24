@@ -4,26 +4,37 @@
   "하이브리드 자전거"
  ],
  "search_totals": {
-  "하이브리드 자전거": 125
+  "하이브리드 자전거": 126
  },
- "fetched": 107,
- "unique": 107,
- "kept": 67,
- "used_for_stats": 66,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 70,
+ "used_for_stats": 69,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 40,
+ "dropped": 50,
  "stats": {
-  "count": 62,
-  "count_before_iqr": 66,
-  "median": 195000,
-  "mean": 235823,
-  "p25": 115000,
-  "p75": 305000,
+  "count": 64,
+  "count_before_iqr": 69,
+  "median": 180000,
+  "mean": 222328,
+  "p25": 101250,
+  "p75": 300000,
   "min": 70000,
-  "max": 690000
+  "max": 670000
  },
  "listings": [
+  {
+   "pid": 458309643,
+   "title": "트렉 fx3 하이브리드 자전거 L",
+   "price": 560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T16:28:22Z",
+   "url": "https://m.bunjang.co.kr/products/458309643",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 446177319,
    "title": "트리곤 헬리 27단 유압 디스크 하이브리드 자전거 S사이즈",
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T10:43:45Z",
    "url": "https://m.bunjang.co.kr/products/462124516",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -69,17 +80,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458309643,
-   "title": "트렉 fx3 하이브리드 자전거 L",
-   "price": 560000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T14:29:31Z",
-   "url": "https://m.bunjang.co.kr/products/458309643",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463453982,
    "title": "자이언트 에스케이프 1 디스크 하이브리드 자전거 (정가 99만 / 딱 2번 탐)",
    "price": 800000,
@@ -97,7 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T00:51:23Z",
    "url": "https://m.bunjang.co.kr/products/460172433",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -204,6 +204,17 @@
    "condition": "중고"
   },
   {
+   "pid": 270815171,
+   "title": "씨티크루저 제트21 하이브리드 자전거",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-10T03:16:29Z",
+   "url": "https://m.bunjang.co.kr/products/270815171",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 403112764,
    "title": "SCOTT 메트릭스 30 하이브리드 자전거 블랙/레드",
    "price": 480000,
@@ -274,7 +285,7 @@
   {
    "pid": 454603688,
    "title": "트렉fx1 하이브리드 자전거",
-   "price": 282000,
+   "price": 200000,
    "status": "SELLING",
    "updated_at": "2026-11-28T23:21:50Z",
    "url": "https://m.bunjang.co.kr/products/454603688",
@@ -344,7 +355,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T04:30:21Z",
    "url": "https://m.bunjang.co.kr/products/448195866",
-   "favorites": 32,
+   "favorites": 31,
    "tags": [],
    "condition": "중고"
   },
@@ -443,6 +454,17 @@
    "status": "SELLING",
    "updated_at": "2026-10-23T04:06:27Z",
    "url": "https://m.bunjang.co.kr/products/442347518",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 435822248,
+   "title": "삼천리 펠릭스 700C 하이브리드 자전거",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-09-29T13:40:52Z",
+   "url": "https://m.bunjang.co.kr/products/435822248",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -760,6 +782,17 @@
    "condition": "중고"
   },
   {
+   "pid": 251264080,
+   "title": "하이브리드자전거",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-01-20T03:52:17Z",
+   "url": "https://m.bunjang.co.kr/products/251264080",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 383332752,
    "title": "알톤 알시티 엔도 24 하이브리드 자전거",
    "price": 300000,
@@ -771,5 +804,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:29:33+09:00"
+ "collected_at": "2026-12-25T06:31:23+09:00"
 }

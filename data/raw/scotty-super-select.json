@@ -6,26 +6,37 @@
  ],
  "search_totals": {
   "슈퍼 셀렉트": 48,
-  "스카티 카메론 슈퍼 셀렉트": 29
+  "스카티 카메론 슈퍼 셀렉트": 30
  },
- "fetched": 77,
+ "fetched": 78,
  "unique": 46,
- "kept": 23,
- "used_for_stats": 23,
+ "kept": 22,
+ "used_for_stats": 22,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 24,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 23,
+  "count": 21,
+  "count_before_iqr": 22,
   "median": 420000,
-  "mean": 418273,
-  "p25": 350000,
-  "p75": 482500,
+  "mean": 414381,
+  "p25": 365000,
+  "p75": 465000,
   "min": 300000,
-  "max": 550000
+  "max": 539000
  },
  "listings": [
+  {
+   "pid": 463967791,
+   "title": "좌타)스카티 카메론 슈퍼셀렉트 GOLO(고로)6.5 34인치",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:04:34Z",
+   "url": "https://m.bunjang.co.kr/products/463967791",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461848497,
    "title": "스카티카메론 슈퍼 셀렉트 NEWPORT 2 퍼터",
@@ -34,17 +45,6 @@
    "updated_at": "2026-12-17T05:26:44Z",
    "url": "https://m.bunjang.co.kr/products/461848497",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460210086,
-   "title": "스카티카메론 슈퍼셀렉트 뉴포트2 퍼터 (거의 새것)",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T04:37:20Z",
-   "url": "https://m.bunjang.co.kr/products/460210086",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -154,17 +154,6 @@
    "status": "SELLING",
    "updated_at": "2026-09-22T07:30:40Z",
    "url": "https://m.bunjang.co.kr/products/433890513",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425559803,
-   "title": "스카티카메룬 슈퍼셀렉트 골드6.5 34인치 퍼터",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-08-25T10:48:25Z",
-   "url": "https://m.bunjang.co.kr/products/425559803",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -280,5 +269,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:25:05+09:00"
+ "collected_at": "2026-12-25T06:26:30+09:00"
 }

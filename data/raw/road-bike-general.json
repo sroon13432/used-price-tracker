@@ -4,26 +4,48 @@
   "로드바이크"
  ],
  "search_totals": {
-  "로드바이크": 182
+  "로드바이크": 183
  },
- "fetched": 107,
- "unique": 107,
- "kept": 31,
- "used_for_stats": 31,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 33,
+ "used_for_stats": 33,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 76,
+ "dropped": 87,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
+  "count": 33,
+  "count_before_iqr": 33,
   "median": 405000,
-  "mean": 547281,
-  "p25": 190000,
-  "p75": 800000,
+  "mean": 560779,
+  "p25": 195000,
+  "p75": 850000,
   "min": 131000,
   "max": 1350000
  },
  "listings": [
+  {
+   "pid": 461600901,
+   "title": "bh 카본 로드 바이크 프레임 로드 림브 44사이즈",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:08:23Z",
+   "url": "https://m.bunjang.co.kr/products/461600901",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463928739,
+   "title": "디스퀘로드 바이크 롱부츠 265-270",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:35:08Z",
+   "url": "https://m.bunjang.co.kr/products/463928739",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 440817114,
    "title": "풀카본 리파인드6 로드바이크 싸게판매!!",
@@ -43,17 +65,6 @@
    "updated_at": "2026-12-18T09:46:12Z",
    "url": "https://m.bunjang.co.kr/products/462199817",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461600901,
-   "title": "bh 카본 로드 바이크 프레임 로드 림브 44사이즈",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T07:30:12Z",
-   "url": "https://m.bunjang.co.kr/products/461600901",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -249,6 +260,17 @@
    "condition": "중고"
   },
   {
+   "pid": 250777516,
+   "title": "로드바이크 21 큐브 어테인 카본프레임 디스크브레이크 풀구성",
+   "price": 1240000,
+   "status": "SELLING",
+   "updated_at": "2026-06-13T12:30:34Z",
+   "url": "https://m.bunjang.co.kr/products/250777516",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 412084777,
    "title": "로드바이크",
    "price": 650000,
@@ -370,5 +392,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:29:33+09:00"
+ "collected_at": "2026-12-25T06:31:23+09:00"
 }

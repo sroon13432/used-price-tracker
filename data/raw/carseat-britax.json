@@ -5,27 +5,38 @@
   "브라이택스 카시트"
  ],
  "search_totals": {
-  "브라이택스": 46,
-  "브라이택스 카시트": 35
+  "브라이택스": 48,
+  "브라이택스 카시트": 37
  },
- "fetched": 81,
- "unique": 46,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 85,
+ "unique": 48,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 44,
+ "dropped": 45,
  "stats": {
-  "count": 2,
-  "median": 132500,
-  "mean": 132500,
+  "count": 3,
+  "median": 145000,
+  "mean": 188333,
   "p25": 120000,
-  "p75": 145000,
+  "p75": 300000,
   "min": 120000,
-  "max": 145000,
+  "max": 300000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464069540,
+   "title": "브라이택스 카시트 블랙",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:49:35Z",
+   "url": "https://m.bunjang.co.kr/products/464069540",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456006508,
    "title": "브라이택스 바구니 카시트 차이색상(베이지)",
@@ -49,5 +60,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:16:11+09:00"
+ "collected_at": "2026-12-25T06:16:43+09:00"
 }

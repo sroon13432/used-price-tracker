@@ -5,27 +5,49 @@
   "테일러메이드 Qi35 드라이버"
  ],
  "search_totals": {
-  "테일러메이드 Qi35": 311,
-  "테일러메이드 Qi35 드라이버": 145
+  "테일러메이드 Qi35": 327,
+  "테일러메이드 Qi35 드라이버": 152
  },
  "fetched": 240,
- "unique": 182,
- "kept": 130,
- "used_for_stats": 120,
+ "unique": 183,
+ "kept": 133,
+ "used_for_stats": 123,
  "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 50,
  "stats": {
-  "count": 109,
-  "count_before_iqr": 120,
-  "median": 390000,
-  "mean": 407954,
+  "count": 114,
+  "count_before_iqr": 123,
+  "median": 395500,
+  "mean": 416246,
   "p25": 340000,
-  "p75": 460000,
+  "p75": 479250,
   "min": 275000,
-  "max": 660000
+  "max": 700000
  },
  "listings": [
+  {
+   "pid": 464017560,
+   "title": "테일러메이드 Qi35 LS 드라이버 헤드 105도 헤드커버 포함 민트급",
+   "price": 339000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:31:30Z",
+   "url": "https://m.bunjang.co.kr/products/464017560",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452045712,
+   "title": "테일러메이드 Qi35 드라이버",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T21:24:19Z",
+   "url": "https://m.bunjang.co.kr/products/452045712",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463193680,
    "title": "테일러메이드 Qi35 MAX LITE 맥스 라이트 우드 골프채 (5번 / 18.5도)",
@@ -33,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T11:35:47Z",
    "url": "https://m.bunjang.co.kr/products/463193680",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -56,28 +78,6 @@
    "updated_at": "2026-12-23T05:01:03Z",
    "url": "https://m.bunjang.co.kr/products/463699566",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 380153207,
-   "title": "테일러메이드 Qi35 MAX LITE 우드 여성용 3번 TM40(L)",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T04:20:05Z",
-   "url": "https://m.bunjang.co.kr/products/380153207",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452045712,
-   "title": "테일러메이드 Qi35 드라이버",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:20:28Z",
-   "url": "https://m.bunjang.co.kr/products/452045712",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -614,17 +614,6 @@
    "condition": "중고"
   },
   {
-   "pid": 452237007,
-   "title": "테일러메이드 Qi35 LS 10.5도 드라이버 헤드",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T16:30:34Z",
-   "url": "https://m.bunjang.co.kr/products/452237007",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451743303,
    "title": "테일러메이드 Qi35 9도 6S 중고 드라이버 M2611006",
    "price": 365000,
@@ -636,12 +625,45 @@
    "condition": "중고"
   },
   {
+   "pid": 451553805,
+   "title": "테일러메이드 Qi35 MAXLITE 여성 드라이버 12도 엘디오 40L",
+   "price": 449000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T06:43:38Z",
+   "url": "https://m.bunjang.co.kr/products/451553805",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451553307,
+   "title": "테일러메이드 Qi35 MAXLITE 드라이버 105도 엘디오 40A 정품",
+   "price": 449000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T06:41:50Z",
+   "url": "https://m.bunjang.co.kr/products/451553307",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 451429424,
    "title": "테일러메이드 Qi35 드라이버 9도 디아마나TM 55S (G31)",
    "price": 410000,
    "status": "SELLING",
    "updated_at": "2026-11-22T16:12:17Z",
    "url": "https://m.bunjang.co.kr/products/451429424",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401075418,
+   "title": "테일러메이드 Qi35 LS 드라이버 9도 디아마나 실버 55S 테일러메이",
+   "price": 509000,
+   "status": "SELLING",
+   "updated_at": "2026-11-22T00:07:38Z",
+   "url": "https://m.bunjang.co.kr/products/401075418",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -977,17 +999,6 @@
    "updated_at": "2026-11-02T08:56:19Z",
    "url": "https://m.bunjang.co.kr/products/445173700",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441330778,
-   "title": "여성용 테일러메이드 Qi35max Lite 12도 드라이버",
-   "price": 456000,
-   "status": "SELLING",
-   "updated_at": "2026-10-20T23:20:42Z",
-   "url": "https://m.bunjang.co.kr/products/441330778",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1356,6 +1367,17 @@
    "condition": "중고"
   },
   {
+   "pid": 402208044,
+   "title": "테일러메이드 Qi35 MAXLITE 여성 드라이버 105도 엘디오 40A",
+   "price": 479000,
+   "status": "SELLING",
+   "updated_at": "2026-04-21T00:33:02Z",
+   "url": "https://m.bunjang.co.kr/products/402208044",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 402552867,
    "title": "테일러메이드 Qi35 드라이버 Team USA",
    "price": 700000,
@@ -1385,6 +1407,28 @@
    "updated_at": "2026-04-16T12:18:19Z",
    "url": "https://m.bunjang.co.kr/products/402051534",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401086680,
+   "title": "테일러메이드 Qi35 MAX 드라이버 105도 디아마나 블루 50SR 정",
+   "price": 498000,
+   "status": "SELLING",
+   "updated_at": "2026-04-12T06:01:44Z",
+   "url": "https://m.bunjang.co.kr/products/401086680",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401086468,
+   "title": "테일러메이드 Qi35 MAXLITE 여성 드라이버 12도 엘디오 40L",
+   "price": 498000,
+   "status": "SELLING",
+   "updated_at": "2026-04-12T06:00:51Z",
+   "url": "https://m.bunjang.co.kr/products/401086468",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1455,17 +1499,6 @@
    "condition": "중고"
   },
   {
-   "pid": 396756133,
-   "title": "여성용 가성비 최고 드라이버 정품 테일러메이드 Qi35 MAX LITE",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-03-22T09:06:17Z",
-   "url": "https://m.bunjang.co.kr/products/396756133",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 396136459,
    "title": "테일러메이드 QI35 드라이버",
    "price": 450000,
@@ -1477,5 +1510,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:11:44+09:00"
+ "collected_at": "2026-12-25T06:11:49+09:00"
 }

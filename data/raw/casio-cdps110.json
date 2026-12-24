@@ -4,26 +4,48 @@
   "카시오 CDP-S110"
  ],
  "search_totals": {
-  "카시오 CDP-S110": 2
+  "카시오 CDP-S110": 4
  },
- "fetched": 2,
- "unique": 2,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 4,
+ "unique": 4,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 1,
+  "count": 3,
   "median": 390000,
-  "mean": 390000,
-  "p25": 390000,
-  "p75": 390000,
-  "min": 390000,
-  "max": 390000,
+  "mean": 408667,
+  "p25": 388000,
+  "p75": 448000,
+  "min": 388000,
+  "max": 448000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 463987253,
+   "title": "[진열상품] 카시오 디지털 피아노 CDP-S110",
+   "price": 388000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:38:57Z",
+   "url": "https://m.bunjang.co.kr/products/463987253",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463987038,
+   "title": "[진열상품] 카시오 디지털 피아노 CDP-S110+전용스탠드CS46",
+   "price": 448000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:37:54Z",
+   "url": "https://m.bunjang.co.kr/products/463987038",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 435191058,
    "title": "카시오 CDP-S110 디지털 피아노 화이트",
@@ -36,5 +58,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:16:11+09:00"
+ "collected_at": "2026-12-25T06:16:43+09:00"
 }

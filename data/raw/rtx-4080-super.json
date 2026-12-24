@@ -6,36 +6,69 @@
   "4080 super 그래픽카드"
  ],
  "search_totals": {
-  "RTX 4080 SUPER": 209,
+  "RTX 4080 SUPER": 212,
   "RTX 4080 슈퍼": 1,
-  "4080 super 그래픽카드": 3
+  "4080 super 그래픽카드": 4
  },
- "fetched": 113,
+ "fetched": 114,
  "unique": 107,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 101,
+ "dropped": 98,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 1805000,
-  "mean": 1765167,
-  "p25": 1585000,
-  "p75": 1975250,
-  "min": 1150000,
+  "count": 8,
+  "count_before_iqr": 9,
+  "median": 1755000,
+  "mean": 1810125,
+  "p25": 1732500,
+  "p75": 1887500,
+  "min": 1550000,
   "max": 2201000
  },
  "listings": [
+  {
+   "pid": 464153579,
+   "title": "RTX 4080 SUPER FE",
+   "price": 1740000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T17:11:47Z",
+   "url": "https://m.bunjang.co.kr/products/464153579",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463085665,
    "title": "갤럭스 RTX 4080 SUPER 그래픽카드 화이트",
    "price": 1730000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T11:37:30Z",
+   "updated_at": "2026-12-24T11:23:13Z",
    "url": "https://m.bunjang.co.kr/products/463085665",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463911068,
+   "title": "Rtx4080 super 갤럭시 판매",
+   "price": 1750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:17:12Z",
+   "url": "https://m.bunjang.co.kr/products/463911068",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463965296,
+   "title": "기가바이트 rtx4080super aero 16gb white 그래픽카드 내용필독",
+   "price": 1550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:54:36Z",
+   "url": "https://m.bunjang.co.kr/products/463965296",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T12:44:50Z",
    "url": "https://m.bunjang.co.kr/products/460343367",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -97,5 +130,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:35:52+09:00"
+ "collected_at": "2026-12-25T05:33:02+09:00"
 }

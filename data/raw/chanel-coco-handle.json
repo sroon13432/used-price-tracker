@@ -9,18 +9,18 @@
  "fetched": 120,
  "unique": 120,
  "kept": 66,
- "used_for_stats": 66,
- "excluded_new": 0,
+ "used_for_stats": 65,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 54,
  "stats": {
-  "count": 65,
-  "count_before_iqr": 66,
+  "count": 63,
+  "count_before_iqr": 65,
   "median": 5700000,
-  "mean": 5535969,
+  "mean": 5513937,
   "p25": 4800000,
-  "p75": 6240000,
-  "min": 3500000,
+  "p75": 6180000,
+  "min": 2800000,
   "max": 6990000
  },
  "listings": [
@@ -29,20 +29,31 @@
    "title": "샤넬 코코핸들 미디움 29cm 네이비 캐비어 빈티지 은장 23번대",
    "price": 4800000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T21:00:00Z",
+   "updated_at": "2026-12-24T20:00:00Z",
    "url": "https://m.bunjang.co.kr/products/463619785",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 352257892,
-   "title": "(정품) 샤넬 코코핸들 스몰 판매합니다",
-   "price": 4990000,
+   "pid": 457035933,
+   "title": "(정품)미니 샤넬 보이 핸드백 판매합니다 / 샤넬클래식 샤넬보이백 샤넬가방 쁘띠삭 코코핸들 디올 에르메스 프라다",
+   "price": 2690000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T15:14:59Z",
-   "url": "https://m.bunjang.co.kr/products/352257892",
-   "favorites": 82,
+   "updated_at": "2026-12-24T01:05:00Z",
+   "url": "https://m.bunjang.co.kr/products/457035933",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438634221,
+   "title": "정품) 샤넬 코코핸들 블랙 캐비어 금장 라지(구 미듐) / 25번대",
+   "price": 4800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:08:54Z",
+   "url": "https://m.bunjang.co.kr/products/438634221",
+   "favorites": 41,
    "tags": [],
    "condition": "중고"
   },
@@ -53,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T14:15:18Z",
    "url": "https://m.bunjang.co.kr/products/463853164",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -69,24 +80,13 @@
    "condition": "중고"
   },
   {
-   "pid": 261244433,
-   "title": "샤넬 블랙 빈티지 카프스킨 쉐브론 코코핸들 미디움 24번대",
-   "price": 4860000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:26:50Z",
-   "url": "https://m.bunjang.co.kr/products/261244433",
-   "favorites": 32,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461874500,
    "title": "샤넬 코코핸들 캐비어 스몰 베이지23",
    "price": 4680000,
    "status": "SELLING",
    "updated_at": "2026-12-23T11:04:00Z",
    "url": "https://m.bunjang.co.kr/products/461874500",
-   "favorites": 8,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -146,35 +146,13 @@
    "condition": "중고"
   },
   {
-   "pid": 463256910,
-   "title": "샤넬 코코핸들 스몰(현 미듐)",
-   "price": 6800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T12:04:57Z",
-   "url": "https://m.bunjang.co.kr/products/463256910",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459590577,
    "title": "[정품] 샤넬 코코핸들 백",
    "price": 3800000,
    "status": "SELLING",
    "updated_at": "2026-12-21T06:33:11Z",
    "url": "https://m.bunjang.co.kr/products/459590577",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438634221,
-   "title": "정품) 샤넬 코코핸들 블랙 캐비어 금장 라지(구 미듐) / 25번대",
-   "price": 4800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T23:56:40Z",
-   "url": "https://m.bunjang.co.kr/products/438634221",
-   "favorites": 40,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -185,7 +163,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T23:16:23Z",
    "url": "https://m.bunjang.co.kr/products/462647092",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -268,8 +246,8 @@
   },
   {
    "pid": 460718053,
-   "title": "샤넬 코코핸들 핑크",
-   "price": 3500000,
+   "title": "(마지막할인)샤넬 코코핸들 핑크",
+   "price": 2800000,
    "status": "SELLING",
    "updated_at": "2026-12-14T08:48:42Z",
    "url": "https://m.bunjang.co.kr/products/460718053",
@@ -284,7 +262,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T05:19:26Z",
    "url": "https://m.bunjang.co.kr/products/459835770",
-   "favorites": 20,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -295,7 +273,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T03:49:58Z",
    "url": "https://m.bunjang.co.kr/products/459461006",
-   "favorites": 7,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -317,7 +295,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T09:07:31Z",
    "url": "https://m.bunjang.co.kr/products/458644208",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -361,7 +339,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T10:19:52Z",
    "url": "https://m.bunjang.co.kr/products/449426610",
-   "favorites": 26,
+   "favorites": 27,
    "tags": [],
    "condition": "중고"
   },
@@ -729,6 +707,17 @@
    "condition": "중고"
   },
   {
+   "pid": 434182940,
+   "title": "샤넬 시즌 코코핸들 탑핸들 체인 레터링 블랙 28번대",
+   "price": 4890000,
+   "status": "SELLING",
+   "updated_at": "2026-09-23T08:55:25Z",
+   "url": "https://m.bunjang.co.kr/products/434182940",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 433859348,
    "title": "샤넬 코코핸들",
    "price": 5400000,
@@ -738,6 +727,19 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 414387558,
+   "title": "샤넬 코코핸들 스몰 핑크 캐비어 금장 새상품",
+   "price": 6850000,
+   "status": "SELLING",
+   "updated_at": "2026-09-20T02:46:45Z",
+   "url": "https://m.bunjang.co.kr/products/414387558",
+   "favorites": 23,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 431876766,
@@ -751,5 +753,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:34:00+09:00"
+ "collected_at": "2026-12-25T06:41:11+09:00"
 }

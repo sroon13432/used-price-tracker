@@ -8,22 +8,33 @@
  },
  "fetched": 5,
  "unique": 5,
- "kept": 1,
- "used_for_stats": 1,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 3,
  "stats": {
-  "count": 1,
-  "median": 185000,
-  "mean": 185000,
-  "p25": 185000,
+  "count": 2,
+  "median": 140500,
+  "mean": 140500,
+  "p25": 96000,
   "p75": 185000,
-  "min": 185000,
+  "min": 96000,
   "max": 185000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 449076358,
+   "title": "발뮤다 레인 가습기(새필터상.하2종 포함))",
+   "price": 96000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:04:09Z",
+   "url": "https://m.bunjang.co.kr/products/449076358",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463004899,
    "title": "발뮤다 레인 정품 새필터 포함 자연기화식 가습기",
@@ -36,5 +47,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:07:10+09:00"
+ "collected_at": "2026-12-25T06:06:57+09:00"
 }

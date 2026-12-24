@@ -4,26 +4,37 @@
   "클라리넷"
  ],
  "search_totals": {
-  "클라리넷": 185
+  "클라리넷": 184
  },
  "fetched": 120,
  "unique": 119,
- "kept": 53,
- "used_for_stats": 52,
+ "kept": 51,
+ "used_for_stats": 50,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 66,
+ "dropped": 68,
  "stats": {
-  "count": 52,
-  "count_before_iqr": 52,
-  "median": 230000,
-  "mean": 280587,
-  "p25": 150000,
-  "p75": 427500,
+  "count": 50,
+  "count_before_iqr": 50,
+  "median": 227500,
+  "mean": 274410,
+  "p25": 113250,
+  "p75": 422500,
   "min": 60000,
   "max": 630000
  },
  "listings": [
+  {
+   "pid": 442075316,
+   "title": "클라리넷 야마하 YCL-255",
+   "price": 440000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:48:11Z",
+   "url": "https://m.bunjang.co.kr/products/442075316",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 420079004,
    "title": "[초희귀 명기] 1930년대 프랑스산 (L. Lelandais 루이르랑데 클라리넷 마우스피스",
@@ -38,44 +49,11 @@
   {
    "pid": 463685192,
    "title": "야마하 클라리넷 케이스 포함",
-   "price": 150000,
+   "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-23T03:55:58Z",
    "url": "https://m.bunjang.co.kr/products/463685192",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459999325,
-   "title": "야마하 클라리넷 (YCL-255)",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T15:44:05Z",
-   "url": "https://m.bunjang.co.kr/products/459999325",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463583835,
-   "title": "부페 rc 목관 클라리넷",
-   "price": 530000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T14:44:44Z",
-   "url": "https://m.bunjang.co.kr/products/463583835",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442075316,
-   "title": "클라리넷 야마하 YCL-255",
-   "price": 440000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:35:27Z",
-   "url": "https://m.bunjang.co.kr/products/442075316",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -251,7 +229,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T00:22:47Z",
    "url": "https://m.bunjang.co.kr/products/451755428",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -550,7 +528,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-07T14:25:07Z",
    "url": "https://m.bunjang.co.kr/products/418569661",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -610,5 +588,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:34:00+09:00"
+ "collected_at": "2026-12-25T06:36:17+09:00"
 }

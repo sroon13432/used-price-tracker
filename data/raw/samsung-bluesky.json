@@ -10,18 +10,18 @@
  },
  "fetched": 52,
  "unique": 27,
- "kept": 23,
- "used_for_stats": 22,
+ "kept": 22,
+ "used_for_stats": 21,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
-  "median": 145000,
-  "mean": 139744,
-  "p25": 71500,
-  "p75": 183092,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 150000,
+  "mean": 142208,
+  "p25": 75000,
+  "p75": 186185,
   "min": 50000,
   "max": 300000
  },
@@ -119,7 +119,7 @@
   {
    "pid": 442902065,
    "title": "삼성공기청정기 블루스카이5000(새필터구매가능)",
-   "price": 87000,
+   "price": 78000,
    "status": "SELLING",
    "updated_at": "2026-12-18T01:21:04Z",
    "url": "https://m.bunjang.co.kr/products/442902065",
@@ -139,17 +139,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457719398,
-   "title": "[공기청정기] 삼성전자 블루스카이 공기청정기 (상태A급)",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T01:43:21Z",
-   "url": "https://m.bunjang.co.kr/products/457719398",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458577761,
    "title": "삼성 블루스카이 3100공기청정기",
    "price": 150000,
@@ -163,7 +152,7 @@
   {
    "pid": 404881863,
    "title": "삼성 블루스카이 5000 공기청정기",
-   "price": 87000,
+   "price": 78000,
    "status": "SELLING",
    "updated_at": "2026-12-07T13:45:06Z",
    "url": "https://m.bunjang.co.kr/products/404881863",
@@ -284,5 +273,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:25:05+09:00"
+ "collected_at": "2026-12-25T06:26:30+09:00"
 }

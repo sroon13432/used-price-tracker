@@ -11,16 +11,16 @@
  "fetched": 168,
  "unique": 85,
  "kept": 70,
- "used_for_stats": 66,
- "excluded_new": 4,
+ "used_for_stats": 65,
+ "excluded_new": 5,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 65,
-  "count_before_iqr": 66,
+  "count": 64,
+  "count_before_iqr": 65,
   "median": 75000,
-  "mean": 86111,
-  "p25": 54575,
+  "mean": 86597,
+  "p25": 54362,
   "p75": 110000,
   "min": 40000,
   "max": 191000
@@ -34,17 +34,6 @@
    "updated_at": "2026-12-22T09:23:44Z",
    "url": "https://m.bunjang.co.kr/products/461024960",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463127225,
-   "title": "아식스 젤카야노 30 블랙 275사이즈",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:09:59Z",
-   "url": "https://m.bunjang.co.kr/products/463127225",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -179,6 +168,19 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 394391437,
+   "title": "아식스 젤 카야노 30 화이트 280 (새제품 x)",
+   "price": 53000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T02:13:00Z",
+   "url": "https://m.bunjang.co.kr/products/394391437",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 423091779,
@@ -805,5 +807,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:07:10+09:00"
+ "collected_at": "2026-12-25T06:06:57+09:00"
 }

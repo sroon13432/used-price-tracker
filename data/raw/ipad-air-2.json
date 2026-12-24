@@ -4,22 +4,22 @@
   "아이패드 에어 2"
  ],
  "search_totals": {
-  "아이패드 에어 2": 995
+  "아이패드 에어 2": 999
  },
  "fetched": 120,
  "unique": 120,
- "kept": 31,
- "used_for_stats": 31,
+ "kept": 30,
+ "used_for_stats": 30,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 90,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
-  "median": 85500,
-  "mean": 94873,
+  "count": 30,
+  "count_before_iqr": 30,
+  "median": 87250,
+  "mean": 95802,
   "p25": 70000,
-  "p75": 120000,
+  "p75": 122500,
   "min": 40000,
   "max": 180000
  },
@@ -27,11 +27,35 @@
   {
    "pid": 447102850,
    "title": "아이패드에어2 64GB 골드 S급",
-   "price": 80000,
+   "price": 70000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T15:02:44Z",
+   "updated_at": "2026-12-24T17:11:11Z",
    "url": "https://m.bunjang.co.kr/products/447102850",
-   "favorites": 24,
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461879023,
+   "title": "아이패드 에어2 셀룰러 실버 64GB 배터리효율 100%",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T09:05:22Z",
+   "url": "https://m.bunjang.co.kr/products/461879023",
+   "favorites": 6,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463704092,
+   "title": "아이패드 에어2 wifi 64gb",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:33:53Z",
+   "url": "https://m.bunjang.co.kr/products/463704092",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -42,41 +66,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T12:34:10Z",
    "url": "https://m.bunjang.co.kr/products/463820021",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463704092,
-   "title": "아이패드 에어2 wifi 64gb",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:21:49Z",
-   "url": "https://m.bunjang.co.kr/products/463704092",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461879023,
-   "title": "아이패드 에어2 셀룰러 실버 64GB 배터리효율 100%",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T07:12:55Z",
-   "url": "https://m.bunjang.co.kr/products/461879023",
-   "favorites": 6,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 462620634,
-   "title": "애플 아이패드 에어2 셀룰러 64GB",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T14:38:11Z",
-   "url": "https://m.bunjang.co.kr/products/462620634",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -99,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T06:45:39Z",
    "url": "https://m.bunjang.co.kr/products/461588948",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [
     "급처"
    ],
@@ -108,7 +97,7 @@
   {
    "pid": 460831576,
    "title": "아이패드 에어2 128GB 셀룰러+Wi-Fi 골드 (정상 작동)",
-   "price": 80000,
+   "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-14T11:30:59Z",
    "url": "https://m.bunjang.co.kr/products/460831576",
@@ -375,5 +364,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:20:37+09:00"
+ "collected_at": "2026-12-25T06:21:36+09:00"
 }

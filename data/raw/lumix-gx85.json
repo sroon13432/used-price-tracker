@@ -5,23 +5,38 @@
   "파나소닉 GX85"
  ],
  "search_totals": {
-  "루믹스 GX85": 2,
+  "루믹스 GX85": 3,
   "파나소닉 GX85": 4
  },
- "fetched": 6,
- "unique": 4,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 7,
+ "unique": 5,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 680000,
+  "mean": 680000,
+  "p25": 680000,
+  "p75": 680000,
+  "min": 680000,
+  "max": 680000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-24T06:20:37+09:00"
+ "listings": [
+  {
+   "pid": 464065136,
+   "title": "루믹스 GX85 + 20mm F1.7",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:33:04Z",
+   "url": "https://m.bunjang.co.kr/products/464065136",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-25T06:21:36+09:00"
 }

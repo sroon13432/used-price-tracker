@@ -7,35 +7,68 @@
  ],
  "search_totals": {
   "5700X3D": 56,
-  "라이젠 5700X3D": 21,
+  "라이젠 5700X3D": 24,
   "5700 x3d": 56
  },
- "fetched": 133,
+ "fetched": 136,
  "unique": 56,
- "kept": 6,
- "used_for_stats": 5,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 50,
+ "dropped": 47,
  "stats": {
-  "count": 5,
-  "median": 500000,
-  "mean": 486000,
-  "p25": 410000,
-  "p75": 580000,
-  "min": 410000,
-  "max": 580000,
-  "small_sample": true
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 435000,
+  "mean": 466250,
+  "p25": 402500,
+  "p75": 560000,
+  "min": 370000,
+  "max": 600000
  },
  "listings": [
   {
-   "pid": 462179472,
-   "title": "5700X3D, TUF B550M 보드셋 팝니다.",
-   "price": 510000,
+   "pid": 464147933,
+   "title": "라이젠 5700x3d asus a320ex ddr4 32g 보드셋",
+   "price": 600000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T22:07:12Z",
-   "url": "https://m.bunjang.co.kr/products/462179472",
-   "favorites": 3,
+   "updated_at": "2026-12-24T16:12:52Z",
+   "url": "https://m.bunjang.co.kr/products/464147933",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464017566,
+   "title": "AMD 라이젠7 5700X3D CPU 판매합니다",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:31:31Z",
+   "url": "https://m.bunjang.co.kr/products/464017566",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463995620,
+   "title": "AMD 라이젠 7 5700X3D CPU",
+   "price": 440000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:09:40Z",
+   "url": "https://m.bunjang.co.kr/products/463995620",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463944976,
+   "title": "AMD 라이젠7 5700X3D CPU 팔아요",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:12:04Z",
+   "url": "https://m.bunjang.co.kr/products/463944976",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -97,5 +130,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:35:52+09:00"
+ "collected_at": "2026-12-25T05:33:02+09:00"
 }

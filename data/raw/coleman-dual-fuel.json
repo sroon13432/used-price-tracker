@@ -5,27 +5,38 @@
   "콜맨 듀얼퓨얼 스토브"
  ],
  "search_totals": {
-  "콜맨 듀얼퓨얼": 1,
-  "콜맨 듀얼퓨얼 스토브": 0
+  "콜맨 듀얼퓨얼": 2,
+  "콜맨 듀얼퓨얼 스토브": 1
  },
- "fetched": 1,
- "unique": 1,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 3,
+ "unique": 2,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 1,
-  "median": 150000,
-  "mean": 150000,
-  "p25": 150000,
+  "count": 2,
+  "median": 122500,
+  "mean": 122500,
+  "p25": 95000,
   "p75": 150000,
-  "min": 150000,
+  "min": 95000,
   "max": 150000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464134102,
+   "title": "콜맨 듀얼 퓨얼 캠프스토브  투버너",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T14:53:02Z",
+   "url": "https://m.bunjang.co.kr/products/464134102",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 408953628,
    "title": "콜맨 듀얼퓨얼533 버너 팝니다",
@@ -33,10 +44,10 @@
    "status": "SELLING",
    "updated_at": "2026-05-19T03:28:32Z",
    "url": "https://m.bunjang.co.kr/products/408953628",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:11:44+09:00"
+ "collected_at": "2026-12-25T06:16:43+09:00"
 }

@@ -6,28 +6,41 @@
   "MacBook Air M3"
  ],
  "search_totals": {
-  "맥북 에어 M3": 99,
+  "맥북 에어 M3": 103,
   "맥북에어 M3 13": 43,
   "MacBook Air M3": 9
  },
- "fetched": 151,
- "unique": 106,
+ "fetched": 155,
+ "unique": 110,
  "kept": 44,
- "used_for_stats": 27,
+ "used_for_stats": 28,
  "excluded_new": 0,
- "excluded_variant": 17,
- "dropped": 62,
+ "excluded_variant": 16,
+ "dropped": 66,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 27,
-  "median": 1030000,
-  "mean": 1042846,
-  "p25": 956750,
-  "p75": 1112500,
+  "count": 27,
+  "count_before_iqr": 28,
+  "median": 1050000,
+  "mean": 1044963,
+  "p25": 959000,
+  "p75": 1100000,
   "min": 700000,
   "max": 1300000
  },
  "listings": [
+  {
+   "pid": 463952830,
+   "title": "(배터리100) 맥북 에어 m3 13 16/256",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:52:38Z",
+   "url": "https://m.bunjang.co.kr/products/463952830",
+   "favorites": 4,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 460638755,
    "title": "맥북에어 13 인치 M3",
@@ -46,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T03:22:29Z",
    "url": "https://m.bunjang.co.kr/products/463396399",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "배터리효율"
    ],
@@ -55,7 +68,7 @@
   {
    "pid": 463245283,
    "title": "맥북에어13 M3 실버 256GB/16GB",
-   "price": 1400000,
+   "price": 1350000,
    "status": "SELLING",
    "updated_at": "2026-12-21T11:30:26Z",
    "url": "https://m.bunjang.co.kr/products/463245283",
@@ -103,7 +116,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T04:28:45Z",
    "url": "https://m.bunjang.co.kr/products/461186912",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -139,7 +152,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T10:39:59Z",
    "url": "https://m.bunjang.co.kr/products/461654909",
-   "favorites": 8,
+   "favorites": 10,
    "tags": [],
    "condition": "상위구성"
   },
@@ -164,7 +177,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T13:12:52Z",
    "url": "https://m.bunjang.co.kr/products/453355475",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "상위구성"
   },
@@ -200,17 +213,6 @@
    "favorites": 13,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451135040,
-   "title": "맥북에어 13인치  2024 m3 실버 8c 10c 16gb 512gb",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-11-23T19:05:00Z",
-   "url": "https://m.bunjang.co.kr/products/451135040",
-   "favorites": 5,
-   "tags": [],
-   "condition": "상위구성"
   },
   {
    "pid": 360415498,
@@ -474,7 +476,7 @@
    "status": "SELLING",
    "updated_at": "2026-01-17T12:55:59Z",
    "url": "https://m.bunjang.co.kr/products/383044664",
-   "favorites": 32,
+   "favorites": 31,
    "tags": [],
    "condition": "중고"
   },
@@ -534,5 +536,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:35:52+09:00"
+ "collected_at": "2026-12-25T05:33:02+09:00"
 }

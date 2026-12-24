@@ -9,21 +9,47 @@
  "fetched": 120,
  "unique": 118,
  "kept": 90,
- "used_for_stats": 83,
- "excluded_new": 7,
+ "used_for_stats": 81,
+ "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 28,
  "stats": {
-  "count": 83,
-  "count_before_iqr": 83,
+  "count": 81,
+  "count_before_iqr": 81,
   "median": 100000,
-  "mean": 108727,
-  "p25": 60000,
+  "mean": 108943,
+  "p25": 62500,
   "p75": 140000,
   "min": 40000,
   "max": 220000
  },
  "listings": [
+  {
+   "pid": 464039859,
+   "title": "(새상품) 라스포르티바 스콰마라이트 맨 39 암벽화",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:50:32Z",
+   "url": "https://m.bunjang.co.kr/products/464039859",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464033401,
+   "title": "(새상품)스카르파 벨로체 V 38사이즈 암벽화",
+   "price": 205000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:27:39Z",
+   "url": "https://m.bunjang.co.kr/products/464033401",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 463745248,
    "title": "라스포르티바 스콰마 라이트 맨 40 새 상품 클라이밍화",
@@ -54,17 +80,6 @@
    "updated_at": "2026-12-23T15:12:09Z",
    "url": "https://m.bunjang.co.kr/products/463743544",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459309809,
-   "title": "스카르파 드라고XT 암벽화",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T11:48:51Z",
-   "url": "https://m.bunjang.co.kr/products/459309809",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -130,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T13:20:23Z",
    "url": "https://m.bunjang.co.kr/products/462931547",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -200,7 +215,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T04:11:45Z",
    "url": "https://m.bunjang.co.kr/products/460757866",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -396,17 +411,6 @@
    "condition": "중고"
   },
   {
-   "pid": 443807764,
-   "title": "부토라 클라이밍화 블랙 암벽화 280",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-10-28T05:36:17Z",
-   "url": "https://m.bunjang.co.kr/products/443807764",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 179655646,
    "title": "로우탑 가벼운 아웃도어 전용 마운틴화 등산화 하이킹화 캠핑화 클라이밍화",
    "price": 45000,
@@ -591,7 +595,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-30T04:25:52Z",
    "url": "https://m.bunjang.co.kr/products/427248033",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -894,7 +898,7 @@
    "status": "SELLING",
    "updated_at": "2026-03-25T03:34:11Z",
    "url": "https://m.bunjang.co.kr/products/397290490",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1031,5 +1035,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:16:11+09:00"
+ "collected_at": "2026-12-25T06:16:43+09:00"
 }

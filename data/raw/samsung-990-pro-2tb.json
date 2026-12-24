@@ -6,24 +6,24 @@
   "990 pro 2tb nvme"
  ],
  "search_totals": {
-  "990 PRO 2TB": 28,
+  "990 PRO 2TB": 30,
   "삼성 990프로 2테라": 0,
-  "990 pro 2tb nvme": 17
+  "990 pro 2tb nvme": 18
  },
- "fetched": 45,
- "unique": 28,
- "kept": 12,
- "used_for_stats": 8,
+ "fetched": 48,
+ "unique": 30,
+ "kept": 11,
+ "used_for_stats": 7,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 16,
+ "dropped": 19,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 8,
-  "median": 470000,
-  "mean": 494143,
-  "p25": 450000,
-  "p75": 540000,
+  "count": 6,
+  "count_before_iqr": 7,
+  "median": 450000,
+  "mean": 484833,
+  "p25": 442250,
+  "p75": 555000,
   "min": 419000,
   "max": 600000
  },
@@ -33,13 +33,24 @@
    "title": "(새제품) 삼성 990PRO 2TB 판매합니다",
    "price": 680000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T13:59:51Z",
+   "updated_at": "2026-12-24T14:49:37Z",
    "url": "https://m.bunjang.co.kr/products/448068537",
    "favorites": 4,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460013300,
+   "title": "삼성990pro 2tb",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:29:11Z",
+   "url": "https://m.bunjang.co.kr/products/460013300",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 459132547,
@@ -49,28 +60,6 @@
    "updated_at": "2026-12-23T02:57:15Z",
    "url": "https://m.bunjang.co.kr/products/459132547",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462070113,
-   "title": "삼성 990 PRO M.2 NVMe M.2 SSD 2TB PCIe 4.0 (노트북 SSD 확장)",
-   "price": 530000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T04:10:57Z",
-   "url": "https://m.bunjang.co.kr/products/462070113",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460013300,
-   "title": "삼성990pro 2tb",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:41:24Z",
-   "url": "https://m.bunjang.co.kr/products/460013300",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -94,7 +83,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T01:49:19Z",
    "url": "https://m.bunjang.co.kr/products/447821239",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -105,7 +94,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T11:20:13Z",
    "url": "https://m.bunjang.co.kr/products/392621321",
-   "favorites": 22,
+   "favorites": 23,
    "tags": [
     "미개봉/새것"
    ],
@@ -118,7 +107,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T08:24:57Z",
    "url": "https://m.bunjang.co.kr/products/456561182",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -136,7 +125,7 @@
   {
    "pid": 451793354,
    "title": "SAMSUNG  990 PRO Heatsink 2TB",
-   "price": 470000,
+   "price": 450000,
    "status": "SELLING",
    "updated_at": "2026-11-24T04:14:41Z",
    "url": "https://m.bunjang.co.kr/products/451793354",
@@ -169,5 +158,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:35:52+09:00"
+ "collected_at": "2026-12-25T05:33:02+09:00"
 }

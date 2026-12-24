@@ -5,27 +5,38 @@
   "Z690 메인보드"
  ],
  "search_totals": {
-  "Z690": 104,
-  "Z690 메인보드": 13
+  "Z690": 107,
+  "Z690 메인보드": 14
  },
- "fetched": 117,
- "unique": 101,
- "kept": 19,
- "used_for_stats": 17,
+ "fetched": 121,
+ "unique": 104,
+ "kept": 20,
+ "used_for_stats": 18,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 82,
+ "dropped": 84,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
-  "median": 180000,
-  "mean": 200000,
-  "p25": 144500,
-  "p75": 250000,
+  "count": 18,
+  "count_before_iqr": 18,
+  "median": 177500,
+  "mean": 196889,
+  "p25": 136750,
+  "p75": 245000,
   "min": 100000,
   "max": 360000
  },
  "listings": [
+  {
+   "pid": 464046063,
+   "title": "ASUS PRIME Z690-P 메인보드",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T09:17:58Z",
+   "url": "https://m.bunjang.co.kr/products/464046063",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463677183,
    "title": "일괄] 인텔 i9-12900K + ASUS TUF Gaming Z690-PLUS WIFI (DDR5)",
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-23T01:17:46Z",
    "url": "https://m.bunjang.co.kr/products/450720302",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463297983,
-   "title": "MSI MPG Z690 FORCE WIFI 화이트(실버) DDR5 메인보드",
-   "price": 106000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T00:15:40Z",
-   "url": "https://m.bunjang.co.kr/products/463297983",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -113,6 +113,17 @@
    "updated_at": "2026-12-19T12:42:36Z",
    "url": "https://m.bunjang.co.kr/products/462580302",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455761961,
+   "title": "애즈락 Z690 PRO RS 인텔 메인보드",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T08:54:20Z",
+   "url": "https://m.bunjang.co.kr/products/455761961",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -240,5 +251,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:20:37+09:00"
+ "collected_at": "2026-12-25T06:21:36+09:00"
 }

@@ -5,27 +5,49 @@
   "가민 포러너 255"
  ],
  "search_totals": {
-  "가민 255": 7,
+  "가민 255": 8,
   "가민 포러너 255": 3
  },
- "fetched": 10,
- "unique": 7,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 11,
+ "unique": 8,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 247500,
-  "mean": 243000,
-  "p25": 207250,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 220000,
+  "mean": 234000,
+  "p25": 190000,
   "p75": 280000,
-  "min": 190000,
+  "min": 180000,
   "max": 280000
  },
  "listings": [
+  {
+   "pid": 457346288,
+   "title": "가민255  판매",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T09:42:04Z",
+   "url": "https://m.bunjang.co.kr/products/457346288",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463960798,
+   "title": "가민255",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:32:57Z",
+   "url": "https://m.bunjang.co.kr/products/463960798",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 435236748,
    "title": "가민 포러너 255",
@@ -34,17 +56,6 @@
    "updated_at": "2026-12-23T05:09:44Z",
    "url": "https://m.bunjang.co.kr/products/435236748",
    "favorites": 30,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457346288,
-   "title": "가민255  판매",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:33:08Z",
-   "url": "https://m.bunjang.co.kr/products/457346288",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -96,5 +107,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:29:33+09:00"
+ "collected_at": "2026-12-25T06:31:23+09:00"
 }

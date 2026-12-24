@@ -4,24 +4,24 @@
   "카시오 PX-S1100"
  ],
  "search_totals": {
-  "카시오 PX-S1100": 5
+  "카시오 PX-S1100": 7
  },
- "fetched": 5,
- "unique": 5,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 7,
+ "unique": 7,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 4,
-  "median": 535000,
-  "mean": 527500,
-  "p25": 480000,
-  "p75": 560000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 555000,
+  "mean": 564333,
+  "p25": 510000,
+  "p75": 613000,
   "min": 480000,
-  "max": 560000,
-  "small_sample": true
+  "max": 688000
  },
  "listings": [
   {
@@ -29,9 +29,31 @@
    "title": "Casio PX-S1100",
    "price": 480000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T14:46:55Z",
+   "updated_at": "2026-12-24T08:17:40Z",
    "url": "https://m.bunjang.co.kr/products/424311768",
    "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463995317,
+   "title": "[진열상품] 카시오 디지털 피아노 PX-S1100",
+   "price": 588000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:08:33Z",
+   "url": "https://m.bunjang.co.kr/products/463995317",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463991654,
+   "title": "[진열상품] 카시오 디지털 피아노 PX-S1100+전용 스탠드 CS-68 세트",
+   "price": 688000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:56:03Z",
+   "url": "https://m.bunjang.co.kr/products/463991654",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -69,5 +91,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:16:11+09:00"
+ "collected_at": "2026-12-25T06:16:43+09:00"
 }

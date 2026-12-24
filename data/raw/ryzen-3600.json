@@ -5,10 +5,10 @@
   "3600 CPU"
  ],
  "search_totals": {
-  "라이젠 3600": 206,
-  "3600 CPU": 18
+  "라이젠 3600": 211,
+  "3600 CPU": 19
  },
- "fetched": 138,
+ "fetched": 139,
  "unique": 62,
  "kept": 5,
  "used_for_stats": 5,
@@ -18,14 +18,25 @@
  "stats": {
   "count": 5,
   "median": 74000,
-  "mean": 82200,
+  "mean": 73200,
   "p25": 70000,
-  "p75": 120000,
+  "p75": 75000,
   "min": 70000,
-  "max": 120000,
+  "max": 75000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464064225,
+   "title": "AMD 라이젠 5 3600 쿨러포함",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:28:58Z",
+   "url": "https://m.bunjang.co.kr/products/464064225",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442167776,
    "title": "AMD 라이젠5 3600 CPU",
@@ -34,17 +45,6 @@
    "updated_at": "2026-12-21T15:25:08Z",
    "url": "https://m.bunjang.co.kr/products/442167776",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444365910,
-   "title": "라이젠 5 3600 + ASUS EX-A320M GAMING 판매합니다.",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T23:31:53Z",
-   "url": "https://m.bunjang.co.kr/products/444365910",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -85,5 +85,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:44:52+09:00"
+ "collected_at": "2026-12-25T05:42:32+09:00"
 }

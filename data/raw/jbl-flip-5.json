@@ -5,27 +5,38 @@
   "JBL 플립 5"
  ],
  "search_totals": {
-  "JBL 플립5": 17,
-  "JBL 플립 5": 16
+  "JBL 플립5": 18,
+  "JBL 플립 5": 17
  },
- "fetched": 33,
- "unique": 17,
- "kept": 11,
- "used_for_stats": 10,
+ "fetched": 35,
+ "unique": 18,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 84500,
-  "mean": 79400,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 79000,
+  "mean": 76727,
   "p25": 50000,
-  "p75": 95000,
+  "p75": 90000,
   "min": 40000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 464102543,
+   "title": "jbl 플립5 (flip 5)",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T12:48:14Z",
+   "url": "https://m.bunjang.co.kr/products/464102543",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463329127,
    "title": "JBL flip5",
@@ -155,5 +166,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:02:42+09:00"
+ "collected_at": "2026-12-25T06:02:06+09:00"
 }

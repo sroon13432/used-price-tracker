@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "MSI B760": 28,
-  "MSI B760 메인보드": 15
+  "MSI B760 메인보드": 14
  },
- "fetched": 43,
+ "fetched": 42,
  "unique": 28,
  "kept": 19,
  "used_for_stats": 19,
@@ -18,22 +18,33 @@
  "stats": {
   "count": 18,
   "count_before_iqr": 19,
-  "median": 113550,
-  "mean": 115767,
-  "p25": 93750,
-  "p75": 139250,
+  "median": 118550,
+  "mean": 124933,
+  "p25": 95750,
+  "p75": 143750,
   "min": 60000,
-  "max": 200000
+  "max": 240000
  },
  "listings": [
   {
    "pid": 459241845,
    "title": "i5-13600KF + MSI MAG B760M 박격포2 메인보드 CPU 세트 판매합니다.",
-   "price": 280000,
+   "price": 265000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T00:23:00Z",
+   "updated_at": "2026-12-24T08:51:15Z",
    "url": "https://m.bunjang.co.kr/products/459241845",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463973210,
+   "title": "i5 13400f MSI MAG B760M MORTAR",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:31:17Z",
+   "url": "https://m.bunjang.co.kr/products/463973210",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -55,18 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T03:00:03Z",
    "url": "https://m.bunjang.co.kr/products/458141690",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440180562,
-   "title": "MSI MAG B760M MORTAR II 메인보드 DDR5 (수량 2개)",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:25:16Z",
-   "url": "https://m.bunjang.co.kr/products/440180562",
-   "favorites": 8,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -243,5 +243,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:02:42+09:00"
+ "collected_at": "2026-12-25T06:02:06+09:00"
 }

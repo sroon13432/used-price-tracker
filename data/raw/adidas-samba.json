@@ -6,64 +6,850 @@
   "adidas samba"
  ],
  "search_totals": {
-  "아디다스 삼바": 2086,
-  "삼바 OG": 622,
-  "adidas samba": 44
+  "아디다스 삼바": 2074,
+  "삼바 OG": 621,
+  "adidas samba": 43
  },
- "fetched": 284,
+ "fetched": 283,
  "unique": 248,
- "kept": 189,
- "used_for_stats": 160,
- "excluded_new": 29,
+ "kept": 195,
+ "used_for_stats": 171,
+ "excluded_new": 24,
  "excluded_variant": 0,
- "dropped": 59,
+ "dropped": 53,
  "stats": {
-  "count": 139,
-  "count_before_iqr": 160,
-  "median": 60000,
-  "mean": 69713,
+  "count": 156,
+  "count_before_iqr": 171,
+  "median": 65000,
+  "mean": 73594,
   "p25": 50000,
-  "p75": 85000,
+  "p75": 85555,
   "min": 40000,
   "max": 170000
  },
  "listings": [
   {
-   "pid": 231287781,
-   "title": "아디다스 삼바 OG 화이트 베러 스칼렛 280 새상품IG1025",
-   "price": 95000,
+   "pid": 440301677,
+   "title": "아디다스 삼바 정품 ADV 블랙 275",
+   "price": 138000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T19:38:05Z",
-   "url": "https://m.bunjang.co.kr/products/231287781",
-   "favorites": 6,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
+   "updated_at": "2026-12-24T20:02:44Z",
+   "url": "https://m.bunjang.co.kr/products/440301677",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   },
   {
-   "pid": 409925064,
-   "title": "아디다스 웨일스 보너 삼바 브라운 에크루 틴트 225",
-   "price": 300000,
+   "pid": 332996226,
+   "title": "아디다스X노타이틀 삼바 OG",
+   "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T17:45:56Z",
-   "url": "https://m.bunjang.co.kr/products/409925064",
+   "updated_at": "2026-12-24T18:15:31Z",
+   "url": "https://m.bunjang.co.kr/products/332996226",
    "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 436571183,
-   "title": "아디다스 삼바제인 레드 240 새상품",
-   "price": 86000,
+   "pid": 255817364,
+   "title": "[새상품] 아디다스 삼바 OG 사이즈 235",
+   "price": 149000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T17:43:58Z",
-   "url": "https://m.bunjang.co.kr/products/436571183",
-   "favorites": 7,
+   "updated_at": "2026-12-24T18:13:28Z",
+   "url": "https://m.bunjang.co.kr/products/255817364",
+   "favorites": 23,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 393073749,
+   "title": "아디다스 x 퍼렐 윌리엄스 삼바 알루미늄 휴먼레이스 235",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T17:49:55Z",
+   "url": "https://m.bunjang.co.kr/products/393073749",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427975420,
+   "title": "아디다스 x 웨일스 보너 삼바 서플라이어 컬러 원더 화이트 235",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T17:15:21Z",
+   "url": "https://m.bunjang.co.kr/products/427975420",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459395842,
+   "title": "아디다스 웨일즈보너 삼바 포니 265",
+   "price": 108000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T17:08:15Z",
+   "url": "https://m.bunjang.co.kr/products/459395842",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448980909,
+   "title": "아디다스 삼바 OG 크림 화이트 다크브라운 265",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T16:55:24Z",
+   "url": "https://m.bunjang.co.kr/products/448980909",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 208390224,
+   "title": "아디다스 삼바 퍼피렛 295",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T16:31:06Z",
+   "url": "https://m.bunjang.co.kr/products/208390224",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 392254845,
+   "title": "아디다스 웨일스 보너 삼바 서플라이어 컬러 원더 화이트",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T16:13:43Z",
+   "url": "https://m.bunjang.co.kr/products/392254845",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442592326,
+   "title": "키스x아디다스 삼바 26SS 270사이즈 한족",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:52:29Z",
+   "url": "https://m.bunjang.co.kr/products/442592326",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437620371,
+   "title": "[KITH 한정] <최종가격> 아디다스 x 키스 삼바 KH7397 화이트 컬리지에이트 그린",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:52:29Z",
+   "url": "https://m.bunjang.co.kr/products/437620371",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446195673,
+   "title": "아디다스 삼바 IH9166 아우라커피:샌드핑크 230 2회착용 상태좋음",
+   "price": 56800,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:43:02Z",
+   "url": "https://m.bunjang.co.kr/products/446195673",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 358130166,
+   "title": "아디다스 삼바 비건 블랙 화이트 230",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:38:31Z",
+   "url": "https://m.bunjang.co.kr/products/358130166",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455840523,
+   "title": "아디다스 삼바 OG 화이트블랙 275",
+   "price": 58000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:37:24Z",
+   "url": "https://m.bunjang.co.kr/products/455840523",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459244488,
+   "title": "아디다스 삼바데콘 블랙 팝니다",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:29:55Z",
+   "url": "https://m.bunjang.co.kr/products/459244488",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463189533,
+   "title": "아디다스 삼바 데콘 클라우드 화이트 280 사이즈 IF0642 새상품",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T15:15:04Z",
+   "url": "https://m.bunjang.co.kr/products/463189533",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 452056974,
+   "title": "아디다스 삼바 비건 화이트 220",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T14:08:44Z",
+   "url": "https://m.bunjang.co.kr/products/452056974",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434863503,
+   "title": "[박스포함] 아디다스 삼바 올블랙 스웨이드 270 JR0887",
+   "price": 74000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T13:52:29Z",
+   "url": "https://m.bunjang.co.kr/products/434863503",
+   "favorites": 3,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 269671580,
+   "title": "[250] 아디다스 x 웨일스 보너 삼바 크림 화이트 초판",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T13:43:51Z",
+   "url": "https://m.bunjang.co.kr/products/269671580",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395096207,
+   "title": "아디다스 삼바 OG 로얄 블루 285",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T13:42:53Z",
+   "url": "https://m.bunjang.co.kr/products/395096207",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 384561698,
+   "title": "아디다스 삼바 아딜렛 블랙 250",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T13:39:12Z",
+   "url": "https://m.bunjang.co.kr/products/384561698",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464114548,
+   "title": "아디다스 삼바",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T13:31:42Z",
+   "url": "https://m.bunjang.co.kr/products/464114548",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459423471,
+   "title": "아디다스 삼바 OG - 블랙:화이트 / B75807 240",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T13:09:23Z",
+   "url": "https://m.bunjang.co.kr/products/459423471",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450892618,
+   "title": "아디다스 삼바OG 블랙 280",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T12:45:09Z",
+   "url": "https://m.bunjang.co.kr/products/450892618",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458263534,
+   "title": "아디다스 삼바 제인 클라우드화이트:할로블루",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T12:09:00Z",
+   "url": "https://m.bunjang.co.kr/products/458263534",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460269223,
+   "title": "275 아디다스 x 웨일스 보너 삼바 브라운 에크루 틴트",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:59:40Z",
+   "url": "https://m.bunjang.co.kr/products/460269223",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 295394635,
+   "title": "아디다스(삼바OG 실버 메탈릭)225",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:12:32Z",
+   "url": "https://m.bunjang.co.kr/products/295394635",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463675985,
+   "title": "아디다스 삼바 OG 크림 화이트 다크 브라운(265사이즈)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/463675985",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 292359422,
+   "title": "아디다스 X jjj자운드 삼바 280사이즈 판매",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T09:48:06Z",
+   "url": "https://m.bunjang.co.kr/products/292359422",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444819805,
+   "title": "[230] 아디다스 삼바",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:43:13Z",
+   "url": "https://m.bunjang.co.kr/products/444819805",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446301052,
+   "title": "아디다스 x 스포티 앤 리치 삼바 크림 블루",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:03:33Z",
+   "url": "https://m.bunjang.co.kr/products/446301052",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413999411,
+   "title": "(새제품) 아디다스 남여 스니커즈 삼바 OG 레드 JI3201 C2K 2",
+   "price": 74900,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:01:22Z",
+   "url": "https://m.bunjang.co.kr/products/413999411",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 435108957,
+   "title": "아디다스 삼바 비건 블랙 화이트",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:55:39Z",
+   "url": "https://m.bunjang.co.kr/products/435108957",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464015410,
+   "title": "아디다스 우먼스 삼바 OG 화이트 로즈",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:22:51Z",
+   "url": "https://m.bunjang.co.kr/products/464015410",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444246888,
+   "title": "아디다스 삼바 255 블랙화이트",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:14:12Z",
+   "url": "https://m.bunjang.co.kr/products/444246888",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459749681,
+   "title": "[280] 아디다스 웨일즈보너 삼바 원더 클레이 로얄 블루",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:41:17Z",
+   "url": "https://m.bunjang.co.kr/products/459749681",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459131599,
+   "title": "아디다스 삼바 발레코어 240",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T06:17:28Z",
+   "url": "https://m.bunjang.co.kr/products/459131599",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418766694,
+   "title": "[아디다스] 삼바 OG 올리브 230",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:58:39Z",
+   "url": "https://m.bunjang.co.kr/products/418766694",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419087340,
+   "title": "아디다스 휴먼레이스 삼바 270",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:54:23Z",
+   "url": "https://m.bunjang.co.kr/products/419087340",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463983662,
+   "title": "아디다스 삼바 OG 클라우드 화이트 컬리지에이트 버건디 230",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:22:24Z",
+   "url": "https://m.bunjang.co.kr/products/463983662",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 361851036,
+   "title": "[260] 아디다스 웨일즈보너 삼바 브라운 에크루 틴트",
+   "price": 249000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:07:02Z",
+   "url": "https://m.bunjang.co.kr/products/361851036",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443557370,
+   "title": "[새상품/235] 아디다스 삼바그린",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:52:39Z",
+   "url": "https://m.bunjang.co.kr/products/443557370",
+   "favorites": 11,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 388245926,
+   "title": "[235] 아디다스x웨일스 보너 삼바 (유니버시티 네이비)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:23:22Z",
+   "url": "https://m.bunjang.co.kr/products/388245926",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410815801,
+   "title": "아디다스 삼바 데코 스페지알 브라운 클라우드",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:12:06Z",
+   "url": "https://m.bunjang.co.kr/products/410815801",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 373491591,
+   "title": "아디다스 삼바 OG 흰/초 녹색 운동화",
+   "price": 124000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:11:55Z",
+   "url": "https://m.bunjang.co.kr/products/373491591",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 397849281,
+   "title": "아디다스 스페지알 핸드볼 어스 스트라타 230 스니커즈 운동화 삼바",
+   "price": 84000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:11:14Z",
+   "url": "https://m.bunjang.co.kr/products/397849281",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450179754,
+   "title": "아디다스 삼바 OG - 웜클레이:클리어오렌지",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:58:21Z",
+   "url": "https://m.bunjang.co.kr/products/450179754",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460929283,
+   "title": "아디다스 삼바 OG 블랙",
+   "price": 149800,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:57:14Z",
+   "url": "https://m.bunjang.co.kr/products/460929283",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460360746,
+   "title": "아디다스 웨일스보너삼바  270사이즈 스니커즈",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:50:49Z",
+   "url": "https://m.bunjang.co.kr/products/460360746",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 328439973,
+   "title": "아디다스 삼바 웨일즈보너(그린)/275",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:34:12Z",
+   "url": "https://m.bunjang.co.kr/products/328439973",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450337504,
+   "title": "(230) 아디다스 삼바 OG IE5836",
+   "price": 53000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:23:55Z",
+   "url": "https://m.bunjang.co.kr/products/450337504",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 364758653,
+   "title": "아디다스 삼바 OG 흰검 새상품(170) 풀박스",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:23:27Z",
+   "url": "https://m.bunjang.co.kr/products/364758653",
+   "favorites": 4,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 410177352,
+   "title": "아디다스 삼바 운동화 브라운/아이보리",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:17:14Z",
+   "url": "https://m.bunjang.co.kr/products/410177352",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 385843500,
+   "title": "아디다스 자운드 삼바 메사 275",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:07:51Z",
+   "url": "https://m.bunjang.co.kr/products/385843500",
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442081952,
+   "title": "아디다스 x 클락스 x 로니 피그 8th 스트리트 삼바 초크 화이트 그린",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:06:59Z",
+   "url": "https://m.bunjang.co.kr/products/442081952",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319928131,
+   "title": "아디다스x퍼렐 윌리엄스 휴먼레이스 삼바 화이트 그레이(280)",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:42:20Z",
+   "url": "https://m.bunjang.co.kr/products/319928131",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431568132,
+   "title": "아디다스 삼바 OG 화이트 B75806",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:37:38Z",
+   "url": "https://m.bunjang.co.kr/products/431568132",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425268375,
+   "title": "아디다스 삼바",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:01:10Z",
+   "url": "https://m.bunjang.co.kr/products/425268375",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423511746,
+   "title": "아디다스 삼바 OG 블랙 B75807 270",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:51:57Z",
+   "url": "https://m.bunjang.co.kr/products/423511746",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430335374,
+   "title": "270) 아디다스 x 클락스 x 로니 피그 8th 스트리트 삼바 초크 화이트 그린",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:41:31Z",
+   "url": "https://m.bunjang.co.kr/products/430335374",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451972539,
+   "title": "(새상품) 아디다스 운동화 삼바스니커즈 블랙 290",
+   "price": 64000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:23:00Z",
+   "url": "https://m.bunjang.co.kr/products/451972539",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 433433896,
+   "title": "아디다스 삼바 ADV 카드보드 250",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:17:51Z",
+   "url": "https://m.bunjang.co.kr/products/433433896",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453831583,
+   "title": "KITH 에디션 + 아디다스 삼바  260",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:42:36Z",
+   "url": "https://m.bunjang.co.kr/products/453831583",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436586558,
+   "title": "25시즌 아디다스 삼바 OG 오프화이트 코퍼 메탈릭 스니커즈",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:29:42Z",
+   "url": "https://m.bunjang.co.kr/products/436586558",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421754433,
+   "title": "아디다스 x 스포티 앤 리치 삼바 클라우드 화이트 레전드 잉크",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:12:28Z",
+   "url": "https://m.bunjang.co.kr/products/421754433",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446514966,
+   "title": "아디다스 삼바 데콘 코어 블랙 275 완전 새상품",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:10:51Z",
+   "url": "https://m.bunjang.co.kr/products/446514966",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 445561955,
+   "title": "아디다스 웨일즈보너 삼바 (285)",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:08:04Z",
+   "url": "https://m.bunjang.co.kr/products/445561955",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461932849,
+   "title": "아디다스 웨일스보너 삼바",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T23:47:45Z",
+   "url": "https://m.bunjang.co.kr/products/461932849",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 416263085,
+   "title": "아디다스 삼바 ADV 카드보드 280사이즈",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T23:26:18Z",
+   "url": "https://m.bunjang.co.kr/products/416263085",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448364428,
+   "title": "아디다스 삼바 송 포 더 뮤트 콜라보 한정판 스니커즈 단화 270",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T23:03:53Z",
+   "url": "https://m.bunjang.co.kr/products/448364428",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 327608154,
+   "title": "아디다스 삼바 비건 블랙 화이트 245 새상품",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T22:37:51Z",
+   "url": "https://m.bunjang.co.kr/products/327608154",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 361780603,
+   "title": "아디다스 삼바 ADV 블랙 240",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T22:18:49Z",
+   "url": "https://m.bunjang.co.kr/products/361780603",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462021453,
+   "title": "[S급][정품] 아디다스 삼바",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T22:13:22Z",
+   "url": "https://m.bunjang.co.kr/products/462021453",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 392984807,
@@ -73,50 +859,6 @@
    "updated_at": "2026-12-23T16:42:59Z",
    "url": "https://m.bunjang.co.kr/products/392984807",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 393022636,
-   "title": "아디다스 삼바 오렌지러쉬 280",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T15:37:27Z",
-   "url": "https://m.bunjang.co.kr/products/393022636",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404336488,
-   "title": "235 아디다스 삼바 핸드볼 스페지알 그린",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T15:30:46Z",
-   "url": "https://m.bunjang.co.kr/products/404336488",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415488190,
-   "title": "아디다스 운동화 스니커즈 화이트/블랙/그레이 삼바",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T15:28:26Z",
-   "url": "https://m.bunjang.co.kr/products/415488190",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446195673,
-   "title": "아디다스 삼바 IH9166 아우라커피:샌드핑크 230 2회착용 상태좋음",
-   "price": 56800,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T15:24:37Z",
-   "url": "https://m.bunjang.co.kr/products/446195673",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -132,63 +874,6 @@
    "condition": "중고"
   },
   {
-   "pid": 355586101,
-   "title": "아디다스*캐롤라인후 삼바 콜라보(파랑)",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:58:40Z",
-   "url": "https://m.bunjang.co.kr/products/355586101",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459423471,
-   "title": "아디다스 삼바 OG - 블랙:화이트 / B75807 240",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:52:24Z",
-   "url": "https://m.bunjang.co.kr/products/459423471",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444246888,
-   "title": "아디다스 삼바 255 블랙화이트",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:46:43Z",
-   "url": "https://m.bunjang.co.kr/products/444246888",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459425409,
-   "title": "아디다스 삼바 데콘 코어 블랙 235",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:27:57Z",
-   "url": "https://m.bunjang.co.kr/products/459425409",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 346985422,
-   "title": "아디다스 삼바 og 265 정품 새상품",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:18:48Z",
-   "url": "https://m.bunjang.co.kr/products/346985422",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 373028954,
    "title": "[275] 아디다스 웨일즈보너 포니 삼바",
    "price": 270000,
@@ -200,30 +885,6 @@
    "condition": "중고"
   },
   {
-   "pid": 310822749,
-   "title": "[225] 아디다스 x 스포티앤리치 삼바 블루 러쉬 크림 화이트 새상품",
-   "price": 229000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:49:26Z",
-   "url": "https://m.bunjang.co.kr/products/310822749",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458564797,
-   "title": "아디다스 삼바 ADV 블랙 280",
-   "price": 54000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:40:37Z",
-   "url": "https://m.bunjang.co.kr/products/458564797",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463520928,
    "title": "아디다스 웨일즈보너 삼바 컬리지에이트 오렌지",
    "price": 130000,
@@ -231,54 +892,6 @@
    "updated_at": "2026-12-23T13:28:12Z",
    "url": "https://m.bunjang.co.kr/products/463520928",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 292359422,
-   "title": "아디다스 X jjj자운드 삼바 280사이즈 판매",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:23:08Z",
-   "url": "https://m.bunjang.co.kr/products/292359422",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 364758653,
-   "title": "아디다스 삼바 OG 흰검 새상품(170) 풀박스",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T12:54:13Z",
-   "url": "https://m.bunjang.co.kr/products/364758653",
-   "favorites": 4,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459395842,
-   "title": "아디다스 웨일즈보너 삼바 포니 265",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T12:42:51Z",
-   "url": "https://m.bunjang.co.kr/products/459395842",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443248676,
-   "title": "아디다스 삼바 블랙 화이트 OG",
-   "price": 44000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T12:03:10Z",
-   "url": "https://m.bunjang.co.kr/products/443248676",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -307,30 +920,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462279592,
-   "title": "아디다스 삼바 스니커즈 화이트 블랙 265mm",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:49:54Z",
-   "url": "https://m.bunjang.co.kr/products/462279592",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439954279,
-   "title": "[새상품] 아디다스 삼바 제인 블랙 JQ6445 230",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:48:04Z",
-   "url": "https://m.bunjang.co.kr/products/439954279",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 459004632,
    "title": "아디다스 삼바 OG 운동화 스니커즈 카본 그레이 (275) 판매",
    "price": 85000,
@@ -353,135 +942,6 @@
    "condition": "중고"
   },
   {
-   "pid": 379711519,
-   "title": "아디다스 삼바",
-   "price": 46000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:29:49Z",
-   "url": "https://m.bunjang.co.kr/products/379711519",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453831583,
-   "title": "KITH 에디션 + 아디다스 삼바  260",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:25:35Z",
-   "url": "https://m.bunjang.co.kr/products/453831583",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459567896,
-   "title": "풀박스 아디다스 베이프 삼바255",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:23:23Z",
-   "url": "https://m.bunjang.co.kr/products/459567896",
-   "favorites": 1,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459578259,
-   "title": "풀박스 아디다스 베이프 삼바240",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:23:23Z",
-   "url": "https://m.bunjang.co.kr/products/459578259",
-   "favorites": 1,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 451841470,
-   "title": "295) 아디다스 삼바 뮌헨",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:20:23Z",
-   "url": "https://m.bunjang.co.kr/products/451841470",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446301052,
-   "title": "아디다스 x 스포티 앤 리치 삼바 크림 블루",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:51:57Z",
-   "url": "https://m.bunjang.co.kr/products/446301052",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421754433,
-   "title": "아디다스 x 스포티 앤 리치 삼바 클라우드 화이트 레전드 잉크",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:44:30Z",
-   "url": "https://m.bunjang.co.kr/products/421754433",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 362721467,
-   "title": "아디다스 x 스포티 앤 리치 삼바 OG 클라우드 화이트 그린",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:33:21Z",
-   "url": "https://m.bunjang.co.kr/products/362721467",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433989478,
-   "title": "아디다스 벨로삼바 285 / 1회 착용",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:26:10Z",
-   "url": "https://m.bunjang.co.kr/products/433989478",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 343176766,
-   "title": "[280] 아디다스 클락스 로니 피그 삼바 초크 화이트 코어 블랙",
-   "price": 255000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:14:42Z",
-   "url": "https://m.bunjang.co.kr/products/343176766",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443557370,
-   "title": "[새상품/235] 아디다스 삼바그린",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:01:17Z",
-   "url": "https://m.bunjang.co.kr/products/443557370",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 463735988,
    "title": "아디다스 삼바 OG 클라우드 화이트 원더 쿼츠 W225",
    "price": 170000,
@@ -493,234 +953,6 @@
    "condition": "중고"
   },
   {
-   "pid": 433433896,
-   "title": "아디다스 삼바 ADV 카드보드 250",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T07:07:58Z",
-   "url": "https://m.bunjang.co.kr/products/433433896",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463675985,
-   "title": "아디다스 삼바 OG 크림 화이트 다크 브라운(265사이즈)",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T07:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/463675985",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460360746,
-   "title": "아디다스 웨일스보너삼바  270사이즈 스니커즈",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T06:25:16Z",
-   "url": "https://m.bunjang.co.kr/products/460360746",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 355571946,
-   "title": "미사용 아디다스 [정품] 삼바 스니커즈W id0436",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:58:40Z",
-   "url": "https://m.bunjang.co.kr/products/355571946",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 410815801,
-   "title": "아디다스 삼바 데코 스페지알 브라운 클라우드",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:53:19Z",
-   "url": "https://m.bunjang.co.kr/products/410815801",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422918973,
-   "title": "아디다스 삼바 OG 화이트 230 새상품 _ 번개페이",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:46:38Z",
-   "url": "https://m.bunjang.co.kr/products/422918973",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 452900440,
-   "title": "아디다스 x 웨일스 보너 삼바 컬리지에이트 오렌지",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:30:16Z",
-   "url": "https://m.bunjang.co.kr/products/452900440",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 412332081,
-   "title": "[290]아디다스/삼바 데콘 코어 블랙",
-   "price": 119000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:25:26Z",
-   "url": "https://m.bunjang.co.kr/products/412332081",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461596203,
-   "title": "아디다스 삼바 화이트 스웨이드 흰색 운동화",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:22:39Z",
-   "url": "https://m.bunjang.co.kr/products/461596203",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441081540,
-   "title": "아디다스 x 스포티 앤 리치 삼바 크림 블루",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T04:54:00Z",
-   "url": "https://m.bunjang.co.kr/products/441081540",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 351267671,
-   "title": "[265] 아디다스 삼바 브라운",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T04:51:47Z",
-   "url": "https://m.bunjang.co.kr/products/351267671",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 397849281,
-   "title": "아디다스 스페지알 핸드볼 어스 스트라타 230 스니커즈 운동화 삼바",
-   "price": 84000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T04:46:06Z",
-   "url": "https://m.bunjang.co.kr/products/397849281",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 282865976,
-   "title": "군대처분 아디다스 삼바 OG 쉐도우 바이올렛 카본 270 새상품",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T04:28:04Z",
-   "url": "https://m.bunjang.co.kr/products/282865976",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 354051867,
-   "title": "아디다스 삼바 OG 클라우드 화이트 실버 그린",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T03:35:21Z",
-   "url": "https://m.bunjang.co.kr/products/354051867",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415905438,
-   "title": "아디다스 x 웨일스 보너 나일론 삼바 폭스 브라운 샌디 베이지",
-   "price": 279000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T03:27:35Z",
-   "url": "https://m.bunjang.co.kr/products/415905438",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 285318487,
-   "title": "아디다스 x 스포티 앤 리치 삼바 OG 클라우드 화이트 그린",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T03:27:35Z",
-   "url": "https://m.bunjang.co.kr/products/285318487",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 255817364,
-   "title": "[새상품] 아디다스 삼바 OG 사이즈 235",
-   "price": 149000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:47:09Z",
-   "url": "https://m.bunjang.co.kr/products/255817364",
-   "favorites": 23,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 208390224,
-   "title": "아디다스 삼바 퍼피렛 295",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:45:38Z",
-   "url": "https://m.bunjang.co.kr/products/208390224",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450337504,
-   "title": "(230) 아디다스 삼바 OG IE5836",
-   "price": 53000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:14:03Z",
-   "url": "https://m.bunjang.co.kr/products/450337504",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 406403212,
-   "title": "[235] 웨일즈보너 아디다스 삼바 스니커즈 블루",
-   "price": 215000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:07:00Z",
-   "url": "https://m.bunjang.co.kr/products/406403212",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463659694,
    "title": "아디다스 삼바 블랙  운동화 240",
    "price": 48000,
@@ -728,129 +960,6 @@
    "updated_at": "2026-12-23T02:06:31Z",
    "url": "https://m.bunjang.co.kr/products/463659694",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431568132,
-   "title": "아디다스 삼바 OG 화이트 B75806",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T01:25:43Z",
-   "url": "https://m.bunjang.co.kr/products/431568132",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 430335374,
-   "title": "270) 아디다스 x 클락스 x 로니 피그 8th 스트리트 삼바 초크 화이트 그린",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T00:50:54Z",
-   "url": "https://m.bunjang.co.kr/products/430335374",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 289588974,
-   "title": "[235] 아디다스 x 스포티 앤 리치 삼바 블루 러쉬 크림 화이트",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T00:30:37Z",
-   "url": "https://m.bunjang.co.kr/products/289588974",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461932849,
-   "title": "아디다스 웨일스보너 삼바",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T00:11:01Z",
-   "url": "https://m.bunjang.co.kr/products/461932849",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450223875,
-   "title": "아디다스 삼바 OG 블랙 240",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T23:57:54Z",
-   "url": "https://m.bunjang.co.kr/products/450223875",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 398953591,
-   "title": "아디다스x캐롤라인 후 삼바 사틴 핑크",
-   "price": 74900,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T23:51:47Z",
-   "url": "https://m.bunjang.co.kr/products/398953591",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442592326,
-   "title": "키스x아디다스 삼바 26SS 270사이즈 한족",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T23:14:43Z",
-   "url": "https://m.bunjang.co.kr/products/442592326",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448980909,
-   "title": "아디다스 삼바 OG 크림 화이트 다크브라운 265",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T23:04:27Z",
-   "url": "https://m.bunjang.co.kr/products/448980909",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392801519,
-   "title": "아디다스 삼바 비건 블랙 화이트 250 새상품",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T22:48:00Z",
-   "url": "https://m.bunjang.co.kr/products/392801519",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462021453,
-   "title": "[S급][정품] 아디다스 삼바",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T22:22:28Z",
-   "url": "https://m.bunjang.co.kr/products/462021453",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 361851036,
-   "title": "[260] 아디다스 웨일즈보너 삼바 브라운 에크루 틴트",
-   "price": 249000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T22:05:52Z",
-   "url": "https://m.bunjang.co.kr/products/361851036",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -877,19 +986,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463189533,
-   "title": "아디다스 삼바 데콘 클라우드 화이트 280 사이즈 IF0642 새상품",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T14:40:01Z",
-   "url": "https://m.bunjang.co.kr/products/463189533",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 463571025,
    "title": "아디다스 삼바 스니커즈 230 사이즈 새제품",
    "price": 60000,
@@ -910,17 +1006,6 @@
    "updated_at": "2026-12-22T12:39:43Z",
    "url": "https://m.bunjang.co.kr/products/463545141",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450892618,
-   "title": "아디다스 삼바OG 블랙 280",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T09:56:26Z",
-   "url": "https://m.bunjang.co.kr/products/450892618",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -975,7 +1060,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T07:57:00Z",
    "url": "https://m.bunjang.co.kr/products/463117973",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -1075,17 +1160,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 463128346,
-   "title": "아디다스 삼바 비건 블랙화이트 270",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T04:14:57Z",
-   "url": "https://m.bunjang.co.kr/products/463128346",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463063574,
    "title": "아디다스 OG 삼바 스니커즈 블랙 화이트 검 240",
    "price": 46000,
@@ -1136,7 +1210,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T13:28:14Z",
    "url": "https://m.bunjang.co.kr/products/462934301",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1170,17 +1244,6 @@
    "updated_at": "2026-12-20T09:21:25Z",
    "url": "https://m.bunjang.co.kr/products/462846421",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462352819,
-   "title": "아디다스 삼바 신발 팝니다",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T23:52:53Z",
-   "url": "https://m.bunjang.co.kr/products/462352819",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -1341,17 +1404,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460929283,
-   "title": "아디다스 삼바 OG 블랙",
-   "price": 149800,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T16:46:44Z",
-   "url": "https://m.bunjang.co.kr/products/460929283",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 460894476,
@@ -1747,7 +1799,7 @@
   {
    "pid": 458212667,
    "title": "아디다스 삼바 블랙 og 275",
-   "price": 95740,
+   "price": 85740,
    "status": "SELLING",
    "updated_at": "2026-12-07T04:02:20Z",
    "url": "https://m.bunjang.co.kr/products/458212667",
@@ -1815,7 +1867,7 @@
   {
    "pid": 457115466,
    "title": "(새상품) 아디다스 삼바 OG 플라워 블랙",
-   "price": 130000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-12-04T15:24:42Z",
    "url": "https://m.bunjang.co.kr/products/457115466",
@@ -1828,7 +1880,7 @@
   {
    "pid": 457114586,
    "title": "(새상품) 아디다스 삼바 OG 클라우드 화이트 코어 블랙",
-   "price": 130000,
+   "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-12-04T15:23:07Z",
    "url": "https://m.bunjang.co.kr/products/457114586",
@@ -1883,6 +1935,17 @@
    "condition": "중고"
   },
   {
+   "pid": 455870735,
+   "title": "IE3438)아디다스 삼바 OG 코어 블랙 검  225mm",
+   "price": 107000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T13:14:52Z",
+   "url": "https://m.bunjang.co.kr/products/455870735",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455869149,
    "title": "아디다스 삼바 OG 230 팔아요",
    "price": 53000,
@@ -1901,17 +1964,6 @@
    "updated_at": "2026-12-01T13:05:21Z",
    "url": "https://m.bunjang.co.kr/products/455868353",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455840523,
-   "title": "아디다스 삼바 OG 화이트블랙 275",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T11:11:34Z",
-   "url": "https://m.bunjang.co.kr/products/455840523",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1944,6 +1996,17 @@
    "status": "SELLING",
    "updated_at": "2026-11-30T06:49:58Z",
    "url": "https://m.bunjang.co.kr/products/455519166",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455458226,
+   "title": "(단순개봉) 아디다스 삼바 OG JQ2833 225mm",
+   "price": 50500,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T01:41:18Z",
+   "url": "https://m.bunjang.co.kr/products/455458226",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -2162,18 +2225,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 319730907,
-   "title": "아디다스 SAMBA",
-   "price": 82000,
-   "status": "SELLING",
-   "updated_at": "2025-12-24T09:56:47Z",
-   "url": "https://m.bunjang.co.kr/products/319730907",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:49:19+09:00"
+ "collected_at": "2026-12-25T05:47:24+09:00"
 }

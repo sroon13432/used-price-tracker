@@ -6,28 +6,39 @@
   "4070ti"
  ],
  "search_totals": {
-  "RTX 4070 Ti": 533,
-  "4070 Ti 그래픽카드": 10,
-  "4070ti": 593
+  "RTX 4070 Ti": 537,
+  "4070 Ti 그래픽카드": 9,
+  "4070ti": 595
  },
- "fetched": 243,
- "unique": 148,
+ "fetched": 227,
+ "unique": 140,
  "kept": 9,
  "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 139,
+ "dropped": 131,
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
   "median": 1100000,
-  "mean": 1094521,
+  "mean": 1098966,
   "p25": 960445,
   "p75": 1220000,
-  "min": 910000,
+  "min": 950000,
   "max": 1329800
  },
  "listings": [
+  {
+   "pid": 458220966,
+   "title": "갤럭시(GALAX) 지포스 RTX 4070 Ti",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T02:04:23Z",
+   "url": "https://m.bunjang.co.kr/products/458220966",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461604094,
    "title": "ZOTAC RTX 4070 Ti 12GB",
@@ -36,17 +47,6 @@
    "updated_at": "2026-12-23T07:30:20Z",
    "url": "https://m.bunjang.co.kr/products/461604094",
    "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463698268,
-   "title": "ASUS TUF RTX4070Ti 3팬",
-   "price": 910000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T04:55:02Z",
-   "url": "https://m.bunjang.co.kr/products/463698268",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -128,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:35:52+09:00"
+ "collected_at": "2026-12-25T05:33:02+09:00"
 }

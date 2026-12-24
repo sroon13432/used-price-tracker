@@ -6,22 +6,22 @@
   "스타일러 의류관리기"
  ],
  "search_totals": {
-  "LG 스타일러": 111,
-  "엘지 스타일러": 111,
+  "LG 스타일러": 110,
+  "엘지 스타일러": 110,
   "스타일러 의류관리기": 20
  },
- "fetched": 242,
- "unique": 124,
- "kept": 78,
- "used_for_stats": 72,
+ "fetched": 239,
+ "unique": 123,
+ "kept": 77,
+ "used_for_stats": 71,
  "excluded_new": 6,
  "excluded_variant": 0,
  "dropped": 46,
  "stats": {
-  "count": 71,
-  "count_before_iqr": 72,
+  "count": 70,
+  "count_before_iqr": 71,
   "median": 650000,
-  "mean": 710268,
+  "mean": 714271,
   "p25": 500000,
   "p75": 900000,
   "min": 200000,
@@ -33,9 +33,31 @@
    "title": "엘지 스타일러 3벌 10대 팝니다",
    "price": 400000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T08:51:54Z",
+   "updated_at": "2026-12-24T06:02:54Z",
    "url": "https://m.bunjang.co.kr/products/386461019",
    "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463496114,
+   "title": "LG전자 2026 new 오브제컬렉션 스타일러",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T03:50:13Z",
+   "url": "https://m.bunjang.co.kr/products/463496114",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439167536,
+   "title": "LG 오브제 스타일러 슈스케어",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:01:44Z",
+   "url": "https://m.bunjang.co.kr/products/439167536",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -47,28 +69,6 @@
    "updated_at": "2026-12-22T12:20:31Z",
    "url": "https://m.bunjang.co.kr/products/462831254",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463496114,
-   "title": "LG전자 2026 new 오브제컬렉션 스타일러",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:03:10Z",
-   "url": "https://m.bunjang.co.kr/products/463496114",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439167536,
-   "title": "LG 오브제 스타일러 슈스케어",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:56:32Z",
-   "url": "https://m.bunjang.co.kr/products/439167536",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -113,17 +113,6 @@
    "updated_at": "2026-12-20T18:21:36Z",
    "url": "https://m.bunjang.co.kr/products/178577333",
    "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423855286,
-   "title": "중고2017 엘지 스타일러 3벌",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T02:34:26Z",
-   "url": "https://m.bunjang.co.kr/products/423855286",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -301,7 +290,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-20T13:39:55Z",
    "url": "https://m.bunjang.co.kr/products/450857286",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -901,5 +890,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:49:19+09:00"
+ "collected_at": "2026-12-25T05:47:24+09:00"
 }

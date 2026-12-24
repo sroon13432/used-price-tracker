@@ -4,26 +4,37 @@
   "구찌 스크리너"
  ],
  "search_totals": {
-  "구찌 스크리너": 69
+  "구찌 스크리너": 70
  },
- "fetched": 69,
- "unique": 68,
- "kept": 43,
- "used_for_stats": 42,
+ "fetched": 70,
+ "unique": 69,
+ "kept": 44,
+ "used_for_stats": 43,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 25,
  "stats": {
-  "count": 42,
-  "count_before_iqr": 42,
+  "count": 43,
+  "count_before_iqr": 43,
   "median": 350000,
-  "mean": 365071,
-  "p25": 267500,
-  "p75": 430000,
+  "mean": 360046,
+  "p25": 260000,
+  "p75": 420000,
   "min": 170000,
   "max": 660000
  },
  "listings": [
+  {
+   "pid": 464076242,
+   "title": "이태리명품 구찌 스크리너 멀티컬러 GG 구찌웹 스니커즈 275",
+   "price": 249000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:14:58Z",
+   "url": "https://m.bunjang.co.kr/products/464076242",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463671831,
    "title": "구찌 스크리너 GG 데님 스니커즈 250사이즈 A급",
@@ -64,14 +75,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T07:57:37Z",
    "url": "https://m.bunjang.co.kr/products/463461834",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 460800702,
    "title": "구찌 GG 스크리너 스웨이드 스니커즈 9 (280)",
-   "price": 450000,
+   "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-21T11:22:00Z",
    "url": "https://m.bunjang.co.kr/products/460800702",
@@ -207,7 +218,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-26T08:11:12Z",
    "url": "https://m.bunjang.co.kr/products/389955162",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -502,5 +513,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:29:33+09:00"
+ "collected_at": "2026-12-25T06:31:23+09:00"
 }

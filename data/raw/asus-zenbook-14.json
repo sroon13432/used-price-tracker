@@ -4,22 +4,22 @@
   "ASUS 젠북 14"
  ],
  "search_totals": {
-  "ASUS 젠북 14": 19
+  "ASUS 젠북 14": 21
  },
- "fetched": 19,
- "unique": 19,
- "kept": 8,
- "used_for_stats": 7,
+ "fetched": 21,
+ "unique": 21,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 12,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 600000,
-  "mean": 623714,
-  "p25": 329000,
-  "p75": 950000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 750000,
+  "mean": 658250,
+  "p25": 331250,
+  "p75": 937500,
   "min": 259000,
   "max": 990000
  },
@@ -29,9 +29,31 @@
    "title": "ASUS 젠북 a14 노트북",
    "price": 900000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T16:36:12Z",
+   "updated_at": "2026-12-24T20:02:31Z",
    "url": "https://m.bunjang.co.kr/products/463608515",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464100506,
+   "title": "ASUS 젠북 a14 스냅드래곤 노트북",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T12:41:15Z",
+   "url": "https://m.bunjang.co.kr/products/464100506",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460126621,
+   "title": "ASUS 젠북 14 UX425EA i7-1165G7 16GB 512GB 노트북",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T11:10:22Z",
+   "url": "https://m.bunjang.co.kr/products/460126621",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -40,24 +62,13 @@
    "title": "[미사용 새제품] 에이수스 ASUS 젠북 14 UM3402Y",
    "price": 750000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T12:19:43Z",
+   "updated_at": "2026-12-24T04:55:46Z",
    "url": "https://m.bunjang.co.kr/products/402683043",
    "favorites": 9,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460126621,
-   "title": "ASUS 젠북 14 UX425EA i7-1165G7 16GB 512GB 노트북",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T08:43:51Z",
-   "url": "https://m.bunjang.co.kr/products/460126621",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 367307907,
@@ -118,5 +129,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:58:14+09:00"
+ "collected_at": "2026-12-25T05:57:13+09:00"
 }

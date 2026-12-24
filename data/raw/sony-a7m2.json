@@ -8,20 +8,20 @@
  "search_totals": {
   "A7M2": 42,
   "소니 A7M2": 39,
-  "A7 II": 41
+  "A7 II": 40
  },
- "fetched": 122,
- "unique": 83,
+ "fetched": 121,
+ "unique": 82,
  "kept": 30,
  "used_for_stats": 30,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 53,
+ "dropped": 52,
  "stats": {
   "count": 29,
   "count_before_iqr": 30,
   "median": 600000,
-  "mean": 662862,
+  "mean": 660103,
   "p25": 570000,
   "p75": 765000,
   "min": 440000,
@@ -29,24 +29,48 @@
  },
  "listings": [
   {
+   "pid": 464155900,
+   "title": "소니 A7m2, 캐논 렌즈 세트",
+   "price": 590000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T17:48:27Z",
+   "url": "https://m.bunjang.co.kr/products/464155900",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410651941,
+   "title": "[소니] A7M2 풀프레임 카메라팝니다.",
+   "price": 590000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:49:04Z",
+   "url": "https://m.bunjang.co.kr/products/410651941",
+   "favorites": 35,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440934583,
+   "title": "[소니] A7M2 풀프레임 카메라 박스셋팝니다.",
+   "price": 590000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:47:52Z",
+   "url": "https://m.bunjang.co.kr/products/440934583",
+   "favorites": 11,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 463905860,
    "title": "SONY 소니 A7M2(ILEC-7M2 풀프레임 미러리스 카메라",
    "price": 440000,
    "status": "SELLING",
    "updated_at": "2026-12-23T20:08:45Z",
    "url": "https://m.bunjang.co.kr/products/463905860",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448949704,
-   "title": "소니 A7M2 + 필트록스 af 20mm (7007컷)",
-   "price": 670000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:30:06Z",
-   "url": "https://m.bunjang.co.kr/products/448949704",
-   "favorites": 9,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +114,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T09:23:50Z",
    "url": "https://m.bunjang.co.kr/products/445299989",
-   "favorites": 22,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -103,30 +127,6 @@
    "url": "https://m.bunjang.co.kr/products/463415200",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 410651941,
-   "title": "[소니] A7M2 풀프레임 카메라팝니다.",
-   "price": 590000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:51:42Z",
-   "url": "https://m.bunjang.co.kr/products/410651941",
-   "favorites": 35,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440934583,
-   "title": "[소니] A7M2 풀프레임 카메라 박스셋팝니다.",
-   "price": 590000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:37:33Z",
-   "url": "https://m.bunjang.co.kr/products/440934583",
-   "favorites": 11,
-   "tags": [
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -149,7 +149,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T02:29:19Z",
    "url": "https://m.bunjang.co.kr/products/447732030",
-   "favorites": 13,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -341,7 +341,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-27T04:56:06Z",
    "url": "https://m.bunjang.co.kr/products/416458619",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -368,5 +368,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T05:49:19+09:00"
+ "collected_at": "2026-12-25T05:47:24+09:00"
 }

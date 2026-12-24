@@ -4,26 +4,50 @@
   "코웨이 공기청정기"
  ],
  "search_totals": {
-  "코웨이 공기청정기": 103
+  "코웨이 공기청정기": 104
  },
- "fetched": 103,
- "unique": 103,
+ "fetched": 104,
+ "unique": 104,
  "kept": 70,
  "used_for_stats": 67,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 33,
+ "dropped": 34,
  "stats": {
   "count": 67,
   "count_before_iqr": 67,
   "median": 123456,
-  "mean": 175531,
+  "mean": 175487,
   "p25": 70000,
   "p75": 280000,
   "min": 40000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 462542136,
+   "title": "코웨이 노블 공기청정기2 새상품",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:23:31Z",
+   "url": "https://m.bunjang.co.kr/products/462542136",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 450457199,
+   "title": "코웨이 노블 공기청정기 AP-2021A",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T00:34:12Z",
+   "url": "https://m.bunjang.co.kr/products/450457199",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 404679147,
    "title": "코웨이 노블 공기청정기 AP-1521B 펫모델  A급",
@@ -32,17 +56,6 @@
    "updated_at": "2026-12-23T12:12:02Z",
    "url": "https://m.bunjang.co.kr/products/404679147",
    "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450457199,
-   "title": "코웨이 노블 공기청정기 AP-2021A",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:26:24Z",
-   "url": "https://m.bunjang.co.kr/products/450457199",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -117,26 +130,13 @@
   {
    "pid": 451280319,
    "title": "코웨이 공기청정기 (거의새거)",
-   "price": 43000,
+   "price": 40000,
    "status": "SELLING",
    "updated_at": "2026-12-19T15:20:48Z",
    "url": "https://m.bunjang.co.kr/products/451280319",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 462542136,
-   "title": "코웨이 노블 공기청정기2 새상품",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T10:54:15Z",
-   "url": "https://m.bunjang.co.kr/products/462542136",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 462495480,
@@ -200,7 +200,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T13:07:19Z",
    "url": "https://m.bunjang.co.kr/products/460541988",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -809,5 +809,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:02:42+09:00"
+ "collected_at": "2026-12-25T06:06:57+09:00"
 }

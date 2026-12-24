@@ -4,34 +4,80 @@
   "전자드럼"
  ],
  "search_totals": {
-  "전자드럼": 171
+  "전자드럼": 173
  },
  "fetched": 120,
  "unique": 119,
- "kept": 47,
- "used_for_stats": 44,
+ "kept": 45,
+ "used_for_stats": 42,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 72,
+ "dropped": 74,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 44,
-  "median": 493500,
-  "mean": 562182,
-  "p25": 347500,
-  "p75": 745000,
+  "count": 42,
+  "count_before_iqr": 42,
+  "median": 504000,
+  "mean": 565452,
+  "p25": 336250,
+  "p75": 775000,
   "min": 120000,
   "max": 1200000
  },
  "listings": [
   {
-   "pid": 258913750,
-   "title": "삼익 알레시스 가정용 메쉬 전자드럼 Turbo Mesh kit",
-   "price": 507000,
+   "pid": 378513881,
+   "title": "엘지전자 드럼,건조기, 직렬셋트,타워형",
+   "price": 850000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T03:37:53Z",
-   "url": "https://m.bunjang.co.kr/products/258913750",
-   "favorites": 32,
+   "updated_at": "2026-12-24T19:00:02Z",
+   "url": "https://m.bunjang.co.kr/products/378513881",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 349583722,
+   "title": "HXW 아바타 A31 올 메쉬 전자드럼",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T14:21:42Z",
+   "url": "https://m.bunjang.co.kr/products/349583722",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 369838516,
+   "title": "이중 매쉬 전자드럼 새제품 39만원",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T05:17:38Z",
+   "url": "https://m.bunjang.co.kr/products/369838516",
+   "favorites": 48,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 411898038,
+   "title": "삼익 블루투스 All Mesh Pad K-POP 전자드럼 BM-E1",
+   "price": 549000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:36:10Z",
+   "url": "https://m.bunjang.co.kr/products/411898038",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413590958,
+   "title": "삼익 블루투스 All Mesh Pad K-POP 전자드럼 BM-P1",
+   "price": 699000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T04:36:07Z",
+   "url": "https://m.bunjang.co.kr/products/413590958",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -193,30 +239,6 @@
    "condition": "중고"
   },
   {
-   "pid": 369838516,
-   "title": "이중 매쉬 전자드럼 새제품 39만원",
-   "price": 390000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T04:26:07Z",
-   "url": "https://m.bunjang.co.kr/products/369838516",
-   "favorites": 48,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 349583722,
-   "title": "HXW 아바타 A31 올 메쉬 전자드럼",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T01:03:15Z",
-   "url": "https://m.bunjang.co.kr/products/349583722",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457549677,
    "title": "호시미 전자드럼 판매",
    "price": 120000,
@@ -294,28 +316,6 @@
    "condition": "중고"
   },
   {
-   "pid": 411898038,
-   "title": "삼익 블루투스 All Mesh Pad K-POP 전자드럼 BM-E1",
-   "price": 549000,
-   "status": "SELLING",
-   "updated_at": "2026-11-16T02:09:08Z",
-   "url": "https://m.bunjang.co.kr/products/411898038",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413590958,
-   "title": "삼익 블루투스 All Mesh Pad K-POP 전자드럼 BM-P1",
-   "price": 699000,
-   "status": "SELLING",
-   "updated_at": "2026-11-16T02:09:05Z",
-   "url": "https://m.bunjang.co.kr/products/413590958",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 430517962,
    "title": "알레시스 전자드럼 TURBO MAX",
    "price": 459000,
@@ -334,17 +334,6 @@
    "updated_at": "2026-11-15T04:27:53Z",
    "url": "https://m.bunjang.co.kr/products/448997071",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 378513881,
-   "title": "엘지전자 드럼,건조기, 직렬셋트,타워형",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-11-10T03:45:13Z",
-   "url": "https://m.bunjang.co.kr/products/378513881",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -477,17 +466,6 @@
    "condition": "중고"
   },
   {
-   "pid": 341307001,
-   "title": "제트원 Z드럼 V7 전자드럼+층간소음 방지매트",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-06-27T02:33:26Z",
-   "url": "https://m.bunjang.co.kr/products/341307001",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 253342129,
    "title": "메들리 전자드럼 판매 시중가 90만대 제품(업그레이드) 하이햇컨트롤러장착",
    "price": 340000,
@@ -554,5 +532,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:29:33+09:00"
+ "collected_at": "2026-12-25T06:31:23+09:00"
 }

@@ -18,14 +18,25 @@
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
-  "median": 1250000,
-  "mean": 1200000,
-  "p25": 1115000,
-  "p75": 1285000,
+  "median": 1200000,
+  "mean": 1185556,
+  "p25": 1100000,
+  "p75": 1260000,
   "min": 1000000,
   "max": 1300000
  },
  "listings": [
+  {
+   "pid": 453673664,
+   "title": "캐논 G7X mark 3 카메라",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T09:11:33Z",
+   "url": "https://m.bunjang.co.kr/products/453673664",
+   "favorites": 49,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463830154,
    "title": "캐논 g7x mark3",
@@ -33,18 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T13:05:05Z",
    "url": "https://m.bunjang.co.kr/products/463830154",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453673664,
-   "title": "캐논 G7X mark 3 카메라",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:01:49Z",
-   "url": "https://m.bunjang.co.kr/products/453673664",
-   "favorites": 47,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T03:46:34Z",
    "url": "https://m.bunjang.co.kr/products/463680536",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -73,7 +73,7 @@
   {
    "pid": 461508039,
    "title": "캐논 G7X Mark III 카메라 마크3",
-   "price": 1300000,
+   "price": 1170000,
    "status": "SELLING",
    "updated_at": "2026-12-16T00:24:24Z",
    "url": "https://m.bunjang.co.kr/products/461508039",
@@ -126,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:02:42+09:00"
+ "collected_at": "2026-12-25T06:02:06+09:00"
 }

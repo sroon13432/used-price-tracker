@@ -6,24 +6,24 @@
   "지포스 5090"
  ],
  "search_totals": {
-  "RTX 5090": 291,
-  "5090 그래픽카드": 48,
+  "RTX 5090": 290,
+  "5090 그래픽카드": 50,
   "지포스 5090": 11
  },
- "fetched": 168,
+ "fetched": 170,
  "unique": 118,
- "kept": 49,
- "used_for_stats": 46,
+ "kept": 51,
+ "used_for_stats": 48,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 69,
+ "dropped": 67,
  "stats": {
-  "count": 41,
-  "count_before_iqr": 46,
+  "count": 43,
+  "count_before_iqr": 48,
   "median": 7850000,
-  "mean": 8071707,
-  "p25": 7695000,
-  "p75": 8415000,
+  "mean": 8062558,
+  "p25": 7685000,
+  "p75": 8355000,
   "min": 7535000,
   "max": 9000000
  },
@@ -79,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-06T11:07:51Z",
    "url": "https://m.bunjang.co.kr/products/436475947",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [
     "미개봉/새것"
    ],
@@ -92,7 +92,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-30T16:19:15Z",
    "url": "https://m.bunjang.co.kr/products/436106251",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -517,6 +517,17 @@
    "condition": "중고"
   },
   {
+   "pid": 410541499,
+   "title": "9600X/a620/RTX5090/1TB",
+   "price": 7645000,
+   "status": "SELLING",
+   "updated_at": "2026-05-27T04:39:39Z",
+   "url": "https://m.bunjang.co.kr/products/410541499",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 410532902,
    "title": "9600X/a620/RTX5090/512GB",
    "price": 7545000,
@@ -534,6 +545,17 @@
    "status": "SELLING",
    "updated_at": "2026-05-26T04:48:43Z",
    "url": "https://m.bunjang.co.kr/products/410355922",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410337194,
+   "title": "7900X3D/a620/RTX5090/512GB",
+   "price": 8105000,
+   "status": "SELLING",
+   "updated_at": "2026-05-26T02:47:38Z",
+   "url": "https://m.bunjang.co.kr/products/410337194",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -574,5 +596,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-24T05:35:52+09:00"
+ "collected_at": "2026-12-25T05:33:02+09:00"
 }

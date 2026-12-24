@@ -4,26 +4,37 @@
   "보스 QC35"
  ],
  "search_totals": {
-  "보스 QC35": 60
+  "보스 QC35": 59
  },
- "fetched": 60,
- "unique": 60,
- "kept": 43,
- "used_for_stats": 41,
+ "fetched": 59,
+ "unique": 59,
+ "kept": 42,
+ "used_for_stats": 40,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 41,
-  "count_before_iqr": 41,
-  "median": 100000,
-  "mean": 114754,
+  "count": 40,
+  "count_before_iqr": 40,
+  "median": 104500,
+  "mean": 115148,
   "p25": 90000,
   "p75": 150000,
   "min": 50000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 459054247,
+   "title": "보스 QC35 II 헤드폰 블랙",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T12:42:01Z",
+   "url": "https://m.bunjang.co.kr/products/459054247",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463756969,
    "title": "LF-056 보스(BOSE) 무선 노이즈 캔슬링 헤드폰 QuietComfort 35 II (QC35 II) 실버",
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-23T08:54:42Z",
    "url": "https://m.bunjang.co.kr/products/463756969",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459054247,
-   "title": "보스 QC35 II 헤드폰 블랙",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:37:35Z",
-   "url": "https://m.bunjang.co.kr/products/459054247",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -99,17 +99,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T04:30:02Z",
    "url": "https://m.bunjang.co.kr/products/463131649",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462633373,
-   "title": "보스 QC35 노이즈캔슬링 헤드셋",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T23:27:35Z",
-   "url": "https://m.bunjang.co.kr/products/462633373",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -209,7 +198,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T12:39:52Z",
    "url": "https://m.bunjang.co.kr/products/459325663",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -508,5 +497,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:20:37+09:00"
+ "collected_at": "2026-12-25T06:21:36+09:00"
 }

@@ -5,27 +5,38 @@
   "인텔 코어 i7-12700"
  ],
  "search_totals": {
-  "i7-12700": 43,
+  "i7-12700": 46,
   "인텔 코어 i7-12700": 7
  },
- "fetched": 50,
- "unique": 43,
+ "fetched": 53,
+ "unique": 46,
  "kept": 9,
  "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 34,
+ "dropped": 37,
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
   "median": 287300,
-  "mean": 294178,
-  "p25": 278500,
+  "mean": 291433,
+  "p25": 273300,
   "p75": 313000,
-  "min": 270000,
+  "min": 266000,
   "max": 320000
  },
  "listings": [
+  {
+   "pid": 430184859,
+   "title": "인텔 코어 i7-12700K 코잇",
+   "price": 276600,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T01:25:07Z",
+   "url": "https://m.bunjang.co.kr/products/430184859",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463737764,
    "title": "인텔 코어 i7-12700K CPU",
@@ -62,22 +73,11 @@
   {
    "pid": 463296115,
    "title": "인텔 i7-12700 정품 (12세대, LGA1700, 내장그래픽)",
-   "price": 280000,
+   "price": 266000,
    "status": "SELLING",
    "updated_at": "2026-12-21T13:55:50Z",
    "url": "https://m.bunjang.co.kr/products/463296115",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 430184859,
-   "title": "인텔 코어 i7-12700K 코잇",
-   "price": 287300,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T02:18:23Z",
-   "url": "https://m.bunjang.co.kr/products/430184859",
-   "favorites": 4,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -126,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-24T06:20:37+09:00"
+ "collected_at": "2026-12-25T06:21:36+09:00"
 }
