@@ -8,30 +8,74 @@
  },
  "fetched": 104,
  "unique": 104,
- "kept": 57,
- "used_for_stats": 52,
+ "kept": 58,
+ "used_for_stats": 53,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 47,
+ "dropped": 46,
  "stats": {
-  "count": 52,
-  "count_before_iqr": 52,
-  "median": 1045000,
-  "mean": 1034712,
+  "count": 53,
+  "count_before_iqr": 53,
+  "median": 1050000,
+  "mean": 1043491,
   "p25": 800000,
-  "p75": 1200000,
+  "p75": 1222500,
   "min": 300000,
   "max": 1800000
  },
  "listings": [
   {
+   "pid": 459508150,
+   "title": "삼성 비스포크 849리터 고급형 4도어 냉장고",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T14:20:26Z",
+   "url": "https://m.bunjang.co.kr/products/459508150",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463174658,
+   "title": "삼성 비스포크 240 L 리터 변온 냉장고 (김치, 냉장, 냉동) 1도어 판매합니다.",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T08:35:58Z",
+   "url": "https://m.bunjang.co.kr/products/463174658",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455496338,
    "title": "삼성 비스포크 871리터 4도어 양문형냉장고",
    "price": 1000000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T13:53:30Z",
+   "updated_at": "2026-12-25T05:42:02Z",
    "url": "https://m.bunjang.co.kr/products/455496338",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463101196,
+   "title": "중고2023 삼성 비스포크 양문냉장고 4도어 875리터",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T02:45:23Z",
+   "url": "https://m.bunjang.co.kr/products/463101196",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464165321,
+   "title": "삼성 비스포크 인피니트 키친핏 냉장고 구입가 550만",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T21:35:47Z",
+   "url": "https://m.bunjang.co.kr/products/464165321",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -47,17 +91,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459508150,
-   "title": "삼성 비스포크 849리터 고급형 4도어 냉장고",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T06:02:59Z",
-   "url": "https://m.bunjang.co.kr/products/459508150",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 445097774,
    "title": "삼성 비스포크 4도어 냉장고 902L 판매합니다",
    "price": 1200000,
@@ -65,28 +98,6 @@
    "updated_at": "2026-12-24T05:56:49Z",
    "url": "https://m.bunjang.co.kr/products/445097774",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463174658,
-   "title": "삼성 비스포크 240 L 리터 변온 냉장고 (김치, 냉장, 냉동) 1도어 판매합니다.",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T03:58:48Z",
-   "url": "https://m.bunjang.co.kr/products/463174658",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463101196,
-   "title": "중고2023 삼성 비스포크 양문냉장고 4도어 875리터",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T02:10:55Z",
-   "url": "https://m.bunjang.co.kr/products/463101196",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -662,5 +673,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:06:57+09:00"
+ "collected_at": "2026-12-26T06:06:39+09:00"
 }

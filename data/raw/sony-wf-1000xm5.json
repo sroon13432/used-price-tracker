@@ -7,27 +7,51 @@
  ],
  "search_totals": {
   "WF-1000XM5": 39,
-  "소니 1000XM5 무선": 10,
-  "wf1000xm5": 40
+  "소니 1000XM5 무선": 11,
+  "wf1000xm5": 39
  },
  "fetched": 89,
- "unique": 46,
+ "unique": 45,
  "kept": 16,
  "used_for_stats": 14,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 30,
+ "dropped": 29,
  "stats": {
   "count": 14,
   "count_before_iqr": 14,
   "median": 187500,
-  "mean": 190150,
-  "p25": 133750,
+  "mean": 189793,
+  "p25": 130000,
   "p75": 255275,
   "min": 100000,
   "max": 280000
  },
  "listings": [
+  {
+   "pid": 464207954,
+   "title": "소니 WF-1000XM5 노이즈캔슬링 무선 이어폰",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T14:13:30Z",
+   "url": "https://m.bunjang.co.kr/products/464207954",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444339223,
+   "title": "소니 WF-1000XM5 실버 미개봉 새상품",
+   "price": 299000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:14:39Z",
+   "url": "https://m.bunjang.co.kr/products/444339223",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 430469461,
    "title": "소니 wf-1000xm5",
@@ -40,37 +64,13 @@
    "condition": "중고"
   },
   {
-   "pid": 463102252,
-   "title": "소니 WF-1000XM5 플래티넘 실버",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:40:15Z",
-   "url": "https://m.bunjang.co.kr/products/463102252",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444339223,
-   "title": "소니 WF-1000XM5 실버 미개봉 새상품",
-   "price": 299000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T12:01:07Z",
-   "url": "https://m.bunjang.co.kr/products/444339223",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 463413540,
    "title": "소니 WF-1000XM5",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-22T04:40:01Z",
    "url": "https://m.bunjang.co.kr/products/463413540",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -114,7 +114,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T04:10:12Z",
    "url": "https://m.bunjang.co.kr/products/416229861",
-   "favorites": 30,
+   "favorites": 31,
    "tags": [],
    "condition": "중고"
   },
@@ -209,5 +209,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:42:32+09:00"
+ "collected_at": "2026-12-26T05:46:46+09:00"
 }

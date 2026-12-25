@@ -5,36 +5,50 @@
   "소니 A7R III"
  ],
  "search_totals": {
-  "소니 A7R3": 46,
+  "소니 A7R3": 45,
   "소니 A7R III": 5
  },
- "fetched": 51,
- "unique": 50,
- "kept": 21,
- "used_for_stats": 21,
+ "fetched": 50,
+ "unique": 49,
+ "kept": 22,
+ "used_for_stats": 22,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 27,
  "stats": {
   "count": 20,
-  "count_before_iqr": 21,
+  "count_before_iqr": 22,
   "median": 1190000,
-  "mean": 1249700,
+  "mean": 1216250,
   "p25": 1100000,
-  "p75": 1378750,
+  "p75": 1295000,
   "min": 1000000,
-  "max": 1899000
+  "max": 1500000
  },
  "listings": [
   {
    "pid": 419157009,
    "title": "소니 a7r3 + 2860 신번들",
-   "price": 1500000,
+   "price": 1450000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T18:57:04Z",
+   "updated_at": "2026-12-25T17:23:22Z",
    "url": "https://m.bunjang.co.kr/products/419157009",
    "favorites": 2,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464301943,
+   "title": "소니 a7r3a 풀박스",
+   "price": 1280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T09:45:59Z",
+   "url": "https://m.bunjang.co.kr/products/464301943",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
    "condition": "중고"
   },
   {
@@ -44,7 +58,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T16:42:47Z",
    "url": "https://m.bunjang.co.kr/products/463563240",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "박스있음"
    ],
@@ -82,7 +96,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T10:52:58Z",
    "url": "https://m.bunjang.co.kr/products/461745372",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -93,7 +107,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T07:56:45Z",
    "url": "https://m.bunjang.co.kr/products/463183110",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "풀박스",
     "박스있음"
@@ -272,5 +286,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:02:06+09:00"
+ "collected_at": "2026-12-26T06:01:43+09:00"
 }

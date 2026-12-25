@@ -21,13 +21,24 @@
   "count": 38,
   "count_before_iqr": 38,
   "median": 250000,
-  "mean": 264711,
+  "mean": 263395,
   "p25": 200000,
   "p75": 335000,
   "min": 90000,
-  "max": 450000
+  "max": 400000
  },
  "listings": [
+  {
+   "pid": 388574410,
+   "title": "자이언트 scr2 로드자전거",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:00:23Z",
+   "url": "https://m.bunjang.co.kr/products/388574410",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464146329,
    "title": "자이언트scr2 로드자전거",
@@ -57,18 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T07:53:29Z",
    "url": "https://m.bunjang.co.kr/products/463379956",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 388574410,
-   "title": "자이언트 scr2 로드자전거",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:52:57Z",
-   "url": "https://m.bunjang.co.kr/products/388574410",
-   "favorites": 18,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -429,7 +429,7 @@
   {
    "pid": 393950237,
    "title": "자이언트 SCR2 로드바이크 오렌지",
-   "price": 450000,
+   "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-03-08T07:46:30Z",
    "url": "https://m.bunjang.co.kr/products/393950237",
@@ -460,5 +460,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:52:20+09:00"
+ "collected_at": "2026-12-26T05:51:48+09:00"
 }

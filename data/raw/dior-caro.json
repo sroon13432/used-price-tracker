@@ -4,22 +4,22 @@
   "디올 카로"
  ],
  "search_totals": {
-  "디올 카로": 511
+  "디올 카로": 512
  },
  "fetched": 120,
  "unique": 119,
- "kept": 8,
- "used_for_stats": 8,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 111,
+ "dropped": 108,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
+  "count": 11,
+  "count_before_iqr": 11,
   "median": 1500000,
-  "mean": 1401875,
-  "p25": 1097500,
-  "p75": 1795000,
+  "mean": 1344727,
+  "p25": 1080000,
+  "p75": 1780000,
   "min": 405000,
   "max": 2000000
  },
@@ -27,9 +27,9 @@
   {
    "pid": 445359099,
    "title": "디올 마이크로 카로 블랙",
-   "price": 1150000,
+   "price": 1127000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T15:14:00Z",
+   "updated_at": "2026-12-25T15:50:52Z",
    "url": "https://m.bunjang.co.kr/products/445359099",
    "favorites": 3,
    "tags": [],
@@ -40,9 +40,45 @@
    "title": "디올 미스 카로 체인 미니백 판매합니다",
    "price": 1780000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T07:58:11Z",
+   "updated_at": "2026-12-25T13:11:30Z",
    "url": "https://m.bunjang.co.kr/products/461728683",
    "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 254929069,
+   "title": "디올카로체인백",
+   "price": 1700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:55:36Z",
+   "url": "https://m.bunjang.co.kr/products/254929069",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451486558,
+   "title": "(풀박스,정품) 디올 카로 프리지아 카드 홀더(파우더핑크)",
+   "price": 410000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T05:13:18Z",
+   "url": "https://m.bunjang.co.kr/products/451486558",
+   "favorites": 8,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 443805219,
+   "title": "디올 카로백",
+   "price": 1490000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:27:13Z",
+   "url": "https://m.bunjang.co.kr/products/443805219",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -116,5 +152,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:41:11+09:00"
+ "collected_at": "2026-12-26T06:36:26+09:00"
 }

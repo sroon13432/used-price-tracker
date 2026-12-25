@@ -7,23 +7,23 @@
  ],
  "search_totals": {
   "JBL 차지 5": 13,
-  "JBL Charge 5": 4,
-  "차지5": 158
+  "JBL Charge 5": 6,
+  "차지5": 157
  },
- "fetched": 137,
- "unique": 122,
- "kept": 15,
- "used_for_stats": 13,
+ "fetched": 139,
+ "unique": 124,
+ "kept": 17,
+ "used_for_stats": 15,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 107,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 13,
-  "median": 85000,
-  "mean": 89500,
-  "p25": 80000,
-  "p75": 100000,
+  "count": 14,
+  "count_before_iqr": 15,
+  "median": 84500,
+  "mean": 88143,
+  "p25": 63750,
+  "p75": 102500,
   "min": 50000,
   "max": 130000
  },
@@ -31,10 +31,54 @@
   {
    "pid": 463887649,
    "title": "JBL 차지 5",
-   "price": 90000,
+   "price": 89000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T16:34:26Z",
+   "updated_at": "2026-12-25T16:14:00Z",
    "url": "https://m.bunjang.co.kr/products/463887649",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457632532,
+   "title": "jbl charge5 판매",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:49:13Z",
+   "url": "https://m.bunjang.co.kr/products/457632532",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464245096,
+   "title": "JBL 차지 5 블루투스 스피커 팝니다",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:03:33Z",
+   "url": "https://m.bunjang.co.kr/products/464245096",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464199728,
+   "title": "Jbl charge5 단순개봉 판매",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T02:23:31Z",
+   "url": "https://m.bunjang.co.kr/products/464199728",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464196439,
+   "title": "JBL CHARGE5 판매 교신",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T02:04:57Z",
+   "url": "https://m.bunjang.co.kr/products/464196439",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -70,28 +114,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T16:41:22Z",
    "url": "https://m.bunjang.co.kr/products/463049200",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460053828,
-   "title": "JBL 차지5 팝니다",
-   "price": 74000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T17:31:10Z",
-   "url": "https://m.bunjang.co.kr/products/460053828",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457632532,
-   "title": "jbl charge5 판매",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-05T17:11:02Z",
-   "url": "https://m.bunjang.co.kr/products/457632532",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -202,5 +224,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:42:32+09:00"
+ "collected_at": "2026-12-26T05:46:46+09:00"
 }

@@ -6,28 +6,39 @@
   "리전고"
  ],
  "search_totals": {
-  "레노버 리전 고": 20,
-  "Legion Go": 8,
-  "리전고": 112
+  "레노버 리전 고": 21,
+  "Legion Go": 9,
+  "리전고": 116
  },
- "fetched": 140,
- "unique": 118,
+ "fetched": 146,
+ "unique": 123,
  "kept": 20,
  "used_for_stats": 20,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 98,
+ "dropped": 103,
  "stats": {
   "count": 20,
   "count_before_iqr": 20,
-  "median": 625000,
-  "mean": 625000,
+  "median": 575000,
+  "mean": 605000,
   "p25": 500000,
-  "p75": 750000,
+  "p75": 737500,
   "min": 250000,
   "max": 900000
  },
  "listings": [
+  {
+   "pid": 464363024,
+   "title": "레노버 리전고 s z2go 512GB",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T13:14:42Z",
+   "url": "https://m.bunjang.co.kr/products/464363024",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463976620,
    "title": "리전고 2테라 판매합니다",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T04:48:15Z",
    "url": "https://m.bunjang.co.kr/products/463976620",
-   "favorites": 4,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -102,17 +113,6 @@
    "updated_at": "2026-12-02T01:05:59Z",
    "url": "https://m.bunjang.co.kr/products/347380182",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435118459,
-   "title": "벤츠 E클래스 W207 C207 A207 후기형 LED 인텔리전트 중고 헤드라이트 운전석 A",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T22:13:31Z",
-   "url": "https://m.bunjang.co.kr/products/435118459",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -252,5 +252,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:42:32+09:00"
+ "collected_at": "2026-12-26T05:46:46+09:00"
 }

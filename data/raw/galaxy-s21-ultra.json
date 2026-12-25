@@ -8,50 +8,28 @@
  },
  "fetched": 120,
  "unique": 51,
- "kept": 36,
- "used_for_stats": 36,
+ "kept": 37,
+ "used_for_stats": 37,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 14,
  "stats": {
-  "count": 34,
-  "count_before_iqr": 36,
-  "median": 292500,
-  "mean": 288676,
-  "p25": 269500,
+  "count": 35,
+  "count_before_iqr": 37,
+  "median": 285000,
+  "mean": 288143,
+  "p25": 270000,
   "p75": 310000,
   "min": 220000,
   "max": 345000
  },
  "listings": [
   {
-   "pid": 464111649,
-   "title": "삼성 갤럭시 S21 Ultra 5G 256GB",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T19:23:16Z",
-   "url": "https://m.bunjang.co.kr/products/464111649",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464060879,
-   "title": "갤럭시S21울트라 256G 무잔상 블랙 01790",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T10:20:57Z",
-   "url": "https://m.bunjang.co.kr/products/464060879",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463198119,
    "title": "갤럭시 S21 울트라 256 팝니다",
    "price": 190000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T09:36:51Z",
+   "updated_at": "2026-12-25T15:32:50Z",
    "url": "https://m.bunjang.co.kr/products/463198119",
    "favorites": 1,
    "tags": [],
@@ -62,8 +40,30 @@
    "title": "(A급)갤럭시S21울트라 256기가 판매해요",
    "price": 285000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T09:27:00Z",
+   "updated_at": "2026-12-25T01:50:38Z",
    "url": "https://m.bunjang.co.kr/products/464048352",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464111649,
+   "title": "삼성 갤럭시 S21 Ultra 5G 256GB",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T19:23:16Z",
+   "url": "https://m.bunjang.co.kr/products/464111649",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464060879,
+   "title": "갤럭시S21울트라 256G 무잔상 블랙 01790",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T10:20:57Z",
+   "url": "https://m.bunjang.co.kr/products/464060879",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -196,7 +196,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T07:09:42Z",
    "url": "https://m.bunjang.co.kr/products/458403006",
-   "favorites": 7,
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462689333,
+   "title": "갤럭시 S21 울트라 (G998) 256기가 실버 팝니다.",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T00:59:45Z",
+   "url": "https://m.bunjang.co.kr/products/462689333",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -289,6 +300,17 @@
    "condition": "중고"
   },
   {
+   "pid": 443177063,
+   "title": "갤럭시S21울트라 256GB 폰컨디션 좋음 깨끗!",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-10-25T18:22:11Z",
+   "url": "https://m.bunjang.co.kr/products/443177063",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 443156988,
    "title": "갤럭시S21울트라 256GB 폰컨디션 좋음 깨끗!",
    "price": 310000,
@@ -328,17 +350,6 @@
    "status": "SELLING",
    "updated_at": "2026-10-25T08:25:35Z",
    "url": "https://m.bunjang.co.kr/products/442982850",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442922831,
-   "title": "갤럭시S21울트라 256GB 폰컨디션 좋음 깨끗!",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-10-25T05:18:09Z",
-   "url": "https://m.bunjang.co.kr/products/442922831",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -388,23 +399,23 @@
    "condition": "중고"
   },
   {
-   "pid": 442822763,
-   "title": "갤럭시S21울트라 256GB 폰컨디션 좋음 깨끗!",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-10-24T16:52:17Z",
-   "url": "https://m.bunjang.co.kr/products/442822763",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 442822337,
    "title": "갤럭시S21울트라 256GB 폰컨디션 좋음 깨끗!",
    "price": 280000,
    "status": "SELLING",
    "updated_at": "2026-10-24T16:48:33Z",
    "url": "https://m.bunjang.co.kr/products/442822337",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442807660,
+   "title": "갤럭시S21울트라 256GB 폰컨디션 좋음 깨끗!",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-10-24T15:18:50Z",
+   "url": "https://m.bunjang.co.kr/products/442807660",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -421,5 +432,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:52:20+09:00"
+ "collected_at": "2026-12-26T05:56:46+09:00"
 }

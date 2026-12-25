@@ -6,28 +6,39 @@
   "titleist sm10"
  ],
  "search_totals": {
-  "타이틀리스트 SM10": 125,
-  "SM10 웨지": 137,
+  "타이틀리스트 SM10": 129,
+  "SM10 웨지": 141,
   "titleist sm10": 10
  },
  "fetched": 250,
- "unique": 140,
- "kept": 41,
- "used_for_stats": 40,
+ "unique": 138,
+ "kept": 42,
+ "used_for_stats": 41,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 99,
+ "dropped": 96,
  "stats": {
-  "count": 38,
-  "count_before_iqr": 40,
+  "count": 39,
+  "count_before_iqr": 41,
   "median": 190000,
-  "mean": 196263,
-  "p25": 159500,
-  "p75": 224000,
+  "mean": 194308,
+  "p25": 158000,
+  "p75": 220000,
   "min": 120000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 464197109,
+   "title": "타이틀리스트 보키디자인 SM10   웨지56도",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T02:08:17Z",
+   "url": "https://m.bunjang.co.kr/products/464197109",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452198678,
    "title": "타이틀리스트 보키 SM10 58도 웨지",
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T10:18:25Z",
    "url": "https://m.bunjang.co.kr/products/460320964",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -482,5 +493,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:52:20+09:00"
+ "collected_at": "2026-12-26T05:51:48+09:00"
 }

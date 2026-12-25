@@ -6,26 +6,37 @@
  ],
  "search_totals": {
   "소니 C500": 64,
-  "소니 WF-C500": 10
+  "소니 WF-C500": 11
  },
- "fetched": 74,
+ "fetched": 76,
  "unique": 62,
- "kept": 5,
- "used_for_stats": 5,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 57,
+ "dropped": 56,
  "stats": {
-  "count": 5,
-  "median": 50000,
-  "mean": 61400,
-  "p25": 42000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 47500,
+  "mean": 58667,
+  "p25": 44250,
   "p75": 85000,
   "min": 42000,
-  "max": 85000,
-  "small_sample": true
+  "max": 85000
  },
  "listings": [
+  {
+   "pid": 464280278,
+   "title": "소니 무선 이어폰 wf c500 블랙",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T08:21:33Z",
+   "url": "https://m.bunjang.co.kr/products/464280278",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449151951,
    "title": "소니 WF-C500 블루투스 무선 이어폰 풀셋",
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:36:17+09:00"
+ "collected_at": "2026-12-26T06:36:26+09:00"
 }

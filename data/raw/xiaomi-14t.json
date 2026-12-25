@@ -6,21 +6,21 @@
   "14T 프로"
  ],
  "search_totals": {
-  "샤오미 14T": 3,
+  "샤오미 14T": 4,
   "Xiaomi 14T": 1,
-  "14T 프로": 574
+  "14T 프로": 576
  },
- "fetched": 124,
- "unique": 124,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 112,
+ "unique": 112,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 122,
+ "dropped": 109,
  "stats": {
-  "count": 2,
-  "median": 315000,
-  "mean": 315000,
+  "count": 3,
+  "median": 300000,
+  "mean": 310000,
   "p25": 250000,
   "p75": 380000,
   "min": 250000,
@@ -29,13 +29,24 @@
  },
  "listings": [
   {
+   "pid": 464342213,
+   "title": "샤오미 14t 256gb 그린 팝니다.",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:01:28Z",
+   "url": "https://m.bunjang.co.kr/products/464342213",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 463888756,
    "title": "샤오미 14T 블랙 12GB/512GB",
    "price": 380000,
    "status": "SELLING",
    "updated_at": "2026-12-23T16:42:31Z",
    "url": "https://m.bunjang.co.kr/products/463888756",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:47:24+09:00"
+ "collected_at": "2026-12-26T05:46:46+09:00"
 }

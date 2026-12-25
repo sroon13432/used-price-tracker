@@ -6,28 +6,39 @@
   "zephyrus g16"
  ],
  "search_totals": {
-  "제피러스 G16": 14,
+  "제피러스 G16": 15,
   "ROG Zephyrus G16": 0,
   "zephyrus g16": 0
  },
- "fetched": 14,
- "unique": 14,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 15,
+ "unique": 15,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 2,
-  "median": 2375000,
-  "mean": 2375000,
-  "p25": 2000000,
+  "count": 3,
+  "median": 2000000,
+  "mean": 2033333,
+  "p25": 1350000,
   "p75": 2750000,
-  "min": 2000000,
+  "min": 1350000,
   "max": 2750000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464416182,
+   "title": "제피러스 g16 4070 32기가 13900h",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T19:39:38Z",
+   "url": "https://m.bunjang.co.kr/products/464416182",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 448103916,
    "title": "ASUS ROG 제피러스 G16 게이밍 노트북 5060",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T08:49:23Z",
    "url": "https://m.bunjang.co.kr/products/448103916",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:47:24+09:00"
+ "collected_at": "2026-12-26T05:46:46+09:00"
 }

@@ -5,27 +5,38 @@
   "애플워치 시리즈 3"
  ],
  "search_totals": {
-  "애플워치 3": 1002,
+  "애플워치 3": 999,
   "애플워치 시리즈 3": 49
  },
  "fetched": 169,
- "unique": 163,
- "kept": 22,
- "used_for_stats": 22,
+ "unique": 161,
+ "kept": 23,
+ "used_for_stats": 23,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 141,
+ "dropped": 138,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
+  "count": 23,
+  "count_before_iqr": 23,
   "median": 60000,
-  "mean": 67591,
-  "p25": 51750,
-  "p75": 87500,
+  "mean": 67043,
+  "p25": 53000,
+  "p75": 85000,
   "min": 40000,
   "max": 110000
  },
  "listings": [
+  {
+   "pid": 462939340,
+   "title": "애플워치series3 42mm 미드나이트 GPS",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T14:57:47Z",
+   "url": "https://m.bunjang.co.kr/products/462939340",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463946675,
    "title": "애플 아이폰5 + 에어팟 프로 + 애플워치시리즈3",
@@ -277,5 +288,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:21:36+09:00"
+ "collected_at": "2026-12-26T06:21:33+09:00"
 }

@@ -5,21 +5,21 @@
   "타이틀리스트 GT2 드라이버"
  ],
  "search_totals": {
-  "타이틀리스트 GT2": 138,
-  "타이틀리스트 GT2 드라이버": 75
+  "타이틀리스트 GT2": 143,
+  "타이틀리스트 GT2 드라이버": 80
  },
- "fetched": 195,
- "unique": 128,
+ "fetched": 200,
+ "unique": 132,
  "kept": 68,
  "used_for_stats": 63,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 60,
+ "dropped": 64,
  "stats": {
   "count": 62,
   "count_before_iqr": 63,
   "median": 455000,
-  "mean": 480371,
+  "mean": 480129,
   "p25": 396500,
   "p75": 580000,
   "min": 275000,
@@ -27,13 +27,35 @@
  },
  "listings": [
   {
-   "pid": 453777650,
+   "pid": 463704484,
+   "title": "타이틀리스트 GT2 드라이버 Tour AD 50 S",
+   "price": 525000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T20:40:14Z",
+   "url": "https://m.bunjang.co.kr/products/463704484",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451828769,
    "title": "타이틀리스트 GT2 3번우드 미츠비시 1K 블루",
    "price": 450000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T11:21:16Z",
-   "url": "https://m.bunjang.co.kr/products/453777650",
+   "updated_at": "2026-12-25T11:45:15Z",
+   "url": "https://m.bunjang.co.kr/products/451828769",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 379781403,
+   "title": "타이틀리스트 GT2 드라이버 10도",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:58:05Z",
+   "url": "https://m.bunjang.co.kr/products/379781403",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -59,17 +81,6 @@
    "updated_at": "2026-12-24T07:59:17Z",
    "url": "https://m.bunjang.co.kr/products/461559647",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463704484,
-   "title": "타이틀리스트 GT2 드라이버 Tour AD 50 S",
-   "price": 540000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T05:04:59Z",
-   "url": "https://m.bunjang.co.kr/products/463704484",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -116,17 +127,6 @@
    "updated_at": "2026-12-22T11:31:13Z",
    "url": "https://m.bunjang.co.kr/products/450197248",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 379781403,
-   "title": "타이틀리스트 GT2 드라이버 10도",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:21:51Z",
-   "url": "https://m.bunjang.co.kr/products/379781403",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -786,5 +786,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:11:49+09:00"
+ "collected_at": "2026-12-26T06:11:36+09:00"
 }

@@ -6,28 +6,813 @@
   "atom lt"
  ],
  "search_totals": {
-  "아크테릭스 아톰": 749,
-  "아크테릭스 아톰 LT": 193,
-  "atom lt": 88
+  "아크테릭스 아톰": 737,
+  "아크테릭스 아톰 LT": 191,
+  "atom lt": 90
  },
- "fetched": 328,
+ "fetched": 330,
  "unique": 299,
- "kept": 214,
- "used_for_stats": 201,
- "excluded_new": 13,
+ "kept": 210,
+ "used_for_stats": 196,
+ "excluded_new": 14,
  "excluded_variant": 0,
- "dropped": 85,
+ "dropped": 89,
  "stats": {
-  "count": 199,
-  "count_before_iqr": 201,
-  "median": 330000,
-  "mean": 337219,
+  "count": 193,
+  "count_before_iqr": 196,
+  "median": 332500,
+  "mean": 334077,
   "p25": 250000,
-  "p75": 408000,
+  "p75": 400000,
   "min": 89000,
-  "max": 625000
+  "max": 570000
  },
  "listings": [
+  {
+   "pid": 450968299,
+   "title": "2개 아크테릭스 아톰SL 후디 블랙 아이보리2가지",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T20:34:53Z",
+   "url": "https://m.bunjang.co.kr/products/450968299",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453485074,
+   "title": "아크테릭스 아톰 후디 캐롭 블랙 (M)",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T17:45:06Z",
+   "url": "https://m.bunjang.co.kr/products/453485074",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463373719,
+   "title": "아크테릭스 아톰 LT 후디 보이드",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T16:43:49Z",
+   "url": "https://m.bunjang.co.kr/products/463373719",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457643953,
+   "title": "아크테릭스 아톰 LT 후디 솔레스 L",
+   "price": 401000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T16:27:08Z",
+   "url": "https://m.bunjang.co.kr/products/457643953",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455734229,
+   "title": "아크테릭스 아톰 후디 블랙",
+   "price": 373000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T15:41:24Z",
+   "url": "https://m.bunjang.co.kr/products/455734229",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464396366,
+   "title": "아크테릭스 아톰",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T15:39:44Z",
+   "url": "https://m.bunjang.co.kr/products/464396366",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460428992,
+   "title": "아크테릭스 아톰 LT 논후드 블랙 M",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T15:19:29Z",
+   "url": "https://m.bunjang.co.kr/products/460428992",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 391501001,
+   "title": "아크테릭스 아톰 후디 보이드 L",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T14:17:19Z",
+   "url": "https://m.bunjang.co.kr/products/391501001",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464376006,
+   "title": "아크테릭스 아톰 SV 후디 M",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T14:04:37Z",
+   "url": "https://m.bunjang.co.kr/products/464376006",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 287243304,
+   "title": "아크테릭스 아톰 SL 후디집업 (여성용 M)",
+   "price": 225000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T13:53:43Z",
+   "url": "https://m.bunjang.co.kr/products/287243304",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445562437,
+   "title": "[L]아크테릭스 아톰 LT 후디 자켓",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T13:51:42Z",
+   "url": "https://m.bunjang.co.kr/products/445562437",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395860991,
+   "title": "아크테릭스 아톰 보르도 M",
+   "price": 359000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:59:22Z",
+   "url": "https://m.bunjang.co.kr/products/395860991",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450754267,
+   "title": "아크테릭스 아톰 후디 ar 여성 s",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:28:58Z",
+   "url": "https://m.bunjang.co.kr/products/450754267",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452206911,
+   "title": "아크테릭스 아톰lt 블랙사파이어 xl",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:28:58Z",
+   "url": "https://m.bunjang.co.kr/products/452206911",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463894962,
+   "title": "아크테릭스 아톰 후디 블랙사파이어 xl",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:28:43Z",
+   "url": "https://m.bunjang.co.kr/products/463894962",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461930617,
+   "title": "아크테릭스 아톰sv 논후드 xs 비터스",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:28:43Z",
+   "url": "https://m.bunjang.co.kr/products/461930617",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450814061,
+   "title": "아크테릭스 아톰 베이지 s",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:28:43Z",
+   "url": "https://m.bunjang.co.kr/products/450814061",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455865445,
+   "title": "아크테릭스 아톰 소울소닉 후드 s사이즈",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:28:43Z",
+   "url": "https://m.bunjang.co.kr/products/455865445",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451366835,
+   "title": "아크테릭스 아톰 LT 후디 정글",
+   "price": 332500,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:12:07Z",
+   "url": "https://m.bunjang.co.kr/products/451366835",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458498536,
+   "title": "아크테릭스 아톰 AR 후디 블랙 L",
+   "price": 410000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:10:00Z",
+   "url": "https://m.bunjang.co.kr/products/458498536",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444153470,
+   "title": "아크테릭스 아톰lt 여성 s",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:01:20Z",
+   "url": "https://m.bunjang.co.kr/products/444153470",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443054436,
+   "title": "아크테릭스 아톰ar 논후드 xxl",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:01:20Z",
+   "url": "https://m.bunjang.co.kr/products/443054436",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441740999,
+   "title": "아크테릭스 아톰 ar 블랙사파이어 논후드 s",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:01:20Z",
+   "url": "https://m.bunjang.co.kr/products/441740999",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446999688,
+   "title": "아크테릭스 아톰 여성 xs",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:01:05Z",
+   "url": "https://m.bunjang.co.kr/products/446999688",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437052299,
+   "title": "아크테릭스 아톰 후디 m",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:01:05Z",
+   "url": "https://m.bunjang.co.kr/products/437052299",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447004264,
+   "title": "아크테릭스 비터스 아톰lt s사이즈",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:01:05Z",
+   "url": "https://m.bunjang.co.kr/products/447004264",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456327794,
+   "title": "[M]아크테릭스 아톰 AR 후디 블랙(22FW 단종 모델)",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T11:45:04Z",
+   "url": "https://m.bunjang.co.kr/products/456327794",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459304201,
+   "title": "아크테릭스 아톰 AR 후디 XL (민트급)",
+   "price": 539000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T11:37:23Z",
+   "url": "https://m.bunjang.co.kr/products/459304201",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 405531378,
+   "title": "아크테릭스 빔즈 아톰 그레이",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:48:42Z",
+   "url": "https://m.bunjang.co.kr/products/405531378",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417456091,
+   "title": "아크테릭스 여성 아톰 ar 후디 네이비 s",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:47:16Z",
+   "url": "https://m.bunjang.co.kr/products/417456091",
+   "favorites": 29,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425057703,
+   "title": "아크테릭스 아톰lt 베이지 s",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:46:45Z",
+   "url": "https://m.bunjang.co.kr/products/425057703",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460030062,
+   "title": "아크테릭스 아톰 논후드 xl",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:46:38Z",
+   "url": "https://m.bunjang.co.kr/products/460030062",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450164235,
+   "title": "아크테릭스 아톰LT 포리지",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:29:18Z",
+   "url": "https://m.bunjang.co.kr/products/450164235",
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448710441,
+   "title": "아크테릭스 아톰 LT 후디 솔레스 xl 미노이 착용",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:21:48Z",
+   "url": "https://m.bunjang.co.kr/products/448710441",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441492811,
+   "title": "25FW 아크테릭스 아톰 헤비웨이트 SV 블랙 (L)",
+   "price": 510000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:18:08Z",
+   "url": "https://m.bunjang.co.kr/products/441492811",
+   "favorites": 31,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439534041,
+   "title": "아크테릭스 아톰 핑크 경량패딩",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:08:28Z",
+   "url": "https://m.bunjang.co.kr/products/439534041",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459840424,
+   "title": "아크테릭스 아톰 후디 W 블랙 L",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T09:44:23Z",
+   "url": "https://m.bunjang.co.kr/products/459840424",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463700597,
+   "title": "아크테릭스 아톰 후디 스모크 블러프",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T08:53:08Z",
+   "url": "https://m.bunjang.co.kr/products/463700597",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448235382,
+   "title": "아크테릭스 아톰 후디 24K 블랙 (XL)",
+   "price": 496000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T08:50:08Z",
+   "url": "https://m.bunjang.co.kr/products/448235382",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447756632,
+   "title": "아크테릭스 아톰LT 후디 정글",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T08:20:44Z",
+   "url": "https://m.bunjang.co.kr/products/447756632",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460920509,
+   "title": "아크테릭스 아톰 lt M",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:59:48Z",
+   "url": "https://m.bunjang.co.kr/products/460920509",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446516191,
+   "title": "아크테릭스 아톰 후디 블랙 L 새상품판매합니다",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:17:07Z",
+   "url": "https://m.bunjang.co.kr/products/446516191",
+   "favorites": 8,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464261443,
+   "title": "아크테릭스 아톰SL 후디 아크틱 실크",
+   "price": 318000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:11:30Z",
+   "url": "https://m.bunjang.co.kr/products/464261443",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464260392,
+   "title": "아크테릭스 애쉬블루 아톰LT 후디 자켓",
+   "price": 243800,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:07:00Z",
+   "url": "https://m.bunjang.co.kr/products/464260392",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464259689,
+   "title": "아크테릭스 올리브그린 아톰LT 자켓",
+   "price": 243800,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:03:55Z",
+   "url": "https://m.bunjang.co.kr/products/464259689",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464257578,
+   "title": "아크테릭스 올리브카키 아톰LT 자켓",
+   "price": 296800,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:55:34Z",
+   "url": "https://m.bunjang.co.kr/products/464257578",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459898668,
+   "title": "아크테릭스 아톰 헤비웨이트 패딩  M사이즈",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:25:44Z",
+   "url": "https://m.bunjang.co.kr/products/459898668",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382138666,
+   "title": "아크테릭스 아톰 SL 후디 스프린트",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T05:54:08Z",
+   "url": "https://m.bunjang.co.kr/products/382138666",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463700784,
+   "title": "아크테릭스 아톰sv 후디 26fw (1회 단시간 착용)",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T05:24:28Z",
+   "url": "https://m.bunjang.co.kr/products/463700784",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458837005,
+   "title": "아크테릭스 아톰lt 플루이디티 L사이즈 팝니다",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T05:20:24Z",
+   "url": "https://m.bunjang.co.kr/products/458837005",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460424275,
+   "title": "아크테릭스 아톰",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T05:17:16Z",
+   "url": "https://m.bunjang.co.kr/products/460424275",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440489768,
+   "title": "아크테릭스 아톰 헤비웨이트 m사이즈",
+   "price": 570000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T05:00:52Z",
+   "url": "https://m.bunjang.co.kr/products/440489768",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460559228,
+   "title": "아크테릭스 26FW 아톰 SV 재킷 SM (BRACKEN 컬러)",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T03:00:08Z",
+   "url": "https://m.bunjang.co.kr/products/460559228",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456662476,
+   "title": "아크테릭스 아톰 SL 후디",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T02:37:28Z",
+   "url": "https://m.bunjang.co.kr/products/456662476",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447925241,
+   "title": "아크테릭스 아톰 후디 스포트라이트 L",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T02:35:52Z",
+   "url": "https://m.bunjang.co.kr/products/447925241",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448864885,
+   "title": "아크테릭스 아톰 후디 L사이즈",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T02:03:45Z",
+   "url": "https://m.bunjang.co.kr/products/448864885",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444247060,
+   "title": "아크테릭스 한정판 아톰 xl",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T01:57:38Z",
+   "url": "https://m.bunjang.co.kr/products/444247060",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376701935,
+   "title": "아크테릭스 아톰 보이드 S",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T01:47:01Z",
+   "url": "https://m.bunjang.co.kr/products/376701935",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433312585,
+   "title": "아크테릭스 아톰 블랙사파이어 S",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T01:47:01Z",
+   "url": "https://m.bunjang.co.kr/products/433312585",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459466043,
+   "title": "아크테릭스 아톰 LT 후디 솔레이스 색상",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T01:45:17Z",
+   "url": "https://m.bunjang.co.kr/products/459466043",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464185218,
+   "title": "아크테릭스 아톰 블랙 M",
+   "price": 405000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:57:52Z",
+   "url": "https://m.bunjang.co.kr/products/464185218",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376183350,
+   "title": "아크테릭스 아톰 후디",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:56:01Z",
+   "url": "https://m.bunjang.co.kr/products/376183350",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463937394,
+   "title": "아크테릭스 아톰 후디 블랙 S",
+   "price": 205000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:49:09Z",
+   "url": "https://m.bunjang.co.kr/products/463937394",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437517261,
+   "title": "아크테릭스 아톰 ar 후디 포리지",
+   "price": 475000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:41:01Z",
+   "url": "https://m.bunjang.co.kr/products/437517261",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460378523,
+   "title": "아크테릭스 아톰 SL후디(로얄블루) L사이즈",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:35:06Z",
+   "url": "https://m.bunjang.co.kr/products/460378523",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462879999,
+   "title": "아크테릭스 아톰 AR 후디 자켓 라지(sv 헤비웨이트)",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:09:55Z",
+   "url": "https://m.bunjang.co.kr/products/462879999",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463396002,
+   "title": "XL 아크테릭스 아톰 ar 경량 패딩 자켓 블랙",
+   "price": 384000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T22:56:01Z",
+   "url": "https://m.bunjang.co.kr/products/463396002",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401152114,
+   "title": "아크테릭스 x 빔즈 아톰 LT 후디 보로 블랙 L 새제품 판매합니다.",
+   "price": 720000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T22:53:42Z",
+   "url": "https://m.bunjang.co.kr/products/401152114",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462992825,
+   "title": "아크테릭스 아톰 LT 포리지 판매합니다.",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T22:47:46Z",
+   "url": "https://m.bunjang.co.kr/products/462992825",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462824627,
+   "title": "아크테릭스 아톰 자켓 블랙 L",
+   "price": 369000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T22:46:31Z",
+   "url": "https://m.bunjang.co.kr/products/462824627",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452277073,
+   "title": "아크테릭스 아톰 후디 블랙사파이어 xs",
+   "price": 367000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T22:30:30Z",
+   "url": "https://m.bunjang.co.kr/products/452277073",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464159418,
    "title": "아크테릭스 아톰 후디 블랙 L",
@@ -35,7 +820,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T19:10:26Z",
    "url": "https://m.bunjang.co.kr/products/464159418",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -59,22 +844,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T17:19:05Z",
    "url": "https://m.bunjang.co.kr/products/461757113",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 453485074,
-   "title": "아크테릭스 아톰 후디 캐롭 블랙 (M)",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T17:01:00Z",
-   "url": "https://m.bunjang.co.kr/products/453485074",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 463614612,
@@ -84,127 +858,6 @@
    "updated_at": "2026-12-24T16:24:24Z",
    "url": "https://m.bunjang.co.kr/products/463614612",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445848488,
-   "title": "(M) 아크테릭스 아톰 ar 후디 구형 스카치로고 오렌지",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T16:12:12Z",
-   "url": "https://m.bunjang.co.kr/products/445848488",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459304201,
-   "title": "아크테릭스 아톰 AR 후디 XL (민트급)",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T15:33:31Z",
-   "url": "https://m.bunjang.co.kr/products/459304201",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461932534,
-   "title": "아크테릭스 아톰 후디 블랙",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T15:08:37Z",
-   "url": "https://m.bunjang.co.kr/products/461932534",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460428992,
-   "title": "아크테릭스 아톰 LT 논후드 블랙 M",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T15:01:40Z",
-   "url": "https://m.bunjang.co.kr/products/460428992",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437052299,
-   "title": "아크테릭스 아톰 후디 m",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T14:14:06Z",
-   "url": "https://m.bunjang.co.kr/products/437052299",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446999688,
-   "title": "아크테릭스 아톰 여성 xs",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T14:13:49Z",
-   "url": "https://m.bunjang.co.kr/products/446999688",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444153470,
-   "title": "아크테릭스 아톰lt 여성 s",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T14:13:49Z",
-   "url": "https://m.bunjang.co.kr/products/444153470",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447004264,
-   "title": "아크테릭스 비터스 아톰lt s사이즈",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T14:13:49Z",
-   "url": "https://m.bunjang.co.kr/products/447004264",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443054436,
-   "title": "아크테릭스 아톰ar 논후드 xxl",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T14:13:49Z",
-   "url": "https://m.bunjang.co.kr/products/443054436",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441740999,
-   "title": "아크테릭스 아톰 ar 블랙사파이어 논후드 s",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T14:13:49Z",
-   "url": "https://m.bunjang.co.kr/products/441740999",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458498536,
-   "title": "아크테릭스 아톰 AR 후디 블랙 L",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T14:10:00Z",
-   "url": "https://m.bunjang.co.kr/products/458498536",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -220,39 +873,6 @@
    "condition": "중고"
   },
   {
-   "pid": 445562437,
-   "title": "[L]아크테릭스 아톰 LT 후디 자켓",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T13:37:49Z",
-   "url": "https://m.bunjang.co.kr/products/445562437",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440733233,
-   "title": "아크테릭스 아톰 sv 후디 / 남성 9902모델",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T13:33:51Z",
-   "url": "https://m.bunjang.co.kr/products/440733233",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458818779,
-   "title": "[L] 아크테릭스 아톰 후디 SV",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T13:22:33Z",
-   "url": "https://m.bunjang.co.kr/products/458818779",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 447853319,
    "title": "아크테릭스 아톰lt 남성 L",
    "price": 310000,
@@ -264,244 +884,13 @@
    "condition": "중고"
   },
   {
-   "pid": 443533903,
-   "title": "아크테릭스 아톰ar xxl 블랙",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T13:03:13Z",
-   "url": "https://m.bunjang.co.kr/products/443533903",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447853436,
-   "title": "아크테릭스 아톰 m 블랙",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T13:03:06Z",
-   "url": "https://m.bunjang.co.kr/products/447853436",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450645107,
-   "title": "아크테릭스 아톰 s 사이즈",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T13:03:06Z",
-   "url": "https://m.bunjang.co.kr/products/450645107",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450645026,
-   "title": "아크테릭스 아톰 s사이즈",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T13:03:06Z",
-   "url": "https://m.bunjang.co.kr/products/450645026",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459880116,
-   "title": "아크테릭스 아톰 SL 후디 블랙 S",
-   "price": 252000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T13:01:34Z",
-   "url": "https://m.bunjang.co.kr/products/459880116",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463805547,
    "title": "아크테릭스 구형 아톰lt 자켓 틸 s사이즈",
-   "price": 240000,
+   "price": 220000,
    "status": "SELLING",
    "updated_at": "2026-12-24T12:56:50Z",
    "url": "https://m.bunjang.co.kr/products/463805547",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464090919,
-   "title": "아크테릭스 아톰 LT 후디 여성 S사이즈",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:55:29Z",
-   "url": "https://m.bunjang.co.kr/products/464090919",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444182439,
-   "title": "아크테릭스 아톰 LT 후디 M",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:55:24Z",
-   "url": "https://m.bunjang.co.kr/products/444182439",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450814061,
-   "title": "아크테릭스 아톰 베이지 s",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:52:59Z",
-   "url": "https://m.bunjang.co.kr/products/450814061",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455865445,
-   "title": "아크테릭스 아톰 소울소닉 후드 s사이즈",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:52:59Z",
-   "url": "https://m.bunjang.co.kr/products/455865445",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463894962,
-   "title": "아크테릭스 아톰 후디 블랙사파이어 xl",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:52:37Z",
-   "url": "https://m.bunjang.co.kr/products/463894962",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461930617,
-   "title": "아크테릭스 아톰sv 논후드 xs 비터스",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:52:37Z",
-   "url": "https://m.bunjang.co.kr/products/461930617",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450754267,
-   "title": "아크테릭스 아톰 후디 ar 여성 s",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:52:37Z",
-   "url": "https://m.bunjang.co.kr/products/450754267",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452206911,
-   "title": "아크테릭스 아톰lt 블랙사파이어 xl",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:52:37Z",
-   "url": "https://m.bunjang.co.kr/products/452206911",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460030062,
-   "title": "아크테릭스 아톰 논후드 xl",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:43:16Z",
-   "url": "https://m.bunjang.co.kr/products/460030062",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417456091,
-   "title": "아크테릭스 여성 아톰 ar 후디 네이비 s",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:43:16Z",
-   "url": "https://m.bunjang.co.kr/products/417456091",
-   "favorites": 29,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463700597,
-   "title": "아크테릭스 아톰 후디 스모크 블러프",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:18:04Z",
-   "url": "https://m.bunjang.co.kr/products/463700597",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460559228,
-   "title": "아크테릭스 26FW 아톰 SV 재킷 SM (BRACKEN 컬러)",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:06:21Z",
-   "url": "https://m.bunjang.co.kr/products/460559228",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459840424,
-   "title": "아크테릭스 아톰 후디 W 블랙 L",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:03:22Z",
-   "url": "https://m.bunjang.co.kr/products/459840424",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464088990,
-   "title": "아크테릭스 아톰 AR 후디 여성 S사이즈",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:02:00Z",
-   "url": "https://m.bunjang.co.kr/products/464088990",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464088295,
-   "title": "아크테릭스 아톰 SV 후디 바이탈리티 M사이즈",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T11:59:19Z",
-   "url": "https://m.bunjang.co.kr/products/464088295",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452943284,
-   "title": "아크테릭스 아톰sv후디 블랙",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T11:12:26Z",
-   "url": "https://m.bunjang.co.kr/products/452943284",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -528,28 +917,6 @@
    "condition": "중고"
   },
   {
-   "pid": 464062739,
-   "title": "아크테릭스 아톰(m)급 처",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T10:24:02Z",
-   "url": "https://m.bunjang.co.kr/products/464062739",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439534041,
-   "title": "아크테릭스 아톰 핑크 경량패딩",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T10:17:09Z",
-   "url": "https://m.bunjang.co.kr/products/439534041",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463193392,
    "title": "아크테릭스 아톰 후디 블랙 L (새상품)",
    "price": 412000,
@@ -563,57 +930,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 463937394,
-   "title": "아크테릭스 아톰 후디 블랙 S",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T09:45:33Z",
-   "url": "https://m.bunjang.co.kr/products/463937394",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450968299,
-   "title": "2개 아크테릭스 아톰SL 후디 블랙 아이보리2가지",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T09:41:37Z",
-   "url": "https://m.bunjang.co.kr/products/450968299",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464041185,
-   "title": "아크테릭스 구형 아톰 LT 후디 블랙 M",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T08:56:39Z",
-   "url": "https://m.bunjang.co.kr/products/464041185",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441492811,
-   "title": "25FW 아크테릭스 아톰 헤비웨이트 SV 블랙 (L)",
-   "price": 510000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T08:47:14Z",
-   "url": "https://m.bunjang.co.kr/products/441492811",
-   "favorites": 30,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464033575,
    "title": "아크테릭스 아톰후디 라이트그레이",
    "price": 185000,
    "status": "SELLING",
    "updated_at": "2026-12-24T08:28:17Z",
    "url": "https://m.bunjang.co.kr/products/464033575",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -624,106 +947,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T08:25:45Z",
    "url": "https://m.bunjang.co.kr/products/464032902",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450164235,
-   "title": "아크테릭스 아톰LT 포리지",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T08:06:53Z",
-   "url": "https://m.bunjang.co.kr/products/450164235",
-   "favorites": 25,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457327480,
-   "title": "아크테릭스 아톰 후디 보이드",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T07:36:56Z",
-   "url": "https://m.bunjang.co.kr/products/457327480",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432319124,
-   "title": "아크테릭스 아톰 헤비웨이트 M 사이즈",
-   "price": 426000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T07:28:33Z",
-   "url": "https://m.bunjang.co.kr/products/432319124",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462867010,
-   "title": "아크테릭스 아톰 24K L사이즈 판매합니다",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T07:24:51Z",
-   "url": "https://m.bunjang.co.kr/products/462867010",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444247060,
-   "title": "아크테릭스 한정판 아톰 xl",
-   "price": 390000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T07:19:17Z",
-   "url": "https://m.bunjang.co.kr/products/444247060",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459814254,
-   "title": "아크테릭스 아톰 SV 후디 바이틸리티M",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T06:40:56Z",
-   "url": "https://m.bunjang.co.kr/products/459814254",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 393588986,
-   "title": "아크테릭스 아톰 AR 후디 우먼 레드 L 판매합니다",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T06:37:53Z",
-   "url": "https://m.bunjang.co.kr/products/393588986",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462824627,
-   "title": "아크테릭스 아톰 자켓 블랙 L",
-   "price": 369000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T06:28:29Z",
-   "url": "https://m.bunjang.co.kr/products/462824627",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396777296,
-   "title": "아크테릭스 아톰lt 후디 보이드 void 색상 팝니다.L",
-   "price": 625000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T06:03:38Z",
-   "url": "https://m.bunjang.co.kr/products/396777296",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -739,39 +963,6 @@
    "condition": "중고"
   },
   {
-   "pid": 425548185,
-   "title": "아크테릭스 아톰 후디 솔리튜드",
-   "price": 540000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T05:00:06Z",
-   "url": "https://m.bunjang.co.kr/products/425548185",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448235382,
-   "title": "아크테릭스 아톰 후디 24K 블랙 (XL)",
-   "price": 496000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T04:49:51Z",
-   "url": "https://m.bunjang.co.kr/products/448235382",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444646824,
-   "title": "아크테릭스 아톰 베스트 네이비 (M)",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T04:49:08Z",
-   "url": "https://m.bunjang.co.kr/products/444646824",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463975954,
    "title": "아크테릭스 아톰후디",
    "price": 330000,
@@ -779,76 +970,6 @@
    "updated_at": "2026-12-24T04:44:50Z",
    "url": "https://m.bunjang.co.kr/products/463975954",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463824486,
-   "title": "아크테릭스 아톰 후디 블랙 S",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T04:37:11Z",
-   "url": "https://m.bunjang.co.kr/products/463824486",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446516191,
-   "title": "아크테릭스 아톰 후디 블랙 L 새상품판매합니다",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T04:01:38Z",
-   "url": "https://m.bunjang.co.kr/products/446516191",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462420562,
-   "title": "아크테릭스 아톰 헤비웨이트 M 사이즈",
-   "price": 293000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T03:59:45Z",
-   "url": "https://m.bunjang.co.kr/products/462420562",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463515640,
-   "title": "아크테릭스 아톰 후디 블랙 새상품 L",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T03:54:23Z",
-   "url": "https://m.bunjang.co.kr/products/463515640",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 382642141,
-   "title": "아크테릭스 아톰 sl 후디 스프린트",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T03:48:53Z",
-   "url": "https://m.bunjang.co.kr/products/382642141",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 382643569,
-   "title": "아크테릭스 아톰 LT 자켓 글리치",
-   "price": 490000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T03:48:53Z",
-   "url": "https://m.bunjang.co.kr/products/382643569",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -897,72 +1018,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463959791,
-   "title": "아크테릭스 아톰sv 블랙 L",
-   "price": 469000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T03:28:05Z",
-   "url": "https://m.bunjang.co.kr/products/463959791",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462152282,
-   "title": "아크테릭스 아톰 후디 블랙",
-   "price": 440000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T03:15:56Z",
-   "url": "https://m.bunjang.co.kr/products/462152282",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447925241,
-   "title": "아크테릭스 아톰 후디 스포트라이트 L",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T02:58:10Z",
-   "url": "https://m.bunjang.co.kr/products/447925241",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 315183874,
-   "title": "아크테릭스 아톰 AR 자켓 XL (우먼스)",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T02:37:37Z",
-   "url": "https://m.bunjang.co.kr/products/315183874",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 376701935,
-   "title": "아크테릭스 아톰 보이드 S",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T01:03:27Z",
-   "url": "https://m.bunjang.co.kr/products/376701935",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433312585,
-   "title": "아크테릭스 아톰 블랙사파이어 S",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T01:03:27Z",
-   "url": "https://m.bunjang.co.kr/products/433312585",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463907182,
    "title": "아크테릭스 아톰 sv 후디 새상품 L",
    "price": 510000,
@@ -974,17 +1029,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460378523,
-   "title": "아크테릭스 아톰 SL후디(로얄블루) L사이즈",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T00:37:07Z",
-   "url": "https://m.bunjang.co.kr/products/460378523",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 460258024,
@@ -1015,53 +1059,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T23:31:56Z",
    "url": "https://m.bunjang.co.kr/products/452721262",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459513594,
-   "title": "아크테릭스 아톰 솔리튜드 sl s사이즈 정품 급처!",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T23:22:54Z",
-   "url": "https://m.bunjang.co.kr/products/459513594",
-   "favorites": 12,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 458837005,
-   "title": "아크테릭스 아톰lt 플루이디티 L사이즈 팝니다",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T23:07:04Z",
-   "url": "https://m.bunjang.co.kr/products/458837005",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439273274,
-   "title": "아크테릭스 아톰 후디 W 미디움 팝니다",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T22:54:56Z",
-   "url": "https://m.bunjang.co.kr/products/439273274",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455734229,
-   "title": "아크테릭스 아톰 후디 블랙",
-   "price": 373000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T22:18:50Z",
-   "url": "https://m.bunjang.co.kr/products/455734229",
-   "favorites": 1,
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -1072,7 +1070,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T16:17:02Z",
    "url": "https://m.bunjang.co.kr/products/463878826",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1083,40 +1081,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T16:12:41Z",
    "url": "https://m.bunjang.co.kr/products/463878302",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457643953,
-   "title": "아크테릭스 아톰 LT 후디 솔레스 L",
-   "price": 401000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T16:07:09Z",
-   "url": "https://m.bunjang.co.kr/products/457643953",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463700784,
-   "title": "아크테릭스 아톰sv 후디 26fw (1회 단시간 착용)",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:28:09Z",
-   "url": "https://m.bunjang.co.kr/products/463700784",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462300504,
-   "title": "아크테릭스 아톰 후디 자켓 판매합니다",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:16:31Z",
-   "url": "https://m.bunjang.co.kr/products/462300504",
-   "favorites": 14,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1161,17 +1126,6 @@
    "updated_at": "2026-12-23T10:35:22Z",
    "url": "https://m.bunjang.co.kr/products/463784889",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448710441,
-   "title": "아크테릭스 아톰 LT 후디 솔레스 xl 미노이 착용",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:29:41Z",
-   "url": "https://m.bunjang.co.kr/products/448710441",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -1283,7 +1237,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T05:42:33Z",
    "url": "https://m.bunjang.co.kr/products/463709083",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -1314,17 +1268,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 462260308,
-   "title": "아크테릭스 아톰 LT 후디 (구형) 블랙 XL",
-   "price": 277000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:21:45Z",
-   "url": "https://m.bunjang.co.kr/products/462260308",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463703507,
    "title": "아크테릭스 아톰 AR 자켓 블랙 M",
    "price": 530000,
@@ -1342,7 +1285,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T05:14:04Z",
    "url": "https://m.bunjang.co.kr/products/463702288",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1364,7 +1307,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T04:38:18Z",
    "url": "https://m.bunjang.co.kr/products/463694301",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1380,24 +1323,13 @@
    "condition": "중고"
   },
   {
-   "pid": 451366835,
-   "title": "아크테릭스 아톰 LT 후디 정글",
-   "price": 332500,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:30:35Z",
-   "url": "https://m.bunjang.co.kr/products/451366835",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 443094768,
    "title": "(M)아크테릭스 아톰lt 후디 블랙",
    "price": 405000,
    "status": "SELLING",
    "updated_at": "2026-12-23T01:50:23Z",
    "url": "https://m.bunjang.co.kr/products/443094768",
-   "favorites": 19,
+   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -1419,31 +1351,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T12:00:22Z",
    "url": "https://m.bunjang.co.kr/products/459999911",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463474501,
-   "title": "아크테릭스 아톰 후디 블랙 L 정품 (새상품)",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:41:39Z",
-   "url": "https://m.bunjang.co.kr/products/463474501",
    "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463373719,
-   "title": "아크테릭스 아톰 LT 후디 보이드",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T07:49:43Z",
-   "url": "https://m.bunjang.co.kr/products/463373719",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1455,6 +1363,52 @@
    "updated_at": "2026-12-22T01:44:20Z",
    "url": "https://m.bunjang.co.kr/products/463376134",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463367194,
+   "title": "아크테릭스 아톰 후디 블랙 L (새상품, 크림 정품택)",
+   "price": 408000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T00:49:31Z",
+   "url": "https://m.bunjang.co.kr/products/463367194",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463359765,
+   "title": "아크테릭스 아톰 헤비웨이트 후디 블랙 s",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T23:49:18Z",
+   "url": "https://m.bunjang.co.kr/products/463359765",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463338343,
+   "title": "아크테릭스 아톰후디 바막",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T17:52:44Z",
+   "url": "https://m.bunjang.co.kr/products/463338343",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463206279,
+   "title": "아크테릭스 아톰 후디 SV 그레이 s",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T09:18:09Z",
+   "url": "https://m.bunjang.co.kr/products/463206279",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1481,6 +1435,28 @@
    "condition": "중고"
   },
   {
+   "pid": 463157155,
+   "title": "아크테릭스 아톰S",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T06:18:45Z",
+   "url": "https://m.bunjang.co.kr/products/463157155",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463143082,
+   "title": "아크테릭스 아톰 s",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T05:20:32Z",
+   "url": "https://m.bunjang.co.kr/products/463143082",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 440586810,
    "title": "아크테릭스 아톰 lt",
    "price": 280000,
@@ -1492,24 +1468,13 @@
    "condition": "중고"
   },
   {
-   "pid": 462992825,
-   "title": "아크테릭스 아톰 LT 포리지 판매합니다.",
-   "price": 350000,
+   "pid": 463094193,
+   "title": "아크테릭스 아톰",
+   "price": 330000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T15:44:08Z",
-   "url": "https://m.bunjang.co.kr/products/462992825",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460920509,
-   "title": "아크테릭스 아톰 lt M",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T15:24:21Z",
-   "url": "https://m.bunjang.co.kr/products/460920509",
-   "favorites": 9,
+   "updated_at": "2026-12-21T01:35:17Z",
+   "url": "https://m.bunjang.co.kr/products/463094193",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1577,7 +1542,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T06:00:39Z",
    "url": "https://m.bunjang.co.kr/products/459900443",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1593,24 +1558,13 @@
    "condition": "중고"
   },
   {
-   "pid": 447756632,
-   "title": "아크테릭스 아톰LT 후디 정글",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:55:29Z",
-   "url": "https://m.bunjang.co.kr/products/447756632",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461903107,
    "title": "아크테릭스 아톰 lt m사이즈",
    "price": 250000,
    "status": "SELLING",
    "updated_at": "2026-12-17T08:53:56Z",
    "url": "https://m.bunjang.co.kr/products/461903107",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1813,17 +1767,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459914630,
-   "title": "아크테릭스 아톰 LT 후디 XL사이즈",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-12T09:29:01Z",
-   "url": "https://m.bunjang.co.kr/products/459914630",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 446777940,
    "title": "아크테릭스 아톰 lt 후디 플루이디티 l",
    "price": 245000,
@@ -1831,17 +1774,6 @@
    "updated_at": "2026-12-12T06:22:04Z",
    "url": "https://m.bunjang.co.kr/products/446777940",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459466043,
-   "title": "아크테릭스 아톰 LT 후디 솔레이스 색상",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T04:10:19Z",
-   "url": "https://m.bunjang.co.kr/products/459466043",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1987,6 +1919,17 @@
    "updated_at": "2026-12-02T00:28:43Z",
    "url": "https://m.bunjang.co.kr/products/455987642",
    "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434135327,
+   "title": "아크테릭스 아톰 LT 후디 / Squid Ink / 사이즈 L 김원중님",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-11-30T09:52:34Z",
+   "url": "https://m.bunjang.co.kr/products/434135327",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -2356,6 +2299,19 @@
    "condition": "중고"
   },
   {
+   "pid": 432218976,
+   "title": "아크테릭스 아톰 LT (XL) 새상품 팝니다",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-09-16T07:04:32Z",
+   "url": "https://m.bunjang.co.kr/products/432218976",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 388385269,
    "title": "(M) 여성용 아크테릭스 ATOM 아톰 LT 경량 패딩 자켓 재킷",
    "price": 190000,
@@ -2411,5 +2367,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:52:20+09:00"
+ "collected_at": "2026-12-26T05:51:48+09:00"
 }

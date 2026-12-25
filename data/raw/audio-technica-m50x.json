@@ -5,38 +5,27 @@
   "오디오테크니카 ATH-M50x"
  ],
  "search_totals": {
-  "ATH-M50x": 10,
-  "오디오테크니카 ATH-M50x": 9
+  "ATH-M50x": 8,
+  "오디오테크니카 ATH-M50x": 7
  },
- "fetched": 19,
- "unique": 10,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 15,
+ "unique": 8,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 195000,
-  "mean": 170833,
-  "p25": 126250,
+  "count": 4,
+  "median": 200000,
+  "mean": 197500,
+  "p25": 190000,
   "p75": 200000,
-  "min": 100000,
-  "max": 200000
+  "min": 190000,
+  "max": 200000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 464060040,
-   "title": "오디오테크니카 ATH-M50x 헤드폰",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T11:38:03Z",
-   "url": "https://m.bunjang.co.kr/products/464060040",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 464044059,
    "title": "오디오테크니카 ATH-M50x 헤드폰 미개봉",
@@ -49,17 +38,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462670864,
-   "title": "오디오테크니카 ATH-M50x 헤드폰",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T00:19:28Z",
-   "url": "https://m.bunjang.co.kr/products/462670864",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 460972757,
@@ -106,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:02:06+09:00"
+ "collected_at": "2026-12-26T06:06:39+09:00"
 }

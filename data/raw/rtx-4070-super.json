@@ -8,21 +8,21 @@
  ],
  "search_totals": {
   "RTX 4070 SUPER": 413,
-  "RTX 4070 슈퍼": 133,
-  "4070 SUPER": 455,
+  "RTX 4070 슈퍼": 152,
+  "4070 SUPER": 453,
   "4070 슈퍼 그래픽카드": 0
  },
- "fetched": 349,
- "unique": 142,
+ "fetched": 360,
+ "unique": 152,
  "kept": 3,
  "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 139,
+ "dropped": 149,
  "stats": {
   "count": 3,
-  "median": 1070000,
-  "mean": 1105533,
+  "median": 1050000,
+  "mean": 1098867,
   "p25": 970000,
   "p75": 1276600,
   "min": 970000,
@@ -31,6 +31,17 @@
  },
  "listings": [
   {
+   "pid": 462401929,
+   "title": "RTX 4070 SUPER",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T02:54:27Z",
+   "url": "https://m.bunjang.co.kr/products/462401929",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 463191764,
    "title": "만리 4070 super",
    "price": 970000,
@@ -38,17 +49,6 @@
    "updated_at": "2026-12-23T23:52:17Z",
    "url": "https://m.bunjang.co.kr/products/463191764",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462401929,
-   "title": "RTX 4070 SUPER",
-   "price": 1070000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:37:43Z",
-   "url": "https://m.bunjang.co.kr/products/462401929",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -64,5 +64,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:33:02+09:00"
+ "collected_at": "2026-12-26T05:36:55+09:00"
 }

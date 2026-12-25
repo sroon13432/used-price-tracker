@@ -5,27 +5,38 @@
   "B660 메인보드"
  ],
  "search_totals": {
-  "B660": 391,
-  "B660 메인보드": 22
+  "B660": 398,
+  "B660 메인보드": 23
  },
- "fetched": 142,
- "unique": 114,
- "kept": 27,
- "used_for_stats": 26,
+ "fetched": 143,
+ "unique": 115,
+ "kept": 28,
+ "used_for_stats": 27,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 87,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 26,
+  "count": 27,
+  "count_before_iqr": 27,
   "median": 90000,
-  "mean": 107577,
-  "p25": 69750,
-  "p75": 140000,
+  "mean": 106926,
+  "p25": 70000,
+  "p75": 130000,
   "min": 45000,
   "max": 213000
  },
  "listings": [
+  {
+   "pid": 464186797,
+   "title": "Rog strix b660-i INTEL 메인보드",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T01:06:36Z",
+   "url": "https://m.bunjang.co.kr/products/464186797",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463384739,
    "title": "[12~14th] ASUS TUF Gaming B660M-PLUS D4",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T19:11:22Z",
    "url": "https://m.bunjang.co.kr/products/463384739",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T13:36:46Z",
    "url": "https://m.bunjang.co.kr/products/452236459",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -77,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T13:36:39Z",
    "url": "https://m.bunjang.co.kr/products/452236106",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -329,5 +340,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:21:36+09:00"
+ "collected_at": "2026-12-26T06:21:33+09:00"
 }

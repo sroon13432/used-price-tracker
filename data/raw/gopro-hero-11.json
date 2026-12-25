@@ -6,28 +6,52 @@
   "히어로11"
  ],
  "search_totals": {
-  "고프로 히어로 11": 29,
-  "GoPro Hero 11": 1,
-  "히어로11": 222
+  "고프로 히어로 11": 28,
+  "GoPro Hero 11": 2,
+  "히어로11": 221
  },
  "fetched": 150,
- "unique": 120,
+ "unique": 121,
  "kept": 20,
- "used_for_stats": 20,
- "excluded_new": 0,
+ "used_for_stats": 19,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 100,
+ "dropped": 101,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
+  "count": 19,
+  "count_before_iqr": 19,
   "median": 330000,
-  "mean": 339463,
+  "mean": 342593,
   "p25": 300000,
   "p75": 400000,
   "min": 201760,
   "max": 450000
  },
  "listings": [
+  {
+   "pid": 413425045,
+   "title": "고프로 히어로 11 블랙 펌웨어 수정판 S급 팝니다",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T13:25:52Z",
+   "url": "https://m.bunjang.co.kr/products/413425045",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464190725,
+   "title": "고프로 Hero 11 Black 블랙(새상품)",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T01:31:37Z",
+   "url": "https://m.bunjang.co.kr/products/464190725",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 455735275,
    "title": "고프로 히어로 11 블랙 미니 액션캠 과 방수 다이브 케이스 (둘다 새거에요)",
@@ -51,19 +75,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462718529,
-   "title": "고프로 히어로11 풀세트 (배터리2 올란지볼타)",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T11:17:19Z",
-   "url": "https://m.bunjang.co.kr/products/462718529",
-   "favorites": 5,
-   "tags": [
-    "배터리효율"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 463661546,
    "title": "고프로 히어로 11",
    "price": 300000,
@@ -71,17 +82,6 @@
    "updated_at": "2026-12-23T02:16:59Z",
    "url": "https://m.bunjang.co.kr/products/463661546",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413425045,
-   "title": "고프로 히어로 11 블랙 펌웨어 수정판 S급 팝니다",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T03:07:28Z",
-   "url": "https://m.bunjang.co.kr/products/413425045",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -253,5 +253,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:47:24+09:00"
+ "collected_at": "2026-12-26T05:46:46+09:00"
 }

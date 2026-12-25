@@ -5,27 +5,38 @@
   "GTX 1660 Ti 6GB"
  ],
  "search_totals": {
-  "GTX 1660 Ti": 32,
-  "GTX 1660 Ti 6GB": 8
+  "GTX 1660 Ti": 31,
+  "GTX 1660 Ti 6GB": 9
  },
  "fetched": 40,
- "unique": 32,
- "kept": 6,
- "used_for_stats": 6,
+ "unique": 31,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 24,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 155000,
-  "mean": 156500,
-  "p25": 133750,
-  "p75": 178500,
-  "min": 100000,
-  "max": 219000
+  "count": 5,
+  "count_before_iqr": 7,
+  "median": 160000,
+  "mean": 156000,
+  "p25": 147500,
+  "p75": 162500,
+  "min": 145000,
+  "max": 165000
  },
  "listings": [
+  {
+   "pid": 464321990,
+   "title": "MSI 지포스 GTX 1660 Ti 게이밍 X D6 6GB 트윈프로져7",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:46:11Z",
+   "url": "https://m.bunjang.co.kr/products/464321990",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463076207,
    "title": "이엠텍 NVIDIA GeForce GTX 1660 Ti 6GB",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T20:54:31Z",
    "url": "https://m.bunjang.co.kr/products/463076207",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -88,10 +99,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T06:44:05Z",
    "url": "https://m.bunjang.co.kr/products/436011886",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:57:13+09:00"
+ "collected_at": "2026-12-26T05:56:46+09:00"
 }

@@ -4,26 +4,37 @@
   "하이브리드 자전거"
  ],
  "search_totals": {
-  "하이브리드 자전거": 126
+  "하이브리드 자전거": 125
  },
- "fetched": 120,
- "unique": 120,
- "kept": 70,
- "used_for_stats": 69,
+ "fetched": 107,
+ "unique": 107,
+ "kept": 68,
+ "used_for_stats": 67,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 50,
+ "dropped": 39,
  "stats": {
-  "count": 64,
-  "count_before_iqr": 69,
-  "median": 180000,
-  "mean": 222328,
-  "p25": 101250,
+  "count": 63,
+  "count_before_iqr": 67,
+  "median": 200000,
+  "mean": 234667,
+  "p25": 120000,
   "p75": 300000,
   "min": 70000,
-  "max": 670000
+  "max": 690000
  },
  "listings": [
+  {
+   "pid": 464222739,
+   "title": "[가격협의 가능] 루이가르노 화이트 하이브리드 자전거 (생활기스 소량, 상태 양호)",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T04:18:15Z",
+   "url": "https://m.bunjang.co.kr/products/464222739",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458309643,
    "title": "트렉 fx3 하이브리드 자전거 L",
@@ -86,7 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T07:25:13Z",
    "url": "https://m.bunjang.co.kr/products/463453982",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -160,17 +171,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 459552866,
-   "title": "생활용 고급 하이브리드 자전거",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:43:42Z",
-   "url": "https://m.bunjang.co.kr/products/459552866",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 418984873,
    "title": "블랙잭 하이브리드 자전거 블랙/레드",
    "price": 150000,
@@ -200,17 +200,6 @@
    "updated_at": "2026-12-10T04:39:49Z",
    "url": "https://m.bunjang.co.kr/products/459185567",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 270815171,
-   "title": "씨티크루저 제트21 하이브리드 자전거",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T03:16:29Z",
-   "url": "https://m.bunjang.co.kr/products/270815171",
-   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -289,7 +278,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T23:21:50Z",
    "url": "https://m.bunjang.co.kr/products/454603688",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -355,7 +344,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T04:30:21Z",
    "url": "https://m.bunjang.co.kr/products/448195866",
-   "favorites": 31,
+   "favorites": 33,
    "tags": [],
    "condition": "중고"
   },
@@ -632,7 +621,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-25T11:55:19Z",
    "url": "https://m.bunjang.co.kr/products/410250186",
-   "favorites": 17,
+   "favorites": 18,
    "tags": [
     "급처"
    ],
@@ -722,7 +711,7 @@
    "status": "SELLING",
    "updated_at": "2026-03-05T06:23:00Z",
    "url": "https://m.bunjang.co.kr/products/393274696",
-   "favorites": 24,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -733,7 +722,7 @@
    "status": "SELLING",
    "updated_at": "2026-03-05T06:21:06Z",
    "url": "https://m.bunjang.co.kr/products/393274358",
-   "favorites": 26,
+   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -782,17 +771,6 @@
    "condition": "중고"
   },
   {
-   "pid": 251264080,
-   "title": "하이브리드자전거",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-01-20T03:52:17Z",
-   "url": "https://m.bunjang.co.kr/products/251264080",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 383332752,
    "title": "알톤 알시티 엔도 24 하이브리드 자전거",
    "price": 300000,
@@ -804,5 +782,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:31:23+09:00"
+ "collected_at": "2026-12-26T06:26:31+09:00"
 }

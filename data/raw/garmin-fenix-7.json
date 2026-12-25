@@ -12,19 +12,19 @@
  },
  "fetched": 25,
  "unique": 25,
- "kept": 13,
- "used_for_stats": 12,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 13,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 980000,
-  "mean": 930833,
-  "p25": 737500,
-  "p75": 1137500,
-  "min": 430000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 1050000,
+  "mean": 976364,
+  "p25": 850000,
+  "p75": 1150000,
+  "min": 530000,
   "max": 1300000
  },
  "listings": [
@@ -33,9 +33,9 @@
    "title": "가민 피닉스8 아몰레드 47mm",
    "price": 900000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T10:52:46Z",
+   "updated_at": "2026-12-25T03:15:04Z",
    "url": "https://m.bunjang.co.kr/products/459587100",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T13:04:58Z",
    "url": "https://m.bunjang.co.kr/products/458899982",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [
     "AS/보증"
    ],
@@ -132,17 +132,6 @@
    "condition": "중고"
   },
   {
-   "pid": 456443939,
-   "title": "가민 피닉스7 솔라 47mm",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T01:40:05Z",
-   "url": "https://m.bunjang.co.kr/products/456443939",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 443499810,
    "title": "Garmin Fenix 7 사파이어 솔라(미개봉 새상품)",
    "price": 700000,
@@ -178,5 +167,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:52:20+09:00"
+ "collected_at": "2026-12-26T05:51:48+09:00"
 }

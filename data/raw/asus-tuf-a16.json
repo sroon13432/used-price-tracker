@@ -5,34 +5,45 @@
   "ASUS TUF 게이밍 A16"
  ],
  "search_totals": {
-  "ASUS TUF A16": 44,
-  "ASUS TUF 게이밍 A16": 25
+  "ASUS TUF A16": 42,
+  "ASUS TUF 게이밍 A16": 23
  },
- "fetched": 69,
- "unique": 44,
- "kept": 12,
- "used_for_stats": 11,
+ "fetched": 65,
+ "unique": 42,
+ "kept": 11,
+ "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 32,
+ "dropped": 31,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 750000,
-  "mean": 814000,
-  "p25": 529000,
-  "p75": 1100000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 725000,
+  "mean": 785400,
+  "p25": 504250,
+  "p75": 1025000,
   "min": 420000,
   "max": 1300000
  },
  "listings": [
   {
-   "pid": 464064507,
-   "title": "ASUS TUF F17 게이밍 노트북 17.3인치 i7 RTX4060 144Hz 램16GB",
-   "price": 1100000,
+   "pid": 462856837,
+   "title": "ASUS TUF GAMING A16(더 이상 가격 안 내립니다.)",
+   "price": 1300000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T14:23:15Z",
-   "url": "https://m.bunjang.co.kr/products/464064507",
+   "updated_at": "2026-12-25T08:36:16Z",
+   "url": "https://m.bunjang.co.kr/products/462856837",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458623669,
+   "title": "에이수스 TUF 게이밍 A16 메카 그레이 노트북",
+   "price": 1250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:46:32Z",
+   "url": "https://m.bunjang.co.kr/products/458623669",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -49,17 +60,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462856837,
-   "title": "ASUS TUF GAMING A16(더 이상 가격 안 내립니다.)",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T07:45:54Z",
-   "url": "https://m.bunjang.co.kr/products/462856837",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463987337,
    "title": "ASUS  TUF 게이밍노트북 RTX3050 16GB 512GB",
    "price": 700000,
@@ -71,24 +71,13 @@
    "condition": "중고"
   },
   {
-   "pid": 458623669,
-   "title": "에이수스 TUF 게이밍 A16 메카 그레이 노트북",
-   "price": 1250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T09:32:54Z",
-   "url": "https://m.bunjang.co.kr/products/458623669",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463643362,
    "title": "ASUS TUF Gaming B550 Plus, Ryzen 7 5800X, DDR4 16GB",
    "price": 430000,
    "status": "SELLING",
    "updated_at": "2026-12-23T00:27:28Z",
    "url": "https://m.bunjang.co.kr/products/463643362",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -161,5 +150,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:57:13+09:00"
+ "collected_at": "2026-12-26T05:56:46+09:00"
 }

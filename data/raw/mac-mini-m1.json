@@ -4,26 +4,39 @@
   "맥 미니 M1"
  ],
  "search_totals": {
-  "맥 미니 M1": 154
+  "맥 미니 M1": 155
  },
  "fetched": 120,
  "unique": 120,
- "kept": 5,
- "used_for_stats": 2,
+ "kept": 6,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 3,
- "dropped": 115,
+ "dropped": 114,
  "stats": {
-  "count": 2,
-  "median": 485000,
-  "mean": 485000,
+  "count": 3,
+  "median": 500000,
+  "mean": 540000,
   "p25": 470000,
-  "p75": 500000,
+  "p75": 650000,
   "min": 470000,
-  "max": 500000,
+  "max": 650000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464358528,
+   "title": "맥미니 M1 16/256 풀박",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:59:16Z",
+   "url": "https://m.bunjang.co.kr/products/464358528",
+   "favorites": 3,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 462572783,
    "title": "M1 맥미니 8GB / 512GB 팝니다 (24시간 AI 봇 / 자동화 / 서브 PC 강추)",
@@ -42,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T11:13:38Z",
    "url": "https://m.bunjang.co.kr/products/462884417",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -80,5 +93,5 @@
    "condition": "상위구성"
   }
  ],
- "collected_at": "2026-12-25T05:57:13+09:00"
+ "collected_at": "2026-12-26T05:56:46+09:00"
 }

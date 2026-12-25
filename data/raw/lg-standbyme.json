@@ -6,36 +6,47 @@
   "엘지 스탠바이미"
  ],
  "search_totals": {
-  "LG 스탠바이미": 64,
-  "스탠바이미 27": 27,
-  "엘지 스탠바이미": 64
+  "LG 스탠바이미": 63,
+  "스탠바이미 27": 26,
+  "엘지 스탠바이미": 63
  },
- "fetched": 155,
- "unique": 67,
- "kept": 44,
- "used_for_stats": 33,
+ "fetched": 152,
+ "unique": 66,
+ "kept": 43,
+ "used_for_stats": 32,
  "excluded_new": 11,
  "excluded_variant": 0,
  "dropped": 23,
  "stats": {
-  "count": 33,
-  "count_before_iqr": 33,
-  "median": 716000,
-  "mean": 746515,
-  "p25": 515000,
-  "p75": 1000000,
+  "count": 32,
+  "count_before_iqr": 32,
+  "median": 708000,
+  "mean": 747344,
+  "p25": 535000,
+  "p75": 1025000,
   "min": 229000,
   "max": 1200000
  },
  "listings": [
   {
-   "pid": 464045281,
-   "title": "LG 스탠바이미 1세대  27인치 화이트",
-   "price": 490000,
+   "pid": 450157149,
+   "title": "LG 스탠바이미",
+   "price": 560000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T09:14:42Z",
-   "url": "https://m.bunjang.co.kr/products/464045281",
-   "favorites": 0,
+   "updated_at": "2026-12-25T05:27:23Z",
+   "url": "https://m.bunjang.co.kr/products/450157149",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464225991,
+   "title": "LG 스탠바이미 27ART10DQPL",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T04:34:16Z",
+   "url": "https://m.bunjang.co.kr/products/464225991",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T08:56:10Z",
    "url": "https://m.bunjang.co.kr/products/101075640",
-   "favorites": 330,
+   "favorites": 331,
    "tags": [],
    "condition": "중고"
   },
@@ -58,28 +69,6 @@
    "updated_at": "2026-12-24T03:11:01Z",
    "url": "https://m.bunjang.co.kr/products/463956406",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450157149,
-   "title": "LG 스탠바이미",
-   "price": 560000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T01:35:57Z",
-   "url": "https://m.bunjang.co.kr/products/450157149",
-   "favorites": 26,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461023036,
-   "title": "LG 스탠바이미 2 27LX6TPGA",
-   "price": 780000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:40:00Z",
-   "url": "https://m.bunjang.co.kr/products/461023036",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -538,5 +527,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-25T05:47:24+09:00"
+ "collected_at": "2026-12-26T05:51:48+09:00"
 }

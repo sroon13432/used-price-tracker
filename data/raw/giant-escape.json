@@ -4,15 +4,15 @@
   "자이언트 에스케이프"
  ],
  "search_totals": {
-  "자이언트 에스케이프": 13
+  "자이언트 에스케이프": 14
  },
- "fetched": 13,
- "unique": 13,
+ "fetched": 14,
+ "unique": 14,
  "kept": 11,
  "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 3,
  "stats": {
   "count": 10,
   "count_before_iqr": 11,
@@ -24,6 +24,17 @@
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 418269420,
+   "title": "자이언트 에스케이프 3. 디스크MTB 자전거",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T23:03:28Z",
+   "url": "https://m.bunjang.co.kr/products/418269420",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463775060,
    "title": "자이언트 에스케이프3",
@@ -64,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T07:25:13Z",
    "url": "https://m.bunjang.co.kr/products/463453982",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -76,17 +87,6 @@
    "updated_at": "2026-12-17T13:10:08Z",
    "url": "https://m.bunjang.co.kr/products/430666474",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418269420,
-   "title": "자이언트 에스케이프 3. 디스크MTB 자전거",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T00:14:18Z",
-   "url": "https://m.bunjang.co.kr/products/418269420",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -146,5 +146,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:16:43+09:00"
+ "collected_at": "2026-12-26T06:16:35+09:00"
 }

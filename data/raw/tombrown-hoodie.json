@@ -4,26 +4,37 @@
   "톰브라운 후디"
  ],
  "search_totals": {
-  "톰브라운 후디": 23
+  "톰브라운 후디": 24
  },
- "fetched": 23,
- "unique": 23,
- "kept": 18,
- "used_for_stats": 18,
+ "fetched": 24,
+ "unique": 24,
+ "kept": 17,
+ "used_for_stats": 17,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 7,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 18,
+  "count": 14,
+  "count_before_iqr": 17,
   "median": 400000,
-  "mean": 379200,
-  "p25": 330000,
-  "p75": 400000,
+  "mean": 382714,
+  "p25": 345000,
+  "p75": 407500,
   "min": 270000,
   "max": 480000
  },
  "listings": [
+  {
+   "pid": 445546309,
+   "title": "2 톰브라운 사선완장 후드티",
+   "price": 298000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T08:56:47Z",
+   "url": "https://m.bunjang.co.kr/products/445546309",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 226275396,
    "title": "톰브라운 백삼선 후드티",
@@ -54,17 +65,6 @@
    "updated_at": "2026-12-21T12:47:41Z",
    "url": "https://m.bunjang.co.kr/products/182029395",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445546309,
-   "title": "2 톰브라운 사선완장 후드티",
-   "price": 298000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T12:05:32Z",
-   "url": "https://m.bunjang.co.kr/products/445546309",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -120,17 +120,6 @@
    "updated_at": "2026-11-13T06:32:59Z",
    "url": "https://m.bunjang.co.kr/products/448223677",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445876094,
-   "title": "톰 브라운 클래식 4바 래글런 지퍼 후디 S",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-11-04T17:20:16Z",
-   "url": "https://m.bunjang.co.kr/products/445876094",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -223,5 +212,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:11:49+09:00"
+ "collected_at": "2026-12-26T06:11:36+09:00"
 }

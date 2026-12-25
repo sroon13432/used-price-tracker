@@ -6,36 +6,80 @@
   "3060ti"
  ],
  "search_totals": {
-  "RTX 3060 Ti": 1036,
+  "RTX 3060 Ti": 1062,
   "3060 Ti 그래픽카드": 14,
-  "3060ti": 1074
+  "3060ti": 1095
  },
  "fetched": 254,
- "unique": 71,
- "kept": 25,
- "used_for_stats": 25,
+ "unique": 63,
+ "kept": 23,
+ "used_for_stats": 23,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 46,
+ "dropped": 40,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 25,
-  "median": 380000,
-  "mean": 370800,
-  "p25": 330000,
+  "count": 23,
+  "count_before_iqr": 23,
+  "median": 370000,
+  "mean": 370870,
+  "p25": 340000,
   "p75": 400000,
   "min": 285000,
   "max": 470000
  },
  "listings": [
   {
+   "pid": 462422086,
+   "title": "Geforce rtx 3060ti ventus 8G",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:33:04Z",
+   "url": "https://m.bunjang.co.kr/products/462422086",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 457721613,
    "title": "상태초극상 // 라데온 레드데빌 rx6650xt>>rtx3060ti 이상급 // 쿨거래만여",
    "price": 310000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T05:22:13Z",
+   "updated_at": "2026-12-25T07:26:18Z",
    "url": "https://m.bunjang.co.kr/products/457721613",
-   "favorites": 1,
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452340378,
+   "title": "GeForce RTX 3060 Ti GAMING OC D6X 8G",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T01:24:45Z",
+   "url": "https://m.bunjang.co.kr/products/452340378",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464164501,
+   "title": "기가바이트 RTX 3060 Ti EAGLE OC D6 8GB",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T21:23:57Z",
+   "url": "https://m.bunjang.co.kr/products/464164501",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463476340,
+   "title": "MSI GeForce RTX 2080 SUPER Ventus XS OC(3060ti 급)",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T20:55:23Z",
+   "url": "https://m.bunjang.co.kr/products/463476340",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T02:30:24Z",
    "url": "https://m.bunjang.co.kr/products/463948420",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -62,57 +106,13 @@
    "condition": "중고"
   },
   {
-   "pid": 462422086,
-   "title": "Geforce rtx 3060ti ventus 8G",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T16:41:19Z",
-   "url": "https://m.bunjang.co.kr/products/462422086",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463785228,
-   "title": "msi rtx 3060ti gaming x",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:36:30Z",
-   "url": "https://m.bunjang.co.kr/products/463785228",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452340378,
-   "title": "GeForce RTX 3060 Ti GAMING OC D6X 8G",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T03:07:14Z",
-   "url": "https://m.bunjang.co.kr/products/452340378",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463476340,
-   "title": "MSI GeForce RTX 2080 SUPER Ventus XS OC(3060ti 급)",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T08:48:31Z",
-   "url": "https://m.bunjang.co.kr/products/463476340",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463339123,
    "title": "조탁RTX3060ti",
    "price": 340000,
    "status": "SELLING",
    "updated_at": "2026-12-21T18:06:18Z",
    "url": "https://m.bunjang.co.kr/products/463339123",
-   "favorites": 8,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -123,7 +123,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T12:13:19Z",
    "url": "https://m.bunjang.co.kr/products/462569586",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -150,35 +150,13 @@
    "condition": "중고"
   },
   {
-   "pid": 462203847,
-   "title": "지포스 GALAX RTX 3060 Ti OC 화이트",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T10:00:39Z",
-   "url": "https://m.bunjang.co.kr/products/462203847",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459160454,
    "title": "갤럭시 GALAX 지포스 RTX 3060 Ti EX WHITE OC D6 8GB LHR",
    "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-17T17:03:32Z",
    "url": "https://m.bunjang.co.kr/products/459160454",
-   "favorites": 38,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460975110,
-   "title": "컬러풀 iGame RTX 3060Ti Ultra OC D6 8GB 화이트",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T00:16:00Z",
-   "url": "https://m.bunjang.co.kr/products/460975110",
-   "favorites": 30,
+   "favorites": 39,
    "tags": [],
    "condition": "중고"
   },
@@ -189,7 +167,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T14:37:19Z",
    "url": "https://m.bunjang.co.kr/products/455773078",
-   "favorites": 13,
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -222,7 +200,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T08:48:49Z",
    "url": "https://m.bunjang.co.kr/products/451674200",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -280,7 +258,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-27T03:09:57Z",
    "url": "https://m.bunjang.co.kr/products/435086675",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -307,5 +285,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:33:02+09:00"
+ "collected_at": "2026-12-26T05:36:55+09:00"
 }

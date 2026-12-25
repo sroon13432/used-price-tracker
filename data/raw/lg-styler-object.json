@@ -11,31 +11,33 @@
  "fetched": 62,
  "unique": 36,
  "kept": 33,
- "used_for_stats": 31,
- "excluded_new": 2,
+ "used_for_stats": 30,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
+  "count": 30,
+  "count_before_iqr": 30,
   "median": 800000,
-  "mean": 920935,
+  "mean": 921633,
   "p25": 650000,
-  "p75": 1150000,
+  "p75": 1152500,
   "min": 479000,
   "max": 1650000
  },
  "listings": [
   {
-   "pid": 463496114,
-   "title": "LG전자 2026 new 오브제컬렉션 스타일러",
-   "price": 900000,
+   "pid": 464301446,
+   "title": "LG 오브제컬렉션 스타일러 5벌 샌드 베이지 - 새상품",
+   "price": 1200000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T03:50:13Z",
-   "url": "https://m.bunjang.co.kr/products/463496114",
+   "updated_at": "2026-12-25T09:43:39Z",
+   "url": "https://m.bunjang.co.kr/products/464301446",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 439167536,
@@ -396,5 +398,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:06:57+09:00"
+ "collected_at": "2026-12-26T06:06:39+09:00"
 }

@@ -5,33 +5,44 @@
   "라이젠 9 7950X3D"
  ],
  "search_totals": {
-  "라이젠 7950X3D": 13,
-  "라이젠 9 7950X3D": 13
+  "라이젠 7950X3D": 14,
+  "라이젠 9 7950X3D": 14
  },
- "fetched": 26,
- "unique": 13,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 28,
+ "unique": 14,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 10,
+  "count": 10,
+  "count_before_iqr": 11,
   "median": 480000,
-  "mean": 478711,
-  "p25": 435000,
-  "p75": 494500,
-  "min": 430000,
+  "mean": 470840,
+  "p25": 430000,
+  "p75": 492250,
+  "min": 400000,
   "max": 570000
  },
  "listings": [
+  {
+   "pid": 464213075,
+   "title": "AMD 라이젠 9 7950X3D 32GB 16코어 CPU",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T19:56:57Z",
+   "url": "https://m.bunjang.co.kr/products/464213075",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 422731929,
    "title": "AMD 라이젠 9 7950X3D CPU",
    "price": 489400,
    "status": "SELLING",
-   "updated_at": "2026-12-24T11:00:00Z",
+   "updated_at": "2026-12-25T11:00:00Z",
    "url": "https://m.bunjang.co.kr/products/422731929",
    "favorites": 9,
    "tags": [],
@@ -42,9 +53,9 @@
    "title": "라이젠 7950x3D  V-캐시  CPU 고성능 게임 작업용",
    "price": 430000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T05:38:52Z",
+   "updated_at": "2026-12-25T05:32:52Z",
    "url": "https://m.bunjang.co.kr/products/450758854",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T00:54:36Z",
    "url": "https://m.bunjang.co.kr/products/434172105",
-   "favorites": 27,
+   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
@@ -144,5 +155,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:57:13+09:00"
+ "collected_at": "2026-12-26T06:01:43+09:00"
 }

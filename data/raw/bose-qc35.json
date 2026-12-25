@@ -4,26 +4,37 @@
   "보스 QC35"
  ],
  "search_totals": {
-  "보스 QC35": 59
+  "보스 QC35": 60
  },
- "fetched": 59,
- "unique": 59,
+ "fetched": 60,
+ "unique": 60,
  "kept": 42,
  "used_for_stats": 40,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 18,
  "stats": {
   "count": 40,
   "count_before_iqr": 40,
   "median": 104500,
-  "mean": 115148,
+  "mean": 115123,
   "p25": 90000,
   "p75": 150000,
-  "min": 50000,
+  "min": 49000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 458133531,
+   "title": "보스 bose qc 35c (1세대)",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T14:58:06Z",
+   "url": "https://m.bunjang.co.kr/products/458133531",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459054247,
    "title": "보스 QC35 II 헤드폰 블랙",
@@ -42,14 +53,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T08:54:42Z",
    "url": "https://m.bunjang.co.kr/products/463756969",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 461897271,
    "title": "보스qc35 헤드폰 1세대",
-   "price": 50000,
+   "price": 49000,
    "status": "SELLING",
    "updated_at": "2026-12-22T09:09:35Z",
    "url": "https://m.bunjang.co.kr/products/461897271",
@@ -165,7 +176,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T10:10:20Z",
    "url": "https://m.bunjang.co.kr/products/461924493",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -210,17 +221,6 @@
    "updated_at": "2026-12-08T19:27:24Z",
    "url": "https://m.bunjang.co.kr/products/347687249",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458133531,
-   "title": "보스 bose qc 35c (1세대)",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T16:59:18Z",
-   "url": "https://m.bunjang.co.kr/products/458133531",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -497,5 +497,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:21:36+09:00"
+ "collected_at": "2026-12-26T06:21:33+09:00"
 }

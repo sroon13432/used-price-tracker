@@ -12,22 +12,44 @@
  },
  "fetched": 125,
  "unique": 85,
- "kept": 7,
- "used_for_stats": 7,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 78,
+ "dropped": 77,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
-  "median": 477500,
-  "mean": 478500,
-  "p25": 436500,
-  "p75": 512499,
-  "min": 426000,
+  "count": 7,
+  "count_before_iqr": 8,
+  "median": 465000,
+  "mean": 470000,
+  "p25": 430000,
+  "p75": 499999,
+  "min": 415000,
   "max": 550000
  },
  "listings": [
+  {
+   "pid": 464370728,
+   "title": "3070ti 불칸 팝니다",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T13:44:12Z",
+   "url": "https://m.bunjang.co.kr/products/464370728",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463711838,
+   "title": "갤럭시 RTX 3070 Ti EX WHITE OC D6X 8GB 화이트",
+   "price": 415000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:20:31Z",
+   "url": "https://m.bunjang.co.kr/products/463711838",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464040407,
    "title": "RTX 3070 Ti FE 판매합니다.",
@@ -36,17 +58,6 @@
    "updated_at": "2026-12-24T08:53:07Z",
    "url": "https://m.bunjang.co.kr/products/464040407",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463711838,
-   "title": "갤럭시 RTX 3070 Ti EX WHITE OC D6X 8GB 화이트",
-   "price": 426000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:53:38Z",
-   "url": "https://m.bunjang.co.kr/products/463711838",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -109,5 +120,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:33:02+09:00"
+ "collected_at": "2026-12-26T05:36:55+09:00"
 }

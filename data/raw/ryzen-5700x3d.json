@@ -6,26 +6,26 @@
   "5700 x3d"
  ],
  "search_totals": {
-  "5700X3D": 56,
-  "라이젠 5700X3D": 24,
-  "5700 x3d": 56
+  "5700X3D": 52,
+  "라이젠 5700X3D": 20,
+  "5700 x3d": 52
  },
- "fetched": 136,
- "unique": 56,
- "kept": 9,
- "used_for_stats": 8,
+ "fetched": 124,
+ "unique": 52,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 47,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 435000,
-  "mean": 466250,
-  "p25": 402500,
-  "p75": 560000,
-  "min": 370000,
-  "max": 600000
+  "count": 4,
+  "median": 540000,
+  "mean": 522500,
+  "p25": 410000,
+  "p75": 600000,
+  "min": 410000,
+  "max": 600000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -36,50 +36,6 @@
    "updated_at": "2026-12-24T16:12:52Z",
    "url": "https://m.bunjang.co.kr/products/464147933",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464017566,
-   "title": "AMD 라이젠7 5700X3D CPU 판매합니다",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T07:31:31Z",
-   "url": "https://m.bunjang.co.kr/products/464017566",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463995620,
-   "title": "AMD 라이젠 7 5700X3D CPU",
-   "price": 440000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T06:09:40Z",
-   "url": "https://m.bunjang.co.kr/products/463995620",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463944976,
-   "title": "AMD 라이젠7 5700X3D CPU 팔아요",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T02:12:04Z",
-   "url": "https://m.bunjang.co.kr/products/463944976",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463226553,
-   "title": "AMD 라이젠7 5700X3D",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:57:41Z",
-   "url": "https://m.bunjang.co.kr/products/463226553",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -103,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T09:46:15Z",
    "url": "https://m.bunjang.co.kr/products/460770725",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -130,5 +86,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:33:02+09:00"
+ "collected_at": "2026-12-26T05:36:55+09:00"
 }

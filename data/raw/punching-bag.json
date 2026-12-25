@@ -5,27 +5,38 @@
   "복싱 샌드백"
  ],
  "search_totals": {
-  "샌드백": 114,
+  "샌드백": 115,
   "복싱 샌드백": 39
  },
- "fetched": 153,
- "unique": 112,
- "kept": 51,
- "used_for_stats": 51,
+ "fetched": 146,
+ "unique": 110,
+ "kept": 52,
+ "used_for_stats": 52,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 58,
  "stats": {
-  "count": 45,
-  "count_before_iqr": 51,
+  "count": 46,
+  "count_before_iqr": 52,
   "median": 50000,
-  "mean": 59844,
+  "mean": 59630,
   "p25": 45000,
   "p75": 70000,
   "min": 40000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 464249906,
+   "title": "링사이드 샌드백 3개, 스파트샌드백1개, 거치대",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:24:11Z",
+   "url": "https://m.bunjang.co.kr/products/464249906",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456304151,
    "title": "펀치코어 샌드백",
@@ -165,7 +176,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T01:30:57Z",
    "url": "https://m.bunjang.co.kr/products/400963046",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -590,5 +601,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:31:23+09:00"
+ "collected_at": "2026-12-26T06:26:31+09:00"
 }

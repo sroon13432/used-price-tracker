@@ -4,35 +4,82 @@
   "알톤 전기자전거"
  ],
  "search_totals": {
-  "알톤 전기자전거": 52
+  "알톤 전기자전거": 53
  },
- "fetched": 52,
- "unique": 52,
- "kept": 31,
- "used_for_stats": 30,
+ "fetched": 53,
+ "unique": 53,
+ "kept": 32,
+ "used_for_stats": 31,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 21,
  "stats": {
-  "count": 30,
-  "count_before_iqr": 30,
+  "count": 31,
+  "count_before_iqr": 31,
   "median": 800000,
-  "mean": 831333,
-  "p25": 592500,
+  "mean": 818710,
+  "p25": 570000,
   "p75": 1100000,
   "min": 350000,
   "max": 1400000
  },
  "listings": [
   {
+   "pid": 408206917,
+   "title": "알톤 파이톤 20 전기자전거",
+   "price": 1380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T17:08:47Z",
+   "url": "https://m.bunjang.co.kr/products/408206917",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450662789,
+   "title": "알톤 니모 27.5 LS  전기자전거 팔아요",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T05:49:32Z",
+   "url": "https://m.bunjang.co.kr/products/450662789",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464207700,
+   "title": "알톤 Banjo 전기자전거 블랙 A급 팔아요",
+   "price": 440000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T03:05:26Z",
+   "url": "https://m.bunjang.co.kr/products/464207700",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 433819396,
    "title": "알톤 유니크S 20인치 전기자전거 블랙",
    "price": 380000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T05:53:19Z",
+   "updated_at": "2026-12-25T02:30:48Z",
    "url": "https://m.bunjang.co.kr/products/433819396",
    "favorites": 15,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444421254,
+   "title": "전기자전거 알톤 이노젠 24인치 삼성배터리 거의새것 급처로 팜",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:26:58Z",
+   "url": "https://m.bunjang.co.kr/products/444421254",
+   "favorites": 6,
+   "tags": [
+    "배터리효율",
+    "급처"
+   ],
    "condition": "중고"
   },
   {
@@ -55,31 +102,6 @@
    "url": "https://m.bunjang.co.kr/products/463436416",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450662789,
-   "title": "알톤 니모 27.5 LS  전기자전거 팔아요",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T22:47:28Z",
-   "url": "https://m.bunjang.co.kr/products/450662789",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444421254,
-   "title": "전기자전거 알톤 이노젠 24인치 삼성배터리 거의새것 급처로 팜",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T21:38:52Z",
-   "url": "https://m.bunjang.co.kr/products/444421254",
-   "favorites": 6,
-   "tags": [
-    "배터리효율",
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -146,7 +168,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T16:45:48Z",
    "url": "https://m.bunjang.co.kr/products/427220229",
-   "favorites": 30,
+   "favorites": 29,
    "tags": [],
    "condition": "중고"
   },
@@ -157,7 +179,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T23:43:39Z",
    "url": "https://m.bunjang.co.kr/products/458915059",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -191,17 +213,6 @@
    "updated_at": "2026-12-09T19:37:30Z",
    "url": "https://m.bunjang.co.kr/products/459108252",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408206917,
-   "title": "알톤 파이톤 20 전기자전거",
-   "price": 1380000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T08:20:14Z",
-   "url": "https://m.bunjang.co.kr/products/408206917",
-   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -380,5 +391,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:16:43+09:00"
+ "collected_at": "2026-12-26T06:16:35+09:00"
 }

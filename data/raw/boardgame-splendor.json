@@ -5,24 +5,38 @@
   "보드게임 스플렌더"
  ],
  "search_totals": {
-  "스플렌더": 77,
-  "보드게임 스플렌더": 9
+  "스플렌더": 75,
+  "보드게임 스플렌더": 8
  },
- "fetched": 86,
- "unique": 74,
- "kept": 2,
- "used_for_stats": 0,
+ "fetched": 83,
+ "unique": 72,
+ "kept": 3,
+ "used_for_stats": 1,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 72,
+ "dropped": 69,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 99000,
+  "mean": 99000,
+  "p25": 99000,
+  "p75": 99000,
+  "min": 99000,
+  "max": 99000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 458728074,
+   "title": "아더에러 스플렌더 니트 그린a2",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T15:23:23Z",
+   "url": "https://m.bunjang.co.kr/products/458728074",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442402638,
    "title": "스플렌더 구판 절판  미개봉 새상품",
@@ -50,5 +64,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-25T06:16:43+09:00"
+ "collected_at": "2026-12-26T06:16:35+09:00"
 }

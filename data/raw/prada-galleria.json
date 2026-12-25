@@ -4,26 +4,37 @@
   "프라다 갤러리아"
  ],
  "search_totals": {
-  "프라다 갤러리아": 152
+  "프라다 갤러리아": 153
  },
  "fetched": 120,
  "unique": 119,
- "kept": 44,
- "used_for_stats": 44,
+ "kept": 43,
+ "used_for_stats": 43,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 75,
+ "dropped": 76,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 44,
+  "count": 43,
+  "count_before_iqr": 43,
   "median": 1200000,
-  "mean": 1130331,
-  "p25": 862500,
+  "mean": 1144674,
+  "p25": 870000,
   "p75": 1400000,
   "min": 340000,
   "max": 1740000
  },
  "listings": [
+  {
+   "pid": 360841791,
+   "title": "프라다 사피아노 갤러리아 스몰 슈퍼존에",
+   "price": 1680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T16:17:07Z",
+   "url": "https://m.bunjang.co.kr/products/360841791",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 417555366,
    "title": "프라다 갤러리아 사피아노 가죽백 라지",
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-24T13:39:33Z",
    "url": "https://m.bunjang.co.kr/products/417555366",
    "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 313245906,
-   "title": "프라다 갤러리아백 PRADA",
-   "price": 513560,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T10:04:55Z",
-   "url": "https://m.bunjang.co.kr/products/313245906",
-   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -76,17 +76,6 @@
    "updated_at": "2026-12-22T10:47:33Z",
    "url": "https://m.bunjang.co.kr/products/463508640",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 360841791,
-   "title": "프라다 사피아노 갤러리아 스몰 슈퍼존에",
-   "price": 1680000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T09:48:04Z",
-   "url": "https://m.bunjang.co.kr/products/360841791",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -188,7 +177,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T08:30:14Z",
    "url": "https://m.bunjang.co.kr/products/456955280",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -512,5 +501,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:31:23+09:00"
+ "collected_at": "2026-12-26T06:31:28+09:00"
 }

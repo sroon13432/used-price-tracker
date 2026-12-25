@@ -6,28 +6,39 @@
   "라데온 7600"
  ],
  "search_totals": {
-  "RX 7600": 64,
+  "RX 7600": 65,
   "7600 그래픽카드": 7,
-  "라데온 7600": 6
+  "라데온 7600": 7
  },
- "fetched": 77,
- "unique": 53,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 79,
+ "unique": 54,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 49,
  "stats": {
-  "count": 4,
-  "median": 356500,
-  "mean": 358250,
-  "p25": 340000,
+  "count": 5,
+  "median": 340000,
+  "mean": 350600,
+  "p25": 320000,
   "p75": 380000,
-  "min": 340000,
+  "min": 320000,
   "max": 380000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464358900,
+   "title": "사파이어 라데온 amd rx7600 pulse",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T13:00:34Z",
+   "url": "https://m.bunjang.co.kr/products/464358900",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463687138,
    "title": "ASRock 라데온 RX7600 챌린저 OC 8GB 대원CTS 정품 박스유",
@@ -77,5 +88,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:33:02+09:00"
+ "collected_at": "2026-12-26T05:36:55+09:00"
 }

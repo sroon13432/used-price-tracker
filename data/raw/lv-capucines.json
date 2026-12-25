@@ -10,22 +10,55 @@
  },
  "fetched": 150,
  "unique": 133,
- "kept": 35,
- "used_for_stats": 35,
+ "kept": 37,
+ "used_for_stats": 37,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 98,
+ "dropped": 96,
  "stats": {
-  "count": 33,
-  "count_before_iqr": 35,
+  "count": 35,
+  "count_before_iqr": 37,
   "median": 4370000,
-  "mean": 4387121,
-  "p25": 3975000,
-  "p75": 4945000,
+  "mean": 4385000,
+  "p25": 3950000,
+  "p75": 4990000,
   "min": 2600000,
   "max": 5600000
  },
  "listings": [
+  {
+   "pid": 334454233,
+   "title": "루이비통 카퓌신",
+   "price": 5400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T13:00:02Z",
+   "url": "https://m.bunjang.co.kr/products/334454233",
+   "favorites": 56,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 332710947,
+   "title": "루이비통 카퓌신 레드",
+   "price": 3300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:02:09Z",
+   "url": "https://m.bunjang.co.kr/products/332710947",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453962620,
+   "title": "[정품] 루이비통 카퓌신 bb 백",
+   "price": 4100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T23:33:44Z",
+   "url": "https://m.bunjang.co.kr/products/453962620",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 298537414,
    "title": "루이비통 카퓌신MM 가방팝니다",
@@ -77,18 +110,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T19:18:12Z",
    "url": "https://m.bunjang.co.kr/products/461723496",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453962620,
-   "title": "[정품] 루이비통 카퓌신 bb 백",
-   "price": 4100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T16:39:06Z",
-   "url": "https://m.bunjang.co.kr/products/453962620",
-   "favorites": 3,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -231,7 +253,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-09T06:17:36Z",
    "url": "https://m.bunjang.co.kr/products/447142128",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -412,5 +434,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:41:11+09:00"
+ "collected_at": "2026-12-26T06:36:26+09:00"
 }

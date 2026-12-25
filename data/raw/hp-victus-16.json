@@ -12,22 +12,33 @@
  },
  "fetched": 46,
  "unique": 24,
- "kept": 17,
- "used_for_stats": 16,
+ "kept": 18,
+ "used_for_stats": 17,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 7,
+ "dropped": 6,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 887500,
-  "mean": 917812,
-  "p25": 790000,
+  "count": 17,
+  "count_before_iqr": 17,
+  "median": 850000,
+  "mean": 907765,
+  "p25": 785000,
   "p75": 1100000,
   "min": 500000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 464256980,
+   "title": "hp 빅터스 게이밍 3050 16-e0140ax",
+   "price": 747000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:52:52Z",
+   "url": "https://m.bunjang.co.kr/products/464256980",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464157802,
    "title": "HP 신형 16인치 빅터스 게이밍 노트북/램16G,500G",
@@ -57,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T00:44:02Z",
    "url": "https://m.bunjang.co.kr/products/445985495",
-   "favorites": 34,
+   "favorites": 35,
    "tags": [],
    "condition": "중고"
   },
@@ -218,5 +229,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-25T05:37:40+09:00"
+ "collected_at": "2026-12-26T05:41:49+09:00"
 }

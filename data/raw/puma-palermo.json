@@ -8,30 +8,41 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 60,
- "used_for_stats": 42,
- "excluded_new": 18,
+ "kept": 61,
+ "used_for_stats": 44,
+ "excluded_new": 17,
  "excluded_variant": 0,
- "dropped": 60,
+ "dropped": 59,
  "stats": {
-  "count": 41,
-  "count_before_iqr": 42,
+  "count": 43,
+  "count_before_iqr": 44,
   "median": 52000,
-  "mean": 57579,
-  "p25": 45500,
-  "p75": 69000,
+  "mean": 58227,
+  "p25": 46000,
+  "p75": 68000,
   "min": 40000,
   "max": 100000
  },
  "listings": [
   {
-   "pid": 455356802,
-   "title": "푸마 팔레르모 알파인스노우 에스프레소 브라운 275",
-   "price": 70000,
+   "pid": 430446222,
+   "title": "푸마x키드슈퍼 팔레르모 275",
+   "price": 47000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T14:33:46Z",
-   "url": "https://m.bunjang.co.kr/products/455356802",
+   "updated_at": "2026-12-25T21:01:06Z",
+   "url": "https://m.bunjang.co.kr/products/430446222",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464199742,
+   "title": "푸마 팔레르모 레더 블랙  스니커즈 280",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:47:38Z",
+   "url": "https://m.bunjang.co.kr/products/464199742",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -40,19 +51,8 @@
    "title": "푸마 언더마이카 팔레르모 알파인 스노우 플랫 브론즈 285",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T13:01:43Z",
+   "updated_at": "2026-12-25T07:03:53Z",
    "url": "https://m.bunjang.co.kr/products/381139161",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 318512366,
-   "title": "푸마 팔레르모 옐로우 시즐 280사이즈",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T08:20:13Z",
-   "url": "https://m.bunjang.co.kr/products/318512366",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -62,11 +62,79 @@
    "title": "푸마 팔레르모 레드 275",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T08:15:54Z",
+   "updated_at": "2026-12-25T06:51:29Z",
    "url": "https://m.bunjang.co.kr/products/376415552",
    "favorites": 10,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 459401555,
+   "title": "(품절)푸마 팔레르모 그레이프미스트 피치피즈225",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:37:12Z",
+   "url": "https://m.bunjang.co.kr/products/459401555",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455356802,
+   "title": "푸마 팔레르모 알파인스노우 에스프레소 브라운 275",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:28:43Z",
+   "url": "https://m.bunjang.co.kr/products/455356802",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 262056378,
+   "title": "290) 푸마 팔레르모 핑크",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T04:06:15Z",
+   "url": "https://m.bunjang.co.kr/products/262056378",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 371852834,
+   "title": "푸마 팔레르모 그린",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T03:42:07Z",
+   "url": "https://m.bunjang.co.kr/products/371852834",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381690459,
+   "title": "푸마 팔레르모 25 홈 유니폼 xxl",
+   "price": 44000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T02:50:51Z",
+   "url": "https://m.bunjang.co.kr/products/381690459",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459289867,
+   "title": "푸마 팔레르모 언더마이카 270(새제품)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T01:28:56Z",
+   "url": "https://m.bunjang.co.kr/products/459289867",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 464018272,
@@ -80,17 +148,6 @@
    "condition": "중고"
   },
   {
-   "pid": 403146344,
-   "title": "푸마 팔레르모 코발트 글레이즈 화이트 270",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T06:54:19Z",
-   "url": "https://m.bunjang.co.kr/products/403146344",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464003538,
    "title": "333) 푸마 팔레르모 스니커즈 280mm",
    "price": 40000,
@@ -100,30 +157,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 459401555,
-   "title": "(품절)푸마 팔레르모 그레이프미스트 피치피즈225",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T05:50:01Z",
-   "url": "https://m.bunjang.co.kr/products/459401555",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459289867,
-   "title": "푸마 팔레르모 언더마이카 270(새제품)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T01:16:42Z",
-   "url": "https://m.bunjang.co.kr/products/459289867",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 463797090,
@@ -172,17 +205,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 430446222,
-   "title": "푸마x키드슈퍼 팔레르모 275",
-   "price": 47000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T20:57:22Z",
-   "url": "https://m.bunjang.co.kr/products/430446222",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 462867880,
@@ -697,19 +719,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 422392598,
-   "title": "무배 새상품 / 250 푸마 팔레르모 에이지 스니커즈 402854-02 브라운 250mm",
-   "price": 58000,
-   "status": "SELLING",
-   "updated_at": "2026-07-30T04:24:25Z",
-   "url": "https://m.bunjang.co.kr/products/422392598",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 382426410,
    "title": "푸마 팔레르모 핑크 295",
    "price": 100000,
@@ -721,5 +730,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:31:23+09:00"
+ "collected_at": "2026-12-26T06:31:28+09:00"
 }

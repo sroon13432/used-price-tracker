@@ -5,20 +5,20 @@
   "SK하이닉스 P31 1TB"
  ],
  "search_totals": {
-  "하이닉스 P31 1TB": 7,
-  "SK하이닉스 P31 1TB": 5
+  "하이닉스 P31 1TB": 8,
+  "SK하이닉스 P31 1TB": 6
  },
- "fetched": 12,
- "unique": 7,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 14,
+ "unique": 8,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 4,
-  "median": 224550,
-  "mean": 227375,
+  "count": 5,
+  "median": 220000,
+  "mean": 225900,
   "p25": 205000,
   "p75": 255400,
   "min": 205000,
@@ -26,6 +26,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464248559,
+   "title": "SK 하이닉스 GOLD NVME SSD 1TB 1테라 P31",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:18:23Z",
+   "url": "https://m.bunjang.co.kr/products/464248559",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463703183,
    "title": "하이닉스 P31 NVMe 1TB",
@@ -71,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:57:13+09:00"
+ "collected_at": "2026-12-26T06:01:43+09:00"
 }

@@ -5,27 +5,38 @@
   "Z690 메인보드"
  ],
  "search_totals": {
-  "Z690": 107,
-  "Z690 메인보드": 14
+  "Z690": 110,
+  "Z690 메인보드": 15
  },
- "fetched": 121,
- "unique": 104,
- "kept": 20,
- "used_for_stats": 18,
+ "fetched": 125,
+ "unique": 107,
+ "kept": 21,
+ "used_for_stats": 19,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 84,
+ "dropped": 86,
  "stats": {
-  "count": 18,
-  "count_before_iqr": 18,
-  "median": 177500,
-  "mean": 196889,
-  "p25": 136750,
-  "p75": 245000,
+  "count": 19,
+  "count_before_iqr": 19,
+  "median": 180000,
+  "mean": 197579,
+  "p25": 139000,
+  "p75": 240000,
   "min": 100000,
   "max": 360000
  },
  "listings": [
+  {
+   "pid": 464407757,
+   "title": "Msi Meg Z690 UNIFY 플래그쉽메인보드",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T17:05:53Z",
+   "url": "https://m.bunjang.co.kr/products/464407757",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464046063,
    "title": "ASUS PRIME Z690-P 메인보드",
@@ -167,7 +178,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T06:37:39Z",
    "url": "https://m.bunjang.co.kr/products/455767012",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -251,5 +262,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:21:36+09:00"
+ "collected_at": "2026-12-26T06:21:33+09:00"
 }

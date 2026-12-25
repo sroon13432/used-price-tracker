@@ -16,16 +16,27 @@
  "excluded_variant": 0,
  "dropped": 41,
  "stats": {
-  "count": 75,
+  "count": 74,
   "count_before_iqr": 76,
   "median": 150000,
-  "mean": 152272,
-  "p25": 95000,
-  "p75": 191600,
+  "mean": 149195,
+  "p25": 93750,
+  "p75": 185750,
   "min": 45000,
-  "max": 340000
+  "max": 320000
  },
  "listings": [
+  {
+   "pid": 320279171,
+   "title": "요넥스 이존 EZONE XPG 4번22도R 남성용유틸리티",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T22:27:47Z",
+   "url": "https://m.bunjang.co.kr/products/320279171",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463589383,
    "title": "요넥스 정품 뉴 이존 엘리트 3.0 여성용 33인치 퍼터.",
@@ -143,7 +154,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T11:56:01Z",
    "url": "https://m.bunjang.co.kr/products/460352741",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -398,7 +409,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-22T03:29:51Z",
    "url": "https://m.bunjang.co.kr/products/451224852",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -919,17 +930,6 @@
    "condition": "중고"
   },
   {
-   "pid": 422304418,
-   "title": "요넥스 이존GT3 10.5도 R강도 중고 드라이버 M26062730",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-07-29T08:30:23Z",
-   "url": "https://m.bunjang.co.kr/products/422304418",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 400598046,
    "title": "2025 요넥스 이존(미개봉 새상품)",
    "price": 200000,
@@ -954,5 +954,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:16:43+09:00"
+ "collected_at": "2026-12-26T06:16:35+09:00"
 }

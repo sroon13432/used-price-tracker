@@ -5,34 +5,56 @@
   "타이틀리스트 GT3 드라이버"
  ],
  "search_totals": {
-  "타이틀리스트 GT3": 166,
-  "타이틀리스트 GT3 드라이버": 88
+  "타이틀리스트 GT3": 171,
+  "타이틀리스트 GT3 드라이버": 92
  },
- "fetched": 208,
- "unique": 139,
- "kept": 50,
- "used_for_stats": 47,
+ "fetched": 212,
+ "unique": 142,
+ "kept": 52,
+ "used_for_stats": 49,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 90,
  "stats": {
-  "count": 46,
-  "count_before_iqr": 47,
-  "median": 550000,
-  "mean": 549130,
-  "p25": 462750,
-  "p75": 627500,
+  "count": 47,
+  "count_before_iqr": 49,
+  "median": 500000,
+  "mean": 536383,
+  "p25": 467000,
+  "p75": 600000,
   "min": 300000,
-  "max": 900000
+  "max": 800000
  },
  "listings": [
   {
-   "pid": 453780197,
+   "pid": 451824242,
    "title": "타이틀리스트 GT3 드라이버 9도 미츠비시 1K 블랙",
    "price": 620000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T11:02:41Z",
-   "url": "https://m.bunjang.co.kr/products/453780197",
+   "updated_at": "2026-12-25T11:43:50Z",
+   "url": "https://m.bunjang.co.kr/products/451824242",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464271837,
+   "title": "타이틀리스트 GT3 9도 중고 드라이버 헤드A270107",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:55:20Z",
+   "url": "https://m.bunjang.co.kr/products/464271837",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464258564,
+   "title": "타이틀리스트 GT3 9도 중고 드라이버 헤드A260608",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:59:32Z",
+   "url": "https://m.bunjang.co.kr/products/464258564",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -528,7 +550,7 @@
   {
    "pid": 414591450,
    "title": "타이틀리스트 GT3 9도 중고 드라이버 헤드A260608",
-   "price": 590000,
+   "price": 480000,
    "status": "SELLING",
    "updated_at": "2026-06-17T05:42:20Z",
    "url": "https://m.bunjang.co.kr/products/414591450",
@@ -583,5 +605,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-25T06:11:49+09:00"
+ "collected_at": "2026-12-26T06:11:36+09:00"
 }

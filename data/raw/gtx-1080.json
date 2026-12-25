@@ -5,27 +5,38 @@
   "GTX 1080 8GB"
  ],
  "search_totals": {
-  "GTX 1080": 71,
+  "GTX 1080": 70,
   "GTX 1080 8GB": 6
  },
- "fetched": 77,
- "unique": 68,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 76,
+ "unique": 69,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 59,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 160000,
-  "mean": 158778,
-  "p25": 145000,
-  "p75": 182500,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 157500,
+  "mean": 158400,
+  "p25": 147500,
+  "p75": 181250,
   "min": 100000,
   "max": 198000
  },
  "listings": [
+  {
+   "pid": 464415666,
+   "title": "gtx1080 파이널판타지 에디션",
+   "price": 155000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T20:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/464415666",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459362805,
    "title": "중고  앤비디아  지포스 GTX 1080 8g 블랙 EDITION",
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T05:50:29Z",
    "url": "https://m.bunjang.co.kr/products/463150331",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T22:18:57Z",
    "url": "https://m.bunjang.co.kr/products/462340174",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -126,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:21:36+09:00"
+ "collected_at": "2026-12-26T06:21:33+09:00"
 }

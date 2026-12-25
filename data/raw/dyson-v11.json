@@ -12,20 +12,20 @@
  },
  "fetched": 88,
  "unique": 87,
- "kept": 10,
- "used_for_stats": 10,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 77,
+ "dropped": 76,
  "stats": {
   "count": 10,
-  "count_before_iqr": 10,
-  "median": 217500,
-  "mean": 223300,
+  "count_before_iqr": 11,
+  "median": 211500,
+  "mean": 209600,
   "p25": 176250,
-  "p75": 247500,
+  "p75": 239250,
   "min": 155000,
-  "max": 350000
+  "max": 270000
  },
  "listings": [
   {
@@ -33,9 +33,31 @@
    "title": "다이슨 V11 청소기 풀세트(부산)",
    "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T13:24:54Z",
+   "updated_at": "2026-12-25T11:58:32Z",
    "url": "https://m.bunjang.co.kr/products/443309384",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464221699,
+   "title": "상태좋은 다이슨 V11 무선청소기",
+   "price": 213000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T04:12:34Z",
+   "url": "https://m.bunjang.co.kr/products/464221699",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423851078,
+   "title": "다이슨V11무선청소기",
+   "price": 239000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T01:09:39Z",
+   "url": "https://m.bunjang.co.kr/products/423851078",
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -72,17 +94,6 @@
    "tags": [
     "배터리효율"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 423851078,
-   "title": "다이슨V11무선청소기",
-   "price": 239000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T01:20:58Z",
-   "url": "https://m.bunjang.co.kr/products/423851078",
-   "favorites": 12,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -143,5 +154,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:47:24+09:00"
+ "collected_at": "2026-12-26T05:51:48+09:00"
 }

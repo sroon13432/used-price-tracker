@@ -8,22 +8,46 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 93,
- "used_for_stats": 88,
+ "kept": 94,
+ "used_for_stats": 89,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 27,
+ "dropped": 26,
  "stats": {
   "count": 84,
-  "count_before_iqr": 88,
+  "count_before_iqr": 89,
   "median": 80000,
-  "mean": 87625,
+  "mean": 86482,
   "p25": 70000,
-  "p75": 100000,
+  "p75": 98750,
   "min": 40000,
-  "max": 165000
+  "max": 160000
  },
  "listings": [
+  {
+   "pid": 432775487,
+   "title": "(새상품) 핑 GLIDE 4.0 56도 웨지",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:35:17Z",
+   "url": "https://m.bunjang.co.kr/products/432775487",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 218263890,
+   "title": "핑 i10 정품 중고 W 아이언 피칭웨지 AWT 스틸 강도 S 골프채",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T23:09:10Z",
+   "url": "https://m.bunjang.co.kr/products/218263890",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464162368,
    "title": "핑 글라이드 56도 DG S200 중고 웨지A250432.",
@@ -75,19 +99,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T05:28:29Z",
    "url": "https://m.bunjang.co.kr/products/463705613",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 432775487,
-   "title": "(새상품) 핑 GLIDE 4.0 56도 웨지",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T14:45:30Z",
-   "url": "https://m.bunjang.co.kr/products/432775487",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
@@ -1058,5 +1069,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:36:17+09:00"
+ "collected_at": "2026-12-26T06:31:28+09:00"
 }

@@ -5,27 +5,38 @@
   "소니 FE 85mm F1.4 GM"
  ],
  "search_totals": {
-  "소니 85 GM": 22,
-  "소니 FE 85mm F1.4 GM": 8
+  "소니 85 GM": 23,
+  "소니 FE 85mm F1.4 GM": 9
  },
- "fetched": 30,
- "unique": 22,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 32,
+ "unique": 23,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 965000,
-  "mean": 1142143,
-  "p25": 900000,
-  "p75": 1650000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 942500,
+  "mean": 1103125,
+  "p25": 857500,
+  "p75": 1482500,
   "min": 780000,
   "max": 1800000
  },
  "listings": [
+  {
+   "pid": 464389719,
+   "title": "소니 FE 85mm F1.4 GM 1세대 SEL85F14GM 판매",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T15:05:36Z",
+   "url": "https://m.bunjang.co.kr/products/464389719",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462243096,
    "title": "소니 알파 FE85mm F1.4 GM 렌즈",
@@ -65,7 +76,7 @@
   {
    "pid": 425495072,
    "title": "소니 FE 85mm F1.4 GM 렌즈",
-   "price": 900000,
+   "price": 880000,
    "status": "SELLING",
    "updated_at": "2026-08-25T00:59:25Z",
    "url": "https://m.bunjang.co.kr/products/425495072",
@@ -107,5 +118,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:41:11+09:00"
+ "collected_at": "2026-12-26T06:36:26+09:00"
 }

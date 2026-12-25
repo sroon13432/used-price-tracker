@@ -5,27 +5,60 @@
   "나이키 에어 트레이너"
  ],
  "search_totals": {
-  "에어 트레이너": 207,
-  "나이키 에어 트레이너": 197
+  "에어 트레이너": 209,
+  "나이키 에어 트레이너": 199
  },
  "fetched": 240,
- "unique": 128,
- "kept": 62,
- "used_for_stats": 56,
+ "unique": 127,
+ "kept": 63,
+ "used_for_stats": 57,
  "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 66,
+ "dropped": 64,
  "stats": {
-  "count": 56,
-  "count_before_iqr": 56,
+  "count": 57,
+  "count_before_iqr": 57,
   "median": 100000,
-  "mean": 108493,
-  "p25": 68500,
+  "mean": 108168,
+  "p25": 69000,
   "p75": 150000,
   "min": 40000,
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 390652816,
+   "title": "나이키 에어 트레이너 브라운 스니커즈, 265mm",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T20:10:59Z",
+   "url": "https://m.bunjang.co.kr/products/390652816",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445722024,
+   "title": "나이키 에어 트레이너",
+   "price": 44320,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:23:58Z",
+   "url": "https://m.bunjang.co.kr/products/445722024",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 223766950,
+   "title": "(중고)나이키 트래비스 스캇  에어 트레이너1 250사이즈",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T22:53:23Z",
+   "url": "https://m.bunjang.co.kr/products/223766950",
+   "favorites": 22,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 393895566,
    "title": "(285)나이키운동화 에어트레이너1",
@@ -89,17 +122,6 @@
    "updated_at": "2026-12-23T04:36:53Z",
    "url": "https://m.bunjang.co.kr/products/380136494",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445722024,
-   "title": "나이키 에어 트레이너",
-   "price": 44320,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T15:00:36Z",
-   "url": "https://m.bunjang.co.kr/products/445722024",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -264,17 +286,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 390652816,
-   "title": "나이키 에어 트레이너 브라운 스니커즈, 265mm",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-11-07T23:09:22Z",
-   "url": "https://m.bunjang.co.kr/products/390652816",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 347461278,
@@ -723,5 +734,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:31:23+09:00"
+ "collected_at": "2026-12-26T06:31:28+09:00"
 }

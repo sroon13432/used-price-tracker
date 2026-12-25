@@ -5,21 +5,21 @@
   "케틀벨 세트"
  ],
  "search_totals": {
-  "케틀벨": 57,
-  "케틀벨 세트": 5
+  "케틀벨": 55,
+  "케틀벨 세트": 4
  },
- "fetched": 62,
- "unique": 56,
- "kept": 21,
- "used_for_stats": 19,
+ "fetched": 59,
+ "unique": 54,
+ "kept": 22,
+ "used_for_stats": 20,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 35,
+ "dropped": 32,
  "stats": {
-  "count": 18,
-  "count_before_iqr": 19,
+  "count": 19,
+  "count_before_iqr": 20,
   "median": 58000,
-  "mean": 70833,
+  "mean": 73421,
   "p25": 55000,
   "p75": 89000,
   "min": 40000,
@@ -49,6 +49,17 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463668174,
+   "title": "컴피티션 케틀벨",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T02:49:25Z",
+   "url": "https://m.bunjang.co.kr/products/463668174",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 460674603,
@@ -262,5 +273,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:16:43+09:00"
+ "collected_at": "2026-12-26T06:16:35+09:00"
 }

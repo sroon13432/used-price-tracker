@@ -5,27 +5,38 @@
   "인텔 코어 i7-10700"
  ],
  "search_totals": {
-  "i7-10700": 137,
+  "i7-10700": 140,
   "인텔 코어 i7-10700": 14
  },
  "fetched": 134,
  "unique": 119,
- "kept": 29,
- "used_for_stats": 29,
+ "kept": 28,
+ "used_for_stats": 28,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 90,
+ "dropped": 91,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 29,
-  "median": 210000,
-  "mean": 217362,
-  "p25": 190750,
-  "p75": 242500,
-  "min": 160000,
+  "count": 28,
+  "count_before_iqr": 28,
+  "median": 213500,
+  "mean": 219411,
+  "p25": 192375,
+  "p75": 243750,
+  "min": 165000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 464351843,
+   "title": "[1200소켓] 인텔 코어i7-10세대 10700K (코멧레이크S)",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T12:35:04Z",
+   "url": "https://m.bunjang.co.kr/products/464351843",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461068985,
    "title": "부산직 인텔 코어 i7-10700 CPU",
@@ -49,17 +60,6 @@
    "condition": "중고"
   },
   {
-   "pid": 464026180,
-   "title": "인텔 i7-10700 18개 팝니다",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T08:03:41Z",
-   "url": "https://m.bunjang.co.kr/products/464026180",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464017624,
    "title": "인텔 코어 i7-10700 CPU",
    "price": 180000,
@@ -78,17 +78,6 @@
    "updated_at": "2026-12-24T06:04:38Z",
    "url": "https://m.bunjang.co.kr/products/434345945",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463951367,
-   "title": "[1200소켓] 인텔 코어i7-10세대 10700K (코멧레이크S)",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T02:45:38Z",
-   "url": "https://m.bunjang.co.kr/products/463951367",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -346,5 +335,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:57:13+09:00"
+ "collected_at": "2026-12-26T06:01:43+09:00"
 }

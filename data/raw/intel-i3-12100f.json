@@ -5,27 +5,38 @@
   "인텔 코어 i3-12100F"
  ],
  "search_totals": {
-  "i3-12100F": 14,
+  "i3-12100F": 15,
   "인텔 코어 i3-12100F": 2
  },
- "fetched": 16,
- "unique": 14,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 17,
+ "unique": 15,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 3,
+  "count": 4,
   "median": 89000,
-  "mean": 97667,
-  "p25": 89000,
+  "mean": 93250,
+  "p25": 80000,
   "p75": 115000,
-  "min": 89000,
+  "min": 80000,
   "max": 115000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464414626,
+   "title": "인텔 i3 12100f",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T18:53:17Z",
+   "url": "https://m.bunjang.co.kr/products/464414626",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463268601,
    "title": "인텔 코어 i3-12100F 기본 쿨러 포함",
@@ -60,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:57:13+09:00"
+ "collected_at": "2026-12-26T06:01:43+09:00"
 }

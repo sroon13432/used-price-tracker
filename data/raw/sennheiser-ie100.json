@@ -5,23 +5,38 @@
   "젠하이저 IE 100 PRO"
  ],
  "search_totals": {
-  "젠하이저 IE100": 1,
-  "젠하이저 IE 100 PRO": 1
+  "젠하이저 IE100": 2,
+  "젠하이저 IE 100 PRO": 2
  },
- "fetched": 2,
- "unique": 1,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 4,
+ "unique": 2,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 100000,
+  "mean": 100000,
+  "p25": 100000,
+  "p75": 100000,
+  "min": 100000,
+  "max": 100000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-25T06:02:06+09:00"
+ "listings": [
+  {
+   "pid": 464274326,
+   "title": "젠하이저 IE 100 PRO 블랙 상태 A급",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T08:04:47Z",
+   "url": "https://m.bunjang.co.kr/products/464274326",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-26T06:06:39+09:00"
 }

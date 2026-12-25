@@ -6,28 +6,39 @@
   "Legion 5 Pro"
  ],
  "search_totals": {
-  "레노버 리전 5 프로": 21,
-  "리전5 프로": 25,
+  "레노버 리전 5 프로": 22,
+  "리전5 프로": 26,
   "Legion 5 Pro": 6
  },
- "fetched": 52,
- "unique": 29,
- "kept": 13,
- "used_for_stats": 13,
+ "fetched": 54,
+ "unique": 30,
+ "kept": 14,
+ "used_for_stats": 14,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 16,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 14,
+  "count_before_iqr": 14,
   "median": 1300000,
-  "mean": 1272308,
-  "p25": 1080000,
-  "p75": 1650000,
+  "mean": 1310000,
+  "p25": 1090000,
+  "p75": 1700000,
   "min": 530000,
-  "max": 1700000
+  "max": 1800000
  },
  "listings": [
+  {
+   "pid": 464268589,
+   "title": "레노버 리전 5 프로 16 ARX 판매합니다",
+   "price": 1800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T07:41:41Z",
+   "url": "https://m.bunjang.co.kr/products/464268589",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458128318,
    "title": "레노버 y520 리전 프로 게이밍 노트북/i7,GTX1050Ti",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T17:08:17Z",
    "url": "https://m.bunjang.co.kr/products/458128318",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -90,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-11T15:50:33Z",
    "url": "https://m.bunjang.co.kr/products/447843427",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -172,5 +183,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:37:40+09:00"
+ "collected_at": "2026-12-26T05:41:49+09:00"
 }

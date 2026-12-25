@@ -5,27 +5,40 @@
   "엑스박스 엘리트 컨트롤러 2세대"
  ],
  "search_totals": {
-  "엑스박스 엘리트2": 13,
+  "엑스박스 엘리트2": 14,
   "엑스박스 엘리트 컨트롤러 2세대": 1
  },
- "fetched": 14,
- "unique": 13,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 15,
+ "unique": 14,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 2,
-  "median": 135000,
-  "mean": 135000,
-  "p25": 130000,
+  "count": 3,
+  "median": 130000,
+  "mean": 116667,
+  "p25": 80000,
   "p75": 140000,
-  "min": 130000,
+  "min": 80000,
   "max": 140000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464250941,
+   "title": "엑스박스엘리트2",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T06:28:29Z",
+   "url": "https://m.bunjang.co.kr/products/464250941",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 435556756,
    "title": "엑스박스 엘리트2",
@@ -33,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T06:42:04Z",
    "url": "https://m.bunjang.co.kr/products/435556756",
-   "favorites": 7,
+   "favorites": 6,
    "tags": [
     "박스있음"
    ],
@@ -51,5 +64,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:02:06+09:00"
+ "collected_at": "2026-12-26T06:01:43+09:00"
 }

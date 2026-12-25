@@ -7,23 +7,23 @@
  ],
  "search_totals": {
   "RTX 5090": 290,
-  "5090 그래픽카드": 50,
+  "5090 그래픽카드": 56,
   "지포스 5090": 11
  },
- "fetched": 170,
- "unique": 118,
- "kept": 51,
- "used_for_stats": 48,
+ "fetched": 176,
+ "unique": 117,
+ "kept": 52,
+ "used_for_stats": 49,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 67,
+ "dropped": 65,
  "stats": {
-  "count": 43,
-  "count_before_iqr": 48,
-  "median": 7850000,
-  "mean": 8062558,
-  "p25": 7685000,
-  "p75": 8355000,
+  "count": 44,
+  "count_before_iqr": 49,
+  "median": 7872500,
+  "mean": 8063523,
+  "p25": 7690000,
+  "p75": 8337500,
   "min": 7535000,
   "max": 9000000
  },
@@ -35,7 +35,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T17:03:38Z",
    "url": "https://m.bunjang.co.kr/products/463611628",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -92,7 +92,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-30T16:19:15Z",
    "url": "https://m.bunjang.co.kr/products/436106251",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -103,7 +103,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-08T07:13:56Z",
    "url": "https://m.bunjang.co.kr/products/429951180",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [
     "미개봉/새것"
    ],
@@ -550,6 +550,17 @@
    "condition": "중고"
   },
   {
+   "pid": 410339399,
+   "title": "7900X3D/a620/RTX5090/1TB",
+   "price": 8105000,
+   "status": "SELLING",
+   "updated_at": "2026-05-26T03:03:51Z",
+   "url": "https://m.bunjang.co.kr/products/410339399",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 410337194,
    "title": "7900X3D/a620/RTX5090/512GB",
    "price": 8105000,
@@ -596,5 +607,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-25T05:33:02+09:00"
+ "collected_at": "2026-12-26T05:36:55+09:00"
 }

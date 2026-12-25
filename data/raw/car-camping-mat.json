@@ -6,24 +6,48 @@
  "search_totals": {
   "차박 매트": 114
  },
- "fetched": 114,
- "unique": 114,
- "kept": 64,
- "used_for_stats": 56,
- "excluded_new": 8,
+ "fetched": 107,
+ "unique": 107,
+ "kept": 61,
+ "used_for_stats": 54,
+ "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 50,
+ "dropped": 46,
  "stats": {
-  "count": 56,
-  "count_before_iqr": 56,
+  "count": 54,
+  "count_before_iqr": 54,
   "median": 80000,
-  "mean": 110925,
+  "mean": 117226,
   "p25": 50000,
-  "p75": 167500,
+  "p75": 192500,
   "min": 40000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 464206808,
+   "title": "테슬라 모델y 주니퍼 차박매트 에어매트 Tarka 타르카 헤븐비 헤빌리",
+   "price": 245000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T03:01:15Z",
+   "url": "https://m.bunjang.co.kr/products/464206808",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450669114,
+   "title": "미개봉 잠온 탄소매트 카본 전기매트 전기장판 전기요 전자파없는 EMF 침대 1인용 캠핑 차박 싱글",
+   "price": 41000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T00:56:53Z",
+   "url": "https://m.bunjang.co.kr/products/450669114",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 463205245,
    "title": "윤스캠퍼 카니발3세대 차박매트",
@@ -148,30 +172,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 416456344,
-   "title": "메이튼 다니고 셀토스 차박매트 블랙",
-   "price": 41100,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T03:55:04Z",
-   "url": "https://m.bunjang.co.kr/products/416456344",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450669114,
-   "title": "미개봉 잠온 탄소매트 카본 전기매트 전기장판 전기요 전자파없는 EMF 침대 1인용 캠핑 차박 싱글",
-   "price": 43000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T23:28:41Z",
-   "url": "https://m.bunjang.co.kr/products/450669114",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 461804039,
@@ -363,30 +363,6 @@
    "condition": "중고"
   },
   {
-   "pid": 162867242,
-   "title": "꼼지락 차박매트 미니 컨트리맨 전용 가방포함 mini",
-   "price": 43500,
-   "status": "SELLING",
-   "updated_at": "2026-09-17T23:36:55Z",
-   "url": "https://m.bunjang.co.kr/products/162867242",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 132805039,
-   "title": "(새상품)차량용 SUV 차박 에어매트 캠핑용 쿠션 매트 피크닉 트렁크",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-09-16T05:48:10Z",
-   "url": "https://m.bunjang.co.kr/products/132805039",
-   "favorites": 52,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 431799579,
    "title": "에어포스 스타리아 투어러 캠핑 차박 에어매트",
    "price": 150000,
@@ -437,7 +413,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-20T15:18:32Z",
    "url": "https://m.bunjang.co.kr/products/402067266",
-   "favorites": 14,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -692,17 +668,6 @@
    "condition": "중고"
   },
   {
-   "pid": 165094670,
-   "title": "1+1 휴대용 자동충전 캠핑 에어매트 자충매트 야외 차박매트",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-02-06T05:08:09Z",
-   "url": "https://m.bunjang.co.kr/products/165094670",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 378843005,
    "title": "테슬라 용품 모바일커넥터 웨이브넷 정품차박매트 트렁크매트 등등",
    "price": 50000,
@@ -747,5 +712,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:31:23+09:00"
+ "collected_at": "2026-12-26T06:26:31+09:00"
 }

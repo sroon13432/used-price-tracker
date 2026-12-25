@@ -5,27 +5,49 @@
   "인텔 코어 i9-13900K"
  ],
  "search_totals": {
-  "i9-13900K": 44,
-  "인텔 코어 i9-13900K": 3
+  "i9-13900K": 46,
+  "인텔 코어 i9-13900K": 4
  },
- "fetched": 47,
- "unique": 44,
- "kept": 7,
- "used_for_stats": 5,
+ "fetched": 50,
+ "unique": 46,
+ "kept": 9,
+ "used_for_stats": 7,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 37,
  "stats": {
-  "count": 5,
-  "median": 650000,
-  "mean": 612140,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 510700,
+  "mean": 573671,
   "p25": 460000,
-  "p75": 750000,
-  "min": 460000,
-  "max": 750000,
-  "small_sample": true
+  "p75": 690000,
+  "min": 450000,
+  "max": 750000
  },
  "listings": [
+  {
+   "pid": 464337248,
+   "title": "I 9-13900k",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T11:44:01Z",
+   "url": "https://m.bunjang.co.kr/products/464337248",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464224671,
+   "title": "[중고] 인텔 코어 i9-13900KF CPU (랩터레이크)",
+   "price": 505000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T04:27:48Z",
+   "url": "https://m.bunjang.co.kr/products/464224671",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458281676,
    "title": "코잇 정품 인텔 코어 i9 13900KF CPU 28년 8월 보증",
@@ -115,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T05:57:13+09:00"
+ "collected_at": "2026-12-26T06:01:43+09:00"
 }

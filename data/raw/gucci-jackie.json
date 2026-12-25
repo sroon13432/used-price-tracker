@@ -8,30 +8,52 @@
  },
  "fetched": 120,
  "unique": 119,
- "kept": 35,
- "used_for_stats": 31,
- "excluded_new": 4,
+ "kept": 37,
+ "used_for_stats": 32,
+ "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 84,
+ "dropped": 82,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 31,
-  "median": 1250000,
-  "mean": 1221481,
+  "count": 31,
+  "count_before_iqr": 32,
+  "median": 1300000,
+  "mean": 1253548,
   "p25": 1050000,
   "p75": 1420000,
-  "min": 560000,
-  "max": 1680000
+  "min": 550000,
+  "max": 1980000
  },
  "listings": [
   {
-   "pid": 376781980,
-   "title": "구찌 ~ 재키백 (스몰",
-   "price": 1190000,
+   "pid": 462550900,
+   "title": "발렌시아가 구찌 콜라보 재키백",
+   "price": 1300000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T14:34:47Z",
-   "url": "https://m.bunjang.co.kr/products/376781980",
-   "favorites": 30,
+   "updated_at": "2026-12-25T19:19:02Z",
+   "url": "https://m.bunjang.co.kr/products/462550900",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464396550,
+   "title": "구찌 GG 캔버스 웹 스트라이프 재키백",
+   "price": 580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T15:40:53Z",
+   "url": "https://m.bunjang.co.kr/products/464396550",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464222770,
+   "title": "구찌 시마 뉴 재키백 (246907)",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T04:18:27Z",
+   "url": "https://m.bunjang.co.kr/products/464222770",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -126,17 +148,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462550900,
-   "title": "발렌시아가 구찌 콜라보 재키백",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T11:20:46Z",
-   "url": "https://m.bunjang.co.kr/products/462550900",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 389802406,
    "title": "구찌 재키 미니 호보백",
    "price": 1250000,
@@ -167,7 +178,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T06:49:25Z",
    "url": "https://m.bunjang.co.kr/products/461052320",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -200,7 +211,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T14:40:54Z",
    "url": "https://m.bunjang.co.kr/products/458965744",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -407,6 +418,19 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 417448081,
+   "title": "구찌 키체인 재키 1961 키링 핑크 768285 새상품",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-10-06T11:15:12Z",
+   "url": "https://m.bunjang.co.kr/products/417448081",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 437161207,
    "title": "구찌 재키백 스몰",
    "price": 1200000,
@@ -418,5 +442,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:26:30+09:00"
+ "collected_at": "2026-12-26T06:21:33+09:00"
 }

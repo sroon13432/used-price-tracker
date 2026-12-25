@@ -5,27 +5,38 @@
   "한성 GTune 키보드"
  ],
  "search_totals": {
-  "한성 GTune": 8,
-  "한성 GTune 키보드": 6
+  "한성 GTune": 9,
+  "한성 GTune 키보드": 7
  },
- "fetched": 14,
- "unique": 8,
- "kept": 3,
- "used_for_stats": 2,
+ "fetched": 16,
+ "unique": 9,
+ "kept": 4,
+ "used_for_stats": 3,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 2,
-  "median": 65000,
-  "mean": 65000,
-  "p25": 50000,
+  "count": 3,
+  "median": 50000,
+  "mean": 56667,
+  "p25": 40000,
   "p75": 80000,
-  "min": 50000,
+  "min": 40000,
   "max": 80000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464322588,
+   "title": "한성 GTUNE GK868B 무접점 키보드 화이트 50g",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T10:48:50Z",
+   "url": "https://m.bunjang.co.kr/products/464322588",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 436123531,
    "title": "한성컴퓨터 GTune MBF77 Fusion 콤보 멤브레인 키보드 마우스 세트 블랙",
@@ -62,5 +73,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-25T06:21:36+09:00"
+ "collected_at": "2026-12-26T06:16:35+09:00"
 }

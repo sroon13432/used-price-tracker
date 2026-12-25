@@ -18,8 +18,8 @@
  "stats": {
   "count": 18,
   "count_before_iqr": 19,
-  "median": 118550,
-  "mean": 124933,
+  "median": 114360,
+  "mean": 124040,
   "p25": 95750,
   "p75": 143750,
   "min": 60000,
@@ -27,24 +27,51 @@
  },
  "listings": [
   {
+   "pid": 463973210,
+   "title": "i5 13400f MSI MAG B760M MORTAR",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T17:00:41Z",
+   "url": "https://m.bunjang.co.kr/products/463973210",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457786622,
+   "title": "MSI MAG B760M 박격포 II+윈도우 정품박스 세트",
+   "price": 117020,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T04:34:11Z",
+   "url": "https://m.bunjang.co.kr/products/457786622",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 451824632,
+   "title": "MSI MAG B760 토마호크 WIFI DDR5 메인보드 풀박스",
+   "price": 111700,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T04:30:11Z",
+   "url": "https://m.bunjang.co.kr/products/451824632",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 459241845,
    "title": "i5-13600KF + MSI MAG B760M 박격포2 메인보드 CPU 세트 판매합니다.",
    "price": 265000,
    "status": "SELLING",
    "updated_at": "2026-12-24T08:51:15Z",
    "url": "https://m.bunjang.co.kr/products/459241845",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463973210,
-   "title": "i5 13400f MSI MAG B760M MORTAR",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T04:31:17Z",
-   "url": "https://m.bunjang.co.kr/products/463973210",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -66,35 +93,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T03:00:03Z",
    "url": "https://m.bunjang.co.kr/products/458141690",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457786622,
-   "title": "MSI MAG B760M 박격포 II+윈도우 정품박스 세트",
-   "price": 127700,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T02:43:01Z",
-   "url": "https://m.bunjang.co.kr/products/457786622",
-   "favorites": 0,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 451824632,
-   "title": "MSI MAG B760 토마호크 WIFI DDR5 메인보드 풀박스",
-   "price": 117100,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T02:17:20Z",
-   "url": "https://m.bunjang.co.kr/products/451824632",
-   "favorites": 1,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -205,7 +205,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-04T05:43:16Z",
    "url": "https://m.bunjang.co.kr/products/428650375",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -243,5 +243,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-25T06:02:06+09:00"
+ "collected_at": "2026-12-26T06:01:43+09:00"
 }
