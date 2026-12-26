@@ -6,28 +6,50 @@
   "인텔 14600K"
  ],
  "search_totals": {
-  "14600K": 153,
-  "i5 14600K": 18,
-  "인텔 14600K": 122
+  "14600K": 158,
+  "i5 14600K": 22,
+  "인텔 14600K": 124
  },
- "fetched": 258,
- "unique": 146,
- "kept": 11,
- "used_for_stats": 10,
+ "fetched": 262,
+ "unique": 149,
+ "kept": 13,
+ "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 135,
+ "dropped": 136,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 310000,
-  "mean": 350750,
-  "p25": 283900,
-  "p75": 435000,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 293650,
+  "mean": 336875,
+  "p25": 272500,
+  "p75": 410000,
   "min": 255000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 464544799,
+   "title": "인텔 코어 i5-14600K CPU",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T06:59:20Z",
+   "url": "https://m.bunjang.co.kr/products/464544799",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464433021,
+   "title": "Intel CPU i5-14600KF",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T00:02:59Z",
+   "url": "https://m.bunjang.co.kr/products/464433021",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 431942532,
    "title": "인텔 코어 i5-14600KF CPU",
@@ -68,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T02:46:21Z",
    "url": "https://m.bunjang.co.kr/products/462390857",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -153,5 +175,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:36:55+09:00"
+ "collected_at": "2026-12-27T05:32:21+09:00"
 }

@@ -4,26 +4,39 @@
   "버버리 선글라스"
  ],
  "search_totals": {
-  "버버리 선글라스": 88
+  "버버리 선글라스": 87
  },
- "fetched": 88,
- "unique": 87,
- "kept": 77,
- "used_for_stats": 48,
+ "fetched": 87,
+ "unique": 86,
+ "kept": 76,
+ "used_for_stats": 47,
  "excluded_new": 29,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 48,
-  "count_before_iqr": 48,
+  "count": 47,
+  "count_before_iqr": 47,
   "median": 150000,
-  "mean": 152140,
+  "mean": 151972,
   "p25": 100000,
-  "p75": 207500,
+  "p75": 210000,
   "min": 70000,
   "max": 280000
  },
  "listings": [
+  {
+   "pid": 441366841,
+   "title": "버버리 선글라스 블랙 새상품",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T13:23:07Z",
+   "url": "https://m.bunjang.co.kr/products/441366841",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 411094402,
    "title": "[OS] 버버리 메탈로고 스퀘어 보잉 선글라스 실버 판매합니다",
@@ -34,19 +47,6 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 441366841,
-   "title": "버버리 선글라스 블랙 새상품",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T14:04:33Z",
-   "url": "https://m.bunjang.co.kr/products/441366841",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 400332655,
@@ -90,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T23:58:34Z",
    "url": "https://m.bunjang.co.kr/products/394650774",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [
     "미개봉/새것"
    ],
@@ -129,7 +129,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T10:56:32Z",
    "url": "https://m.bunjang.co.kr/products/460333573",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -223,13 +223,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 455708172,
+   "pid": 455708044,
    "title": "버버리 선글라스",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-01T01:52:22Z",
-   "url": "https://m.bunjang.co.kr/products/455708172",
-   "favorites": 4,
+   "updated_at": "2026-12-01T01:51:34Z",
+   "url": "https://m.bunjang.co.kr/products/455708044",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -290,7 +290,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-27T10:31:58Z",
    "url": "https://m.bunjang.co.kr/products/453230182",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -857,17 +857,6 @@
    "condition": "중고"
   },
   {
-   "pid": 312760889,
-   "title": "정품 버버리 브라운 선글라스",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-04-16T01:26:36Z",
-   "url": "https://m.bunjang.co.kr/products/312760889",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 398505376,
    "title": "버버리 4084187 체크 라이트 샌드 여성 선글라스 GD28472BU",
    "price": 214000,
@@ -936,5 +925,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:26:31+09:00"
+ "collected_at": "2026-12-27T06:26:26+09:00"
 }

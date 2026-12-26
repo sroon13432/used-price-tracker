@@ -6,28 +6,52 @@
   "히어로11"
  ],
  "search_totals": {
-  "고프로 히어로 11": 28,
+  "고프로 히어로 11": 29,
   "GoPro Hero 11": 2,
-  "히어로11": 221
+  "히어로11": 225
  },
- "fetched": 150,
+ "fetched": 151,
  "unique": 121,
- "kept": 20,
- "used_for_stats": 19,
+ "kept": 21,
+ "used_for_stats": 20,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 101,
+ "dropped": 100,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 19,
+  "count": 20,
+  "count_before_iqr": 20,
   "median": 330000,
-  "mean": 342593,
-  "p25": 300000,
+  "mean": 342963,
+  "p25": 302500,
   "p75": 400000,
   "min": 201760,
   "max": 450000
  },
  "listings": [
+  {
+   "pid": 463661546,
+   "title": "고프로 히어로 11",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T12:36:52Z",
+   "url": "https://m.bunjang.co.kr/products/463661546",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464596306,
+   "title": "고프로 히어로 11 블랙 풀세트 배터리 5개",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:46:59Z",
+   "url": "https://m.bunjang.co.kr/products/464596306",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 413425045,
    "title": "고프로 히어로 11 블랙 펌웨어 수정판 S급 팝니다",
@@ -71,17 +95,6 @@
    "updated_at": "2026-12-24T07:02:00Z",
    "url": "https://m.bunjang.co.kr/products/458675487",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463661546,
-   "title": "고프로 히어로 11",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:16:59Z",
-   "url": "https://m.bunjang.co.kr/products/463661546",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -253,5 +266,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:46:46+09:00"
+ "collected_at": "2026-12-27T05:47:08+09:00"
 }

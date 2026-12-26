@@ -5,33 +5,44 @@
   "후지필름 X-S10"
  ],
  "search_totals": {
-  "후지 X-S10": 27,
-  "후지필름 X-S10": 27
+  "후지 X-S10": 28,
+  "후지필름 X-S10": 28
  },
- "fetched": 54,
- "unique": 27,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 56,
+ "unique": 28,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 1238500,
-  "mean": 1306700,
-  "p25": 1115000,
-  "p75": 1577500,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 1300000,
+  "mean": 1310636,
+  "p25": 1120000,
+  "p75": 1570000,
   "min": 1080000,
   "max": 1600000
  },
  "listings": [
   {
+   "pid": 464716859,
+   "title": "후지 X-S10, xc15-45",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T17:20:53Z",
+   "url": "https://m.bunjang.co.kr/products/464716859",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 457766560,
    "title": "후지필름 미러리스 카메라 X-S10+18-55렌즈",
    "price": 1600000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T09:38:57Z",
+   "updated_at": "2026-12-26T03:41:00Z",
    "url": "https://m.bunjang.co.kr/products/457766560",
    "favorites": 1,
    "tags": [],
@@ -80,7 +91,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T22:07:45Z",
    "url": "https://m.bunjang.co.kr/products/167726339",
-   "favorites": 137,
+   "favorites": 135,
    "tags": [],
    "condition": "중고"
   },
@@ -140,5 +151,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:21:33+09:00"
+ "collected_at": "2026-12-27T06:21:31+09:00"
 }

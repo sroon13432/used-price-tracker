@@ -6,37 +6,51 @@
   "3070ti"
  ],
  "search_totals": {
-  "RTX 3070 Ti": 51,
-  "3070 Ti 그래픽카드": 6,
-  "3070ti": 68
+  "RTX 3070 Ti": 54,
+  "3070 Ti 그래픽카드": 7,
+  "3070ti": 71
  },
- "fetched": 125,
- "unique": 85,
- "kept": 8,
- "used_for_stats": 8,
+ "fetched": 132,
+ "unique": 89,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 77,
+ "dropped": 79,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 8,
-  "median": 465000,
-  "mean": 470000,
-  "p25": 430000,
-  "p75": 499999,
-  "min": 415000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 445000,
+  "mean": 443000,
+  "p25": 408750,
+  "p75": 492499,
+  "min": 300000,
   "max": 550000
  },
  "listings": [
   {
-   "pid": 464370728,
-   "title": "3070ti 불칸 팝니다",
-   "price": 430000,
+   "pid": 464581997,
+   "title": "에브가 rtx3070ti ftw3",
+   "price": 390000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T13:44:12Z",
-   "url": "https://m.bunjang.co.kr/products/464370728",
+   "updated_at": "2026-12-26T08:58:25Z",
+   "url": "https://m.bunjang.co.kr/products/464581997",
    "favorites": 0,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464516679,
+   "title": "풀박스)3070 ti 아수스 터프 최상급기",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T05:27:26Z",
+   "url": "https://m.bunjang.co.kr/products/464516679",
+   "favorites": 3,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
    "condition": "중고"
   },
   {
@@ -44,9 +58,20 @@
    "title": "갤럭시 RTX 3070 Ti EX WHITE OC D6X 8GB 화이트",
    "price": 415000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T07:20:31Z",
+   "updated_at": "2026-12-26T00:12:19Z",
    "url": "https://m.bunjang.co.kr/products/463711838",
-   "favorites": 6,
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464370728,
+   "title": "3070ti 불칸 팝니다",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T13:44:12Z",
+   "url": "https://m.bunjang.co.kr/products/464370728",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -57,7 +82,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T08:53:07Z",
    "url": "https://m.bunjang.co.kr/products/464040407",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +104,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T22:37:43Z",
    "url": "https://m.bunjang.co.kr/products/425026697",
-   "favorites": 32,
+   "favorites": 33,
    "tags": [],
    "condition": "중고"
   },
@@ -120,5 +145,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:36:55+09:00"
+ "collected_at": "2026-12-27T05:32:21+09:00"
 }

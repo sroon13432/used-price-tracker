@@ -8,9 +8,9 @@
  "search_totals": {
   "스카티 카메론 팬텀": 113,
   "스카티 팬텀": 116,
-  "scotty cameron phantom": 26
+  "scotty cameron phantom": 27
  },
- "fetched": 255,
+ "fetched": 256,
  "unique": 126,
  "kept": 113,
  "used_for_stats": 109,
@@ -21,13 +21,24 @@
   "count": 103,
   "count_before_iqr": 109,
   "median": 400000,
-  "mean": 398380,
-  "p25": 350000,
+  "mean": 397894,
+  "p25": 335000,
   "p75": 470000,
   "min": 170000,
   "max": 629000
  },
  "listings": [
+  {
+   "pid": 464421890,
+   "title": "(중고) 스카티카메론 팬텀 X PHANTOM X 7.5 34인치 말...",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T22:06:15Z",
+   "url": "https://m.bunjang.co.kr/products/464421890",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455104008,
    "title": "(정품)스카티카메론 한정판 리미티드 트리플블랙 팬텀X9.5 퍼터 33인치 타이틀리스트",
@@ -102,17 +113,6 @@
    "updated_at": "2026-12-23T19:16:41Z",
    "url": "https://m.bunjang.co.kr/products/450427753",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451776243,
-   "title": "스카티카메론 팬텀 X 5.5 퍼터 34인치",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T06:55:58Z",
-   "url": "https://m.bunjang.co.kr/products/451776243",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -233,7 +233,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T09:15:14Z",
    "url": "https://m.bunjang.co.kr/products/461093586",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1077,7 +1077,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-16T15:37:33Z",
    "url": "https://m.bunjang.co.kr/products/257532886",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1280,5 +1280,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:51:48+09:00"
+ "collected_at": "2026-12-27T05:52:03+09:00"
 }

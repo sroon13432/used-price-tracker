@@ -9,21 +9,67 @@
  "fetched": 120,
  "unique": 120,
  "kept": 104,
- "used_for_stats": 101,
- "excluded_new": 3,
+ "used_for_stats": 100,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 16,
  "stats": {
   "count": 97,
-  "count_before_iqr": 101,
-  "median": 89000,
-  "mean": 94401,
+  "count_before_iqr": 100,
+  "median": 85000,
+  "mean": 94618,
   "p25": 60000,
   "p75": 120000,
   "min": 40000,
-  "max": 189000
+  "max": 210000
  },
  "listings": [
+  {
+   "pid": 463840291,
+   "title": "테일러메이드 MG4 56도 웨지 팝니다",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T02:59:55Z",
+   "url": "https://m.bunjang.co.kr/products/463840291",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463840558,
+   "title": "테일러메이드 Hi-Toe 4 웨지 52도 56도 팝니다",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T02:59:55Z",
+   "url": "https://m.bunjang.co.kr/products/463840558",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464459638,
+   "title": "미사용품 정품 26년 테일러메이드 Hi-TOE 하이토5 50도 다이나믹골드 웨지",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T02:29:19Z",
+   "url": "https://m.bunjang.co.kr/products/464459638",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 254851854,
+   "title": "테일러메이드 56도 웨지",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T22:30:29Z",
+   "url": "https://m.bunjang.co.kr/products/254851854",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464393560,
    "title": "(중고)테일러메이드 MG 50도 S200 웨지 J270840193.",
@@ -42,17 +88,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T12:34:57Z",
    "url": "https://m.bunjang.co.kr/products/452213131",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432993974,
-   "title": "(정품)테일러메이드 밀드그라인드 MG4 웨지 56도",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T12:29:27Z",
-   "url": "https://m.bunjang.co.kr/products/432993974",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -137,28 +172,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463840291,
-   "title": "테일러메이드 MG4 56도 웨지 팝니다",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T03:52:32Z",
-   "url": "https://m.bunjang.co.kr/products/463840291",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463840558,
-   "title": "테일러메이드 Hi-Toe 4 웨지 52도 56도 팝니다",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T03:52:32Z",
-   "url": "https://m.bunjang.co.kr/products/463840558",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463698845,
    "title": "(정품)테일러메이드 밀드그라인드 MG3 웨지 52도56도",
    "price": 189000,
@@ -209,17 +222,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T15:18:21Z",
    "url": "https://m.bunjang.co.kr/products/463591966",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452727270,
-   "title": "테일러메이드 MG3 52도 웨지",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T12:36:19Z",
-   "url": "https://m.bunjang.co.kr/products/452727270",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -893,7 +895,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T22:24:33Z",
    "url": "https://m.bunjang.co.kr/products/451998394",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1175,5 +1177,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:31:28+09:00"
+ "collected_at": "2026-12-27T06:36:15+09:00"
 }

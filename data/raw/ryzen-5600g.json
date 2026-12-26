@@ -5,27 +5,49 @@
   "라이젠 5 5600G"
  ],
  "search_totals": {
-  "라이젠 5600G": 321,
-  "라이젠 5 5600G": 319
+  "라이젠 5600G": 331,
+  "라이젠 5 5600G": 329
  },
  "fetched": 240,
- "unique": 46,
- "kept": 3,
- "used_for_stats": 2,
+ "unique": 49,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 43,
+ "dropped": 44,
  "stats": {
-  "count": 2,
-  "median": 199250,
-  "mean": 199250,
-  "p25": 180000,
+  "count": 4,
+  "median": 165000,
+  "mean": 174375,
+  "p25": 149000,
   "p75": 218500,
-  "min": 180000,
+  "min": 149000,
   "max": 218500,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464592786,
+   "title": "라이젠5 5600G",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:36:16Z",
+   "url": "https://m.bunjang.co.kr/products/464592786",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464592130,
+   "title": "라이젠5 5600G 단품",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:34:02Z",
+   "url": "https://m.bunjang.co.kr/products/464592130",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452293897,
    "title": "AMD 라이젠5 5600G + 정품 Wraith Stealth 쿨러",
@@ -44,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-23T13:02:49Z",
    "url": "https://m.bunjang.co.kr/products/451668211",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -62,5 +84,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-26T06:01:43+09:00"
+ "collected_at": "2026-12-27T05:56:57+09:00"
 }

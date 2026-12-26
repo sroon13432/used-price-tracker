@@ -8,32 +8,45 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 13,
- "used_for_stats": 13,
- "excluded_new": 0,
+ "kept": 15,
+ "used_for_stats": 14,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 107,
+ "dropped": 105,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 89000,
-  "mean": 100462,
-  "p25": 44000,
-  "p75": 152500,
+  "count": 14,
+  "count_before_iqr": 14,
+  "median": 72000,
+  "mean": 97929,
+  "p25": 44500,
+  "p75": 151250,
   "min": 40000,
   "max": 200000
  },
  "listings": [
   {
-   "pid": 413532751,
-   "title": "오라이트 오랜턴 캠핑랜턴",
-   "price": 100000,
+   "pid": 461916017,
+   "title": "스타벅스 캠핑 여행 굿즈 6종 일괄 (헬리녹스 테이블, 팬앤플레이트, 랜턴, 트래블태그, 리유저블백 서머캐빈파우치)",
+   "price": 43000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T04:05:51Z",
-   "url": "https://m.bunjang.co.kr/products/413532751",
+   "updated_at": "2026-12-26T10:10:24Z",
+   "url": "https://m.bunjang.co.kr/products/461916017",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 214097938,
+   "title": "수련 슈가 랜턴 캠핑용 가정용 브라운 색 새제품",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T01:19:47Z",
+   "url": "https://m.bunjang.co.kr/products/214097938",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 449746658,
@@ -65,17 +78,6 @@
    "updated_at": "2026-12-18T07:01:45Z",
    "url": "https://m.bunjang.co.kr/products/420610560",
    "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461916017,
-   "title": "스타벅스 캠핑 여행 굿즈 5종 일괄 (헬리녹스 테이블, 팬앤플레이트, 랜턴, 트래블태그, 리유저블백)",
-   "price": 43000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:39:52Z",
-   "url": "https://m.bunjang.co.kr/products/461916017",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -161,6 +163,17 @@
    "condition": "중고"
   },
   {
+   "pid": 330720114,
+   "title": "마끼다LED작업등 캠핑랜턴 DML817 300루멘.낚시레저 휴대폰충전",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-10-29T08:01:59Z",
+   "url": "https://m.bunjang.co.kr/products/330720114",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 388523189,
    "title": "[정품]디월트작업등DCL508 LED라이트 캠핑등 랜턴 배터리까지",
    "price": 45000,
@@ -172,7 +185,20 @@
     "배터리효율"
    ],
    "condition": "중고"
+  },
+  {
+   "pid": 388521271,
+   "title": "[정품]디월트작업등DCL508 LED라이트 캠핑등 랜턴 배터리까지",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-10-29T05:10:31Z",
+   "url": "https://m.bunjang.co.kr/products/388521271",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:26:31+09:00"
+ "collected_at": "2026-12-27T06:26:26+09:00"
 }

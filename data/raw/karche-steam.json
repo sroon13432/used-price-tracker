@@ -8,24 +8,35 @@
   "카처": 143,
   "카처 스팀청소기": 8
  },
- "fetched": 115,
- "unique": 108,
- "kept": 23,
- "used_for_stats": 22,
+ "fetched": 128,
+ "unique": 121,
+ "kept": 24,
+ "used_for_stats": 23,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 85,
+ "dropped": 97,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
-  "median": 99500,
-  "mean": 133139,
-  "p25": 62355,
-  "p75": 197500,
+  "count": 23,
+  "count_before_iqr": 23,
+  "median": 109000,
+  "mean": 132785,
+  "p25": 64140,
+  "p75": 190000,
   "min": 45900,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 458219194,
+   "title": "카처 스팀청소기 SC4 easy fix",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T11:43:10Z",
+   "url": "https://m.bunjang.co.kr/products/458219194",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464301351,
    "title": "새제품) KARCHER WD1s 카처 건습식 청소기",
@@ -40,24 +51,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458219194,
-   "title": "카처 스팀청소기 SC4 easy fix",
-   "price": 245000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T06:40:25Z",
-   "url": "https://m.bunjang.co.kr/products/458219194",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 449284427,
    "title": "니지산지 켄모치 토우야 체키 체키풍 카드 포카처분",
    "price": 64140,
    "status": "SELLING",
    "updated_at": "2026-12-25T05:50:58Z",
    "url": "https://m.bunjang.co.kr/products/449284427",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T15:11:49Z",
    "url": "https://m.bunjang.co.kr/products/463317387",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -280,7 +280,18 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 384840752,
+   "title": "세븐틴 포카처분",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-01-25T14:07:44Z",
+   "url": "https://m.bunjang.co.kr/products/384840752",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:06:39+09:00"
+ "collected_at": "2026-12-27T06:06:46+09:00"
 }

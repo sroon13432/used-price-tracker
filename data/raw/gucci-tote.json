@@ -5,23 +5,49 @@
   "구찌 토트백"
  ],
  "search_totals": {
-  "구찌 토트": 1548,
-  "구찌 토트백": 1590
+  "구찌 토트": 1549,
+  "구찌 토트백": 1591
  },
  "fetched": 240,
- "unique": 139,
- "kept": 0,
- "used_for_stats": 0,
+ "unique": 142,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 139,
+ "dropped": 140,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 2,
+  "median": 524000,
+  "mean": 524000,
+  "p25": 498000,
+  "p75": 550000,
+  "min": 498000,
+  "max": 550000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-26T06:36:26+09:00"
+ "listings": [
+  {
+   "pid": 464572301,
+   "title": "구찌 GG 수프림 브리프 케이스 토트 백",
+   "price": 498000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T08:25:49Z",
+   "url": "https://m.bunjang.co.kr/products/464572301",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455864290,
+   "title": "구찌 마이크로시마 돔 토트 백",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T05:43:11Z",
+   "url": "https://m.bunjang.co.kr/products/455864290",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-27T06:41:10+09:00"
 }

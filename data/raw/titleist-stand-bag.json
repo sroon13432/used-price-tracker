@@ -8,22 +8,33 @@
  },
  "fetched": 73,
  "unique": 71,
- "kept": 14,
- "used_for_stats": 13,
+ "kept": 13,
+ "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 57,
+ "dropped": 58,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 12,
+  "count_before_iqr": 12,
   "median": 250000,
-  "mean": 210300,
-  "p25": 135000,
-  "p75": 292500,
+  "mean": 230325,
+  "p25": 184225,
+  "p75": 296250,
   "min": 59999,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 464620198,
+   "title": "타이틀리스트 경량 스탠드백 정품 판매해요",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T11:05:10Z",
+   "url": "https://m.bunjang.co.kr/products/464620198",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 328680012,
    "title": "타이틀리스트 스탠드백 골프백",
@@ -32,28 +43,6 @@
    "updated_at": "2026-12-25T09:00:34Z",
    "url": "https://m.bunjang.co.kr/products/328680012",
    "favorites": 28,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453183635,
-   "title": "정품 타이틀리스트 스탠드백 팝니다",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:53:45Z",
-   "url": "https://m.bunjang.co.kr/products/453183635",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464197254,
-   "title": "타이틀리스트 화이트 스탠드백",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T02:19:32Z",
-   "url": "https://m.bunjang.co.kr/products/464197254",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -181,5 +170,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-26T06:11:36+09:00"
+ "collected_at": "2026-12-27T06:11:41+09:00"
 }

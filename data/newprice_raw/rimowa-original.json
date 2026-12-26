@@ -1,14 +1,36 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 2671010,
+ "product": "리모와 Original 캐빈 수트 92653004",
+ "malls": 4,
+ "kind": "가격비교 최저가",
  "query": "리모와 오리지널",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EB%A6%AC%EB%AA%A8%EC%99%80%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90"
  ],
- "product_url": null,
- "note": "새제품 판매처 확인 안 됨(검색 0건)",
- "checked_at": "2026-12-26T06:57:43+09:00",
- "candidates": []
+ "product_url": "https://mobile.enuri.com/catalog/150089392",
+ "note": "일치 3건/중앙값 3,449,620원",
+ "checked_at": "2026-12-27T06:59:53+09:00",
+ "candidates": [
+  {
+   "name": "리모와 Original 캐빈 수트 92653004",
+   "price": 2671010,
+   "offers": 4,
+   "sku": "150089392",
+   "url": "https://mobile.enuri.com/catalog/150089392"
+  },
+  {
+   "name": "리모와 Original 체크인 L 수트 92673044",
+   "price": 3449620,
+   "offers": 4,
+   "sku": "150119824",
+   "url": "https://mobile.enuri.com/catalog/150119824"
+  },
+  {
+   "name": "리모와 Original 트렁크 플러스 수트 92680054",
+   "price": 4474800,
+   "offers": 3,
+   "sku": "150078262",
+   "url": "https://mobile.enuri.com/catalog/150078262"
+  }
+ ]
 }

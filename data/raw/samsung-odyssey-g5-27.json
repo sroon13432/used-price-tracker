@@ -6,28 +6,39 @@
   "G5 27인치 QHD"
  ],
  "search_totals": {
-  "오디세이 G5 27": 6,
-  "삼성 오디세이 G5": 50,
+  "오디세이 G5 27": 7,
+  "삼성 오디세이 G5": 53,
   "G5 27인치 QHD": 5
  },
- "fetched": 61,
- "unique": 53,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 65,
+ "unique": 56,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 47,
+ "dropped": 49,
  "stats": {
-  "count": 5,
-  "median": 160000,
-  "mean": 190000,
-  "p25": 140000,
-  "p75": 280000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 170000,
+  "mean": 188333,
+  "p25": 147500,
+  "p75": 235000,
   "min": 140000,
-  "max": 280000,
-  "small_sample": true
+  "max": 280000
  },
  "listings": [
+  {
+   "pid": 464443659,
+   "title": "삼성 오디세이 g5 s27dg500 27인치 팝니다",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T01:12:16Z",
+   "url": "https://m.bunjang.co.kr/products/464443659",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 451661973,
    "title": "삼성 오디세이 g5 qhd 27인치 144hz 커브드 모니터",
@@ -97,5 +108,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:36:55+09:00"
+ "collected_at": "2026-12-27T05:32:21+09:00"
 }

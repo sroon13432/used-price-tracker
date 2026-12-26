@@ -6,28 +6,39 @@
   "4080 super 그래픽카드"
  ],
  "search_totals": {
-  "RTX 4080 SUPER": 211,
+  "RTX 4080 SUPER": 212,
   "RTX 4080 슈퍼": 1,
-  "4080 super 그래픽카드": 3
+  "4080 super 그래픽카드": 4
  },
- "fetched": 113,
+ "fetched": 114,
  "unique": 107,
- "kept": 8,
- "used_for_stats": 8,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 99,
+ "dropped": 98,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 8,
-  "median": 1755000,
-  "mean": 1788333,
-  "p25": 1737500,
-  "p75": 1862500,
+  "count": 7,
+  "count_before_iqr": 9,
+  "median": 1760000,
+  "mean": 1797143,
+  "p25": 1740000,
+  "p75": 1850000,
   "min": 1730000,
   "max": 1900000
  },
  "listings": [
+  {
+   "pid": 464723926,
+   "title": "RTX 4080SUPER FE 그래픽카드",
+   "price": 1850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T19:27:15Z",
+   "url": "https://m.bunjang.co.kr/products/464723926",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464153579,
    "title": "RTX 4080 SUPER FE",
@@ -57,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T01:36:16Z",
    "url": "https://m.bunjang.co.kr/products/463085665",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -119,5 +130,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:36:55+09:00"
+ "collected_at": "2026-12-27T05:32:21+09:00"
 }

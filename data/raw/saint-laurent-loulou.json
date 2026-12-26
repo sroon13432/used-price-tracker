@@ -8,30 +8,41 @@
  },
  "fetched": 120,
  "unique": 118,
- "kept": 6,
- "used_for_stats": 5,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 112,
+ "dropped": 111,
  "stats": {
-  "count": 5,
-  "median": 1050000,
-  "mean": 1214000,
-  "p25": 900000,
-  "p75": 1870000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 1120000,
+  "mean": 1210000,
+  "p25": 1012500,
+  "p75": 1367500,
   "min": 900000,
-  "max": 1870000,
-  "small_sample": true
+  "max": 1870000
  },
  "listings": [
+  {
+   "pid": 325929267,
+   "title": "생로랑 블랙 은장 YSL 마틀라세 루루 토이백",
+   "price": 1190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T12:27:36Z",
+   "url": "https://m.bunjang.co.kr/products/325929267",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462432197,
    "title": "입생로랑 루루백 블랙 토이",
    "price": 1050000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T03:33:57Z",
+   "updated_at": "2026-12-26T09:23:24Z",
    "url": "https://m.bunjang.co.kr/products/462432197",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +104,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-26T06:31:28+09:00"
+ "collected_at": "2026-12-27T06:31:21+09:00"
 }

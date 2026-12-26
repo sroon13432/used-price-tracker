@@ -8,19 +8,19 @@
  },
  "fetched": 43,
  "unique": 43,
- "kept": 21,
- "used_for_stats": 17,
+ "kept": 20,
+ "used_for_stats": 16,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 23,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
+  "count": 16,
+  "count_before_iqr": 16,
   "median": 230000,
-  "mean": 244059,
-  "p25": 155000,
-  "p75": 340000,
-  "min": 95000,
+  "mean": 253375,
+  "p25": 162500,
+  "p75": 350000,
+  "min": 100000,
   "max": 500000
  },
  "listings": [
@@ -29,31 +29,9 @@
    "title": "반다이 PG 유니콘 건담 밴시노른 암드아머 건담 건프라 프라모델",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T12:53:06Z",
+   "updated_at": "2026-12-26T13:14:25Z",
    "url": "https://m.bunjang.co.kr/products/459602177",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 320416409,
-   "title": "블랙맘바 pg 어메이징 엑시아 건담 팝니다",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T02:14:06Z",
-   "url": "https://m.bunjang.co.kr/products/320416409",
-   "favorites": 45,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437445471,
-   "title": "반다이 PG 유니콘 건담 풀아머 유닛 (유니콘 건담 본체 별도)",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T00:31:16Z",
-   "url": "https://m.bunjang.co.kr/products/437445471",
-   "favorites": 17,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -62,9 +40,20 @@
    "title": "반다이 PG 1/60 더블오건담 트랜스암 라이저",
    "price": 320000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T23:41:03Z",
+   "updated_at": "2026-12-26T04:37:00Z",
    "url": "https://m.bunjang.co.kr/products/437453011",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 320416409,
+   "title": "블랙맘바 pg 어메이징 엑시아 건담 팝니다",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T04:04:52Z",
+   "url": "https://m.bunjang.co.kr/products/320416409",
+   "favorites": 45,
    "tags": [],
    "condition": "중고"
   },
@@ -264,5 +253,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:31:28+09:00"
+ "collected_at": "2026-12-27T06:31:21+09:00"
 }

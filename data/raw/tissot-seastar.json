@@ -4,26 +4,39 @@
   "티쏘 씨스타"
  ],
  "search_totals": {
-  "티쏘 씨스타": 56
+  "티쏘 씨스타": 52
  },
- "fetched": 56,
- "unique": 56,
- "kept": 45,
- "used_for_stats": 44,
+ "fetched": 52,
+ "unique": 52,
+ "kept": 41,
+ "used_for_stats": 40,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 44,
+  "count": 40,
+  "count_before_iqr": 40,
   "median": 400000,
-  "mean": 425491,
-  "p25": 299900,
-  "p75": 572500,
+  "mean": 438050,
+  "p25": 300000,
+  "p75": 580000,
   "min": 180000,
   "max": 760000
  },
  "listings": [
+  {
+   "pid": 433284579,
+   "title": "티쏘 씨스타 2000 급처 합니다",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T23:26:15Z",
+   "url": "https://m.bunjang.co.kr/products/433284579",
+   "favorites": 21,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 450208466,
    "title": "티쏘 씨스타1000파워매틱80",
@@ -31,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T09:54:49Z",
    "url": "https://m.bunjang.co.kr/products/450208466",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T17:00:07Z",
    "url": "https://m.bunjang.co.kr/products/439224044",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -55,19 +68,6 @@
    "url": "https://m.bunjang.co.kr/products/349470533",
    "favorites": 29,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433284579,
-   "title": "티쏘 씨스타 2000 급처 합니다",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T16:00:14Z",
-   "url": "https://m.bunjang.co.kr/products/433284579",
-   "favorites": 19,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -139,17 +139,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460862813,
-   "title": "[백화점판/당일출고]티쏘 씨스타 1000 크로노그래프 시계",
-   "price": 299900,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T12:47:56Z",
-   "url": "https://m.bunjang.co.kr/products/460862813",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 416678299,
    "title": "티쏘 씨스타 1000 파워매틱 80",
    "price": 590000,
@@ -194,28 +183,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458560106,
-   "title": "[백화점판/당일출고]티쏘 씨스타 1000 크로노그래프 시계",
-   "price": 299900,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T04:20:56Z",
-   "url": "https://m.bunjang.co.kr/products/458560106",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458533184,
-   "title": "[백화점판/당일출고]티쏘 씨스타 1000 크로노그래프 시계",
-   "price": 299900,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T02:31:10Z",
-   "url": "https://m.bunjang.co.kr/products/458533184",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458251491,
    "title": "티쏘 씨스타 1000 오토매틱 블루 메탈 시계 T066.407.11.047.00",
    "price": 450000,
@@ -223,17 +190,6 @@
    "updated_at": "2026-12-07T06:27:54Z",
    "url": "https://m.bunjang.co.kr/products/458251491",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457892409,
-   "title": "[백화점판/당일출고]티쏘 씨스타 1000 크로노그래프 시계",
-   "price": 299900,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T08:52:12Z",
-   "url": "https://m.bunjang.co.kr/products/457892409",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -379,7 +335,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-21T04:42:17Z",
    "url": "https://m.bunjang.co.kr/products/413578425",
-   "favorites": 22,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -529,5 +485,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:31:28+09:00"
+ "collected_at": "2026-12-27T06:31:21+09:00"
 }

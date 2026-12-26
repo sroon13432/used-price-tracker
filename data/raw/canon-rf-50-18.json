@@ -6,28 +6,68 @@
   "RF50.8"
  ],
  "search_totals": {
-  "RF 50mm 1.8": 54,
-  "캐논 RF 50.8": 62,
-  "RF50.8": 98
+  "RF 50mm 1.8": 57,
+  "캐논 RF 50.8": 65,
+  "RF50.8": 101
  },
- "fetched": 214,
- "unique": 97,
- "kept": 13,
- "used_for_stats": 13,
- "excluded_new": 0,
+ "fetched": 223,
+ "unique": 100,
+ "kept": 16,
+ "used_for_stats": 15,
+ "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 84,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 15,
+  "count_before_iqr": 15,
   "median": 200000,
-  "mean": 206154,
-  "p25": 195000,
-  "p75": 225000,
+  "mean": 204667,
+  "p25": 190000,
+  "p75": 220000,
   "min": 170000,
   "max": 230000
  },
  "listings": [
+  {
+   "pid": 464588335,
+   "title": "캐논 RF 50mm 1.8 렌즈",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:20:09Z",
+   "url": "https://m.bunjang.co.kr/products/464588335",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464498881,
+   "title": "캐논 RF 50mm F1.8 STM 렌즈 풀박스",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T04:39:12Z",
+   "url": "https://m.bunjang.co.kr/products/464498881",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 464498138,
+   "title": "[신품급] 캐논 RF 50mm F1.8 STM 단렌즈 풀박스",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T04:37:12Z",
+   "url": "https://m.bunjang.co.kr/products/464498138",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 455511511,
    "title": "Canon RF50mm F1.8 STM 렌즈",
@@ -36,17 +76,6 @@
    "updated_at": "2026-12-25T10:07:35Z",
    "url": "https://m.bunjang.co.kr/products/455511511",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464153759,
-   "title": "캐논 RF 50mm F1.8 STM 렌즈",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T09:15:34Z",
-   "url": "https://m.bunjang.co.kr/products/464153759",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -119,9 +148,20 @@
    "condition": "중고"
   },
   {
+   "pid": 440134214,
+   "title": "캐논 RF 50mm F1.8 STM 렌즈",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-10-14T15:43:57Z",
+   "url": "https://m.bunjang.co.kr/products/440134214",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 438968441,
    "title": "캐논 RF 50mm F1.8 STM 쩜팔렌즈",
-   "price": 180000,
+   "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-10-10T12:40:41Z",
    "url": "https://m.bunjang.co.kr/products/438968441",
@@ -176,5 +216,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:46:46+09:00"
+ "collected_at": "2026-12-27T05:42:12+09:00"
 }

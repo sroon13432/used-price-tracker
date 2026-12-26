@@ -10,30 +10,41 @@
  },
  "fetched": 240,
  "unique": 122,
- "kept": 14,
- "used_for_stats": 11,
+ "kept": 15,
+ "used_for_stats": 12,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 108,
+ "dropped": 107,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 63000,
-  "mean": 61455,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 60500,
+  "mean": 60500,
   "p25": 50000,
   "p75": 70000,
   "min": 40000,
-  "max": 80000
+  "max": 90000
  },
  "listings": [
   {
+   "pid": 464677167,
+   "title": "더 매트 3mm 천연고무 요가매트",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T14:01:58Z",
+   "url": "https://m.bunjang.co.kr/products/464677167",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464382477,
    "title": "제브라 ZEBRA 요가매트 운동 매트 그레이 1m x 2m 대형",
-   "price": 80000,
+   "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-25T14:32:53Z",
    "url": "https://m.bunjang.co.kr/products/464382477",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T09:32:26Z",
    "url": "https://m.bunjang.co.kr/products/464297552",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -187,5 +198,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:41:23+09:00"
+ "collected_at": "2026-12-27T06:41:10+09:00"
 }

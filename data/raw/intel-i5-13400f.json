@@ -6,39 +6,28 @@
   "인텔 13400F"
  ],
  "search_totals": {
-  "13400F": 113,
-  "i5 13400F": 19,
+  "13400F": 112,
+  "i5 13400F": 18,
   "인텔 13400F": 44
  },
- "fetched": 176,
- "unique": 113,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 174,
+ "unique": 112,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 107,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 235000,
-  "mean": 219167,
-  "p25": 188750,
+  "count": 5,
+  "median": 230000,
+  "mean": 215000,
+  "p25": 170000,
   "p75": 240000,
   "min": 170000,
-  "max": 240000
+  "max": 240000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 463973210,
-   "title": "i5 13400f MSI MAG B760M MORTAR",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T17:00:41Z",
-   "url": "https://m.bunjang.co.kr/products/463973210",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 462941531,
    "title": "i5 13400f, b760m 박격포 맥스 wifi cpu 보드 세트 팝니다.",
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:36:55+09:00"
+ "collected_at": "2026-12-27T05:32:21+09:00"
 }

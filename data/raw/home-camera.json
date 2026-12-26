@@ -5,10 +5,10 @@
   "홈캠 CCTV"
  ],
  "search_totals": {
-  "홈캠": 153,
-  "홈캠 CCTV": 25
+  "홈캠": 152,
+  "홈캠 CCTV": 24
  },
- "fetched": 145,
+ "fetched": 144,
  "unique": 126,
  "kept": 32,
  "used_for_stats": 24,
@@ -16,24 +16,57 @@
  "excluded_variant": 0,
  "dropped": 94,
  "stats": {
-  "count": 24,
+  "count": 22,
   "count_before_iqr": 24,
-  "median": 60700,
-  "mean": 70917,
-  "p25": 50000,
-  "p75": 90000,
+  "median": 55700,
+  "mean": 62718,
+  "p25": 49775,
+  "p75": 70000,
   "min": 40000,
-  "max": 150000
+  "max": 100000
  },
  "listings": [
   {
-   "pid": 463652443,
-   "title": "에나봇 ebo se 이보se 원격조종 이동형 cctv 가정용 홈캠 (+mirco sd카드 32gb포함)",
+   "pid": 460594719,
+   "title": "4K 미니 WiFi 홈캠 천장 설치형 (앱 원격 확인)",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T17:39:49Z",
-   "url": "https://m.bunjang.co.kr/products/463652443",
+   "updated_at": "2026-12-26T19:08:46Z",
+   "url": "https://m.bunjang.co.kr/products/460594719",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464588682,
+   "title": "샤오미 C700 스마트 카메라 4K 홈캠 / MJSXJ21CM",
+   "price": 56800,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T15:02:11Z",
+   "url": "https://m.bunjang.co.kr/products/464588682",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428344419,
+   "title": "현관 CCTV 초소형 무선 와이파이 홈캠 가정용 문앞 초미니 아파트 도어 캠앤",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T04:16:30Z",
+   "url": "https://m.bunjang.co.kr/products/428344419",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 179716110,
+   "title": "포스캠 G2 유무선 방수 나이트비젼 IP 카메라 CCTV 나스 1080P",
+   "price": 49100,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T01:04:29Z",
+   "url": "https://m.bunjang.co.kr/products/179716110",
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -56,17 +89,6 @@
    "updated_at": "2026-12-25T10:16:06Z",
    "url": "https://m.bunjang.co.kr/products/460558214",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428344419,
-   "title": "현관 CCTV 초소형 무선 와이파이 홈캠 가정용 문앞 초미니 아파트 도어 캠앤",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T07:30:27Z",
-   "url": "https://m.bunjang.co.kr/products/428344419",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -132,17 +154,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 460594719,
-   "title": "4K 미니 WiFi 홈캠 천장 설치형 (앱 원격 확인)",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T19:08:01Z",
-   "url": "https://m.bunjang.co.kr/products/460594719",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462407191,
    "title": "헤이홈 홈캠 스마트 홈카메라 pro + 프로 플러스 5mp",
    "price": 65000,
@@ -196,17 +207,6 @@
    "updated_at": "2026-12-17T15:19:58Z",
    "url": "https://m.bunjang.co.kr/products/462023375",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 179716110,
-   "title": "포스캠 G2 유무선 방수 나이트비젼 IP 카메라 CCTV 나스 1080P",
-   "price": 49100,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T17:58:16Z",
-   "url": "https://m.bunjang.co.kr/products/179716110",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -333,7 +333,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-22T14:08:12Z",
    "url": "https://m.bunjang.co.kr/products/226723174",
-   "favorites": 17,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -395,5 +395,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:26:31+09:00"
+ "collected_at": "2026-12-27T06:26:26+09:00"
 }

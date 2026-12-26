@@ -13,21 +13,34 @@
  "fetched": 22,
  "unique": 19,
  "kept": 10,
- "used_for_stats": 8,
- "excluded_new": 2,
+ "used_for_stats": 7,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 9,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 8,
+  "count": 6,
+  "count_before_iqr": 7,
   "median": 400000,
-  "mean": 374286,
-  "p25": 310000,
-  "p75": 430000,
-  "min": 300000,
+  "mean": 386667,
+  "p25": 325000,
+  "p75": 435000,
+  "min": 310000,
   "max": 450000
  },
  "listings": [
+  {
+   "pid": 464563731,
+   "title": "헬리녹스 코트원 컨버터블 블랙(새제품)",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T08:00:49Z",
+   "url": "https://m.bunjang.co.kr/products/464563731",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 450471788,
    "title": "헬리녹스 택티컬 코트원 덕카모 팝니다",
@@ -97,24 +110,13 @@
    "condition": "중고"
   },
   {
-   "pid": 433606594,
-   "title": "헬리녹스 코트원 블랙 2026",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-10-14T15:33:35Z",
-   "url": "https://m.bunjang.co.kr/products/433606594",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 425074069,
    "title": "헬리녹스 코트원 컨버터블+레그12개 세트 판매합니다",
    "price": 310000,
    "status": "SELLING",
    "updated_at": "2026-08-21T09:20:16Z",
    "url": "https://m.bunjang.co.kr/products/425074069",
-   "favorites": 22,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -143,5 +145,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-26T05:51:48+09:00"
+ "collected_at": "2026-12-27T05:52:03+09:00"
 }

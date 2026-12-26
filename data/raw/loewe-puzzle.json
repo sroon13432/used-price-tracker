@@ -4,26 +4,37 @@
   "로에베 퍼즐"
  ],
  "search_totals": {
-  "로에베 퍼즐": 50
+  "로에베 퍼즐": 51
  },
- "fetched": 50,
- "unique": 50,
+ "fetched": 51,
+ "unique": 51,
  "kept": 15,
  "used_for_stats": 10,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 35,
+ "dropped": 36,
  "stats": {
   "count": 10,
   "count_before_iqr": 10,
   "median": 1600000,
-  "mean": 1599000,
-  "p25": 927500,
+  "mean": 1594100,
+  "p25": 890750,
   "p75": 2150000,
   "min": 740000,
   "max": 2500000
  },
  "listings": [
+  {
+   "pid": 402424672,
+   "title": "로에베 퍼즐 엑스트라 라지 백 블랙",
+   "price": 931000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T01:52:18Z",
+   "url": "https://m.bunjang.co.kr/products/402424672",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 437652455,
    "title": "새상품/ 로에베 퍼즐 엣지백 카프스킨 버건디",
@@ -36,17 +47,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 402424672,
-   "title": "로에베 퍼즐 엑스트라 라지 백 블랙",
-   "price": 980000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T03:20:54Z",
-   "url": "https://m.bunjang.co.kr/products/402424672",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 344311204,
@@ -92,7 +92,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T16:13:51Z",
    "url": "https://m.bunjang.co.kr/products/437652182",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [
     "미개봉/새것"
    ],
@@ -200,5 +200,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:26:31+09:00"
+ "collected_at": "2026-12-27T06:26:26+09:00"
 }

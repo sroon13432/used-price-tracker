@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "후지 56mm 1.2": 16,
-  "후지논 56mm F1.2": 3
+  "후지논 56mm F1.2": 2
  },
- "fetched": 19,
+ "fetched": 18,
  "unique": 16,
  "kept": 9,
  "used_for_stats": 9,
@@ -18,22 +18,33 @@
  "stats": {
   "count": 9,
   "count_before_iqr": 9,
-  "median": 587000,
-  "mean": 672111,
+  "median": 750000,
+  "mean": 712667,
   "p25": 540000,
-  "p75": 840000,
+  "p75": 893500,
   "min": 430000,
-  "max": 937000
+  "max": 950000
  },
  "listings": [
   {
-   "pid": 463945758,
-   "title": "후지필름 후지논 XF56mm F1.2 R APD 렌즈",
-   "price": 585000,
+   "pid": 460229054,
+   "title": "(작례O) 후지필름 XF 56mm F1.2 R WR 신형 렌즈",
+   "price": 830000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T06:41:21Z",
-   "url": "https://m.bunjang.co.kr/products/463945758",
-   "favorites": 1,
+   "updated_at": "2026-12-26T18:18:04Z",
+   "url": "https://m.bunjang.co.kr/products/460229054",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464707574,
+   "title": "후지필름 FUJINON XF56mm F1.2 R WR 렌즈",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T16:04:03Z",
+   "url": "https://m.bunjang.co.kr/products/464707574",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-24T07:32:28Z",
    "url": "https://m.bunjang.co.kr/products/455753793",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460229054,
-   "title": "(작례O) 후지필름 XF 56mm F1.2 R WR 신형 렌즈",
-   "price": 830000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T06:32:58Z",
-   "url": "https://m.bunjang.co.kr/products/460229054",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-23T04:44:09Z",
    "url": "https://m.bunjang.co.kr/products/451522516",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -126,5 +126,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:01:43+09:00"
+ "collected_at": "2026-12-27T06:01:51+09:00"
 }

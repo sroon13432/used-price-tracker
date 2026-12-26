@@ -5,44 +5,33 @@
   "나이키 에어 조던 12"
  ],
  "search_totals": {
-  "조던 12": 926,
-  "나이키 에어 조던 12": 518
+  "조던 12": 925,
+  "나이키 에어 조던 12": 517
  },
- "fetched": 214,
- "unique": 160,
+ "fetched": 240,
+ "unique": 177,
  "kept": 12,
  "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 148,
+ "dropped": 165,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 165000,
-  "mean": 207091,
-  "p25": 150000,
-  "p75": 280000,
+  "mean": 198000,
+  "p25": 149000,
+  "p75": 270000,
   "min": 50000,
   "max": 350000
  },
  "listings": [
   {
-   "pid": 464209535,
-   "title": "조던 12 레트로 스모 일본 한정판 원가 판매",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T03:14:48Z",
-   "url": "https://m.bunjang.co.kr/products/464209535",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 444766368,
    "title": "나이키 에어 조던 12 270mm",
-   "price": 159000,
+   "price": 149000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T23:13:53Z",
+   "updated_at": "2026-12-26T15:31:07Z",
    "url": "https://m.bunjang.co.kr/products/444766368",
    "favorites": 16,
    "tags": [],
@@ -51,10 +40,21 @@
   {
    "pid": 462072284,
    "title": "나이키 에어 조던 12 레트로 스모 일본 한정판 260mm",
-   "price": 350000,
+   "price": 260000,
    "status": "SELLING",
-   "updated_at": "2026-12-22T12:00:00Z",
+   "updated_at": "2026-12-26T10:22:57Z",
    "url": "https://m.bunjang.co.kr/products/462072284",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464209535,
+   "title": "조던 12 레트로 스모 일본 한정판 원가 판매",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T02:14:57Z",
+   "url": "https://m.bunjang.co.kr/products/464209535",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -161,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:06:39+09:00"
+ "collected_at": "2026-12-27T06:06:46+09:00"
 }

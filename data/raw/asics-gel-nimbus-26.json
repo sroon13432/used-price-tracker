@@ -18,8 +18,8 @@
  "stats": {
   "count": 29,
   "count_before_iqr": 29,
-  "median": 100000,
-  "mean": 118111,
+  "median": 110000,
+  "mean": 118904,
   "p25": 75000,
   "p75": 152500,
   "min": 60000,
@@ -27,13 +27,35 @@
  },
  "listings": [
   {
+   "pid": 461773588,
+   "title": "아식스 젤님버스 28 2E 265",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T20:42:38Z",
+   "url": "https://m.bunjang.co.kr/products/461773588",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 452773844,
    "title": "아식스 x 언어펙티드 젤님버스 [260]",
    "price": 145000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T21:00:24Z",
+   "updated_at": "2026-12-26T20:15:09Z",
    "url": "https://m.bunjang.co.kr/products/452773844",
-   "favorites": 5,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441451328,
+   "title": "(265) 아식스 젤 님버스 10.1 피드몬트 그레이 그래파이트 그레이",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T06:38:12Z",
+   "url": "https://m.bunjang.co.kr/products/441451328",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -45,28 +67,6 @@
    "updated_at": "2026-12-25T12:44:04Z",
    "url": "https://m.bunjang.co.kr/products/385257980",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441451328,
-   "title": "(265) 아식스 젤 님버스 10.1 피드몬트 그레이 그래파이트 그레이",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T05:29:26Z",
-   "url": "https://m.bunjang.co.kr/products/441451328",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461773588,
-   "title": "아식스 젤님버스 28 2E 265",
-   "price": 92000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T23:07:51Z",
-   "url": "https://m.bunjang.co.kr/products/461773588",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -134,7 +134,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T03:23:06Z",
    "url": "https://m.bunjang.co.kr/products/456944550",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -398,5 +398,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-26T06:06:39+09:00"
+ "collected_at": "2026-12-27T06:06:46+09:00"
 }

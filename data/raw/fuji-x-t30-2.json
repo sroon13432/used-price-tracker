@@ -12,22 +12,47 @@
  },
  "fetched": 161,
  "unique": 82,
- "kept": 21,
- "used_for_stats": 21,
+ "kept": 22,
+ "used_for_stats": 22,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 60,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 21,
-  "median": 1180000,
-  "mean": 1231095,
+  "count": 22,
+  "count_before_iqr": 22,
+  "median": 1190000,
+  "mean": 1229682,
   "p25": 1100000,
-  "p75": 1375000,
+  "p75": 1362500,
   "min": 908000,
   "max": 1530000
  },
  "listings": [
+  {
+   "pid": 464711953,
+   "title": "후지필름 x-t30ii 블랙 + xf27mm f2.8",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T16:34:41Z",
+   "url": "https://m.bunjang.co.kr/products/464711953",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440130950,
+   "title": "후지필름 xt30iii 차콜 풀박스",
+   "price": 1175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T00:05:40Z",
+   "url": "https://m.bunjang.co.kr/products/440130950",
+   "favorites": 19,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 463500252,
    "title": "후지필름 x-t30ii 렌즈 xf 18-55 판매합니다",
@@ -46,7 +71,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T03:13:25Z",
    "url": "https://m.bunjang.co.kr/products/456992825",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -68,21 +93,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T00:08:03Z",
    "url": "https://m.bunjang.co.kr/products/463361816",
-   "favorites": 3,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 440130950,
-   "title": "후지필름 xt30iii 차콜 풀박스",
-   "price": 1175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T01:50:45Z",
-   "url": "https://m.bunjang.co.kr/products/440130950",
-   "favorites": 19,
+   "favorites": 4,
    "tags": [
     "풀박스",
     "박스있음"
@@ -96,7 +107,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T04:48:45Z",
    "url": "https://m.bunjang.co.kr/products/438567105",
-   "favorites": 21,
+   "favorites": 20,
    "tags": [
     "풀박스",
     "박스있음"
@@ -110,7 +121,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T22:18:07Z",
    "url": "https://m.bunjang.co.kr/products/436370105",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -272,5 +283,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:46:46+09:00"
+ "collected_at": "2026-12-27T05:42:12+09:00"
 }

@@ -5,27 +5,38 @@
   "인텔 코어 i7-12700"
  ],
  "search_totals": {
-  "i7-12700": 44,
+  "i7-12700": 45,
   "인텔 코어 i7-12700": 7
  },
- "fetched": 51,
- "unique": 44,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 52,
+ "unique": 45,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 35,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 287300,
-  "mean": 291433,
-  "p25": 273300,
-  "p75": 313000,
-  "min": 266000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 282150,
+  "mean": 285290,
+  "p25": 269000,
+  "p75": 311500,
+  "min": 230000,
   "max": 320000
  },
  "listings": [
+  {
+   "pid": 464481672,
+   "title": "인텔 정품 i7-12700f CPU 팝니다.",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T03:51:01Z",
+   "url": "https://m.bunjang.co.kr/products/464481672",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 430184859,
    "title": "인텔 코어 i7-12700K 코잇",
@@ -77,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T13:55:50Z",
    "url": "https://m.bunjang.co.kr/products/463296115",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -126,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:21:33+09:00"
+ "collected_at": "2026-12-27T06:21:31+09:00"
 }

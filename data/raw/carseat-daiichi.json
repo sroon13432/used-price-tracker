@@ -8,11 +8,11 @@
  },
  "fetched": 32,
  "unique": 32,
- "kept": 8,
+ "kept": 9,
  "used_for_stats": 7,
- "excluded_new": 1,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 24,
+ "dropped": 23,
  "stats": {
   "count": 7,
   "count_before_iqr": 7,
@@ -24,6 +24,19 @@
   "max": 383000
  },
  "listings": [
+  {
+   "pid": 464575770,
+   "title": "[미개봉 새상품] 다이치 트웰브 360 아이(360 i) 회전형 카시트 블랙",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T08:37:22Z",
+   "url": "https://m.bunjang.co.kr/products/464575770",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 350947860,
    "title": "다이치 퍼스트 세븐 카시트",
@@ -115,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:16:35+09:00"
+ "collected_at": "2026-12-27T06:16:36+09:00"
 }

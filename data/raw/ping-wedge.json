@@ -8,20 +8,20 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 94,
- "used_for_stats": 89,
+ "kept": 93,
+ "used_for_stats": 88,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 27,
  "stats": {
   "count": 84,
-  "count_before_iqr": 89,
+  "count_before_iqr": 88,
   "median": 80000,
-  "mean": 86482,
+  "mean": 87625,
   "p25": 70000,
-  "p75": 98750,
+  "p75": 100000,
   "min": 40000,
-  "max": 160000
+  "max": 165000
  },
  "listings": [
   {
@@ -36,17 +36,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 218263890,
-   "title": "핑 i10 정품 중고 W 아이언 피칭웨지 AWT 스틸 강도 S 골프채",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T23:09:10Z",
-   "url": "https://m.bunjang.co.kr/products/218263890",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 464162368,
@@ -1069,5 +1058,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:31:28+09:00"
+ "collected_at": "2026-12-27T06:36:15+09:00"
 }

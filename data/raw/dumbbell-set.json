@@ -4,22 +4,22 @@
   "덤벨 세트"
  ],
  "search_totals": {
-  "덤벨 세트": 73
+  "덤벨 세트": 75
  },
- "fetched": 73,
- "unique": 73,
- "kept": 23,
- "used_for_stats": 23,
+ "fetched": 75,
+ "unique": 75,
+ "kept": 24,
+ "used_for_stats": 24,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 50,
+ "dropped": 51,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
-  "median": 100000,
-  "mean": 127378,
+  "count": 24,
+  "count_before_iqr": 24,
+  "median": 105000,
+  "mean": 127904,
   "p25": 50000,
-  "p75": 230000,
+  "p75": 212500,
   "min": 40000,
   "max": 300000
  },
@@ -29,9 +29,20 @@
    "title": "KOREA 덤벨 세트 팝니다",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T14:51:17Z",
+   "updated_at": "2026-12-26T14:50:00Z",
    "url": "https://m.bunjang.co.kr/products/390697299",
    "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464436208,
+   "title": "덤벨렉과 육각덤벨세트",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T00:27:59Z",
+   "url": "https://m.bunjang.co.kr/products/464436208",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -278,5 +289,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:16:35+09:00"
+ "collected_at": "2026-12-27T06:16:36+09:00"
 }

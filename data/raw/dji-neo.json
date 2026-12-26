@@ -4,37 +4,26 @@
   "DJI 네오"
  ],
  "search_totals": {
-  "DJI 네오": 16
+  "DJI 네오": 15
  },
- "fetched": 16,
- "unique": 16,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 15,
+ "unique": 15,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 9,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 215000,
-  "mean": 220833,
+  "count": 5,
+  "median": 200000,
+  "mean": 219000,
   "p25": 170000,
-  "p75": 266250,
+  "p75": 300000,
   "min": 170000,
-  "max": 300000
+  "max": 300000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 458500207,
-   "title": "DJI 네오 NEO 컨트롤러 세트",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:04:25Z",
-   "url": "https://m.bunjang.co.kr/products/458500207",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 452428324,
    "title": "DJI 네오(NEO) 드론 / 드론 입문용 / 매장 전시품",
@@ -104,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:01:43+09:00"
+ "collected_at": "2026-12-27T06:01:51+09:00"
 }

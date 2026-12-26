@@ -18,22 +18,33 @@
  "excluded_variant": 0,
  "dropped": 35,
  "stats": {
-  "count": 36,
+  "count": 37,
   "count_before_iqr": 44,
   "median": 800000,
-  "mean": 800556,
-  "p25": 738500,
+  "mean": 794324,
+  "p25": 731500,
   "p75": 910000,
   "min": 470000,
   "max": 1100000
  },
  "listings": [
   {
+   "pid": 464661629,
+   "title": "테일러메이드 P790 아이언 3세대",
+   "price": 570000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T13:14:57Z",
+   "url": "https://m.bunjang.co.kr/products/464661629",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 445344115,
    "title": "테일러메이드 P790 아이언 세트 SR 블랙 7개 4-9,P커버포함",
    "price": 770000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T23:52:21Z",
+   "updated_at": "2026-12-26T00:24:28Z",
    "url": "https://m.bunjang.co.kr/products/445344115",
    "favorites": 9,
    "tags": [],
@@ -62,24 +73,13 @@
    "condition": "중고"
   },
   {
-   "pid": 462534295,
-   "title": "가격인하!! 테일러메이드 P790 아이언세트 샤프트s(4~9) A(샤프트R)",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T10:29:20Z",
-   "url": "https://m.bunjang.co.kr/products/462534295",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 441697108,
    "title": "테일러메이드 p790 아이언",
    "price": 580000,
    "status": "SELLING",
    "updated_at": "2026-12-18T13:33:47Z",
    "url": "https://m.bunjang.co.kr/products/441697108",
-   "favorites": 5,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -101,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T01:07:05Z",
    "url": "https://m.bunjang.co.kr/products/439650902",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -136,7 +136,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T12:25:29Z",
    "url": "https://m.bunjang.co.kr/products/458001741",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -526,5 +526,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:51:48+09:00"
+ "collected_at": "2026-12-27T05:52:03+09:00"
 }

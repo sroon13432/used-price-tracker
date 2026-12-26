@@ -4,26 +4,37 @@
   "스메그 토스터"
  ],
  "search_totals": {
-  "스메그 토스터": 2
+  "스메그 토스터": 3
  },
- "fetched": 2,
- "unique": 2,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 3,
+ "unique": 3,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 1,
-  "median": 140000,
-  "mean": 140000,
-  "p25": 140000,
+  "count": 2,
+  "median": 110000,
+  "mean": 110000,
+  "p25": 80000,
   "p75": 140000,
-  "min": 140000,
+  "min": 80000,
   "max": 140000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464724241,
+   "title": "스메그 토스터기",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T19:37:04Z",
+   "url": "https://m.bunjang.co.kr/products/464724241",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 367111099,
    "title": "스메그 토스터기",
@@ -36,5 +47,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:06:39+09:00"
+ "collected_at": "2026-12-27T06:06:46+09:00"
 }

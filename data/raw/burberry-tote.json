@@ -5,24 +5,71 @@
   "버버리 토트백"
  ],
  "search_totals": {
-  "버버리 토트": 795,
-  "버버리 토트백": 807
+  "버버리 토트": 791,
+  "버버리 토트백": 804
  },
  "fetched": 240,
  "unique": 135,
- "kept": 1,
- "used_for_stats": 0,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 134,
+ "dropped": 130,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 4,
+  "median": 725000,
+  "mean": 762500,
+  "p25": 600000,
+  "p75": 1000000,
+  "min": 600000,
+  "max": 1000000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 424711271,
+   "title": "버버리 블랙 그린 카프스킨 레더 투톤 토트 숄더 벨트백",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T08:37:45Z",
+   "url": "https://m.bunjang.co.kr/products/424711271",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 400231157,
+   "title": "버버리 미니 프레야 토트",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T01:24:22Z",
+   "url": "https://m.bunjang.co.kr/products/400231157",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 241010166,
+   "title": "버버리 토트& 숄더",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T00:58:58Z",
+   "url": "https://m.bunjang.co.kr/products/241010166",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 349924944,
+   "title": "버버리 미디엄 트렌치 토트 밀리터리",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T00:18:05Z",
+   "url": "https://m.bunjang.co.kr/products/349924944",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461611326,
    "title": "새제품급/버버리 복조리토트겸숄더",
@@ -37,5 +84,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-26T06:11:36+09:00"
+ "collected_at": "2026-12-27T06:11:41+09:00"
 }

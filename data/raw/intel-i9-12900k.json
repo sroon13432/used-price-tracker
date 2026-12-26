@@ -5,27 +5,51 @@
   "인텔 코어 i9-12900K"
  ],
  "search_totals": {
-  "i9-12900K": 47,
-  "인텔 코어 i9-12900K": 5
+  "i9-12900K": 49,
+  "인텔 코어 i9-12900K": 6
  },
- "fetched": 52,
- "unique": 47,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 55,
+ "unique": 49,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 38,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 406200,
-  "mean": 435340,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 372400,
+  "mean": 421218,
   "p25": 310000,
-  "p75": 553250,
-  "min": 300000,
+  "p75": 550000,
+  "min": 280000,
   "max": 599000
  },
  "listings": [
+  {
+   "pid": 464623184,
+   "title": "인텔 코어 i9-12900KF 단품",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T11:15:02Z",
+   "url": "https://m.bunjang.co.kr/products/464623184",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462447167,
+   "title": "인텔 i9 12900kf 박스셋 팝니다",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T23:49:42Z",
+   "url": "https://m.bunjang.co.kr/products/462447167",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 463576261,
    "title": "본체i9-12900k 타이탄케이스 1000w",
@@ -33,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T06:34:42Z",
    "url": "https://m.bunjang.co.kr/products/463576261",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T05:28:54Z",
    "url": "https://m.bunjang.co.kr/products/463677183",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -57,19 +81,6 @@
    "url": "https://m.bunjang.co.kr/products/439889273",
    "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462447167,
-   "title": "인텔 i9 12900kf 박스셋 팝니다",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T01:17:53Z",
-   "url": "https://m.bunjang.co.kr/products/462447167",
-   "favorites": 1,
-   "tags": [
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -139,5 +150,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:21:33+09:00"
+ "collected_at": "2026-12-27T06:21:31+09:00"
 }

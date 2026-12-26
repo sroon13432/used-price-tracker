@@ -6,28 +6,39 @@
   "6800xt"
  ],
  "search_totals": {
-  "RX 6800 XT": 207,
+  "RX 6800 XT": 208,
   "6800 XT 그래픽카드": 6,
-  "6800xt": 216
+  "6800xt": 215
  },
  "fetched": 246,
- "unique": 122,
- "kept": 2,
- "used_for_stats": 2,
+ "unique": 121,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 120,
+ "dropped": 118,
  "stats": {
-  "count": 2,
-  "median": 580000,
-  "mean": 580000,
-  "p25": 540000,
+  "count": 3,
+  "median": 540000,
+  "mean": 553333,
+  "p25": 500000,
   "p75": 620000,
-  "min": 540000,
+  "min": 500000,
   "max": 620000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464527326,
+   "title": "기가바이트 라데온 RX 6800 XT GAMING OC 16GB",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T06:02:51Z",
+   "url": "https://m.bunjang.co.kr/products/464527326",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463281611,
    "title": "애즈락 Phantom Gaming D 라데온 RX 6800 XT OC D6 16GB 그래픽카드",
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:36:55+09:00"
+ "collected_at": "2026-12-27T05:32:21+09:00"
 }

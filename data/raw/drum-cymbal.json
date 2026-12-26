@@ -4,24 +4,24 @@
   "드럼 심벌"
  ],
  "search_totals": {
-  "드럼 심벌": 35
+  "드럼 심벌": 33
  },
- "fetched": 35,
- "unique": 35,
- "kept": 14,
- "used_for_stats": 11,
+ "fetched": 33,
+ "unique": 33,
+ "kept": 13,
+ "used_for_stats": 10,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 20,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 11,
-  "median": 55000,
-  "mean": 61222,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 55500,
+  "mean": 86100,
   "p25": 55000,
-  "p75": 67500,
+  "p75": 120000,
   "min": 40000,
-  "max": 100000
+  "max": 200000
  },
  "listings": [
   {
@@ -49,17 +49,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463720297,
-   "title": "비트핑거스 심벌케이스",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T06:28:22Z",
-   "url": "https://m.bunjang.co.kr/products/463720297",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 452205786,
@@ -187,5 +176,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:36:26+09:00"
+ "collected_at": "2026-12-27T06:41:10+09:00"
 }

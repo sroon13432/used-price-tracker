@@ -5,35 +5,426 @@
   "나이키 에어맥스 95"
  ],
  "search_totals": {
-  "에어맥스 95": 1461,
-  "나이키 에어맥스 95": 1409
+  "에어맥스 95": 1459,
+  "나이키 에어맥스 95": 1407
  },
- "fetched": 214,
- "unique": 112,
- "kept": 80,
- "used_for_stats": 65,
- "excluded_new": 15,
+ "fetched": 240,
+ "unique": 125,
+ "kept": 89,
+ "used_for_stats": 79,
+ "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 32,
+ "dropped": 36,
  "stats": {
-  "count": 63,
-  "count_before_iqr": 65,
-  "median": 95000,
-  "mean": 109027,
-  "p25": 75000,
-  "p75": 140000,
-  "min": 44900,
-  "max": 230000
+  "count": 77,
+  "count_before_iqr": 79,
+  "median": 90000,
+  "mean": 111392,
+  "p25": 65000,
+  "p75": 144000,
+  "min": 40000,
+  "max": 276000
  },
  "listings": [
   {
-   "pid": 393213645,
-   "title": "나이키 에어맥스 95 OG 2020버전 250 새제품",
-   "price": 200000,
+   "pid": 426578496,
+   "title": "나이키 에어맥스 95 에센셜 250mm",
+   "price": 65000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T20:52:53Z",
-   "url": "https://m.bunjang.co.kr/products/393213645",
+   "updated_at": "2026-12-26T18:18:55Z",
+   "url": "https://m.bunjang.co.kr/products/426578496",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441177971,
+   "title": "나이키 에어맥스95 에어맥스 빅버블 SP 270",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T17:13:56Z",
+   "url": "https://m.bunjang.co.kr/products/441177971",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432977697,
+   "title": "에어맥스95 흰파남 흰파검 슬레이트블루 빅버블 265",
+   "price": 164900,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T16:48:07Z",
+   "url": "https://m.bunjang.co.kr/products/432977697",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439601295,
+   "title": "나이키 에어맥스95 225",
+   "price": 44000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T16:00:19Z",
+   "url": "https://m.bunjang.co.kr/products/439601295",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428628247,
+   "title": "나이키 에어맥스 95 레이저 블루",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T15:51:53Z",
+   "url": "https://m.bunjang.co.kr/products/428628247",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464701969,
+   "title": "나이키 에어맥스 95 검빨 사이즈255",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T15:33:30Z",
+   "url": "https://m.bunjang.co.kr/products/464701969",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 337871618,
+   "title": "[310]나이키 x 웍스아웃 에어맥스 95 미디움 올리브 앤 세쿼이아",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T15:26:15Z",
+   "url": "https://m.bunjang.co.kr/products/337871618",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464674092,
+   "title": "[새상품] 나이키 여성 에어맥스 95 빅버블 250 (HJ5996-101)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T13:52:30Z",
+   "url": "https://m.bunjang.co.kr/products/464674092",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 437402908,
+   "title": "나이키 에어맥스 95 스니커즈 민트",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T13:26:02Z",
+   "url": "https://m.bunjang.co.kr/products/437402908",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455297215,
+   "title": "250) 나이키 에어맥스 95 OG 크리스탈 블루",
+   "price": 123000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T13:08:24Z",
+   "url": "https://m.bunjang.co.kr/products/455297215",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455311565,
+   "title": "280) 나이키 에어맥스 95 OG 솔라 레드 2018",
+   "price": 67000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T13:08:15Z",
+   "url": "https://m.bunjang.co.kr/products/455311565",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455332731,
+   "title": "250) 나이키 에어맥스 95 히든 리플렉티브",
+   "price": 98000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T13:08:08Z",
+   "url": "https://m.bunjang.co.kr/products/455332731",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455330742,
+   "title": "260) 나이키 에어맥스 95 OG 민트 러쉬",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T13:08:00Z",
+   "url": "https://m.bunjang.co.kr/products/455330742",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408485325,
+   "title": "[새상품] 나이키 X 리바이스 에어맥스 95 블랙 235",
+   "price": 192000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T12:38:53Z",
+   "url": "https://m.bunjang.co.kr/products/408485325",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 443183277,
+   "title": "나이키 x 에릭 코스턴 SB 에어맥스 95 옵시디언 앤 스피드 옐로우 HQ8492-400",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T12:27:15Z",
+   "url": "https://m.bunjang.co.kr/products/443183277",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 384087561,
+   "title": "나이키 에어맥스 에어맥스95 할로윈 블랙 275",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T12:24:30Z",
+   "url": "https://m.bunjang.co.kr/products/384087561",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450255958,
+   "title": "나이키 에어맥스 95 에메랄드 270 / 280 / 285 / 300",
+   "price": 182000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T12:13:23Z",
+   "url": "https://m.bunjang.co.kr/products/450255958",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401831434,
+   "title": "[270] 나이키 스태시 에어맥스95 SP 운동화",
+   "price": 148000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T11:52:26Z",
+   "url": "https://m.bunjang.co.kr/products/401831434",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464631686,
+   "title": "나이키 에어맥스 95 그래픽 롱슬리브 져지 탑 매장구매 정품",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T11:42:12Z",
+   "url": "https://m.bunjang.co.kr/products/464631686",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 113330365,
+   "title": "[245] 나이키 에어맥스95 we love nike 아트모스 프린트",
+   "price": 229000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T11:00:31Z",
+   "url": "https://m.bunjang.co.kr/products/113330365",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427970135,
+   "title": "나이키 에어맥스 95 유틸리티(270)",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T10:57:47Z",
+   "url": "https://m.bunjang.co.kr/products/427970135",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443923572,
+   "title": "나이키 에어맥스 95 에센셜 음양 팩 화이트 운동화(255)",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T10:55:07Z",
+   "url": "https://m.bunjang.co.kr/products/443923572",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463552453,
+   "title": "나이키 에어맥스 95 유틸리티 운동화(260)",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T10:52:32Z",
+   "url": "https://m.bunjang.co.kr/products/463552453",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463554470,
+   "title": "나이키 에어맥스 95 미드나잇네이비 운동화(250)",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T10:52:24Z",
+   "url": "https://m.bunjang.co.kr/products/463554470",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455315037,
+   "title": "나이키 x 코르테이즈 에어맥스 95 블랙 앤 투어 옐로우 285",
+   "price": 276000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T10:14:37Z",
+   "url": "https://m.bunjang.co.kr/products/455315037",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464603288,
+   "title": "나이키 에어맥스95 블랙 임페리얼블루 270",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T10:11:05Z",
+   "url": "https://m.bunjang.co.kr/products/464603288",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407702634,
+   "title": "[새상품] 나이키 에어맥스 95 OG 화이트 앤 블랙 (280mm)",
+   "price": 223000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:42:11Z",
+   "url": "https://m.bunjang.co.kr/products/407702634",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 382260124,
+   "title": "270 나이키 에어맥스95 흰빨 운동화 [1230]",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:38:46Z",
+   "url": "https://m.bunjang.co.kr/products/382260124",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456262075,
+   "title": "나이키 에어맥스95 에센셜 245",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:26:42Z",
+   "url": "https://m.bunjang.co.kr/products/456262075",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464585426,
+   "title": "나이키 에어맥스 95 블랙 레드 255",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:09:36Z",
+   "url": "https://m.bunjang.co.kr/products/464585426",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464579032,
+   "title": "나이키 에어맥스95 네온",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T08:48:32Z",
+   "url": "https://m.bunjang.co.kr/products/464579032",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432519179,
+   "title": "나이키 에어맥스95 그레이 오렌지",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T08:35:05Z",
+   "url": "https://m.bunjang.co.kr/products/432519179",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458819362,
+   "title": "나이키 에어맥스95 에어맥스 빅버블 올블랙 고어텍스 270 280",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T07:18:11Z",
+   "url": "https://m.bunjang.co.kr/products/458819362",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452637404,
+   "title": "나이키 에어맥스 95 올백 흰색 운동화",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T07:02:01Z",
+   "url": "https://m.bunjang.co.kr/products/452637404",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444852451,
+   "title": "나이키 에어맥스95 빅버블280",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T06:58:13Z",
+   "url": "https://m.bunjang.co.kr/products/444852451",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459481660,
+   "title": "새상품)나이키 에어맥스 95 빅 버블 화이트 에메랄드 그린 IH7855-100",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T06:41:25Z",
+   "url": "https://m.bunjang.co.kr/products/459481660",
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -44,66 +435,211 @@
    "title": "나이키 에어맥스 95 OG 블랙 앤트러사이트",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T16:47:52Z",
+   "updated_at": "2026-12-26T05:58:42Z",
    "url": "https://m.bunjang.co.kr/products/464406071",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 428628247,
-   "title": "나이키 에어맥스 95 레이저 블루",
-   "price": 86000,
+   "pid": 401912041,
+   "title": "나이키 에어맥스95 에메랄드 빅버블",
+   "price": 280000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T16:05:51Z",
-   "url": "https://m.bunjang.co.kr/products/428628247",
-   "favorites": 7,
+   "updated_at": "2026-12-26T05:43:08Z",
+   "url": "https://m.bunjang.co.kr/products/401912041",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 459323775,
-   "title": "나이키 에어맥스 95 빅 버블",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T15:44:04Z",
-   "url": "https://m.bunjang.co.kr/products/459323775",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383993489,
-   "title": "나이키 에어맥스 에어맥스95 할로윈 블랙  275",
+   "pid": 384171155,
+   "title": "나이키 에어맥스 에어맥스95 할로윈 블랙 275",
    "price": 140000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T15:35:22Z",
-   "url": "https://m.bunjang.co.kr/products/383993489",
-   "favorites": 18,
+   "updated_at": "2026-12-26T05:27:13Z",
+   "url": "https://m.bunjang.co.kr/products/384171155",
+   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 406973060,
-   "title": "새상품(280)나이키 에어맥스95 SE 빅버블 메탈릭 실버 블랙",
-   "price": 199000,
+   "pid": 464514902,
+   "title": "(265) 나이키 x 팔라스 에어맥스 95",
+   "price": 260000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T14:42:42Z",
-   "url": "https://m.bunjang.co.kr/products/406973060",
-   "favorites": 7,
+   "updated_at": "2026-12-26T05:21:10Z",
+   "url": "https://m.bunjang.co.kr/products/464514902",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443883803,
+   "title": "나이키 에어맥스95",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T05:18:13Z",
+   "url": "https://m.bunjang.co.kr/products/443883803",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463212183,
+   "title": "나이키 에어맥스95 (260) 나이키코리아정품@새상품",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T05:13:36Z",
+   "url": "https://m.bunjang.co.kr/products/463212183",
+   "favorites": 0,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 448237346,
-   "title": "나이키 에어맥스 95 와일드 웨스트 280",
-   "price": 75000,
+   "pid": 402304763,
+   "title": "나이키 웍스아웃 에어맥스95 블랙 270",
+   "price": 126000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T14:19:45Z",
-   "url": "https://m.bunjang.co.kr/products/448237346",
-   "favorites": 5,
+   "updated_at": "2026-12-26T05:02:36Z",
+   "url": "https://m.bunjang.co.kr/products/402304763",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423002679,
+   "title": "후루룩구제3 280 나이키 에어맥스95 건스모크 핑크 운동화 260804",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T04:21:08Z",
+   "url": "https://m.bunjang.co.kr/products/423002679",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450188959,
+   "title": "나이키 유희왕 에어맥스 95 조이 280사이즈",
+   "price": 247000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T03:34:10Z",
+   "url": "https://m.bunjang.co.kr/products/450188959",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421300157,
+   "title": "[280] 에어맥스 95",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T03:31:00Z",
+   "url": "https://m.bunjang.co.kr/products/421300157",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464475550,
+   "title": "레고 나이키 에어맥스 95 43025",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T03:28:56Z",
+   "url": "https://m.bunjang.co.kr/products/464475550",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436771270,
+   "title": "나이키 에어맥스 95 OG QS 그리디",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T02:49:51Z",
+   "url": "https://m.bunjang.co.kr/products/436771270",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421338091,
+   "title": "[270] 나이키 X 웍스아웃 에어맥스95 올리브",
+   "price": 114000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T02:33:38Z",
+   "url": "https://m.bunjang.co.kr/products/421338091",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407409870,
+   "title": "나이키 에어맥스95 275",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T00:53:38Z",
+   "url": "https://m.bunjang.co.kr/products/407409870",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 241591035,
+   "title": "에어맥스 95 골드 240",
+   "price": 65680,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T00:43:34Z",
+   "url": "https://m.bunjang.co.kr/products/241591035",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443708943,
+   "title": "나이키 에어맥스 95 트리플 화이트",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T00:14:59Z",
+   "url": "https://m.bunjang.co.kr/products/443708943",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460974967,
+   "title": "나이키 에어맥스 95 블랙 그레이 새제품(275)",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T23:53:23Z",
+   "url": "https://m.bunjang.co.kr/products/460974967",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462355287,
+   "title": "나이키 에어맥스 95 빅버블 올검 295 가격인하",
+   "price": 119000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T21:57:05Z",
+   "url": "https://m.bunjang.co.kr/products/462355287",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439139919,
+   "title": "나이키에어맥스95",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T21:40:30Z",
+   "url": "https://m.bunjang.co.kr/products/439139919",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -114,119 +650,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T14:03:09Z",
    "url": "https://m.bunjang.co.kr/products/464375660",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 403970509,
-   "title": "에어맥스 95네온 270",
-   "price": 108000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T13:36:23Z",
-   "url": "https://m.bunjang.co.kr/products/403970509",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 85431624,
-   "title": "정품 남성 나이키 에어맥스95 에센셜   749766-002",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T13:33:39Z",
-   "url": "https://m.bunjang.co.kr/products/85431624",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455330742,
-   "title": "260) 나이키 에어맥스 95 OG 민트 러쉬",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T13:16:02Z",
-   "url": "https://m.bunjang.co.kr/products/455330742",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455332731,
-   "title": "250) 나이키 에어맥스 95 히든 리플렉티브",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T13:15:52Z",
-   "url": "https://m.bunjang.co.kr/products/455332731",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455311565,
-   "title": "280) 나이키 에어맥스 95 OG 솔라 레드 2018",
-   "price": 68000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T13:15:41Z",
-   "url": "https://m.bunjang.co.kr/products/455311565",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455297215,
-   "title": "250) 나이키 에어맥스 95 OG 크리스탈 블루",
-   "price": 124000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T13:15:35Z",
-   "url": "https://m.bunjang.co.kr/products/455297215",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458746043,
-   "title": "나이키 에어맥스95 에어맥스 빅버블 올블랙 고어텍스 270 280",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T12:50:12Z",
-   "url": "https://m.bunjang.co.kr/products/458746043",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 247835385,
-   "title": "나이키 에어맥스95 월드와이드 새제품 판매합니다",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T12:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/247835385",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457508936,
-   "title": "[260 265 275 280] 나이키 에어맥스95 OG QS 카모 운동화",
-   "price": 113000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T11:52:02Z",
-   "url": "https://m.bunjang.co.kr/products/457508936",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444852451,
-   "title": "나이키 에어맥스95 빅버블280",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T11:46:06Z",
-   "url": "https://m.bunjang.co.kr/products/444852451",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -244,28 +668,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 450255958,
-   "title": "나이키 에어맥스 95 에메랄드 270 / 280 / 285 / 300",
-   "price": 182000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T11:12:30Z",
-   "url": "https://m.bunjang.co.kr/products/450255958",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 113330365,
-   "title": "[245] 나이키 에어맥스95 we love nike 아트모스 프린트",
-   "price": 229000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T10:32:43Z",
-   "url": "https://m.bunjang.co.kr/products/113330365",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464315333,
    "title": "나이키 에어맥스95 270",
    "price": 180000,
@@ -277,30 +679,6 @@
    "condition": "중고"
   },
   {
-   "pid": 433499222,
-   "title": "나이키 에어맥스 95 네이비 화이트",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T10:27:43Z",
-   "url": "https://m.bunjang.co.kr/products/433499222",
-   "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464309030,
-   "title": "나이키 코리아 정품 에어맥스 95 네이비 미사용 새제품",
-   "price": 92000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T10:09:40Z",
-   "url": "https://m.bunjang.co.kr/products/464309030",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 452283235,
    "title": "나이키 에어맥스 95 형광색 260mm 팔아요",
    "price": 160000,
@@ -308,232 +686,6 @@
    "updated_at": "2026-12-25T09:34:12Z",
    "url": "https://m.bunjang.co.kr/products/452283235",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440425467,
-   "title": "나이키 에어맥스95 에어맥스 빅버블 SP 270",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T09:31:58Z",
-   "url": "https://m.bunjang.co.kr/products/440425467",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396663893,
-   "title": "에어맥스 95 보라메쉬",
-   "price": 97000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T08:30:51Z",
-   "url": "https://m.bunjang.co.kr/products/396663893",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419318670,
-   "title": "남성 나이키 에어맥스 95 에센셜 트리플화이트 운동화 (280)",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T08:25:40Z",
-   "url": "https://m.bunjang.co.kr/products/419318670",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463977891,
-   "title": "(새상품) 나이키 정품 에어맥스95 빅버블 블랙그레이",
-   "price": 97000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T08:20:00Z",
-   "url": "https://m.bunjang.co.kr/products/463977891",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 397710986,
-   "title": "[250] 나이키 에어맥스95 OG 2015 형광 네온 옐로우",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T07:32:02Z",
-   "url": "https://m.bunjang.co.kr/products/397710986",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 276174008,
-   "title": "Nike 나이키 에어맥스 95 화이트 275 사이즈 운동화",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T06:03:29Z",
-   "url": "https://m.bunjang.co.kr/products/276174008",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 345540685,
-   "title": "에어맥스 95 울트라 올리브 DR0295-200",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T05:08:27Z",
-   "url": "https://m.bunjang.co.kr/products/345540685",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 390557691,
-   "title": "[270] 꼼데 에어맥스 95 화이트",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:51:59Z",
-   "url": "https://m.bunjang.co.kr/products/390557691",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423002679,
-   "title": "후루룩구제3 280 나이키 에어맥스95 건스모크 핑크 운동화 260804",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:15:21Z",
-   "url": "https://m.bunjang.co.kr/products/423002679",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 367814766,
-   "title": "(280)나이키X리바이스 에어맥스95 화이트",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T03:54:12Z",
-   "url": "https://m.bunjang.co.kr/products/367814766",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417099889,
-   "title": "나이키 에어맥스 95 흰파검 빅버블 280",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T02:26:14Z",
-   "url": "https://m.bunjang.co.kr/products/417099889",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 407409870,
-   "title": "나이키 에어맥스95 275",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T02:00:42Z",
-   "url": "https://m.bunjang.co.kr/products/407409870",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 401912041,
-   "title": "나이키 에어맥스95 에메랄드 빅버블",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T01:39:38Z",
-   "url": "https://m.bunjang.co.kr/products/401912041",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437402908,
-   "title": "나이키 에어맥스 95 스니커즈 민트",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T01:10:46Z",
-   "url": "https://m.bunjang.co.kr/products/437402908",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443476356,
-   "title": "나이키 에어맥스 95 프리미엄 트리플블랙 맨스 538416-012 Nike Air Max 95 Premium",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T01:00:05Z",
-   "url": "https://m.bunjang.co.kr/products/443476356",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463693390,
-   "title": "나이키 에어맥스 95 ZIP SP 빅 버블 블랙 (275)",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T00:25:37Z",
-   "url": "https://m.bunjang.co.kr/products/463693390",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452637404,
-   "title": "나이키 에어맥스 95 올백 흰색 운동화",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T23:32:49Z",
-   "url": "https://m.bunjang.co.kr/products/452637404",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460560655,
-   "title": "나이키 에어맥스 95 그레이 새제품(270)금일1시까지",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T22:26:16Z",
-   "url": "https://m.bunjang.co.kr/products/460560655",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460974967,
-   "title": "나이키 에어맥스 95 블랙 그레이 새제품(270,280)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T22:26:11Z",
-   "url": "https://m.bunjang.co.kr/products/460974967",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462355287,
-   "title": "나이키 에어맥스 95 빅버블 올검 295 가격인하",
-   "price": 114000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T21:53:30Z",
-   "url": "https://m.bunjang.co.kr/products/462355287",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -588,22 +740,9 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T11:16:44Z",
    "url": "https://m.bunjang.co.kr/products/464076674",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 464016859,
-   "title": "나이키 에어맥스 95 빅 버블 화이트 에메랄드 새제품280",
-   "price": 108000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T07:28:32Z",
-   "url": "https://m.bunjang.co.kr/products/464016859",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 464009446,
@@ -641,19 +780,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463827297,
-   "title": "나이키 에어맥스 95 형광 블루 검흰 275 새제품",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T23:46:34Z",
-   "url": "https://m.bunjang.co.kr/products/463827297",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 463921705,
    "title": "260 나이키 X 킴존스 에어맥스95 스니커즈",
    "price": 50000,
@@ -665,19 +791,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462431471,
-   "title": "[새상품] 나이키 에어맥스 95 OG 샌디드 퍼플 옵시디언 265 275",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T12:03:42Z",
-   "url": "https://m.bunjang.co.kr/products/462431471",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 463772357,
    "title": "나이키 에어맥스 95 TT 프리미엄 폴탭  280",
    "price": 60000,
@@ -687,19 +800,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 463212183,
-   "title": "나이키 에어맥스95 (260) 나이키코리아정품@새상품",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T09:31:07Z",
-   "url": "https://m.bunjang.co.kr/products/463212183",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 462292906,
@@ -719,7 +819,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T07:47:22Z",
    "url": "https://m.bunjang.co.kr/products/463739944",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -741,29 +841,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T21:40:29Z",
    "url": "https://m.bunjang.co.kr/products/461752386",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463554470,
-   "title": "나이키 에어맥스 95 미드나잇네이비 운동화(250)",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:07:02Z",
-   "url": "https://m.bunjang.co.kr/products/463554470",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463552453,
-   "title": "나이키 에어맥스 95 유틸리티 운동화(260)",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:00:52Z",
-   "url": "https://m.bunjang.co.kr/products/463552453",
-   "favorites": 0,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -820,7 +898,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T11:22:34Z",
    "url": "https://m.bunjang.co.kr/products/462887649",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -831,7 +909,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T11:15:06Z",
    "url": "https://m.bunjang.co.kr/products/462884943",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -921,7 +999,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T14:50:23Z",
    "url": "https://m.bunjang.co.kr/products/461735467",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -935,7 +1013,18 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 461542592,
+   "title": "o 나이키 에어맥스 95 마린데이 운동화245",
+   "price": 54900,
+   "status": "SELLING",
+   "updated_at": "2026-12-16T03:30:07Z",
+   "url": "https://m.bunjang.co.kr/products/461542592",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:06:39+09:00"
+ "collected_at": "2026-12-27T06:06:46+09:00"
 }

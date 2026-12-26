@@ -6,28 +6,50 @@
   "라데온 9060"
  ],
  "search_totals": {
-  "RX 9060 XT": 212,
-  "9060xt": 234,
-  "라데온 9060": 10
+  "RX 9060 XT": 213,
+  "9060xt": 235,
+  "라데온 9060": 11
  },
- "fetched": 250,
+ "fetched": 251,
  "unique": 126,
- "kept": 12,
- "used_for_stats": 10,
+ "kept": 14,
+ "used_for_stats": 12,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 114,
+ "dropped": 112,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 720000,
-  "mean": 681000,
-  "p25": 620000,
-  "p75": 752500,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 710000,
+  "mean": 666667,
+  "p25": 560000,
+  "p75": 745000,
   "min": 450000,
   "max": 830000
  },
  "listings": [
+  {
+   "pid": 464588387,
+   "title": "9060xt 16기가 팝니다",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:20:20Z",
+   "url": "https://m.bunjang.co.kr/products/464588387",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464585992,
+   "title": "라데온 RX 9060 XT CHALLENGER OC D6 16GB",
+   "price": 490000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T09:11:37Z",
+   "url": "https://m.bunjang.co.kr/products/464585992",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462732891,
    "title": "컬러풀 9060XT 헬하운드 16GB 팝니다",
@@ -35,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T12:45:12Z",
    "url": "https://m.bunjang.co.kr/products/462732891",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T02:52:48Z",
    "url": "https://m.bunjang.co.kr/products/463347006",
-   "favorites": 13,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -82,7 +104,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T10:17:59Z",
    "url": "https://m.bunjang.co.kr/products/460320782",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -150,7 +172,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-18T15:09:39Z",
    "url": "https://m.bunjang.co.kr/products/411739522",
-   "favorites": 24,
+   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -166,5 +188,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:46:46+09:00"
+ "collected_at": "2026-12-27T05:42:12+09:00"
 }

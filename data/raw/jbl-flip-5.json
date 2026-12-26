@@ -10,22 +10,44 @@
  },
  "fetched": 33,
  "unique": 17,
- "kept": 11,
- "used_for_stats": 10,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 5,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 84500,
-  "mean": 80400,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 79000,
+  "mean": 78091,
   "p25": 50000,
-  "p75": 95000,
+  "p75": 90000,
   "min": 50000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 464625287,
+   "title": "JBL FLIP5 블랙 팝니다",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T11:22:07Z",
+   "url": "https://m.bunjang.co.kr/products/464625287",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 309810581,
+   "title": "JBL FLIP 5 (무하자)",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T07:15:36Z",
+   "url": "https://m.bunjang.co.kr/products/309810581",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464102543,
    "title": "jbl 플립5 (flip 5)",
@@ -98,17 +120,6 @@
    "condition": "중고"
   },
   {
-   "pid": 309810581,
-   "title": "JBL FLIP 5 (무하자)",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-08-27T14:35:34Z",
-   "url": "https://m.bunjang.co.kr/products/309810581",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 410121455,
    "title": "JBL Flip5 블루투스 스피커 SA급",
    "price": 90000,
@@ -155,5 +166,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:06:39+09:00"
+ "collected_at": "2026-12-27T06:01:51+09:00"
 }

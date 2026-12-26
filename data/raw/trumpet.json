@@ -4,37 +4,26 @@
   "트럼펫"
  ],
  "search_totals": {
-  "트럼펫": 293
+  "트럼펫": 292
  },
  "fetched": 120,
  "unique": 120,
- "kept": 37,
- "used_for_stats": 35,
+ "kept": 36,
+ "used_for_stats": 34,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 83,
+ "dropped": 84,
  "stats": {
-  "count": 35,
-  "count_before_iqr": 35,
+  "count": 34,
+  "count_before_iqr": 34,
   "median": 320000,
-  "mean": 314457,
-  "p25": 150000,
-  "p75": 480000,
+  "mean": 329441,
+  "p25": 137500,
+  "p75": 492500,
   "min": 62000,
   "max": 760000
  },
  "listings": [
-  {
-   "pid": 285229987,
-   "title": "로저비비에 트럼펫 슈즈",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T07:26:40Z",
-   "url": "https://m.bunjang.co.kr/products/285229987",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 463666767,
    "title": "로저비비에 트럼펫 플랫 36.5 (235)",
@@ -69,6 +58,17 @@
    "condition": "중고"
   },
   {
+   "pid": 464155870,
+   "title": "야마하 트럼펫",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T17:47:51Z",
+   "url": "https://m.bunjang.co.kr/products/464155870",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 445118668,
    "title": "트럼펫 마우스피스 FOSSETTE 물방울피스ㅡ신품급 입니다",
    "price": 140000,
@@ -89,17 +89,6 @@
    "updated_at": "2026-12-23T22:30:22Z",
    "url": "https://m.bunjang.co.kr/products/450227124",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463397338,
-   "title": "섹소폰   트럼펫",
-   "price": 225000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T03:26:59Z",
-   "url": "https://m.bunjang.co.kr/products/463397338",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -310,7 +299,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T06:04:32Z",
    "url": "https://m.bunjang.co.kr/products/445129985",
-   "favorites": 9,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -343,7 +332,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-11T15:38:26Z",
    "url": "https://m.bunjang.co.kr/products/439333023",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -436,5 +425,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:31:28+09:00"
+ "collected_at": "2026-12-27T06:31:21+09:00"
 }

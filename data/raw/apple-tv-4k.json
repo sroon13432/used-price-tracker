@@ -5,46 +5,35 @@
   "애플 TV 4K"
  ],
  "search_totals": {
-  "애플 TV": 22,
-  "애플 TV 4K": 8
+  "애플 TV": 20,
+  "애플 TV 4K": 6
  },
- "fetched": 30,
- "unique": 22,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 26,
+ "unique": 20,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 4,
   "median": 150000,
-  "mean": 155000,
-  "p25": 112500,
-  "p75": 182500,
+  "mean": 131250,
+  "p25": 75000,
+  "p75": 150000,
   "min": 75000,
-  "max": 280000
+  "max": 150000,
+  "small_sample": true
  },
  "listings": [
   {
-   "pid": 464012449,
-   "title": "애플 TV 4K 2세대 32 gb",
-   "price": 125000,
+   "pid": 444414358,
+   "title": "애플 TV 4K 2세대 32g",
+   "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T16:29:59Z",
-   "url": "https://m.bunjang.co.kr/products/464012449",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463315885,
-   "title": "애플TV 4K 3세대 128gb 이더넷",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T14:48:13Z",
-   "url": "https://m.bunjang.co.kr/products/463315885",
-   "favorites": 1,
+   "updated_at": "2026-12-26T15:14:59Z",
+   "url": "https://m.bunjang.co.kr/products/444414358",
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -60,17 +49,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 444414358,
-   "title": "애플 TV 4K 2세대 32g",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T15:06:08Z",
-   "url": "https://m.bunjang.co.kr/products/444414358",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 451028358,
@@ -109,5 +87,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:36:26+09:00"
+ "collected_at": "2026-12-27T06:36:15+09:00"
 }

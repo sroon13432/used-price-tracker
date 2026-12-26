@@ -4,26 +4,48 @@
   "가민 베뉴"
  ],
  "search_totals": {
-  "가민 베뉴": 15
+  "가민 베뉴": 16
  },
- "fetched": 15,
- "unique": 15,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 16,
+ "unique": 16,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 5,
-  "median": 300000,
-  "mean": 287200,
-  "p25": 181000,
-  "p75": 350000,
-  "min": 181000,
-  "max": 350000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 282500,
+  "mean": 251000,
+  "p25": 153250,
+  "p75": 342500,
+  "min": 70000,
+  "max": 350000
  },
  "listings": [
+  {
+   "pid": 464639070,
+   "title": "가민(garmin) 베뉴 sq1  뮤직 판매합니다.",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T12:04:37Z",
+   "url": "https://m.bunjang.co.kr/products/464639070",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458810056,
+   "title": "가민 베뉴 3S GPS 웰니스 스마트워치 페블그레이, 41mm",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T11:31:09Z",
+   "url": "https://m.bunjang.co.kr/products/458810056",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 286827466,
    "title": "가민 베뉴 SQ 워치 구매 하실분 박스에 들은거 다 드려요 가격제시 가능",
@@ -45,17 +67,6 @@
    "updated_at": "2026-12-22T22:48:39Z",
    "url": "https://m.bunjang.co.kr/products/433911379",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458810056,
-   "title": "가민 베뉴 3S GPS 웰니스 스마트워치 페블그레이, 41mm",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:02:18Z",
-   "url": "https://m.bunjang.co.kr/products/458810056",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:26:31+09:00"
+ "collected_at": "2026-12-27T06:26:26+09:00"
 }

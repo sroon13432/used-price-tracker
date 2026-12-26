@@ -5,27 +5,60 @@
   "라이젠 5 7600X"
  ],
  "search_totals": {
-  "라이젠 7600X": 36,
+  "라이젠 7600X": 37,
   "라이젠 5 7600X": 29
  },
- "fetched": 65,
- "unique": 36,
- "kept": 12,
- "used_for_stats": 12,
+ "fetched": 66,
+ "unique": 37,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 24,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
+  "count": 13,
+  "count_before_iqr": 13,
   "median": 150000,
-  "mean": 172250,
-  "p25": 111250,
-  "p75": 245750,
+  "mean": 168231,
+  "p25": 115000,
+  "p75": 225500,
   "min": 95000,
   "max": 308000
  },
  "listings": [
+  {
+   "pid": 452820440,
+   "title": "라이젠 7600x cpu",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T13:02:11Z",
+   "url": "https://m.bunjang.co.kr/products/452820440",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464577153,
+   "title": "라이젠 7600x cpu",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T08:42:02Z",
+   "url": "https://m.bunjang.co.kr/products/464577153",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460264736,
+   "title": "AMD 라이젠5 7600X CPU",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T05:01:53Z",
+   "url": "https://m.bunjang.co.kr/products/460264736",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462534910,
    "title": "AMD Ryzen 5 7600X 게이밍용",
@@ -38,17 +71,6 @@
    "condition": "중고"
   },
   {
-   "pid": 452820440,
-   "title": "라이젠 7600x cpu",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T11:48:23Z",
-   "url": "https://m.bunjang.co.kr/products/452820440",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463953043,
    "title": "AMD 라이젠 5 7600X",
    "price": 95000,
@@ -56,17 +78,6 @@
    "updated_at": "2026-12-24T09:36:41Z",
    "url": "https://m.bunjang.co.kr/products/463953043",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460264736,
-   "title": "AMD 라이젠5 7600X CPU",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T05:22:56Z",
-   "url": "https://m.bunjang.co.kr/products/460264736",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -159,5 +170,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:01:43+09:00"
+ "collected_at": "2026-12-27T05:56:57+09:00"
 }

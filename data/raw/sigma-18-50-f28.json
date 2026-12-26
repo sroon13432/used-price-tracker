@@ -8,24 +8,24 @@
  "search_totals": {
   "시그마 18-50": 73,
   "Sigma 18-50 F2.8": 36,
-  "18-50 f2.8": 296
+  "18-50 f2.8": 300
  },
  "fetched": 229,
- "unique": 158,
+ "unique": 159,
  "kept": 21,
  "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 137,
+ "dropped": 138,
  "stats": {
-  "count": 18,
+  "count": 17,
   "count_before_iqr": 21,
-  "median": 531000,
-  "mean": 516056,
-  "p25": 480000,
-  "p75": 542500,
-  "min": 355000,
-  "max": 637000
+  "median": 532000,
+  "mean": 536412,
+  "p25": 495000,
+  "p75": 550000,
+  "min": 450000,
+  "max": 640000
  },
  "listings": [
   {
@@ -33,9 +33,20 @@
    "title": "캐논 시그마 18-50mm F2.8 DC DN Contemporary",
    "price": 450000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T12:00:44Z",
+   "updated_at": "2026-12-26T06:23:00Z",
    "url": "https://m.bunjang.co.kr/products/459707745",
-   "favorites": 4,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464514305,
+   "title": "캐논 시그마 18-50mm F2.8 DC DN 렌즈",
+   "price": 640000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T05:19:06Z",
+   "url": "https://m.bunjang.co.kr/products/464514305",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +75,7 @@
   {
    "pid": 458877397,
    "title": "시그마 18-50mm F2.8 DC DN 렌즈 | RF 마운트",
-   "price": 535000,
+   "price": 530000,
    "status": "SELLING",
    "updated_at": "2026-12-24T22:06:14Z",
    "url": "https://m.bunjang.co.kr/products/458877397",
@@ -79,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T13:01:06Z",
    "url": "https://m.bunjang.co.kr/products/464106274",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -106,24 +117,13 @@
    "condition": "중고"
   },
   {
-   "pid": 463654157,
-   "title": "A급) 시그마 C 18-50mm F2.8 DC DN 소니 E 마운트",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T01:35:18Z",
-   "url": "https://m.bunjang.co.kr/products/463654157",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463321824,
    "title": "시그마 18-50mm F2.8 DC DN 캐논 RF 마운트 렌즈 + kenko 필터 (보증기간 2027-07-07까지)",
    "price": 540000,
    "status": "SELLING",
    "updated_at": "2026-12-21T15:28:00Z",
    "url": "https://m.bunjang.co.kr/products/463321824",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "AS/보증"
    ],
@@ -267,5 +267,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T05:46:46+09:00"
+ "collected_at": "2026-12-27T05:42:12+09:00"
 }

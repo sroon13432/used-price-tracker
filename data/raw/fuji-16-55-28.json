@@ -10,22 +10,33 @@
  },
  "fetched": 19,
  "unique": 16,
- "kept": 5,
- "used_for_stats": 5,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 10,
  "stats": {
-  "count": 5,
-  "median": 820000,
-  "mean": 902600,
-  "p25": 700000,
-  "p75": 1200000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 896500,
+  "mean": 968833,
+  "p25": 790000,
+  "p75": 1225000,
   "min": 700000,
-  "max": 1200000,
-  "small_sample": true
+  "max": 1300000
  },
  "listings": [
+  {
+   "pid": 461986494,
+   "title": "후지필름 XF 16-55mm F2.8 R LM WR II 렌즈",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T00:42:45Z",
+   "url": "https://m.bunjang.co.kr/products/461986494",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 175244329,
    "title": "후지 xf16-55mm xf 16-55 f2.8 wr ( ii 문의 )",
@@ -38,13 +49,13 @@
    "condition": "중고"
   },
   {
-   "pid": 461986494,
-   "title": "후지필름 XF 16-55mm F2.8 R LM WR II 렌즈",
-   "price": 1200000,
+   "pid": 463338728,
+   "title": "후지필름 후지논 XF16-55mm F2.8 R LM WR II 렌즈",
+   "price": 1300000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T00:53:21Z",
-   "url": "https://m.bunjang.co.kr/products/461986494",
-   "favorites": 4,
+   "updated_at": "2026-12-21T17:59:40Z",
+   "url": "https://m.bunjang.co.kr/products/463338728",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-26T06:01:43+09:00"
+ "collected_at": "2026-12-27T06:01:51+09:00"
 }
