@@ -10,28 +10,39 @@
  },
  "fetched": 40,
  "unique": 22,
- "kept": 3,
- "used_for_stats": 3,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 19,
+ "dropped": 18,
  "stats": {
-  "count": 3,
-  "median": 1650000,
-  "mean": 1581667,
-  "p25": 1400000,
+  "count": 4,
+  "median": 1495000,
+  "mean": 1408750,
+  "p25": 950000,
   "p75": 1695000,
-  "min": 1400000,
+  "min": 950000,
   "max": 1695000,
   "small_sample": true
  },
  "listings": [
   {
+   "pid": 465029148,
+   "title": "파나소닉 루믹스 S5 카메라",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T18:07:35Z",
+   "url": "https://m.bunjang.co.kr/products/465029148",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461798803,
    "title": "파나소닉 루믹스 S5 바디 / 렌즈 24-105",
-   "price": 1650000,
+   "price": 1590000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T18:10:07Z",
+   "updated_at": "2026-12-27T03:25:45Z",
    "url": "https://m.bunjang.co.kr/products/461798803",
    "favorites": 2,
    "tags": [],
@@ -60,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:01:51+09:00"
+ "collected_at": "2026-12-28T06:09:28+09:00"
 }

@@ -4,26 +4,37 @@
   "카시오 PX-S1100"
  ],
  "search_totals": {
-  "카시오 PX-S1100": 7
+  "카시오 PX-S1100": 8
  },
- "fetched": 7,
- "unique": 7,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 8,
+ "unique": 8,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 555000,
-  "mean": 564333,
-  "p25": 510000,
-  "p75": 613000,
-  "min": 480000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 550000,
+  "mean": 539429,
+  "p25": 480000,
+  "p75": 588000,
+  "min": 390000,
   "max": 688000
  },
  "listings": [
+  {
+   "pid": 464756190,
+   "title": "카시오 px-s1100 디지털 피아노",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T01:34:51Z",
+   "url": "https://m.bunjang.co.kr/products/464756190",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 424311768,
    "title": "Casio PX-S1100",
@@ -91,5 +102,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:16:36+09:00"
+ "collected_at": "2026-12-28T06:24:09+09:00"
 }

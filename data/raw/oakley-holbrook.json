@@ -9,21 +9,43 @@
  "fetched": 74,
  "unique": 74,
  "kept": 38,
- "used_for_stats": 25,
- "excluded_new": 13,
+ "used_for_stats": 26,
+ "excluded_new": 12,
  "excluded_variant": 0,
  "dropped": 36,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 25,
-  "median": 135000,
-  "mean": 121460,
+  "count": 26,
+  "count_before_iqr": 26,
+  "median": 137000,
+  "mean": 122558,
   "p25": 100000,
-  "p75": 146000,
+  "p75": 149250,
   "min": 50000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 342060658,
+   "title": "오클리 홀브룩 편광 선글라스",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:35:59Z",
+   "url": "https://m.bunjang.co.kr/products/342060658",
+   "favorites": 76,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464905262,
+   "title": "오클리 홀브룩 XXL 매트 블랙 편광 선글라스",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:51:53Z",
+   "url": "https://m.bunjang.co.kr/products/464905262",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 437281665,
    "title": "오클리 홀브룩 XL 유광블랙",
@@ -36,17 +58,6 @@
    "condition": "중고"
   },
   {
-   "pid": 342060658,
-   "title": "오클리 홀브룩 편광 선글라스",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T23:00:18Z",
-   "url": "https://m.bunjang.co.kr/products/342060658",
-   "favorites": 76,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 364750477,
    "title": "오클리 홀브룩XL 9417-03 새상품",
    "price": 169000,
@@ -54,19 +65,6 @@
    "updated_at": "2026-12-25T09:25:34Z",
    "url": "https://m.bunjang.co.kr/products/364750477",
    "favorites": 12,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464039624,
-   "title": "[새상품]오클리 홀브룩 XL 폴리쉬드 블랙 프레임 프리즘 블랙 렌즈 하이 브릿지 핏",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T08:49:29Z",
-   "url": "https://m.bunjang.co.kr/products/464039624",
-   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -472,5 +470,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:26:26+09:00"
+ "collected_at": "2026-12-28T06:33:57+09:00"
 }

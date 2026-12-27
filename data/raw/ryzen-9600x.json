@@ -5,24 +5,24 @@
   "라이젠 9600X"
  ],
  "search_totals": {
-  "9600X": 348,
-  "라이젠 9600X": 71
+  "9600X": 343,
+  "라이젠 9600X": 68
  },
- "fetched": 191,
- "unique": 149,
- "kept": 23,
- "used_for_stats": 13,
+ "fetched": 188,
+ "unique": 146,
+ "kept": 21,
+ "used_for_stats": 11,
  "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 126,
+ "dropped": 125,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 200000,
-  "mean": 212846,
-  "p25": 190500,
-  "p75": 240500,
-  "min": 165000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 210000,
+  "mean": 215364,
+  "p25": 200000,
+  "p75": 250000,
+  "min": 148000,
   "max": 290000
  },
  "listings": [
@@ -31,20 +31,9 @@
    "title": "AMD 라이젠 7 9700x (9600x 5800x3d 7800x3d 7500x3d)",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T17:49:05Z",
+   "updated_at": "2026-12-27T02:46:51Z",
    "url": "https://m.bunjang.co.kr/products/464719148",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464467077,
-   "title": "AMD 9600x CPU (25.11 구매)",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:28:41Z",
-   "url": "https://m.bunjang.co.kr/products/464467077",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -60,17 +49,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 452764100,
-   "title": "AMD Ryzen 라이젠5 9600X CPU",
-   "price": 191000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T18:15:44Z",
-   "url": "https://m.bunjang.co.kr/products/452764100",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 462180293,
@@ -103,7 +81,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T03:12:46Z",
    "url": "https://m.bunjang.co.kr/products/456864569",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -174,7 +152,7 @@
   {
    "pid": 450372914,
    "title": "AMD 라이젠 5 9600X CPU",
-   "price": 165000,
+   "price": 148000,
    "status": "SELLING",
    "updated_at": "2026-11-18T14:39:33Z",
    "url": "https://m.bunjang.co.kr/products/450372914",
@@ -305,5 +283,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:42:12+09:00"
+ "collected_at": "2026-12-28T05:49:54+09:00"
 }

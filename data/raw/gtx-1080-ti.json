@@ -8,26 +8,37 @@
  "search_totals": {
   "GTX 1080 Ti": 28,
   "1080ti": 31,
-  "지포스 1080 Ti": 8
+  "지포스 1080 Ti": 9
  },
- "fetched": 67,
+ "fetched": 68,
  "unique": 45,
- "kept": 18,
- "used_for_stats": 18,
+ "kept": 17,
+ "used_for_stats": 17,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 27,
+ "dropped": 28,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 18,
-  "median": 210000,
-  "mean": 217333,
-  "p25": 198000,
-  "p75": 249000,
+  "count": 14,
+  "count_before_iqr": 17,
+  "median": 205000,
+  "mean": 216929,
+  "p25": 194500,
+  "p75": 250500,
   "min": 180000,
   "max": 280000
  },
  "listings": [
+  {
+   "pid": 464795877,
+   "title": "조탁 GTX1080Ti 11G SLI 듀얼 그래픽 카드",
+   "price": 433000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T04:10:12Z",
+   "url": "https://m.bunjang.co.kr/products/464795877",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459324761,
    "title": "중고 rtx1080ti  11g  앤비디아 블랙에디션",
@@ -35,18 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T03:28:15Z",
    "url": "https://m.bunjang.co.kr/products/459324761",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459510076,
-   "title": "조탁 GTX1080Ti 11G SLI 듀얼 그래픽 카드",
-   "price": 430000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T00:40:34Z",
-   "url": "https://m.bunjang.co.kr/products/459510076",
-   "favorites": 16,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +64,7 @@
   {
    "pid": 459333786,
    "title": "중고  지포스 GTX 1080TI 11g  inno3d",
-   "price": 198000,
+   "price": 195000,
    "status": "SELLING",
    "updated_at": "2026-12-21T02:36:43Z",
    "url": "https://m.bunjang.co.kr/products/459333786",
@@ -117,17 +117,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461638181,
-   "title": "이엠텍 GTX 1080 Ti 11GB 슈젯 Super Jetstream 블루 화이트",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T09:42:03Z",
-   "url": "https://m.bunjang.co.kr/products/461638181",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461615914,
    "title": "GTX 1080Ti 라이트닝 판매",
    "price": 380000,
@@ -167,7 +156,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-16T01:50:59Z",
    "url": "https://m.bunjang.co.kr/products/449323035",
-   "favorites": 10,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -227,5 +216,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:42:12+09:00"
+ "collected_at": "2026-12-28T05:49:54+09:00"
 }

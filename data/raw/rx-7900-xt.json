@@ -6,28 +6,39 @@
   "라데온 7900"
  ],
  "search_totals": {
-  "RX 7900 XT": 60,
-  "7900xt": 68,
+  "RX 7900 XT": 59,
+  "7900xt": 67,
   "라데온 7900": 4
  },
- "fetched": 132,
- "unique": 70,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 130,
+ "unique": 69,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 69,
+ "dropped": 67,
  "stats": {
-  "count": 1,
-  "median": 990000,
-  "mean": 990000,
-  "p25": 990000,
+  "count": 2,
+  "median": 925000,
+  "mean": 925000,
+  "p25": 860000,
   "p75": 990000,
-  "min": 990000,
+  "min": 860000,
   "max": 990000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464989653,
+   "title": "사파이어 니트로+ RX 7900 XT 20GB",
+   "price": 860000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:07:40Z",
+   "url": "https://m.bunjang.co.kr/products/464989653",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463474918,
    "title": "AMD 라데온 RX 7900 XT 20GB 레퍼런스(MBA) 그래픽카드",
@@ -35,10 +46,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T08:43:07Z",
    "url": "https://m.bunjang.co.kr/products/463474918",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:42:12+09:00"
+ "collected_at": "2026-12-28T05:49:54+09:00"
 }

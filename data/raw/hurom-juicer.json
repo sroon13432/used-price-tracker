@@ -5,27 +5,38 @@
   "휴롬 원액기"
  ],
  "search_totals": {
-  "휴롬": 130,
+  "휴롬": 131,
   "휴롬 원액기": 25
  },
  "fetched": 145,
- "unique": 118,
- "kept": 91,
- "used_for_stats": 81,
+ "unique": 119,
+ "kept": 92,
+ "used_for_stats": 82,
  "excluded_new": 10,
  "excluded_variant": 0,
  "dropped": 27,
  "stats": {
-  "count": 81,
-  "count_before_iqr": 81,
+  "count": 82,
+  "count_before_iqr": 82,
   "median": 140000,
-  "mean": 147888,
+  "mean": 150352,
   "p25": 75000,
   "p75": 200000,
   "min": 40000,
-  "max": 344000
+  "max": 350000
  },
  "listings": [
+  {
+   "pid": 464890764,
+   "title": "휴롬 착즙기 H400-BFC05SB 샌드 베이지",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:05:30Z",
+   "url": "https://m.bunjang.co.kr/products/464890764",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 387199386,
    "title": "휴롬 녹즙기/착즙기/주스쥬서기",
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T11:40:16Z",
    "url": "https://m.bunjang.co.kr/products/461744883",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -382,7 +393,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-15T00:25:53Z",
    "url": "https://m.bunjang.co.kr/products/448939240",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1050,5 +1061,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:06:46+09:00"
+ "collected_at": "2026-12-28T06:09:28+09:00"
 }

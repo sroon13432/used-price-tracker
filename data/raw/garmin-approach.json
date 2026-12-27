@@ -10,30 +10,41 @@
  },
  "fetched": 5,
  "unique": 5,
- "kept": 3,
- "used_for_stats": 2,
+ "kept": 4,
+ "used_for_stats": 3,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 1,
  "stats": {
-  "count": 2,
-  "median": 259400,
-  "mean": 259400,
+  "count": 3,
+  "median": 259920,
+  "mean": 323307,
   "p25": 230000,
-  "p75": 288800,
+  "p75": 480000,
   "min": 230000,
-  "max": 288800,
+  "max": 480000,
   "small_sample": true
  },
  "listings": [
   {
    "pid": 462296622,
    "title": "가민 어프로치 S62 골프 워치",
-   "price": 288800,
+   "price": 259920,
    "status": "SELLING",
-   "updated_at": "2026-12-26T10:32:32Z",
+   "updated_at": "2026-12-27T14:04:15Z",
    "url": "https://m.bunjang.co.kr/products/462296622",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464865864,
+   "title": "가민 어프로치 R10",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T07:52:10Z",
+   "url": "https://m.bunjang.co.kr/products/464865864",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -62,5 +73,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:41:10+09:00"
+ "collected_at": "2026-12-28T06:48:38+09:00"
 }

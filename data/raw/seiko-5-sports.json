@@ -4,20 +4,20 @@
   "세이코5 스포츠"
  ],
  "search_totals": {
-  "세이코5 스포츠": 49
+  "세이코5 스포츠": 53
  },
- "fetched": 49,
- "unique": 49,
- "kept": 26,
- "used_for_stats": 26,
+ "fetched": 53,
+ "unique": 53,
+ "kept": 27,
+ "used_for_stats": 27,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 26,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 26,
+  "count": 27,
+  "count_before_iqr": 27,
   "median": 250000,
-  "mean": 241462,
+  "mean": 243259,
   "p25": 200000,
   "p75": 280000,
   "min": 150000,
@@ -25,13 +25,46 @@
  },
  "listings": [
   {
+   "pid": 447573282,
+   "title": "세이코 스포츠매틱 7625 8140",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:00:28Z",
+   "url": "https://m.bunjang.co.kr/products/447573282",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464956189,
+   "title": "세이코 5 스포츠 시계 블랙 오토매틱",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:30:20Z",
+   "url": "https://m.bunjang.co.kr/products/464956189",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437269663,
+   "title": "세이코 5 스포츠 오토매틱 세키필드",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:31:18Z",
+   "url": "https://m.bunjang.co.kr/products/437269663",
+   "favorites": 37,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 446087593,
    "title": "세이코 스포츠5 srpe77k1 오토매틱",
    "price": 280000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T03:38:26Z",
+   "updated_at": "2026-12-27T09:19:49Z",
    "url": "https://m.bunjang.co.kr/products/446087593",
-   "favorites": 17,
+   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -65,28 +98,6 @@
    "updated_at": "2026-12-25T14:03:46Z",
    "url": "https://m.bunjang.co.kr/products/346226712",
    "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437269663,
-   "title": "세이코 5 스포츠 오토매틱 세키필드",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T06:38:02Z",
-   "url": "https://m.bunjang.co.kr/products/437269663",
-   "favorites": 36,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447573282,
-   "title": "세이코 스포츠매틱 7625 8140",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T15:15:52Z",
-   "url": "https://m.bunjang.co.kr/products/447573282",
-   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -152,7 +163,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T09:15:37Z",
    "url": "https://m.bunjang.co.kr/products/452071977",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -311,5 +322,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:31:21+09:00"
+ "collected_at": "2026-12-28T06:38:50+09:00"
 }

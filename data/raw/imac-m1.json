@@ -6,20 +6,20 @@
  ],
  "search_totals": {
   "아이맥 M1": 552,
-  "아이맥 M1 24인치": 55
+  "아이맥 M1 24인치": 56
  },
- "fetched": 175,
+ "fetched": 176,
  "unique": 141,
- "kept": 43,
- "used_for_stats": 41,
+ "kept": 44,
+ "used_for_stats": 42,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 98,
+ "dropped": 97,
  "stats": {
-  "count": 41,
-  "count_before_iqr": 41,
-  "median": 869000,
-  "mean": 918073,
+  "count": 42,
+  "count_before_iqr": 42,
+  "median": 859500,
+  "mean": 914071,
   "p25": 750000,
   "p75": 1100000,
   "min": 550000,
@@ -27,13 +27,24 @@
  },
  "listings": [
   {
-   "pid": 464467701,
-   "title": "아이맥 24인치 M1 (2021) 그린",
+   "pid": 464909421,
+   "title": "애플 아이맥 M1 24인치 핑크 512GB 고급형",
    "price": 750000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T03:03:55Z",
-   "url": "https://m.bunjang.co.kr/products/464467701",
-   "favorites": 1,
+   "updated_at": "2026-12-27T10:05:32Z",
+   "url": "https://m.bunjang.co.kr/products/464909421",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463825247,
+   "title": "아이맥 16gb램 512gb m1",
+   "price": 925000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T05:36:33Z",
+   "url": "https://m.bunjang.co.kr/products/463825247",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -42,9 +53,20 @@
    "title": "애플 2021 아이맥 m1 24 핑크",
    "price": 750000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T23:50:28Z",
+   "updated_at": "2026-12-26T23:40:18Z",
    "url": "https://m.bunjang.co.kr/products/382697747",
    "favorites": 36,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464467701,
+   "title": "아이맥 24인치 M1 (2021) 그린",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T03:03:55Z",
+   "url": "https://m.bunjang.co.kr/products/464467701",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -67,17 +89,6 @@
    "updated_at": "2026-12-24T03:41:46Z",
    "url": "https://m.bunjang.co.kr/products/461806376",
    "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463825247,
-   "title": "아이맥 16gb램 512gb m1",
-   "price": 925000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T12:50:11Z",
-   "url": "https://m.bunjang.co.kr/products/463825247",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -524,5 +535,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:56:57+09:00"
+ "collected_at": "2026-12-28T05:59:41+09:00"
 }

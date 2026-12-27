@@ -4,34 +4,80 @@
   "시티즌 프로마스터"
  ],
  "search_totals": {
-  "시티즌 프로마스터": 34
+  "시티즌 프로마스터": 33
  },
- "fetched": 34,
- "unique": 34,
- "kept": 23,
- "used_for_stats": 21,
+ "fetched": 33,
+ "unique": 33,
+ "kept": 22,
+ "used_for_stats": 20,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 21,
-  "median": 299000,
-  "mean": 309176,
+  "count": 20,
+  "count_before_iqr": 20,
+  "median": 307500,
+  "mean": 309685,
   "p25": 235000,
-  "p75": 374850,
+  "p75": 382425,
   "min": 140000,
   "max": 480000
  },
  "listings": [
   {
+   "pid": 448926755,
+   "title": "[새상품] 시티즌 프로마스터 다이버시계",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T07:40:47Z",
+   "url": "https://m.bunjang.co.kr/products/448926755",
+   "favorites": 15,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 439152514,
+   "title": "시티즌 프로마스터 나비호크",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T06:38:19Z",
+   "url": "https://m.bunjang.co.kr/products/439152514",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 398728562,
+   "title": "시티즌(CITIZEN) 프로마스터 다이버 태양광 에코 드라이브 시계  (",
+   "price": 295000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T02:03:47Z",
+   "url": "https://m.bunjang.co.kr/products/398728562",
+   "favorites": 69,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 394103152,
    "title": "시티즌 에코드라이브 프로마스터 다이버워치 CA0711-80H",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T05:19:56Z",
+   "updated_at": "2026-12-27T01:57:58Z",
    "url": "https://m.bunjang.co.kr/products/394103152",
    "favorites": 42,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450065494,
+   "title": "최종)시티즌 프로마스터 ny2300 시계",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T22:44:02Z",
+   "url": "https://m.bunjang.co.kr/products/450065494",
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -43,19 +89,6 @@
    "updated_at": "2026-12-25T09:35:31Z",
    "url": "https://m.bunjang.co.kr/products/464298389",
    "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 448926755,
-   "title": "[새상품] 시티즌 프로마스터 다이버시계",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T20:25:55Z",
-   "url": "https://m.bunjang.co.kr/products/448926755",
-   "favorites": 15,
    "tags": [
     "미개봉/새것"
    ],
@@ -84,17 +117,6 @@
    "condition": "중고"
   },
   {
-   "pid": 450065494,
-   "title": "최종)시티즌 프로마스터 ny2300 시계",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T01:06:50Z",
-   "url": "https://m.bunjang.co.kr/products/450065494",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463612079,
    "title": "시티즌 에코드라이브 프로마스터 다이버 BN0152-06E",
    "price": 399999,
@@ -103,31 +125,6 @@
    "url": "https://m.bunjang.co.kr/products/463612079",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 398728562,
-   "title": "시티즌(CITIZEN) 프로마스터 다이버 태양광 에코 드라이브 시계  (",
-   "price": 295000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:30:57Z",
-   "url": "https://m.bunjang.co.kr/products/398728562",
-   "favorites": 68,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462586215,
-   "title": "시티즌 프로마스터 NY0040 흑복어 (제치 러버 제외 풀박스)",
-   "price": 299000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T12:59:08Z",
-   "url": "https://m.bunjang.co.kr/products/462586215",
-   "favorites": 10,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
    "condition": "중고"
   },
   {
@@ -186,17 +183,6 @@
    "condition": "중고"
   },
   {
-   "pid": 439152514,
-   "title": "시티즌 프로마스터 나비호크",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T05:09:41Z",
-   "url": "https://m.bunjang.co.kr/products/439152514",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 455195900,
    "title": "시티즌 에코드라이브 프로마스터 카키색 시계 카키",
    "price": 350000,
@@ -214,7 +200,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T04:41:33Z",
    "url": "https://m.bunjang.co.kr/products/442311342",
-   "favorites": 19,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -236,7 +222,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-11T06:30:59Z",
    "url": "https://m.bunjang.co.kr/products/408593880",
-   "favorites": 24,
+   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -287,5 +273,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:31:21+09:00"
+ "collected_at": "2026-12-28T06:38:50+09:00"
 }

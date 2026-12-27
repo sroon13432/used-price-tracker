@@ -5,27 +5,38 @@
   "린클 음식물처리기"
  ],
  "search_totals": {
-  "린클": 85,
-  "린클 음식물처리기": 15
+  "린클": 87,
+  "린클 음식물처리기": 17
  },
- "fetched": 100,
- "unique": 83,
- "kept": 18,
- "used_for_stats": 16,
+ "fetched": 104,
+ "unique": 85,
+ "kept": 19,
+ "used_for_stats": 17,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 65,
+ "dropped": 66,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 375000,
-  "mean": 393062,
-  "p25": 227500,
-  "p75": 517500,
+  "count": 17,
+  "count_before_iqr": 17,
+  "median": 380000,
+  "mean": 396412,
+  "p25": 235000,
+  "p75": 500000,
   "min": 159000,
   "max": 790000
  },
  "listings": [
+  {
+   "pid": 464855677,
+   "title": "린클 프라임 음식물처리기 (RC-prime300)",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T07:23:25Z",
+   "url": "https://m.bunjang.co.kr/products/464855677",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464175103,
    "title": "린클 그래비티 RC-GT500 제로실버",
@@ -128,7 +139,7 @@
   {
    "pid": 441157619,
    "title": "린클 그래비티W RC-GT500W (미사용/새상품)",
-   "price": 600000,
+   "price": 550000,
    "status": "SELLING",
    "updated_at": "2026-10-18T11:05:56Z",
    "url": "https://m.bunjang.co.kr/products/441157619",
@@ -231,5 +242,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:06:46+09:00"
+ "collected_at": "2026-12-28T06:09:28+09:00"
 }

@@ -7,46 +7,68 @@
  ],
  "search_totals": {
   "ROG 제피러스 G14": 3,
-  "ASUS G14": 48,
+  "ASUS G14": 50,
   "제피러스 G14": 11
  },
- "fetched": 62,
- "unique": 54,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 64,
+ "unique": 56,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 50,
  "stats": {
-  "count": 4,
-  "median": 885000,
-  "mean": 932500,
-  "p25": 830000,
-  "p75": 1130000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 910000,
+  "mean": 1008333,
+  "p25": 845000,
+  "p75": 1187500,
   "min": 830000,
-  "max": 1130000,
-  "small_sample": true
+  "max": 1450000
  },
  "listings": [
   {
+   "pid": 464191397,
+   "title": "제피러스 g14 3060 램 32gb",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T20:05:00Z",
+   "url": "https://m.bunjang.co.kr/products/464191397",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464965004,
+   "title": "제피러스 g14",
+   "price": 920000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:55:49Z",
+   "url": "https://m.bunjang.co.kr/products/464965004",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 412395829,
    "title": "아수스 노트북  제피러스 G14 RTX 3060",
-   "price": 1130000,
+   "price": 1100000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T12:04:18Z",
+   "updated_at": "2026-12-27T12:40:55Z",
    "url": "https://m.bunjang.co.kr/products/412395829",
    "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 464191397,
-   "title": "제피러스 g14 3060 램 32gb",
-   "price": 870000,
+   "pid": 464907574,
+   "title": "ASUS ROG 제피러스 G14 4070 게이밍노트북",
+   "price": 1450000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T01:35:20Z",
-   "url": "https://m.bunjang.co.kr/products/464191397",
-   "favorites": 3,
+   "updated_at": "2026-12-27T09:59:34Z",
+   "url": "https://m.bunjang.co.kr/products/464907574",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -75,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:37:17+09:00"
+ "collected_at": "2026-12-28T05:45:00+09:00"
 }

@@ -12,22 +12,33 @@
  },
  "fetched": 134,
  "unique": 68,
- "kept": 20,
- "used_for_stats": 20,
+ "kept": 21,
+ "used_for_stats": 21,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 48,
+ "dropped": 47,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 563500,
-  "mean": 597550,
-  "p25": 541750,
-  "p75": 697000,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 550000,
+  "mean": 592904,
+  "p25": 539000,
+  "p75": 694000,
   "min": 425990,
   "max": 800000
  },
  "listings": [
+  {
+   "pid": 464787586,
+   "title": "캐논 EOS M50 화이트 미러리스 카메라",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T03:40:04Z",
+   "url": "https://m.bunjang.co.kr/products/464787586",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464689879,
    "title": "캐논 eos m50 미러리스 카메라 세트",
@@ -251,5 +262,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:42:12+09:00"
+ "collected_at": "2026-12-28T05:45:00+09:00"
 }

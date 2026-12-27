@@ -5,34 +5,562 @@
   "루이비통 지갑"
  ],
  "search_totals": {
-  "LV 지갑": 220,
-  "루이비통 지갑": 4993
+  "LV 지갑": 221,
+  "루이비통 지갑": 5008
  },
  "fetched": 240,
- "unique": 233,
- "kept": 186,
- "used_for_stats": 171,
- "excluded_new": 15,
+ "unique": 239,
+ "kept": 193,
+ "used_for_stats": 180,
+ "excluded_new": 13,
  "excluded_variant": 0,
- "dropped": 47,
+ "dropped": 46,
  "stats": {
-  "count": 171,
-  "count_before_iqr": 171,
+  "count": 180,
+  "count_before_iqr": 180,
   "median": 380000,
-  "mean": 422641,
-  "p25": 280000,
-  "p75": 572000,
-  "min": 150000,
+  "mean": 420314,
+  "p25": 300000,
+  "p75": 550000,
+  "min": 100000,
   "max": 800000
  },
  "listings": [
   {
-   "pid": 464033310,
-   "title": "루이비통 이클립스 지갑",
+   "pid": 463868618,
+   "title": "루이비통 앙프렝뜨 조에 지갑",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T20:49:46Z",
+   "url": "https://m.bunjang.co.kr/products/463868618",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465033992,
+   "title": "루이비통 마카사르 카드지갑 그린",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T20:11:45Z",
+   "url": "https://m.bunjang.co.kr/products/465033992",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 102373758,
+   "title": "정품루이비통장지갑",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T20:04:54Z",
+   "url": "https://m.bunjang.co.kr/products/102373758",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465032419,
+   "title": "(정품)루이비통 이클립스 카드지갑 블랙",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T19:23:08Z",
+   "url": "https://m.bunjang.co.kr/products/465032419",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 346776245,
+   "title": "마지막가격 정품 루이비통 다미에 아주르 키홀더 동전지갑",
+   "price": 333000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T18:36:33Z",
+   "url": "https://m.bunjang.co.kr/products/346776245",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465027269,
+   "title": "루이비통 타이거 브라짜 장지갑",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T17:37:11Z",
+   "url": "https://m.bunjang.co.kr/products/465027269",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459364426,
+   "title": "루이비통 카드지갑",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T16:56:05Z",
+   "url": "https://m.bunjang.co.kr/products/459364426",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 394687139,
+   "title": "루이비통 핸드백/여권지갑",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T16:50:07Z",
+   "url": "https://m.bunjang.co.kr/products/394687139",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463859945,
+   "title": "루이비통 워터컬러 오거나이저 카드지갑",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T16:45:31Z",
+   "url": "https://m.bunjang.co.kr/products/463859945",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459261388,
+   "title": "[급처]루이비통 이클립스 카드지갑 블랙",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T16:29:25Z",
+   "url": "https://m.bunjang.co.kr/products/459261388",
+   "favorites": 5,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 427875773,
+   "title": "(새상품급/정품)루이비통 모노그램 카드지갑 블랙",
+   "price": 390000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T16:23:02Z",
+   "url": "https://m.bunjang.co.kr/products/427875773",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 421261160,
+   "title": "루이비통 모노그램 포르트 카르트 카드 지갑 내장칩 m61733",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T16:12:38Z",
+   "url": "https://m.bunjang.co.kr/products/421261160",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 369126920,
+   "title": "루이비통 브라짜 월릿 지갑",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:41:58Z",
+   "url": "https://m.bunjang.co.kr/products/369126920",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464412852,
+   "title": "루이비통 카드지갑 모노그램 오거나이저",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:10:04Z",
+   "url": "https://m.bunjang.co.kr/products/464412852",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465006682,
+   "title": "정품/ 루이비통 에피 장지갑",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:08:21Z",
+   "url": "https://m.bunjang.co.kr/products/465006682",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455799562,
+   "title": "루이비통 모노그램 로잘린 동전지갑 연핑크 (네버풀 리폼)",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:07:12Z",
+   "url": "https://m.bunjang.co.kr/products/455799562",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448047294,
+   "title": "루이비통 모노그램 여성 중지갑",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:05:57Z",
+   "url": "https://m.bunjang.co.kr/products/448047294",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425593929,
+   "title": "(급처) 루이비통 이클립스 모노그램 카드지갑",
+   "price": 175000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:59:46Z",
+   "url": "https://m.bunjang.co.kr/products/425593929",
+   "favorites": 9,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 434186211,
+   "title": "정품 루이비통 지피 월릿 모노그램 장지갑",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:59:37Z",
+   "url": "https://m.bunjang.co.kr/products/434186211",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441947791,
+   "title": "[ 정품 / 풀구성 ] 루이비통 에브리데이 포르트 카르트 카드지갑",
+   "price": 368000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:59:12Z",
+   "url": "https://m.bunjang.co.kr/products/441947791",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459353601,
+   "title": "[새상품급] 루이비통 이클립스 카드지갑",
+   "price": 319000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:58:49Z",
+   "url": "https://m.bunjang.co.kr/products/459353601",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 435226912,
+   "title": "[새상품] 루이비통 포르트 카르트 카드지갑",
+   "price": 499000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:58:33Z",
+   "url": "https://m.bunjang.co.kr/products/435226912",
+   "favorites": 18,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 458776936,
+   "title": "[새상품급] 루이비통 모노그램 지퍼 장지갑",
+   "price": 499000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:58:33Z",
+   "url": "https://m.bunjang.co.kr/products/458776936",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464016214,
+   "title": "정품 루이비통 다미에 아주르 프렌치퍼스 중지갑 N61676 (8카드)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:58:26Z",
+   "url": "https://m.bunjang.co.kr/products/464016214",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456759228,
+   "title": "루이비통 모노그램 이클립스 카드지갑",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:56:58Z",
+   "url": "https://m.bunjang.co.kr/products/456759228",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436719165,
+   "title": "루이비통 모노그램 쉐도우 장지갑 블랙",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:31:05Z",
+   "url": "https://m.bunjang.co.kr/products/436719165",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461823950,
+   "title": "[미사용]루이비통 엔벨로프 비즈니스 카드지갑",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:23:03Z",
+   "url": "https://m.bunjang.co.kr/products/461823950",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 446325392,
+   "title": "(정품)루이비통 투톤 다미에 포켓오거나이저 카드지갑",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:07:35Z",
+   "url": "https://m.bunjang.co.kr/products/446325392",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448372786,
+   "title": "[ 정품 / OS ] 루이비통 모노그램 장지갑",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:05:00Z",
+   "url": "https://m.bunjang.co.kr/products/448372786",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462516427,
+   "title": "[급처] 루이비통 이클립스 오거나이저 카드지갑",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:04:28Z",
+   "url": "https://m.bunjang.co.kr/products/462516427",
+   "favorites": 3,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 387814669,
+   "title": "루이비통 카드지갑",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:57:27Z",
+   "url": "https://m.bunjang.co.kr/products/387814669",
+   "favorites": 27,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 335296684,
+   "title": "루이비통 카드지갑 가죽 포켓오거나이저",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:54:52Z",
+   "url": "https://m.bunjang.co.kr/products/335296684",
+   "favorites": 32,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464090971,
+   "title": "[ 새상품 / 풀구성 ] 루이비통 이클립스 오거나이저 카드지갑 블랙",
+   "price": 598000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:53:57Z",
+   "url": "https://m.bunjang.co.kr/products/464090971",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463536885,
+   "title": "[풀구성품]루이비통 로잘리 코인퍼스 카드지갑",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:52:12Z",
+   "url": "https://m.bunjang.co.kr/products/463536885",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464229870,
+   "title": "{정품} 루이비통 이클립스 카드지갑",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:50:20Z",
+   "url": "https://m.bunjang.co.kr/products/464229870",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464007469,
+   "title": "루이비통 에피 가죽 장지갑 블랙",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:47:42Z",
+   "url": "https://m.bunjang.co.kr/products/464007469",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461594484,
+   "title": "루이비통 앙프렝뜨 비즈니스 카드지갑",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:47:42Z",
+   "url": "https://m.bunjang.co.kr/products/461594484",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464146198,
+   "title": "루이비통 앙프렝뜨 카드지갑 카드홀더",
+   "price": 209000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:30:59Z",
+   "url": "https://m.bunjang.co.kr/products/464146198",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 331151083,
+   "title": "루이비통 풀박 62만영수증 지갑 여성",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:14:36Z",
+   "url": "https://m.bunjang.co.kr/products/331151083",
+   "favorites": 3,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 107078840,
+   "title": "루이비통 미니 클러치형 장지갑(끈포함)",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:08:58Z",
+   "url": "https://m.bunjang.co.kr/products/107078840",
+   "favorites": 57,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464966472,
+   "title": "루이비통 이클립스 여권지갑",
    "price": 380000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T18:19:58Z",
-   "url": "https://m.bunjang.co.kr/products/464033310",
+   "updated_at": "2026-12-27T12:59:12Z",
+   "url": "https://m.bunjang.co.kr/products/464966472",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464164341,
+   "title": "루이비통 쉐도우 장지갑(그레이)정품, 백화점 직접 구매",
+   "price": 795000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:53:01Z",
+   "url": "https://m.bunjang.co.kr/products/464164341",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464961625,
+   "title": "풀박 꿀매) 루이비통 지퍼 코인퍼스 이클립스 지갑",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:46:04Z",
+   "url": "https://m.bunjang.co.kr/products/464961625",
+   "favorites": 0,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 418577756,
+   "title": "[한정판] 루이비통 카드지갑 포켓 오거나이저 블루",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:29:51Z",
+   "url": "https://m.bunjang.co.kr/products/418577756",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462910413,
+   "title": "( 정품 / OS ) 루이비통 모노그램 카드지갑",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:25:00Z",
+   "url": "https://m.bunjang.co.kr/products/462910413",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420078700,
+   "title": "루이비통 모노그램  에밀리 레드 장지갑",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:24:44Z",
+   "url": "https://m.bunjang.co.kr/products/420078700",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464154724,
+   "title": "[정품]루이비통 포켓 오거나이저 모노그램 이클립스 카드지갑 (M61696)",
+   "price": 185000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:17:52Z",
+   "url": "https://m.bunjang.co.kr/products/464154724",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -40,11 +568,750 @@
   {
    "pid": 462135718,
    "title": "루이비통 홀로그램 카드지갑",
-   "price": 184000,
+   "price": 230000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T18:19:44Z",
+   "updated_at": "2026-12-27T12:17:21Z",
    "url": "https://m.bunjang.co.kr/products/462135718",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464033310,
+   "title": "루이비통 이클립스 지갑",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:17:18Z",
+   "url": "https://m.bunjang.co.kr/products/464033310",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 297874465,
+   "title": "루이비통 앙프렝뜨 비즈니스 카드지갑",
+   "price": 361000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:08:17Z",
+   "url": "https://m.bunjang.co.kr/products/297874465",
+   "favorites": 52,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457983663,
+   "title": "[새상품급] 루이비통 모노그램 지퍼 장지갑",
+   "price": 499000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:06:16Z",
+   "url": "https://m.bunjang.co.kr/products/457983663",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 431663321,
+   "title": "[새상품] 루이비통 포르트 카르트 카드지갑",
+   "price": 499000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:05:54Z",
+   "url": "https://m.bunjang.co.kr/products/431663321",
+   "favorites": 15,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464027411,
+   "title": "[새상품급/풀구성] 루이비통 타이가 은장 오거나이저 카드지갑",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:57:49Z",
+   "url": "https://m.bunjang.co.kr/products/464027411",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 411177585,
+   "title": "[신형/새상품] 26SS 루이비통 이클립스 오거나이저 카드지갑",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:57:49Z",
+   "url": "https://m.bunjang.co.kr/products/411177585",
+   "favorites": 15,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 442011414,
+   "title": "[신상/새상품급] 26FW 루이비통 앙프렝뜨 LV 참 카드홀더 카드지갑 스위트 라벤더",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:57:41Z",
+   "url": "https://m.bunjang.co.kr/products/442011414",
+   "favorites": 23,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464944557,
+   "title": "루이비통 헤리티지 오거나이저 카드지갑",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:56:11Z",
+   "url": "https://m.bunjang.co.kr/products/464944557",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 360992886,
+   "title": "루이비통 모노그램 카드지갑 풀박스",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:54:06Z",
+   "url": "https://m.bunjang.co.kr/products/360992886",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463283365,
+   "title": "정품)루이비통 모노그램 카드지갑",
+   "price": 189000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:48:39Z",
+   "url": "https://m.bunjang.co.kr/products/463283365",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464941203,
+   "title": "루이비통 핑크 참 카드지갑",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:46:14Z",
+   "url": "https://m.bunjang.co.kr/products/464941203",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418291232,
+   "title": "[ 정품 ] 루이비통 LV 에어로그램 지퍼 장지갑 지퍼돌이",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:39:51Z",
+   "url": "https://m.bunjang.co.kr/products/418291232",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445048180,
+   "title": "루이비통 지갑 다미에 정품",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:22:58Z",
+   "url": "https://m.bunjang.co.kr/products/445048180",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462656364,
+   "title": "[OS] 루이비통 이클립스 브라짜 월릿 장지갑",
+   "price": 570000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:13:56Z",
+   "url": "https://m.bunjang.co.kr/products/462656364",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415639308,
+   "title": "루이비통 앙프렝뜨 빅토린 월릿 지갑 핑크",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:09:34Z",
+   "url": "https://m.bunjang.co.kr/products/415639308",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464928802,
+   "title": "루이비통 헤리티지 모노그램 오프화이트 오거나이저 카드지갑",
+   "price": 560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:08:58Z",
+   "url": "https://m.bunjang.co.kr/products/464928802",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424926086,
+   "title": "루이비통 마이락미 컴팩트 월릿 지갑 블랙",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:03:56Z",
+   "url": "https://m.bunjang.co.kr/products/424926086",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462252733,
+   "title": "[풀구성] 루이비통 모노그램 오거나이저 카드지갑 신형",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:53:01Z",
+   "url": "https://m.bunjang.co.kr/products/462252733",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462252535,
+   "title": "[풀구성] 루이비통 타이가라마 오거나이저 카드지갑 블루 라군 신형",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:53:01Z",
+   "url": "https://m.bunjang.co.kr/products/462252535",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 405226134,
+   "title": "[풀구성] 루이비통 이클립스 쉐도우 오거나이저 카드지갑 블랙",
+   "price": 530000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:53:01Z",
+   "url": "https://m.bunjang.co.kr/products/405226134",
+   "favorites": 38,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448368679,
+   "title": "[풀구성] 루이비통 이클립스 엔벨로프 카드지갑 신형",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:52:24Z",
+   "url": "https://m.bunjang.co.kr/products/448368679",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448368928,
+   "title": "[풀구성] 루이비통 이클립스 쉐도우 오거나이저 카드지갑 네이비",
+   "price": 530000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:52:24Z",
+   "url": "https://m.bunjang.co.kr/products/448368928",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382825621,
+   "title": "[풀구성] 루이비통 에어로그램 오거나이저 카드지갑 에버그린",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:51:30Z",
+   "url": "https://m.bunjang.co.kr/products/382825621",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429754268,
+   "title": "[풀구성] 루이비통 다미에 오거나이저 카드지갑",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:51:00Z",
+   "url": "https://m.bunjang.co.kr/products/429754268",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395148697,
+   "title": "[풀구성] 루이비통 이클립스 카드홀더 지갑",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:51:00Z",
+   "url": "https://m.bunjang.co.kr/products/395148697",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 397010936,
+   "title": "[풀구성] 루이비통 보레알리스 오거나이저 카드지갑 블랙",
+   "price": 630000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:51:00Z",
+   "url": "https://m.bunjang.co.kr/products/397010936",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 396129267,
+   "title": "[풀구성] 루이비통 이클립스 서핑 오거나이저 카드지갑 베이지",
+   "price": 630000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:51:00Z",
+   "url": "https://m.bunjang.co.kr/products/396129267",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441187584,
+   "title": "[풀구성] 루이비통 다미에 오거나이저 카드지갑",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:50:44Z",
+   "url": "https://m.bunjang.co.kr/products/441187584",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 389225405,
+   "title": "[풀구성] 루이비통 이클립스 오거나이저 카드지갑 신형",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:50:12Z",
+   "url": "https://m.bunjang.co.kr/products/389225405",
+   "favorites": 29,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451667687,
+   "title": "[풀구성] 루이비통 다미에 엔벨로프 카드지갑",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:49:39Z",
+   "url": "https://m.bunjang.co.kr/products/451667687",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415789073,
+   "title": "[풀구성] 루이비통 이클립스 스키 오거나이저 카드지갑 화이트",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:49:39Z",
+   "url": "https://m.bunjang.co.kr/products/415789073",
+   "favorites": 26,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460891241,
+   "title": "[정품 OS] 루이비통 다미에 카드지갑",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:49:04Z",
+   "url": "https://m.bunjang.co.kr/products/460891241",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445530673,
+   "title": "[풀구성] 루이비통 이클립스 카드지갑",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:48:35Z",
+   "url": "https://m.bunjang.co.kr/products/445530673",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425330407,
+   "title": "[풀구성] 루이비통 다미에 브라짜 월릿 장지갑 블랙",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:48:35Z",
+   "url": "https://m.bunjang.co.kr/products/425330407",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 341275357,
+   "title": "루이비통 장지갑",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:43:57Z",
+   "url": "https://m.bunjang.co.kr/products/341275357",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 388832016,
+   "title": "루이비통 모노그램 포켓 오거나이저 지갑 (M30893)",
+   "price": 315000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:40:49Z",
+   "url": "https://m.bunjang.co.kr/products/388832016",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422870187,
+   "title": "루이비통 클레망스 월렛 장지갑",
+   "price": 235000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:39:59Z",
+   "url": "https://m.bunjang.co.kr/products/422870187",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439262853,
+   "title": "[풀구성] 루이비통 타이가 은장 오거나이저 카드지갑 블랙",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:36:51Z",
+   "url": "https://m.bunjang.co.kr/products/439262853",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439589472,
+   "title": "[풀구성] 루이비통 토뤼옹 LV 카퓌신 장지갑 블랙",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:34:41Z",
+   "url": "https://m.bunjang.co.kr/products/439589472",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 405441669,
+   "title": "[풀구성] 루이비통 이클립스 쉐도우 오거나이저 카드지갑 블랙",
+   "price": 530000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:34:41Z",
+   "url": "https://m.bunjang.co.kr/products/405441669",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422917369,
+   "title": "루이비통 타이가마라 코인홀더 카드지갑",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:34:17Z",
+   "url": "https://m.bunjang.co.kr/products/422917369",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 390174218,
+   "title": "루이비통 에밀리 앙프렝뜨 장지갑 블랙",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:26:25Z",
+   "url": "https://m.bunjang.co.kr/products/390174218",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462561157,
+   "title": "[OS]루이비통 LV참 모노그램 카드지갑",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:23:50Z",
+   "url": "https://m.bunjang.co.kr/products/462561157",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436922816,
+   "title": "[풀구성/OS]루이비통 빅토린 앙프렝뜨 아이보리 지갑",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:23:40Z",
+   "url": "https://m.bunjang.co.kr/products/436922816",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464907394,
+   "title": "루이비통 카드지갑",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:58:53Z",
+   "url": "https://m.bunjang.co.kr/products/464907394",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463750976,
+   "title": "루이비통 M30537 포켓 오거나이저 카드지갑(마지막가격)",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:55:37Z",
+   "url": "https://m.bunjang.co.kr/products/463750976",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460904202,
+   "title": "루이비통 오거나이저 포켓 모노그램 쉐도우 네이비 리버블루 카드지갑",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:49:57Z",
+   "url": "https://m.bunjang.co.kr/products/460904202",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 322304877,
+   "title": "[ OS ] 루이비통 이클립스 잉크 워터컬러 오거나이저 카드지갑",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:42:32Z",
+   "url": "https://m.bunjang.co.kr/products/322304877",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 272247777,
+   "title": "[ OS ] 루이비통 이클립스 쉐도우 오거나이저 카드지갑 신형 네이비",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:41:59Z",
+   "url": "https://m.bunjang.co.kr/products/272247777",
+   "favorites": 30,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464265580,
+   "title": "루이비통 블루 모노그램 지갑",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:38:41Z",
+   "url": "https://m.bunjang.co.kr/products/464265580",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 389126742,
+   "title": "루이비통 장지갑",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:34:23Z",
+   "url": "https://m.bunjang.co.kr/products/389126742",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462527147,
+   "title": "[S급/한정판] 루이비통 카드지갑 포켓 오거나이저 블루 M81789",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:28:58Z",
+   "url": "https://m.bunjang.co.kr/products/462527147",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 309493086,
+   "title": "루이비통 카퓌신 장지갑",
+   "price": 770000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:28:19Z",
+   "url": "https://m.bunjang.co.kr/products/309493086",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464898073,
+   "title": "루이비통 다미에 키체인 지갑",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:27:56Z",
+   "url": "https://m.bunjang.co.kr/products/464898073",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463793530,
+   "title": "루이비통 모노그램 중지갑 반지갑 지갑",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:15:11Z",
+   "url": "https://m.bunjang.co.kr/products/463793530",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463922473,
+   "title": "루이비통 모노그램 카드 지갑",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T06:39:39Z",
+   "url": "https://m.bunjang.co.kr/products/463922473",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 244846455,
+   "title": "LOUIS VUITTON 뤼비똥 장지갑 팝니다~!!",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T06:19:32Z",
+   "url": "https://m.bunjang.co.kr/products/244846455",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420033354,
+   "title": "루이비통 LV 기모노 모노그램 장지갑 M56174",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T06:00:10Z",
+   "url": "https://m.bunjang.co.kr/products/420033354",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419811893,
+   "title": "Louis Vuitton(루이비통)모노그램 캔버스 지피 월릿 장지갑",
+   "price": 660000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T05:57:31Z",
+   "url": "https://m.bunjang.co.kr/products/419811893",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464538403,
+   "title": "연말 할인 !! [ 정품 / OS ] 루이비통 모노그램 장지갑",
+   "price": 325000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T05:34:39Z",
+   "url": "https://m.bunjang.co.kr/products/464538403",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454294789,
+   "title": "루이비통 쉐도우 장지갑",
+   "price": 425000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T04:50:01Z",
+   "url": "https://m.bunjang.co.kr/products/454294789",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458884097,
+   "title": "(정품)루이비통(Louis Vuitton) 에삐 가죽 브라자(Brazza) 장지갑",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T04:12:07Z",
+   "url": "https://m.bunjang.co.kr/products/458884097",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441334822,
+   "title": "루이비통 멀티블랙 사라월렛 장지갑 M60273",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T03:48:03Z",
+   "url": "https://m.bunjang.co.kr/products/441334822",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436126084,
+   "title": "루이비통 카드지갑",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T02:30:26Z",
+   "url": "https://m.bunjang.co.kr/products/436126084",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464601773,
+   "title": "루이비통 지갑 26년구매 새도우 풀셋 M62901",
+   "price": 640000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T01:38:30Z",
+   "url": "https://m.bunjang.co.kr/products/464601773",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464647781,
+   "title": "루이비통 멀티컬러  바이올렛 모노그램 M60283 조이지갑",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T01:36:20Z",
+   "url": "https://m.bunjang.co.kr/products/464647781",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -55,28 +1322,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T17:07:06Z",
    "url": "https://m.bunjang.co.kr/products/423143783",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424261294,
-   "title": "루이비통 카드지갑  앙프렝트 M58456",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T17:06:27Z",
-   "url": "https://m.bunjang.co.kr/products/424261294",
-   "favorites": 40,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464714687,
-   "title": "루이비통 모노그램 마카사르 포켓 오거나이저 카드지갑",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T16:58:02Z",
-   "url": "https://m.bunjang.co.kr/products/464714687",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -95,398 +1340,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 462943716,
-   "title": "[신형/NFC] 루이비통 쉐도우 모노그램 장지갑",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T16:43:07Z",
-   "url": "https://m.bunjang.co.kr/products/462943716",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462190482,
-   "title": "루이비통 모노그램 장지갑/마지막가격",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T16:17:45Z",
-   "url": "https://m.bunjang.co.kr/products/462190482",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463336522,
-   "title": "[26ss/새상품급] 루이비통 이클립스 카드지갑",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T16:11:09Z",
-   "url": "https://m.bunjang.co.kr/products/463336522",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464705422,
-   "title": "풀박 꿀매) 루이비통 지퍼 코인퍼스 이클립스 지갑",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:51:01Z",
-   "url": "https://m.bunjang.co.kr/products/464705422",
-   "favorites": 0,
-   "tags": [
-    "풀박스"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 430980582,
-   "title": "루이비통 모노그램 사라 윌렛 장지갑",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:30:20Z",
-   "url": "https://m.bunjang.co.kr/products/430980582",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 182087080,
-   "title": "루이비통 장지갑(정품)",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:30:13Z",
-   "url": "https://m.bunjang.co.kr/products/182087080",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464412852,
-   "title": "루이비통 카드지갑 모노그램 오거나이저",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:20:47Z",
-   "url": "https://m.bunjang.co.kr/products/464412852",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 389126742,
-   "title": "루이비통 장지갑",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:17:53Z",
-   "url": "https://m.bunjang.co.kr/products/389126742",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448047294,
-   "title": "루이비통 모노그램 여성 중지갑",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:11:20Z",
-   "url": "https://m.bunjang.co.kr/products/448047294",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455799562,
-   "title": "루이비통 모노그램 로잘린 동전지갑 연핑크 (네버풀 리폼)",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:01:08Z",
-   "url": "https://m.bunjang.co.kr/products/455799562",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 387814669,
-   "title": "루이비통 카드지갑",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:59:32Z",
-   "url": "https://m.bunjang.co.kr/products/387814669",
-   "favorites": 27,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459353601,
-   "title": "[새상품급] 루이비통 이클립스 카드지갑",
-   "price": 319000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:58:31Z",
-   "url": "https://m.bunjang.co.kr/products/459353601",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 435226912,
-   "title": "[새상품] 루이비통 포르트 카르트 카드지갑",
-   "price": 499000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:58:17Z",
-   "url": "https://m.bunjang.co.kr/products/435226912",
-   "favorites": 18,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458776936,
-   "title": "[새상품급] 루이비통 모노그램 지퍼 장지갑",
-   "price": 499000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:58:17Z",
-   "url": "https://m.bunjang.co.kr/products/458776936",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463947504,
-   "title": "루이비통 장지갑 검정",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:44:56Z",
-   "url": "https://m.bunjang.co.kr/products/463947504",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445198705,
-   "title": "(정품)루이비통 다미에 엔벨롭 카드지갑",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:40:07Z",
-   "url": "https://m.bunjang.co.kr/products/445198705",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433978087,
-   "title": "[A+급/Os]루이비통 마히나 비즈니스 카드지갑",
-   "price": 249000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:32:15Z",
-   "url": "https://m.bunjang.co.kr/products/433978087",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464680474,
-   "title": "정품 루이비통 타이가 브라짜 장지갑",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:12:05Z",
-   "url": "https://m.bunjang.co.kr/products/464680474",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450210642,
-   "title": "루이비통 카드지갑",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:07:23Z",
-   "url": "https://m.bunjang.co.kr/products/450210642",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 430859855,
-   "title": "[새상품 / 정품 / 풀구성] 루이비통 패스포트 커버 이클립스 여권지갑",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:06:50Z",
-   "url": "https://m.bunjang.co.kr/products/430859855",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 448372786,
-   "title": "[ 정품 / OS ] 루이비통 모노그램 장지갑",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:05:00Z",
-   "url": "https://m.bunjang.co.kr/products/448372786",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452341481,
-   "title": "루이비통 카드지갑",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:42:56Z",
-   "url": "https://m.bunjang.co.kr/products/452341481",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450894247,
-   "title": "루이비통 지피 월릿 모노그램 장지갑",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:35:07Z",
-   "url": "https://m.bunjang.co.kr/products/450894247",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462263866,
-   "title": "루이비통 모노그램 카드지갑 풀구성",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:34:47Z",
-   "url": "https://m.bunjang.co.kr/products/462263866",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434186211,
-   "title": "정품 루이비통 지피 월릿 모노그램 장지갑",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:30:52Z",
-   "url": "https://m.bunjang.co.kr/products/434186211",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464666718,
-   "title": "루이비통 카드지갑 컨페티핑크 새상품",
-   "price": 495000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:30:09Z",
-   "url": "https://m.bunjang.co.kr/products/464666718",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458942919,
-   "title": "(정품)루이비통 모노그램 카드지갑 아르마냑 카드홀더",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:24:27Z",
-   "url": "https://m.bunjang.co.kr/products/458942919",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444957580,
-   "title": "[S급] 루이비통 이클립스 장지갑",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:18:31Z",
-   "url": "https://m.bunjang.co.kr/products/444957580",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432350057,
-   "title": "(정품) 루이비통 네오포르트 다미에 카드지갑 명품 지갑 홀더",
-   "price": 224000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:18:15Z",
-   "url": "https://m.bunjang.co.kr/products/432350057",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463536885,
-   "title": "[풀구성품]루이비통 로잘리 코인퍼스 카드지갑",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:13:46Z",
-   "url": "https://m.bunjang.co.kr/products/463536885",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451128869,
-   "title": "(정품)루이비통 모노그램 장지갑",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:05:53Z",
-   "url": "https://m.bunjang.co.kr/products/451128869",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464657221,
-   "title": "루이비통 엔벨로프 카르트 드 비지트 명함지갑 카드지갑",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:01:19Z",
-   "url": "https://m.bunjang.co.kr/products/464657221",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457983663,
-   "title": "[새상품급] 루이비통 모노그램 지퍼 장지갑",
-   "price": 499000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:55:05Z",
-   "url": "https://m.bunjang.co.kr/products/457983663",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 431663321,
-   "title": "[새상품] 루이비통 포르트 카르트 카드지갑",
-   "price": 499000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:54:53Z",
-   "url": "https://m.bunjang.co.kr/products/431663321",
-   "favorites": 13,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 334614296,
    "title": "[100%정품] 루이비통 타이가 LV 브라짜 월릿 장지갑 (M30285)",
    "price": 780000,
@@ -494,160 +1347,6 @@
    "updated_at": "2026-12-26T12:49:08Z",
    "url": "https://m.bunjang.co.kr/products/334614296",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423108585,
-   "title": "[정품] 루이비통 쉐도우 카드지갑 풀구성",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:40:22Z",
-   "url": "https://m.bunjang.co.kr/products/423108585",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446423322,
-   "title": "정품 풀구성 루이비통 맥세이프 이클립스 카드지갑",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:40:22Z",
-   "url": "https://m.bunjang.co.kr/products/446423322",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440146357,
-   "title": "[정품] 루이비통 이클립스 더블 카드홀더 카드지갑 풀구성",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:40:22Z",
-   "url": "https://m.bunjang.co.kr/products/440146357",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425416517,
-   "title": "[정품] 루이비통 쉐도우 카드지갑 풀구성 (영수증 포함)",
-   "price": 169000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:40:22Z",
-   "url": "https://m.bunjang.co.kr/products/425416517",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422870187,
-   "title": "루이비통 클레망스 월렛 장지갑",
-   "price": 235000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:38:53Z",
-   "url": "https://m.bunjang.co.kr/products/422870187",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464647781,
-   "title": "루이비통 멀티컬러  바이올렛 모노그램 M60283 조이지갑",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:31:30Z",
-   "url": "https://m.bunjang.co.kr/products/464647781",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 380052859,
-   "title": "[특가][정품]루이비통 앙프레뜨 사라 장지갑",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:31:12Z",
-   "url": "https://m.bunjang.co.kr/products/380052859",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445718150,
-   "title": "루이비통 다미에 카드 지갑 블랙",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:29:38Z",
-   "url": "https://m.bunjang.co.kr/products/445718150",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464646469,
-   "title": "루이비통 남성 카드지갑",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:27:19Z",
-   "url": "https://m.bunjang.co.kr/products/464646469",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462252733,
-   "title": "[풀구성] 루이비통 모노그램 오거나이저 카드지갑 신형",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:26:15Z",
-   "url": "https://m.bunjang.co.kr/products/462252733",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462252535,
-   "title": "[풀구성] 루이비통 타이가라마 오거나이저 카드지갑 블루 라군 신형",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:26:15Z",
-   "url": "https://m.bunjang.co.kr/products/462252535",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 405226134,
-   "title": "[풀구성] 루이비통 이클립스 쉐도우 오거나이저 카드지갑 블랙",
-   "price": 530000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:26:04Z",
-   "url": "https://m.bunjang.co.kr/products/405226134",
-   "favorites": 38,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416767160,
-   "title": "[풀구성] 루이비통 모노그램 마카사르 브라짜 월릿 장지갑",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:26:04Z",
-   "url": "https://m.bunjang.co.kr/products/416767160",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 411961801,
-   "title": "[풀구성] 루이비통 이클립스 잉크 워터컬러 오거나이저 카드지갑",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:26:04Z",
-   "url": "https://m.bunjang.co.kr/products/411961801",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -663,531 +1362,6 @@
    "condition": "중고"
   },
   {
-   "pid": 448368679,
-   "title": "[풀구성] 루이비통 이클립스 엔벨로프 카드지갑 신형",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:51Z",
-   "url": "https://m.bunjang.co.kr/products/448368679",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448368928,
-   "title": "[풀구성] 루이비통 이클립스 쉐도우 오거나이저 카드지갑 네이비",
-   "price": 530000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:51Z",
-   "url": "https://m.bunjang.co.kr/products/448368928",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438959392,
-   "title": "[풀구성] 루이비통 타이가 은장 오거나이저 카드지갑 블랙",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:51Z",
-   "url": "https://m.bunjang.co.kr/products/438959392",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 382825621,
-   "title": "[풀구성] 루이비통 에어로그램 오거나이저 카드지갑 에버그린",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:46Z",
-   "url": "https://m.bunjang.co.kr/products/382825621",
-   "favorites": 26,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427700774,
-   "title": "[풀구성] 루이비통 에삐 이클립스 오거나이저 카드지갑 블루",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:46Z",
-   "url": "https://m.bunjang.co.kr/products/427700774",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 395148697,
-   "title": "[풀구성] 루이비통 이클립스 카드홀더 지갑",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:18Z",
-   "url": "https://m.bunjang.co.kr/products/395148697",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 429754268,
-   "title": "[풀구성] 루이비통 다미에 오거나이저 카드지갑",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:18Z",
-   "url": "https://m.bunjang.co.kr/products/429754268",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 397010936,
-   "title": "[풀구성] 루이비통 보레알리스 오거나이저 카드지갑 블랙",
-   "price": 630000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:18Z",
-   "url": "https://m.bunjang.co.kr/products/397010936",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396129267,
-   "title": "[풀구성] 루이비통 이클립스 서핑 오거나이저 카드지갑 베이지",
-   "price": 630000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:18Z",
-   "url": "https://m.bunjang.co.kr/products/396129267",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 394804016,
-   "title": "[풀구성] 루이비통 이클립스 토뤼옹 오거나이저 카드지갑 블루로즈",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:18Z",
-   "url": "https://m.bunjang.co.kr/products/394804016",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462910413,
-   "title": "( 정품 / OS ) 루이비통 모노그램 카드지갑",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:25:00Z",
-   "url": "https://m.bunjang.co.kr/products/462910413",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464645577,
-   "title": "루이비통 로잘리코인퍼스 앙프렝뜨 카드지갑 핑크",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:24:26Z",
-   "url": "https://m.bunjang.co.kr/products/464645577",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463521737,
-   "title": "[풀구성] 루이비통 다미에 엔벨로프 카드지갑",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:23:20Z",
-   "url": "https://m.bunjang.co.kr/products/463521737",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419331764,
-   "title": "[풀구성] 루이비통 이클립스 스키 오거나이저 카드지갑 화이트",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:23:20Z",
-   "url": "https://m.bunjang.co.kr/products/419331764",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463144636,
-   "title": "루이비통 오거나이저 카드지갑",
-   "price": 332500,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:23:03Z",
-   "url": "https://m.bunjang.co.kr/products/463144636",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445844079,
-   "title": "[풀구성] 루이비통 이클립스 카드지갑",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:18:45Z",
-   "url": "https://m.bunjang.co.kr/products/445844079",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425446546,
-   "title": "[풀구성] 루이비통 다미에 브라짜 월릿 장지갑 블랙",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:18:36Z",
-   "url": "https://m.bunjang.co.kr/products/425446546",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425084483,
-   "title": "[풀구성] 루이비통 X 퍼렐 다미에 오거나이저 카드지갑 블루",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:18:36Z",
-   "url": "https://m.bunjang.co.kr/products/425084483",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464642152,
-   "title": "중고 루이비통 사라 월릿 바이컬러 모노그램 앙프렝뜨 장지갑 M81049 LOUIS VUITTON",
-   "price": 735000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:13:59Z",
-   "url": "https://m.bunjang.co.kr/products/464642152",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462235759,
-   "title": "[풀구성] 루이비통 다미에 에벤 카드홀더 카드지갑",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:12:24Z",
-   "url": "https://m.bunjang.co.kr/products/462235759",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 427960541,
-   "title": "[풀구성] 루이비통 앙프렝뜨 비즈니스 카드지갑",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:12:03Z",
-   "url": "https://m.bunjang.co.kr/products/427960541",
-   "favorites": 39,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447214328,
-   "title": "루이비통 쉐도우 모노그램 오거나이저 카드지갑",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:07:24Z",
-   "url": "https://m.bunjang.co.kr/products/447214328",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432496135,
-   "title": "루이비통 쉐도우 모노그램 브리짜 월릿 장지갑",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:07:24Z",
-   "url": "https://m.bunjang.co.kr/products/432496135",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422468666,
-   "title": "[정품] 루이비통 팔라스 장지갑",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:03:10Z",
-   "url": "https://m.bunjang.co.kr/products/422468666",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432261337,
-   "title": "[특가][정품] 루이비통 이클립스 장지갑",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:03:10Z",
-   "url": "https://m.bunjang.co.kr/products/432261337",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 264103924,
-   "title": "루이비통 로즈 장지갑",
-   "price": 630000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:44:58Z",
-   "url": "https://m.bunjang.co.kr/products/264103924",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444841438,
-   "title": "[상태A+/한정판]루이비통 헤리티지 카드지갑",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:39:24Z",
-   "url": "https://m.bunjang.co.kr/products/444841438",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414015194,
-   "title": "[상태A급]루이비통 쉐도우 오거나이저 카드지갑",
-   "price": 530000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:39:11Z",
-   "url": "https://m.bunjang.co.kr/products/414015194",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417902203,
-   "title": "[ 정품 ] 루이비통 LV 토뤼옹 모노그램 지퍼 장지갑 지퍼돌이",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:36:29Z",
-   "url": "https://m.bunjang.co.kr/products/417902203",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464007469,
-   "title": "루이비통 에피 가죽 장지갑 블랙",
-   "price": 213000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:31:48Z",
-   "url": "https://m.bunjang.co.kr/products/464007469",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461594484,
-   "title": "루이비통 앙프렝뜨 비즈니스 카드지갑",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:31:48Z",
-   "url": "https://m.bunjang.co.kr/products/461594484",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463750976,
-   "title": "루이비통 M30537 포켓 오거나이저 카드지갑(마지막가격)",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:23:19Z",
-   "url": "https://m.bunjang.co.kr/products/463750976",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428281672,
-   "title": "[풀구성/OS]루이비통 이클립스 카드지갑",
-   "price": 295000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:09:43Z",
-   "url": "https://m.bunjang.co.kr/products/428281672",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 331238116,
-   "title": "[OS] 루이비통 모노그램 오거나이저 카드지갑",
-   "price": 279000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:06:06Z",
-   "url": "https://m.bunjang.co.kr/products/331238116",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 349832407,
-   "title": "루이비통 에밀리 장지갑",
-   "price": 255000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:02:29Z",
-   "url": "https://m.bunjang.co.kr/products/349832407",
-   "favorites": 18,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445048180,
-   "title": "루이비통 지갑 다미에 정품",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:59:41Z",
-   "url": "https://m.bunjang.co.kr/products/445048180",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 329643558,
-   "title": "루이비통 앙프렝뜨 장지갑~백화점정품",
-   "price": 770000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:59:12Z",
-   "url": "https://m.bunjang.co.kr/products/329643558",
-   "favorites": 29,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447193387,
-   "title": "(정품)루이비통 다미에 브라짜 장지갑",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:48:04Z",
-   "url": "https://m.bunjang.co.kr/products/447193387",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464135332,
-   "title": "루이비통 장지갑,스카프2 디올 스카프",
-   "price": 299500,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:46:58Z",
-   "url": "https://m.bunjang.co.kr/products/464135332",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464612034,
-   "title": "[정품/풀구성] 루이비통 이클립스 카드지갑",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:38:15Z",
-   "url": "https://m.bunjang.co.kr/products/464612034",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463793530,
-   "title": "루이비통 모노그램 중지갑 반지갑 지갑",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:26:54Z",
-   "url": "https://m.bunjang.co.kr/products/463793530",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464154724,
-   "title": "[정품]루이비통 포켓 오거나이저 모노그램 이클립스 카드지갑 (M61696)",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:19:09Z",
-   "url": "https://m.bunjang.co.kr/products/464154724",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464601773,
-   "title": "루이비통 지갑 26년구매 새도우 풀셋 M62901",
-   "price": 640000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:05:16Z",
-   "url": "https://m.bunjang.co.kr/products/464601773",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442865819,
-   "title": "미사용)루이비통 알렉산드라 모노그램 장지갑",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:00:03Z",
-   "url": "https://m.bunjang.co.kr/products/442865819",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 448623646,
-   "title": "새상품 루이비통 모노그램 카드지갑 신상",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:45:57Z",
-   "url": "https://m.bunjang.co.kr/products/448623646",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 432780674,
-   "title": "[새상품] 루이비통 포르트 카르트 카드지갑",
-   "price": 499000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:44:59Z",
-   "url": "https://m.bunjang.co.kr/products/432780674",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458258219,
-   "title": "[새상품급] 루이비통 모노그램 지퍼 장지갑",
-   "price": 499000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:44:59Z",
-   "url": "https://m.bunjang.co.kr/products/458258219",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 442234595,
    "title": "[신상/새상품급] 26FW 루이비통 앙프렝뜨 LV 참 카드홀더 카드지갑 스위트 라벤더",
    "price": 500000,
@@ -1201,39 +1375,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 464229870,
-   "title": "{정품} 루이비통 이클립스 카드지갑",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:01:21Z",
-   "url": "https://m.bunjang.co.kr/products/464229870",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463868618,
-   "title": "루이비통 앙프렝뜨 조에 지갑",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T05:15:43Z",
-   "url": "https://m.bunjang.co.kr/products/463868618",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 416875636,
-   "title": "루이비통 에피 지퍼 지갑 레드",
-   "price": 209000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T03:41:21Z",
-   "url": "https://m.bunjang.co.kr/products/416875636",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 426618914,
    "title": "루이비통 LV 카퓌신 플라워 스터드 장지갑 M64551",
    "price": 590000,
@@ -1241,28 +1382,6 @@
    "updated_at": "2026-12-26T02:59:46Z",
    "url": "https://m.bunjang.co.kr/products/426618914",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 333031430,
-   "title": "루이비통 LV 에피 레더 카드지갑",
-   "price": 390000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T01:06:28Z",
-   "url": "https://m.bunjang.co.kr/products/333031430",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463740342,
-   "title": "루이비통 포켓 오거나이저 지갑",
-   "price": 195000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T22:01:24Z",
-   "url": "https://m.bunjang.co.kr/products/463740342",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1300,37 +1419,13 @@
    "condition": "중고"
   },
   {
-   "pid": 442011414,
-   "title": "[신상/새상품급] 26FW 루이비통 앙프렝뜨 LV 참 카드홀더 카드지갑 스위트 라벤더",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T09:17:05Z",
-   "url": "https://m.bunjang.co.kr/products/442011414",
-   "favorites": 24,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462561157,
-   "title": "[풀구성/OS]루이비통 LV참 모노그램 카드지갑",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:09:43Z",
-   "url": "https://m.bunjang.co.kr/products/462561157",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 435917308,
    "title": "루이비통 LV 지피 호리즌탈 타이가 장지갑 M31071",
    "price": 730000,
    "status": "SELLING",
    "updated_at": "2026-12-22T14:39:05Z",
    "url": "https://m.bunjang.co.kr/products/435917308",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1375,17 +1470,6 @@
    "updated_at": "2026-12-19T09:27:02Z",
    "url": "https://m.bunjang.co.kr/products/371799656",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418291232,
-   "title": "[ 정품 ] 루이비통 LV 에어로그램 지퍼 장지갑 지퍼돌이",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T11:29:06Z",
-   "url": "https://m.bunjang.co.kr/products/418291232",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1495,7 +1579,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T09:45:30Z",
    "url": "https://m.bunjang.co.kr/products/459269653",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1579,7 +1663,7 @@
   {
    "pid": 456310821,
    "title": "루이비통 LV참 카드지갑 M13649",
-   "price": 572000,
+   "price": 527000,
    "status": "SELLING",
    "updated_at": "2026-12-02T12:55:27Z",
    "url": "https://m.bunjang.co.kr/products/456310821",
@@ -1797,17 +1881,6 @@
    "condition": "중고"
   },
   {
-   "pid": 439589472,
-   "title": "[풀구성] 루이비통 토뤼옹 LV 카퓌신 장지갑 블랙",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-11-17T13:07:16Z",
-   "url": "https://m.bunjang.co.kr/products/439589472",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 367482932,
    "title": "루이비통 LV 앙프렝뜨 자이언트 빅토린 지갑",
    "price": 580000,
@@ -1891,17 +1964,6 @@
    "status": "SELLING",
    "updated_at": "2026-11-07T05:38:40Z",
    "url": "https://m.bunjang.co.kr/products/442182335",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 420033354,
-   "title": "루이비통 LV 기모노 모노그램 장지갑 M56174",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-11-06T02:15:52Z",
-   "url": "https://m.bunjang.co.kr/products/420033354",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -2103,7 +2165,29 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 421536544,
+   "title": "Louis Vuitton(루이비통) M30502 네이비 타이가 레더 브라짜 월릿 장지갑 MGD99416LV",
+   "price": 303000,
+   "status": "SELLING",
+   "updated_at": "2026-07-23T02:25:54Z",
+   "url": "https://m.bunjang.co.kr/products/421536544",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421009721,
+   "title": "루이비통 N61747 다미에 에벤 캔버스 시스티나 월릿 장지갑 MUJ35653LV",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-07-20T03:49:48Z",
+   "url": "https://m.bunjang.co.kr/products/421009721",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:11:41+09:00"
+ "collected_at": "2026-12-28T06:14:22+09:00"
 }

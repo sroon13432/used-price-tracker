@@ -6,28 +6,39 @@
   "X3 액션캠"
  ],
  "search_totals": {
-  "인스타360 X3": 134,
-  "Insta360 X3": 134,
-  "X3 액션캠": 71
+  "인스타360 X3": 136,
+  "Insta360 X3": 136,
+  "X3 액션캠": 73
  },
- "fetched": 311,
+ "fetched": 313,
  "unique": 149,
- "kept": 44,
- "used_for_stats": 39,
+ "kept": 45,
+ "used_for_stats": 40,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 105,
+ "dropped": 104,
  "stats": {
-  "count": 39,
-  "count_before_iqr": 39,
-  "median": 270000,
-  "mean": 303636,
-  "p25": 199800,
-  "p75": 420000,
+  "count": 40,
+  "count_before_iqr": 40,
+  "median": 265500,
+  "mean": 302295,
+  "p25": 199850,
+  "p75": 417500,
   "min": 90000,
   "max": 550000
  },
  "listings": [
+  {
+   "pid": 464952547,
+   "title": "인스타360 x3",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:19:12Z",
+   "url": "https://m.bunjang.co.kr/products/464952547",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 445950697,
    "title": "인스타360 X3 액션캠 풀박스",
@@ -316,7 +327,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T13:52:45Z",
    "url": "https://m.bunjang.co.kr/products/440106282",
-   "favorites": 23,
+   "favorites": 24,
    "tags": [],
    "condition": "중고"
   },
@@ -406,7 +417,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-29T13:31:38Z",
    "url": "https://m.bunjang.co.kr/products/415705432",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -535,5 +546,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:47:08+09:00"
+ "collected_at": "2026-12-28T05:54:48+09:00"
 }

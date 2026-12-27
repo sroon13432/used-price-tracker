@@ -4,15 +4,15 @@
   "차박 매트"
  ],
  "search_totals": {
-  "차박 매트": 115
+  "차박 매트": 116
  },
- "fetched": 115,
- "unique": 115,
+ "fetched": 116,
+ "unique": 116,
  "kept": 64,
  "used_for_stats": 56,
  "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 51,
+ "dropped": 52,
  "stats": {
   "count": 56,
   "count_before_iqr": 56,
@@ -24,6 +24,19 @@
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 456882244,
+   "title": "새제품] 5V USB 2인용 전기요 캠핑전기요 USB포트 차박전기매트 캠핑용품 낚시용품",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:47:01Z",
+   "url": "https://m.bunjang.co.kr/products/456882244",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 464206808,
    "title": "테슬라 모델y 주니퍼 차박매트 에어매트 Tarka 타르카 헤븐비 헤빌리",
@@ -58,19 +71,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 456882244,
-   "title": "새제품] 5V USB 2인용 전기요 캠핑전기요 USB포트 차박전기매트 캠핑용품 낚시용품",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T04:35:49Z",
-   "url": "https://m.bunjang.co.kr/products/456882244",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 237718254,
@@ -180,7 +180,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T02:06:01Z",
    "url": "https://m.bunjang.co.kr/products/461804039",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -235,7 +235,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T11:11:26Z",
    "url": "https://m.bunjang.co.kr/products/447391023",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -747,5 +747,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:26:26+09:00"
+ "collected_at": "2026-12-28T06:33:57+09:00"
 }

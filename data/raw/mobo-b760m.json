@@ -9,31 +9,64 @@
   "B760M 메인보드": 51
  },
  "fetched": 171,
- "unique": 118,
+ "unique": 117,
  "kept": 53,
  "used_for_stats": 49,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 65,
+ "dropped": 64,
  "stats": {
   "count": 44,
   "count_before_iqr": 49,
-  "median": 95900,
-  "mean": 98089,
-  "p25": 76000,
-  "p75": 118505,
+  "median": 95400,
+  "mean": 95475,
+  "p25": 75000,
+  "p75": 115265,
   "min": 50000,
   "max": 159600
  },
  "listings": [
   {
-   "pid": 459453249,
+   "pid": 464840043,
    "title": "[1700소켓] ASRock B760M PG Riptide D5",
    "price": 75000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T12:30:33Z",
-   "url": "https://m.bunjang.co.kr/products/459453249",
-   "favorites": 4,
+   "updated_at": "2026-12-27T06:39:03Z",
+   "url": "https://m.bunjang.co.kr/products/464840043",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423619314,
+   "title": "애즈락 b760m ddr5 메인보드",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T04:57:37Z",
+   "url": "https://m.bunjang.co.kr/products/423619314",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464761615,
+   "title": "B760m",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T02:00:18Z",
+   "url": "https://m.bunjang.co.kr/products/464761615",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464746884,
+   "title": "ASRock B760M-HDVP 메인보드(인텔 13, 14세대)",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T00:43:27Z",
+   "url": "https://m.bunjang.co.kr/products/464746884",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -66,18 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T04:39:52Z",
    "url": "https://m.bunjang.co.kr/products/459701105",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423619314,
-   "title": "애즈락 b760m ddr5 메인보드",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T03:42:32Z",
-   "url": "https://m.bunjang.co.kr/products/423619314",
-   "favorites": 6,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -134,17 +156,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T10:56:36Z",
    "url": "https://m.bunjang.co.kr/products/458519975",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458283616,
-   "title": "기가바이트 B760M DS3H DDR5 메인보드",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T10:56:36Z",
-   "url": "https://m.bunjang.co.kr/products/458283616",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -207,17 +218,6 @@
    "condition": "중고"
   },
   {
-   "pid": 462936515,
-   "title": "B760m박격포+인텔i31200",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:34:28Z",
-   "url": "https://m.bunjang.co.kr/products/462936515",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 449538337,
    "title": "(미개봉) 아수스 PRIME B760M-K 메인보드 팝니다.",
    "price": 145000,
@@ -270,7 +270,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-12T11:42:16Z",
    "url": "https://m.bunjang.co.kr/products/409500513",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -292,7 +292,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T12:54:12Z",
    "url": "https://m.bunjang.co.kr/products/383206723",
-   "favorites": 25,
+   "favorites": 24,
    "tags": [],
    "condition": "중고"
   },
@@ -518,7 +518,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-09T04:47:28Z",
    "url": "https://m.bunjang.co.kr/products/430221302",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -586,7 +586,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-03T03:32:47Z",
    "url": "https://m.bunjang.co.kr/products/389899609",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [
     "미개봉/새것"
    ],
@@ -626,5 +626,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:21:31+09:00"
+ "collected_at": "2026-12-28T06:24:09+09:00"
 }

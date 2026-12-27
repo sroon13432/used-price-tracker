@@ -8,33 +8,22 @@
  },
  "fetched": 18,
  "unique": 18,
- "kept": 13,
- "used_for_stats": 13,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 6,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
-  "median": 160000,
-  "mean": 155308,
-  "p25": 137500,
-  "p75": 180000,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 165000,
+  "mean": 159167,
+  "p25": 142500,
+  "p75": 185000,
   "min": 85000,
   "max": 200000
  },
  "listings": [
-  {
-   "pid": 459196024,
-   "title": "BenQ ZOWIE XL2411K",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T19:44:54Z",
-   "url": "https://m.bunjang.co.kr/products/459196024",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 447241771,
    "title": "벤큐 모니터 24인치 FPS용 144hz XL2411K 팝니다",
@@ -64,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T22:40:41Z",
    "url": "https://m.bunjang.co.kr/products/455437908",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "급처"
    ],
@@ -170,5 +159,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:16:36+09:00"
+ "collected_at": "2026-12-28T06:24:09+09:00"
 }

@@ -8,14 +8,14 @@
  },
  "fetched": 33,
  "unique": 33,
- "kept": 15,
- "used_for_stats": 15,
+ "kept": 16,
+ "used_for_stats": 16,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 17,
  "stats": {
   "count": 14,
-  "count_before_iqr": 15,
+  "count_before_iqr": 16,
   "median": 144500,
   "mean": 172000,
   "p25": 128750,
@@ -25,13 +25,24 @@
  },
  "listings": [
   {
-   "pid": 464451235,
-   "title": "LG 퓨리케어 듀얼 빌트인 냉온정수기 (WU900AS)",
+   "pid": 464904016,
+   "title": "엘지 퓨리케어 정수기 필터(1년분)",
    "price": 120000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T01:50:30Z",
-   "url": "https://m.bunjang.co.kr/products/464451235",
-   "favorites": 0,
+   "updated_at": "2026-12-27T09:47:42Z",
+   "url": "https://m.bunjang.co.kr/products/464904016",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437752853,
+   "title": "LG 퓨리케어 오브제 정수기 WD523VC  2026년 7월 구매",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T23:41:51Z",
+   "url": "https://m.bunjang.co.kr/products/437752853",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -190,5 +201,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:06:46+09:00"
+ "collected_at": "2026-12-28T06:14:22+09:00"
 }

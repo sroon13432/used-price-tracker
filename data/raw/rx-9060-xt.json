@@ -6,28 +6,39 @@
   "라데온 9060"
  ],
  "search_totals": {
-  "RX 9060 XT": 213,
+  "RX 9060 XT": 212,
   "9060xt": 235,
-  "라데온 9060": 11
+  "라데온 9060": 10
  },
- "fetched": 251,
- "unique": 126,
+ "fetched": 250,
+ "unique": 127,
  "kept": 14,
  "used_for_stats": 12,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 112,
+ "dropped": 113,
  "stats": {
   "count": 12,
   "count_before_iqr": 12,
-  "median": 710000,
-  "mean": 666667,
+  "median": 700000,
+  "mean": 662500,
   "p25": 560000,
-  "p75": 745000,
+  "p75": 727500,
   "min": 450000,
   "max": 830000
  },
  "listings": [
+  {
+   "pid": 462732891,
+   "title": "컬러풀 9060XT 헬하운드 16GB 팝니다",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T02:51:11Z",
+   "url": "https://m.bunjang.co.kr/products/462732891",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464588387,
    "title": "9060xt 16기가 팝니다",
@@ -46,18 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T09:11:37Z",
    "url": "https://m.bunjang.co.kr/products/464585992",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462732891,
-   "title": "컬러풀 9060XT 헬하운드 16GB 팝니다",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T12:45:12Z",
-   "url": "https://m.bunjang.co.kr/products/462732891",
-   "favorites": 4,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -126,7 +126,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-10T07:41:38Z",
    "url": "https://m.bunjang.co.kr/products/447359598",
-   "favorites": 27,
+   "favorites": 28,
    "tags": [
     "미개봉/새것"
    ],
@@ -150,7 +150,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-17T12:46:06Z",
    "url": "https://m.bunjang.co.kr/products/440893596",
-   "favorites": 40,
+   "favorites": 41,
    "tags": [],
    "condition": "중고"
   },
@@ -188,5 +188,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:42:12+09:00"
+ "collected_at": "2026-12-28T05:49:54+09:00"
 }

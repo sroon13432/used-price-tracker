@@ -1,15 +1,15 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 245000,
+ "product": "고퍼우드 G111 NA 유광 오케스트라 바디 입문용 통기타",
+ "malls": 9,
+ "kind": "가격비교 최저가",
  "query": "통기타",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%ED%86%B5%EA%B8%B0%ED%83%80"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 1건/중앙값 16,270원",
- "checked_at": "2026-12-27T07:49:05+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/107688254",
+ "note": "이상치 1건 제외 일치 2건/중앙값 130,635원",
+ "checked_at": "2026-12-28T07:59:21+09:00",
  "candidates": [
   {
    "name": "G-String 미니 통기타",
@@ -17,6 +17,13 @@
    "offers": 10,
    "sku": "57697504",
    "url": "https://mobile.enuri.com/catalog/57697504"
+  },
+  {
+   "name": "고퍼우드 G111 NA 유광 오케스트라 바디 입문용 통기타",
+   "price": 245000,
+   "offers": 9,
+   "sku": "107688254",
+   "url": "https://mobile.enuri.com/catalog/107688254"
   }
  ]
 }

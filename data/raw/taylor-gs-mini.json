@@ -6,26 +6,26 @@
   "taylor gs mini"
  ],
  "search_totals": {
-  "테일러 GS 미니": 6,
-  "테일러 GS미니": 6,
+  "테일러 GS 미니": 7,
+  "테일러 GS미니": 7,
   "taylor gs mini": 1
  },
- "fetched": 13,
- "unique": 6,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 15,
+ "unique": 7,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 5,
-  "median": 950000,
-  "mean": 1014000,
-  "p25": 800000,
-  "p75": 1350000,
-  "min": 800000,
-  "max": 1350000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 910000,
+  "mean": 961667,
+  "p25": 775000,
+  "p75": 1162500,
+  "min": 700000,
+  "max": 1350000
  },
  "listings": [
   {
@@ -47,6 +47,17 @@
    "updated_at": "2026-12-10T11:11:30Z",
    "url": "https://m.bunjang.co.kr/products/459294788",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451857254,
+   "title": "테일러 기타 하드케이스 포함 gs mini",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-11-26T16:38:49Z",
+   "url": "https://m.bunjang.co.kr/products/451857254",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -84,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:52:03+09:00"
+ "collected_at": "2026-12-28T05:59:41+09:00"
 }

@@ -4,26 +4,37 @@
   "레이밴 클럽마스터"
  ],
  "search_totals": {
-  "레이밴 클럽마스터": 94
+  "레이밴 클럽마스터": 95
  },
- "fetched": 94,
- "unique": 92,
- "kept": 34,
- "used_for_stats": 27,
+ "fetched": 95,
+ "unique": 93,
+ "kept": 35,
+ "used_for_stats": 28,
  "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 58,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 27,
-  "median": 95000,
-  "mean": 105056,
-  "p25": 75000,
-  "p75": 129000,
+  "count": 28,
+  "count_before_iqr": 28,
+  "median": 92500,
+  "mean": 104339,
+  "p25": 75500,
+  "p75": 126750,
   "min": 65000,
   "max": 180500
  },
  "listings": [
+  {
+   "pid": 464857102,
+   "title": "레이밴 선글라스 클럽마스터 블랙 골드 55",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T07:27:37Z",
+   "url": "https://m.bunjang.co.kr/products/464857102",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 433651046,
    "title": "레이밴 클럽마스터 블랙x골드 51 사이즈",
@@ -162,7 +173,7 @@
   {
    "pid": 428166397,
    "title": "[새상품] 레이밴 신형 클럽마스터 빅사이즈 하금테선글라스 블랙 RB4418D",
-   "price": 163990,
+   "price": 161500,
    "status": "SELLING",
    "updated_at": "2026-12-11T10:26:38Z",
    "url": "https://m.bunjang.co.kr/products/428166397",
@@ -284,7 +295,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-27T03:20:08Z",
    "url": "https://m.bunjang.co.kr/products/366003586",
-   "favorites": 14,
+   "favorites": 15,
    "tags": [
     "미개봉/새것"
    ],
@@ -416,5 +427,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:26:26+09:00"
+ "collected_at": "2026-12-28T06:33:57+09:00"
 }

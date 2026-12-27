@@ -4,26 +4,37 @@
   "하이브리드 자전거"
  ],
  "search_totals": {
-  "하이브리드 자전거": 126
+  "하이브리드 자전거": 125
  },
  "fetched": 120,
  "unique": 120,
- "kept": 71,
- "used_for_stats": 70,
+ "kept": 70,
+ "used_for_stats": 69,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 49,
+ "dropped": 50,
  "stats": {
   "count": 64,
-  "count_before_iqr": 70,
+  "count_before_iqr": 69,
   "median": 195000,
-  "mean": 217328,
+  "mean": 223891,
   "p25": 108750,
   "p75": 300000,
   "min": 70000,
-  "max": 520000
+  "max": 670000
  },
  "listings": [
+  {
+   "pid": 457789846,
+   "title": "엘파마 벤토르 H2000 24단 하이브리드 자전거",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T00:41:07Z",
+   "url": "https://m.bunjang.co.kr/products/457789846",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464222739,
    "title": "[가격협의 가능] 루이가르노 화이트 하이브리드 자전거 (생활기스 소량, 상태 양호)",
@@ -31,17 +42,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T17:59:56Z",
    "url": "https://m.bunjang.co.kr/products/464222739",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464694588,
-   "title": "알톤 로드마스터 R30 하이브리드 자전거",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:00:56Z",
-   "url": "https://m.bunjang.co.kr/products/464694588",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -244,17 +244,6 @@
    "updated_at": "2026-12-08T13:42:52Z",
    "url": "https://m.bunjang.co.kr/products/458749929",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457789846,
-   "title": "엘파마 벤토르 H2000 24단 하이브리드 자전거",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T05:22:03Z",
-   "url": "https://m.bunjang.co.kr/products/457789846",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -643,7 +632,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-25T11:55:19Z",
    "url": "https://m.bunjang.co.kr/products/410250186",
-   "favorites": 18,
+   "favorites": 19,
    "tags": [
     "급처"
    ],
@@ -744,7 +733,7 @@
    "status": "SELLING",
    "updated_at": "2026-03-05T06:21:06Z",
    "url": "https://m.bunjang.co.kr/products/393274358",
-   "favorites": 25,
+   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
@@ -815,5 +804,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:31:21+09:00"
+ "collected_at": "2026-12-28T06:33:57+09:00"
 }

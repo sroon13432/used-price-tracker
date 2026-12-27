@@ -5,25 +5,25 @@
   "라이젠 7 5800X"
  ],
  "search_totals": {
-  "라이젠 5800X": 117,
-  "라이젠 7 5800X": 76
+  "라이젠 5800X": 119,
+  "라이젠 7 5800X": 75
  },
- "fetched": 193,
- "unique": 44,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 194,
+ "unique": 42,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 39,
+ "dropped": 36,
  "stats": {
-  "count": 5,
-  "median": 240000,
-  "mean": 262800,
-  "p25": 219000,
-  "p75": 340000,
-  "min": 219000,
-  "max": 340000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 224500,
+  "mean": 228167,
+  "p25": 198750,
+  "p75": 251250,
+  "min": 195000,
+  "max": 285000
  },
  "listings": [
   {
@@ -31,20 +31,31 @@
    "title": "라이젠 7 5800X CPU AMD",
    "price": 219000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T11:14:48Z",
+   "updated_at": "2026-12-27T09:45:03Z",
    "url": "https://m.bunjang.co.kr/products/464439771",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 461183215,
-   "title": "라이젠 5800x b550  컴퓨터 보드셋",
-   "price": 340000,
+   "pid": 464822923,
+   "title": "AMD 라이젠 5800X",
+   "price": 195000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T07:02:40Z",
-   "url": "https://m.bunjang.co.kr/products/461183215",
-   "favorites": 5,
+   "updated_at": "2026-12-27T05:44:36Z",
+   "url": "https://m.bunjang.co.kr/products/464822923",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464757993,
+   "title": "AMD 라이젠7 5800X CPU",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T01:43:21Z",
+   "url": "https://m.bunjang.co.kr/products/464757993",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:56:57+09:00"
+ "collected_at": "2026-12-28T06:04:34+09:00"
 }

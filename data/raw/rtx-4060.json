@@ -8,102 +8,47 @@
   "4060 8GB"
  ],
  "search_totals": {
-  "RTX 4060": 485,
+  "RTX 4060": 487,
   "RTX4060": 500,
-  "지포스 4060": 11,
-  "4060 그래픽카드": 22,
-  "4060 8GB": 23
+  "지포스 4060": 12,
+  "4060 그래픽카드": 20,
+  "4060 8GB": 22
  },
- "fetched": 296,
- "unique": 96,
- "kept": 14,
- "used_for_stats": 14,
+ "fetched": 294,
+ "unique": 93,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 82,
+ "dropped": 80,
  "stats": {
   "count": 12,
-  "count_before_iqr": 14,
+  "count_before_iqr": 13,
   "median": 475000,
-  "mean": 469628,
+  "mean": 468794,
   "p25": 435000,
   "p75": 500000,
   "min": 420000,
-  "max": 530000
+  "max": 520000
  },
  "listings": [
   {
-   "pid": 464640198,
-   "title": "ASUS RTX4060 8G",
-   "price": 420000,
+   "pid": 463638710,
+   "title": "컬러풀 RTX 4060 8G 그래픽카드",
+   "price": 475000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T12:07:55Z",
-   "url": "https://m.bunjang.co.kr/products/464640198",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464511546,
-   "title": "Asus DUAL 지포스 RTX 4060 O8G 8GB 판매합니다",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T05:09:27Z",
-   "url": "https://m.bunjang.co.kr/products/464511546",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464239405,
-   "title": "PNY RTX4060 8GB",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T05:37:57Z",
-   "url": "https://m.bunjang.co.kr/products/464239405",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464236394,
-   "title": "만리 rtx4060 판매",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T05:24:49Z",
-   "url": "https://m.bunjang.co.kr/products/464236394",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464221051,
-   "title": "ASUS DUAL GEFORCE RTX 4060 OC D6 8GB",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:09:03Z",
-   "url": "https://m.bunjang.co.kr/products/464221051",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464019402,
-   "title": "기가 RTX4060  팝니다",
-   "price": 480000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T07:36:47Z",
-   "url": "https://m.bunjang.co.kr/products/464019402",
-   "favorites": 1,
+   "updated_at": "2026-12-27T17:00:24Z",
+   "url": "https://m.bunjang.co.kr/products/463638710",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 463953541,
    "title": "보증o) 이엠텍 RTX 4060 8GB",
-   "price": 530000,
+   "price": 520000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T02:56:37Z",
+   "updated_at": "2026-12-27T09:16:55Z",
    "url": "https://m.bunjang.co.kr/products/463953541",
    "favorites": 1,
    "tags": [
@@ -116,9 +61,64 @@
    "title": "MSI 팰릿 RTX2080 ( RTX4060 급) 고성능 게이밍 그래픽카드 팝니다",
    "price": 240000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T01:28:10Z",
+   "updated_at": "2026-12-27T01:14:24Z",
    "url": "https://m.bunjang.co.kr/products/459182232",
-   "favorites": 16,
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464640198,
+   "title": "ASUS RTX4060 8G",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T12:07:55Z",
+   "url": "https://m.bunjang.co.kr/products/464640198",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464511546,
+   "title": "Asus DUAL 지포스 RTX 4060 O8G 8GB 판매합니다",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T05:09:27Z",
+   "url": "https://m.bunjang.co.kr/products/464511546",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464236394,
+   "title": "만리 rtx4060 판매",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T05:24:49Z",
+   "url": "https://m.bunjang.co.kr/products/464236394",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464221051,
+   "title": "ASUS DUAL GEFORCE RTX 4060 OC D6 8GB",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T04:09:03Z",
+   "url": "https://m.bunjang.co.kr/products/464221051",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464019402,
+   "title": "기가 RTX4060  팝니다",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T07:36:47Z",
+   "url": "https://m.bunjang.co.kr/products/464019402",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -129,18 +129,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T20:49:19Z",
    "url": "https://m.bunjang.co.kr/products/463907359",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463638710,
-   "title": "컬러풀 RTX 4060 8G 그래픽카드",
-   "price": 475000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T18:13:14Z",
-   "url": "https://m.bunjang.co.kr/products/463638710",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -189,5 +178,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:32:21+09:00"
+ "collected_at": "2026-12-28T05:40:07+09:00"
 }

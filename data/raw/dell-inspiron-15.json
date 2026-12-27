@@ -8,22 +8,33 @@
  },
  "fetched": 10,
  "unique": 10,
- "kept": 6,
- "used_for_stats": 6,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 3,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 340000,
-  "mean": 341667,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 300000,
+  "mean": 332857,
   "p25": 190000,
-  "p75": 447500,
-  "min": 190000,
+  "p75": 400000,
+  "min": 170000,
   "max": 590000
  },
  "listings": [
+  {
+   "pid": 464871465,
+   "title": "델 인스피론 15 7567 게이밍 노트북+쿨링받침대, 마우스, 마우스패드, 충전기",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T08:08:14Z",
+   "url": "https://m.bunjang.co.kr/products/464871465",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 429029601,
    "title": "델 노트북 실버 inspiron  5510 15인치 i5 11세대",
@@ -38,11 +49,11 @@
   {
    "pid": 463188327,
    "title": "델 inspiron 15 노트북",
-   "price": 190000,
+   "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-12-21T08:14:51Z",
    "url": "https://m.bunjang.co.kr/products/463188327",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -91,5 +102,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:56:57+09:00"
+ "collected_at": "2026-12-28T06:04:34+09:00"
 }

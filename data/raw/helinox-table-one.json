@@ -4,26 +4,37 @@
   "헬리녹스 테이블원"
  ],
  "search_totals": {
-  "헬리녹스 테이블원": 26
+  "헬리녹스 테이블원": 27
  },
- "fetched": 26,
- "unique": 26,
- "kept": 12,
- "used_for_stats": 11,
+ "fetched": 27,
+ "unique": 27,
+ "kept": 13,
+ "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 14,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 240000,
-  "mean": 236273,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 235000,
+  "mean": 233250,
   "p25": 200000,
-  "p75": 265000,
+  "p75": 261250,
   "min": 160000,
   "max": 324000
  },
  "listings": [
+  {
+   "pid": 464890433,
+   "title": "헬리녹스 테이블원 리얼트리",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:04:26Z",
+   "url": "https://m.bunjang.co.kr/products/464890433",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443667773,
    "title": "헬리녹스 테이블 원 하드탑 L 블랙아웃 에디션",
@@ -99,7 +110,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-08T12:49:57Z",
    "url": "https://m.bunjang.co.kr/products/446952369",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -159,5 +170,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:11:41+09:00"
+ "collected_at": "2026-12-28T06:19:15+09:00"
 }

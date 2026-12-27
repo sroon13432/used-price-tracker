@@ -1,16 +1,23 @@
 {
- "price": 58500,
- "product": "제일공업 조아스 1 낚시의자",
- "malls": 3,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "낚시 의자",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EB%82%9A%EC%8B%9C%20%EC%9D%98%EC%9E%90"
  ],
- "product_url": "https://mobile.enuri.com/catalog/117874494",
- "note": "이상치 13건 제외 일치 27건/중앙값 58,500원",
- "checked_at": "2026-12-27T07:49:05+09:00",
+ "product_url": null,
+ "note": "새제품 최저가가 중고 중앙값(60,000원)의 70% 미만 — 다른 모델·사이즈로 보고 제외 이상치 10건 제외 일치 25건/중앙값 28,000원",
+ "checked_at": "2026-12-28T07:59:21+09:00",
  "candidates": [
+  {
+   "name": "싸파 낚시의자 소",
+   "price": 5100,
+   "offers": 4,
+   "sku": "2238133",
+   "url": "https://mobile.enuri.com/catalog/2238133"
+  },
   {
    "name": "몽돌 조아캠프 초간편 낚시의자 L [블랙]",
    "price": 6160,
@@ -34,7 +41,7 @@
   },
   {
    "name": "바낙스 접이식 낚시의자 등쿠션 의자 (CH3100)",
-   "price": 9640,
+   "price": 9410,
    "offers": 1,
    "sku": "29065474",
    "url": "https://mobile.enuri.com/catalog/29065474"
@@ -87,13 +94,6 @@
    "offers": 2,
    "sku": "18311785",
    "url": "https://mobile.enuri.com/catalog/18311785"
-  },
-  {
-   "name": "프록스 낚시의자 초저면 좌식의자 높이 18cm 다크레드 PX7882DR",
-   "price": 28000,
-   "offers": 1,
-   "sku": "139527816",
-   "url": "https://mobile.enuri.com/catalog/139527816"
   }
  ]
 }

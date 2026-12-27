@@ -18,11 +18,11 @@
  "stats": {
   "count": 13,
   "count_before_iqr": 13,
-  "median": 150000,
-  "mean": 168231,
+  "median": 139000,
+  "mean": 167692,
   "p25": 115000,
   "p75": 225500,
-  "min": 95000,
+  "min": 100000,
   "max": 308000
  },
  "listings": [
@@ -31,9 +31,31 @@
    "title": "라이젠 7600x cpu",
    "price": 105000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T13:02:11Z",
+   "updated_at": "2026-12-27T11:22:21Z",
    "url": "https://m.bunjang.co.kr/products/452820440",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463953043,
+   "title": "AMD 라이젠 5 7600X",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T05:49:37Z",
+   "url": "https://m.bunjang.co.kr/products/463953043",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462534910,
+   "title": "AMD Ryzen 5 7600X 게이밍용",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T00:37:28Z",
+   "url": "https://m.bunjang.co.kr/products/462534910",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -60,31 +82,9 @@
    "condition": "중고"
   },
   {
-   "pid": 462534910,
-   "title": "AMD Ryzen 5 7600X 게이밍용",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T17:21:16Z",
-   "url": "https://m.bunjang.co.kr/products/462534910",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463953043,
-   "title": "AMD 라이젠 5 7600X",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T09:36:41Z",
-   "url": "https://m.bunjang.co.kr/products/463953043",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459216417,
    "title": "AMD 라이젠 5 7600X CPU 팝니다",
-   "price": 103000,
+   "price": 102000,
    "status": "SELLING",
    "updated_at": "2026-12-10T06:40:26Z",
    "url": "https://m.bunjang.co.kr/products/459216417",
@@ -170,5 +170,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:56:57+09:00"
+ "collected_at": "2026-12-28T06:04:34+09:00"
 }

@@ -4,22 +4,37 @@
   "샤오미 선풍기"
  ],
  "search_totals": {
-  "샤오미 선풍기": 16
+  "샤오미 선풍기": 17
  },
- "fetched": 16,
- "unique": 16,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 17,
+ "unique": 17,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 16,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 60000,
+  "mean": 60000,
+  "p25": 60000,
+  "p75": 60000,
+  "min": 60000,
+  "max": 60000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-27T06:06:46+09:00"
+ "listings": [
+  {
+   "pid": 464742545,
+   "title": "샤오미 스마트 무선 선풍기 2 프로",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T00:14:57Z",
+   "url": "https://m.bunjang.co.kr/products/464742545",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-28T06:14:22+09:00"
 }

@@ -1,19 +1,19 @@
 {
- "price": 1058000,
- "product": "MCM 백팩 SS25 MMKCSVE02CO001",
- "malls": 6,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "MCM 백팩",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=MCM%20%EB%B0%B1%ED%8C%A9"
  ],
- "product_url": "https://mobile.enuri.com/catalog/133033383",
- "note": "이상치 5건 제외 일치 36건/중앙값 1,408,605원",
- "checked_at": "2026-12-27T07:24:30+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 36건/중앙값 1,476,235원",
+ "checked_at": "2026-12-28T07:29:51+09:00",
  "candidates": [
   {
    "name": "MCM 모노그램 프린트 레더 2D Stark 비세토스 백팩 참 MXZGATA19PZ001",
-   "price": 187030,
+   "price": 209600,
    "offers": 3,
    "sku": "149860829",
    "url": "https://mobile.enuri.com/catalog/149860829"
@@ -75,6 +75,13 @@
    "url": "https://mobile.enuri.com/catalog/114667513"
   },
   {
+   "name": "MCM 엠시엠 백팩 MMKGSVE02 CO Brandy",
+   "price": 1179100,
+   "offers": 4,
+   "sku": "141527258",
+   "url": "https://mobile.enuri.com/catalog/141527258"
+  },
+  {
    "name": "MCM 여성 백팩 MMKEAVE17PZ001",
    "price": 1184930,
    "offers": 2,
@@ -87,13 +94,6 @@
    "offers": 3,
    "sku": "106531363",
    "url": "https://mobile.enuri.com/catalog/106531363"
-  },
-  {
-   "name": "MCM 엠시엠 백팩 MMKGSVE03 CO COGNAC",
-   "price": 1197320,
-   "offers": 2,
-   "sku": "147468194",
-   "url": "https://mobile.enuri.com/catalog/147468194"
   }
  ]
 }

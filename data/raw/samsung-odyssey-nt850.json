@@ -5,31 +5,42 @@
   "삼성 오디세이 NT850XHC"
  ],
  "search_totals": {
-  "오디세이 NT850": 10,
+  "오디세이 NT850": 11,
   "삼성 오디세이 NT850XHC": 0
  },
- "fetched": 10,
- "unique": 10,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 11,
+ "unique": 11,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
-  "median": 602500,
-  "mean": 619167,
-  "p25": 600000,
-  "p75": 652500,
-  "min": 600000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 600000,
+  "mean": 588125,
+  "p25": 523750,
+  "p75": 637500,
+  "min": 500000,
   "max": 660000
  },
  "listings": [
   {
+   "pid": 464899263,
+   "title": "삼성오디세이 NT850XBX-GD7AH",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:31:41Z",
+   "url": "https://m.bunjang.co.kr/products/464899263",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 463370943,
    "title": "i7 9세대 GTX1650 삼성 오디세이 게이밍 노트북 NT850XBW B",
-   "price": 605000,
+   "price": 595000,
    "status": "SELLING",
    "updated_at": "2026-12-22T01:14:13Z",
    "url": "https://m.bunjang.co.kr/products/463370943",
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T13:39:46Z",
    "url": "https://m.bunjang.co.kr/products/459963482",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +99,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-18T23:32:06Z",
    "url": "https://m.bunjang.co.kr/products/403207715",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +115,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:56:57+09:00"
+ "collected_at": "2026-12-28T06:04:34+09:00"
 }

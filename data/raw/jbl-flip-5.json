@@ -5,27 +5,49 @@
   "JBL 플립 5"
  ],
  "search_totals": {
-  "JBL 플립5": 17,
-  "JBL 플립 5": 16
+  "JBL 플립5": 18,
+  "JBL 플립 5": 17
  },
- "fetched": 33,
- "unique": 17,
- "kept": 12,
- "used_for_stats": 11,
+ "fetched": 35,
+ "unique": 18,
+ "kept": 13,
+ "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 79000,
-  "mean": 78091,
-  "p25": 50000,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 77000,
+  "mean": 77000,
+  "p25": 52500,
   "p75": 90000,
   "min": 50000,
   "max": 120000
  },
  "listings": [
+  {
+   "pid": 465030128,
+   "title": "JBL 플립5 블루투스 스피커 민트색",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T18:28:15Z",
+   "url": "https://m.bunjang.co.kr/products/465030128",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442361950,
+   "title": "JBL 플립5 블루투스 스피커",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T03:40:58Z",
+   "url": "https://m.bunjang.co.kr/products/442361950",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464625287,
    "title": "JBL FLIP5 블랙 팝니다",
@@ -70,17 +92,6 @@
    "tags": [
     "박스있음"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 442361950,
-   "title": "JBL 플립5 블루투스 스피커",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-09T11:32:41Z",
-   "url": "https://m.bunjang.co.kr/products/442361950",
-   "favorites": 1,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -166,5 +177,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:01:51+09:00"
+ "collected_at": "2026-12-28T06:09:28+09:00"
 }

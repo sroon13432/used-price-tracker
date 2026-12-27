@@ -6,34 +6,45 @@
   "35.4 시그마"
  ],
  "search_totals": {
-  "시그마 35mm 1.4": 19,
-  "Sigma 35mm F1.4": 14,
-  "35.4 시그마": 25
+  "시그마 35mm 1.4": 20,
+  "Sigma 35mm F1.4": 15,
+  "35.4 시그마": 26
  },
- "fetched": 58,
- "unique": 25,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 61,
+ "unique": 26,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 20,
  "stats": {
-  "count": 5,
-  "median": 700000,
-  "mean": 680800,
-  "p25": 500000,
-  "p75": 887000,
-  "min": 500000,
-  "max": 887000,
-  "small_sample": true
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 608500,
+  "mean": 634000,
+  "p25": 475000,
+  "p75": 821750,
+  "min": 400000,
+  "max": 887000
  },
  "listings": [
+  {
+   "pid": 464926626,
+   "title": "케논 eos6d, 시그마35mm f1.4 dg",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:02:32Z",
+   "url": "https://m.bunjang.co.kr/products/464926626",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 431161740,
    "title": "시그마 A 35mm 1:1.4 DG ART 렌즈 (EF용) + 필터 세트",
    "price": 500000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T01:48:53Z",
+   "updated_at": "2026-12-27T03:15:07Z",
    "url": "https://m.bunjang.co.kr/products/431161740",
    "favorites": 3,
    "tags": [],
@@ -86,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:42:12+09:00"
+ "collected_at": "2026-12-28T05:49:54+09:00"
 }

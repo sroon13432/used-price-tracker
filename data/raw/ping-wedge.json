@@ -8,20 +8,20 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 93,
- "used_for_stats": 88,
+ "kept": 94,
+ "used_for_stats": 89,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 27,
+ "dropped": 26,
  "stats": {
-  "count": 84,
-  "count_before_iqr": 88,
-  "median": 80000,
-  "mean": 87625,
+  "count": 86,
+  "count_before_iqr": 89,
+  "median": 81500,
+  "mean": 89110,
   "p25": 70000,
-  "p75": 100000,
+  "p75": 105000,
   "min": 40000,
-  "max": 165000
+  "max": 170000
  },
  "listings": [
   {
@@ -1047,6 +1047,17 @@
    "condition": "중고"
   },
   {
+   "pid": 390581214,
+   "title": "핑 S159 남성50도웨지 WEDGE플렉스 정품 E508062",
+   "price": 133000,
+   "status": "SELLING",
+   "updated_at": "2026-02-21T04:58:55Z",
+   "url": "https://m.bunjang.co.kr/products/390581214",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 389403621,
    "title": "PING 핑 글라이드4.0 58도 S200 중고 웨지 M26020813",
    "price": 170000,
@@ -1058,5 +1069,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:36:15+09:00"
+ "collected_at": "2026-12-28T06:38:50+09:00"
 }

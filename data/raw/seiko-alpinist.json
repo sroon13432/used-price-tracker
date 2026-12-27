@@ -4,36 +4,49 @@
   "세이코 알피니스트"
  ],
  "search_totals": {
-  "세이코 알피니스트": 31
+  "세이코 알피니스트": 30
  },
- "fetched": 31,
- "unique": 31,
- "kept": 11,
+ "fetched": 30,
+ "unique": 30,
+ "kept": 12,
  "used_for_stats": 11,
- "excluded_new": 0,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 18,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 950000,
-  "mean": 861256,
+  "mean": 835455,
   "p25": 600000,
-  "p75": 1063820,
-  "min": 350000,
+  "p75": 980000,
+  "min": 300000,
   "max": 1200000
  },
  "listings": [
   {
-   "pid": 462176115,
-   "title": "세이코 알피니스트 SPB507",
-   "price": 1063820,
+   "pid": 464898270,
+   "title": "세이코 프로스펙스 알피니스트 SPB209(엉클 스트랩포함)",
+   "price": 850000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T03:00:28Z",
-   "url": "https://m.bunjang.co.kr/products/462176115",
+   "updated_at": "2026-12-27T09:28:42Z",
+   "url": "https://m.bunjang.co.kr/products/464898270",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 464830555,
+   "title": "(미개봉) 세이코 알피니스트 SPB507J1",
+   "price": 1180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T06:08:26Z",
+   "url": "https://m.bunjang.co.kr/products/464830555",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 455858462,
@@ -53,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T09:26:30Z",
    "url": "https://m.bunjang.co.kr/products/464296293",
-   "favorites": 14,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T02:25:18Z",
    "url": "https://m.bunjang.co.kr/products/464200014",
-   "favorites": 11,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -75,14 +88,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T21:38:59Z",
    "url": "https://m.bunjang.co.kr/products/464165477",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 463610968,
    "title": "세이코 알피니스트(mod) 오토매틱",
-   "price": 350000,
+   "price": 300000,
    "status": "SELLING",
    "updated_at": "2026-12-22T16:56:07Z",
    "url": "https://m.bunjang.co.kr/products/463610968",
@@ -97,18 +110,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T18:39:25Z",
    "url": "https://m.bunjang.co.kr/products/422559075",
-   "favorites": 73,
+   "favorites": 74,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 436539352,
    "title": "세이코 알피니스트 sarb017",
-   "price": 1000000,
+   "price": 980000,
    "status": "SELLING",
    "updated_at": "2026-11-15T14:25:59Z",
    "url": "https://m.bunjang.co.kr/products/436539352",
-   "favorites": 44,
+   "favorites": 43,
    "tags": [],
    "condition": "중고"
   },
@@ -146,5 +159,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:26:26+09:00"
+ "collected_at": "2026-12-28T06:33:57+09:00"
 }

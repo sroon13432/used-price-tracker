@@ -6,28 +6,39 @@
   "고3S"
  ],
  "search_totals": {
-  "인스타360 GO 3S": 37,
-  "Insta360 GO 3S": 37,
-  "고3S": 20650
+  "인스타360 GO 3S": 36,
+  "Insta360 GO 3S": 36,
+  "고3S": 20613
  },
- "fetched": 194,
- "unique": 153,
- "kept": 12,
- "used_for_stats": 10,
+ "fetched": 192,
+ "unique": 152,
+ "kept": 13,
+ "used_for_stats": 11,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 141,
+ "dropped": 139,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 405000,
-  "mean": 437000,
-  "p25": 337500,
-  "p75": 562500,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 380000,
+  "mean": 421818,
+  "p25": 300000,
+  "p75": 550000,
   "min": 280000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 464728737,
+   "title": "인스타 360 go3s",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T21:45:13Z",
+   "url": "https://m.bunjang.co.kr/products/464728737",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464505099,
    "title": "인스타360 go3s 128gb 풀박",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T04:55:34Z",
    "url": "https://m.bunjang.co.kr/products/464505099",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [
     "풀박스"
    ],
@@ -66,7 +77,7 @@
   {
    "pid": 462555693,
    "title": "인스타360 GO 3S 128GB",
-   "price": 350000,
+   "price": 300000,
    "status": "SELLING",
    "updated_at": "2026-12-19T11:33:58Z",
    "url": "https://m.bunjang.co.kr/products/462555693",
@@ -167,5 +178,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:42:12+09:00"
+ "collected_at": "2026-12-28T05:49:54+09:00"
 }

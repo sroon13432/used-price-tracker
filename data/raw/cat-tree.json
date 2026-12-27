@@ -6,24 +6,35 @@
  "search_totals": {
   "캣타워": 201
  },
- "fetched": 107,
- "unique": 107,
- "kept": 27,
- "used_for_stats": 23,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 35,
+ "used_for_stats": 31,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 80,
+ "dropped": 85,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
-  "median": 80000,
-  "mean": 130304,
-  "p25": 60000,
-  "p75": 220000,
+  "count": 31,
+  "count_before_iqr": 31,
+  "median": 68000,
+  "mean": 119677,
+  "p25": 59000,
+  "p75": 200000,
   "min": 40000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 206123537,
+   "title": "고양이를 위한 최고의 캣타워 선물",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T00:25:19Z",
+   "url": "https://m.bunjang.co.kr/products/206123537",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464462220,
    "title": "캣타워",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T02:40:29Z",
    "url": "https://m.bunjang.co.kr/products/464462220",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T05:45:42Z",
    "url": "https://m.bunjang.co.kr/products/462362979",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -93,6 +104,17 @@
    "condition": "중고"
   },
   {
+   "pid": 319776074,
+   "title": "소니엔젤 캣 스크래쳐+미니캣타워 세트 (하늘-인형포함X)",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T03:15:39Z",
+   "url": "https://m.bunjang.co.kr/products/319776074",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 460612259,
    "title": "누키스트 원목 캣타워 M",
    "price": 250000,
@@ -104,12 +126,78 @@
    "condition": "중고"
   },
   {
+   "pid": 319775101,
+   "title": "소니엔젤 캣 스크래쳐+미니캣타워 세트 (노랑-인형포함X)",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T20:05:59Z",
+   "url": "https://m.bunjang.co.kr/products/319775101",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319773938,
+   "title": "소니엔젤 캣 스크래쳐+미니캣타워 세트 (초록-인형포함X)",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T20:05:44Z",
+   "url": "https://m.bunjang.co.kr/products/319773938",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319773628,
+   "title": "소니엔젤 캣 스크래쳐+미니캣타워 세트 (보라-인형포함X)",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T04:09:18Z",
+   "url": "https://m.bunjang.co.kr/products/319773628",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319773368,
+   "title": "소니엔젤 캣 스크래쳐+미니캣타워 세트 (골드-인형포함X)",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T04:09:14Z",
+   "url": "https://m.bunjang.co.kr/products/319773368",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319773143,
+   "title": "소니엔젤 캣 스크래쳐+미니캣타워 세트 (초코-인형포함X)",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T04:09:10Z",
+   "url": "https://m.bunjang.co.kr/products/319773143",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 319772716,
    "title": "소니엔젤 캣 스크래쳐+미니캣타워 세트 (실버-인형포함X)",
    "price": 59000,
    "status": "SELLING",
    "updated_at": "2026-12-13T04:09:06Z",
    "url": "https://m.bunjang.co.kr/products/319772716",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319772317,
+   "title": "소니엔젤 캣 스크래쳐+미니캣타워 세트 (백색-인형포함X)",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-13T04:09:02Z",
+   "url": "https://m.bunjang.co.kr/products/319772317",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -332,5 +420,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:16:36+09:00"
+ "collected_at": "2026-12-28T06:24:09+09:00"
 }

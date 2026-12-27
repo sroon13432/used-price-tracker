@@ -5,21 +5,21 @@
   "복싱 샌드백"
  ],
  "search_totals": {
-  "샌드백": 115,
-  "복싱 샌드백": 39
+  "샌드백": 117,
+  "복싱 샌드백": 40
  },
- "fetched": 154,
- "unique": 113,
- "kept": 52,
- "used_for_stats": 52,
+ "fetched": 157,
+ "unique": 115,
+ "kept": 54,
+ "used_for_stats": 54,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 61,
  "stats": {
-  "count": 46,
-  "count_before_iqr": 52,
+  "count": 48,
+  "count_before_iqr": 54,
   "median": 50000,
-  "mean": 59630,
+  "mean": 60479,
   "p25": 45000,
   "p75": 70000,
   "min": 40000,
@@ -27,13 +27,46 @@
  },
  "listings": [
   {
+   "pid": 465031710,
+   "title": "링 사이드 샌드백 3개",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T19:04:02Z",
+   "url": "https://m.bunjang.co.kr/products/465031710",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459174728,
+   "title": "이주미 문달 에코백 샌드백",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T05:35:33Z",
+   "url": "https://m.bunjang.co.kr/products/459174728",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464788299,
+   "title": "FITVEN 스탠딩 샌드백 및 복싱 글러브 세트",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T03:42:58Z",
+   "url": "https://m.bunjang.co.kr/products/464788299",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464249906,
    "title": "링사이드 샌드백 3개, 스파트샌드백1개, 거치대",
    "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-25T06:24:11Z",
    "url": "https://m.bunjang.co.kr/products/464249906",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +78,6 @@
    "updated_at": "2026-12-24T14:51:49Z",
    "url": "https://m.bunjang.co.kr/products/456304151",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459174728,
-   "title": "이주미 문달 에코백 샌드백",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T08:52:10Z",
-   "url": "https://m.bunjang.co.kr/products/459174728",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -396,7 +418,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-10T11:01:05Z",
    "url": "https://m.bunjang.co.kr/products/423787858",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -601,5 +623,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:31:21+09:00"
+ "collected_at": "2026-12-28T06:33:57+09:00"
 }

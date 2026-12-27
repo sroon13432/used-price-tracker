@@ -4,32 +4,54 @@
   "삼성 비스포크 냉장고"
  ],
  "search_totals": {
-  "삼성 비스포크 냉장고": 100
+  "삼성 비스포크 냉장고": 102
  },
- "fetched": 100,
- "unique": 100,
- "kept": 55,
- "used_for_stats": 50,
+ "fetched": 102,
+ "unique": 102,
+ "kept": 56,
+ "used_for_stats": 51,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 45,
+ "dropped": 46,
  "stats": {
-  "count": 50,
-  "count_before_iqr": 50,
-  "median": 1075000,
-  "mean": 1053900,
+  "count": 51,
+  "count_before_iqr": 51,
+  "median": 1050000,
+  "mean": 1044804,
   "p25": 800000,
-  "p75": 1256250,
+  "p75": 1245000,
   "min": 300000,
   "max": 1800000
  },
  "listings": [
   {
+   "pid": 464861691,
+   "title": "삼성 중고 비스포크 양문형 냉장고 800 리터대 1등급 메탈쿨링 T9000 인버터 컴프레서 4문형 [품번03]",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T07:40:43Z",
+   "url": "https://m.bunjang.co.kr/products/464861691",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455496338,
+   "title": "삼성 비스포크 871리터 4도어 양문형냉장고",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T06:07:50Z",
+   "url": "https://m.bunjang.co.kr/products/455496338",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 463174658,
    "title": "삼성 비스포크 240 L 리터 변온 냉장고 (김치, 냉장, 냉동) 1도어 판매합니다.",
-   "price": 380000,
+   "price": 370000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T06:33:45Z",
+   "updated_at": "2026-12-27T04:26:43Z",
    "url": "https://m.bunjang.co.kr/products/463174658",
    "favorites": 2,
    "tags": [],
@@ -42,17 +64,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T14:20:26Z",
    "url": "https://m.bunjang.co.kr/products/459508150",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455496338,
-   "title": "삼성 비스포크 871리터 4도어 양문형냉장고",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T05:42:02Z",
-   "url": "https://m.bunjang.co.kr/products/455496338",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -640,5 +651,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:06:46+09:00"
+ "collected_at": "2026-12-28T06:14:22+09:00"
 }

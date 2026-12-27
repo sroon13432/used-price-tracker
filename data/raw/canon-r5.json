@@ -6,32 +6,43 @@
   "R5 바디"
  ],
  "search_totals": {
-  "캐논 R5": 923,
-  "EOS R5": 359,
-  "R5 바디": 226
+  "캐논 R5": 929,
+  "EOS R5": 360,
+  "R5 바디": 222
  },
  "fetched": 360,
- "unique": 268,
- "kept": 17,
- "used_for_stats": 17,
+ "unique": 265,
+ "kept": 16,
+ "used_for_stats": 16,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 251,
+ "dropped": 249,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
-  "median": 2460000,
-  "mean": 2475882,
-  "p25": 2265000,
-  "p75": 2715000,
+  "count": 16,
+  "count_before_iqr": 16,
+  "median": 2455000,
+  "mean": 2477500,
+  "p25": 2257500,
+  "p75": 2722500,
   "min": 1870000,
   "max": 2900000
  },
  "listings": [
   {
+   "pid": 455482773,
+   "title": "캐논 EOS R5 바디",
+   "price": 2460000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T17:13:04Z",
+   "url": "https://m.bunjang.co.kr/products/455482773",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464721698,
    "title": "캐논 EOS R5",
-   "price": 2500000,
+   "price": 2450000,
    "status": "SELLING",
    "updated_at": "2026-12-26T18:34:59Z",
    "url": "https://m.bunjang.co.kr/products/464721698",
@@ -40,20 +51,9 @@
    "condition": "중고"
   },
   {
-   "pid": 455482773,
-   "title": "캐논 EOS R5 바디",
-   "price": 2460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:26:57Z",
-   "url": "https://m.bunjang.co.kr/products/455482773",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 451895133,
    "title": "소니 A7R5 바디",
-   "price": 2900000,
+   "price": 2800000,
    "status": "SELLING",
    "updated_at": "2026-12-26T09:14:33Z",
    "url": "https://m.bunjang.co.kr/products/451895133",
@@ -116,17 +116,6 @@
    "updated_at": "2026-12-16T19:01:12Z",
    "url": "https://m.bunjang.co.kr/products/458234770",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442690527,
-   "title": "캐논r5",
-   "price": 2300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-08T07:57:55Z",
-   "url": "https://m.bunjang.co.kr/products/442690527",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -229,5 +218,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:37:17+09:00"
+ "collected_at": "2026-12-28T05:45:00+09:00"
 }

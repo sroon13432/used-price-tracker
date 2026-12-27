@@ -8,16 +8,16 @@
  },
  "fetched": 79,
  "unique": 77,
- "kept": 30,
- "used_for_stats": 21,
+ "kept": 31,
+ "used_for_stats": 22,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 47,
+ "dropped": 46,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 21,
-  "median": 71500,
-  "mean": 65810,
+  "count": 22,
+  "count_before_iqr": 22,
+  "median": 70750,
+  "mean": 65000,
   "p25": 47000,
   "p75": 80000,
   "min": 40000,
@@ -25,11 +25,22 @@
  },
  "listings": [
   {
+   "pid": 464944112,
+   "title": "로지텍 G304 저소음 마우스 블랙",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:55:01Z",
+   "url": "https://m.bunjang.co.kr/products/464944112",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464462250,
    "title": "로지텍 G304X 무선 마우스 블랙 핫스왑 저소음 무소음",
    "price": 71500,
    "status": "SELLING",
-   "updated_at": "2026-12-26T14:02:54Z",
+   "updated_at": "2026-12-27T01:26:22Z",
    "url": "https://m.bunjang.co.kr/products/464462250",
    "favorites": 0,
    "tags": [],
@@ -97,7 +108,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T01:37:30Z",
    "url": "https://m.bunjang.co.kr/products/457202597",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -154,7 +165,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-23T08:13:02Z",
    "url": "https://m.bunjang.co.kr/products/438662305",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -376,5 +387,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:56:57+09:00"
+ "collected_at": "2026-12-28T06:04:34+09:00"
 }

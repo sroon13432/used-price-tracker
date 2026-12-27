@@ -4,22 +4,22 @@
   "제스파 안마의자"
  ],
  "search_totals": {
-  "제스파 안마의자": 17
+  "제스파 안마의자": 20
  },
- "fetched": 17,
- "unique": 17,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 20,
+ "unique": 20,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 7,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 725000,
-  "mean": 777400,
-  "p25": 327250,
-  "p75": 1226250,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 650000,
+  "mean": 740308,
+  "p25": 405000,
+  "p75": 1075000,
   "min": 180000,
   "max": 1500000
  },
@@ -36,6 +36,17 @@
    "condition": "중고"
   },
   {
+   "pid": 461822842,
+   "title": "코지마 전신 안마의자(이전설치포함)상태좋음",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T09:13:03Z",
+   "url": "https://m.bunjang.co.kr/products/461822842",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461645641,
    "title": "제스파 안마의자 마사지시트 블랙 급처",
    "price": 229000,
@@ -46,6 +57,28 @@
    "tags": [
     "급처"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456795070,
+   "title": "교원 웰스 안마의자(이전설치포함)상태좋음",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T18:04:43Z",
+   "url": "https://m.bunjang.co.kr/products/456795070",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456794970,
+   "title": "웰모아 쏠플러스 안마의자(이전설치포함)상태좋음",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T18:02:58Z",
+   "url": "https://m.bunjang.co.kr/products/456794970",
+   "favorites": 1,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -137,5 +170,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:06:46+09:00"
+ "collected_at": "2026-12-28T06:14:22+09:00"
 }

@@ -5,27 +5,60 @@
   "라이젠 5600X"
  ],
  "search_totals": {
-  "5600X": 125,
-  "라이젠 5600X": 57
+  "5600X": 128,
+  "라이젠 5600X": 58
  },
- "fetched": 177,
- "unique": 123,
- "kept": 14,
- "used_for_stats": 11,
+ "fetched": 178,
+ "unique": 125,
+ "kept": 15,
+ "used_for_stats": 12,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 109,
+ "dropped": 110,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 150000,
-  "mean": 146628,
-  "p25": 130000,
-  "p75": 165000,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 162500,
+  "mean": 178992,
+  "p25": 145977,
+  "p75": 217500,
   "min": 96000,
-  "max": 180000
+  "max": 300000
  },
  "listings": [
+  {
+   "pid": 464861894,
+   "title": "AMD 5600X / 삼성 DDR4 16G / MSI A520M A PRO",
+   "price": 285000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T07:41:24Z",
+   "url": "https://m.bunjang.co.kr/products/464861894",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464732434,
+   "title": "ASUS ROG 게이밍 반본체 5600x",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T06:42:27Z",
+   "url": "https://m.bunjang.co.kr/products/464732434",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464799173,
+   "title": "5600x x470보드",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T04:22:29Z",
+   "url": "https://m.bunjang.co.kr/products/464799173",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447249353,
    "title": "AMD RYZEN 5 5600X / AM4 CPU / 6코어 12쓰레드 / 게이밍용 / OCCT 과부하 통과!",
@@ -44,21 +77,8 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T09:08:18Z",
    "url": "https://m.bunjang.co.kr/products/431510482",
-   "favorites": 14,
+   "favorites": 15,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463246612,
-   "title": "asus rx5600xt 그래픽카드 급처",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:34:53Z",
-   "url": "https://m.bunjang.co.kr/products/463246612",
-   "favorites": 10,
-   "tags": [
-    "급처"
-   ],
    "condition": "중고"
   },
   {
@@ -68,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T14:09:57Z",
    "url": "https://m.bunjang.co.kr/products/445820240",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [
     "미개봉/새것"
    ],
@@ -92,22 +112,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T11:56:26Z",
    "url": "https://m.bunjang.co.kr/products/459592171",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459216373,
-   "title": "AMD 라이젠5 5600XT CPU",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T06:40:13Z",
-   "url": "https://m.bunjang.co.kr/products/459216373",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 456231720,
@@ -189,5 +198,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:42:12+09:00"
+ "collected_at": "2026-12-28T05:49:54+09:00"
 }

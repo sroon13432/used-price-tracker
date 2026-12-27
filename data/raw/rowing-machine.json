@@ -4,37 +4,26 @@
   "로잉머신"
  ],
  "search_totals": {
-  "로잉머신": 101
+  "로잉머신": 100
  },
- "fetched": 101,
- "unique": 101,
- "kept": 47,
- "used_for_stats": 44,
- "excluded_new": 3,
+ "fetched": 100,
+ "unique": 100,
+ "kept": 45,
+ "used_for_stats": 43,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 54,
+ "dropped": 55,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 44,
-  "median": 386400,
-  "mean": 504343,
+  "count": 43,
+  "count_before_iqr": 43,
+  "median": 400000,
+  "mean": 512816,
   "p25": 200000,
-  "p75": 780000,
+  "p75": 790000,
   "min": 120000,
   "max": 1360000
  },
  "listings": [
-  {
-   "pid": 464661856,
-   "title": "스포틀러 로잉머신",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:15:38Z",
-   "url": "https://m.bunjang.co.kr/products/464661856",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 383632294,
    "title": "캐틀러 코치2 로잉머신",
@@ -78,20 +67,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 463179204,
-   "title": "[급매] 어썰트 바이크 / 로잉머신 / 스키에르그 신품급 컨디션 파격 할인 판매",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T09:16:01Z",
-   "url": "https://m.bunjang.co.kr/products/463179204",
-   "favorites": 3,
-   "tags": [
-    "급처",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 179818713,
@@ -434,7 +409,7 @@
    "status": "SELLING",
    "updated_at": "2026-05-15T04:18:11Z",
    "url": "https://m.bunjang.co.kr/products/408163409",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -445,7 +420,7 @@
    "status": "SELLING",
    "updated_at": "2026-04-21T03:24:45Z",
    "url": "https://m.bunjang.co.kr/products/402198298",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -549,5 +524,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:16:36+09:00"
+ "collected_at": "2026-12-28T06:19:15+09:00"
 }

@@ -4,26 +4,61 @@
   "다이치 카시트"
  ],
  "search_totals": {
-  "다이치 카시트": 32
+  "다이치 카시트": 35
  },
- "fetched": 32,
- "unique": 32,
- "kept": 9,
- "used_for_stats": 7,
- "excluded_new": 2,
+ "fetched": 35,
+ "unique": 35,
+ "kept": 12,
+ "used_for_stats": 8,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 23,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 160000,
-  "mean": 186857,
-  "p25": 95000,
-  "p75": 250000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 150000,
+  "mean": 179250,
+  "p25": 102750,
+  "p75": 237500,
   "min": 80000,
   "max": 383000
  },
  "listings": [
+  {
+   "pid": 465016646,
+   "title": "다이치 브이가드 시즌2 프리미엄 카시트 베이지",
+   "price": 126000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:58:27Z",
+   "url": "https://m.bunjang.co.kr/products/465016646",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464940500,
+   "title": "[새상품] 다이치 핸디 바구니 카시트 + 유트러스 뒤보기 거울",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:44:18Z",
+   "url": "https://m.bunjang.co.kr/products/464940500",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 350947860,
+   "title": "다이치 퍼스트 세븐 카시트",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T03:20:07Z",
+   "url": "https://m.bunjang.co.kr/products/350947860",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464575770,
    "title": "[미개봉 새상품] 다이치 트웰브 360 아이(360 i) 회전형 카시트 블랙",
@@ -38,26 +73,28 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 350947860,
-   "title": "다이치 퍼스트 세븐 카시트",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T22:34:21Z",
-   "url": "https://m.bunjang.co.kr/products/350947860",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459012418,
    "title": "다이치 블리바 바구니 카시트",
    "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-23T12:01:48Z",
    "url": "https://m.bunjang.co.kr/products/459012418",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 462313542,
+   "title": "카시트 다이치 트웰브 360 아이 블랙 미개봉신품",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-18T17:00:23Z",
+   "url": "https://m.bunjang.co.kr/products/462313542",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 432465542,
@@ -128,5 +165,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:16:36+09:00"
+ "collected_at": "2026-12-28T06:24:09+09:00"
 }

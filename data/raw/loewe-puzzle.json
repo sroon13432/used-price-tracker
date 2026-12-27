@@ -9,21 +9,32 @@
  "fetched": 51,
  "unique": 51,
  "kept": 15,
- "used_for_stats": 10,
- "excluded_new": 5,
+ "used_for_stats": 11,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 36,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 1600000,
-  "mean": 1594100,
-  "p25": 890750,
-  "p75": 2150000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 1500000,
+  "mean": 1585545,
+  "p25": 931000,
+  "p75": 2050000,
   "min": 740000,
   "max": 2500000
  },
  "listings": [
+  {
+   "pid": 464890553,
+   "title": "로에베 퍼즐 토트 미니 샌드",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:04:46Z",
+   "url": "https://m.bunjang.co.kr/products/464890553",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 402424672,
    "title": "로에베 퍼즐 엑스트라 라지 백 블랙",
@@ -99,26 +110,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 443385263,
-   "title": "(새상품급)로에베 퍼즐백 스몰",
-   "price": 2500000,
-   "status": "SELLING",
-   "updated_at": "2026-10-26T11:50:47Z",
-   "url": "https://m.bunjang.co.kr/products/443385263",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 436615324,
    "title": "로에베 퍼즐백 스몰 블랙",
    "price": 2450000,
    "status": "SELLING",
    "updated_at": "2026-10-02T09:26:21Z",
    "url": "https://m.bunjang.co.kr/products/436615324",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -200,5 +198,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:26:26+09:00"
+ "collected_at": "2026-12-28T06:29:03+09:00"
 }

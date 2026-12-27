@@ -6,21 +6,21 @@
   "AM5 9700X"
  ],
  "search_totals": {
-  "9700X": 79,
+  "9700X": 81,
   "라이젠 9700X": 8,
   "AM5 9700X": 1
  },
- "fetched": 88,
- "unique": 78,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 90,
+ "unique": 80,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 75,
+ "dropped": 76,
  "stats": {
-  "count": 3,
-  "median": 360000,
-  "mean": 343333,
+  "count": 4,
+  "median": 307500,
+  "mean": 321250,
   "p25": 250000,
   "p75": 420000,
   "min": 250000,
@@ -29,13 +29,24 @@
  },
  "listings": [
   {
+   "pid": 464994365,
+   "title": "9700x 팝니다.",
+   "price": 255000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:23:25Z",
+   "url": "https://m.bunjang.co.kr/products/464994365",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464719148,
    "title": "AMD 라이젠 7 9700x (9600x 5800x3d 7800x3d 7500x3d)",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T17:49:05Z",
+   "updated_at": "2026-12-27T02:46:51Z",
    "url": "https://m.bunjang.co.kr/products/464719148",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-08T13:29:46Z",
    "url": "https://m.bunjang.co.kr/products/458744957",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -62,5 +73,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:32:21+09:00"
+ "collected_at": "2026-12-28T05:40:07+09:00"
 }

@@ -5,49 +5,27 @@
   "i5 10400F"
  ],
  "search_totals": {
-  "10400F": 647,
-  "i5 10400F": 357
+  "10400F": 658,
+  "i5 10400F": 365
  },
  "fetched": 240,
- "unique": 98,
- "kept": 7,
- "used_for_stats": 7,
+ "unique": 89,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 91,
+ "dropped": 84,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 5,
   "median": 130000,
-  "mean": 130000,
+  "mean": 137800,
   "p25": 90000,
-  "p75": 150000,
-  "min": 86000,
-  "max": 199000
+  "p75": 199000,
+  "min": 90000,
+  "max": 199000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 464593818,
-   "title": "i5-10400F",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:38:28Z",
-   "url": "https://m.bunjang.co.kr/products/464593818",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463318990,
-   "title": "i5 10400f b460m 보드셋",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T01:35:19Z",
-   "url": "https://m.bunjang.co.kr/products/463318990",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 463876121,
    "title": "i5 10400f",
@@ -104,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:42:12+09:00"
+ "collected_at": "2026-12-28T05:49:54+09:00"
 }

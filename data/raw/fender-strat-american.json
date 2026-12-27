@@ -20,20 +20,31 @@
  "stats": {
   "count": 6,
   "count_before_iqr": 6,
-  "median": 1475000,
-  "mean": 1480495,
+  "median": 1450000,
+  "mean": 1463828,
   "p25": 1324727,
-  "p75": 1650000,
+  "p75": 1612500,
   "min": 1150000,
   "max": 1800000
  },
  "listings": [
   {
+   "pid": 445997778,
+   "title": "fender stratocaster American Standard",
+   "price": 1150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T18:45:02Z",
+   "url": "https://m.bunjang.co.kr/products/445997778",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 463723531,
    "title": "FENDER American Performer Stratocaster HSS +바시너긱백",
-   "price": 1600000,
+   "price": 1500000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T08:28:53Z",
+   "updated_at": "2026-12-27T08:04:57Z",
    "url": "https://m.bunjang.co.kr/products/463723531",
    "favorites": 1,
    "tags": [],
@@ -62,17 +73,6 @@
    "condition": "중고"
   },
   {
-   "pid": 445997778,
-   "title": "fender stratocaster American Standard",
-   "price": 1150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T20:11:24Z",
-   "url": "https://m.bunjang.co.kr/products/445997778",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 225644380,
    "title": "fender stratocaster American Standard",
    "price": 1400000,
@@ -95,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:52:03+09:00"
+ "collected_at": "2026-12-28T05:59:41+09:00"
 }

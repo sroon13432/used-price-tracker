@@ -5,46 +5,518 @@
   "마크제이콥스 스냅샷"
  ],
  "search_totals": {
-  "마크제이콥스": 2762,
-  "마크제이콥스 스냅샷": 59
+  "마크제이콥스": 2759,
+  "마크제이콥스 스냅샷": 60
  },
- "fetched": 179,
- "unique": 177,
- "kept": 101,
- "used_for_stats": 94,
- "excluded_new": 7,
+ "fetched": 180,
+ "unique": 174,
+ "kept": 100,
+ "used_for_stats": 92,
+ "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 76,
+ "dropped": 74,
  "stats": {
-  "count": 84,
-  "count_before_iqr": 94,
+  "count": 85,
+  "count_before_iqr": 92,
   "median": 89000,
-  "mean": 91660,
-  "p25": 69925,
-  "p75": 108750,
+  "mean": 100284,
+  "p25": 68800,
+  "p75": 120000,
   "min": 40000,
-  "max": 190000
+  "max": 230000
  },
  "listings": [
   {
-   "pid": 118832608,
-   "title": "마크제이콥스 누벅슈즈 네이비 하이힐",
-   "price": 86000,
+   "pid": 438642756,
+   "title": "마크제이콥스 빈티지 가디건",
+   "price": 297870,
    "status": "SELLING",
-   "updated_at": "2026-12-26T20:24:32Z",
-   "url": "https://m.bunjang.co.kr/products/118832608",
+   "updated_at": "2026-12-27T17:39:58Z",
+   "url": "https://m.bunjang.co.kr/products/438642756",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438895714,
+   "title": "마크 제이콥스 부츠 37",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:54:55Z",
+   "url": "https://m.bunjang.co.kr/products/438895714",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319487720,
+   "title": "헤븐 바이 마크제이콥스 니트 스웨터 heaven",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:29:26Z",
+   "url": "https://m.bunjang.co.kr/products/319487720",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383105953,
+   "title": "마크 제이콥스 버킷백 카멜 색상 데려가주세요..!",
+   "price": 244000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:06:40Z",
+   "url": "https://m.bunjang.co.kr/products/383105953",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450355683,
+   "title": "미사용 새제품) 마크제이콥스 카메라백",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:00:12Z",
+   "url": "https://m.bunjang.co.kr/products/450355683",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 251044500,
+   "title": "마크 바이 마크제이콥스 벨트 털코트 롱코트 롱패딩",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:45:26Z",
+   "url": "https://m.bunjang.co.kr/products/251044500",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 294819345,
+   "title": "마크제이콥스화이트자켓",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:37:01Z",
+   "url": "https://m.bunjang.co.kr/products/294819345",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 409170908,
+   "title": "마크제이콥스 미니 쇼퍼 토트 클라렛 레드",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:23:24Z",
+   "url": "https://m.bunjang.co.kr/products/409170908",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 152817120,
+   "title": "마크제이콥스 백팩 판매합니다",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T14:09:57Z",
+   "url": "https://m.bunjang.co.kr/products/152817120",
+   "favorites": 23,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 390661938,
+   "title": "마크바이마크제이콥스 메탈 시계 풀박스",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:55:52Z",
+   "url": "https://m.bunjang.co.kr/products/390661938",
+   "favorites": 2,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 422319995,
+   "title": "정품마크제이콥스 백팩 네이비",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:38:17Z",
+   "url": "https://m.bunjang.co.kr/products/422319995",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431861513,
+   "title": "정품 마크 제이콥스 리틀 빅샷 사피아노 토드백",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T13:06:44Z",
+   "url": "https://m.bunjang.co.kr/products/431861513",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437070120,
+   "title": "마크제이콥스 더 버킷 백 블랙",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:34:49Z",
+   "url": "https://m.bunjang.co.kr/products/437070120",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 391569657,
+   "title": "마크 제이콥스 네이비 포켓 코트",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:11:27Z",
+   "url": "https://m.bunjang.co.kr/products/391569657",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 137004136,
+   "title": "정품] 마크 제이콥스 블레이져 정장자켓 48sz [M]",
+   "price": 155000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:09:56Z",
+   "url": "https://m.bunjang.co.kr/products/137004136",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429634747,
+   "title": "마크제이콥스 시계 MBM3243, 프린코 시계세트",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T11:17:54Z",
+   "url": "https://m.bunjang.co.kr/products/429634747",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 457930244,
-   "title": "마크 바이 마크제이콥스 핫핑크 목넥 버블 미니 원피스",
-   "price": 95000,
+   "pid": 419061602,
+   "title": "마크제이콥스 스트라이프 점프수트",
+   "price": 57000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T17:09:49Z",
-   "url": "https://m.bunjang.co.kr/products/457930244",
+   "updated_at": "2026-12-27T11:01:34Z",
+   "url": "https://m.bunjang.co.kr/products/419061602",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452924663,
+   "title": "마크제이콥스 스탐백 핑크베이지",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:33:14Z",
+   "url": "https://m.bunjang.co.kr/products/452924663",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418671952,
+   "title": "마크제이콥스 여성 아날로그 가죽 손목시계",
+   "price": 81000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:16:53Z",
+   "url": "https://m.bunjang.co.kr/products/418671952",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418675042,
+   "title": "마크제이콥스 여성 가죽 손목시계(브라운)",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:16:53Z",
+   "url": "https://m.bunjang.co.kr/products/418675042",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446405932,
+   "title": "마크제이콥스 스탠다드 서플라이 다운 패딩 자켓",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T10:02:04Z",
+   "url": "https://m.bunjang.co.kr/products/446405932",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 177839764,
+   "title": "마크제이콥스 블라우스",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:43:37Z",
+   "url": "https://m.bunjang.co.kr/products/177839764",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464897214,
+   "title": "마크 바이 마크제이콥스 레이스 블라우스",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:25:10Z",
+   "url": "https://m.bunjang.co.kr/products/464897214",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 357750070,
+   "title": "마크 제이콥스 치마 스커트 29 블랙 면 실크 혼방 포켓 스터드 끈 주름",
+   "price": 66000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T08:52:53Z",
+   "url": "https://m.bunjang.co.kr/products/357750070",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 341364276,
+   "title": "마크제이콥스 스투시 40주년 콜라보 M",
+   "price": 67600,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T08:27:05Z",
+   "url": "https://m.bunjang.co.kr/products/341364276",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464878216,
+   "title": "마크 제이콥스 그레이 울 자켓",
+   "price": 41000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T08:26:29Z",
+   "url": "https://m.bunjang.co.kr/products/464878216",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457033157,
+   "title": "헤븐 바이 마크 제이콥스 프렌드쉽 네클리스 세트 실버",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T08:09:36Z",
+   "url": "https://m.bunjang.co.kr/products/457033157",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 44625307,
+   "title": "정품 마크제이콥스 하트 블라우스",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T07:33:18Z",
+   "url": "https://m.bunjang.co.kr/products/44625307",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452575533,
+   "title": "마크제이콥스 여성 메탈 시계 실버 백화점 손목 패션",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T07:26:30Z",
+   "url": "https://m.bunjang.co.kr/products/452575533",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458726079,
+   "title": "마크제이콥스 데이지 오드뚜왈렛 50ml 향수 새상품",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T06:36:59Z",
+   "url": "https://m.bunjang.co.kr/products/458726079",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 391407152,
+   "title": "마크제이콥스 카메라백",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T06:13:36Z",
+   "url": "https://m.bunjang.co.kr/products/391407152",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437454796,
+   "title": "heaven by marc jacobs 헤븐 바이 마크 제이콥스 니트 베스트",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T05:39:34Z",
+   "url": "https://m.bunjang.co.kr/products/437454796",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 391416738,
+   "title": "마크제이콥스 리틀스탐 그레이 스탐백",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T05:20:44Z",
+   "url": "https://m.bunjang.co.kr/products/391416738",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446407055,
+   "title": "마크제이콥스 덕다운 푸퍼 자켓",
+   "price": 103550,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T04:58:54Z",
+   "url": "https://m.bunjang.co.kr/products/446407055",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 375197243,
+   "title": "마크제이콥스 스냅샷 카메라백 백화점 구매 정품",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T04:14:59Z",
+   "url": "https://m.bunjang.co.kr/products/375197243",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408831320,
+   "title": "[마크제이콥스] 더 라지 싱글 체인백",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T04:00:30Z",
+   "url": "https://m.bunjang.co.kr/products/408831320",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 113824481,
+   "title": "마크제이콥스 여성 시계",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T03:31:15Z",
+   "url": "https://m.bunjang.co.kr/products/113824481",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445025570,
+   "title": "루이비통 x 마크 제이콥스 일러스트 책",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T02:57:14Z",
+   "url": "https://m.bunjang.co.kr/products/445025570",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404710230,
+   "title": "마크바이마크제이콥스 퀼팅 체인백",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T01:57:33Z",
+   "url": "https://m.bunjang.co.kr/products/404710230",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452368458,
+   "title": "새상품) 마크제이콥스 메탈시계 풀박",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T00:48:07Z",
+   "url": "https://m.bunjang.co.kr/products/452368458",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 448314637,
+   "title": "마크제이콥스 스트라이프 니트 XS/TP",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T00:40:02Z",
+   "url": "https://m.bunjang.co.kr/products/448314637",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 226071363,
+   "title": "마크 제이콥스 카메라백",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T23:41:12Z",
+   "url": "https://m.bunjang.co.kr/products/226071363",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462595593,
+   "title": "마크제이콥스 네이비 컬러 더블 자켓85",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T23:22:56Z",
+   "url": "https://m.bunjang.co.kr/products/462595593",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439686023,
+   "title": "마크 제이콥스 스트라이프 블레이저 화이트",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T22:49:55Z",
+   "url": "https://m.bunjang.co.kr/products/439686023",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -56,50 +528,6 @@
    "updated_at": "2026-12-26T15:53:16Z",
    "url": "https://m.bunjang.co.kr/products/464705833",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446442846,
-   "title": "마크제이콥스 시계",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:02:02Z",
-   "url": "https://m.bunjang.co.kr/products/446442846",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 409170908,
-   "title": "마크제이콥스 미니 쇼퍼 토트 클라렛 레드",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T14:39:07Z",
-   "url": "https://m.bunjang.co.kr/products/409170908",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454214271,
-   "title": "A.P.C.  마크제이콥스  맨투맨",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:31:22Z",
-   "url": "https://m.bunjang.co.kr/products/454214271",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 322573367,
-   "title": "[36mm] 마크제이콥스 메탈 시계",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:21:32Z",
-   "url": "https://m.bunjang.co.kr/products/322573367",
-   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -117,144 +545,12 @@
    "condition": "중고"
   },
   {
-   "pid": 448296242,
-   "title": "마크제이콥스 여성 시계 블랙",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:54:41Z",
-   "url": "https://m.bunjang.co.kr/products/448296242",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 354834870,
-   "title": "마크제이콥스 스트라이프 자켓",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:43:33Z",
-   "url": "https://m.bunjang.co.kr/products/354834870",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 437070120,
-   "title": "마크제이콥스 더 버킷 백 블랙",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:42:11Z",
-   "url": "https://m.bunjang.co.kr/products/437070120",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 313303946,
-   "title": "마크제이콥스 가방",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:36:43Z",
-   "url": "https://m.bunjang.co.kr/products/313303946",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456977505,
-   "title": "마크제이콥스 캐시미어 100 그레이 스웨터",
-   "price": 64600,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:21:55Z",
-   "url": "https://m.bunjang.co.kr/products/456977505",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 379715182,
-   "title": "마크제이콥스 클래식 퀼팅 레더 휘트니 돔 백 사첼백 가방 정품 체인 자물쇠",
-   "price": 148000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:39:39Z",
-   "url": "https://m.bunjang.co.kr/products/379715182",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431861513,
-   "title": "정품 마크 제이콥스 리틀 빅샷 사피아노 토드백",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:32:23Z",
-   "url": "https://m.bunjang.co.kr/products/431861513",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 429634747,
-   "title": "마크제이콥스 시계 MBM3243, 프린코 시계세트",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:30:51Z",
-   "url": "https://m.bunjang.co.kr/products/429634747",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464591131,
-   "title": "마크제이콥스 레인 100ml, 킬리안 애플브랜디 미니어처 일괄",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:30:27Z",
-   "url": "https://m.bunjang.co.kr/products/464591131",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 422871012,
    "title": "마크제이콥스 스냅샷 카메라 백 블랙",
    "price": 180000,
    "status": "SELLING",
    "updated_at": "2026-12-26T09:17:29Z",
    "url": "https://m.bunjang.co.kr/products/422871012",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 149109759,
-   "title": "마크제이콥스 시계 브라운",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:15:29Z",
-   "url": "https://m.bunjang.co.kr/products/149109759",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457926325,
-   "title": "마크 바이 마크제이콥스 네이비 리본 칵테일 드레스",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:14:58Z",
-   "url": "https://m.bunjang.co.kr/products/457926325",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457925718,
-   "title": "마크 바이 마크제이콥스 블랙 아이보리 컬러블록 레이스 미니 원피스",
-   "price": 82000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:13:54Z",
-   "url": "https://m.bunjang.co.kr/products/457925718",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -267,28 +563,6 @@
    "updated_at": "2026-12-26T09:10:41Z",
    "url": "https://m.bunjang.co.kr/products/464585734",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452575533,
-   "title": "마크제이콥스 여성 메탈 시계 실버 백화점 손목 패션",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:02:30Z",
-   "url": "https://m.bunjang.co.kr/products/452575533",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419061602,
-   "title": "마크제이콥스 스트라이프 점프수트",
-   "price": 57000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T08:52:39Z",
-   "url": "https://m.bunjang.co.kr/products/419061602",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -315,85 +589,6 @@
    "condition": "중고"
   },
   {
-   "pid": 439008917,
-   "title": "마크제이콥스 퀼트 소프트샷",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T06:37:22Z",
-   "url": "https://m.bunjang.co.kr/products/439008917",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 382838244,
-   "title": "마크제이콥스 폭스퍼 탈부착 코트 국내55체감",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T06:01:10Z",
-   "url": "https://m.bunjang.co.kr/products/382838244",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 391569657,
-   "title": "마크 제이콥스 네이비 포켓 코트",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T05:24:02Z",
-   "url": "https://m.bunjang.co.kr/products/391569657",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464515354,
-   "title": "[비닐포장 새상품] 마크제이콥스 데이지 EDT 50ml",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T05:22:52Z",
-   "url": "https://m.bunjang.co.kr/products/464515354",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 445025570,
-   "title": "루이비통 x 마크 제이콥스 일러스트 책",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T04:12:05Z",
-   "url": "https://m.bunjang.co.kr/products/445025570",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438895714,
-   "title": "마크 제이콥스 부츠 37",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T03:48:48Z",
-   "url": "https://m.bunjang.co.kr/products/438895714",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408831320,
-   "title": "[마크제이콥스] 더 라지 싱글 체인백",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T03:43:06Z",
-   "url": "https://m.bunjang.co.kr/products/408831320",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464461774,
    "title": "마크 제이콥스 스퀘어 로즈골드 가죽 손목시계",
    "price": 70000,
@@ -401,105 +596,6 @@
    "updated_at": "2026-12-26T02:38:40Z",
    "url": "https://m.bunjang.co.kr/products/464461774",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 197224788,
-   "title": "마크제이콥스 블랙진",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T02:30:54Z",
-   "url": "https://m.bunjang.co.kr/products/197224788",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446405932,
-   "title": "마크제이콥스 스탠다드 서플라이 다운 패딩 자켓",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T02:17:05Z",
-   "url": "https://m.bunjang.co.kr/products/446405932",
-   "favorites": 21,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 217188111,
-   "title": "마크제이콥스 반달 플레이백",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T02:07:22Z",
-   "url": "https://m.bunjang.co.kr/products/217188111",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383105953,
-   "title": "마크 제이콥스 버킷백 카멜 색상 데려가주세요..!",
-   "price": 244000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T02:02:54Z",
-   "url": "https://m.bunjang.co.kr/products/383105953",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442374578,
-   "title": "마크제이콥스 퀼팅 후드 자켓 44-55",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T01:48:40Z",
-   "url": "https://m.bunjang.co.kr/products/442374578",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 364946476,
-   "title": "100ml [마크제이콥스ㅡ레인 type] 퍼퓸홀릭 향 스프레이",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T00:52:52Z",
-   "url": "https://m.bunjang.co.kr/products/364946476",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 152817120,
-   "title": "마크제이콥스 백팩 판매합니다",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T22:12:58Z",
-   "url": "https://m.bunjang.co.kr/products/152817120",
-   "favorites": 23,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464412419,
-   "title": "마크제이콥스 골드 팔찌",
-   "price": 47000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T18:10:44Z",
-   "url": "https://m.bunjang.co.kr/products/464412419",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464380848,
-   "title": "희귀) 마크제이콥스 클래식큐 베이비 그루비백 블랙",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T14:25:41Z",
-   "url": "https://m.bunjang.co.kr/products/464380848",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -526,28 +622,6 @@
    "condition": "중고"
   },
   {
-   "pid": 464292759,
-   "title": "마크제이콥스 x 스누피 맨투맨 [100] 미착용",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T09:10:27Z",
-   "url": "https://m.bunjang.co.kr/products/464292759",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 375197243,
-   "title": "마크제이콥스 스냅샷 카메라백 백화점 구매 정품",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T06:45:38Z",
-   "url": "https://m.bunjang.co.kr/products/375197243",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 430628702,
    "title": "마크 바이 마크제이콥스 퍼 자켓 블랙 XS/S",
    "price": 190000,
@@ -559,17 +633,6 @@
    "condition": "중고"
   },
   {
-   "pid": 464207632,
-   "title": "13 마크제이콥스 아카이브 가죽 남성스니커즈265-270",
-   "price": 69900,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T03:05:03Z",
-   "url": "https://m.bunjang.co.kr/products/464207632",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464097845,
    "title": "마크제이콥스(MARC JACOBS) 2013 SS 컬렉션 시퀸 원피스",
    "price": 150000,
@@ -577,17 +640,6 @@
    "updated_at": "2026-12-24T12:32:04Z",
    "url": "https://m.bunjang.co.kr/products/464097845",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 404710230,
-   "title": "마크바이마크제이콥스 퀼팅 체인백",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T09:33:24Z",
-   "url": "https://m.bunjang.co.kr/products/404710230",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -678,17 +730,6 @@
    "updated_at": "2026-12-22T10:48:12Z",
    "url": "https://m.bunjang.co.kr/products/252883596",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463342528,
-   "title": "마크 제이콥스 골드 메탈힐 옥스포드 슈즈 구두 270",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T19:28:09Z",
-   "url": "https://m.bunjang.co.kr/products/463342528",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -803,24 +844,13 @@
    "condition": "중고"
   },
   {
-   "pid": 461572695,
-   "title": "Heaven by Marc Jacobs Nail EARRINGS 헤븐 바이 마크제이콥스 네일(못) 이어링",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T05:41:48Z",
-   "url": "https://m.bunjang.co.kr/products/461572695",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461073451,
    "title": "마크바이마크제이콥스(MARC BY MARC JACOBS) 스탠다드 서플라이(Standard Supply) 코듀로이 셰르파 라이닝 야상패딩",
    "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-15T08:05:43Z",
    "url": "https://m.bunjang.co.kr/products/461073451",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -831,17 +861,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T15:11:02Z",
    "url": "https://m.bunjang.co.kr/products/439019012",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439780568,
-   "title": "마크바이마크제이콥스 여성 크롭 니트 티셔츠 M 새것",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:07:01Z",
-   "url": "https://m.bunjang.co.kr/products/439780568",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -994,17 +1013,6 @@
    "condition": "중고"
   },
   {
-   "pid": 446539740,
-   "title": "마크 제이콥스 Marc Jacobs Field Jacket",
-   "price": 137000,
-   "status": "SELLING",
-   "updated_at": "2026-11-07T06:54:46Z",
-   "url": "https://m.bunjang.co.kr/products/446539740",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 444072698,
    "title": "마크제이콥스 스냅샷 카메라백 블랙/화이트",
    "price": 80000,
@@ -1055,7 +1063,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-19T12:12:34Z",
    "url": "https://m.bunjang.co.kr/products/424858804",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [
     "미개봉/새것"
    ],
@@ -1139,20 +1147,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 208636555,
-   "title": "정품)marc jacops(마크제이콥스) 스냅샷 숄더크로스(새상품)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2025-12-27T14:48:01Z",
-   "url": "https://m.bunjang.co.kr/products/208636555",
-   "favorites": 20,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-27T06:26:26+09:00"
+ "collected_at": "2026-12-28T06:29:03+09:00"
 }

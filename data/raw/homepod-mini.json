@@ -8,15 +8,15 @@
  },
  "fetched": 10,
  "unique": 10,
- "kept": 3,
- "used_for_stats": 3,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 7,
+ "dropped": 6,
  "stats": {
-  "count": 3,
+  "count": 4,
   "median": 150000,
-  "mean": 173333,
+  "mean": 167500,
   "p25": 130000,
   "p75": 240000,
   "min": 130000,
@@ -25,11 +25,22 @@
  },
  "listings": [
   {
+   "pid": 464887834,
+   "title": "애플 홈팟미니 화이트 1세대",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T08:55:47Z",
+   "url": "https://m.bunjang.co.kr/products/464887834",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 450943148,
    "title": "애플 홈팟 미니 블루 (HomePod mini) 풀박스",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T02:16:22Z",
+   "updated_at": "2026-12-27T07:45:53Z",
    "url": "https://m.bunjang.co.kr/products/450943148",
    "favorites": 11,
    "tags": [
@@ -56,10 +67,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T12:33:39Z",
    "url": "https://m.bunjang.co.kr/products/461691708",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:56:57+09:00"
+ "collected_at": "2026-12-28T06:04:34+09:00"
 }

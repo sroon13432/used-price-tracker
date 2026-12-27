@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "아이맥 M4": 57,
-  "아이맥 M4 24인치": 25
+  "아이맥 M4 24인치": 24
  },
- "fetched": 82,
+ "fetched": 81,
  "unique": 51,
  "kept": 25,
  "used_for_stats": 21,
@@ -18,14 +18,25 @@
  "stats": {
   "count": 21,
   "count_before_iqr": 21,
-  "median": 1710000,
-  "mean": 1708240,
-  "p25": 1517125,
-  "p75": 1900000,
+  "median": 1600000,
+  "mean": 1656812,
+  "p25": 1495000,
+  "p75": 1825000,
   "min": 1000000,
-  "max": 2270000
+  "max": 2200000
  },
  "listings": [
+  {
+   "pid": 464881991,
+   "title": "애플 아이맥 핑크 M4",
+   "price": 1490000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T08:38:46Z",
+   "url": "https://m.bunjang.co.kr/products/464881991",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457732421,
    "title": "애플 아이맥 24인치 m4 실버 8코어 16G/256G",
@@ -103,7 +114,7 @@
   {
    "pid": 459432957,
    "title": "애플 아이맥 24인치 m4 16기가 256GB 상태 SS급",
-   "price": 1900000,
+   "price": 1600000,
    "status": "SELLING",
    "updated_at": "2026-12-21T15:24:06Z",
    "url": "https://m.bunjang.co.kr/products/459432957",
@@ -208,7 +219,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T17:07:32Z",
    "url": "https://m.bunjang.co.kr/products/335198994",
-   "favorites": 13,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -219,7 +230,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-17T01:54:10Z",
    "url": "https://m.bunjang.co.kr/products/449607389",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -231,17 +242,6 @@
    "updated_at": "2026-10-29T00:32:21Z",
    "url": "https://m.bunjang.co.kr/products/437493661",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442365199,
-   "title": "애플 아이맥 M4 24인치 민트 색상 판매합니다",
-   "price": 2270000,
-   "status": "SELLING",
-   "updated_at": "2026-10-23T05:31:27Z",
-   "url": "https://m.bunjang.co.kr/products/442365199",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -312,5 +312,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:56:57+09:00"
+ "collected_at": "2026-12-28T05:59:41+09:00"
 }

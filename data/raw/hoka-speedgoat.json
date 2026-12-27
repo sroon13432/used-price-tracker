@@ -9,21 +9,43 @@
  "fetched": 42,
  "unique": 42,
  "kept": 34,
- "used_for_stats": 30,
- "excluded_new": 4,
+ "used_for_stats": 31,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 8,
  "stats": {
-  "count": 30,
-  "count_before_iqr": 30,
-  "median": 145000,
-  "mean": 132783,
-  "p25": 77500,
+  "count": 31,
+  "count_before_iqr": 31,
+  "median": 140000,
+  "mean": 131435,
+  "p25": 80000,
   "p75": 179000,
   "min": 50000,
   "max": 240000
  },
  "listings": [
+  {
+   "pid": 464898719,
+   "title": "호카 스피드고트 6 와이드 275 2E WIDE (25년 신형 / 비브람 밑창 양호)",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T09:29:55Z",
+   "url": "https://m.bunjang.co.kr/products/464898719",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462334761,
+   "title": "호카오네 스피드고트 운동화 블랙 옐로우",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-26T22:05:27Z",
+   "url": "https://m.bunjang.co.kr/products/462334761",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 423326326,
    "title": "호카 스피드고트5",
@@ -43,17 +65,6 @@
    "updated_at": "2026-12-26T10:37:52Z",
    "url": "https://m.bunjang.co.kr/products/407739876",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462334761,
-   "title": "호카오네 스피드고트 운동화 블랙 옐로우",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T20:56:16Z",
-   "url": "https://m.bunjang.co.kr/products/462334761",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -89,19 +100,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 400085942,
-   "title": "호카 스피드고트6 문라이트 썬더 클라우드 W255 새상품",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T22:53:54Z",
-   "url": "https://m.bunjang.co.kr/products/400085942",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 442712583,
@@ -242,7 +240,7 @@
   {
    "pid": 452476187,
    "title": "구제짱짱맨 235 호카오네오네 스피드고트5 운동화",
-   "price": 70000,
+   "price": 56000,
    "status": "SELLING",
    "updated_at": "2026-11-26T07:58:04Z",
    "url": "https://m.bunjang.co.kr/products/452476187",
@@ -407,5 +405,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:06:46+09:00"
+ "collected_at": "2026-12-28T06:14:22+09:00"
 }

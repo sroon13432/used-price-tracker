@@ -5,27 +5,38 @@
   "애플 TV 4K"
  ],
  "search_totals": {
-  "애플 TV": 20,
-  "애플 TV 4K": 6
+  "애플 TV": 21,
+  "애플 TV 4K": 7
  },
- "fetched": 26,
- "unique": 20,
- "kept": 5,
- "used_for_stats": 4,
+ "fetched": 28,
+ "unique": 21,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 4,
+  "count": 5,
   "median": 150000,
-  "mean": 131250,
-  "p25": 75000,
+  "mean": 118000,
+  "p25": 65000,
   "p75": 150000,
-  "min": 75000,
+  "min": 65000,
   "max": 150000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 464730266,
+   "title": "Apple TV 4k 3세대 Siri 리모컨 (USB-C)",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:31:55Z",
+   "url": "https://m.bunjang.co.kr/products/464730266",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 444414358,
    "title": "애플 TV 4K 2세대 32g",
@@ -87,5 +98,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:36:15+09:00"
+ "collected_at": "2026-12-28T06:43:43+09:00"
 }

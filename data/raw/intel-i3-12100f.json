@@ -5,46 +5,46 @@
   "인텔 코어 i3-12100F"
  ],
  "search_totals": {
-  "i3-12100F": 15,
+  "i3-12100F": 17,
   "인텔 코어 i3-12100F": 2
  },
- "fetched": 17,
- "unique": 15,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 19,
+ "unique": 17,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 12,
  "stats": {
-  "count": 4,
+  "count": 5,
   "median": 89000,
-  "mean": 93250,
+  "mean": 104600,
   "p25": 80000,
-  "p75": 115000,
+  "p75": 150000,
   "min": 80000,
-  "max": 115000,
+  "max": 150000,
   "small_sample": true
  },
  "listings": [
-  {
-   "pid": 464414626,
-   "title": "인텔 i3 12100f",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T18:53:17Z",
-   "url": "https://m.bunjang.co.kr/products/464414626",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 463268601,
    "title": "인텔 코어 i3-12100F 기본 쿨러 포함",
    "price": 89000,
    "status": "SELLING",
-   "updated_at": "2026-12-24T16:06:58Z",
+   "updated_at": "2026-12-27T09:52:57Z",
    "url": "https://m.bunjang.co.kr/products/463268601",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464812496,
+   "title": "i3 12100f h610m 보드셋",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T05:09:12Z",
+   "url": "https://m.bunjang.co.kr/products/464812496",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -53,9 +53,20 @@
    "title": "택포) 인텔 12세대 i3 12100f cpu 1개 남음",
    "price": 115000,
    "status": "SELLING",
-   "updated_at": "2026-12-21T04:09:39Z",
+   "updated_at": "2026-12-26T23:19:20Z",
    "url": "https://m.bunjang.co.kr/products/432752255",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464414626,
+   "title": "인텔 i3 12100f",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-25T18:53:17Z",
+   "url": "https://m.bunjang.co.kr/products/464414626",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -71,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:56:57+09:00"
+ "collected_at": "2026-12-28T06:04:34+09:00"
 }

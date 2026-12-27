@@ -12,22 +12,33 @@
  },
  "fetched": 54,
  "unique": 18,
- "kept": 8,
- "used_for_stats": 8,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 10,
+ "dropped": 9,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 794400,
-  "mean": 762225,
-  "p25": 655500,
-  "p75": 801500,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 798800,
+  "mean": 784422,
+  "p25": 669000,
+  "p75": 866000,
   "min": 639000,
-  "max": 930000
+  "max": 962000
  },
  "listings": [
+  {
+   "pid": 465006222,
+   "title": "삼양 핑 G430 중고아이언 9개",
+   "price": 962000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:06:31Z",
+   "url": "https://m.bunjang.co.kr/products/465006222",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 457527107,
    "title": "핑 G430 그라파이트 SR 아이언",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-05T12:25:30Z",
    "url": "https://m.bunjang.co.kr/products/457527107",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -117,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T05:52:03+09:00"
+ "collected_at": "2026-12-28T05:59:41+09:00"
 }

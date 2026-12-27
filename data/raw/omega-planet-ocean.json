@@ -5,27 +5,38 @@
   "오메가 플래닛 오션"
  ],
  "search_totals": {
-  "플래닛 오션": 63,
-  "오메가 플래닛 오션": 62
+  "플래닛 오션": 62,
+  "오메가 플래닛 오션": 61
  },
- "fetched": 125,
- "unique": 63,
- "kept": 45,
- "used_for_stats": 45,
+ "fetched": 123,
+ "unique": 62,
+ "kept": 44,
+ "used_for_stats": 44,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 45,
-  "median": 4475000,
-  "mean": 4628182,
-  "p25": 3912500,
-  "p75": 5297500,
+  "count": 43,
+  "count_before_iqr": 44,
+  "median": 4450000,
+  "mean": 4610233,
+  "p25": 3850000,
+  "p75": 5290000,
   "min": 3300000,
   "max": 6500000
  },
  "listings": [
+  {
+   "pid": 338330299,
+   "title": "오메가 씨마스터 플래닛 오션 600M 45.5mm",
+   "price": 5500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T05:32:26Z",
+   "url": "https://m.bunjang.co.kr/products/338330299",
+   "favorites": 46,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464525423,
    "title": "오메가 씨마스터 플래닛오션 검판 42mm 스틸 오토매틱",
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-25T11:37:00Z",
    "url": "https://m.bunjang.co.kr/products/455280378",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 338330299,
-   "title": "오메가 씨마스터 플래닛 오션 600M 45.5mm",
-   "price": 5500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:59:39Z",
-   "url": "https://m.bunjang.co.kr/products/338330299",
-   "favorites": 46,
    "tags": [],
    "condition": "중고"
   },
@@ -95,7 +95,7 @@
   {
    "pid": 462391808,
    "title": "오메가 씨마스터 플래닛 오션 PO 600M 남자 스틸 시계 2015년 보증서 박스 포함",
-   "price": 3900000,
+   "price": 3800000,
    "status": "SELLING",
    "updated_at": "2026-12-19T02:50:08Z",
    "url": "https://m.bunjang.co.kr/products/462391808",
@@ -249,17 +249,6 @@
    "updated_at": "2026-11-24T07:26:57Z",
    "url": "https://m.bunjang.co.kr/products/451835940",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449402824,
-   "title": "오메가 씨마스터 600m  플래닛 오션 크로노그래프",
-   "price": 5300000,
-   "status": "SELLING",
-   "updated_at": "2026-11-16T07:05:57Z",
-   "url": "https://m.bunjang.co.kr/products/449402824",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -533,5 +522,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-27T06:26:26+09:00"
+ "collected_at": "2026-12-28T06:29:03+09:00"
 }
