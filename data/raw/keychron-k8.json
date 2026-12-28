@@ -8,14 +8,14 @@
  },
  "fetched": 53,
  "unique": 53,
- "kept": 25,
- "used_for_stats": 24,
+ "kept": 24,
+ "used_for_stats": 23,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 29,
  "stats": {
   "count": 19,
-  "count_before_iqr": 24,
+  "count_before_iqr": 23,
   "median": 60000,
   "mean": 61158,
   "p25": 50000,
@@ -24,6 +24,17 @@
   "max": 80000
  },
  "listings": [
+  {
+   "pid": 449118110,
+   "title": "키크론 K8 무선 기계식 키보드",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:00:59Z",
+   "url": "https://m.bunjang.co.kr/products/449118110",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 406582919,
    "title": "키크론 K8 TKL 기계식 키보드(갈축 & 청축, 핫스왑)",
@@ -47,35 +58,13 @@
    "condition": "중고"
   },
   {
-   "pid": 449118110,
-   "title": "키크론 K8 무선 기계식 키보드",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T14:04:53Z",
-   "url": "https://m.bunjang.co.kr/products/449118110",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462330340,
-   "title": "키크론 K8 Ultra 8K 저소음 바나나축 판매",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T18:57:00Z",
-   "url": "https://m.bunjang.co.kr/products/462330340",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 257283871,
    "title": "키크론 k8 적축",
    "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-14T21:44:40Z",
    "url": "https://m.bunjang.co.kr/products/257283871",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -163,7 +152,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-02T01:54:09Z",
    "url": "https://m.bunjang.co.kr/products/423720069",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -302,5 +291,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

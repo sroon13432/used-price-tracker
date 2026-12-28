@@ -8,22 +8,46 @@
  },
  "fetched": 23,
  "unique": 23,
- "kept": 12,
- "used_for_stats": 12,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 10,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 1115000,
-  "mean": 1103083,
-  "p25": 827500,
-  "p75": 1418750,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 1180000,
+  "mean": 1133615,
+  "p25": 835000,
+  "p75": 1462500,
   "min": 600000,
   "max": 1600000
  },
  "listings": [
+  {
+   "pid": 171714852,
+   "title": "니콘 d810 바디셋  d800",
+   "price": 887000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T06:03:14Z",
+   "url": "https://m.bunjang.co.kr/products/171714852",
+   "favorites": 106,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457068944,
+   "title": "니콘 D810 3종 세트 (24-70 f2.8G ED N, 70-200 f2.8G II VR) 서울,인천 직거래 일괄 판매",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:09:42Z",
+   "url": "https://m.bunjang.co.kr/products/457068944",
+   "favorites": 5,
+   "tags": [
+    "직거래"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 464756063,
    "title": "니콘 D810 바디 및 렌즈 구성 세트",
@@ -42,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T12:57:40Z",
    "url": "https://m.bunjang.co.kr/products/460867159",
-   "favorites": 10,
+   "favorites": 12,
    "tags": [
     "배터리효율",
     "직거래"
@@ -57,17 +81,6 @@
    "updated_at": "2026-12-13T12:48:27Z",
    "url": "https://m.bunjang.co.kr/products/459479217",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 171714852,
-   "title": "니콘 d810 바디셋  d800",
-   "price": 887000,
-   "status": "SELLING",
-   "updated_at": "2026-12-13T08:26:53Z",
-   "url": "https://m.bunjang.co.kr/products/171714852",
-   "favorites": 106,
    "tags": [],
    "condition": "중고"
   },
@@ -160,5 +173,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:38:50+09:00"
+ "collected_at": "2026-12-29T06:30:30+09:00"
 }

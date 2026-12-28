@@ -4,26 +4,48 @@
   "쿠쿠 에어프라이어"
  ],
  "search_totals": {
-  "쿠쿠 에어프라이어": 17
+  "쿠쿠 에어프라이어": 18
  },
- "fetched": 17,
- "unique": 17,
- "kept": 14,
- "used_for_stats": 12,
+ "fetched": 18,
+ "unique": 18,
+ "kept": 15,
+ "used_for_stats": 13,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 12,
-  "median": 48000,
-  "mean": 50909,
+  "count": 12,
+  "count_before_iqr": 13,
+  "median": 46500,
+  "mean": 50000,
   "p25": 40000,
   "p75": 60000,
   "min": 40000,
   "max": 70000
  },
  "listings": [
+  {
+   "pid": 465150615,
+   "title": "쿠쿠 에어프라이어 5.5L",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T07:21:26Z",
+   "url": "https://m.bunjang.co.kr/products/465150615",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461574459,
+   "title": "쿠쿠 에어프라이어 컬렉션 오븐형 12L",
+   "price": 115000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:36:13Z",
+   "url": "https://m.bunjang.co.kr/products/461574459",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464427878,
    "title": "쿠쿠 에어프라이어 5L 화이트 미개봉 제품 원가 이하 판매합니다.",
@@ -44,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T10:15:34Z",
    "url": "https://m.bunjang.co.kr/products/464059518",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -56,17 +78,6 @@
    "updated_at": "2026-12-21T07:32:17Z",
    "url": "https://m.bunjang.co.kr/products/458271018",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461574459,
-   "title": "쿠쿠 에어프라이어 컬렉션 오븐형 12L",
-   "price": 115000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:25:21Z",
-   "url": "https://m.bunjang.co.kr/products/461574459",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -183,5 +194,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-28T06:09:28+09:00"
+ "collected_at": "2026-12-29T06:06:32+09:00"
 }

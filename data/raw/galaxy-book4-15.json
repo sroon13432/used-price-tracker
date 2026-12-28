@@ -7,46 +7,35 @@
  ],
  "search_totals": {
   "갤럭시북4 15": 31,
-  "갤럭시북 4": 267,
+  "갤럭시북 4": 266,
   "Galaxy Book4 15": 0
  },
  "fetched": 151,
  "unique": 134,
- "kept": 11,
- "used_for_stats": 9,
+ "kept": 10,
+ "used_for_stats": 8,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 123,
+ "dropped": 124,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
+  "count": 8,
+  "count_before_iqr": 8,
   "median": 900000,
-  "mean": 835444,
-  "p25": 710000,
-  "p75": 994500,
+  "mean": 852375,
+  "p25": 742500,
+  "p75": 996750,
   "min": 500000,
   "max": 1000000
  },
  "listings": [
   {
-   "pid": 464897181,
-   "title": "삼성 갤럭시북 4 15.6인치 i7",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T15:54:10Z",
-   "url": "https://m.bunjang.co.kr/products/464897181",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 427554207,
    "title": "삼성 갤럭시북4 인텔i3-1315U 가벼운 사무용 노트북",
    "price": 720000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T14:49:59Z",
+   "updated_at": "2026-12-28T14:53:24Z",
    "url": "https://m.bunjang.co.kr/products/427554207",
-   "favorites": 30,
+   "favorites": 31,
    "tags": [],
    "condition": "중고"
   },
@@ -55,13 +44,24 @@
    "title": "새상품 미개봉) 삼성 갤럭시북4 NT750XGR-A71A 15.6인치 그레",
    "price": 1500000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T02:17:48Z",
+   "updated_at": "2026-12-28T08:10:53Z",
    "url": "https://m.bunjang.co.kr/products/460537483",
    "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 440564155,
+   "title": "갤럭시북4 15.6 코어I5 13세대 노트북(그레이)",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T05:00:11Z",
+   "url": "https://m.bunjang.co.kr/products/440564155",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 442165340,
@@ -75,17 +75,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 440564155,
-   "title": "갤럭시북4 15.6 코어I5 13세대 노트북(그레이)",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T04:57:22Z",
-   "url": "https://m.bunjang.co.kr/products/440564155",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 462645240,
@@ -156,5 +145,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:45:00+09:00"
+ "collected_at": "2026-12-29T05:42:31+09:00"
 }

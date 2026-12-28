@@ -5,33 +5,44 @@
   "펫 자동급수기"
  ],
  "search_totals": {
-  "자동급수기": 69,
+  "자동급수기": 73,
   "펫 자동급수기": 13
  },
- "fetched": 82,
- "unique": 67,
- "kept": 10,
- "used_for_stats": 9,
+ "fetched": 86,
+ "unique": 71,
+ "kept": 11,
+ "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 57,
+ "dropped": 60,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
+  "count": 10,
+  "count_before_iqr": 10,
   "median": 50000,
-  "mean": 63067,
-  "p25": 42800,
+  "mean": 60960,
+  "p25": 41500,
   "p75": 80000,
   "min": 40000,
   "max": 112000
  },
  "listings": [
   {
+   "pid": 465254766,
+   "title": "두잇 웨이브팟 도자기 급수기 A타입",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:11:26Z",
+   "url": "https://m.bunjang.co.kr/products/465254766",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 422702317,
    "title": "반려동물 자동 급식기,급수기",
    "price": 112000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T08:10:20Z",
+   "updated_at": "2026-12-28T00:21:52Z",
    "url": "https://m.bunjang.co.kr/products/422702317",
    "favorites": 1,
    "tags": [],
@@ -139,5 +150,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:43:43+09:00"
+ "collected_at": "2026-12-29T06:35:18+09:00"
 }

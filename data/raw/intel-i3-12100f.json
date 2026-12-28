@@ -5,35 +5,35 @@
   "인텔 코어 i3-12100F"
  ],
  "search_totals": {
-  "i3-12100F": 17,
+  "i3-12100F": 19,
   "인텔 코어 i3-12100F": 2
  },
- "fetched": 19,
- "unique": 17,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 21,
+ "unique": 19,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 13,
  "stats": {
-  "count": 5,
-  "median": 89000,
-  "mean": 104600,
-  "p25": 80000,
-  "p75": 150000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 102000,
+  "mean": 113833,
+  "p25": 86750,
+  "p75": 152500,
   "min": 80000,
-  "max": 150000,
-  "small_sample": true
+  "max": 160000
  },
  "listings": [
   {
-   "pid": 463268601,
-   "title": "인텔 코어 i3-12100F 기본 쿨러 포함",
-   "price": 89000,
+   "pid": 465234609,
+   "title": "i3 12100f + ASUS TUF Gaming B760M-PLUS WIFI II + 쿨러 판매합니다.",
+   "price": 160000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T09:52:57Z",
-   "url": "https://m.bunjang.co.kr/products/463268601",
-   "favorites": 2,
+   "updated_at": "2026-12-28T12:10:31Z",
+   "url": "https://m.bunjang.co.kr/products/465234609",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -42,9 +42,20 @@
    "title": "i3 12100f h610m 보드셋",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T05:09:12Z",
+   "updated_at": "2026-12-28T05:38:14Z",
    "url": "https://m.bunjang.co.kr/products/464812496",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463268601,
+   "title": "인텔 코어 i3-12100F 기본 쿨러 포함",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:47:24Z",
+   "url": "https://m.bunjang.co.kr/products/463268601",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

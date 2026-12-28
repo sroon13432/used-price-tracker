@@ -4,26 +4,37 @@
   "타이틀리스트 스탠드백"
  ],
  "search_totals": {
-  "타이틀리스트 스탠드백": 73
+  "타이틀리스트 스탠드백": 72
  },
- "fetched": 73,
- "unique": 71,
- "kept": 14,
- "used_for_stats": 13,
+ "fetched": 72,
+ "unique": 70,
+ "kept": 13,
+ "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 57,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 12,
+  "count_before_iqr": 12,
   "median": 250000,
-  "mean": 234915,
-  "p25": 189450,
-  "p75": 295000,
+  "mean": 231992,
+  "p25": 184225,
+  "p75": 297500,
   "min": 59999,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 328680012,
+   "title": "타이틀리스트 스탠드백 골프백",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:41:34Z",
+   "url": "https://m.bunjang.co.kr/products/328680012",
+   "favorites": 28,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464924040,
    "title": "타이틀리스트 고급형 정품 5구형 경량 스탠드백 판매해요",
@@ -32,28 +43,6 @@
    "updated_at": "2026-12-27T10:54:30Z",
    "url": "https://m.bunjang.co.kr/products/464924040",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464620198,
-   "title": "타이틀리스트 경량 스탠드백 정품 판매해요",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T11:05:10Z",
-   "url": "https://m.bunjang.co.kr/products/464620198",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 328680012,
-   "title": "타이틀리스트 스탠드백 골프백",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T09:00:34Z",
-   "url": "https://m.bunjang.co.kr/products/328680012",
-   "favorites": 28,
    "tags": [],
    "condition": "중고"
   },
@@ -97,7 +86,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-25T06:16:00Z",
    "url": "https://m.bunjang.co.kr/products/452076532",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -108,7 +97,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-24T06:37:43Z",
    "url": "https://m.bunjang.co.kr/products/451824485",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -181,5 +170,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-28T06:19:15+09:00"
+ "collected_at": "2026-12-29T06:16:07+09:00"
 }

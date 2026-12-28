@@ -6,22 +6,22 @@
   "7600 CPU"
  ],
  "search_totals": {
-  "라이젠 7600": 70,
-  "Ryzen 7600": 70,
+  "라이젠 7600": 71,
+  "Ryzen 7600": 71,
   "7600 CPU": 43
  },
- "fetched": 183,
- "unique": 85,
+ "fetched": 185,
+ "unique": 86,
  "kept": 28,
  "used_for_stats": 28,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 57,
+ "dropped": 58,
  "stats": {
   "count": 25,
   "count_before_iqr": 28,
   "median": 122000,
-  "mean": 125912,
+  "mean": 125432,
   "p25": 110000,
   "p75": 138500,
   "min": 100000,
@@ -33,9 +33,31 @@
    "title": "라이젠 7600 팝니다",
    "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T01:27:16Z",
+   "updated_at": "2026-12-28T14:36:25Z",
    "url": "https://m.bunjang.co.kr/products/460851942",
-   "favorites": 5,
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456963424,
+   "title": "AMD 라이젠 CPU 7600",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:22:47Z",
+   "url": "https://m.bunjang.co.kr/products/456963424",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463424775,
+   "title": "라이젠 5 7600",
+   "price": 108000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:14:05Z",
+   "url": "https://m.bunjang.co.kr/products/463424775",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -131,17 +153,6 @@
    "condition": "중고"
   },
   {
-   "pid": 456963424,
-   "title": "AMD 라이젠 CPU 7600",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:06:22Z",
-   "url": "https://m.bunjang.co.kr/products/456963424",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 445688984,
    "title": "AMD 라이젠5 7600 CPU 팝니다",
    "price": 125000,
@@ -149,17 +160,6 @@
    "updated_at": "2026-12-22T09:38:20Z",
    "url": "https://m.bunjang.co.kr/products/445688984",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463424775,
-   "title": "라이젠 5 7600",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T05:28:10Z",
-   "url": "https://m.bunjang.co.kr/products/463424775",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -345,5 +345,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:40:07+09:00"
+ "collected_at": "2026-12-29T05:37:43+09:00"
 }

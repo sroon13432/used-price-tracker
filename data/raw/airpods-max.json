@@ -6,28 +6,830 @@
   "AirPods Max"
  ],
  "search_totals": {
-  "에어팟 맥스": 1432,
-  "에어팟맥스": 1477,
-  "AirPods Max": 1432
+  "에어팟 맥스": 1434,
+  "에어팟맥스": 1479,
+  "AirPods Max": 1434
  },
  "fetched": 360,
  "unique": 120,
- "kept": 93,
- "used_for_stats": 86,
- "excluded_new": 7,
+ "kept": 92,
+ "used_for_stats": 80,
+ "excluded_new": 12,
  "excluded_variant": 0,
- "dropped": 27,
+ "dropped": 28,
  "stats": {
-  "count": 83,
-  "count_before_iqr": 86,
+  "count": 79,
+  "count_before_iqr": 80,
   "median": 300000,
-  "mean": 307985,
-  "p25": 250000,
-  "p75": 351500,
+  "mean": 293174,
+  "p25": 230000,
+  "p75": 349000,
   "min": 180000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 460122993,
+   "title": "애플 에어팟 맥스1 핑크",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T19:57:52Z",
+   "url": "https://m.bunjang.co.kr/products/460122993",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459709432,
+   "title": "애플 에어팟 맥스 그린",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T19:16:25Z",
+   "url": "https://m.bunjang.co.kr/products/459709432",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464227738,
+   "title": "*더 이상 가격 안내려요*에어팟 맥스 실버 새상품급",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T15:20:13Z",
+   "url": "https://m.bunjang.co.kr/products/464227738",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465269091,
+   "title": "에어팟맥스",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T15:00:53Z",
+   "url": "https://m.bunjang.co.kr/products/465269091",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463242839,
+   "title": "[풀박] 애플 에어팟 맥스 스타라이트",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T15:00:22Z",
+   "url": "https://m.bunjang.co.kr/products/463242839",
+   "favorites": 3,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 444231417,
+   "title": "[가성비] 에어팟 맥스 실버 급처합니다!+사은품 증정",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:50:01Z",
+   "url": "https://m.bunjang.co.kr/products/444231417",
+   "favorites": 9,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 439868698,
+   "title": "[가성비] 에어팟 맥스 그린 급처합니다!+사은품 증정",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:50:01Z",
+   "url": "https://m.bunjang.co.kr/products/439868698",
+   "favorites": 4,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 437047372,
+   "title": "[가성비] 에어팟 맥스 실버 풀박스 급처합니다!+사은품 증정",
+   "price": 235000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:50:01Z",
+   "url": "https://m.bunjang.co.kr/products/437047372",
+   "favorites": 8,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 439871299,
+   "title": "[가성비] 에어팟 맥스 실버 풀박스 급처합니다!+사은품 증정",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:50:01Z",
+   "url": "https://m.bunjang.co.kr/products/439871299",
+   "favorites": 6,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 440922282,
+   "title": "[가성비] 에어팟 맥스 C타입 퍼플 급처합니다!+사은품 증정",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:50:01Z",
+   "url": "https://m.bunjang.co.kr/products/440922282",
+   "favorites": 11,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 464129791,
+   "title": "[풀박스]에어팟 맥스8핀 실버 풀박스 (상태 최상)+사은품 증정",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:45:00Z",
+   "url": "https://m.bunjang.co.kr/products/464129791",
+   "favorites": 6,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 464662311,
+   "title": "애플 에어팟 맥스 스페이스 그레이",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:21:11Z",
+   "url": "https://m.bunjang.co.kr/products/464662311",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465272323,
+   "title": "에어팟 프로3+아즈라 맥스 이어팁(2세트)+케이스",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:05:23Z",
+   "url": "https://m.bunjang.co.kr/products/465272323",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464598601,
+   "title": "미개봉 애플 에어팟 프로 3세대 화이트 에어팟프로 에어팟프로3 ㅅㅊㅇ 아이폰 맥스 이어폰 무선",
+   "price": 259000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:00:33Z",
+   "url": "https://m.bunjang.co.kr/products/464598601",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465269932,
+   "title": "에어팟 맥스2 스타라이트",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:57:02Z",
+   "url": "https://m.bunjang.co.kr/products/465269932",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465267364,
+   "title": "애플 에어팟 맥스2024 미드나이트 c타입",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:48:24Z",
+   "url": "https://m.bunjang.co.kr/products/465267364",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465266723,
+   "title": "에어팟 맥스 실버",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:46:21Z",
+   "url": "https://m.bunjang.co.kr/products/465266723",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450977667,
+   "title": "에어팟 맥스 C타입 스타라이트 상태S급 + 정품 스마트케이스 + 케이스 + 밴드 커버",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:27:44Z",
+   "url": "https://m.bunjang.co.kr/products/450977667",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464902192,
+   "title": "애플 에어팟 맥스 그린 박스 풀박스",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:17:18Z",
+   "url": "https://m.bunjang.co.kr/products/464902192",
+   "favorites": 2,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465240008,
+   "title": "에어팟 맥스 2 퍼플 판매합니다 (거의 새 상품)",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:27:22Z",
+   "url": "https://m.bunjang.co.kr/products/465240008",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438678542,
+   "title": "애플 에어팟 맥스 스페이스 그레이 8핀",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:21:30Z",
+   "url": "https://m.bunjang.co.kr/products/438678542",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465236573,
+   "title": "에어팟 맥스 (C타입) 미드나이트 판매합니다.",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:16:59Z",
+   "url": "https://m.bunjang.co.kr/products/465236573",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464667256,
+   "title": "S급 풀박스 애플 에어팟 맥스1 8핀 스페이스 그레이 판매",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:16:07Z",
+   "url": "https://m.bunjang.co.kr/products/464667256",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465234484,
+   "title": "(보증 O)에어팟 맥스 2세대 USB-C 미드나이트 풀박스 (보증 27년 3월)",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:10:09Z",
+   "url": "https://m.bunjang.co.kr/products/465234484",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 445287393,
+   "title": "애플 에어팟 맥스 c타입",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T11:34:16Z",
+   "url": "https://m.bunjang.co.kr/products/445287393",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465144698,
+   "title": "에어팟 맥스 미드 나이트 C타입 새상품급",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T11:33:00Z",
+   "url": "https://m.bunjang.co.kr/products/465144698",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465219668,
+   "title": "애플 에어팟 맥스 스페이스 그레이 라이트닝 (박스/케이스/케이블 포함/찍힘 있음)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T11:23:20Z",
+   "url": "https://m.bunjang.co.kr/products/465219668",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 456893270,
+   "title": "[풀구성]에어팟 맥스 c타입 미드나이트",
+   "price": 349000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T11:07:14Z",
+   "url": "https://m.bunjang.co.kr/products/456893270",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463862527,
+   "title": "[s급/풀박스]에어팟 맥스 스페이스 그래이",
+   "price": 334400,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T10:52:01Z",
+   "url": "https://m.bunjang.co.kr/products/463862527",
+   "favorites": 2,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 451939795,
+   "title": "에어팟맥스 1 풀박스",
+   "price": 213000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T10:44:54Z",
+   "url": "https://m.bunjang.co.kr/products/451939795",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 443957789,
+   "title": "에어팟맥스 c타입",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:36:54Z",
+   "url": "https://m.bunjang.co.kr/products/443957789",
+   "favorites": 33,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465126285,
+   "title": "에어팟 맥스1 8핀 라이트닝 판매합니다.",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:35:01Z",
+   "url": "https://m.bunjang.co.kr/products/465126285",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465186899,
+   "title": "애플 에어팟 맥스2 스타라이트",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:29:43Z",
+   "url": "https://m.bunjang.co.kr/products/465186899",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449072018,
+   "title": "애플 에어팟 맥스 미드나이트 C타입",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:12:36Z",
+   "url": "https://m.bunjang.co.kr/products/449072018",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465182449,
+   "title": "애플 에어팟 맥스2 스타라이트",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:10:20Z",
+   "url": "https://m.bunjang.co.kr/products/465182449",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451982780,
+   "title": "애플 에어팟 맥스 (USB-C) 미드나이트 국내정발 판매합니다  - 모델명: AirPods Max (USB-C / A3184) - 색상: 미드나이트 (Midnight) - 모델 코",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T08:23:16Z",
+   "url": "https://m.bunjang.co.kr/products/451982780",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464004837,
+   "title": "[S급]에어팟 맥스 실버",
+   "price": 199000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T07:30:58Z",
+   "url": "https://m.bunjang.co.kr/products/464004837",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461558118,
+   "title": "에어팟 맥스 c타입 스카이블루",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T07:18:41Z",
+   "url": "https://m.bunjang.co.kr/products/461558118",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465143155,
+   "title": "에어팟 맥스 1 c타입 모델",
+   "price": 329000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T06:55:17Z",
+   "url": "https://m.bunjang.co.kr/products/465143155",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408681932,
+   "title": "애플 에어팟 맥스 스페이스 그레이 8핀 (노박스)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T06:40:04Z",
+   "url": "https://m.bunjang.co.kr/products/408681932",
+   "favorites": 5,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 382055679,
+   "title": "[애플] 에어팟 맥스 스페이스 그레이(풀박스)",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T06:09:09Z",
+   "url": "https://m.bunjang.co.kr/products/382055679",
+   "favorites": 12,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465124625,
+   "title": "S급 에어팟 맥스 c타입 미드나잇 풀박스 케이스있음",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T05:46:35Z",
+   "url": "https://m.bunjang.co.kr/products/465124625",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 458749157,
+   "title": "[단순개봉]에어팟 맥스 스타라이트 c타입",
+   "price": 359000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:30:46Z",
+   "url": "https://m.bunjang.co.kr/products/458749157",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459853830,
+   "title": "[후기99+]에어팟 맥스 그린",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:30:25Z",
+   "url": "https://m.bunjang.co.kr/products/459853830",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433624319,
+   "title": "애플 에어팟 맥스 스페이스 그레이",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:12:47Z",
+   "url": "https://m.bunjang.co.kr/products/433624319",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464964901,
+   "title": "[급처] 애플 에어팟맥스 실버 헤드셋 싸게팔아용!!!",
+   "price": 399000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:48:49Z",
+   "url": "https://m.bunjang.co.kr/products/464964901",
+   "favorites": 1,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 462890199,
+   "title": "S급) 애플 에어팟 맥스 스페이스 그레이 팝니다",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:46:44Z",
+   "url": "https://m.bunjang.co.kr/products/462890199",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450674908,
+   "title": "에어팟 맥스 S급팝니다.",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:46:41Z",
+   "url": "https://m.bunjang.co.kr/products/450674908",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446241086,
+   "title": "애플 에어팟맥스2 2026 미개봉 새제품",
+   "price": 570000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:32:47Z",
+   "url": "https://m.bunjang.co.kr/products/446241086",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 446241332,
+   "title": "에어팟맥스2 애플 2026 미개봉 새제품",
+   "price": 560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:32:47Z",
+   "url": "https://m.bunjang.co.kr/products/446241332",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465084902,
+   "title": "애플 에어팟 맥스 C타입 스타라이트 A3184",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:16:04Z",
+   "url": "https://m.bunjang.co.kr/products/465084902",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460392507,
+   "title": "[애케플] 에어팟 맥스 C타입 미드나이트 (가격 더 안내려요)",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:14:49Z",
+   "url": "https://m.bunjang.co.kr/products/460392507",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459469524,
+   "title": "에어팟 맥스 USB-C 판매해요 풀박스",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:11:40Z",
+   "url": "https://m.bunjang.co.kr/products/459469524",
+   "favorites": 7,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465083871,
+   "title": "애플 에어팟 맥스 그린 A2096 (케이스 포함)",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:11:20Z",
+   "url": "https://m.bunjang.co.kr/products/465083871",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465082144,
+   "title": "애플 에어팟 맥스 실버 A2096 헤드폰 판매합니다",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:03:30Z",
+   "url": "https://m.bunjang.co.kr/products/465082144",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462956316,
+   "title": "에어팟 맥스 2세대 실버 미개봉",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:51:15Z",
+   "url": "https://m.bunjang.co.kr/products/462956316",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459273824,
+   "title": "에어팟맥스 실버 새제품",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:37:54Z",
+   "url": "https://m.bunjang.co.kr/products/459273824",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 446692332,
+   "title": "에어팟맥스 실버 새상품급",
+   "price": 325000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:27:10Z",
+   "url": "https://m.bunjang.co.kr/products/446692332",
+   "favorites": 33,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 407673589,
+   "title": "애플 정품 AirPods Max 에어팟맥스 실버",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:17:11Z",
+   "url": "https://m.bunjang.co.kr/products/407673589",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465068373,
+   "title": "에어팟 맥스 1세대 실버 8핀 정품 풀박스 (서면 직거래, 하드파우치)",
+   "price": 209000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:55:36Z",
+   "url": "https://m.bunjang.co.kr/products/465068373",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 435473563,
+   "title": "에어팟 맥스 실버",
+   "price": 182610,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:42:56Z",
+   "url": "https://m.bunjang.co.kr/products/435473563",
+   "favorites": 18,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420223082,
+   "title": "**급처**에어팟 맥스 2팝니다(USB-C)",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:10:41Z",
+   "url": "https://m.bunjang.co.kr/products/420223082",
+   "favorites": 9,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465057026,
+   "title": "애플 에어팟맥스2 미개봉 새제품 판매합니다",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T00:50:29Z",
+   "url": "https://m.bunjang.co.kr/products/465057026",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465053657,
+   "title": "에어팟 맥스2 미드나이트 미개봉 새제품",
+   "price": 520000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T00:28:13Z",
+   "url": "https://m.bunjang.co.kr/products/465053657",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464267350,
+   "title": "애플 에어팟 맥스 블랙 A3184",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T00:18:47Z",
+   "url": "https://m.bunjang.co.kr/products/464267350",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395436426,
+   "title": "애플 에어팟 맥스 화이트",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T22:36:37Z",
+   "url": "https://m.bunjang.co.kr/products/395436426",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465031022,
    "title": "애플 에어팟 맥스 스페이스 그레이",
@@ -40,24 +842,13 @@
    "condition": "중고"
   },
   {
-   "pid": 460122993,
-   "title": "애플 에어팟 맥스1 핑크",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T18:09:37Z",
-   "url": "https://m.bunjang.co.kr/products/460122993",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465029125,
    "title": "[풀박스] 애플 에어팟 맥스2 스타라이트",
    "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-27T18:06:56Z",
    "url": "https://m.bunjang.co.kr/products/465029125",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "풀박스",
     "박스있음"
@@ -65,60 +856,12 @@
    "condition": "중고"
   },
   {
-   "pid": 459709432,
-   "title": "애플 에어팟 맥스 그린",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T17:21:28Z",
-   "url": "https://m.bunjang.co.kr/products/459709432",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402552846,
-   "title": "에어팟맥스 c타입 급처",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T17:03:01Z",
-   "url": "https://m.bunjang.co.kr/products/402552846",
-   "favorites": 42,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 465023889,
    "title": "에어팟 맥스",
-   "price": 370000,
+   "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-27T16:54:45Z",
    "url": "https://m.bunjang.co.kr/products/465023889",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464598601,
-   "title": "미개봉 애플 에어팟 프로 3세대 화이트 에어팟프로 에어팟프로3 ㅅㅊㅇ 아이폰 맥스 이어폰 무선",
-   "price": 259000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T16:50:40Z",
-   "url": "https://m.bunjang.co.kr/products/464598601",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465022450,
-   "title": "[정품/새벽꿀매] 애플 에어팟 맥스 8핀",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T16:40:54Z",
-   "url": "https://m.bunjang.co.kr/products/465022450",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -141,202 +884,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T15:33:19Z",
    "url": "https://m.bunjang.co.kr/products/465012187",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 256469003,
-   "title": "에어팟맥스",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T15:22:07Z",
-   "url": "https://m.bunjang.co.kr/products/256469003",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463242839,
-   "title": "[풀박] 애플 에어팟 맥스 스타라이트",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T15:18:29Z",
-   "url": "https://m.bunjang.co.kr/products/463242839",
    "favorites": 3,
-   "tags": [
-    "풀박스"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 458691063,
-   "title": "애플 에어팟 맥스 2 (USB-C) 미드나이트 미개봉 새제품 정품 판매",
-   "price": 532000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T15:17:49Z",
-   "url": "https://m.bunjang.co.kr/products/458691063",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463280940,
-   "title": "에어팟 맥스 (1tpeo, C 타입, 충전선 포함)",
-   "price": 427500,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T14:38:12Z",
-   "url": "https://m.bunjang.co.kr/products/463280940",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 464996673,
    "title": "에어팟 맥스",
-   "price": 240000,
+   "price": 220000,
    "status": "SELLING",
    "updated_at": "2026-12-27T14:32:06Z",
    "url": "https://m.bunjang.co.kr/products/464996673",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464994243,
-   "title": "(급처 애플 에어팟 맥스2024 미드나이트 c타입",
-   "price": 365000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T14:22:58Z",
-   "url": "https://m.bunjang.co.kr/products/464994243",
    "favorites": 1,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 464902192,
-   "title": "애플 에어팟 맥스 그린 박스 풀박스",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T14:08:38Z",
-   "url": "https://m.bunjang.co.kr/products/464902192",
-   "favorites": 0,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 431901443,
-   "title": "애플 에어팟 맥스 스페이스 그레이 usb-c 타입 풀박스",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T14:05:20Z",
-   "url": "https://m.bunjang.co.kr/products/431901443",
-   "favorites": 9,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 438401498,
-   "title": "에어팟 맥스 실버 풀박스 (배송비 포함)",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T13:36:49Z",
-   "url": "https://m.bunjang.co.kr/products/438401498",
-   "favorites": 4,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 424041276,
-   "title": "CASETiFY 도라에몽 케이스티파이 도라야끼 단팥빵 에어팟 맥스 실리콘 케이스 콜라보",
-   "price": 532000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T13:14:36Z",
-   "url": "https://m.bunjang.co.kr/products/424041276",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464267602,
-   "title": "에어팟 맥스2 2026판매합니다.",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T13:10:39Z",
-   "url": "https://m.bunjang.co.kr/products/464267602",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421092273,
-   "title": "에어팟 맥스 1세대 애플 아이폰 헤드셋 헤드폰 소니 삼성",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T13:03:57Z",
-   "url": "https://m.bunjang.co.kr/products/421092273",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464964901,
-   "title": "[급처] 애플 에어팟맥스 실버 헤드셋 싸게팔아용!!!",
-   "price": 399000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:55:31Z",
-   "url": "https://m.bunjang.co.kr/products/464964901",
-   "favorites": 0,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 464227738,
-   "title": "*더이상 가격 안내려요*에어팟 맥스 실버 새상품급",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:34:15Z",
-   "url": "https://m.bunjang.co.kr/products/464227738",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464207488,
-   "title": "에어팟 맥스2 미드나이트",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:32:55Z",
-   "url": "https://m.bunjang.co.kr/products/464207488",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443957789,
-   "title": "에어팟맥스 c타입",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:32:14Z",
-   "url": "https://m.bunjang.co.kr/products/443957789",
-   "favorites": 32,
    "tags": [],
    "condition": "중고"
   },
@@ -347,14 +906,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T12:32:03Z",
    "url": "https://m.bunjang.co.kr/products/464956747",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 464955505,
    "title": "(미개봉 새상품) 애플 에어팟 맥스2 미드나이트",
-   "price": 550000,
+   "price": 520000,
    "status": "SELLING",
    "updated_at": "2026-12-27T12:28:11Z",
    "url": "https://m.bunjang.co.kr/products/464955505",
@@ -376,52 +935,13 @@
    "condition": "중고"
   },
   {
-   "pid": 464129791,
-   "title": "[풀박스]에어팟 맥스8핀 실버 풀박스 (상태 최상)+사은품 증정",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T11:10:00Z",
-   "url": "https://m.bunjang.co.kr/products/464129791",
-   "favorites": 5,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 450977667,
-   "title": "에어팟 맥스 C타입 스타라이트 상태S급 + 정품 스마트케이스 + 케이스 + 밴드 커버",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T10:46:30Z",
-   "url": "https://m.bunjang.co.kr/products/450977667",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459469524,
-   "title": "에어팟 맥스 USB-C 판매해요 풀박스",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T10:38:09Z",
-   "url": "https://m.bunjang.co.kr/products/459469524",
-   "favorites": 6,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 464914148,
    "title": "애플 에어팟 맥스 실버",
    "price": 220000,
    "status": "SELLING",
    "updated_at": "2026-12-27T10:21:47Z",
    "url": "https://m.bunjang.co.kr/products/464914148",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -432,83 +952,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T10:20:16Z",
    "url": "https://m.bunjang.co.kr/products/464913719",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464910642,
-   "title": "에어팟 맥스 C타입 S급 최상급",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T10:09:49Z",
-   "url": "https://m.bunjang.co.kr/products/464910642",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459853830,
-   "title": "[후기99+]에어팟 맥스 그린",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:47:50Z",
-   "url": "https://m.bunjang.co.kr/products/459853830",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424197767,
-   "title": "애플 에어팟 맥스 USB C 스타라이트 (국내 정식 발매 제품)",
-   "price": 580000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:34:28Z",
-   "url": "https://m.bunjang.co.kr/products/424197767",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456893270,
-   "title": "[풀구성]에어팟 맥스 c타입 미드나이트",
-   "price": 349000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:26:30Z",
-   "url": "https://m.bunjang.co.kr/products/456893270",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463342759,
-   "title": "S급)애플 에어팟 맥스 (C타입)미드나이트 팝니다",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:19:07Z",
-   "url": "https://m.bunjang.co.kr/products/463342759",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455703034,
-   "title": "에어팟맥스 c타입 실버S급 팝니다",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:19:04Z",
-   "url": "https://m.bunjang.co.kr/products/455703034",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464662311,
-   "title": "애플 에어팟 맥스 스페이스 그레이",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:11:30Z",
-   "url": "https://m.bunjang.co.kr/products/464662311",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -532,17 +975,6 @@
    "updated_at": "2026-12-27T07:47:33Z",
    "url": "https://m.bunjang.co.kr/products/464713867",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 382744651,
-   "title": "애플 에어팟 맥스 스페이스 그레이 1세대",
-   "price": 440000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T07:25:46Z",
-   "url": "https://m.bunjang.co.kr/products/382744651",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -591,225 +1023,17 @@
    "condition": "중고"
   },
   {
-   "pid": 463783227,
-   "title": "[Apple]에어팟맥스 1 스페이스그레이",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T06:15:51Z",
-   "url": "https://m.bunjang.co.kr/products/463783227",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449072018,
-   "title": "애플 에어팟 맥스 미드나이트 C타입",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T06:07:40Z",
-   "url": "https://m.bunjang.co.kr/products/449072018",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450858033,
-   "title": "S급 에어팟 맥스 실버 풀박스",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T05:58:57Z",
-   "url": "https://m.bunjang.co.kr/products/450858033",
-   "favorites": 8,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 464815558,
-   "title": "에어팟맥스2 미드나이트 새상품 미개봉",
+   "title": "쿨거시 45 에어팟맥스2 새상품 미개봉",
    "price": 480000,
    "status": "SELLING",
    "updated_at": "2026-12-27T05:19:48Z",
    "url": "https://m.bunjang.co.kr/products/464815558",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 461763337,
-   "title": "에어팟맥스 8핀 스페이스그레이",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:58:34Z",
-   "url": "https://m.bunjang.co.kr/products/461763337",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459273824,
-   "title": "에어팟맥스 실버 새제품",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:35:41Z",
-   "url": "https://m.bunjang.co.kr/products/459273824",
-   "favorites": 7,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 446692332,
-   "title": "에어팟맥스 실버 새상품급",
-   "price": 325000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:31:24Z",
-   "url": "https://m.bunjang.co.kr/products/446692332",
-   "favorites": 33,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 458129435,
-   "title": "에어팟 맥스 1 8핀 (S급)",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:21:38Z",
-   "url": "https://m.bunjang.co.kr/products/458129435",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438678542,
-   "title": "애플 에어팟 맥스 스페이스 그레이 8핀",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:02:11Z",
-   "url": "https://m.bunjang.co.kr/products/438678542",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464004837,
-   "title": "[S급]에어팟 맥스 실버",
-   "price": 199000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:45:33Z",
-   "url": "https://m.bunjang.co.kr/products/464004837",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458749157,
-   "title": "[단순개봉]에어팟 맥스 스타라이트 c타입",
-   "price": 359000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:44:46Z",
-   "url": "https://m.bunjang.co.kr/products/458749157",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464667256,
-   "title": "S급 풀박스 애플 에어팟 맥스1 8핀 스페이스 그레이 판매",
-   "price": 277000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T02:15:48Z",
-   "url": "https://m.bunjang.co.kr/products/464667256",
-   "favorites": 0,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 460331132,
-   "title": "에어팟맥스 C타입",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T01:48:34Z",
-   "url": "https://m.bunjang.co.kr/products/460331132",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451982780,
-   "title": "애플 에어팟 맥스 (USB-C) 미드나이트 국내정발 판매합니다  - 모델명: AirPods Max (USB-C / A3184) - 색상: 미드나이트 (Midnight) - 모델 코",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T01:37:19Z",
-   "url": "https://m.bunjang.co.kr/products/451982780",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462605632,
-   "title": "에어팟 맥스 실버 1세대 8핀",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T01:06:57Z",
-   "url": "https://m.bunjang.co.kr/products/462605632",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450674908,
-   "title": "에어팟 맥스 S급팝니다.",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T00:22:41Z",
-   "url": "https://m.bunjang.co.kr/products/450674908",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462890199,
-   "title": "S급) 애플 에어팟 맥스 스페이스 그레이 팝니다",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T00:22:37Z",
-   "url": "https://m.bunjang.co.kr/products/462890199",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464732986,
-   "title": "애플 에어팟 맥스 스페이스 그레이 2021년식 라이트닝 포트",
-   "price": 238000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T22:42:55Z",
-   "url": "https://m.bunjang.co.kr/products/464732986",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464732868,
-   "title": "애플 에어팟 맥스 1세대 라이트닝 미드나이트 (스마트케이스 포함)",
-   "price": 206000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T22:41:26Z",
-   "url": "https://m.bunjang.co.kr/products/464732868",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 464713353,
@@ -825,7 +1049,7 @@
   {
    "pid": 464606062,
    "title": "에어팟 맥스1 / 8핀 S급!",
-   "price": 280000,
+   "price": 270000,
    "status": "SELLING",
    "updated_at": "2026-12-26T12:46:04Z",
    "url": "https://m.bunjang.co.kr/products/464606062",
@@ -840,7 +1064,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T11:27:55Z",
    "url": "https://m.bunjang.co.kr/products/464627087",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -851,39 +1075,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T06:47:23Z",
    "url": "https://m.bunjang.co.kr/products/464541117",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464514501,
-   "title": "에어팟 맥스 8핀 색상 스페이스 그레이 A급 헤드폰, 헤드셋",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T05:19:49Z",
-   "url": "https://m.bunjang.co.kr/products/464514501",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464511850,
-   "title": "에어팟 맥스 C타입 실버 색상, A2096 헤드폰, 헤드셋 판매합니다",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T05:10:21Z",
-   "url": "https://m.bunjang.co.kr/products/464511850",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464509916,
-   "title": "에어팟 맥스 A2096, 8핀 실버 헤드폰, 헤드셋 판매합니다",
-   "price": 310000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T05:07:06Z",
-   "url": "https://m.bunjang.co.kr/products/464509916",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -900,56 +1091,12 @@
    "condition": "중고"
   },
   {
-   "pid": 464507388,
-   "title": "에어팟 맥스 8핀 핑크 색상 헤드폰, 헤드셋 판매합니다",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T05:03:30Z",
-   "url": "https://m.bunjang.co.kr/products/464507388",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464506134,
-   "title": "에어팟 맥스 8핀 스페이스 그레이 헤드폰, 헤드셋 판매합니다",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T04:59:25Z",
-   "url": "https://m.bunjang.co.kr/products/464506134",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464504790,
-   "title": "에어팟 맥스 8핀 실버 헤드폰, 헤드셋 판매합니다",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T04:54:27Z",
-   "url": "https://m.bunjang.co.kr/products/464504790",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464502121,
    "title": "에어팟 맥스 8핀 스카이블루 A급 헤드폰, 헤드셋",
    "price": 350000,
    "status": "SELLING",
    "updated_at": "2026-12-26T04:49:22Z",
    "url": "https://m.bunjang.co.kr/products/464502121",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464500668,
-   "title": "에어팟 맥스 A2096, 8핀 스카이 블루 헤드폰, 헤드셋 판매합니다",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T04:45:22Z",
-   "url": "https://m.bunjang.co.kr/products/464500668",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -975,133 +1122,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 464384091,
-   "title": "에어팟 맥스 c 타입 풀박 판매",
-   "price": 351500,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T00:28:41Z",
-   "url": "https://m.bunjang.co.kr/products/464384091",
-   "favorites": 0,
-   "tags": [
-    "풀박스"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 464267350,
-   "title": "애플 에어팟 맥스 블랙 A3184",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T22:47:03Z",
-   "url": "https://m.bunjang.co.kr/products/464267350",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464408139,
-   "title": "에어팟 맥스 퍼플 c타입",
-   "price": 360000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T17:10:01Z",
-   "url": "https://m.bunjang.co.kr/products/464408139",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464389397,
-   "title": "애플 에어팟 맥스 미드나이트 c타입",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T15:04:06Z",
-   "url": "https://m.bunjang.co.kr/products/464389397",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464329331,
-   "title": "애플 에어팟 맥스 c타입",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T11:15:39Z",
-   "url": "https://m.bunjang.co.kr/products/464329331",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464270096,
-   "title": "[S급]에어팟 맥스 그린 1세대 풀박스 구성",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T07:48:03Z",
-   "url": "https://m.bunjang.co.kr/products/464270096",
-   "favorites": 1,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 464253827,
-   "title": "애플 에어팟 맥스 실버",
-   "price": 195000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T06:40:25Z",
-   "url": "https://m.bunjang.co.kr/products/464253827",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464240893,
-   "title": "에어팟 맥스 미드나이트 C타입",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T05:44:42Z",
-   "url": "https://m.bunjang.co.kr/products/464240893",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464198297,
-   "title": "애플 에어팟 맥스 스페이스 그레이 + 케이스",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T02:15:14Z",
-   "url": "https://m.bunjang.co.kr/products/464198297",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464076283,
-   "title": "애플 에어팟 맥스 헤드폰 미드나이트",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T14:48:50Z",
-   "url": "https://m.bunjang.co.kr/products/464076283",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464016079,
-   "title": "에어팟 맥스",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T07:25:25Z",
-   "url": "https://m.bunjang.co.kr/products/464016079",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:45:00+09:00"
+ "collected_at": "2026-12-29T05:42:31+09:00"
 }

@@ -5,21 +5,21 @@
   "윌슨 블레이드 98 테니스 라켓"
  ],
  "search_totals": {
-  "윌슨 블레이드": 30,
+  "윌슨 블레이드": 32,
   "윌슨 블레이드 98 테니스 라켓": 3
  },
- "fetched": 33,
- "unique": 30,
- "kept": 26,
+ "fetched": 35,
+ "unique": 32,
+ "kept": 27,
  "used_for_stats": 24,
- "excluded_new": 2,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
   "count": 24,
   "count_before_iqr": 24,
   "median": 147000,
-  "mean": 171500,
+  "mean": 173500,
   "p25": 102500,
   "p75": 240000,
   "min": 60000,
@@ -27,11 +27,35 @@
  },
  "listings": [
   {
+   "pid": 465311890,
+   "title": "윌슨 블레이드 V10 98 프로 16x19 시타급 팝니다",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T18:53:46Z",
+   "url": "https://m.bunjang.co.kr/products/465311890",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465223354,
+   "title": "윌슨 블레이드 v8 테니스 라켓 미사용 새제품",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T11:35:00Z",
+   "url": "https://m.bunjang.co.kr/products/465223354",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 463708787,
    "title": "존윌슨 패턴99 91/4사이즈 피겨 스케이트 블레이드 날",
-   "price": 97000,
+   "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T11:18:35Z",
+   "updated_at": "2026-12-28T05:02:34Z",
    "url": "https://m.bunjang.co.kr/products/463708787",
    "favorites": 0,
    "tags": [],
@@ -55,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T08:52:42Z",
    "url": "https://m.bunjang.co.kr/products/463477463",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -77,17 +101,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T05:01:19Z",
    "url": "https://m.bunjang.co.kr/products/462124752",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462078344,
-   "title": "윌슨 블레이드 V9 테니스 라켓",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T01:28:29Z",
-   "url": "https://m.bunjang.co.kr/products/462078344",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -317,5 +330,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:19:15+09:00"
+ "collected_at": "2026-12-29T06:16:07+09:00"
 }

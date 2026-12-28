@@ -12,30 +12,43 @@
  },
  "fetched": 143,
  "unique": 62,
- "kept": 41,
- "used_for_stats": 30,
+ "kept": 40,
+ "used_for_stats": 29,
  "excluded_new": 11,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 22,
  "stats": {
-  "count": 30,
-  "count_before_iqr": 30,
-  "median": 708000,
-  "mean": 742167,
-  "p25": 522500,
-  "p75": 975000,
+  "count": 29,
+  "count_before_iqr": 29,
+  "median": 700000,
+  "mean": 725690,
+  "p25": 515000,
+  "p75": 950000,
   "min": 229000,
-  "max": 1200000
+  "max": 1150000
  },
  "listings": [
+  {
+   "pid": 461118826,
+   "title": "LG 스탠바이미 2 27인치 미개봉 새상품",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:22:30Z",
+   "url": "https://m.bunjang.co.kr/products/461118826",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 450157149,
    "title": "LG 스탠바이미",
    "price": 560000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T08:24:01Z",
+   "updated_at": "2026-12-28T00:13:25Z",
    "url": "https://m.bunjang.co.kr/products/450157149",
-   "favorites": 27,
+   "favorites": 28,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T14:04:24Z",
    "url": "https://m.bunjang.co.kr/products/101075640",
-   "favorites": 331,
+   "favorites": 330,
    "tags": [],
    "condition": "중고"
   },
@@ -97,7 +110,7 @@
   {
    "pid": 452157546,
    "title": "LG스탠바이미 1세대 27ART10DSPL.AKR 돌비제품",
-   "price": 650000,
+   "price": 630000,
    "status": "SELLING",
    "updated_at": "2026-12-19T05:08:53Z",
    "url": "https://m.bunjang.co.kr/products/452157546",
@@ -115,30 +128,6 @@
    "favorites": 7,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 461062357,
-   "title": "LG 스탠바이미 2 맥스 32인치 최고급형",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T04:33:10Z",
-   "url": "https://m.bunjang.co.kr/products/461062357",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461118826,
-   "title": "LG 스탠바이미 2 27인치 미개봉 새상품",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T10:35:33Z",
-   "url": "https://m.bunjang.co.kr/products/461118826",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 452785859,
@@ -220,7 +209,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-21T08:35:43Z",
    "url": "https://m.bunjang.co.kr/products/441904746",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
@@ -505,5 +494,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-28T05:54:48+09:00"
+ "collected_at": "2026-12-29T05:52:10+09:00"
 }

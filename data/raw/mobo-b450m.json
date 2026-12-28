@@ -5,27 +5,60 @@
   "B450M 메인보드"
  ],
  "search_totals": {
-  "B450M": 83,
-  "B450M 메인보드": 62
+  "B450M": 86,
+  "B450M 메인보드": 64
  },
- "fetched": 145,
- "unique": 83,
- "kept": 23,
- "used_for_stats": 23,
+ "fetched": 151,
+ "unique": 86,
+ "kept": 25,
+ "used_for_stats": 25,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 60,
+ "dropped": 61,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
+  "count": 25,
+  "count_before_iqr": 25,
   "median": 79000,
-  "mean": 77389,
-  "p25": 67000,
-  "p75": 83000,
+  "mean": 76758,
+  "p25": 68000,
+  "p75": 82500,
   "min": 47000,
   "max": 100000
  },
  "listings": [
+  {
+   "pid": 465079836,
+   "title": "기가바이트 B450M DS3H 메인보드",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:52:31Z",
+   "url": "https://m.bunjang.co.kr/products/465079836",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465075927,
+   "title": "ASRock B450M Pro4 메인보드",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:34:32Z",
+   "url": "https://m.bunjang.co.kr/products/465075927",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445361745,
+   "title": "기가바이트 B450M DS3H",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T00:17:23Z",
+   "url": "https://m.bunjang.co.kr/products/445361745",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443242238,
    "title": "GIGABYTE B450M DS3H 메인보드",
@@ -51,7 +84,7 @@
   {
    "pid": 435732950,
    "title": "기가바이트 B450M DS3H(CF) AM4 보드 판매합니다.",
-   "price": 67000,
+   "price": 66000,
    "status": "SELLING",
    "updated_at": "2026-12-26T01:16:31Z",
    "url": "https://m.bunjang.co.kr/products/435732950",
@@ -122,17 +155,6 @@
    "updated_at": "2026-12-20T16:23:11Z",
    "url": "https://m.bunjang.co.kr/products/463035638",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445361745,
-   "title": "기가바이트 B450M DS3H",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T00:30:26Z",
-   "url": "https://m.bunjang.co.kr/products/445361745",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -280,5 +302,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:24:09+09:00"
+ "collected_at": "2026-12-29T06:20:55+09:00"
 }

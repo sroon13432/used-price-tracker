@@ -6,47 +6,83 @@
   "XSX"
  ],
  "search_totals": {
-  "엑스박스 시리즈 X": 61,
-  "Xbox Series X": 61,
-  "XSX": 45056
+  "엑스박스 시리즈 X": 65,
+  "Xbox Series X": 65,
+  "XSX": 44959
  },
- "fetched": 242,
- "unique": 181,
- "kept": 17,
- "used_for_stats": 17,
- "excluded_new": 0,
+ "fetched": 250,
+ "unique": 185,
+ "kept": 19,
+ "used_for_stats": 18,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 164,
+ "dropped": 166,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
+  "count": 15,
+  "count_before_iqr": 18,
   "median": 700000,
-  "mean": 717118,
-  "p25": 635500,
-  "p75": 800000,
+  "mean": 708733,
+  "p25": 650000,
+  "p75": 750000,
   "min": 500000,
-  "max": 1000000
+  "max": 900000
  },
  "listings": [
   {
-   "pid": 464424234,
-   "title": "Xbox Series X + 포르자 호라이즌 6 CD 판매",
-   "price": 590000,
+   "pid": 465240740,
+   "title": "씨게이트 Xbox Series X/S 1TB 확장 스토리지",
+   "price": 190000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T22:31:27Z",
-   "url": "https://m.bunjang.co.kr/products/464424234",
-   "favorites": 3,
+   "updated_at": "2026-12-28T12:29:33Z",
+   "url": "https://m.bunjang.co.kr/products/465240740",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 464184682,
-   "title": "엑스박스 시리즈 X",
-   "price": 620000,
+   "pid": 423157812,
+   "title": "씨게이트 Xbox Series X/S 1TB 확장 스토리지",
+   "price": 189000,
    "status": "SELLING",
-   "updated_at": "2026-12-25T00:54:14Z",
-   "url": "https://m.bunjang.co.kr/products/464184682",
+   "updated_at": "2026-12-28T12:26:59Z",
+   "url": "https://m.bunjang.co.kr/products/423157812",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465237488,
+   "title": "XBOX Series X 1TB SSD S급",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:20:06Z",
+   "url": "https://m.bunjang.co.kr/products/465237488",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465117536,
+   "title": "엑스박스 시리즈 X (미개봉급)",
+   "price": 673000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T05:20:06Z",
+   "url": "https://m.bunjang.co.kr/products/465117536",
    "favorites": 3,
+   "tags": [
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463759034,
+   "title": "Xbox Series X 1TB 엑스박스 시리즈 X 판매",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:38:03Z",
+   "url": "https://m.bunjang.co.kr/products/463759034",
+   "favorites": 4,
    "tags": [
     "박스있음"
    ],
@@ -91,26 +127,13 @@
    "condition": "중고"
   },
   {
-   "pid": 463759034,
-   "title": "Xbox Series X 1TB 엑스박스 시리즈 X 판매",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T09:02:26Z",
-   "url": "https://m.bunjang.co.kr/products/463759034",
-   "favorites": 3,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 462848697,
    "title": "엑스박스 시리즈 X 1TB 본체 + 패드 4개 풀박스 판매합니다",
    "price": 650000,
    "status": "SELLING",
    "updated_at": "2026-12-23T05:44:15Z",
    "url": "https://m.bunjang.co.kr/products/462848697",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [
     "풀박스",
     "박스있음"
@@ -231,7 +254,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-06T14:13:48Z",
    "url": "https://m.bunjang.co.kr/products/437876278",
-   "favorites": 88,
+   "favorites": 87,
    "tags": [],
    "condition": "중고"
   },
@@ -247,5 +270,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:49:54+09:00"
+ "collected_at": "2026-12-29T05:47:22+09:00"
 }

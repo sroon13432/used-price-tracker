@@ -4,26 +4,37 @@
   "하모니카"
  ],
  "search_totals": {
-  "하모니카": 176
+  "하모니카": 175
  },
  "fetched": 120,
  "unique": 118,
- "kept": 24,
- "used_for_stats": 19,
+ "kept": 25,
+ "used_for_stats": 20,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 94,
+ "dropped": 93,
  "stats": {
   "count": 18,
-  "count_before_iqr": 19,
-  "median": 44000,
-  "mean": 54989,
+  "count_before_iqr": 20,
+  "median": 43000,
+  "mean": 51100,
   "p25": 40000,
-  "p75": 62500,
+  "p75": 56250,
   "min": 40000,
-  "max": 110000
+  "max": 100000
  },
  "listings": [
+  {
+   "pid": 457442664,
+   "title": "고전키티 하모니카 핑크",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:27:25Z",
+   "url": "https://m.bunjang.co.kr/products/457442664",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447279611,
    "title": "프로미스나인 2022 하모니카키링,포카 콘서트",
@@ -37,23 +48,12 @@
   },
   {
    "pid": 460360371,
-   "title": "빈티지 독일호너] 크로모니카 270(64크로매틱)원목바디하모니카C키",
+   "title": "빈티지 독일호너] 크로모니카 280(64크로매틱)원목바디하모니카C키",
    "price": 110000,
    "status": "SELLING",
    "updated_at": "2026-12-25T09:34:02Z",
    "url": "https://m.bunjang.co.kr/products/460360371",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457442664,
-   "title": "고전키티 하모니카 핑크",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T04:02:35Z",
-   "url": "https://m.bunjang.co.kr/products/457442664",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T00:47:27Z",
    "url": "https://m.bunjang.co.kr/products/461790156",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -102,6 +102,17 @@
    "updated_at": "2026-12-06T03:38:56Z",
    "url": "https://m.bunjang.co.kr/products/457747224",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395740002,
+   "title": "빔즈 쇼와 미니 하모니카 키링",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-05T16:01:30Z",
+   "url": "https://m.bunjang.co.kr/products/395740002",
+   "favorites": 18,
    "tags": [],
    "condition": "중고"
   },
@@ -299,5 +310,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:43:43+09:00"
+ "collected_at": "2026-12-29T06:35:18+09:00"
 }

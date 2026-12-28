@@ -6,28 +6,50 @@
   "Canon RP"
  ],
  "search_totals": {
-  "캐논 RP": 19,
-  "EOS RP": 18,
-  "Canon RP": 19
+  "캐논 RP": 21,
+  "EOS RP": 20,
+  "Canon RP": 21
  },
- "fetched": 56,
- "unique": 22,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 62,
+ "unique": 24,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 16,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 8,
+  "count_before_iqr": 8,
   "median": 1000000,
   "mean": 990000,
-  "p25": 912500,
-  "p75": 1062500,
+  "p25": 942500,
+  "p75": 1037500,
   "min": 860000,
   "max": 1100000
  },
  "listings": [
+  {
+   "pid": 465151268,
+   "title": "캐논 EOS RP 풀프레임 미러리스 + RF 50mm F1.8 렌즈 세트 판매",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T07:23:52Z",
+   "url": "https://m.bunjang.co.kr/products/465151268",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465066344,
+   "title": "캐논 EOS RP  + 50mmf1.8 단렌즈",
+   "price": 980000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:47:31Z",
+   "url": "https://m.bunjang.co.kr/products/465066344",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458936447,
    "title": "캐논eos rp",
@@ -95,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:54:48+09:00"
+ "collected_at": "2026-12-29T05:47:22+09:00"
 }

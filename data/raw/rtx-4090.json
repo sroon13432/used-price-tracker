@@ -6,28 +6,39 @@
   "지포스 4090"
  ],
  "search_totals": {
-  "RTX 4090": 250,
-  "4090 그래픽카드": 44,
+  "RTX 4090": 252,
+  "4090 그래픽카드": 46,
   "지포스 4090": 2
  },
- "fetched": 153,
- "unique": 109,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 157,
+ "unique": 111,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 107,
+ "dropped": 108,
  "stats": {
-  "count": 2,
-  "median": 3830000,
-  "mean": 3830000,
+  "count": 3,
+  "median": 4200000,
+  "mean": 4186667,
   "p25": 3460000,
-  "p75": 4200000,
+  "p75": 4900000,
   "min": 3460000,
-  "max": 4200000,
+  "max": 4900000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465198339,
+   "title": "그래픽카드 4090 화이트 팝니다",
+   "price": 4900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T10:08:44Z",
+   "url": "https://m.bunjang.co.kr/products/465198339",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 427936614,
    "title": "ASUS ROG STRIX SCAR 18 rtx4090,램64기가 겜트북 끝판왕 ssd 4테라 업글 판매",
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:40:07+09:00"
+ "collected_at": "2026-12-29T05:37:43+09:00"
 }

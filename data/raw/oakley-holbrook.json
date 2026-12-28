@@ -4,26 +4,37 @@
   "오클리 홀브룩"
  ],
  "search_totals": {
-  "오클리 홀브룩": 74
+  "오클리 홀브룩": 73
  },
- "fetched": 74,
- "unique": 74,
- "kept": 38,
- "used_for_stats": 26,
+ "fetched": 73,
+ "unique": 73,
+ "kept": 37,
+ "used_for_stats": 25,
  "excluded_new": 12,
  "excluded_variant": 0,
  "dropped": 36,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 26,
-  "median": 137000,
-  "mean": 122558,
-  "p25": 100000,
-  "p75": 149250,
+  "count": 25,
+  "count_before_iqr": 25,
+  "median": 139000,
+  "mean": 124460,
+  "p25": 105000,
+  "p75": 149500,
   "min": 50000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 386210173,
+   "title": "오클리 홀브룩 선글라스 안경테 OX8100-02 56사이즈",
+   "price": 143000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T22:09:25Z",
+   "url": "https://m.bunjang.co.kr/products/386210173",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 342060658,
    "title": "오클리 홀브룩 편광 선글라스",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T11:35:59Z",
    "url": "https://m.bunjang.co.kr/products/342060658",
-   "favorites": 76,
+   "favorites": 77,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T09:51:53Z",
    "url": "https://m.bunjang.co.kr/products/464905262",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T09:25:34Z",
    "url": "https://m.bunjang.co.kr/products/364750477",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [
     "미개봉/새것"
    ],
@@ -84,17 +95,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 463302519,
-   "title": "오클리 편광 홀브룩 믹스 선글래스",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:07:45Z",
-   "url": "https://m.bunjang.co.kr/products/463302519",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463380139,
    "title": "오클리 홀브룩 타렉스렌즈 팝니다",
    "price": 150000,
@@ -112,7 +112,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T11:01:32Z",
    "url": "https://m.bunjang.co.kr/products/434330899",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -280,17 +280,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 386210173,
-   "title": "오클리 홀브룩 선글라스 안경테 OX8100-02 56사이즈",
-   "price": 143000,
-   "status": "SELLING",
-   "updated_at": "2026-09-22T09:28:42Z",
-   "url": "https://m.bunjang.co.kr/products/386210173",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 386212358,
@@ -470,5 +459,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:33:57+09:00"
+ "collected_at": "2026-12-29T06:25:42+09:00"
 }

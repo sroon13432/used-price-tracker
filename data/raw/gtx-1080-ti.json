@@ -7,27 +7,38 @@
  ],
  "search_totals": {
   "GTX 1080 Ti": 28,
-  "1080ti": 31,
+  "1080ti": 28,
   "지포스 1080 Ti": 9
  },
- "fetched": 68,
- "unique": 45,
+ "fetched": 65,
+ "unique": 43,
  "kept": 17,
  "used_for_stats": 17,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 26,
  "stats": {
   "count": 14,
   "count_before_iqr": 17,
-  "median": 205000,
-  "mean": 216929,
-  "p25": 194500,
+  "median": 200000,
+  "mean": 213857,
+  "p25": 190000,
   "p75": 250500,
-  "min": 180000,
+  "min": 170000,
   "max": 280000
  },
  "listings": [
+  {
+   "pid": 465171578,
+   "title": "gtx 1080 ti",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T08:30:56Z",
+   "url": "https://m.bunjang.co.kr/products/465171578",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464795877,
    "title": "조탁 GTX1080Ti 11G SLI 듀얼 그래픽 카드",
@@ -35,18 +46,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T04:10:12Z",
    "url": "https://m.bunjang.co.kr/products/464795877",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 459324761,
    "title": "중고 rtx1080ti  11g  앤비디아 블랙에디션",
-   "price": 193000,
+   "price": 190000,
    "status": "SELLING",
    "updated_at": "2026-12-26T03:28:15Z",
    "url": "https://m.bunjang.co.kr/products/459324761",
-   "favorites": 7,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T02:36:43Z",
    "url": "https://m.bunjang.co.kr/products/459333786",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -123,7 +134,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T08:22:38Z",
    "url": "https://m.bunjang.co.kr/products/461615914",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -167,7 +178,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-30T13:34:25Z",
    "url": "https://m.bunjang.co.kr/products/427424007",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -194,17 +205,6 @@
    "condition": "중고"
   },
   {
-   "pid": 378094325,
-   "title": "어로스 1080ti 익스트림 에디션 11g 팝니다",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-06-05T13:01:39Z",
-   "url": "https://m.bunjang.co.kr/products/378094325",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 399397448,
    "title": "MANLI 지포스 GTX1080 Ti Gallardo D5X 11GB",
    "price": 180000,
@@ -216,5 +216,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:49:54+09:00"
+ "collected_at": "2026-12-29T05:47:22+09:00"
 }

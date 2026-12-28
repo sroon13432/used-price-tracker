@@ -6,34 +6,45 @@
   "스타일러 의류관리기"
  ],
  "search_totals": {
-  "LG 스타일러": 110,
-  "엘지 스타일러": 110,
-  "스타일러 의류관리기": 19
+  "LG 스타일러": 113,
+  "엘지 스타일러": 113,
+  "스타일러 의류관리기": 18
  },
- "fetched": 239,
- "unique": 122,
- "kept": 76,
- "used_for_stats": 69,
+ "fetched": 244,
+ "unique": 124,
+ "kept": 77,
+ "used_for_stats": 70,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 46,
+ "dropped": 47,
  "stats": {
-  "count": 68,
-  "count_before_iqr": 69,
+  "count": 67,
+  "count_before_iqr": 70,
   "median": 650000,
-  "mean": 716897,
-  "p25": 512500,
-  "p75": 875000,
+  "mean": 692970,
+  "p25": 500000,
+  "p75": 800000,
   "min": 200000,
-  "max": 1500000
+  "max": 1400000
  },
  "listings": [
+  {
+   "pid": 465293311,
+   "title": "LG 올뉴 스타일러 오브제 5벌 샌드베이지 | 사용감 없음 | SC5MBR4E",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T15:34:56Z",
+   "url": "https://m.bunjang.co.kr/products/465293311",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 386461019,
    "title": "엘지 스타일러 3벌 10대 팝니다",
    "price": 400000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T17:05:12Z",
+   "updated_at": "2026-12-28T09:10:58Z",
    "url": "https://m.bunjang.co.kr/products/386461019",
    "favorites": 15,
    "tags": [],
@@ -90,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T09:43:39Z",
    "url": "https://m.bunjang.co.kr/products/464301446",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -881,5 +892,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:54:48+09:00"
+ "collected_at": "2026-12-29T05:52:10+09:00"
 }

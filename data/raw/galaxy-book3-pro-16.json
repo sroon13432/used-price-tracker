@@ -10,22 +10,58 @@
  },
  "fetched": 99,
  "unique": 68,
- "kept": 8,
- "used_for_stats": 7,
+ "kept": 10,
+ "used_for_stats": 9,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 60,
+ "dropped": 58,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
+  "count": 9,
+  "count_before_iqr": 9,
   "median": 1000000,
-  "mean": 1098429,
-  "p25": 980000,
-  "p75": 1300000,
-  "min": 979000,
-  "max": 1400000
+  "mean": 1115444,
+  "p25": 979500,
+  "p75": 1350000,
+  "min": 850000,
+  "max": 1500000
  },
  "listings": [
+  {
+   "pid": 438152683,
+   "title": "삼성 신형 초경량 고성능 갤럭시북3 프로/아몰레드2X/램16G",
+   "price": 980000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T18:37:27Z",
+   "url": "https://m.bunjang.co.kr/products/438152683",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465294388,
+   "title": "삼성 갤럭시북3 프로 i5 13세대 16G 256GB 풀박스",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T15:41:11Z",
+   "url": "https://m.bunjang.co.kr/products/465294388",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465237151,
+   "title": "삼성 갤럭시북3 프로 16인치 i7 / 램 32GB / SSD 1TB 고사양 모델",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:18:54Z",
+   "url": "https://m.bunjang.co.kr/products/465237151",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460260166,
    "title": "삼성 신형 초경량 고성능 갤럭시북3 프로/램16G,512G",
@@ -49,24 +85,13 @@
    "condition": "중고"
   },
   {
-   "pid": 438152683,
-   "title": "삼성 신형 초경량 고성능 갤럭시북3 프로/아몰레드2X/램16G",
-   "price": 980000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T15:04:31Z",
-   "url": "https://m.bunjang.co.kr/products/438152683",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461641933,
    "title": "1534번 삼성 갤럭시북3 Pro 15.6인치 i7-1260P 16GB 512GB",
    "price": 979000,
    "status": "SELLING",
    "updated_at": "2026-12-16T09:55:16Z",
    "url": "https://m.bunjang.co.kr/products/461641933",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -101,7 +126,7 @@
    "status": "SELLING",
    "updated_at": "2026-03-24T11:43:03Z",
    "url": "https://m.bunjang.co.kr/products/396358537",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -117,5 +142,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T05:56:58+09:00"
 }

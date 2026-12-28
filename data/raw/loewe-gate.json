@@ -8,22 +8,55 @@
  },
  "fetched": 60,
  "unique": 58,
- "kept": 39,
- "used_for_stats": 39,
+ "kept": 40,
+ "used_for_stats": 40,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 19,
+ "dropped": 18,
  "stats": {
-  "count": 39,
-  "count_before_iqr": 39,
-  "median": 990000,
-  "mean": 1030897,
-  "p25": 720000,
-  "p75": 1300000,
+  "count": 40,
+  "count_before_iqr": 40,
+  "median": 995000,
+  "mean": 1042625,
+  "p25": 737750,
+  "p75": 1375000,
   "min": 480000,
   "max": 1650000
  },
  "listings": [
+  {
+   "pid": 464697536,
+   "title": "로에베 미니 게이트백",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:57:48Z",
+   "url": "https://m.bunjang.co.kr/products/464697536",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 353826502,
+   "title": "로에베 게이트백 미니 정품 여성 가방",
+   "price": 1190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:49:45Z",
+   "url": "https://m.bunjang.co.kr/products/353826502",
+   "favorites": 30,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 392215030,
+   "title": "(정품) 로에베 게이트 소프트 카프스킨 자카드 미니_블랙",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:19:33Z",
+   "url": "https://m.bunjang.co.kr/products/392215030",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 373818633,
    "title": "로에베 미니 게이트 듀얼백 소프트 카프스킨 A650N46X13",
@@ -43,17 +76,6 @@
    "updated_at": "2026-12-27T10:20:29Z",
    "url": "https://m.bunjang.co.kr/products/464913797",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392215030,
-   "title": "(정품) 로에베 게이트 소프트 카프스킨 자카드 미니_블랙",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T09:46:53Z",
-   "url": "https://m.bunjang.co.kr/products/392215030",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -98,17 +120,6 @@
    "updated_at": "2026-12-18T17:42:10Z",
    "url": "https://m.bunjang.co.kr/products/419578200",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 353826502,
-   "title": "로에베 게이트백 미니 정품 여성 가방",
-   "price": 1190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T02:17:50Z",
-   "url": "https://m.bunjang.co.kr/products/353826502",
-   "favorites": 30,
    "tags": [],
    "condition": "중고"
   },
@@ -454,5 +465,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:38:50+09:00"
+ "collected_at": "2026-12-29T06:30:30+09:00"
 }

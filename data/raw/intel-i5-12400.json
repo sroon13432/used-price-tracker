@@ -5,23 +5,23 @@
   "인텔 코어 i5-12400"
  ],
  "search_totals": {
-  "i5-12400": 82,
-  "인텔 코어 i5-12400": 15
+  "i5-12400": 83,
+  "인텔 코어 i5-12400": 18
  },
- "fetched": 97,
- "unique": 80,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 101,
+ "unique": 83,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 70,
+ "dropped": 72,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 188775,
-  "mean": 183455,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 196000,
+  "mean": 187686,
   "p25": 140000,
-  "p75": 218500,
+  "p75": 220000,
   "min": 130000,
   "max": 235000
  },
@@ -31,9 +31,31 @@
    "title": "i5 12400 h610m 보드셋",
    "price": 218000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T04:12:11Z",
+   "updated_at": "2026-12-28T05:38:00Z",
    "url": "https://m.bunjang.co.kr/products/462729732",
    "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441860304,
+   "title": "CPU i5 12400 H610 보드셋 / i5 11400 h510 쿨러포함 보드셋 팝니다",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:31:45Z",
+   "url": "https://m.bunjang.co.kr/products/441860304",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464757020,
+   "title": "인텔 코어i5-12400 CPU 1개",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T01:38:21Z",
+   "url": "https://m.bunjang.co.kr/products/464757020",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +67,6 @@
    "updated_at": "2026-12-27T01:14:22Z",
    "url": "https://m.bunjang.co.kr/products/441404353",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441860304,
-   "title": "CPU i5 12400 H610 보드셋 / i5 11400 h510 쿨러포함 보드셋 팝니다",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T08:01:40Z",
-   "url": "https://m.bunjang.co.kr/products/441860304",
-   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -140,5 +151,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

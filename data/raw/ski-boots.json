@@ -4,26 +4,37 @@
   "스키 부츠"
  ],
  "search_totals": {
-  "스키 부츠": 505
+  "스키 부츠": 499
  },
  "fetched": 120,
  "unique": 119,
- "kept": 61,
- "used_for_stats": 58,
+ "kept": 62,
+ "used_for_stats": 59,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 58,
+ "dropped": 57,
  "stats": {
-  "count": 53,
-  "count_before_iqr": 58,
+  "count": 54,
+  "count_before_iqr": 59,
   "median": 120000,
-  "mean": 140789,
+  "mean": 141330,
   "p25": 90000,
-  "p75": 189500,
+  "p75": 189250,
   "min": 40000,
   "max": 350000
  },
  "listings": [
+  {
+   "pid": 465251492,
+   "title": "테크니카 Mach Sport LVW 스키 부츠 그레이 24/24.5",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:01:51Z",
+   "url": "https://m.bunjang.co.kr/products/465251492",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462821676,
    "title": "테크니카 스키 부츠",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T14:10:48Z",
    "url": "https://m.bunjang.co.kr/products/462821676",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -212,17 +223,6 @@
    "updated_at": "2026-12-01T11:18:54Z",
    "url": "https://m.bunjang.co.kr/products/385315303",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452577658,
-   "title": "아토믹 스키 부츠 3 120 레드 블랙",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-11-26T10:06:37Z",
-   "url": "https://m.bunjang.co.kr/products/452577658",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -702,7 +702,18 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 380900523,
+   "title": "스키 부츠 235mm",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-01-07T14:58:11Z",
+   "url": "https://m.bunjang.co.kr/products/380900523",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:24:09+09:00"
+ "collected_at": "2026-12-29T06:16:07+09:00"
 }

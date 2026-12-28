@@ -5,33 +5,44 @@
   "홈캠 CCTV"
  ],
  "search_totals": {
-  "홈캠": 153,
-  "홈캠 CCTV": 25
+  "홈캠": 152,
+  "홈캠 CCTV": 24
  },
- "fetched": 145,
- "unique": 127,
- "kept": 32,
- "used_for_stats": 24,
+ "fetched": 144,
+ "unique": 126,
+ "kept": 31,
+ "used_for_stats": 23,
  "excluded_new": 8,
  "excluded_variant": 0,
  "dropped": 95,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 24,
-  "median": 55000,
-  "mean": 61582,
-  "p25": 49075,
-  "p75": 70000,
+  "count": 23,
+  "count_before_iqr": 23,
+  "median": 56400,
+  "mean": 69730,
+  "p25": 50000,
+  "p75": 90000,
   "min": 40000,
-  "max": 100000
+  "max": 150000
  },
  "listings": [
+  {
+   "pid": 460558214,
+   "title": "스마트 홈캠 프로 플러스",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T16:18:24Z",
+   "url": "https://m.bunjang.co.kr/products/460558214",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464588682,
    "title": "샤오미 C700 스마트 카메라 4K 홈캠 / MJSXJ21CM",
    "price": 56800,
    "status": "SELLING",
-   "updated_at": "2026-12-27T15:10:53Z",
+   "updated_at": "2026-12-28T15:54:39Z",
    "url": "https://m.bunjang.co.kr/products/464588682",
    "favorites": 1,
    "tags": [],
@@ -42,9 +53,20 @@
    "title": "씨앤케어 홈캠 국내서버 가정용CCTV 홈카메라 400만화소",
    "price": 40000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T11:16:27Z",
+   "updated_at": "2026-12-28T11:08:39Z",
    "url": "https://m.bunjang.co.kr/products/464931075",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428344419,
+   "title": "현관 CCTV 초소형 무선 와이파이 홈캠 가정용 문앞 초미니 아파트 도어 캠앤",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T05:58:33Z",
+   "url": "https://m.bunjang.co.kr/products/428344419",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -56,17 +78,6 @@
    "updated_at": "2026-12-26T19:08:46Z",
    "url": "https://m.bunjang.co.kr/products/460594719",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428344419,
-   "title": "현관 CCTV 초소형 무선 와이파이 홈캠 가정용 문앞 초미니 아파트 도어 캠앤",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T04:16:30Z",
-   "url": "https://m.bunjang.co.kr/products/428344419",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -93,17 +104,6 @@
    "condition": "중고"
   },
   {
-   "pid": 460558214,
-   "title": "스마트 홈캠 프로 플러스",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T10:16:06Z",
-   "url": "https://m.bunjang.co.kr/products/460558214",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 408181007,
    "title": "알레도 4K CCTV 무선 카메라 홈캠 펫캠 (미개봉)",
    "price": 50000,
@@ -115,17 +115,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464004102,
-   "title": "Hiseeu IP66 방수 CCTV 카메라",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T06:40:04Z",
-   "url": "https://m.bunjang.co.kr/products/464004102",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 463903232,
@@ -395,5 +384,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:33:57+09:00"
+ "collected_at": "2026-12-29T06:25:42+09:00"
 }

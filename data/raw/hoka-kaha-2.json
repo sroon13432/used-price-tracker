@@ -5,27 +5,40 @@
   "호카 카하 2"
  ],
  "search_totals": {
-  "호카 카하": 64,
-  "호카 카하 2": 58
+  "호카 카하": 63,
+  "호카 카하 2": 57
  },
- "fetched": 122,
- "unique": 64,
- "kept": 30,
- "used_for_stats": 29,
+ "fetched": 120,
+ "unique": 63,
+ "kept": 29,
+ "used_for_stats": 28,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 34,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 29,
-  "median": 159000,
-  "mean": 144728,
-  "p25": 105000,
+  "count": 28,
+  "count_before_iqr": 28,
+  "median": 159500,
+  "mean": 147396,
+  "p25": 110000,
   "p75": 180000,
   "min": 65000,
   "max": 220000
  },
  "listings": [
+  {
+   "pid": 409496160,
+   "title": "새상품) 호카 카하 GTX 2 블루코랄 245",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T22:28:57Z",
+   "url": "https://m.bunjang.co.kr/products/409496160",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 464807731,
    "title": "호카 카하2 로우 GTX 고어텍스 250 (베이지)",
@@ -36,19 +49,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 409496160,
-   "title": "새상품) 호카 카하 GTX 2 블루코랄 245",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T00:27:21Z",
-   "url": "https://m.bunjang.co.kr/products/409496160",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 464050083,
@@ -123,7 +123,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T07:16:42Z",
    "url": "https://m.bunjang.co.kr/products/462802441",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -190,17 +190,6 @@
    "updated_at": "2026-12-03T08:23:14Z",
    "url": "https://m.bunjang.co.kr/products/456560555",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456560068,
-   "title": "호카 카하 로우 네이비 290사이즈",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-03T08:21:58Z",
-   "url": "https://m.bunjang.co.kr/products/456560068",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -359,5 +348,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:38:50+09:00"
+ "collected_at": "2026-12-29T06:30:30+09:00"
 }

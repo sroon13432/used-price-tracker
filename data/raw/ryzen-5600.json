@@ -6,17 +6,17 @@
   "5600 CPU"
  ],
  "search_totals": {
-  "라이젠 5600": 572,
-  "Ryzen 5600": 572,
+  "라이젠 5600": 356,
+  "Ryzen 5600": 356,
   "5600 CPU": 29
  },
  "fetched": 269,
- "unique": 89,
- "kept": 1,
+ "unique": 95,
+ "kept": 2,
  "used_for_stats": 1,
- "excluded_new": 0,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 88,
+ "dropped": 93,
  "stats": {
   "count": 1,
   "median": 165000,
@@ -29,6 +29,19 @@
  },
  "listings": [
   {
+   "pid": 190393648,
+   "title": "라이젠 5600 미개봉 새제품 팝니다.",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T00:10:42Z",
+   "url": "https://m.bunjang.co.kr/products/190393648",
+   "favorites": 107,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 400481368,
    "title": "AMD라이젠5 5600 CPU 팝니다",
    "price": 165000,
@@ -40,5 +53,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:40:07+09:00"
+ "collected_at": "2026-12-29T05:37:43+09:00"
 }

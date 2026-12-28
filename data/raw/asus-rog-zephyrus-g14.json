@@ -6,36 +6,58 @@
   "제피러스 G14"
  ],
  "search_totals": {
-  "ROG 제피러스 G14": 3,
-  "ASUS G14": 50,
-  "제피러스 G14": 11
+  "ROG 제피러스 G14": 4,
+  "ASUS G14": 53,
+  "제피러스 G14": 12
  },
- "fetched": 64,
- "unique": 56,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 69,
+ "unique": 59,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 50,
+ "dropped": 52,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 910000,
-  "mean": 1008333,
-  "p25": 845000,
-  "p75": 1187500,
-  "min": 830000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 900000,
+  "mean": 971429,
+  "p25": 830000,
+  "p75": 1100000,
+  "min": 750000,
   "max": 1450000
  },
  "listings": [
+  {
+   "pid": 412395829,
+   "title": "아수스 노트북  제피러스 G14 RTX 3060",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T08:23:34Z",
+   "url": "https://m.bunjang.co.kr/products/412395829",
+   "favorites": 22,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464191397,
    "title": "제피러스 g14 3060 램 32gb",
    "price": 850000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T20:05:00Z",
+   "updated_at": "2026-12-28T04:05:00Z",
    "url": "https://m.bunjang.co.kr/products/464191397",
-   "favorites": 4,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465064055,
+   "title": "ASUS ROG 제피러스 G14 화이트 게이밍 노트북",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:34:07Z",
+   "url": "https://m.bunjang.co.kr/products/465064055",
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -46,18 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T12:55:49Z",
    "url": "https://m.bunjang.co.kr/products/464965004",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 412395829,
-   "title": "아수스 노트북  제피러스 G14 RTX 3060",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:40:55Z",
-   "url": "https://m.bunjang.co.kr/products/412395829",
-   "favorites": 21,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T09:59:34Z",
    "url": "https://m.bunjang.co.kr/products/464907574",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -97,5 +108,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:45:00+09:00"
+ "collected_at": "2026-12-29T05:42:31+09:00"
 }

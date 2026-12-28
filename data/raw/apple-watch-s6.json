@@ -5,25 +5,25 @@
   "애플워치 시리즈 6"
  ],
  "search_totals": {
-  "애플워치 6": 669,
-  "애플워치 시리즈 6": 61
+  "애플워치 6": 664,
+  "애플워치 시리즈 6": 60
  },
- "fetched": 181,
- "unique": 160,
+ "fetched": 180,
+ "unique": 158,
  "kept": 17,
  "used_for_stats": 17,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 143,
+ "dropped": 141,
  "stats": {
   "count": 17,
   "count_before_iqr": 17,
   "median": 100000,
-  "mean": 130000,
+  "mean": 128529,
   "p25": 85000,
   "p75": 175000,
   "min": 75000,
-  "max": 310000
+  "max": 290000
  },
  "listings": [
   {
@@ -31,7 +31,7 @@
    "title": "Apple Watch Series 6(애플워치 6세대)/GPS+셀룰러 가능/40mm 케이스 - 알루미늄",
    "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T14:03:22Z",
+   "updated_at": "2026-12-28T13:12:14Z",
    "url": "https://m.bunjang.co.kr/products/432847738",
    "favorites": 2,
    "tags": [],
@@ -39,8 +39,8 @@
   },
   {
    "pid": 464961840,
-   "title": "애플워치 에르메스 시리즈 6 블랙 스테인리스 느와르",
-   "price": 310000,
+   "title": "상태 최상 애플워치 에르메스 시리즈 6 블랙 40mm 스테인리스 느와르",
+   "price": 290000,
    "status": "SELLING",
    "updated_at": "2026-12-27T12:46:40Z",
    "url": "https://m.bunjang.co.kr/products/464961840",
@@ -50,8 +50,8 @@
   },
   {
    "pid": 464760699,
-   "title": "애플워치 시리즈 6 GPS 44mm 나이키",
-   "price": 80000,
+   "title": "애플워치 시리즈 6",
+   "price": 75000,
    "status": "SELLING",
    "updated_at": "2026-12-27T01:56:02Z",
    "url": "https://m.bunjang.co.kr/products/464760699",
@@ -83,13 +83,15 @@
   },
   {
    "pid": 464310849,
-   "title": "애플워치 시리즈 6 44mm 셀룰러",
+   "title": "애플워치 시리즈 6 44mm 셀룰러 배터리 91% 상태좋음",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-25T10:18:00Z",
    "url": "https://m.bunjang.co.kr/products/464310849",
    "favorites": 1,
-   "tags": [],
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -216,5 +218,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:59:41+09:00"
+ "collected_at": "2026-12-29T05:56:58+09:00"
 }

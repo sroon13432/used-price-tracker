@@ -4,22 +4,22 @@
   "소니 ZV-1F"
  ],
  "search_totals": {
-  "소니 ZV-1F": 58
+  "소니 ZV-1F": 60
  },
- "fetched": 58,
- "unique": 58,
- "kept": 43,
- "used_for_stats": 43,
+ "fetched": 60,
+ "unique": 60,
+ "kept": 44,
+ "used_for_stats": 44,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 16,
  "stats": {
-  "count": 43,
-  "count_before_iqr": 43,
-  "median": 500000,
-  "mean": 531025,
+  "count": 44,
+  "count_before_iqr": 44,
+  "median": 495000,
+  "mean": 527138,
   "p25": 450000,
-  "p75": 620000,
+  "p75": 615000,
   "min": 300000,
   "max": 790000
  },
@@ -27,12 +27,25 @@
   {
    "pid": 429888568,
    "title": "소니정품 zv-1f 브이로그 와 사진",
-   "price": 480000,
+   "price": 470000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T04:36:40Z",
+   "updated_at": "2026-12-28T05:53:30Z",
    "url": "https://m.bunjang.co.kr/products/429888568",
    "favorites": 5,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465088117,
+   "title": "소니 ZV-1F 화이트 브이로그 카메라 | 배터리 2개 포함",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:28:41Z",
+   "url": "https://m.bunjang.co.kr/products/465088117",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -88,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T14:15:13Z",
    "url": "https://m.bunjang.co.kr/products/463302224",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -492,7 +505,7 @@
    "status": "SELLING",
    "updated_at": "2026-01-29T05:28:40Z",
    "url": "https://m.bunjang.co.kr/products/385578306",
-   "favorites": 25,
+   "favorites": 24,
    "tags": [
     "배터리효율"
    ],
@@ -521,5 +534,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

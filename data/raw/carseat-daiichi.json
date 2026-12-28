@@ -4,15 +4,15 @@
   "다이치 카시트"
  ],
  "search_totals": {
-  "다이치 카시트": 35
+  "다이치 카시트": 33
  },
- "fetched": 35,
- "unique": 35,
+ "fetched": 33,
+ "unique": 33,
  "kept": 12,
  "used_for_stats": 8,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 21,
  "stats": {
   "count": 8,
   "count_before_iqr": 8,
@@ -24,6 +24,17 @@
   "max": 383000
  },
  "listings": [
+  {
+   "pid": 350947860,
+   "title": "다이치 퍼스트 세븐 카시트",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T21:54:33Z",
+   "url": "https://m.bunjang.co.kr/products/350947860",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465016646,
    "title": "다이치 브이가드 시즌2 프리미엄 카시트 베이지",
@@ -47,17 +58,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 350947860,
-   "title": "다이치 퍼스트 세븐 카시트",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:20:07Z",
-   "url": "https://m.bunjang.co.kr/products/350947860",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 464575770,
@@ -165,5 +165,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:24:09+09:00"
+ "collected_at": "2026-12-29T06:16:07+09:00"
 }

@@ -5,60 +5,58 @@
   "인텔 코어 i9-13900K"
  ],
  "search_totals": {
-  "i9-13900K": 46,
-  "인텔 코어 i9-13900K": 4
+  "i9-13900K": 48,
+  "인텔 코어 i9-13900K": 2
  },
  "fetched": 50,
- "unique": 46,
+ "unique": 48,
  "kept": 9,
  "used_for_stats": 7,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 39,
  "stats": {
   "count": 7,
   "count_before_iqr": 7,
-  "median": 510700,
-  "mean": 573671,
-  "p25": 460000,
-  "p75": 690000,
+  "median": 650000,
+  "mean": 613626,
+  "p25": 500000,
+  "p75": 744680,
   "min": 450000,
   "max": 750000
  },
  "listings": [
   {
+   "pid": 465277517,
+   "title": "i9-13900k / MSI MPG Z790 EDGE WIFI",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:24:43Z",
+   "url": "https://m.bunjang.co.kr/products/465277517",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465100140,
+   "title": "i9-13900KF ASUS ROG STRIX Z790-E",
+   "price": 744680,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T10:00:44Z",
+   "url": "https://m.bunjang.co.kr/products/465100140",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464337248,
    "title": "I 9-13900k",
    "price": 450000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T14:01:22Z",
+   "updated_at": "2026-12-28T08:11:58Z",
    "url": "https://m.bunjang.co.kr/products/464337248",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464224671,
-   "title": "[중고] 인텔 코어 i9-13900KF CPU (랩터레이크)",
-   "price": 505000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:27:48Z",
-   "url": "https://m.bunjang.co.kr/products/464224671",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458281676,
-   "title": "코잇 정품 인텔 코어 i9 13900KF CPU 28년 8월 보증",
-   "price": 460000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:25:40Z",
-   "url": "https://m.bunjang.co.kr/products/458281676",
-   "favorites": 0,
-   "tags": [
-    "AS/보증"
-   ],
    "condition": "중고"
   },
   {
@@ -137,5 +135,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

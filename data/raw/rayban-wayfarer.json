@@ -8,28 +8,65 @@
  },
  "fetched": 82,
  "unique": 82,
- "kept": 34,
- "used_for_stats": 26,
- "excluded_new": 8,
+ "kept": 35,
+ "used_for_stats": 25,
+ "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 48,
+ "dropped": 47,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 26,
-  "median": 111500,
-  "mean": 115423,
-  "p25": 81500,
-  "p75": 152500,
+  "count": 25,
+  "count_before_iqr": 25,
+  "median": 110000,
+  "mean": 115240,
+  "p25": 81000,
+  "p75": 155000,
   "min": 50000,
   "max": 200000
  },
  "listings": [
   {
+   "pid": 465278836,
+   "title": "[새상품/미착용] 레이밴 웨이페어러 푸퍼 RB4940 601 87 47 사이즈",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:29:38Z",
+   "url": "https://m.bunjang.co.kr/products/465278836",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465278068,
+   "title": "[새상품/미착용] 레이밴 웨이페어러 푸퍼 RB4940 601 87 50 사이즈",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:26:44Z",
+   "url": "https://m.bunjang.co.kr/products/465278068",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 447083062,
+   "title": "레이밴 웨이페어러",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T10:19:01Z",
+   "url": "https://m.bunjang.co.kr/products/447083062",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464830183,
    "title": "레이밴 일제 빈티지 웨이페어러",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T06:07:21Z",
+   "updated_at": "2026-12-28T02:40:57Z",
    "url": "https://m.bunjang.co.kr/products/464830183",
    "favorites": 0,
    "tags": [],
@@ -42,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T10:00:36Z",
    "url": "https://m.bunjang.co.kr/products/463210792",
-   "favorites": 5,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -124,17 +161,6 @@
    "condition": "중고"
   },
   {
-   "pid": 447083062,
-   "title": "레이밴 웨이페어러",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T10:56:41Z",
-   "url": "https://m.bunjang.co.kr/products/447083062",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 422631895,
    "title": "레이밴 웨이페어러 Ray-Ban Wayfarer 선글라스",
    "price": 76000,
@@ -142,17 +168,6 @@
    "updated_at": "2026-12-20T10:31:52Z",
    "url": "https://m.bunjang.co.kr/products/422631895",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461911788,
-   "title": "레이밴 뉴 웨이페어러 클래식 로우 브리지 핏 RB2132F",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T09:24:54Z",
-   "url": "https://m.bunjang.co.kr/products/461911788",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -417,5 +432,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:33:57+09:00"
+ "collected_at": "2026-12-29T06:25:42+09:00"
 }

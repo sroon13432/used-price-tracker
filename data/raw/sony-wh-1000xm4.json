@@ -6,9 +6,9 @@
   "wh1000xm4"
  ],
  "search_totals": {
-  "WH-1000XM4": 138,
-  "소니 1000XM4": 162,
-  "wh1000xm4": 139
+  "WH-1000XM4": 136,
+  "소니 1000XM4": 160,
+  "wh1000xm4": 137
  },
  "fetched": 360,
  "unique": 138,
@@ -18,33 +18,22 @@
  "excluded_variant": 0,
  "dropped": 25,
  "stats": {
-  "count": 109,
+  "count": 107,
   "count_before_iqr": 110,
   "median": 150000,
-  "mean": 149730,
-  "p25": 116000,
-  "p75": 180000,
-  "min": 70000,
-  "max": 270000
+  "mean": 147071,
+  "p25": 115000,
+  "p75": 171000,
+  "min": 79000,
+  "max": 260000
  },
  "listings": [
   {
-   "pid": 465009498,
-   "title": "소니 wh-1000xm4 헤드셋",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T15:20:42Z",
-   "url": "https://m.bunjang.co.kr/products/465009498",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 438262581,
    "title": "소니 WH-1000XM4 헤드폰 풀박스",
-   "price": 129000,
+   "price": 128000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T14:00:00Z",
+   "updated_at": "2026-12-28T14:00:00Z",
    "url": "https://m.bunjang.co.kr/products/438262581",
    "favorites": 8,
    "tags": [
@@ -56,11 +45,11 @@
   {
    "pid": 433250490,
    "title": "소니 WH-1000XM4 헤드폰 블랙",
-   "price": 115000,
+   "price": 114000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T14:00:00Z",
+   "updated_at": "2026-12-28T14:00:00Z",
    "url": "https://m.bunjang.co.kr/products/433250490",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -69,7 +58,7 @@
    "title": "(미개봉) 소니 블랙 헤드셋 WH-1000XM4 노이즈 캔슬링 헤드폰",
    "price": 270000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T13:13:37Z",
+   "updated_at": "2026-12-28T09:45:16Z",
    "url": "https://m.bunjang.co.kr/products/449506101",
    "favorites": 13,
    "tags": [
@@ -78,13 +67,24 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 464879485,
-   "title": "소니 WH-1000XM4 미드나잇블루",
-   "price": 100000,
+   "pid": 465133594,
+   "title": "[SONY] 소니 노이즈캔슬링 헤드셋 WH-1000XM4 블랙",
+   "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T08:30:45Z",
-   "url": "https://m.bunjang.co.kr/products/464879485",
+   "updated_at": "2026-12-28T06:19:55Z",
+   "url": "https://m.bunjang.co.kr/products/465133594",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463673117,
+   "title": "소니 WH-1000XM4 노캔 헤드폰 S급 (케이스+케이블 풀구성)",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T05:22:22Z",
+   "url": "https://m.bunjang.co.kr/products/463673117",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -93,8 +93,30 @@
    "title": "소니 WH-1000XM4 플래티넘 실버 헤드셋",
    "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T03:17:51Z",
+   "updated_at": "2026-12-28T01:33:20Z",
    "url": "https://m.bunjang.co.kr/products/458831459",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465009498,
+   "title": "소니 wh-1000xm4 헤드셋",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T15:20:42Z",
+   "url": "https://m.bunjang.co.kr/products/465009498",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464879485,
+   "title": "소니 WH-1000XM4 미드나잇블루",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T08:30:45Z",
+   "url": "https://m.bunjang.co.kr/products/464879485",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -127,11 +149,11 @@
   {
    "pid": 464549652,
    "title": "소니 WH-1000XM4 블랙 노이즈 캔슬링 헤드폰",
-   "price": 190000,
+   "price": 160000,
    "status": "SELLING",
    "updated_at": "2026-12-26T07:14:40Z",
    "url": "https://m.bunjang.co.kr/products/464549652",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -160,7 +182,7 @@
   {
    "pid": 464142980,
    "title": "소니 1000xm4 노캔 헤드폰",
-   "price": 120000,
+   "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-24T15:39:43Z",
    "url": "https://m.bunjang.co.kr/products/464142980",
@@ -171,7 +193,7 @@
   {
    "pid": 464016559,
    "title": "소니 WH-1000XM4 블랙",
-   "price": 165000,
+   "price": 160000,
    "status": "SELLING",
    "updated_at": "2026-12-24T08:13:56Z",
    "url": "https://m.bunjang.co.kr/products/464016559",
@@ -191,24 +213,24 @@
    "condition": "중고"
   },
   {
+   "pid": 367337806,
+   "title": "소니 wh-1000xm4 헤드폰",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T09:26:20Z",
+   "url": "https://m.bunjang.co.kr/products/367337806",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 463515835,
    "title": "소니 WH-1000XM4",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-23T07:23:48Z",
    "url": "https://m.bunjang.co.kr/products/463515835",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463673117,
-   "title": "소니 WH-1000XM4 노캔 헤드폰 S급 (케이스+케이블 풀구성)",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T03:11:56Z",
-   "url": "https://m.bunjang.co.kr/products/463673117",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -230,17 +252,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T10:10:34Z",
    "url": "https://m.bunjang.co.kr/products/463221854",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463325335,
-   "title": "소니 WH-1000XM4 노이즈캔슬링 헤드폰 베이지",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T15:48:22Z",
-   "url": "https://m.bunjang.co.kr/products/463325335",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -315,17 +326,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458590377,
-   "title": "소니 WH-1000XM4 헤드폰",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T01:13:32Z",
-   "url": "https://m.bunjang.co.kr/products/458590377",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 400412808,
    "title": "소니 wh1000xm4 헤드폰 급처!!!!",
    "price": 117000,
@@ -356,7 +356,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T20:34:14Z",
    "url": "https://m.bunjang.co.kr/products/460940676",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -374,7 +374,7 @@
   {
    "pid": 460364642,
    "title": "소니 WH-1000xm4",
-   "price": 190000,
+   "price": 170000,
    "status": "SELLING",
    "updated_at": "2026-12-13T12:29:13Z",
    "url": "https://m.bunjang.co.kr/products/460364642",
@@ -791,17 +791,6 @@
    "updated_at": "2026-09-25T05:12:12Z",
    "url": "https://m.bunjang.co.kr/products/434605469",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434048133,
-   "title": "소니 WH-1000XM4 헤드폰 블랙",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-09-22T22:53:32Z",
-   "url": "https://m.bunjang.co.kr/products/434048133",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1275,6 +1264,17 @@
    "condition": "중고"
   },
   {
+   "pid": 362572208,
+   "title": "소니 WH-1000XM4 블랙 헤드폰",
+   "price": 133000,
+   "status": "SELLING",
+   "updated_at": "2026-01-19T04:16:53Z",
+   "url": "https://m.bunjang.co.kr/products/362572208",
+   "favorites": 20,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 381187496,
    "title": "소니 WH-1000XM4 플래티넘 실버 헤드폰",
    "price": 200000,
@@ -1297,5 +1297,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:49:54+09:00"
+ "collected_at": "2026-12-29T05:47:22+09:00"
 }

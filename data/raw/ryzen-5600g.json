@@ -5,20 +5,20 @@
   "라이젠 5 5600G"
  ],
  "search_totals": {
-  "라이젠 5600G": 341,
-  "라이젠 5 5600G": 339
+  "라이젠 5600G": 115,
+  "라이젠 5 5600G": 113
  },
- "fetched": 240,
- "unique": 52,
- "kept": 4,
- "used_for_stats": 3,
+ "fetched": 228,
+ "unique": 79,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 48,
+ "dropped": 74,
  "stats": {
-  "count": 3,
-  "median": 180000,
-  "mean": 179500,
+  "count": 4,
+  "median": 171500,
+  "mean": 175375,
   "p25": 140000,
   "p75": 218500,
   "min": 140000,
@@ -27,13 +27,24 @@
  },
  "listings": [
   {
+   "pid": 465206631,
+   "title": "AMD 라이젠 5 5600g 팝니다.(다수 재고 보유중)",
+   "price": 163000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T10:38:32Z",
+   "url": "https://m.bunjang.co.kr/products/465206631",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464592130,
    "title": "라이젠5 5600G 단품",
    "price": 140000,
    "status": "SELLING",
    "updated_at": "2026-12-26T09:34:02Z",
    "url": "https://m.bunjang.co.kr/products/464592130",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -73,5 +84,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

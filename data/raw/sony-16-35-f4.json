@@ -5,25 +5,25 @@
   "소니 FE 16-35mm F4 ZA"
  ],
  "search_totals": {
-  "소니 16-35 F4": 21,
-  "소니 FE 16-35mm F4 ZA": 2
+  "소니 16-35 F4": 20,
+  "소니 FE 16-35mm F4 ZA": 1
  },
- "fetched": 23,
- "unique": 21,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 21,
+ "unique": 20,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 14,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 614000,
-  "mean": 631333,
-  "p25": 460000,
-  "p75": 760000,
+  "count": 5,
+  "median": 678000,
+  "mean": 647600,
+  "p25": 400000,
+  "p75": 1000000,
   "min": 400000,
-  "max": 1000000
+  "max": 1000000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -57,18 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T02:11:11Z",
    "url": "https://m.bunjang.co.kr/products/460982284",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456940324,
-   "title": "소니 FE 16-35mm F4 ZA OSS 렌즈",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T07:43:39Z",
-   "url": "https://m.bunjang.co.kr/products/456940324",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -106,5 +95,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:38:50+09:00"
+ "collected_at": "2026-12-29T06:30:30+09:00"
 }

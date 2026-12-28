@@ -16,24 +16,35 @@
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 7,
+  "count": 6,
   "count_before_iqr": 7,
-  "median": 215000,
-  "mean": 219214,
-  "p25": 205000,
-  "p75": 234100,
-  "min": 190000,
-  "max": 255400
+  "median": 213500,
+  "mean": 212583,
+  "p25": 203750,
+  "p75": 220875,
+  "min": 200000,
+  "max": 223500
  },
  "listings": [
   {
    "pid": 450896820,
    "title": "SK하이닉스 SSD P31 1TB NVMe SSD 1테라",
-   "price": 215000,
+   "price": 212000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T13:20:54Z",
+   "updated_at": "2026-12-28T20:00:03Z",
    "url": "https://m.bunjang.co.kr/products/450896820",
    "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463703183,
+   "title": "하이닉스 P31 NVMe 1TB",
+   "price": 223500,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:39:05Z",
+   "url": "https://m.bunjang.co.kr/products/463703183",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -51,7 +62,7 @@
   {
    "pid": 464549779,
    "title": "SSD 1TB  (SK하이닉스 P31)",
-   "price": 190000,
+   "price": 200000,
    "status": "SELLING",
    "updated_at": "2026-12-26T07:15:05Z",
    "url": "https://m.bunjang.co.kr/products/464549779",
@@ -67,17 +78,6 @@
    "updated_at": "2026-12-25T06:18:23Z",
    "url": "https://m.bunjang.co.kr/products/464248559",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463703183,
-   "title": "하이닉스 P31 NVMe 1TB",
-   "price": 234100,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:17:57Z",
-   "url": "https://m.bunjang.co.kr/products/463703183",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

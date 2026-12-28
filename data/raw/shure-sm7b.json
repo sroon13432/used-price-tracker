@@ -5,27 +5,38 @@
   "슈어 SM7B 마이크"
  ],
  "search_totals": {
-  "슈어 SM7B": 14,
-  "슈어 SM7B 마이크": 10
+  "슈어 SM7B": 12,
+  "슈어 SM7B 마이크": 8
  },
- "fetched": 24,
- "unique": 14,
- "kept": 12,
- "used_for_stats": 12,
+ "fetched": 20,
+ "unique": 12,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 12,
+  "count": 9,
+  "count_before_iqr": 10,
   "median": 500000,
-  "mean": 493636,
+  "mean": 504444,
   "p25": 450000,
-  "p75": 550000,
-  "min": 370000,
+  "p75": 570000,
+  "min": 400000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 464887381,
+   "title": "Shure 슈어 SM7B 팝니다!",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T08:04:40Z",
+   "url": "https://m.bunjang.co.kr/products/464887381",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461063263,
    "title": "슈어 SM7B 마이크 삼아정품",
@@ -34,41 +45,6 @@
    "updated_at": "2026-12-27T13:32:05Z",
    "url": "https://m.bunjang.co.kr/products/461063263",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464003918,
-   "title": "슈어 SM7B 다이나믹 마이크 민트급(급처)",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:17:07Z",
-   "url": "https://m.bunjang.co.kr/products/464003918",
-   "favorites": 2,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 464920991,
-   "title": "슈어 SM7B 다이나믹 마이크",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T10:44:47Z",
-   "url": "https://m.bunjang.co.kr/products/464920991",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464887381,
-   "title": "Shure 슈어 SM7B 팝니다!",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T08:54:31Z",
-   "url": "https://m.bunjang.co.kr/products/464887381",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -168,5 +144,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:24:09+09:00"
+ "collected_at": "2026-12-29T06:16:07+09:00"
 }

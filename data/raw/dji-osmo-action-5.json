@@ -10,32 +10,56 @@
  },
  "fetched": 44,
  "unique": 34,
- "kept": 16,
+ "kept": 17,
  "used_for_stats": 15,
- "excluded_new": 1,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 17,
  "stats": {
   "count": 15,
   "count_before_iqr": 15,
-  "median": 460000,
-  "mean": 490000,
+  "median": 480000,
+  "mean": 492667,
   "p25": 430000,
   "p75": 550000,
   "min": 400000,
-  "max": 655000
+  "max": 600000
  },
  "listings": [
   {
-   "pid": 463897470,
-   "title": "DJI 오즈모 액션 5 프로 풀세트 (충전 케이스, 방수 케이스, 연장 로드)",
-   "price": 430000,
+   "pid": 465277806,
+   "title": "DJI오즈모 액션 5",
+   "price": 530000,
    "status": "SELLING",
-   "updated_at": "2026-12-23T17:50:41Z",
-   "url": "https://m.bunjang.co.kr/products/463897470",
+   "updated_at": "2026-12-28T14:25:46Z",
+   "url": "https://m.bunjang.co.kr/products/465277806",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 385220814,
+   "title": "DJI 오즈모 액션 5 프로 액션캠 풀세트",
+   "price": 595000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T07:15:53Z",
+   "url": "https://m.bunjang.co.kr/products/385220814",
    "favorites": 5,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 465145506,
+   "title": "DJI 오즈모 액션5 프로 어드벤처 콤보 (미개봉, 새상품)",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T07:03:20Z",
+   "url": "https://m.bunjang.co.kr/products/465145506",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 463361032,
@@ -157,7 +181,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-22T07:49:07Z",
    "url": "https://m.bunjang.co.kr/products/407175021",
-   "favorites": 43,
+   "favorites": 42,
    "tags": [
     "미개봉/새것"
    ],
@@ -195,18 +219,7 @@
    "favorites": 13,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 385220814,
-   "title": "DJI 오즈모 액션 5 프로 액션캠 풀세트",
-   "price": 655000,
-   "status": "SELLING",
-   "updated_at": "2026-01-27T11:23:17Z",
-   "url": "https://m.bunjang.co.kr/products/385220814",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:38:50+09:00"
+ "collected_at": "2026-12-29T06:30:30+09:00"
 }

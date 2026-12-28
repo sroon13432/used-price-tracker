@@ -10,19 +10,19 @@
  },
  "fetched": 14,
  "unique": 7,
- "kept": 3,
- "used_for_stats": 3,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 3,
  "stats": {
-  "count": 3,
-  "median": 400000,
-  "mean": 369500,
+  "count": 4,
+  "median": 404250,
+  "mean": 389625,
   "p25": 300000,
-  "p75": 408500,
+  "p75": 450000,
   "min": 300000,
-  "max": 408500,
+  "max": 450000,
   "small_sample": true
  },
  "listings": [
@@ -31,9 +31,20 @@
    "title": "가민 인스팅트2 솔라 택티컬",
    "price": 400000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T12:52:28Z",
+   "updated_at": "2026-12-28T14:25:49Z",
    "url": "https://m.bunjang.co.kr/products/457877348",
    "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458594406,
+   "title": "가민 인스팅트 2X 솔라 택티컬 탄색",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:49:42Z",
+   "url": "https://m.bunjang.co.kr/products/458594406",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -60,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:33:57+09:00"
+ "collected_at": "2026-12-29T06:25:42+09:00"
 }

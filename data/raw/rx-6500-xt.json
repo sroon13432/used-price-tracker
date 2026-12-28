@@ -10,22 +10,33 @@
  },
  "fetched": 6,
  "unique": 6,
- "kept": 1,
- "used_for_stats": 1,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 4,
  "stats": {
-  "count": 1,
-  "median": 170000,
-  "mean": 170000,
-  "p25": 170000,
+  "count": 2,
+  "median": 145000,
+  "mean": 145000,
+  "p25": 120000,
   "p75": 170000,
-  "min": 170000,
+  "min": 120000,
   "max": 170000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465307030,
+   "title": "Powercolor rx6500xt 판매합니다",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T17:28:08Z",
+   "url": "https://m.bunjang.co.kr/products/465307030",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 431586420,
    "title": "Sapphire사파이어  RX 6500 XT 4G 화이트 그래픽카드",
@@ -33,10 +44,10 @@
    "status": "SELLING",
    "updated_at": "2026-09-14T04:10:44Z",
    "url": "https://m.bunjang.co.kr/products/431586420",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

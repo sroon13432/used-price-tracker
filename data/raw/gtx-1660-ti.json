@@ -5,25 +5,25 @@
   "GTX 1660 Ti 6GB"
  ],
  "search_totals": {
-  "GTX 1660 Ti": 32,
-  "GTX 1660 Ti 6GB": 8
+  "GTX 1660 Ti": 29,
+  "GTX 1660 Ti 6GB": 6
  },
- "fetched": 40,
- "unique": 32,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 35,
+ "unique": 29,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 25,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 155000,
-  "mean": 155833,
-  "p25": 133750,
-  "p75": 175500,
+  "count": 4,
+  "median": 155500,
+  "mean": 157500,
+  "p25": 100000,
+  "p75": 219000,
   "min": 100000,
-  "max": 219000
+  "max": 219000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -38,17 +38,6 @@
    "condition": "중고"
   },
   {
-   "pid": 464804628,
-   "title": "EVGA 지포스 GTX 1660 Ti 그래픽카드",
-   "price": 145000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:42:09Z",
-   "url": "https://m.bunjang.co.kr/products/464804628",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463670170,
    "title": "GTX1080 gtx1070TI gtx1660TI GTX1660SUPER gtx1650 그래픽카드 싸게 팝니다",
    "price": 100000,
@@ -56,17 +45,6 @@
    "updated_at": "2026-12-27T01:14:12Z",
    "url": "https://m.bunjang.co.kr/products/463670170",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463788534,
-   "title": "갤럭시 GALAX 지포스 GTX 1660 Ti BLACK D D6 6GB",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T13:20:53Z",
-   "url": "https://m.bunjang.co.kr/products/463788534",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

@@ -4,34 +4,56 @@
   "ASUS 비보북 15"
  ],
  "search_totals": {
-  "ASUS 비보북 15": 63
+  "ASUS 비보북 15": 65
  },
- "fetched": 63,
- "unique": 63,
- "kept": 37,
- "used_for_stats": 36,
+ "fetched": 65,
+ "unique": 65,
+ "kept": 38,
+ "used_for_stats": 37,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 27,
  "stats": {
-  "count": 36,
-  "count_before_iqr": 36,
+  "count": 37,
+  "count_before_iqr": 37,
   "median": 450000,
-  "mean": 461875,
-  "p25": 360000,
+  "mean": 457500,
+  "p25": 335000,
   "p75": 599500,
   "min": 170000,
   "max": 770000
  },
  "listings": [
   {
+   "pid": 465298999,
+   "title": "아수스비보북 15인치 노트북.라이젠7-8g-512g 성능좋음",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T16:09:22Z",
+   "url": "https://m.bunjang.co.kr/products/465298999",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464067681,
    "title": "ASUS 비보북 Go 15 사무용 노트북(라이젠7000,16GB,R5)",
    "price": 430000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T13:31:18Z",
+   "updated_at": "2026-12-28T09:03:07Z",
    "url": "https://m.bunjang.co.kr/products/464067681",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422446954,
+   "title": "아수스 비보북 15 게이밍 노트북 20GB 256GB",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:04:26Z",
+   "url": "https://m.bunjang.co.kr/products/422446954",
+   "favorites": 24,
    "tags": [],
    "condition": "중고"
   },
@@ -102,17 +124,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 422446954,
-   "title": "아수스 비보북 15 게이밍 노트북 20GB 256GB",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T01:02:41Z",
-   "url": "https://m.bunjang.co.kr/products/422446954",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 436604333,
@@ -434,5 +445,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T05:56:58+09:00"
 }

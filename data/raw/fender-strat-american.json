@@ -7,10 +7,10 @@
  ],
  "search_totals": {
   "펜더 아메리칸 스트라토캐스터": 3,
-  "아메리칸 프로페셔널 스트라토캐스터": 1,
+  "아메리칸 프로페셔널 스트라토캐스터": 0,
   "american stratocaster": 3
  },
- "fetched": 7,
+ "fetched": 6,
  "unique": 6,
  "kept": 6,
  "used_for_stats": 6,
@@ -20,14 +20,25 @@
  "stats": {
   "count": 6,
   "count_before_iqr": 6,
-  "median": 1450000,
-  "mean": 1463828,
-  "p25": 1324727,
-  "p75": 1612500,
+  "median": 1391485,
+  "mean": 1405495,
+  "p25": 1187500,
+  "p75": 1575000,
   "min": 1150000,
   "max": 1800000
  },
  "listings": [
+  {
+   "pid": 465228044,
+   "title": "펜더 아메리칸 스탠다드 스트라토캐스터 블랙",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T11:49:31Z",
+   "url": "https://m.bunjang.co.kr/products/465228044",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 445997778,
    "title": "fender stratocaster American Standard",
@@ -82,18 +93,7 @@
    "favorites": 45,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 435091640,
-   "title": "펜더 아메리칸 프로페셔널 스트라토캐스터 HSS 쇼버커 / 정품 하드케이스",
-   "price": 1550000,
-   "status": "SELLING",
-   "updated_at": "2026-09-27T03:31:53Z",
-   "url": "https://m.bunjang.co.kr/products/435091640",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T05:59:41+09:00"
+ "collected_at": "2026-12-29T05:56:58+09:00"
 }

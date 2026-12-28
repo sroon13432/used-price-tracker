@@ -8,28 +8,39 @@
  },
  "fetched": 100,
  "unique": 100,
- "kept": 45,
- "used_for_stats": 43,
+ "kept": 46,
+ "used_for_stats": 44,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 55,
+ "dropped": 54,
  "stats": {
-  "count": 43,
-  "count_before_iqr": 43,
-  "median": 400000,
-  "mean": 512816,
+  "count": 44,
+  "count_before_iqr": 44,
+  "median": 386400,
+  "mean": 505707,
   "p25": 200000,
-  "p75": 790000,
+  "p75": 780000,
   "min": 120000,
   "max": 1360000
  },
  "listings": [
   {
+   "pid": 465057194,
+   "title": "모비 피트니스(MOBI Fitness) 샤오모 Pro Max 스마트 워터 로잉머신",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T00:51:45Z",
+   "url": "https://m.bunjang.co.kr/products/465057194",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 383632294,
    "title": "캐틀러 코치2 로잉머신",
    "price": 990000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T03:30:00Z",
+   "updated_at": "2026-12-28T00:35:35Z",
    "url": "https://m.bunjang.co.kr/products/383632294",
    "favorites": 1,
    "tags": [],
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T06:27:36Z",
    "url": "https://m.bunjang.co.kr/products/463720113",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -130,7 +141,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-02T04:06:29Z",
    "url": "https://m.bunjang.co.kr/products/428694164",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -163,7 +174,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-03T04:48:20Z",
    "url": "https://m.bunjang.co.kr/products/445393084",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -174,7 +185,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-27T15:33:44Z",
    "url": "https://m.bunjang.co.kr/products/441510170",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -524,5 +535,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:19:15+09:00"
+ "collected_at": "2026-12-29T06:16:07+09:00"
 }

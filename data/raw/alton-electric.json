@@ -4,35 +4,60 @@
   "알톤 전기자전거"
  ],
  "search_totals": {
-  "알톤 전기자전거": 54
+  "알톤 전기자전거": 52
  },
- "fetched": 54,
- "unique": 54,
- "kept": 33,
- "used_for_stats": 32,
+ "fetched": 52,
+ "unique": 52,
+ "kept": 32,
+ "used_for_stats": 31,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 20,
  "stats": {
-  "count": 32,
-  "count_before_iqr": 32,
-  "median": 750000,
-  "mean": 805938,
-  "p25": 517500,
+  "count": 31,
+  "count_before_iqr": 31,
+  "median": 795000,
+  "mean": 817258,
+  "p25": 570000,
   "p75": 1100000,
   "min": 350000,
   "max": 1400000
  },
  "listings": [
   {
-   "pid": 464207700,
-   "title": "알톤 Banjo 전기자전거 블랙 A급 팔아요",
-   "price": 440000,
+   "pid": 460970640,
+   "title": "알톤 전기자전거 벤조20 스페셜 (접이식)",
+   "price": 795000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T13:11:50Z",
-   "url": "https://m.bunjang.co.kr/products/464207700",
+   "updated_at": "2026-12-28T08:09:15Z",
+   "url": "https://m.bunjang.co.kr/products/460970640",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463436416,
+   "title": "알톤 니모 27.5 전기자전거 판매합니다",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:32:43Z",
+   "url": "https://m.bunjang.co.kr/products/463436416",
    "favorites": 1,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444421254,
+   "title": "전기자전거 알톤 이노젠 24인치 삼성배터리 거의새것 급처로 팜",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T21:40:28Z",
+   "url": "https://m.bunjang.co.kr/products/444421254",
+   "favorites": 6,
+   "tags": [
+    "배터리효율",
+    "급처"
+   ],
    "condition": "중고"
   },
   {
@@ -53,31 +78,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T06:11:49Z",
    "url": "https://m.bunjang.co.kr/products/464831616",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444421254,
-   "title": "전기자전거 알톤 이노젠 24인치 삼성배터리 거의새것 급처로 팜",
-   "price": 900000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T22:26:34Z",
-   "url": "https://m.bunjang.co.kr/products/444421254",
-   "favorites": 6,
-   "tags": [
-    "배터리효율",
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 463436416,
-   "title": "알톤 니모 27.5 전기자전거 판매합니다",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T01:24:04Z",
-   "url": "https://m.bunjang.co.kr/products/463436416",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -148,17 +148,6 @@
    "tags": [
     "배터리효율"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 460970640,
-   "title": "알톤 전기자전거 벤조20 스페셜 (접이식)",
-   "price": 810000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T08:38:46Z",
-   "url": "https://m.bunjang.co.kr/products/460970640",
-   "favorites": 0,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -267,7 +256,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T12:04:40Z",
    "url": "https://m.bunjang.co.kr/products/448323747",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -402,5 +391,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:19:15+09:00"
+ "collected_at": "2026-12-29T06:16:07+09:00"
 }

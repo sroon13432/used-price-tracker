@@ -5,27 +5,49 @@
   "GTX 1070 Ti 8GB"
  ],
  "search_totals": {
-  "GTX 1070 Ti": 24,
+  "GTX 1070 Ti": 23,
   "GTX 1070 Ti 8GB": 3
  },
- "fetched": 27,
- "unique": 24,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 26,
+ "unique": 23,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 19,
+ "dropped": 17,
  "stats": {
-  "count": 5,
-  "median": 100000,
-  "mean": 110400,
-  "p25": 80000,
-  "p75": 150000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 120000,
+  "mean": 116167,
+  "p25": 81500,
+  "p75": 146250,
   "min": 80000,
-  "max": 150000,
-  "small_sample": true
+  "max": 150000
  },
  "listings": [
+  {
+   "pid": 465081141,
+   "title": "그래픽카드 지포스 GTX 1070 Ti",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:58:50Z",
+   "url": "https://m.bunjang.co.kr/products/465081141",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446785713,
+   "title": "MSI 1070TI 판매합니다",
+   "price": 82000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T00:46:58Z",
+   "url": "https://m.bunjang.co.kr/products/446785713",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464875787,
    "title": "MSI GTX 1070 Ti 8GB 게이밍 트윈프로져6",
@@ -49,24 +71,13 @@
    "condition": "중고"
   },
   {
-   "pid": 446785713,
-   "title": "MSI 1070TI 판매합니다",
-   "price": 82000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:13:25Z",
-   "url": "https://m.bunjang.co.kr/products/446785713",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461100584,
    "title": "MSI GTX 1070TI 그래픽카드",
    "price": 140000,
    "status": "SELLING",
    "updated_at": "2026-12-15T09:37:18Z",
    "url": "https://m.bunjang.co.kr/products/461100584",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:04:34+09:00"
+ "collected_at": "2026-12-29T06:01:45+09:00"
 }

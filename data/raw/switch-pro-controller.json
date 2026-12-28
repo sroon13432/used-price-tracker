@@ -5,25 +5,25 @@
   "닌텐도 스위치 프로 컨트롤러"
  ],
  "search_totals": {
-  "스위치 프로컨": 63,
-  "닌텐도 스위치 프로 컨트롤러": 53
+  "스위치 프로컨": 65,
+  "닌텐도 스위치 프로 컨트롤러": 55
  },
- "fetched": 116,
- "unique": 63,
- "kept": 21,
- "used_for_stats": 20,
+ "fetched": 121,
+ "unique": 65,
+ "kept": 23,
+ "used_for_stats": 22,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 42,
  "stats": {
-  "count": 19,
-  "count_before_iqr": 20,
-  "median": 55000,
-  "mean": 61932,
-  "p25": 49000,
-  "p75": 76000,
+  "count": 22,
+  "count_before_iqr": 22,
+  "median": 58500,
+  "mean": 67123,
+  "p25": 49750,
+  "p75": 85000,
   "min": 40000,
-  "max": 110000
+  "max": 130000
  },
  "listings": [
   {
@@ -31,9 +31,31 @@
    "title": "닌텐도 스위치 정품 프로콘 프로컨트롤러",
    "price": 45000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T15:38:08Z",
+   "updated_at": "2026-12-28T15:46:18Z",
    "url": "https://m.bunjang.co.kr/products/450900805",
-   "favorites": 4,
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465183654,
+   "title": "닌텐도 스위치 2 프로 컨트롤러 블랙 (S급)",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:35:01Z",
+   "url": "https://m.bunjang.co.kr/products/465183654",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465187737,
+   "title": "닌텐도 스위치 2 프로 컨트롤러 블랙 (S급)",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:28:44Z",
+   "url": "https://m.bunjang.co.kr/products/465187737",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +64,7 @@
    "title": "닌텐도 스위치 프로 컨트롤러 2 정발 프로콘",
    "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T00:16:57Z",
+   "updated_at": "2026-12-28T05:57:37Z",
    "url": "https://m.bunjang.co.kr/products/463159772",
    "favorites": 5,
    "tags": [],
@@ -148,7 +170,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-21T08:24:25Z",
    "url": "https://m.bunjang.co.kr/products/441901944",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -263,5 +285,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:09:28+09:00"
+ "collected_at": "2026-12-29T06:06:32+09:00"
 }

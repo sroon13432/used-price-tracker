@@ -5,27 +5,597 @@
   "골든구스 스타"
  ],
  "search_totals": {
-  "골든구스": 2793,
-  "골든구스 스타": 1142
+  "골든구스": 2788,
+  "골든구스 스타": 1140
  },
  "fetched": 240,
- "unique": 219,
- "kept": 139,
- "used_for_stats": 130,
+ "unique": 220,
+ "kept": 141,
+ "used_for_stats": 132,
  "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 80,
+ "dropped": 79,
  "stats": {
-  "count": 125,
-  "count_before_iqr": 130,
+  "count": 132,
+  "count_before_iqr": 132,
   "median": 150000,
-  "mean": 190656,
+  "mean": 206286,
   "p25": 120000,
-  "p75": 250000,
+  "p75": 288500,
   "min": 90000,
-  "max": 490000
+  "max": 500000
  },
  "listings": [
+  {
+   "pid": 448085254,
+   "title": "골든구스 슈퍼스타 스니커즈 화이트",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T21:11:34Z",
+   "url": "https://m.bunjang.co.kr/products/448085254",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425263274,
+   "title": "골든구스 스웨이드 데님 배색 자켓 XS",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T20:14:09Z",
+   "url": "https://m.bunjang.co.kr/products/425263274",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 239565966,
+   "title": "골든구스 35",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T18:53:54Z",
+   "url": "https://m.bunjang.co.kr/products/239565966",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465311015,
+   "title": "골든구스 슈퍼스타 핑크스타 실버 글리터 스니커즈",
+   "price": 325000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T18:35:25Z",
+   "url": "https://m.bunjang.co.kr/products/465311015",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457829418,
+   "title": "골든구스 슈퍼스타 화이트 실버36 매장구매 풀박스",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T17:24:14Z",
+   "url": "https://m.bunjang.co.kr/products/457829418",
+   "favorites": 6,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465306614,
+   "title": "골든구스 슈퍼스타 화이트 실버별 스니커즈",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T17:22:33Z",
+   "url": "https://m.bunjang.co.kr/products/465306614",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462447267,
+   "title": "골든구스 스니커즈 GOLDEN GOOSE 41사이즈 265mm",
+   "price": 119000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T15:43:00Z",
+   "url": "https://m.bunjang.co.kr/products/462447267",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442784389,
+   "title": "골든구스 스니커즈 베이지",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T15:30:38Z",
+   "url": "https://m.bunjang.co.kr/products/442784389",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461588494,
+   "title": "골든구스 슈퍼스타 화이트 블랙탭 스니커즈",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T15:18:46Z",
+   "url": "https://m.bunjang.co.kr/products/461588494",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 396628600,
+   "title": "골든구스 정품 슬립온스니커즈",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:51:21Z",
+   "url": "https://m.bunjang.co.kr/products/396628600",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464389720,
+   "title": "[새상품] 골든구스 대드스타 35",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:43:31Z",
+   "url": "https://m.bunjang.co.kr/products/464389720",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 227330468,
+   "title": "골든구스 슈퍼스타 펜스타",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:30:12Z",
+   "url": "https://m.bunjang.co.kr/products/227330468",
+   "favorites": 14,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465273667,
+   "title": "골든구스 슈퍼스타 버건디 41사이즈",
+   "price": 119000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:10:01Z",
+   "url": "https://m.bunjang.co.kr/products/465273667",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431030050,
+   "title": "(새상품)골든구스 런닝솔(정품)35사이즈",
+   "price": 419000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:39:33Z",
+   "url": "https://m.bunjang.co.kr/products/431030050",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460867355,
+   "title": "골든구스 정품 라이트스타",
+   "price": 226800,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:32:25Z",
+   "url": "https://m.bunjang.co.kr/products/460867355",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460236080,
+   "title": "골든구스 퓨어스타 스니커즈 화이트",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:29:14Z",
+   "url": "https://m.bunjang.co.kr/products/460236080",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 225056071,
+   "title": "[36]골든구스 슈퍼스타 민트 블랙탭",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:07:06Z",
+   "url": "https://m.bunjang.co.kr/products/225056071",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417950097,
+   "title": "37 골든구스 슈퍼스타 레드탭 스니커즈",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:02:59Z",
+   "url": "https://m.bunjang.co.kr/products/417950097",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383676046,
+   "title": "[골든구스] 245mm 스니커즈",
+   "price": 93000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:58:33Z",
+   "url": "https://m.bunjang.co.kr/products/383676046",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459955209,
+   "title": "[41] 골든구스 슬라이드 하이탑 스니커즈 코발토",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T12:06:19Z",
+   "url": "https://m.bunjang.co.kr/products/459955209",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463795042,
+   "title": "골든구스 여성 데님팬츠",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T11:57:10Z",
+   "url": "https://m.bunjang.co.kr/products/463795042",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 254181999,
+   "title": "골든구스 슈퍼스타 링클 메탈릭",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T11:49:55Z",
+   "url": "https://m.bunjang.co.kr/products/254181999",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463455989,
+   "title": "골든구스 대드스타 블랙 43",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T11:19:48Z",
+   "url": "https://m.bunjang.co.kr/products/463455989",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465192689,
+   "title": "39/245~250 여자 골든구스 퓨어스타 스니커즈 운동화 스니커즈",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:47:32Z",
+   "url": "https://m.bunjang.co.kr/products/465192689",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 244433188,
+   "title": "골든구스 36사이즈",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:44:57Z",
+   "url": "https://m.bunjang.co.kr/products/244433188",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 408832046,
+   "title": "골든구스 슈퍼스타  스니커즈",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:39:18Z",
+   "url": "https://m.bunjang.co.kr/products/408832046",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 396588659,
+   "title": "골든구스",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:30:58Z",
+   "url": "https://m.bunjang.co.kr/products/396588659",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 313521416,
+   "title": "골든구스정품",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:30:58Z",
+   "url": "https://m.bunjang.co.kr/products/313521416",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436043159,
+   "title": "골든구스 봄버 양면 자켓 사이즈 M",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:11:07Z",
+   "url": "https://m.bunjang.co.kr/products/436043159",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464708262,
+   "title": "골든구스 디럭스 브랜드 XS 여성카키재킷",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T09:00:55Z",
+   "url": "https://m.bunjang.co.kr/products/464708262",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465155918,
+   "title": "(260~265)골든구스 슈퍼스타 골든구스운동화 골든구스스니커즈",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T07:40:34Z",
+   "url": "https://m.bunjang.co.kr/products/465155918",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395696301,
+   "title": "골든구스 스터드 디스트레스드 레더 바이커 재킷 사이즈 여성(40/ L )",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T07:23:41Z",
+   "url": "https://m.bunjang.co.kr/products/395696301",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445172010,
+   "title": "골든구스 러닝솔 spezzata",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T06:44:11Z",
+   "url": "https://m.bunjang.co.kr/products/445172010",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 374120966,
+   "title": "골든구스 실버(정품)",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T06:25:14Z",
+   "url": "https://m.bunjang.co.kr/products/374120966",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413193873,
+   "title": "골든구스 슈퍼스타 화이트 실버탭 스니커즈 35W",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:57:15Z",
+   "url": "https://m.bunjang.co.kr/products/413193873",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 142599834,
+   "title": "골든구스실버35",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T04:26:35Z",
+   "url": "https://m.bunjang.co.kr/products/142599834",
+   "favorites": 27,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465089846,
+   "title": "골든구스 사이즈 43(280~285) 팝니다.",
+   "price": 299000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:35:43Z",
+   "url": "https://m.bunjang.co.kr/products/465089846",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424858825,
+   "title": "골든구스",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:30:11Z",
+   "url": "https://m.bunjang.co.kr/products/424858825",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448723507,
+   "title": "골든구스 슈퍼스타 화이트",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:28:37Z",
+   "url": "https://m.bunjang.co.kr/products/448723507",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 251950395,
+   "title": "골든구스 여성 스니커즈 운동화 235~240",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T03:10:27Z",
+   "url": "https://m.bunjang.co.kr/products/251950395",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465078204,
+   "title": "골든구스 디럭스 밀리터리 더블 피코트",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:45:28Z",
+   "url": "https://m.bunjang.co.kr/products/465078204",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429165902,
+   "title": "골든구스 슈퍼스타 글리터 스니커즈 GWF00102.F001754.10694",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T02:13:10Z",
+   "url": "https://m.bunjang.co.kr/products/429165902",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430720378,
+   "title": "골든구스 슈퍼스타 스니커즈",
+   "price": 107000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:57:46Z",
+   "url": "https://m.bunjang.co.kr/products/430720378",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465068081,
+   "title": "골든구스숄",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:54:05Z",
+   "url": "https://m.bunjang.co.kr/products/465068081",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442460784,
+   "title": "골든구스 네이비탭 40",
+   "price": 122000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:49:44Z",
+   "url": "https://m.bunjang.co.kr/products/442460784",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459474526,
+   "title": "골든구스 신발 41사이즈 팝니다.(검정, 270정도)",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T01:04:18Z",
+   "url": "https://m.bunjang.co.kr/products/459474526",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465055126,
+   "title": "골든구스 슈퍼스타 실버 블랙 글리터 스니커즈",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T00:39:01Z",
+   "url": "https://m.bunjang.co.kr/products/465055126",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 411398551,
+   "title": "골든구스 라이트스타 43판매해요.",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T00:22:06Z",
+   "url": "https://m.bunjang.co.kr/products/411398551",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437480292,
+   "title": "골든구스 슈퍼스타 40",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T23:40:02Z",
+   "url": "https://m.bunjang.co.kr/products/437480292",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 371205826,
+   "title": "골든구스 실버탭 스니커즈 (230)",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T22:42:40Z",
+   "url": "https://m.bunjang.co.kr/products/371205826",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415103840,
+   "title": "골든구스 슈퍼스타 스니커즈 스타단 Stardan lab 36 박스풀",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T22:25:33Z",
+   "url": "https://m.bunjang.co.kr/products/415103840",
+   "favorites": 1,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 463392033,
    "title": "(급처 새상품) 골든구스 대드스타 38",
@@ -41,80 +611,12 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 419111413,
-   "title": "골든구스 슈퍼스타 화이트 스니커즈  여성 245",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T17:08:48Z",
-   "url": "https://m.bunjang.co.kr/products/419111413",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 320968960,
-   "title": "골든구스 데님 자켓",
-   "price": 98000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T16:52:34Z",
-   "url": "https://m.bunjang.co.kr/products/320968960",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 304419190,
-   "title": "골든구스 41사이즈 핑크",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T15:50:12Z",
-   "url": "https://m.bunjang.co.kr/products/304419190",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 397342782,
-   "title": "골든구스그레이코드",
-   "price": 108000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T15:22:21Z",
-   "url": "https://m.bunjang.co.kr/products/397342782",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465005615,
    "title": "골든구스 프리즘 리미티드 스니커즈 A903",
    "price": 120000,
    "status": "SELLING",
    "updated_at": "2026-12-27T15:04:41Z",
    "url": "https://m.bunjang.co.kr/products/465005615",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 131437322,
-   "title": "골든구스 매장정품 스니커즈 새상품 브이스타",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T14:53:43Z",
-   "url": "https://m.bunjang.co.kr/products/131437322",
-   "favorites": 13,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463674475,
-   "title": "골든구스",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T14:37:49Z",
-   "url": "https://m.bunjang.co.kr/products/463674475",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -131,28 +633,6 @@
    "condition": "중고"
   },
   {
-   "pid": 438815111,
-   "title": "골든구스 스카프 - 네이비도트",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T14:26:37Z",
-   "url": "https://m.bunjang.co.kr/products/438815111",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417003679,
-   "title": "골든구스 자켓",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T14:09:22Z",
-   "url": "https://m.bunjang.co.kr/products/417003679",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464975593,
    "title": "골든구스 슈퍼스타 화이트 실버 스타 스니커즈",
    "price": 100000,
@@ -160,17 +640,6 @@
    "updated_at": "2026-12-27T13:24:47Z",
    "url": "https://m.bunjang.co.kr/products/464975593",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 221319683,
-   "title": "골든구스 37사이즈 (240) 실착10회 미만",
-   "price": 249000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T13:17:38Z",
-   "url": "https://m.bunjang.co.kr/products/221319683",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -186,61 +655,6 @@
    "condition": "중고"
   },
   {
-   "pid": 413193873,
-   "title": "골든구스 슈퍼스타 화이트 실버탭 스니커즈 35W",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:57:52Z",
-   "url": "https://m.bunjang.co.kr/products/413193873",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 227330468,
-   "title": "골든구스 슈퍼스타 펜스타",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:54:18Z",
-   "url": "https://m.bunjang.co.kr/products/227330468",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450051518,
-   "title": "[41] 골든구스 슈퍼스타 실버 스니커즈 (3회착용)",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:50:55Z",
-   "url": "https://m.bunjang.co.kr/products/450051518",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408171705,
-   "title": "[35] 골든구스 슈퍼스타 실버탭 스니커즈",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:50:43Z",
-   "url": "https://m.bunjang.co.kr/products/408171705",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438873504,
-   "title": "골든구스 스웻",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:39:28Z",
-   "url": "https://m.bunjang.co.kr/products/438873504",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459960572,
    "title": "[41] 골든구스 슈퍼스타 스니커즈 블루 스타",
    "price": 90000,
@@ -248,39 +662,6 @@
    "updated_at": "2026-12-27T12:24:27Z",
    "url": "https://m.bunjang.co.kr/products/459960572",
    "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459962313,
-   "title": "[41] 골든구스 프란시 하이탑 블랙 스웨이드",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T12:19:12Z",
-   "url": "https://m.bunjang.co.kr/products/459962313",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433961166,
-   "title": "골든구스슈퍼스타/여성더티스니커즈(사이즈240)정품",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T11:48:31Z",
-   "url": "https://m.bunjang.co.kr/products/433961166",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 220427782,
-   "title": "[39]골든구스 슈퍼스타 그레이코드",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T11:35:39Z",
-   "url": "https://m.bunjang.co.kr/products/220427782",
-   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -313,7 +694,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T11:04:57Z",
    "url": "https://m.bunjang.co.kr/products/464927592",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -340,61 +721,6 @@
    "condition": "중고"
   },
   {
-   "pid": 391866276,
-   "title": "골든구스 슈퍼스타 화이트 스니커즈 41",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T10:35:22Z",
-   "url": "https://m.bunjang.co.kr/products/391866276",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464910439,
-   "title": "골든구스 GGDB 옐로우블루스타 (44.5)/285mm",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T10:09:02Z",
-   "url": "https://m.bunjang.co.kr/products/464910439",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396588659,
-   "title": "골든구스",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:59:12Z",
-   "url": "https://m.bunjang.co.kr/products/396588659",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 313521416,
-   "title": "골든구스정품",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:59:12Z",
-   "url": "https://m.bunjang.co.kr/products/313521416",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 332317095,
-   "title": "골든구스 실버탭 36사이즈",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:32:31Z",
-   "url": "https://m.bunjang.co.kr/products/332317095",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464897718,
    "title": "골든구스 슈퍼스타 화이트 38",
    "price": 100000,
@@ -402,61 +728,6 @@
    "updated_at": "2026-12-27T09:26:39Z",
    "url": "https://m.bunjang.co.kr/products/464897718",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447747248,
-   "title": "골든구스 맨투맨 M 판매중",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:25:30Z",
-   "url": "https://m.bunjang.co.kr/products/447747248",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454026483,
-   "title": "골든구스 실버 스니커즈 43",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T08:22:32Z",
-   "url": "https://m.bunjang.co.kr/products/454026483",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428193078,
-   "title": "골든구스 슈퍼스타 스니커즈",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T08:20:03Z",
-   "url": "https://m.bunjang.co.kr/products/428193078",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 432392962,
-   "title": "골든구스 스파클실버 37사이즈 240mm",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T08:04:15Z",
-   "url": "https://m.bunjang.co.kr/products/432392962",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 399292963,
-   "title": "골든구스 슈퍼스타 실버글리터 아이스스타 블루탭 35",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T08:02:24Z",
-   "url": "https://m.bunjang.co.kr/products/399292963",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -472,17 +743,6 @@
    "condition": "중고"
   },
   {
-   "pid": 386062000,
-   "title": "골든구스 맨투맨 2사이즈",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T06:48:12Z",
-   "url": "https://m.bunjang.co.kr/products/386062000",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464837376,
    "title": "105 XL) 골든구스 더블 브레스티드 울 피코트 Made in Italy",
    "price": 110000,
@@ -494,235 +754,12 @@
    "condition": "중고"
   },
   {
-   "pid": 332583710,
-   "title": "골든구스 스타단 화이트 36",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T06:20:14Z",
-   "url": "https://m.bunjang.co.kr/products/332583710",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463795042,
-   "title": "골든구스 여성 데님팬츠",
-   "price": 149000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T05:05:55Z",
-   "url": "https://m.bunjang.co.kr/products/463795042",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 395696301,
-   "title": "골든구스 스터드 디스트레스드 레더 바이커 재킷 사이즈 여성(40/ L )",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T05:00:50Z",
-   "url": "https://m.bunjang.co.kr/products/395696301",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448723507,
-   "title": "골든구스 슈퍼스타 화이트",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:38:14Z",
-   "url": "https://m.bunjang.co.kr/products/448723507",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 245805715,
-   "title": "골든구스  240 브이스타 레드벨벳3",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:32:30Z",
-   "url": "https://m.bunjang.co.kr/products/245805715",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 301680937,
-   "title": "골든구스 코듀로이 자켓 s",
-   "price": 215000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:07:10Z",
-   "url": "https://m.bunjang.co.kr/products/301680937",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408414109,
-   "title": "골든구스 슈퍼스타 39",
-   "price": 270000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:29:53Z",
-   "url": "https://m.bunjang.co.kr/products/408414109",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424858825,
-   "title": "골든구스",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:07:54Z",
-   "url": "https://m.bunjang.co.kr/products/424858825",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 374120966,
-   "title": "골든구스 실버(정품)",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T02:59:00Z",
-   "url": "https://m.bunjang.co.kr/products/374120966",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463455989,
-   "title": "골든구스 대드스타 블랙 43",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T02:45:09Z",
-   "url": "https://m.bunjang.co.kr/products/463455989",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461874380,
-   "title": "골든구스 슈퍼스타 화이트 실버 36사이즈 (622)",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T02:11:53Z",
-   "url": "https://m.bunjang.co.kr/products/461874380",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462787489,
-   "title": "여성 골든구스 스니커즈 240-245 / 사이즈37",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T01:15:09Z",
-   "url": "https://m.bunjang.co.kr/products/462787489",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447223577,
-   "title": "골든구스 스니커즈",
-   "price": 195000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T01:03:31Z",
-   "url": "https://m.bunjang.co.kr/products/447223577",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447226244,
-   "title": "골든구스 슈퍼스타 스니커즈",
-   "price": 215000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T01:03:31Z",
-   "url": "https://m.bunjang.co.kr/products/447226244",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 254181999,
-   "title": "골든구스 슈퍼스타 링클 메탈릭",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T00:59:31Z",
-   "url": "https://m.bunjang.co.kr/products/254181999",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 443643726,
    "title": "이태리명품 골든 구스 스타단  화이트계열 멀티메터리얼 스니커즈 250",
    "price": 119000,
    "status": "SELLING",
    "updated_at": "2026-12-27T00:49:50Z",
    "url": "https://m.bunjang.co.kr/products/443643726",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462909315,
-   "title": "골든구스 패딩",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T00:38:55Z",
-   "url": "https://m.bunjang.co.kr/products/462909315",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457829418,
-   "title": "골든구스 슈퍼스타 화이트 실버36 매장구매 풀박스",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T00:23:04Z",
-   "url": "https://m.bunjang.co.kr/products/457829418",
-   "favorites": 6,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 459961242,
-   "title": "[41/정품] 골든구스 슈퍼스타 화이트 블랙탭 스니커즈 (실착용 추천)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T00:02:06Z",
-   "url": "https://m.bunjang.co.kr/products/459961242",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460867355,
-   "title": "골든구스 정품 라이트스타",
-   "price": 252000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T19:46:56Z",
-   "url": "https://m.bunjang.co.kr/products/460867355",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464708262,
-   "title": "골든구스 디럭스 브랜드 XS 여성카키재킷",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T16:08:41Z",
-   "url": "https://m.bunjang.co.kr/products/464708262",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -778,18 +815,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T11:23:37Z",
    "url": "https://m.bunjang.co.kr/products/464625768",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464591964,
-   "title": "골든구스 슈퍼스타 Eu43 (gr-7166)",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:33:29Z",
-   "url": "https://m.bunjang.co.kr/products/464591964",
-   "favorites": 0,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -846,44 +872,20 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T04:07:47Z",
    "url": "https://m.bunjang.co.kr/products/464487656",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 460236080,
-   "title": "골든구스 퓨어스타 스니커즈 화이트",
-   "price": 200000,
+   "pid": 396871587,
+   "title": "골든구스 남성 스니커즈 브이스타2 41사이즈",
+   "price": 225000,
    "status": "SELLING",
-   "updated_at": "2026-12-26T03:07:59Z",
-   "url": "https://m.bunjang.co.kr/products/460236080",
-   "favorites": 2,
+   "updated_at": "2026-12-25T22:20:20Z",
+   "url": "https://m.bunjang.co.kr/products/396871587",
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451923710,
-   "title": "골든구스 슈퍼스타 실버탭(270)",
-   "price": 155000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T02:20:23Z",
-   "url": "https://m.bunjang.co.kr/products/451923710",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464389720,
-   "title": "[새상품] 골든구스 대드스타 35",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T15:05:37Z",
-   "url": "https://m.bunjang.co.kr/products/464389720",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 464387634,
@@ -897,17 +899,6 @@
    "condition": "중고"
   },
   {
-   "pid": 464328571,
-   "title": "골든구스 슈퍼스타 그레이코드 41 사이즈",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T11:12:28Z",
-   "url": "https://m.bunjang.co.kr/products/464328571",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 435608161,
    "title": "골든구스 대드스타 그레이 42사이즈",
    "price": 370000,
@@ -915,17 +906,6 @@
    "updated_at": "2026-12-25T09:14:47Z",
    "url": "https://m.bunjang.co.kr/products/435608161",
    "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464262674,
-   "title": "(정품) 골든구스 슈퍼스타 실버블랙 235",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T07:15:54Z",
-   "url": "https://m.bunjang.co.kr/products/464262674",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -947,7 +927,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T03:45:44Z",
    "url": "https://m.bunjang.co.kr/products/463963406",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -1048,11 +1028,22 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T10:58:27Z",
    "url": "https://m.bunjang.co.kr/products/459590610",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 428183881,
+   "title": "골든구스 하이스타",
+   "price": 198000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T01:41:46Z",
+   "url": "https://m.bunjang.co.kr/products/428183881",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 462428090,
@@ -1162,7 +1153,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T09:15:48Z",
    "url": "https://m.bunjang.co.kr/products/459544836",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -1268,6 +1259,28 @@
    "condition": "중고"
   },
   {
+   "pid": 455888860,
+   "title": "골든구스GoldenGoose 슈퍼스타 스웨이드 글리터 스니커즈",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T14:25:44Z",
+   "url": "https://m.bunjang.co.kr/products/455888860",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455888429,
+   "title": "골든구스GoldenGoose 슈퍼스타 스니커즈",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T14:24:09Z",
+   "url": "https://m.bunjang.co.kr/products/455888429",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 455751710,
    "title": "골든구스 실버 스타 숄더백",
    "price": 170000,
@@ -1330,17 +1343,6 @@
    "updated_at": "2026-11-19T12:30:49Z",
    "url": "https://m.bunjang.co.kr/products/450587357",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450235772,
-   "title": "골든구스 스타단 화이트 블랙탭 스니커즈 (38)",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-11-18T06:41:24Z",
-   "url": "https://m.bunjang.co.kr/products/450235772",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1422,13 +1424,13 @@
    "condition": "중고"
   },
   {
-   "pid": 444158901,
-   "title": "골든구스 슈퍼스타 화이트 브라운 스타",
-   "price": 120000,
+   "pid": 431934435,
+   "title": "정품 39) 골든구스 브이스타2 DIP 코팅 스니커즈 250~255",
+   "price": 139000,
    "status": "SELLING",
-   "updated_at": "2026-10-31T09:02:05Z",
-   "url": "https://m.bunjang.co.kr/products/444158901",
-   "favorites": 2,
+   "updated_at": "2026-10-31T15:13:54Z",
+   "url": "https://m.bunjang.co.kr/products/431934435",
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -1578,7 +1580,29 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 432745373,
+   "title": "골든구스 스타 자수 테슬 오버 맨투맨 남성 G31MP558 A1",
+   "price": 296000,
+   "status": "SELLING",
+   "updated_at": "2026-09-18T06:46:37Z",
+   "url": "https://m.bunjang.co.kr/products/432745373",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 430518747,
+   "title": "골든구스 하이스타 송치 힐탭 37 240",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-09-10T06:56:52Z",
+   "url": "https://m.bunjang.co.kr/products/430518747",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:14:22+09:00"
+ "collected_at": "2026-12-29T06:11:19+09:00"
 }

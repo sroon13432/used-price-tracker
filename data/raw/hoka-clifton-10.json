@@ -9,29 +9,29 @@
  "fetched": 33,
  "unique": 33,
  "kept": 32,
- "used_for_stats": 26,
- "excluded_new": 6,
+ "used_for_stats": 25,
+ "excluded_new": 7,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 26,
-  "count_before_iqr": 26,
-  "median": 129500,
-  "mean": 126477,
+  "count": 25,
+  "count_before_iqr": 25,
+  "median": 129000,
+  "mean": 123536,
   "p25": 90000,
-  "p75": 160000,
+  "p75": 155000,
   "min": 59500,
   "max": 200000
  },
  "listings": [
   {
-   "pid": 383999929,
-   "title": "호카 클리프톤10 와이드 285",
-   "price": 130000,
+   "pid": 465283988,
+   "title": "호카 클리프톤 10",
+   "price": 100000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T20:55:01Z",
-   "url": "https://m.bunjang.co.kr/products/383999929",
-   "favorites": 12,
+   "updated_at": "2026-12-28T14:50:39Z",
+   "url": "https://m.bunjang.co.kr/products/465283988",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -40,20 +40,33 @@
    "title": "호카 클리프톤 10 그레이 스타더스트",
    "price": 160000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T13:03:35Z",
+   "updated_at": "2026-12-28T11:29:42Z",
    "url": "https://m.bunjang.co.kr/products/455620590",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 464779696,
-   "title": "호카 클리프톤 10 패티 그라우트 남성 250 와이드 1162032 PTYG",
-   "price": 120000,
+   "pid": 465066794,
+   "title": "[10%할인][270] 호카 클리프톤 9 올 화이트 러닝화 새상품",
+   "price": 173700,
    "status": "SELLING",
-   "updated_at": "2026-12-27T03:12:02Z",
-   "url": "https://m.bunjang.co.kr/products/464779696",
+   "updated_at": "2026-12-28T01:49:57Z",
+   "url": "https://m.bunjang.co.kr/products/465066794",
    "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 383999929,
+   "title": "호카 클리프톤10 와이드 285",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T20:55:01Z",
+   "url": "https://m.bunjang.co.kr/products/383999929",
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -171,17 +184,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T09:03:29Z",
    "url": "https://m.bunjang.co.kr/products/458710067",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455920705,
-   "title": "호카 클리프톤 10 와이드 화이트 265",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T17:35:13Z",
-   "url": "https://m.bunjang.co.kr/products/455920705",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -391,5 +393,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-28T06:29:03+09:00"
+ "collected_at": "2026-12-29T06:20:55+09:00"
 }
