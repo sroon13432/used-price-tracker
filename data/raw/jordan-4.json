@@ -6,38 +6,561 @@
   "jordan 4"
  ],
  "search_totals": {
-  "조던 4": 4442,
-  "에어 조던 4": 4442,
-  "jordan 4": 4442
+  "조던 4": 4433,
+  "에어 조던 4": 4433,
+  "jordan 4": 4433
  },
  "fetched": 360,
  "unique": 120,
- "kept": 84,
+ "kept": 83,
  "used_for_stats": 64,
- "excluded_new": 16,
- "excluded_variant": 4,
- "dropped": 36,
+ "excluded_new": 14,
+ "excluded_variant": 5,
+ "dropped": 37,
  "stats": {
-  "count": 61,
+  "count": 62,
   "count_before_iqr": 64,
-  "median": 220000,
-  "mean": 230692,
-  "p25": 152500,
-  "p75": 288500,
-  "min": 70200,
-  "max": 500000
+  "median": 211500,
+  "mean": 226855,
+  "p25": 153750,
+  "p75": 288250,
+  "min": 73000,
+  "max": 450000
  },
  "listings": [
   {
-   "pid": 356582259,
-   "title": "조던 4 (w) 레트로 오일 그린",
+   "pid": 442437074,
+   "title": "나이키 에어조던 4 SB 레트로 SP 네이비 290 / (285,280)",
+   "price": 288000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T17:10:56Z",
+   "url": "https://m.bunjang.co.kr/products/442437074",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463893739,
+   "title": "나이키 조던 4 레트로 테크화이트",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T16:46:28Z",
+   "url": "https://m.bunjang.co.kr/products/463893739",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419797543,
+   "title": "조던4X나이키SB 레트로SP 네이비(270)",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T16:28:43Z",
+   "url": "https://m.bunjang.co.kr/products/419797543",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 420988840,
+   "title": "[N]나이키 에어조던 4RM 250mm새제품 판매합니다",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T16:17:59Z",
+   "url": "https://m.bunjang.co.kr/products/420988840",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 392058244,
+   "title": "(N)나이키 에어 조던 4 RM 화이트 265mm 풀박스 판매합니다",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T16:17:59Z",
+   "url": "https://m.bunjang.co.kr/products/392058244",
+   "favorites": 5,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 381387993,
+   "title": "나이키 조던4 레트로 토프 헤이즈 270",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T15:34:12Z",
+   "url": "https://m.bunjang.co.kr/products/381387993",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453537212,
+   "title": "나이키 에어 조던 4 썬더 사이즈 270블랙/화이트 스니커즈 판매합니다.",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T15:20:52Z",
+   "url": "https://m.bunjang.co.kr/products/453537212",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464342871,
+   "title": "나이키 조던 4 레어 에어 투어 옐로우 290 새제품",
+   "price": 179000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T15:18:50Z",
+   "url": "https://m.bunjang.co.kr/products/464342871",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 439957969,
+   "title": "나이키 조던 4 레트로 투어 옐로우 260사이즈",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T15:09:24Z",
+   "url": "https://m.bunjang.co.kr/products/439957969",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 219124797,
+   "title": "[270] 나이키 에어 조던 4 파인 그린 DR5415-103 나코탭",
+   "price": 329000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T14:45:06Z",
+   "url": "https://m.bunjang.co.kr/products/219124797",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465581483,
+   "title": "[275]조던 4 레트로 브레드 리이매진드",
    "price": 230000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T20:35:12Z",
-   "url": "https://m.bunjang.co.kr/products/356582259",
+   "updated_at": "2026-12-29T14:27:43Z",
+   "url": "https://m.bunjang.co.kr/products/465581483",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 376236545,
+   "title": "조던 4 x 나이키 SB 레트로 SP 서밋 화이트 네이비 265",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:37:54Z",
+   "url": "https://m.bunjang.co.kr/products/376236545",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 256021599,
+   "title": "조던 4 썬더 280mm 중고 팝니다",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:13:03Z",
+   "url": "https://m.bunjang.co.kr/products/256021599",
+   "favorites": 22,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417067728,
+   "title": "(290) 조던 4 x 트래비스 스캇 레트로 캑터스 잭",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T12:55:01Z",
+   "url": "https://m.bunjang.co.kr/products/417067728",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395673581,
+   "title": "나이키 조던4 x 아 마 마니에르 w275  새상품 팝니다!",
+   "price": 205000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T12:50:23Z",
+   "url": "https://m.bunjang.co.kr/products/395673581",
+   "favorites": 19,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 370831259,
+   "title": "[280] 나이키 에어 조던4 OG 화이트 시멘트 (2016) 새상품",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T12:22:45Z",
+   "url": "https://m.bunjang.co.kr/products/370831259",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 305297563,
+   "title": "조던 4 트래비스 스캇 290",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T11:02:08Z",
+   "url": "https://m.bunjang.co.kr/products/305297563",
+   "favorites": 69,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 370322675,
+   "title": "나이키 조던4 인더스트리얼 블루 250",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:35:54Z",
+   "url": "https://m.bunjang.co.kr/products/370322675",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465087952,
+   "title": "조던4 투어옐로우 265",
+   "price": 249000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:30:34Z",
+   "url": "https://m.bunjang.co.kr/products/465087952",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423343170,
+   "title": "나이키 sb 조던4 260",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:23:45Z",
+   "url": "https://m.bunjang.co.kr/products/423343170",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461568124,
+   "title": "[275] 조던 4 x 언디핏 레트로 OG SP 딥 그린 앤 클레멘타인",
+   "price": 289000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:09:39Z",
+   "url": "https://m.bunjang.co.kr/products/461568124",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 429689508,
+   "title": "나이키 조던4 265 11lab4 다스베이더",
+   "price": 226000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:58:07Z",
+   "url": "https://m.bunjang.co.kr/products/429689508",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 396945289,
+   "title": "나이키 조던4x언디핏 250 사이즈 판매합니다.",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:48:01Z",
+   "url": "https://m.bunjang.co.kr/products/396945289",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 399705836,
+   "title": "조던4 레트로 SE 크레프트 사이즈 275",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:35:20Z",
+   "url": "https://m.bunjang.co.kr/products/399705836",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414772309,
+   "title": "(285) 조던4 마니에르 바이올렛 오어",
+   "price": 268000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:34:05Z",
+   "url": "https://m.bunjang.co.kr/products/414772309",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 409550528,
+   "title": "나이키 조던4 x  나이젤 실베스터",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:16:06Z",
+   "url": "https://m.bunjang.co.kr/products/409550528",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413430862,
+   "title": "(275) 새상품 나이키 조던 4 레트로 옐로우",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:07:01Z",
+   "url": "https://m.bunjang.co.kr/products/413430862",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 396051678,
+   "title": "나이키 에어 조던4 유니온 LA 구아바 아이스",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T08:31:19Z",
+   "url": "https://m.bunjang.co.kr/products/396051678",
+   "favorites": 3,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 438401151,
+   "title": "조던 4 x 트래비스 스캇 레트로 캑터스 잭 280 새상품",
+   "price": 830000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T07:57:07Z",
+   "url": "https://m.bunjang.co.kr/products/438401151",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 262894154,
+   "title": "나이키 조던 4 레트로 인더스트리얼 블루",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T07:56:23Z",
+   "url": "https://m.bunjang.co.kr/products/262894154",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 329408021,
+   "title": "조던4 x 나이키sb 네이비",
+   "price": 265000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T07:54:06Z",
+   "url": "https://m.bunjang.co.kr/products/329408021",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451235991,
+   "title": "조던 4 레트로 임페리얼 퍼플 270",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T07:04:01Z",
+   "url": "https://m.bunjang.co.kr/products/451235991",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464023416,
+   "title": "[300] 조던 4 레트로 OG 화이트 시멘트 2025",
+   "price": 179000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:51:03Z",
+   "url": "https://m.bunjang.co.kr/products/464023416",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451034027,
+   "title": "[265] 나이키 에어조던4 쿨그레이",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:42:09Z",
+   "url": "https://m.bunjang.co.kr/products/451034027",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413469367,
+   "title": "[265] 나이키 SB 조던4 네이비",
+   "price": 214000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:07:06Z",
+   "url": "https://m.bunjang.co.kr/products/413469367",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413470036,
+   "title": "[265] 조던4 블랫캣 2025",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:07:06Z",
+   "url": "https://m.bunjang.co.kr/products/413470036",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462937932,
+   "title": "조던4",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T05:10:49Z",
+   "url": "https://m.bunjang.co.kr/products/462937932",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451835406,
+   "title": "조던4 피어팩 2024 290",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T05:02:59Z",
+   "url": "https://m.bunjang.co.kr/products/451835406",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 335346084,
+   "title": "[W270] (W) 조던 4 x 오프화이트 레트로 SP 세일",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T03:07:20Z",
+   "url": "https://m.bunjang.co.kr/products/335346084",
+   "favorites": 13,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 428041711,
+   "title": "조던 4 트레비스 스캇 캑터스 잭",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T02:52:53Z",
+   "url": "https://m.bunjang.co.kr/products/428041711",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439253528,
+   "title": "나이키 에어조던 4 언디핏 레트로 OG SP 딥 그린 앤 클레멘타인 275 / (270,265)",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T02:23:31Z",
+   "url": "https://m.bunjang.co.kr/products/439253528",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 407041074,
+   "title": "[300] 조던 4 토로 2026",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T02:20:11Z",
+   "url": "https://m.bunjang.co.kr/products/407041074",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418734058,
+   "title": "[280]에어 조던4 레트로 파이어레드",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T02:13:15Z",
+   "url": "https://m.bunjang.co.kr/products/418734058",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459056887,
+   "title": "새상품) 한정판 조던4x나이키 SB 레트로 SP 네이비 255",
+   "price": 274000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T01:46:53Z",
+   "url": "https://m.bunjang.co.kr/products/459056887",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 452290197,
+   "title": "조던4 나이젤 285",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T00:14:35Z",
+   "url": "https://m.bunjang.co.kr/products/452290197",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 289248451,
+   "title": "290) 나이키 조던 4 인더스트리얼 블루",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T23:35:01Z",
+   "url": "https://m.bunjang.co.kr/products/289248451",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459065034,
+   "title": "오프화이트x 조던 4 레트로 SP 세일 (245)",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T22:21:02Z",
+   "url": "https://m.bunjang.co.kr/products/459065034",
+   "favorites": 0,
+   "tags": [],
+   "condition": "상위구성"
   },
   {
    "pid": 465311558,
@@ -49,28 +572,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 346263798,
-   "title": "[275] 조던4 파이어레드 파레",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T17:32:52Z",
-   "url": "https://m.bunjang.co.kr/products/346263798",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402587764,
-   "title": "[XL]19-20 PSG Jordan 4th 노마킹 조던 유니폼",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T16:25:46Z",
-   "url": "https://m.bunjang.co.kr/products/402587764",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 463611568,
@@ -86,96 +587,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 425361208,
-   "title": "조던 4 시멘트 골프 290",
-   "price": 243000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T15:13:40Z",
-   "url": "https://m.bunjang.co.kr/products/425361208",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451925825,
-   "title": "(260) 조던4 브레드 2019",
-   "price": 199000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:52:46Z",
-   "url": "https://m.bunjang.co.kr/products/451925825",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461639346,
-   "title": "나이키 조던4 언디핏 290 새제품/ 에어조던4 undefeated 레트로 나코 점프맨",
-   "price": 389000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:23:35Z",
-   "url": "https://m.bunjang.co.kr/products/461639346",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 399705836,
-   "title": "조던4 레트로 SE 크레프트 사이즈 275",
-   "price": 149000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T13:48:17Z",
-   "url": "https://m.bunjang.co.kr/products/399705836",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461568124,
-   "title": "[275] 조던 4 x 언디핏 레트로 OG SP 딥 그린 앤 클레멘타인",
-   "price": 289000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T13:45:46Z",
-   "url": "https://m.bunjang.co.kr/products/461568124",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396945289,
-   "title": "나이키 조던4x언디핏 250 사이즈 판매합니다.",
-   "price": 195000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T13:18:54Z",
-   "url": "https://m.bunjang.co.kr/products/396945289",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 376236545,
-   "title": "조던 4 x 나이키 SB 레트로 SP 서밋 화이트 네이비 265",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T12:22:37Z",
-   "url": "https://m.bunjang.co.kr/products/376236545",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443692538,
-   "title": "조던4 유니온 데저트 모스 245",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T12:06:38Z",
-   "url": "https://m.bunjang.co.kr/products/443692538",
-   "favorites": 1,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
    "pid": 459975669,
    "title": "[260] 나이키 에어 조던 4 레트로 토로 브라보",
    "price": 150000,
@@ -187,61 +598,13 @@
    "condition": "중고"
   },
   {
-   "pid": 395673581,
-   "title": "나이키 조던4 x 아 마 마니에르 w275  새상품 팝니다!",
-   "price": 205000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T11:50:58Z",
-   "url": "https://m.bunjang.co.kr/products/395673581",
-   "favorites": 19,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 370831259,
-   "title": "[280] 나이키 에어 조던4 OG 화이트 시멘트 (2016) 새상품",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T11:50:50Z",
-   "url": "https://m.bunjang.co.kr/products/370831259",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 410251694,
-   "title": "[285]나이키 조던4 SB 파인그린",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T11:48:10Z",
-   "url": "https://m.bunjang.co.kr/products/410251694",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 338414264,
-   "title": "[265] 조던 4 레트로 OG 화이트 시멘트 2016",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T11:07:00Z",
-   "url": "https://m.bunjang.co.kr/products/338414264",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460929015,
    "title": "JORDAN 조던 4 레트로 브레드 리이매진드",
    "price": 200000,
    "status": "SELLING",
    "updated_at": "2026-12-28T10:28:56Z",
    "url": "https://m.bunjang.co.kr/products/460929015",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -257,94 +620,6 @@
    "condition": "중고"
   },
   {
-   "pid": 404331298,
-   "title": "조던4 오프화이트 세일 270",
-   "price": 500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:33:36Z",
-   "url": "https://m.bunjang.co.kr/products/404331298",
-   "favorites": 11,
-   "tags": [],
-   "condition": "상위구성"
-  },
-  {
-   "pid": 414921249,
-   "title": "에어조던4 나이젤 브릭애프터브릭 270",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:17:15Z",
-   "url": "https://m.bunjang.co.kr/products/414921249",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 210260654,
-   "title": "255 나이키 에어 조던4 윈터",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:12:37Z",
-   "url": "https://m.bunjang.co.kr/products/210260654",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418734058,
-   "title": "[280]에어 조던4 레트로 파이어레드",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T08:59:37Z",
-   "url": "https://m.bunjang.co.kr/products/418734058",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 333136013,
-   "title": "나이키 조던4 파이어레드 280사이즈",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T08:59:34Z",
-   "url": "https://m.bunjang.co.kr/products/333136013",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 256021599,
-   "title": "조던 4 썬더 280mm 중고 팝니다",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T08:44:47Z",
-   "url": "https://m.bunjang.co.kr/products/256021599",
-   "favorites": 22,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 347956502,
-   "title": "조던4 레트로 왓더4 275",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T07:31:15Z",
-   "url": "https://m.bunjang.co.kr/products/347956502",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 254360450,
-   "title": "(285) 조던4 x 나이키 SB 레트로 파인그린",
-   "price": 510000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T07:25:19Z",
-   "url": "https://m.bunjang.co.kr/products/254360450",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465151203,
    "title": "나이키 조던4 블랙캣 270팝니다",
    "price": 340000,
@@ -352,52 +627,6 @@
    "updated_at": "2026-12-28T07:23:38Z",
    "url": "https://m.bunjang.co.kr/products/465151203",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415277865,
-   "title": "새상품)나이키 240 에어조던4w 레트로 햄프 HV0823 200",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T07:08:17Z",
-   "url": "https://m.bunjang.co.kr/products/415277865",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 428041711,
-   "title": "조던 4 트레비스 스캇 캑터스 잭",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T06:49:08Z",
-   "url": "https://m.bunjang.co.kr/products/428041711",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442437074,
-   "title": "나이키 에어조던 4 SB 레트로 SP 네이비 290 / (285,280)",
-   "price": 288000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T06:35:56Z",
-   "url": "https://m.bunjang.co.kr/products/442437074",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 409623836,
-   "title": "[275]조던4 나이젤 실베스터 레트로og 브릭 애프터 브릭",
-   "price": 340000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T06:14:20Z",
-   "url": "https://m.bunjang.co.kr/products/409623836",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -413,30 +642,6 @@
    "condition": "중고"
   },
   {
-   "pid": 451098470,
-   "title": "[275] 조던 4 x 언디핏 레트로 OG SP 딥 그린 앤 클레멘타인",
-   "price": 285000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T05:35:11Z",
-   "url": "https://m.bunjang.co.kr/products/451098470",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448948624,
-   "title": "여성용 우먼즈 (w) 나이키 에어 조던 4 레트로 (화이트 코코넛 밀크) 235mm 새제품!",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T05:26:35Z",
-   "url": "https://m.bunjang.co.kr/products/448948624",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 430018914,
    "title": "에어조던4 레어에어",
    "price": 155000,
@@ -444,17 +649,6 @@
    "updated_at": "2026-12-28T04:46:02Z",
    "url": "https://m.bunjang.co.kr/products/430018914",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463210863,
-   "title": "조던4 브레드 레더 275사이즈",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T04:35:31Z",
-   "url": "https://m.bunjang.co.kr/products/463210863",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -470,177 +664,15 @@
    "condition": "중고"
   },
   {
-   "pid": 411689703,
-   "title": "나이키 265 조던4 11lab4 다스베이더",
-   "price": 232000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T03:32:18Z",
-   "url": "https://m.bunjang.co.kr/products/411689703",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465087952,
-   "title": "조던4 투어옐로우 265",
-   "price": 249000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T03:28:05Z",
-   "url": "https://m.bunjang.co.kr/products/465087952",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465076867,
    "title": "조던 4  x 나이키 SB  레트로 SP 파인그린",
-   "price": 370000,
+   "price": 340000,
    "status": "SELLING",
    "updated_at": "2026-12-28T02:39:15Z",
    "url": "https://m.bunjang.co.kr/products/465076867",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 451235991,
-   "title": "조던 4 레트로 임페리얼 퍼플 270",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T02:30:17Z",
-   "url": "https://m.bunjang.co.kr/products/451235991",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 407041074,
-   "title": "[300] 조던 4 토로 2026",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T02:23:33Z",
-   "url": "https://m.bunjang.co.kr/products/407041074",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 305546102,
-   "title": "[280]나이키 에어조던4 레트로 브레드 2019",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T02:15:50Z",
-   "url": "https://m.bunjang.co.kr/products/305546102",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452290197,
-   "title": "조던4 나이젤 285",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:38:55Z",
-   "url": "https://m.bunjang.co.kr/products/452290197",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 236611111,
-   "title": "조던4레트로OG파이어레드2020(250사이즈)",
-   "price": 450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:07:37Z",
-   "url": "https://m.bunjang.co.kr/products/236611111",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 236611372,
-   "title": "조던4레트로OG파이어레드2020(130사이즈,새상품)",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:07:37Z",
-   "url": "https://m.bunjang.co.kr/products/236611372",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 422164123,
-   "title": "조던 4 나이젤 실베스터 레트로 OG 290 새상품",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T00:54:53Z",
-   "url": "https://m.bunjang.co.kr/products/422164123",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 414190856,
-   "title": "나이키 조던4 브레드 리이매진드",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T00:36:12Z",
-   "url": "https://m.bunjang.co.kr/products/414190856",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450977503,
-   "title": "핸더스킴 mip-10 5사이즈 판매 조던4",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T23:47:40Z",
-   "url": "https://m.bunjang.co.kr/products/450977503",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 419797543,
-   "title": "조던4X나이키SB 레트로SP 네이비(270)",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T23:07:19Z",
-   "url": "https://m.bunjang.co.kr/products/419797543",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444421212,
-   "title": "에어조던4레트로윈터로얄블루(미착용,새상품)",
-   "price": 109000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T22:51:11Z",
-   "url": "https://m.bunjang.co.kr/products/444421212",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464342871,
-   "title": "나이키 조던 4 레어 에어 투어 옐로우 290 새제품",
-   "price": 179000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T21:05:21Z",
-   "url": "https://m.bunjang.co.kr/products/464342871",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 462225047,
@@ -665,17 +697,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464023416,
-   "title": "[300] 조던 4 레트로 OG 화이트 시멘트 2025",
-   "price": 179000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T07:06:31Z",
-   "url": "https://m.bunjang.co.kr/products/464023416",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 455874579,
@@ -756,7 +777,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T04:56:56Z",
    "url": "https://m.bunjang.co.kr/products/464505470",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -794,17 +815,6 @@
    "condition": "중고"
   },
   {
-   "pid": 464109535,
-   "title": "(140) 조던 에어 조던 4 TD 화이트 블루",
-   "price": 70200,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T13:12:52Z",
-   "url": "https://m.bunjang.co.kr/products/464109535",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462886300,
    "title": "나이키 에어조던 4 브릭 바이 브릭",
    "price": 500000,
@@ -812,17 +822,6 @@
    "updated_at": "2026-12-24T11:47:55Z",
    "url": "https://m.bunjang.co.kr/products/462886300",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464081701,
-   "title": "조던4 크래프트 올리브 270",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T11:34:11Z",
-   "url": "https://m.bunjang.co.kr/products/464081701",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -862,7 +861,7 @@
   {
    "pid": 462916774,
    "title": "나이키 에어 조던 4 레트로 밀리터리 블루",
-   "price": 100000,
+   "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-20T12:41:20Z",
    "url": "https://m.bunjang.co.kr/products/462916774",
@@ -952,24 +951,13 @@
    "condition": "중고"
   },
   {
-   "pid": 451034027,
-   "title": "[265] 나이키 에어조던4 쿨그레이",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T14:56:31Z",
-   "url": "https://m.bunjang.co.kr/products/451034027",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 442664619,
    "title": "Jordan 2024 에어 조던4 레트로 피어 블랙 그레이 265",
    "price": 169000,
    "status": "SELLING",
    "updated_at": "2026-10-24T07:16:08Z",
    "url": "https://m.bunjang.co.kr/products/442664619",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -985,5 +973,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:52:10+09:00"
+ "collected_at": "2026-12-30T05:50:38+09:00"
 }

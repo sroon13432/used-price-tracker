@@ -6,24 +6,24 @@
   "지포스 5090"
  ],
  "search_totals": {
-  "RTX 5090": 302,
+  "RTX 5090": 300,
   "5090 그래픽카드": 57,
-  "지포스 5090": 12
+  "지포스 5090": 13
  },
- "fetched": 178,
- "unique": 115,
- "kept": 45,
- "used_for_stats": 42,
+ "fetched": 179,
+ "unique": 114,
+ "kept": 46,
+ "used_for_stats": 43,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 70,
+ "dropped": 68,
  "stats": {
-  "count": 37,
-  "count_before_iqr": 42,
-  "median": 7895000,
-  "mean": 8110270,
-  "p25": 7720000,
-  "p75": 8540000,
+  "count": 38,
+  "count_before_iqr": 43,
+  "median": 7920000,
+  "mean": 8107368,
+  "p25": 7727500,
+  "p75": 8507500,
   "min": 7535000,
   "max": 9000000
  },
@@ -36,6 +36,17 @@
    "updated_at": "2026-12-22T17:03:38Z",
    "url": "https://m.bunjang.co.kr/products/463611628",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456571304,
+   "title": "RTX5090 32GB",
+   "price": 8000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-03T08:55:55Z",
+   "url": "https://m.bunjang.co.kr/products/456571304",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -103,7 +114,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-08T07:13:56Z",
    "url": "https://m.bunjang.co.kr/products/429951180",
-   "favorites": 13,
+   "favorites": 12,
    "tags": [
     "미개봉/새것"
    ],
@@ -138,7 +149,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-03T10:59:06Z",
    "url": "https://m.bunjang.co.kr/products/422899072",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -193,7 +204,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-09T09:49:00Z",
    "url": "https://m.bunjang.co.kr/products/418915815",
-   "favorites": 9,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -530,5 +541,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-29T05:37:43+09:00"
+ "collected_at": "2026-12-30T05:35:43+09:00"
 }

@@ -5,38 +5,27 @@
   "샤크 무선청소기"
  ],
  "search_totals": {
-  "샤크 청소기": 29,
-  "샤크 무선청소기": 26
+  "샤크 청소기": 28,
+  "샤크 무선청소기": 25
  },
- "fetched": 55,
- "unique": 29,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 53,
+ "unique": 28,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 23,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 5,
   "median": 300000,
-  "mean": 284500,
-  "p25": 214250,
-  "p75": 362500,
+  "mean": 261400,
+  "p25": 107000,
+  "p75": 350000,
   "min": 107000,
-  "max": 400000
+  "max": 350000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 459990149,
-   "title": "샤크 무선 스틱 청소기",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T11:38:52Z",
-   "url": "https://m.bunjang.co.kr/products/459990149",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 463579099,
    "title": "샤크 디텍트 Clean&Empty 무선 스틱 청소기",
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:06:32+09:00"
+ "collected_at": "2026-12-30T06:09:55+09:00"
 }

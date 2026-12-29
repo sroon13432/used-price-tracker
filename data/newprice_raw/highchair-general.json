@@ -1,22 +1,29 @@
 {
- "price": 216870,
- "product": "도노도노 맘마존 아기 이유식의자 하이체어",
- "malls": 24,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "하이체어",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%ED%95%98%EC%9D%B4%EC%B2%B4%EC%96%B4"
  ],
- "product_url": "https://mobile.enuri.com/catalog/132526931",
- "note": "이상치 8건 제외 일치 19건/중앙값 284,050원",
- "checked_at": "2026-12-29T07:55:07+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 18건/중앙값 309,355원",
+ "checked_at": "2026-12-30T08:00:03+09:00",
  "candidates": [
   {
    "name": "브랜뉴인터내셔널 킨즈웨건 킨즈 플립 부스터 하이체어 식탁의자",
    "price": 64000,
-   "offers": 4,
+   "offers": 3,
    "sku": "32819295",
    "url": "https://mobile.enuri.com/catalog/32819295"
+  },
+  {
+   "name": "톨스토이 다소마루 허그 하이체어",
+   "price": 68400,
+   "offers": 8,
+   "sku": "101564128",
+   "url": "https://mobile.enuri.com/catalog/101564128"
   },
   {
    "name": "이케아 AGAM 하이체어",
@@ -24,13 +31,6 @@
    "offers": 18,
    "sku": "1615456",
    "url": "https://mobile.enuri.com/catalog/1615456"
-  },
-  {
-   "name": "끌라로 시로 원목 유아 하이체어 식탁의자",
-   "price": 92610,
-   "offers": 11,
-   "sku": "29587142",
-   "url": "https://mobile.enuri.com/catalog/29587142"
   },
   {
    "name": "리안 프리모 하이체어 아기 유아 식탁의자",
@@ -41,17 +41,10 @@
   },
   {
    "name": "본베베 멀티레벨 하이체어 Z 식탁의자",
-   "price": 144140,
+   "price": 142720,
    "offers": 17,
    "sku": "80862085",
    "url": "https://mobile.enuri.com/catalog/80862085"
-  },
-  {
-   "name": "디어아이 미코 끌라베 하이체어 식탁의자",
-   "price": 161090,
-   "offers": 8,
-   "sku": "73439600",
-   "url": "https://mobile.enuri.com/catalog/73439600"
   },
   {
    "name": "쁘띠라뺑 모노 하이체어 식탁의자",
@@ -69,8 +62,8 @@
   },
   {
    "name": "도노도노 맘마존 아기 이유식의자 하이체어",
-   "price": 216870,
-   "offers": 24,
+   "price": 216860,
+   "offers": 23,
    "sku": "132526931",
    "url": "https://mobile.enuri.com/catalog/132526931"
   },
@@ -94,6 +87,13 @@
    "offers": 1,
    "sku": "98358447",
    "url": "https://mobile.enuri.com/catalog/98358447"
+  },
+  {
+   "name": "차일드홈 에보짓 하이체어 풀세트+쿠션 세트",
+   "price": 358340,
+   "offers": 11,
+   "sku": "127845140",
+   "url": "https://mobile.enuri.com/catalog/127845140"
   }
  ]
 }

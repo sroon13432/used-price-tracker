@@ -6,22 +6,22 @@
  ],
  "search_totals": {
   "코웨이 노블": 27,
-  "코웨이 노블 공기청정기": 17
+  "코웨이 노블 공기청정기": 18
  },
- "fetched": 44,
+ "fetched": 45,
  "unique": 27,
- "kept": 15,
- "used_for_stats": 12,
+ "kept": 16,
+ "used_for_stats": 13,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 11,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 340000,
-  "mean": 392500,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 350000,
+  "mean": 404615,
   "p25": 300000,
-  "p75": 500000,
+  "p75": 525000,
   "min": 280000,
   "max": 600000
  },
@@ -33,7 +33,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T16:01:15Z",
    "url": "https://m.bunjang.co.kr/products/462542136",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -64,7 +64,7 @@
   {
    "pid": 464768867,
    "title": "코웨이 노블 공기청정기 30평형",
-   "price": 600000,
+   "price": 550000,
    "status": "SELLING",
    "updated_at": "2026-12-28T00:02:44Z",
    "url": "https://m.bunjang.co.kr/products/464768867",
@@ -79,6 +79,17 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T09:34:28Z",
    "url": "https://m.bunjang.co.kr/products/464285963",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463591947,
+   "title": "코웨이 노블 공기청정기 플러스 모던 블랙",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-22T15:18:16Z",
+   "url": "https://m.bunjang.co.kr/products/463591947",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -198,5 +209,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-29T06:25:42+09:00"
+ "collected_at": "2026-12-30T06:29:07+09:00"
 }

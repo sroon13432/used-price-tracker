@@ -10,20 +10,20 @@
  },
  "fetched": 33,
  "unique": 17,
- "kept": 12,
- "used_for_stats": 5,
+ "kept": 13,
+ "used_for_stats": 6,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 4,
  "stats": {
-  "count": 5,
-  "median": 330000,
-  "mean": 324000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 315000,
+  "mean": 320000,
   "p25": 300000,
-  "p75": 350000,
+  "p75": 342500,
   "min": 300000,
-  "max": 350000,
-  "small_sample": true
+  "max": 350000
  },
  "listings": [
   {
@@ -31,9 +31,9 @@
    "title": "삼성전자 SSD 990 PRO M.2 NVMe 1TB 미개봉",
    "price": 320000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T13:46:37Z",
+   "updated_at": "2026-12-29T13:09:14Z",
    "url": "https://m.bunjang.co.kr/products/465266806",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -44,13 +44,26 @@
    "title": "삼성 990 PRO 1TB 히트싱크 (PS5 호환 / 단순개봉 미사용 새상품 / 아마존 직구)",
    "price": 320000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T05:43:00Z",
+   "updated_at": "2026-12-29T06:05:39Z",
    "url": "https://m.bunjang.co.kr/products/461679189",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463307036,
+   "title": "삼성 990 PRO 1TB NVMe SSD(664시간) (국내정품 / 보증 2028년 11월)",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T01:47:22Z",
+   "url": "https://m.bunjang.co.kr/products/463307036",
+   "favorites": 3,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
   },
   {
    "pid": 465093577,
@@ -66,16 +79,14 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 463307036,
-   "title": "삼성 990 PRO 1TB NVMe SSD(664시간) (국내정품 / 보증 2028년 11월)",
+   "pid": 463417378,
+   "title": "삼성 990 PRO M.2 NVMe SSD 1TB",
    "price": 300000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T22:55:49Z",
-   "url": "https://m.bunjang.co.kr/products/463307036",
+   "updated_at": "2026-12-27T09:07:46Z",
+   "url": "https://m.bunjang.co.kr/products/463417378",
    "favorites": 3,
-   "tags": [
-    "AS/보증"
-   ],
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -175,5 +186,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-29T06:01:45+09:00"
+ "collected_at": "2026-12-30T06:00:20+09:00"
 }

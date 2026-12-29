@@ -4,15 +4,15 @@
   "와인셀러"
  ],
  "search_totals": {
-  "와인셀러": 55
+  "와인셀러": 52
  },
- "fetched": 55,
- "unique": 54,
- "kept": 26,
+ "fetched": 52,
+ "unique": 51,
+ "kept": 27,
  "used_for_stats": 17,
- "excluded_new": 9,
+ "excluded_new": 10,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 24,
  "stats": {
   "count": 15,
   "count_before_iqr": 17,
@@ -24,6 +24,19 @@
   "max": 400000
  },
  "listings": [
+  {
+   "pid": 465545271,
+   "title": "미개봉 새상품) LG 디오스 오브제컬렉션 와인셀러 베이지 W0082GBE (25년 7월 제조)",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T12:36:33Z",
+   "url": "https://m.bunjang.co.kr/products/465545271",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 449318405,
    "title": "쿠잉 와인셀러 미니냉장고",
@@ -332,5 +345,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:25:42+09:00"
+ "collected_at": "2026-12-30T06:29:07+09:00"
 }

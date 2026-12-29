@@ -4,26 +4,37 @@
   "아이바네즈 베이스"
  ],
  "search_totals": {
-  "아이바네즈 베이스": 20
+  "아이바네즈 베이스": 18
  },
- "fetched": 20,
- "unique": 20,
- "kept": 16,
- "used_for_stats": 16,
+ "fetched": 18,
+ "unique": 18,
+ "kept": 14,
+ "used_for_stats": 14,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 15,
-  "count_before_iqr": 16,
-  "median": 305000,
-  "mean": 288733,
-  "p25": 250000,
-  "p75": 330000,
-  "min": 150000,
+  "count": 13,
+  "count_before_iqr": 14,
+  "median": 320000,
+  "mean": 310077,
+  "p25": 270000,
+  "p75": 340000,
+  "min": 160000,
   "max": 460000
  },
  "listings": [
+  {
+   "pid": 434029488,
+   "title": "아이바네즈 sr300 베이스",
+   "price": 280000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:35:29Z",
+   "url": "https://m.bunjang.co.kr/products/434029488",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460383909,
    "title": "아이바네즈GSR200PC 베이스기타 팔아요!!",
@@ -31,29 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T15:02:27Z",
    "url": "https://m.bunjang.co.kr/products/460383909",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464852866,
-   "title": "아이바네즈 GSR280QA 베이스 기타 판매합니다",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T11:18:56Z",
-   "url": "https://m.bunjang.co.kr/products/464852866",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434029488,
-   "title": "아이바네즈 sr300 베이스",
-   "price": 280000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T19:08:35Z",
-   "url": "https://m.bunjang.co.kr/products/434029488",
-   "favorites": 12,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -76,17 +65,6 @@
    "updated_at": "2026-12-23T03:40:46Z",
    "url": "https://m.bunjang.co.kr/products/258449157",
    "favorites": 51,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463279776,
-   "title": "아이바네즈 베이스 기타",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T13:10:38Z",
-   "url": "https://m.bunjang.co.kr/products/463279776",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -152,7 +130,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-27T07:46:59Z",
    "url": "https://m.bunjang.co.kr/products/443577296",
-   "favorites": 11,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -201,5 +179,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:30:30+09:00"
+ "collected_at": "2026-12-30T06:33:55+09:00"
 }

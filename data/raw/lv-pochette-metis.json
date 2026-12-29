@@ -10,28 +10,39 @@
  },
  "fetched": 122,
  "unique": 121,
- "kept": 52,
- "used_for_stats": 52,
+ "kept": 51,
+ "used_for_stats": 51,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 69,
+ "dropped": 70,
  "stats": {
-  "count": 52,
-  "count_before_iqr": 52,
-  "median": 2005000,
-  "mean": 2038385,
+  "count": 51,
+  "count_before_iqr": 51,
+  "median": 1980000,
+  "mean": 2025412,
   "p25": 1750000,
-  "p75": 2397500,
+  "p75": 2390000,
   "min": 1040000,
   "max": 2800000
  },
  "listings": [
   {
+   "pid": 436165476,
+   "title": "루이비통 포쉐트 메티스 리버스 (2023)",
+   "price": 2700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:26:48Z",
+   "url": "https://m.bunjang.co.kr/products/436165476",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 458269628,
    "title": "루이비통 앙프렝뜨 포쉐트 메티스 네이비 레드",
    "price": 1350000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T11:58:09Z",
+   "updated_at": "2026-12-29T05:41:41Z",
    "url": "https://m.bunjang.co.kr/products/458269628",
    "favorites": 11,
    "tags": [],
@@ -192,17 +203,6 @@
    "condition": "중고"
   },
   {
-   "pid": 436165476,
-   "title": "루이비통 포쉐트 메티스 리버스 (2023)",
-   "price": 2700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-07T02:37:27Z",
-   "url": "https://m.bunjang.co.kr/products/436165476",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457471638,
    "title": "[패피스] 루이비통 모노그램 앙프렝뜨 포쉐트 메티스 레드",
    "price": 1920000,
@@ -337,7 +337,7 @@
   {
    "pid": 443761180,
    "title": "루이비통 포쉐트 메티스",
-   "price": 1500000,
+   "price": 1200000,
    "status": "SELLING",
    "updated_at": "2026-10-28T01:52:06Z",
    "url": "https://m.bunjang.co.kr/products/443761180",
@@ -489,17 +489,6 @@
    "condition": "중고"
   },
   {
-   "pid": 396139448,
-   "title": "루이비통 포쉐트 메티스 MM M45152",
-   "price": 2400000,
-   "status": "SELLING",
-   "updated_at": "2026-07-30T12:21:23Z",
-   "url": "https://m.bunjang.co.kr/products/396139448",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 413473038,
    "title": "루이비통 포쉐트 메티스",
    "price": 2650000,
@@ -599,5 +588,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:11:19+09:00"
+ "collected_at": "2026-12-30T06:09:55+09:00"
 }

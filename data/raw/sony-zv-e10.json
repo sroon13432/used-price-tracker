@@ -6,28 +6,67 @@
   "ZV E10"
  ],
  "search_totals": {
-  "ZV-E10": 100,
-  "소니 ZV-E10": 83,
-  "ZV E10": 100
+  "ZV-E10": 103,
+  "소니 ZV-E10": 86,
+  "ZV E10": 103
  },
- "fetched": 283,
- "unique": 100,
- "kept": 47,
- "used_for_stats": 46,
- "excluded_new": 1,
+ "fetched": 292,
+ "unique": 103,
+ "kept": 49,
+ "used_for_stats": 47,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 53,
+ "dropped": 54,
  "stats": {
-  "count": 46,
-  "count_before_iqr": 46,
+  "count": 47,
+  "count_before_iqr": 47,
   "median": 700000,
-  "mean": 695761,
-  "p25": 607500,
+  "mean": 695851,
+  "p25": 610000,
   "p75": 750000,
   "min": 450000,
   "max": 900000
  },
  "listings": [
+  {
+   "pid": 465421314,
+   "title": "소니정품 zv-e10k 미러리스 카메라",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:02:17Z",
+   "url": "https://m.bunjang.co.kr/products/465421314",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 434332183,
+   "title": "소니 ZV-E10 바디 풀박스 + 정품배터리 3개 + 충전기 + 정품스트랩",
+   "price": 560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T04:59:16Z",
+   "url": "https://m.bunjang.co.kr/products/434332183",
+   "favorites": 45,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465325764,
+   "title": "소니 ZV-E10 미러리스 카메라 거의 새상품 s급 렌즈 없음",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T23:14:33Z",
+   "url": "https://m.bunjang.co.kr/products/465325764",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 465145949,
    "title": "소니 zv-e10 카메라 16-50렌즈 킷",
@@ -48,21 +87,6 @@
    "url": "https://m.bunjang.co.kr/products/451882637",
    "favorites": 15,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434332183,
-   "title": "소니 ZV-E10 바디 풀박스 + 정품배터리 3개 + 충전기 + 정품스트랩",
-   "price": 560000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T11:04:19Z",
-   "url": "https://m.bunjang.co.kr/products/434332183",
-   "favorites": 46,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -98,7 +122,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T04:21:32Z",
    "url": "https://m.bunjang.co.kr/products/461012305",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -425,7 +449,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-23T17:47:56Z",
    "url": "https://m.bunjang.co.kr/products/421666845",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -568,5 +592,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:42:31+09:00"
+ "collected_at": "2026-12-30T05:40:35+09:00"
 }

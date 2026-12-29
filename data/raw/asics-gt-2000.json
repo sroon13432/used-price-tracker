@@ -8,22 +8,33 @@
  },
  "fetched": 17,
  "unique": 17,
- "kept": 12,
- "used_for_stats": 12,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 6,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 12,
-  "median": 59250,
-  "mean": 56350,
+  "count": 9,
+  "count_before_iqr": 11,
+  "median": 59000,
+  "mean": 56000,
   "p25": 45000,
-  "p75": 61500,
+  "p75": 63000,
   "min": 40000,
   "max": 80000
  },
  "listings": [
+  {
+   "pid": 442406655,
+   "title": "255)아식스 gt2000",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T12:46:38Z",
+   "url": "https://m.bunjang.co.kr/products/442406655",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461596353,
    "title": "아식스 GT 2000 15 아식스마라톤클럽",
@@ -69,17 +80,6 @@
    "condition": "중고"
   },
   {
-   "pid": 442406655,
-   "title": "255)아식스 gt2000",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T17:19:59Z",
-   "url": "https://m.bunjang.co.kr/products/442406655",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457430067,
    "title": "아식스 GT2000 7(240size)",
    "price": 66000,
@@ -97,17 +97,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T01:38:48Z",
    "url": "https://m.bunjang.co.kr/products/292622735",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 408948474,
-   "title": "[275] 아식스 GT-2000 V3 고어텍스 발볼2Eㅡ단종매물,최저가",
-   "price": 59500,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T05:54:57Z",
-   "url": "https://m.bunjang.co.kr/products/408948474",
    "favorites": 5,
    "tags": [],
    "condition": "중고"
@@ -157,5 +146,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:11:19+09:00"
+ "collected_at": "2026-12-30T06:09:55+09:00"
 }

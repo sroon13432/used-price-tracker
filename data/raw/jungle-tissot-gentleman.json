@@ -5,27 +5,38 @@
   "티쏘 르로크 클래식"
  ],
  "search_totals": {
-  "티쏘 클래식": 26,
+  "티쏘 클래식": 24,
   "티쏘 르로크 클래식": 0
  },
- "fetched": 26,
- "unique": 26,
- "kept": 24,
- "used_for_stats": 21,
+ "fetched": 24,
+ "unique": 24,
+ "kept": 23,
+ "used_for_stats": 20,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 1,
  "stats": {
-  "count": 21,
-  "count_before_iqr": 21,
-  "median": 190000,
-  "mean": 275381,
-  "p25": 150000,
-  "p75": 350000,
+  "count": 20,
+  "count_before_iqr": 20,
+  "median": 209999,
+  "mean": 281650,
+  "p25": 155000,
+  "p75": 365000,
   "min": 128000,
   "max": 630000
  },
  "listings": [
+  {
+   "pid": 465175570,
+   "title": "티쏘 T-클래식 트래디션 쿼츠",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T23:21:33Z",
+   "url": "https://m.bunjang.co.kr/products/465175570",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 426205655,
    "title": "티쏘 (TISSOT) 크로노 XL 클래식 메탈 시계 보증서포함 (풀박스)",
@@ -42,17 +53,6 @@
    "condition": "중고"
   },
   {
-   "pid": 465175570,
-   "title": "티쏘 T-클래식 트래디션 쿼츠",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T08:45:51Z",
-   "url": "https://m.bunjang.co.kr/products/465175570",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 209749174,
    "title": "[새제품] 티쏘 T Classic 르로끌 쁘띠 세컨드 오토매틱 시계",
    "price": 580000,
@@ -64,17 +64,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 445731746,
-   "title": "티쏘 T 클래식 티타늄 오토매틱 시계",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T00:18:01Z",
-   "url": "https://m.bunjang.co.kr/products/445731746",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 425635754,
@@ -304,5 +293,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:30:30+09:00"
+ "collected_at": "2026-12-30T06:33:55+09:00"
 }

@@ -7,21 +7,21 @@
  ],
  "search_totals": {
   "13700K": 150,
-  "i7 13700K": 26,
+  "i7 13700K": 25,
   "인텔 13700K": 126
  },
- "fetched": 246,
- "unique": 133,
+ "fetched": 265,
+ "unique": 143,
  "kept": 12,
  "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 121,
+ "dropped": 131,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 360000,
-  "mean": 375009,
+  "mean": 374100,
   "p25": 320000,
   "p75": 430000,
   "min": 299000,
@@ -29,11 +29,24 @@
  },
  "listings": [
   {
+   "pid": 444315786,
+   "title": "정품 28년 5월 보증 인텔 코어 i7-13700K CPU 피시디렉트",
+   "price": 380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T11:18:57Z",
+   "url": "https://m.bunjang.co.kr/products/444315786",
+   "favorites": 2,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 462945792,
    "title": "인텔 13700kf b660 토마호크 wifi 잘만쿨러세트",
-   "price": 370000,
+   "price": 360000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T11:51:57Z",
+   "updated_at": "2026-12-29T02:00:56Z",
    "url": "https://m.bunjang.co.kr/products/462945792",
    "favorites": 0,
    "tags": [],
@@ -72,19 +85,6 @@
    "url": "https://m.bunjang.co.kr/products/439098691",
    "favorites": 1,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444315786,
-   "title": "정품 28년 5월 보증 인텔 코어 i7-13700K CPU 피시디렉트",
-   "price": 380000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:25:40Z",
-   "url": "https://m.bunjang.co.kr/products/444315786",
-   "favorites": 2,
-   "tags": [
-    "AS/보증"
-   ],
    "condition": "중고"
   },
   {
@@ -169,5 +169,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:37:43+09:00"
+ "collected_at": "2026-12-30T05:35:43+09:00"
 }

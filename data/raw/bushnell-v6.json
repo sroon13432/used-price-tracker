@@ -8,22 +8,37 @@
  "search_totals": {
   "부시넬 V6": 0,
   "부시넬 V6 shift": 0,
-  "bushnell v6": 11
+  "bushnell v6": 12
  },
- "fetched": 11,
- "unique": 11,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 12,
+ "unique": 12,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 440000,
+  "mean": 440000,
+  "p25": 440000,
+  "p75": 440000,
+  "min": 440000,
+  "max": 440000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-29T05:52:10+09:00"
+ "listings": [
+  {
+   "pid": 465539856,
+   "title": "bushnell v6 거리측정기",
+   "price": 440000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T12:21:31Z",
+   "url": "https://m.bunjang.co.kr/products/465539856",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-30T05:50:38+09:00"
 }

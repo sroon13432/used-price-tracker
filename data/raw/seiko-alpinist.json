@@ -4,26 +4,37 @@
   "세이코 알피니스트"
  ],
  "search_totals": {
-  "세이코 알피니스트": 28
+  "세이코 알피니스트": 27
  },
- "fetched": 28,
- "unique": 28,
+ "fetched": 27,
+ "unique": 27,
  "kept": 10,
  "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 17,
  "stats": {
   "count": 10,
   "count_before_iqr": 10,
   "median": 900000,
-  "mean": 824000,
+  "mean": 821000,
   "p25": 590000,
   "p75": 1010000,
-  "min": 300000,
+  "min": 270000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 464898270,
+   "title": "세이코 프로스펙스 알피니스트 SPB209(엉클 스트랩포함)",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:29:04Z",
+   "url": "https://m.bunjang.co.kr/products/464898270",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455858462,
    "title": "세이코 알피니스트 신형",
@@ -31,18 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T13:51:38Z",
    "url": "https://m.bunjang.co.kr/products/455858462",
-   "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464898270,
-   "title": "세이코 프로스펙스 알피니스트 SPB209(엉클 스트랩포함)",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:28:42Z",
-   "url": "https://m.bunjang.co.kr/products/464898270",
-   "favorites": 1,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -64,14 +64,14 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T02:25:18Z",
    "url": "https://m.bunjang.co.kr/products/464200014",
-   "favorites": 14,
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 463610968,
    "title": "세이코 알피니스트(mod) 오토매틱",
-   "price": 300000,
+   "price": 270000,
    "status": "SELLING",
    "updated_at": "2026-12-22T16:56:07Z",
    "url": "https://m.bunjang.co.kr/products/463610968",
@@ -108,7 +108,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-25T02:22:18Z",
    "url": "https://m.bunjang.co.kr/products/434572508",
-   "favorites": 31,
+   "favorites": 32,
    "tags": [],
    "condition": "중고"
   },
@@ -135,5 +135,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:25:42+09:00"
+ "collected_at": "2026-12-30T06:29:07+09:00"
 }

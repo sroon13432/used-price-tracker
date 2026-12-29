@@ -6,28 +6,52 @@
   "지포스 3050"
  ],
  "search_totals": {
-  "RTX 3050": 78,
-  "3050 그래픽카드": 10,
-  "지포스 3050": 8
+  "RTX 3050": 79,
+  "3050 그래픽카드": 11,
+  "지포스 3050": 9
  },
- "fetched": 96,
- "unique": 82,
- "kept": 11,
- "used_for_stats": 11,
+ "fetched": 99,
+ "unique": 83,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 71,
+ "dropped": 70,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
+  "count": 13,
+  "count_before_iqr": 13,
   "median": 250000,
-  "mean": 245364,
-  "p25": 220000,
+  "mean": 245308,
+  "p25": 225000,
   "p75": 270000,
-  "min": 190000,
+  "min": 160000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 465500171,
+   "title": "무상보증 2027년12월까지. RTX3050 판매합니다.",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:24:07Z",
+   "url": "https://m.bunjang.co.kr/products/465500171",
+   "favorites": 2,
+   "tags": [
+    "AS/보증"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465446618,
+   "title": "GIGABYTE GEFORCE RTX 3050 EAGLE 8G",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T07:27:01Z",
+   "url": "https://m.bunjang.co.kr/products/465446618",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 459141080,
    "title": "RTX2080SUPER ( RTX3070 동급) / 갤럭시 RTX3050 8G 그래픽카드 팝니다",
@@ -53,7 +77,7 @@
   {
    "pid": 464409807,
    "title": "Rtx3050",
-   "price": 190000,
+   "price": 160000,
    "status": "SELLING",
    "updated_at": "2026-12-25T17:30:18Z",
    "url": "https://m.bunjang.co.kr/products/464409807",
@@ -68,7 +92,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T05:20:12Z",
    "url": "https://m.bunjang.co.kr/products/462434086",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -112,7 +136,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-25T22:07:42Z",
    "url": "https://m.bunjang.co.kr/products/443208956",
-   "favorites": 13,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -150,5 +174,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:47:22+09:00"
+ "collected_at": "2026-12-30T05:45:37+09:00"
 }

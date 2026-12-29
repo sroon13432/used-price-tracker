@@ -8,20 +8,20 @@
  "search_totals": {
   "고프로 히어로 11": 31,
   "GoPro Hero 11": 2,
-  "히어로11": 225
+  "히어로11": 231
  },
- "fetched": 153,
- "unique": 121,
+ "fetched": 142,
+ "unique": 111,
  "kept": 22,
  "used_for_stats": 21,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 99,
+ "dropped": 89,
  "stats": {
   "count": 21,
   "count_before_iqr": 21,
   "median": 330000,
-  "mean": 338060,
+  "mean": 337584,
   "p25": 290000,
   "p75": 400000,
   "min": 201760,
@@ -29,27 +29,27 @@
  },
  "listings": [
   {
-   "pid": 463661546,
-   "title": "고프로 히어로 11",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:09:10Z",
-   "url": "https://m.bunjang.co.kr/products/463661546",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465087783,
    "title": "고프로 히어로 11 블랙 / 정품 배터리 3개 / 듀얼 충전기",
    "price": 280000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T03:27:24Z",
+   "updated_at": "2026-12-29T15:24:14Z",
    "url": "https://m.bunjang.co.kr/products/465087783",
    "favorites": 1,
    "tags": [
     "배터리효율"
    ],
+   "condition": "중고"
+  },
+  {
+   "pid": 463661546,
+   "title": "고프로 히어로 11",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T23:33:51Z",
+   "url": "https://m.bunjang.co.kr/products/463661546",
+   "favorites": 1,
+   "tags": [],
    "condition": "중고"
   },
   {
@@ -96,7 +96,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T01:31:37Z",
    "url": "https://m.bunjang.co.kr/products/464190725",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
@@ -279,5 +279,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:52:10+09:00"
+ "collected_at": "2026-12-30T05:50:38+09:00"
 }

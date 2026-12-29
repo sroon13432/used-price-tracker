@@ -8,18 +8,18 @@
  },
  "fetched": 120,
  "unique": 114,
- "kept": 4,
- "used_for_stats": 4,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 110,
+ "dropped": 111,
  "stats": {
-  "count": 4,
-  "median": 100000,
-  "mean": 123750,
-  "p25": 45000,
+  "count": 3,
+  "median": 150000,
+  "mean": 150000,
+  "p25": 50000,
   "p75": 250000,
-  "min": 45000,
+  "min": 50000,
   "max": 250000,
   "small_sample": true
  },
@@ -47,17 +47,6 @@
    "condition": "중고"
   },
   {
-   "pid": 389557372,
-   "title": "화이트 반타원 반원테이블 1000",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-02-17T02:33:25Z",
-   "url": "https://m.bunjang.co.kr/products/389557372",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 380424097,
    "title": "디디 반타원 테이블",
    "price": 50000,
@@ -69,5 +58,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:35:18+09:00"
+ "collected_at": "2026-12-30T06:38:44+09:00"
 }

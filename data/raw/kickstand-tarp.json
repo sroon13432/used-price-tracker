@@ -14,16 +14,27 @@
  "excluded_variant": 0,
  "dropped": 44,
  "stats": {
-  "count": 59,
+  "count": 60,
   "count_before_iqr": 69,
-  "median": 68000,
-  "mean": 63919,
+  "median": 69000,
+  "mean": 64653,
   "p25": 50000,
   "p75": 75000,
   "min": 40000,
-  "max": 100000
+  "max": 108000
  },
  "listings": [
+  {
+   "pid": 376002859,
+   "title": "캠핑 오프위크 면 타프 베이지 12m 4*3m 그늘막",
+   "price": 108000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T22:51:28Z",
+   "url": "https://m.bunjang.co.kr/products/376002859",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464104888,
    "title": "[택포 6.2]하츠네 미쿠 캠핑 쿠지 라스트원상 타프",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T13:34:57Z",
    "url": "https://m.bunjang.co.kr/products/464104888",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -231,7 +242,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-09T12:23:41Z",
    "url": "https://m.bunjang.co.kr/products/447251764",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -390,17 +401,6 @@
    "updated_at": "2026-10-15T11:32:40Z",
    "url": "https://m.bunjang.co.kr/products/440329868",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 395798810,
-   "title": "네이처하이크 캠핑 피크닉 차양막 그늘막 타프 슈퍼 쉐이드 풀구성",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-10-11T22:48:42Z",
-   "url": "https://m.bunjang.co.kr/products/395798810",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -836,5 +836,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:16:07+09:00"
+ "collected_at": "2026-12-30T06:14:43+09:00"
 }

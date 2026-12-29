@@ -5,27 +5,38 @@
   "후지필름 X-A7"
  ],
  "search_totals": {
-  "후지 X-A7": 8,
-  "후지필름 X-A7": 8
+  "후지 X-A7": 9,
+  "후지필름 X-A7": 9
  },
- "fetched": 16,
- "unique": 8,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 18,
+ "unique": 9,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 3,
  "stats": {
-  "count": 5,
-  "median": 618000,
-  "mean": 651000,
-  "p25": 537000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 653500,
+  "mean": 673167,
+  "p25": 583000,
   "p75": 800000,
-  "min": 537000,
-  "max": 800000,
-  "small_sample": true
+  "min": 532000,
+  "max": 800000
  },
  "listings": [
+  {
+   "pid": 465607558,
+   "title": "후지필름 x-a7 카메라 + 후지필름 렌즈 2개",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T16:19:14Z",
+   "url": "https://m.bunjang.co.kr/products/465607558",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 416557475,
    "title": "후지필름 XA7 번들렌즈 실버 미러리스 카메라",
@@ -51,7 +62,7 @@
   {
    "pid": 456109523,
    "title": "후지필름 X-A7 네이비 + 빌트록스 28mm 4.5 팝니다.",
-   "price": 618000,
+   "price": 607000,
    "status": "SELLING",
    "updated_at": "2026-12-02T04:42:05Z",
    "url": "https://m.bunjang.co.kr/products/456109523",
@@ -62,7 +73,7 @@
   {
    "pid": 442309026,
    "title": "후지필름 X-A7 네이비 바디 단품",
-   "price": 537000,
+   "price": 532000,
    "status": "SELLING",
    "updated_at": "2026-10-23T00:37:23Z",
    "url": "https://m.bunjang.co.kr/products/442309026",
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:20:55+09:00"
+ "collected_at": "2026-12-30T06:24:19+09:00"
 }

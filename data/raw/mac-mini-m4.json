@@ -13,21 +13,32 @@
  "fetched": 246,
  "unique": 83,
  "kept": 27,
- "used_for_stats": 22,
+ "used_for_stats": 23,
  "excluded_new": 1,
- "excluded_variant": 4,
+ "excluded_variant": 3,
  "dropped": 56,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
-  "median": 1030000,
-  "mean": 1067000,
-  "p25": 990000,
+  "count": 23,
+  "count_before_iqr": 23,
+  "median": 1010000,
+  "mean": 1061913,
+  "p25": 960000,
   "p75": 1200000,
   "min": 700000,
   "max": 1370000
  },
  "listings": [
+  {
+   "pid": 465352908,
+   "title": "맥미니 m4 16/256",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T02:02:24Z",
+   "url": "https://m.bunjang.co.kr/products/465352908",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465312997,
    "title": "[미개봉] 애플 맥 미니 M4 16GB 512GB (MU9E3KH/A) 국내 정품",
@@ -42,27 +53,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 463206496,
-   "title": "맥미니 M4 16GB 1TB SSD 정품 풀박스 (상태 최상)",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T17:52:02Z",
-   "url": "https://m.bunjang.co.kr/products/463206496",
-   "favorites": 13,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "상위구성"
-  },
-  {
    "pid": 465303019,
    "title": "맥미니 M4 16g 256",
    "price": 1000000,
    "status": "SELLING",
    "updated_at": "2026-12-28T16:43:11Z",
    "url": "https://m.bunjang.co.kr/products/465303019",
-   "favorites": 0,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -73,7 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T07:34:15Z",
    "url": "https://m.bunjang.co.kr/products/465154131",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [
     "풀박스",
     "박스있음"
@@ -101,7 +98,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T08:44:33Z",
    "url": "https://m.bunjang.co.kr/products/457391127",
-   "favorites": 21,
+   "favorites": 20,
    "tags": [
     "AS/보증",
     "직거래"
@@ -115,7 +112,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T15:21:47Z",
    "url": "https://m.bunjang.co.kr/products/462019111",
-   "favorites": 14,
+   "favorites": 16,
    "tags": [],
    "condition": "상위구성"
   },
@@ -126,7 +123,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T07:58:23Z",
    "url": "https://m.bunjang.co.kr/products/463742647",
-   "favorites": 5,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -342,5 +339,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:37:43+09:00"
+ "collected_at": "2026-12-30T05:35:43+09:00"
 }

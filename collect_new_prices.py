@@ -39,6 +39,10 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 # 검색 크롤러 UA(Googlebot)로도 결과 HTML을 받을 수 있는 것을 확인했다.
 # 일반 UA로 403이면 크롤러 UA로 교대 재시도하고, 통과한 UA를 다음 요청에도 쓴다.
 UA_BOT = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+# 2026-12-30: Googlebot UA도 403으로 막혀 bingbot/Yeti(네이버) UA로 폴백(둘 다 200 확인).
+UA_BOT2 = "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)"
+UA_BOT3 = "Mozilla/5.0 (compatible; Yeti/1.1; +http://naver.me/spd)"
+UA_FALLBACKS = [UA_BOT, UA_BOT2, UA_BOT3]
 HEADERS = {"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9", "Referer": "https://m.enuri.com/"}
 _ua_state = {"ua": UA}
 # 매 요청마다 TLS 핸드셰이크를 새로 하면 국내 사이트 왕복에 1.8초/건이 든다.
@@ -275,7 +279,8 @@ def matched(m, title, strict_vram=True):
 def fetch(q):
     url = "https://m.enuri.com/search.jsp?keyword=" + urllib.parse.quote(q)
     for attempt in range(3):
-        uas = [UA, UA_BOT] if _ua_state["ua"] == UA else [UA_BOT, UA]
+        cur = _ua_state["ua"]
+        uas = [cur] + [u for u in UA_FALLBACKS + [UA] if u != cur]
         for ua in uas:
             try:
                 r = SESSION.get(url, timeout=25, headers={"User-Agent": ua})

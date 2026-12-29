@@ -4,15 +4,15 @@
   "로잉머신"
  ],
  "search_totals": {
-  "로잉머신": 100
+  "로잉머신": 99
  },
- "fetched": 100,
- "unique": 100,
+ "fetched": 99,
+ "unique": 99,
  "kept": 46,
  "used_for_stats": 44,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 54,
+ "dropped": 53,
  "stats": {
   "count": 44,
   "count_before_iqr": 44,
@@ -24,6 +24,17 @@
   "max": 1360000
  },
  "listings": [
+  {
+   "pid": 423408261,
+   "title": "짭셉 로잉머신 팝니다",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:14:47Z",
+   "url": "https://m.bunjang.co.kr/products/423408261",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465057194,
    "title": "모비 피트니스(MOBI Fitness) 샤오모 Pro Max 스마트 워터 로잉머신",
@@ -53,18 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T06:27:36Z",
    "url": "https://m.bunjang.co.kr/products/463720113",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 423408261,
-   "title": "짭셉 로잉머신 팝니다",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T02:42:20Z",
-   "url": "https://m.bunjang.co.kr/products/423408261",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -535,5 +535,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:16:07+09:00"
+ "collected_at": "2026-12-30T06:14:43+09:00"
 }

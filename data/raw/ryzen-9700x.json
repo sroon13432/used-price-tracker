@@ -6,21 +6,21 @@
   "AM5 9700X"
  ],
  "search_totals": {
-  "9700X": 83,
+  "9700X": 85,
   "라이젠 9700X": 8,
-  "AM5 9700X": 1
+  "AM5 9700X": 2
  },
- "fetched": 92,
- "unique": 82,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 95,
+ "unique": 84,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 78,
+ "dropped": 79,
  "stats": {
-  "count": 4,
-  "median": 305000,
-  "mean": 320000,
+  "count": 5,
+  "median": 260000,
+  "mean": 308000,
   "p25": 250000,
   "p75": 420000,
   "min": 250000,
@@ -29,13 +29,24 @@
  },
  "listings": [
   {
+   "pid": 465486948,
+   "title": "AMD Ryzen 7 9700X 8코어 16쓰레드 5.5ghz",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:38:06Z",
+   "url": "https://m.bunjang.co.kr/products/465486948",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464994365,
    "title": "9700x 팝니다.",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T13:56:44Z",
+   "updated_at": "2026-12-29T06:07:06Z",
    "url": "https://m.bunjang.co.kr/products/464994365",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -44,9 +55,9 @@
    "title": "AMD 라이젠 7 9700x (9600x 5800x3d 7800x3d 7500x3d)",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T03:20:32Z",
+   "updated_at": "2026-12-29T01:13:38Z",
    "url": "https://m.bunjang.co.kr/products/464719148",
-   "favorites": 3,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -73,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:37:43+09:00"
+ "collected_at": "2026-12-30T05:35:43+09:00"
 }

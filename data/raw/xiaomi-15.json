@@ -6,24 +6,24 @@
   "샤오미 15 울트라"
  ],
  "search_totals": {
-  "샤오미 15": 13,
-  "Xiaomi 15": 0,
-  "샤오미 15 울트라": 1
+  "샤오미 15": 16,
+  "Xiaomi 15": 2,
+  "샤오미 15 울트라": 3
  },
- "fetched": 14,
- "unique": 13,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 21,
+ "unique": 16,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 9,
+ "dropped": 11,
  "stats": {
-  "count": 4,
-  "median": 510000,
-  "mean": 550000,
-  "p25": 480000,
+  "count": 5,
+  "median": 500000,
+  "mean": 525000,
+  "p25": 450000,
   "p75": 700000,
-  "min": 480000,
+  "min": 450000,
   "max": 700000,
   "small_sample": true
  },
@@ -31,12 +31,25 @@
   {
    "pid": 464476779,
    "title": "샤오미 15 256gb 그린 팝니다.",
-   "price": 480000,
+   "price": 455000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T12:32:14Z",
+   "updated_at": "2026-12-29T16:12:00Z",
    "url": "https://m.bunjang.co.kr/products/464476779",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465470716,
+   "title": "샤오미 15T Pro 블랙 256GB 배터리 98% 상태우수",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T08:44:08Z",
+   "url": "https://m.bunjang.co.kr/products/465470716",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -59,7 +72,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-04T03:56:33Z",
    "url": "https://m.bunjang.co.kr/products/437024670",
-   "favorites": 18,
+   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -75,5 +88,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:42:31+09:00"
+ "collected_at": "2026-12-30T05:40:35+09:00"
 }

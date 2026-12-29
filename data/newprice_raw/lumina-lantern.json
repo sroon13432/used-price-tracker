@@ -1,15 +1,15 @@
 {
- "price": 52900,
- "product": "루메나 FAN PRO MAX V",
- "malls": 33,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "루메나",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EB%A3%A8%EB%A9%94%EB%82%98"
  ],
- "product_url": "https://mobile.enuri.com/catalog/147000433",
- "note": "이상치 11건 제외 일치 37건/중앙값 68,520원",
- "checked_at": "2026-12-29T07:26:00+09:00",
+ "product_url": null,
+ "note": "새제품 최저가가 중고 중앙값(74,000원)의 70% 미만 — 다른 모델·사이즈로 보고 제외 이상치 8건 제외 일치 36건/중앙값 59,465원",
+ "checked_at": "2026-12-30T07:35:35+09:00",
  "candidates": [
   {
    "name": "루메나 M3 돔 쉐이드",
@@ -28,14 +28,14 @@
   {
    "name": "루메나 FAN PRO 4 [1개]",
    "price": 21000,
-   "offers": 64,
+   "offers": 67,
    "sku": "103262321",
    "url": "https://mobile.enuri.com/catalog/103262321"
   },
   {
    "name": "루메나 FAN STAND 3Z [1개]",
    "price": 37900,
-   "offers": 144,
+   "offers": 145,
    "sku": "102916077",
    "url": "https://mobile.enuri.com/catalog/102916077"
   },
@@ -68,18 +68,18 @@
    "url": "https://mobile.enuri.com/catalog/125890979"
   },
   {
-   "name": "루메나 FAN JET ULTRA [1개]",
-   "price": 45060,
-   "offers": 94,
-   "sku": "134061852",
-   "url": "https://mobile.enuri.com/catalog/134061852"
-  },
-  {
    "name": "루메나 FAN STAND 4 [1개]",
    "price": 47900,
    "offers": 124,
    "sku": "123152638",
    "url": "https://mobile.enuri.com/catalog/123152638"
+  },
+  {
+   "name": "루메나 FAN JET ULTRA FOLD",
+   "price": 49900,
+   "offers": 51,
+   "sku": "147000615",
+   "url": "https://mobile.enuri.com/catalog/147000615"
   },
   {
    "name": "루메나 FAN PRO MAX",
@@ -89,11 +89,11 @@
    "url": "https://mobile.enuri.com/catalog/134060864"
   },
   {
-   "name": "루메나 FAN PRO MAX V",
-   "price": 52900,
-   "offers": 33,
-   "sku": "147000433",
-   "url": "https://mobile.enuri.com/catalog/147000433"
+   "name": "루메나 FAN JET ULTRA [1개]",
+   "price": 51060,
+   "offers": 94,
+   "sku": "134061852",
+   "url": "https://mobile.enuri.com/catalog/134061852"
   }
  ]
 }

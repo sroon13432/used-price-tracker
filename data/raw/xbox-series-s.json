@@ -6,35 +6,48 @@
   "XSS"
  ],
  "search_totals": {
-  "엑스박스 시리즈 S": 59,
-  "Xbox Series S": 59,
-  "XSS": 45213
+  "엑스박스 시리즈 S": 58,
+  "Xbox Series S": 58,
+  "XSS": 45257
  },
- "fetched": 238,
- "unique": 178,
- "kept": 19,
- "used_for_stats": 18,
+ "fetched": 236,
+ "unique": 176,
+ "kept": 17,
+ "used_for_stats": 16,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 159,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 18,
+  "count": 15,
+  "count_before_iqr": 16,
   "median": 430000,
-  "mean": 426412,
-  "p25": 395000,
+  "mean": 431333,
+  "p25": 410000,
   "p75": 450000,
-  "min": 359000,
+  "min": 390000,
   "max": 500000
  },
  "listings": [
   {
-   "pid": 465251229,
-   "title": "XBOX Series S 512GB 엑스박스 시리즈 S 512GB 엑스박스 무선 헤드셋 4K 60Hz 캡쳐보드 판매",
-   "price": 430000,
+   "pid": 465606052,
+   "title": "엑스박스 시리즈 S + 화이트 컨트롤러",
+   "price": 420000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T16:09:20Z",
-   "url": "https://m.bunjang.co.kr/products/465251229",
+   "updated_at": "2026-12-29T16:09:25Z",
+   "url": "https://m.bunjang.co.kr/products/465606052",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 462646313,
+   "title": "엑스박스 시리즈s (xbox series s) + 엘리트패드 시리즈2 판매합니다",
+   "price": 460000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:32:01Z",
+   "url": "https://m.bunjang.co.kr/products/462646313",
    "favorites": 1,
    "tags": [
     "박스있음"
@@ -42,11 +55,22 @@
    "condition": "중고"
   },
   {
+   "pid": 463985371,
+   "title": "Xbox Series S 512GB + G-Story 휴대용 모니터 + 레이저 카이라프로 + 엘리트패드 1세대 판매합니다",
+   "price": 555000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:59:05Z",
+   "url": "https://m.bunjang.co.kr/products/463985371",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 461602851,
    "title": "Xbox Series S (엑스박스 시리즈 S) 512GB 화이트 풀박스 판매합니다.",
    "price": 410000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T13:33:00Z",
+   "updated_at": "2026-12-29T00:57:06Z",
    "url": "https://m.bunjang.co.kr/products/461602851",
    "favorites": 11,
    "tags": [
@@ -56,13 +80,13 @@
    "condition": "중고"
   },
   {
-   "pid": 463426061,
-   "title": "XBOX 시리즈 S 512GB SSD 화이트 + 블랙 컨트롤러 2개",
-   "price": 359000,
+   "pid": 464875608,
+   "title": "XBOX 시리즈S 국내정발 SSD 512기가 상태깨끗",
+   "price": 415000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T12:50:05Z",
-   "url": "https://m.bunjang.co.kr/products/463426061",
-   "favorites": 13,
+   "updated_at": "2026-12-28T23:02:53Z",
+   "url": "https://m.bunjang.co.kr/products/464875608",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -80,37 +104,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 462773703,
-   "title": "xbox series s 512gb(그타6 포함)",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T08:37:20Z",
-   "url": "https://m.bunjang.co.kr/products/462773703",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462646313,
-   "title": "엑스박스 시리즈s (xbox series s) + 엘리트패드 시리즈2 판매합니다",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T08:22:41Z",
-   "url": "https://m.bunjang.co.kr/products/462646313",
-   "favorites": 1,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 465156471,
    "title": "(택포) XBOX 시리즈S 판매합니다.",
    "price": 390000,
    "status": "SELLING",
    "updated_at": "2026-12-28T07:42:33Z",
    "url": "https://m.bunjang.co.kr/products/465156471",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -132,21 +132,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T06:00:15Z",
    "url": "https://m.bunjang.co.kr/products/463253771",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "박스있음"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 463985371,
-   "title": "Xbox Series S 512GB + G-Story 휴대용 모니터 + 레이저 카이라프로 + 엘리트패드 1세대 판매합니다",
-   "price": 555000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T04:11:32Z",
-   "url": "https://m.bunjang.co.kr/products/463985371",
-   "favorites": 13,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -161,24 +150,13 @@
    "condition": "중고"
   },
   {
-   "pid": 464875608,
-   "title": "XBOX 시리즈S 국내정발 SSD 512기가 상태깨끗",
-   "price": 415000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T22:00:25Z",
-   "url": "https://m.bunjang.co.kr/products/464875608",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464768143,
    "title": "엑스박스 시리즈S 화이트+컨트롤러 3개",
    "price": 390000,
    "status": "SELLING",
    "updated_at": "2026-12-27T08:46:07Z",
    "url": "https://m.bunjang.co.kr/products/464768143",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "박스있음"
    ],
@@ -257,5 +235,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:47:22+09:00"
+ "collected_at": "2026-12-30T05:45:37+09:00"
 }

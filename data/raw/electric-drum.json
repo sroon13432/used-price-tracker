@@ -4,26 +4,37 @@
   "전자드럼"
  ],
  "search_totals": {
-  "전자드럼": 173
+  "전자드럼": 175
  },
  "fetched": 120,
  "unique": 119,
- "kept": 44,
- "used_for_stats": 41,
+ "kept": 42,
+ "used_for_stats": 39,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 75,
+ "dropped": 77,
  "stats": {
-  "count": 41,
-  "count_before_iqr": 41,
+  "count": 39,
+  "count_before_iqr": 39,
   "median": 450000,
-  "mean": 566012,
-  "p25": 312500,
-  "p75": 850000,
+  "mean": 547042,
+  "p25": 300000,
+  "p75": 750000,
   "min": 120000,
   "max": 1300000
  },
  "listings": [
+  {
+   "pid": 464660080,
+   "title": "전자드럼 팝니다",
+   "price": 225620,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:32:30Z",
+   "url": "https://m.bunjang.co.kr/products/464660080",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465252659,
    "title": "아바타 드럼 SD301-1S 전자 드럼",
@@ -65,17 +76,6 @@
    "updated_at": "2026-12-28T02:31:03Z",
    "url": "https://m.bunjang.co.kr/products/430518660",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464660080,
-   "title": "전자드럼 팝니다",
-   "price": 237500,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:31:28Z",
-   "url": "https://m.bunjang.co.kr/products/464660080",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -185,7 +185,7 @@
   {
    "pid": 455533522,
    "title": "전자드럼 Z drum (구) V20",
-   "price": 730000,
+   "price": 720000,
    "status": "SELLING",
    "updated_at": "2026-12-15T16:59:58Z",
    "url": "https://m.bunjang.co.kr/products/455533522",
@@ -244,7 +244,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T05:27:25Z",
    "url": "https://m.bunjang.co.kr/products/453702400",
-   "favorites": 27,
+   "favorites": 28,
    "tags": [],
    "condition": "중고"
   },
@@ -267,17 +267,6 @@
    "updated_at": "2026-11-26T02:46:01Z",
    "url": "https://m.bunjang.co.kr/products/452300609",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 363731360,
-   "title": "전자드럼v30",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-11-25T09:38:48Z",
-   "url": "https://m.bunjang.co.kr/products/363731360",
-   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
@@ -321,17 +310,6 @@
    "status": "SELLING",
    "updated_at": "2026-11-15T04:27:53Z",
    "url": "https://m.bunjang.co.kr/products/448997071",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 352036583,
-   "title": "엘지전자 드럼세탁기,건조기 직렬셋트",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-10-30T04:56:27Z",
-   "url": "https://m.bunjang.co.kr/products/352036583",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -520,5 +498,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:30:30+09:00"
+ "collected_at": "2026-12-30T06:33:55+09:00"
 }

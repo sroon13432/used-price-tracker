@@ -10,16 +10,16 @@
  },
  "fetched": 18,
  "unique": 18,
- "kept": 12,
+ "kept": 13,
  "used_for_stats": 11,
- "excluded_new": 1,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 5,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
   "median": 140000,
-  "mean": 135000,
+  "mean": 134636,
   "p25": 100000,
   "p75": 180000,
   "min": 55000,
@@ -27,13 +27,61 @@
  },
  "listings": [
   {
+   "pid": 465598350,
+   "title": "(미사용) 카시오 지샥 터프솔라 전파시계 블랙 새상품 (GW-M5610UBC-1JF)",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T15:33:36Z",
+   "url": "https://m.bunjang.co.kr/products/465598350",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451021459,
+   "title": "카시오 지샥 GW-M5610BB",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:57:28Z",
+   "url": "https://m.bunjang.co.kr/products/451021459",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446688363,
+   "title": "지샥 GW-M5610U 빨테 메탈 밴드세트",
+   "price": 189000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T23:15:36Z",
+   "url": "https://m.bunjang.co.kr/products/446688363",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464493191,
+   "title": "카시오 지샥 GW-M5610U-2JF 새제품",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T22:43:38Z",
+   "url": "https://m.bunjang.co.kr/products/464493191",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 449730987,
    "title": "카시오 지샥 GW-M5610UBC-1JF",
    "price": 147000,
    "status": "SELLING",
    "updated_at": "2026-12-28T20:26:14Z",
    "url": "https://m.bunjang.co.kr/products/449730987",
-   "favorites": 29,
+   "favorites": 28,
    "tags": [],
    "condition": "중고"
   },
@@ -51,44 +99,9 @@
    "condition": "중고"
   },
   {
-   "pid": 451021459,
-   "title": "카시오 지샥 GW-M5610BB",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T03:59:13Z",
-   "url": "https://m.bunjang.co.kr/products/451021459",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446688363,
-   "title": "지샥 GW-M5610U 빨테 메탈 밴드세트",
-   "price": 189000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:42:07Z",
-   "url": "https://m.bunjang.co.kr/products/446688363",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464493191,
-   "title": "카시오 지샥 GW-M5610U-2JF 새제품",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T04:28:28Z",
-   "url": "https://m.bunjang.co.kr/products/464493191",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 453747297,
    "title": "지샥 GW M5610 BC-1JF",
-   "price": 159000,
+   "price": 155000,
    "status": "SELLING",
    "updated_at": "2026-12-22T11:49:22Z",
    "url": "https://m.bunjang.co.kr/products/453747297",
@@ -163,5 +176,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:30:30+09:00"
+ "collected_at": "2026-12-30T06:33:55+09:00"
 }

@@ -1,16 +1,23 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 298500,
+ "product": "필라노 커피 바 카트 루스틱 소형 이동식 수납장 브라운",
+ "malls": 2,
+ "kind": "가격비교 최저가",
  "query": "루스틱",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EB%A3%A8%EC%8A%A4%ED%8B%B1"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 2건/중앙값 8,800원",
- "checked_at": "2026-12-29T07:30:48+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/150362875",
+ "note": "이상치 2건 제외 일치 3건/중앙값 8,800원",
+ "checked_at": "2026-12-30T07:35:35+09:00",
  "candidates": [
+  {
+   "name": "오반자이 루스틱키친 그레이 머그 280ml",
+   "price": 8800,
+   "offers": 2,
+   "sku": "102484416",
+   "url": "https://mobile.enuri.com/catalog/102484416"
+  },
   {
    "name": "오반자이 루스틱키친 브라운 머그 280ml",
    "price": 8800,
@@ -19,11 +26,11 @@
    "url": "https://mobile.enuri.com/catalog/102506159"
   },
   {
-   "name": "오반자이 루스틱키친 그레이 머그 280ml",
-   "price": 8800,
+   "name": "필라노 커피 바 카트 루스틱 소형 이동식 수납장 브라운",
+   "price": 298500,
    "offers": 2,
-   "sku": "102484416",
-   "url": "https://mobile.enuri.com/catalog/102484416"
+   "sku": "150362875",
+   "url": "https://mobile.enuri.com/catalog/150362875"
   }
  ]
 }

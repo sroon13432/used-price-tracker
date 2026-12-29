@@ -21,13 +21,35 @@
   "count": 25,
   "count_before_iqr": 28,
   "median": 122000,
-  "mean": 125432,
-  "p25": 110000,
+  "mean": 124016,
+  "p25": 109000,
   "p75": 138500,
-  "min": 100000,
+  "min": 90000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 445688984,
+   "title": "AMD 라이젠5 7600 CPU 팝니다",
+   "price": 125000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T00:54:26Z",
+   "url": "https://m.bunjang.co.kr/products/445688984",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450395919,
+   "title": "AMD 라이젠 5 7600 라파엘 대원씨티에스",
+   "price": 106400,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T00:00:04Z",
+   "url": "https://m.bunjang.co.kr/products/450395919",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460851942,
    "title": "라이젠 7600 팝니다",
@@ -75,11 +97,11 @@
   {
    "pid": 464492248,
    "title": "AMD 라이젠 5 7600 CPU",
-   "price": 120000,
+   "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-26T04:18:19Z",
    "url": "https://m.bunjang.co.kr/products/464492248",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -102,17 +124,6 @@
    "updated_at": "2026-12-24T07:58:37Z",
    "url": "https://m.bunjang.co.kr/products/396842234",
    "favorites": 25,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450395919,
-   "title": "AMD 라이젠 5 7600 라파엘 대원씨티에스",
-   "price": 111800,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T01:26:50Z",
-   "url": "https://m.bunjang.co.kr/products/450395919",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -149,17 +160,6 @@
    "updated_at": "2026-12-23T11:04:34Z",
    "url": "https://m.bunjang.co.kr/products/430471435",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445688984,
-   "title": "AMD 라이젠5 7600 CPU 팝니다",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T09:38:20Z",
-   "url": "https://m.bunjang.co.kr/products/445688984",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -345,5 +345,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:37:43+09:00"
+ "collected_at": "2026-12-30T05:35:43+09:00"
 }

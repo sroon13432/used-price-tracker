@@ -6,21 +6,21 @@
   "14T 프로"
  ],
  "search_totals": {
-  "샤오미 14T": 4,
-  "Xiaomi 14T": 1,
-  "14T 프로": 583
+  "샤오미 14T": 5,
+  "Xiaomi 14T": 2,
+  "14T 프로": 586
  },
- "fetched": 125,
- "unique": 123,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 127,
+ "unique": 124,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 120,
  "stats": {
-  "count": 3,
-  "median": 280000,
-  "mean": 303333,
+  "count": 4,
+  "median": 260000,
+  "mean": 287500,
   "p25": 250000,
   "p75": 380000,
   "min": 250000,
@@ -29,13 +29,24 @@
  },
  "listings": [
   {
+   "pid": 465495368,
+   "title": "샤오미 14T Xiaomi 14T 256Gb 라이카 카메라",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:07:29Z",
+   "url": "https://m.bunjang.co.kr/products/465495368",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464991608,
    "title": "샤오미 14T",
-   "price": 280000,
+   "price": 270000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T08:01:37Z",
+   "updated_at": "2026-12-29T03:47:39Z",
    "url": "https://m.bunjang.co.kr/products/464991608",
-   "favorites": 7,
+   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -62,5 +73,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:47:22+09:00"
+ "collected_at": "2026-12-30T05:45:37+09:00"
 }

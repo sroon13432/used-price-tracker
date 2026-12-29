@@ -4,56 +4,325 @@
   "건프라 MG"
  ],
  "search_totals": {
-  "건프라 MG": 706
+  "건프라 MG": 704
  },
  "fetched": 120,
  "unique": 120,
- "kept": 82,
- "used_for_stats": 60,
- "excluded_new": 22,
+ "kept": 78,
+ "used_for_stats": 57,
+ "excluded_new": 21,
  "excluded_variant": 0,
- "dropped": 38,
+ "dropped": 42,
  "stats": {
-  "count": 59,
-  "count_before_iqr": 60,
-  "median": 68000,
-  "mean": 79625,
-  "p25": 52000,
-  "p75": 100000,
+  "count": 55,
+  "count_before_iqr": 57,
+  "median": 70000,
+  "mean": 78238,
+  "p25": 54000,
+  "p75": 95000,
   "min": 40000,
-  "max": 170000
+  "max": 159000
  },
  "listings": [
   {
-   "pid": 450405932,
-   "title": "정가) 건프라 mg 건담 에이지 age 풀그랜서 디자이너스 컬러",
+   "pid": 428414817,
+   "title": "MG 톨기스 EW 스페셜 코팅 [프리미엄 반다이] W 건담 건프라",
+   "price": 94600,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T14:23:23Z",
+   "url": "https://m.bunjang.co.kr/products/428414817",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463611779,
+   "title": "반다이 MG 건담 에이지 더블 불렛, 타이터스 건담 프라모델 건프라",
+   "price": 122000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:11:58Z",
+   "url": "https://m.bunjang.co.kr/products/463611779",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455989184,
+   "title": "반다이 mg 기라도가 레즌슈나이더 건담 프라모델 건프라",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:11:55Z",
+   "url": "https://m.bunjang.co.kr/products/455989184",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455989021,
+   "title": "반다이 MG 스타크 제간 / 리가지 유니콘 버전 건담 프라모델 건프라",
+   "price": 155500,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:11:45Z",
+   "url": "https://m.bunjang.co.kr/products/455989021",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465441314,
+   "title": "반다이 MG 이클립스 건담 하프클리어 커스텀",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T13:06:47Z",
+   "url": "https://m.bunjang.co.kr/products/465441314",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465552448,
+   "title": "건담 미개봉 반다이 MG 디오 (제타건담시리즈) 건프라 프라모델 팝니다",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T12:56:35Z",
+   "url": "https://m.bunjang.co.kr/products/465552448",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465521548,
+   "title": "건담 건프라 MG 풀아머 더블제타 버카, 사자비 버카 일괄",
+   "price": 224000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T11:29:06Z",
+   "url": "https://m.bunjang.co.kr/products/465521548",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465497152,
+   "title": "초특가) MG 걍 HG 크시 건담 키르케의 마녀 건담 프라모델 건프라",
+   "price": 91500,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:13:36Z",
+   "url": "https://m.bunjang.co.kr/products/465497152",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465496611,
+   "title": "특가) MG 건담 마크2/ 큐베레이 마크2 건담 프라모델 건프라",
+   "price": 93500,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:11:49Z",
+   "url": "https://m.bunjang.co.kr/products/465496611",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459289661,
+   "title": "MG 엑시아 다크매터 건담",
+   "price": 83000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:55:59Z",
+   "url": "https://m.bunjang.co.kr/products/459289661",
+   "favorites": 25,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454979914,
+   "title": "MG 발바토스 건담 새제품 (서비스데칼)",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:55:59Z",
+   "url": "https://m.bunjang.co.kr/products/454979914",
+   "favorites": 14,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 447872524,
+   "title": "반다이 MG 앗가이 건프라",
+   "price": 52000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:54:57Z",
+   "url": "https://m.bunjang.co.kr/products/447872524",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 416874185,
+   "title": "반다이 건담 MG 턴에이 건담 팝니다",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:46:32Z",
+   "url": "https://m.bunjang.co.kr/products/416874185",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 406734978,
+   "title": "미개봉 반다이 건담 MG 징크스 (기동전사 건담 OO)팝니다",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:45:51Z",
+   "url": "https://m.bunjang.co.kr/products/406734978",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 424886276,
+   "title": "건담 건프라 mg 사자비 스페셜코팅(가조립)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:26:17Z",
+   "url": "https://m.bunjang.co.kr/products/424886276",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463158198,
+   "title": "MG 건담 스톰브링거 FA/짐 터뷸런스 (미사용)",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/463158198",
+   "favorites": 12,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464833271,
+   "title": "반다이 MG 유니콘 건담 사자비 Ver.Ka",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:06:15Z",
+   "url": "https://m.bunjang.co.kr/products/464833271",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453057810,
+   "title": "(운포,새상품) 백식 2.0 mg 건프라",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T05:02:00Z",
+   "url": "https://m.bunjang.co.kr/products/453057810",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 423390277,
+   "title": "건담 미개봉 반다이 MG 지옹 팝니다 건프라 프라모델",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T04:47:02Z",
+   "url": "https://m.bunjang.co.kr/products/423390277",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463420823,
+   "title": "건담 미개봉 반다이 MG 리젤 팝니다 건프라 프라모델",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T01:45:32Z",
+   "url": "https://m.bunjang.co.kr/products/463420823",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 463419959,
+   "title": "건담 미개봉 반다이 MG 리젤 대장기 팝니다 건프라 프라모델",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T01:45:29Z",
+   "url": "https://m.bunjang.co.kr/products/463419959",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 386153349,
+   "title": "반다이 건담 MG 드왓지 [프리미엄 반다이] 팝니다",
    "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T21:18:09Z",
-   "url": "https://m.bunjang.co.kr/products/450405932",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 332912505,
-   "title": "MG 건담 리가지 구판",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T18:57:32Z",
-   "url": "https://m.bunjang.co.kr/products/332912505",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 333983956,
-   "title": "MG 건담 큐베레이 Mk-2 마크2 플투 전용기",
-   "price": 132500,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T18:57:32Z",
-   "url": "https://m.bunjang.co.kr/products/333983956",
+   "updated_at": "2026-12-29T01:44:03Z",
+   "url": "https://m.bunjang.co.kr/products/386153349",
    "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423896295,
+   "title": "제일복권 건프라 2023 라스트원 MG 에일 스트라이크 건담 Ver.RM [솔리드 클리어 어나더]",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T00:15:28Z",
+   "url": "https://m.bunjang.co.kr/products/423896295",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459319712,
+   "title": "반다이 MG 유니콘 건담 페넥스(+합금프레임+델피데칼) 팝니다!(택포)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T00:03:54Z",
+   "url": "https://m.bunjang.co.kr/products/459319712",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 369941879,
+   "title": "[건담] 도색작 MG  샌드락 샌드록 건담 커스텀 도색 판매",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T23:54:00Z",
+   "url": "https://m.bunjang.co.kr/products/369941879",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444544815,
+   "title": "MG 슈퍼건담 팝니다",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T23:41:10Z",
+   "url": "https://m.bunjang.co.kr/products/444544815",
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -69,216 +338,6 @@
    "condition": "중고"
   },
   {
-   "pid": 428376692,
-   "title": "MG 스트라이크 느와르 건담 / 반다이 시드 건프라",
-   "price": 49800,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:06:33Z",
-   "url": "https://m.bunjang.co.kr/products/428376692",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428379899,
-   "title": "MG 진 무사 건담 전국의 진 [흑의대개] 프리미엄 반다이 건프라",
-   "price": 118000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:06:33Z",
-   "url": "https://m.bunjang.co.kr/products/428379899",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 428375016,
-   "title": "MG 스트라이크 프리덤 건담 엑스트라 피니시 Ver. / 반다이 시드 건프라",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:06:33Z",
-   "url": "https://m.bunjang.co.kr/products/428375016",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417883121,
-   "title": "미개봉 반다이 건담 MG 알렉스 NT-1 0080 주머니속의전쟁",
-   "price": 72000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T13:19:32Z",
-   "url": "https://m.bunjang.co.kr/products/417883121",
-   "favorites": 6,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 369941879,
-   "title": "[건담] 도색작 MG  샌드락 샌드록 건담 커스텀 도색 판매",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T13:12:02Z",
-   "url": "https://m.bunjang.co.kr/products/369941879",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443387344,
-   "title": "MG 시난주 건담(2종) 일괄 팝니다",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T12:52:54Z",
-   "url": "https://m.bunjang.co.kr/products/443387344",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441331808,
-   "title": "건담 미개봉 반다이 MG 건캐논 + 미개봉 메가하우스 카이 파일럿 슈트 피규어 건프라 프라모델",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T11:38:20Z",
-   "url": "https://m.bunjang.co.kr/products/441331808",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 334630589,
-   "title": "MG RX-93 뉴건담 Ver.Ka 클리어 새상품",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T10:04:03Z",
-   "url": "https://m.bunjang.co.kr/products/334630589",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 422787910,
-   "title": "mg 크로스본 건담 풀클로스 판매",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T10:03:13Z",
-   "url": "https://m.bunjang.co.kr/products/422787910",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422788095,
-   "title": "mg 무사건담 mk2 판매",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T10:03:10Z",
-   "url": "https://m.bunjang.co.kr/products/422788095",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 429188607,
-   "title": "MG 1/100 메뉴버 스트라이커 for 이클립스 건담 & MG 뉴건담 더블 핀판넬",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T10:02:36Z",
-   "url": "https://m.bunjang.co.kr/products/429188607",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463158198,
-   "title": "MG 건담 스톰브링거 FA/짐 터뷸런스 (미사용)",
-   "price": 54000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T10:00:00Z",
-   "url": "https://m.bunjang.co.kr/products/463158198",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 372811112,
-   "title": "반다이 홍콩독스 한정판 건프라 MG 뉴건담 Ver.ka 클리어",
-   "price": 185000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:47:43Z",
-   "url": "https://m.bunjang.co.kr/products/372811112",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452211439,
-   "title": "건담 미개봉 반다이 MG 마크2 에우고 (슈퍼건담) 팝니다 MK2 맠투 건프라 프라모델",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T06:50:00Z",
-   "url": "https://m.bunjang.co.kr/products/452211439",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459289661,
-   "title": "MG 엑시아 다크매터 건담",
-   "price": 83000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T06:48:07Z",
-   "url": "https://m.bunjang.co.kr/products/459289661",
-   "favorites": 25,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454979914,
-   "title": "MG 발바토스 건담 새제품 (서비스데칼)",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T06:48:07Z",
-   "url": "https://m.bunjang.co.kr/products/454979914",
-   "favorites": 15,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464833271,
-   "title": "반다이 MG 유니콘 건담 사자비 Ver.Ka",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T06:10:25Z",
-   "url": "https://m.bunjang.co.kr/products/464833271",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392792633,
-   "title": "건담,건프라)MG 건탱크",
-   "price": 57600,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T05:41:28Z",
-   "url": "https://m.bunjang.co.kr/products/392792633",
-   "favorites": 82,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457684003,
    "title": "건프라 EXPO 한정 MG 1/100 프리덤 건담 클리어 컬러 버전",
    "price": 70000,
@@ -286,39 +345,6 @@
    "updated_at": "2026-12-28T02:18:43Z",
    "url": "https://m.bunjang.co.kr/products/457684003",
    "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444544815,
-   "title": "MG 슈퍼건담 팝니다",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T00:48:57Z",
-   "url": "https://m.bunjang.co.kr/products/444544815",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459319712,
-   "title": "반다이 MG 유니콘 건담 페넥스(+합금프레임+델피데칼) 팝니다!(택포)",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T00:39:27Z",
-   "url": "https://m.bunjang.co.kr/products/459319712",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464976662,
-   "title": "(개인결제창) 건프라 - MG FAZZ & MG 풀아머",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T13:27:55Z",
-   "url": "https://m.bunjang.co.kr/products/464976662",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -335,7 +361,7 @@
   },
   {
    "pid": 464911765,
-   "title": "미개봉) MG 건담 X 더블엑스 DX 반다이 건프라",
+   "title": "미개봉) MG 건담 X 엑스X 반다이 건프라",
    "price": 58000,
    "status": "SELLING",
    "updated_at": "2026-12-27T10:13:44Z",
@@ -395,7 +421,7 @@
   {
    "pid": 446143150,
    "title": "MG 버스터 건담 시드 미개봉",
-   "price": 45000,
+   "price": 48000,
    "status": "SELLING",
    "updated_at": "2026-12-26T08:02:40Z",
    "url": "https://m.bunjang.co.kr/products/446143150",
@@ -408,7 +434,7 @@
   {
    "pid": 464549179,
    "title": "MG F91 건프라 급처",
-   "price": 43000,
+   "price": 41000,
    "status": "SELLING",
    "updated_at": "2026-12-26T07:13:02Z",
    "url": "https://m.bunjang.co.kr/products/464549179",
@@ -421,7 +447,7 @@
   {
    "pid": 464548541,
    "title": "MG 캠퍼 건프라 급처",
-   "price": 47000,
+   "price": 44000,
    "status": "SELLING",
    "updated_at": "2026-12-26T07:10:52Z",
    "url": "https://m.bunjang.co.kr/products/464548541",
@@ -429,17 +455,6 @@
    "tags": [
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 447872524,
-   "title": "반다이 MG 앗가이 건프라",
-   "price": 52000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T00:04:50Z",
-   "url": "https://m.bunjang.co.kr/products/447872524",
-   "favorites": 2,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -460,7 +475,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T12:08:30Z",
    "url": "https://m.bunjang.co.kr/products/463797539",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -471,33 +486,9 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T12:08:28Z",
    "url": "https://m.bunjang.co.kr/products/463797211",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463611779,
-   "title": "반다이 MG 건담 에이지 더블 불렛, 타이터스 건담 프라모델 건프라",
-   "price": 122000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:07:35Z",
-   "url": "https://m.bunjang.co.kr/products/463611779",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453057810,
-   "title": "(운포,새상품) 백식 2.0 mg 건프라",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T09:39:25Z",
-   "url": "https://m.bunjang.co.kr/products/453057810",
    "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 463781145,
@@ -506,7 +497,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T10:20:58Z",
    "url": "https://m.bunjang.co.kr/products/463781145",
-   "favorites": 4,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -520,45 +511,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 463460854,
-   "title": "반다이 건프라 MG 더블오 퀀터 풀세이버 미개봉",
-   "price": 56500,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T07:53:26Z",
-   "url": "https://m.bunjang.co.kr/products/463460854",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463420823,
-   "title": "건담 미개봉 반다이 MG 리젤 팝니다 건프라 프라모델",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T05:11:47Z",
-   "url": "https://m.bunjang.co.kr/products/463420823",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463419959,
-   "title": "건담 미개봉 반다이 MG 리젤 대장기 팝니다 건프라 프라모델",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T05:08:09Z",
-   "url": "https://m.bunjang.co.kr/products/463419959",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 463417765,
@@ -605,17 +557,6 @@
    "updated_at": "2026-12-22T04:36:37Z",
    "url": "https://m.bunjang.co.kr/products/463412851",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463412151,
-   "title": "건담 반다이 MG 짐 스나이퍼 커스텀 (Z건담 VER.)건담베이스 한정  건프라 프라모델",
-   "price": 64000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T04:33:46Z",
-   "url": "https://m.bunjang.co.kr/products/463412151",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -676,7 +617,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T05:12:16Z",
    "url": "https://m.bunjang.co.kr/products/461640794",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "미개봉/새것"
    ],
@@ -689,7 +630,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T08:44:42Z",
    "url": "https://m.bunjang.co.kr/products/462498386",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -746,7 +687,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T07:17:35Z",
    "url": "https://m.bunjang.co.kr/products/461597349",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -942,6 +883,19 @@
    "condition": "중고"
   },
   {
+   "pid": 450748132,
+   "title": "미개봉 MG 기라도가 건담 반다이 건프라",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-11-20T06:49:05Z",
+   "url": "https://m.bunjang.co.kr/products/450748132",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 370618956,
    "title": "HG, RG, MG, SD 건담/ 건프라 한정판 판매",
    "price": 100000,
@@ -975,5 +929,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:30:30+09:00"
+ "collected_at": "2026-12-30T06:33:55+09:00"
 }

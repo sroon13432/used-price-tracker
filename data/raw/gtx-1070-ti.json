@@ -5,23 +5,23 @@
   "GTX 1070 Ti 8GB"
  ],
  "search_totals": {
-  "GTX 1070 Ti": 23,
-  "GTX 1070 Ti 8GB": 3
+  "GTX 1070 Ti": 22,
+  "GTX 1070 Ti 8GB": 2
  },
- "fetched": 26,
- "unique": 23,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 24,
+ "unique": 22,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 15,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 120000,
-  "mean": 116167,
-  "p25": 81500,
-  "p75": 146250,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 140000,
+  "mean": 121000,
+  "p25": 82000,
+  "p75": 150000,
   "min": 80000,
   "max": 150000
  },
@@ -31,8 +31,19 @@
    "title": "그래픽카드 지포스 GTX 1070 Ti",
    "price": 145000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T02:58:50Z",
+   "updated_at": "2026-12-29T14:01:33Z",
    "url": "https://m.bunjang.co.kr/products/465081141",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465494748,
+   "title": "GTX1070ti그래픽카드",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:05:21Z",
+   "url": "https://m.bunjang.co.kr/products/465494748",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -42,9 +53,20 @@
    "title": "MSI 1070TI 판매합니다",
    "price": 82000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T00:46:58Z",
+   "updated_at": "2026-12-29T03:16:08Z",
    "url": "https://m.bunjang.co.kr/products/446785713",
    "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463670170,
+   "title": "GTX1080 gtx1070TI gtx1660TI GTX1660SUPER gtx1650 그래픽카드 싸게 팝니다",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T02:16:12Z",
+   "url": "https://m.bunjang.co.kr/products/463670170",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -56,17 +78,6 @@
    "updated_at": "2026-12-27T08:19:50Z",
    "url": "https://m.bunjang.co.kr/products/464875787",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463670170,
-   "title": "GTX1080 gtx1070TI gtx1660TI GTX1660SUPER gtx1650 그래픽카드 싸게 팝니다",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T01:14:12Z",
-   "url": "https://m.bunjang.co.kr/products/463670170",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:01:45+09:00"
+ "collected_at": "2026-12-30T06:00:20+09:00"
 }

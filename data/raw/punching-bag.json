@@ -5,21 +5,21 @@
   "복싱 샌드백"
  ],
  "search_totals": {
-  "샌드백": 117,
-  "복싱 샌드백": 41
+  "샌드백": 115,
+  "복싱 샌드백": 40
  },
- "fetched": 148,
- "unique": 110,
- "kept": 53,
- "used_for_stats": 53,
+ "fetched": 155,
+ "unique": 113,
+ "kept": 54,
+ "used_for_stats": 54,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 57,
+ "dropped": 59,
  "stats": {
-  "count": 47,
-  "count_before_iqr": 53,
+  "count": 48,
+  "count_before_iqr": 54,
   "median": 50000,
-  "mean": 60915,
+  "mean": 60479,
   "p25": 45000,
   "p75": 70000,
   "min": 40000,
@@ -198,7 +198,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T01:30:57Z",
    "url": "https://m.bunjang.co.kr/products/400963046",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -254,6 +254,17 @@
    "updated_at": "2026-10-10T01:28:17Z",
    "url": "https://m.bunjang.co.kr/products/394144455",
    "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 289888581,
+   "title": "인터랙티브 샌드백(터치센서)",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-10-05T10:48:47Z",
+   "url": "https://m.bunjang.co.kr/products/289888581",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -612,5 +623,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:25:42+09:00"
+ "collected_at": "2026-12-30T06:29:07+09:00"
 }

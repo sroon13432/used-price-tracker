@@ -5,21 +5,21 @@
   "한성 TFG 키보드"
  ],
  "search_totals": {
-  "한성 TFG": 78,
+  "한성 TFG": 79,
   "한성 TFG 키보드": 21
  },
- "fetched": 99,
- "unique": 78,
- "kept": 36,
+ "fetched": 100,
+ "unique": 79,
+ "kept": 37,
  "used_for_stats": 34,
- "excluded_new": 2,
+ "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 42,
  "stats": {
   "count": 33,
   "count_before_iqr": 34,
   "median": 65000,
-  "mean": 70259,
+  "mean": 70108,
   "p25": 52450,
   "p75": 77500,
   "min": 40000,
@@ -27,13 +27,48 @@
  },
  "listings": [
   {
+   "pid": 465582951,
+   "title": "[미사용] 한성 TFG24Q14P 24인치 QHD 144Hz IPS 게이밍 모니터",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T14:33:15Z",
+   "url": "https://m.bunjang.co.kr/products/465582951",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 442132301,
+   "title": "한성컴퓨터 게이밍 32인치 모니터 QHD TFG32Q10P 100Hz",
+   "price": 110500,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T03:45:44Z",
+   "url": "https://m.bunjang.co.kr/products/442132301",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 402841782,
+   "title": "한성컴퓨터 29인치 게이밍모니터 TFG29F10W",
+   "price": 122400,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T03:45:23Z",
+   "url": "https://m.bunjang.co.kr/products/402841782",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 465270526,
    "title": "한성컴퓨터 TFG 딸기말차 브라운토독 무소음 키보드",
    "price": 60000,
    "status": "SELLING",
    "updated_at": "2026-12-28T13:59:05Z",
    "url": "https://m.bunjang.co.kr/products/465270526",
-   "favorites": 1,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -95,7 +130,7 @@
   {
    "pid": 464467346,
    "title": "한성 TFG 매그니톡스2 XF& XL 풀배열,눈거미 pick",
-   "price": 65000,
+   "price": 60000,
    "status": "SELLING",
    "updated_at": "2026-12-26T03:02:15Z",
    "url": "https://m.bunjang.co.kr/products/464467346",
@@ -111,28 +146,6 @@
    "updated_at": "2026-12-26T01:27:49Z",
    "url": "https://m.bunjang.co.kr/products/455792939",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442132301,
-   "title": "한성컴퓨터 게이밍 32인치 모니터 QHD TFG32Q10P 100Hz",
-   "price": 110500,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T05:50:28Z",
-   "url": "https://m.bunjang.co.kr/products/442132301",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402841782,
-   "title": "한성컴퓨터 29인치 게이밍모니터 TFG29F10W",
-   "price": 122400,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T05:50:10Z",
-   "url": "https://m.bunjang.co.kr/products/402841782",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -427,5 +440,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-29T06:01:45+09:00"
+ "collected_at": "2026-12-30T06:00:20+09:00"
 }

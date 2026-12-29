@@ -5,25 +5,25 @@
   "고프로 히어로 8 블랙"
  ],
  "search_totals": {
-  "고프로 히어로8": 9,
-  "고프로 히어로 8 블랙": 7
+  "고프로 히어로8": 10,
+  "고프로 히어로 8 블랙": 8
  },
- "fetched": 16,
- "unique": 9,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 18,
+ "unique": 10,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
   "count": 7,
-  "count_before_iqr": 7,
-  "median": 200000,
-  "mean": 210143,
+  "count_before_iqr": 8,
+  "median": 192000,
+  "mean": 187286,
   "p25": 169000,
-  "p75": 250000,
+  "p75": 200000,
   "min": 160000,
-  "max": 300000
+  "max": 220000
  },
  "listings": [
   {
@@ -31,9 +31,33 @@
    "title": "고프로 히어로8 세트 (64g sd)",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T12:00:35Z",
+   "updated_at": "2026-12-29T11:31:34Z",
    "url": "https://m.bunjang.co.kr/products/440774109",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465409723,
+   "title": "고프로 히어로8 블랙 세트 (배터리2개, 케이스, 충전기)",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T05:21:17Z",
+   "url": "https://m.bunjang.co.kr/products/465409723",
+   "favorites": 0,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 462773859,
+   "title": "고프로 히어로8 블랙",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T05:13:30Z",
+   "url": "https://m.bunjang.co.kr/products/462773859",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -45,17 +69,6 @@
    "updated_at": "2026-12-26T03:03:13Z",
    "url": "https://m.bunjang.co.kr/products/418504724",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462773859,
-   "title": "고프로 히어로8 블랙",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T03:47:14Z",
-   "url": "https://m.bunjang.co.kr/products/462773859",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:30:30+09:00"
+ "collected_at": "2026-12-30T06:33:55+09:00"
 }

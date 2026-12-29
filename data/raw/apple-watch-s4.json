@@ -6,26 +6,37 @@
  ],
  "search_totals": {
   "애플워치 4": 4173,
-  "애플워치 시리즈 4": 193
+  "애플워치 시리즈 4": 194
  },
  "fetched": 240,
- "unique": 230,
- "kept": 5,
- "used_for_stats": 5,
+ "unique": 231,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 225,
  "stats": {
-  "count": 5,
-  "median": 60000,
-  "mean": 64500,
-  "p25": 41000,
-  "p75": 95000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 63250,
+  "mean": 75417,
+  "p25": 55250,
+  "p75": 103750,
   "min": 41000,
-  "max": 95000,
-  "small_sample": true
+  "max": 130000
  },
  "listings": [
+  {
+   "pid": 465319681,
+   "title": "애플워치8시리즈 45mm",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T17:11:25Z",
+   "url": "https://m.bunjang.co.kr/products/465319681",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 434851028,
    "title": "애플워치 시리즈4 스페이스그레이 44mm",
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:20:55+09:00"
+ "collected_at": "2026-12-30T06:24:19+09:00"
 }

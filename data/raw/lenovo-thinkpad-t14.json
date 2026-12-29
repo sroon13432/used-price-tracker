@@ -16,16 +16,27 @@
  "excluded_variant": 0,
  "dropped": 21,
  "stats": {
-  "count": 9,
+  "count": 10,
   "count_before_iqr": 10,
-  "median": 500000,
-  "mean": 481667,
-  "p25": 452500,
+  "median": 490000,
+  "mean": 461500,
+  "p25": 421250,
   "p75": 500000,
-  "min": 430000,
+  "min": 320000,
   "max": 520000
  },
  "listings": [
+  {
+   "pid": 447418531,
+   "title": "레노버 씽크패드 T14 14인치 i7 10세대 모델입니다",
+   "price": 470000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:38:24Z",
+   "url": "https://m.bunjang.co.kr/products/447418531",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 414627810,
    "title": "레노버 씽크패드 T14 노트북 14인치 i5 10세대 램16기가",
@@ -45,17 +56,6 @@
    "updated_at": "2026-12-26T04:41:42Z",
    "url": "https://m.bunjang.co.kr/products/452020146",
    "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447418531,
-   "title": "레노버 씽크패드 T14 14인치 i7 10세대 모델입니다",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T23:42:28Z",
-   "url": "https://m.bunjang.co.kr/products/447418531",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -117,7 +117,7 @@
   {
    "pid": 440883253,
    "title": "레노버 ThinkPad T14 터치스크린 i5-10310U 16G 블랙",
-   "price": 435000,
+   "price": 395000,
    "status": "SELLING",
    "updated_at": "2026-10-30T12:23:53Z",
    "url": "https://m.bunjang.co.kr/products/440883253",
@@ -137,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:56:58+09:00"
+ "collected_at": "2026-12-30T05:55:27+09:00"
 }

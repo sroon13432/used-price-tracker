@@ -10,22 +10,33 @@
  },
  "fetched": 52,
  "unique": 27,
- "kept": 23,
- "used_for_stats": 22,
+ "kept": 22,
+ "used_for_stats": 21,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
-  "median": 145000,
-  "mean": 138926,
-  "p25": 76500,
-  "p75": 183092,
+  "count": 21,
+  "count_before_iqr": 21,
+  "median": 150000,
+  "mean": 143637,
+  "p25": 78000,
+  "p75": 186185,
   "min": 50000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 459391476,
+   "title": "삼성전자 공기청정기 블루스카이 5500 AP70F06103RTD",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T02:42:45Z",
+   "url": "https://m.bunjang.co.kr/products/459391476",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465292427,
    "title": "삼성 공기청정기 블루스카이 7000 (AX90T7020WDD)",
@@ -33,17 +44,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T15:30:07Z",
    "url": "https://m.bunjang.co.kr/products/465292427",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459391476,
-   "title": "삼성전자 공기청정기 블루스카이 5500 AP70F06103RTD",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:22:31Z",
-   "url": "https://m.bunjang.co.kr/products/459391476",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -123,19 +123,6 @@
    "url": "https://m.bunjang.co.kr/products/435981826",
    "favorites": 3,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462855921,
-   "title": "삼성 블루스카이 공기청정기 화이트 직거래 전용",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T09:49:16Z",
-   "url": "https://m.bunjang.co.kr/products/462855921",
-   "favorites": 0,
-   "tags": [
-    "직거래"
-   ],
    "condition": "중고"
   },
   {
@@ -284,5 +271,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:25:42+09:00"
+ "collected_at": "2026-12-30T06:29:07+09:00"
 }

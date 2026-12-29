@@ -5,27 +5,38 @@
   "포커스라이트 스칼렛 2i2"
  ],
  "search_totals": {
-  "스칼렛 2i2": 25,
-  "포커스라이트 스칼렛 2i2": 9
+  "스칼렛 2i2": 26,
+  "포커스라이트 스칼렛 2i2": 10
  },
- "fetched": 34,
- "unique": 25,
- "kept": 6,
- "used_for_stats": 5,
+ "fetched": 36,
+ "unique": 26,
+ "kept": 7,
+ "used_for_stats": 6,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 19,
  "stats": {
-  "count": 5,
-  "median": 258000,
-  "mean": 218600,
-  "p25": 110000,
-  "p75": 290000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 229000,
+  "mean": 215500,
+  "p25": 147500,
+  "p75": 278750,
   "min": 110000,
-  "max": 290000,
-  "small_sample": true
+  "max": 290000
  },
  "listings": [
+  {
+   "pid": 465338454,
+   "title": "포커스라이트 스칼렛 2i2 3세대 오디오 인터페이스",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T00:50:59Z",
+   "url": "https://m.bunjang.co.kr/products/465338454",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462675239,
    "title": "포커스라이트 스칼렛 2i2 4세대 풀박스",
@@ -98,5 +109,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:16:07+09:00"
+ "collected_at": "2026-12-30T06:19:30+09:00"
 }

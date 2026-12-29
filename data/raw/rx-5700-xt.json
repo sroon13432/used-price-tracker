@@ -6,28 +6,50 @@
   "라데온 5700"
  ],
  "search_totals": {
-  "RX 5700 XT": 33,
-  "5700xt": 20,
-  "라데온 5700": 3
+  "RX 5700 XT": 35,
+  "5700xt": 22,
+  "라데온 5700": 4
  },
- "fetched": 56,
- "unique": 35,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 61,
+ "unique": 37,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 34,
  "stats": {
-  "count": 1,
-  "median": 219000,
-  "mean": 219000,
-  "p25": 219000,
+  "count": 3,
+  "median": 180000,
+  "mean": 189667,
+  "p25": 170000,
   "p75": 219000,
-  "min": 219000,
+  "min": 170000,
   "max": 219000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465622119,
+   "title": "ASUS ROG STRIX Rx5700xt 8G VRAM 3팬 팝니다.",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T20:42:34Z",
+   "url": "https://m.bunjang.co.kr/products/465622119",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465603132,
+   "title": "사파이어 RX5700XT 단품",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T15:54:40Z",
+   "url": "https://m.bunjang.co.kr/products/465603132",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 427375099,
    "title": "MSI 라데온 RX 5700 XT 메크 8G",
@@ -40,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:47:22+09:00"
+ "collected_at": "2026-12-30T05:45:37+09:00"
 }

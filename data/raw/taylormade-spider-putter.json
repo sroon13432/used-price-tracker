@@ -5,27 +5,49 @@
   "테일러메이드 스파이더 퍼터"
  ],
  "search_totals": {
-  "스파이더 퍼터": 150,
-  "테일러메이드 스파이더 퍼터": 136
+  "스파이더 퍼터": 149,
+  "테일러메이드 스파이더 퍼터": 135
  },
  "fetched": 240,
  "unique": 130,
- "kept": 101,
- "used_for_stats": 98,
+ "kept": 100,
+ "used_for_stats": 97,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 30,
  "stats": {
-  "count": 98,
-  "count_before_iqr": 98,
-  "median": 207000,
-  "mean": 231014,
+  "count": 97,
+  "count_before_iqr": 97,
+  "median": 214000,
+  "mean": 231540,
   "p25": 120000,
-  "p75": 322500,
+  "p75": 325000,
   "min": 70000,
   "max": 450000
  },
  "listings": [
+  {
+   "pid": 402334899,
+   "title": "테일러메이드 퍼터 스파이더 X SX-32",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:46:06Z",
+   "url": "https://m.bunjang.co.kr/products/402334899",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461844075,
+   "title": "테일러메이드 스파이더 5K-ZT 제로토크 퍼터 판매합니다.",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T02:16:35Z",
+   "url": "https://m.bunjang.co.kr/products/461844075",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442972515,
    "title": "테일러메이드 스파이더 투어 레드 33인치 퍼터",
@@ -49,34 +71,12 @@
    "condition": "중고"
   },
   {
-   "pid": 402334899,
-   "title": "테일러메이드 퍼터 스파이더 X SX-32",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T10:08:41Z",
-   "url": "https://m.bunjang.co.kr/products/402334899",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464421457,
    "title": "테일러메이드 스파이더몬자 34인치 말렛퍼터 7025090512457.",
    "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-25T22:00:26Z",
    "url": "https://m.bunjang.co.kr/products/464421457",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464400634,
-   "title": "테일러메이드 스파이더 GT블랙 TM1 34인치 중고 퍼터A250540.",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T16:06:20Z",
-   "url": "https://m.bunjang.co.kr/products/464400634",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -258,17 +258,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461844075,
-   "title": "테일러메이드 스파이더 5K-ZT 제로토크 퍼터 판매합니다.",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:09:07Z",
-   "url": "https://m.bunjang.co.kr/products/461844075",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 452759514,
    "title": "테일러메이드 스파이더 투어X 신형 퍼터",
    "price": 300000,
@@ -352,7 +341,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-09T01:25:05Z",
    "url": "https://m.bunjang.co.kr/products/458843314",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -1144,5 +1133,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:11:19+09:00"
+ "collected_at": "2026-12-30T06:14:43+09:00"
 }

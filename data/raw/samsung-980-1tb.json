@@ -6,26 +6,70 @@
  ],
  "search_totals": {
   "980 1TB": 55,
-  "삼성 980 1TB": 19
+  "삼성 980 1TB": 22
  },
- "fetched": 74,
+ "fetched": 77,
  "unique": 55,
- "kept": 9,
- "used_for_stats": 8,
+ "kept": 10,
+ "used_for_stats": 9,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 46,
+ "dropped": 45,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 8,
-  "median": 210000,
-  "mean": 206114,
-  "p25": 200000,
-  "p75": 212800,
+  "count": 8,
+  "count_before_iqr": 9,
+  "median": 206100,
+  "mean": 201525,
+  "p25": 185000,
+  "p75": 210000,
   "min": 180000,
   "max": 220000
  },
  "listings": [
+  {
+   "pid": 465461658,
+   "title": "삼성 SSD 980 NVME M.2 1Tb",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T12:30:51Z",
+   "url": "https://m.bunjang.co.kr/products/465461658",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458927888,
+   "title": "삼성 SSD 980 NVMe M.2 1TB",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T12:18:59Z",
+   "url": "https://m.bunjang.co.kr/products/458927888",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461501543,
+   "title": "삼성 nvme 1테라 980 ssd 1TB",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T04:18:55Z",
+   "url": "https://m.bunjang.co.kr/products/461501543",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450646416,
+   "title": "삼성전자 V-NAND SSD 980 1TB",
+   "price": 202200,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T23:59:07Z",
+   "url": "https://m.bunjang.co.kr/products/450646416",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463812629,
    "title": "삼성전자 SSD 980 NVMe M.2 1TB",
@@ -38,17 +82,6 @@
    "condition": "중고"
   },
   {
-   "pid": 458927888,
-   "title": "삼성 SSD 980 NVMe M.2 1TB",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:02:55Z",
-   "url": "https://m.bunjang.co.kr/products/458927888",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464927752,
    "title": "삼성전자 SSD 980 NVMe M.2 1TB",
    "price": 180000,
@@ -56,28 +89,6 @@
    "updated_at": "2026-12-27T11:05:23Z",
    "url": "https://m.bunjang.co.kr/products/464927752",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461501543,
-   "title": "삼성 nvme 1테라 980 ssd 1TB",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T02:15:22Z",
-   "url": "https://m.bunjang.co.kr/products/461501543",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450646416,
-   "title": "삼성전자 V-NAND SSD 980 1TB",
-   "price": 212800,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T01:25:25Z",
-   "url": "https://m.bunjang.co.kr/products/450646416",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -128,5 +139,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:01:45+09:00"
+ "collected_at": "2026-12-30T06:00:20+09:00"
 }

@@ -6,36 +6,58 @@
   "4080 super 그래픽카드"
  ],
  "search_totals": {
-  "RTX 4080 SUPER": 210,
+  "RTX 4080 SUPER": 211,
   "RTX 4080 슈퍼": 1,
   "4080 super 그래픽카드": 3
  },
- "fetched": 113,
- "unique": 107,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 112,
+ "unique": 106,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 100,
+ "dropped": 98,
  "stats": {
-  "count": 5,
-  "count_before_iqr": 7,
-  "median": 1800000,
-  "mean": 1808000,
-  "p25": 1745000,
-  "p75": 1875000,
-  "min": 1730000,
+  "count": 6,
+  "count_before_iqr": 8,
+  "median": 1780000,
+  "mean": 1793333,
+  "p25": 1737500,
+  "p75": 1862500,
+  "min": 1700000,
   "max": 1900000
  },
  "listings": [
   {
-   "pid": 464153579,
-   "title": "RTX 4080 SUPER FE",
-   "price": 1730000,
+   "pid": 460343367,
+   "title": "ZOTAC GAMING 지포스 RTX 4080 SUPER Trinity OC 16GB 화이트",
+   "price": 1850000,
    "status": "SELLING",
-   "updated_at": "2026-12-27T17:52:35Z",
-   "url": "https://m.bunjang.co.kr/products/464153579",
-   "favorites": 22,
+   "updated_at": "2026-12-29T12:10:19Z",
+   "url": "https://m.bunjang.co.kr/products/460343367",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465421301,
+   "title": "GIGABYTE 지포스 RTX 4080 SUPER AERO OC D6X 16GB 피씨디렉트",
+   "price": 1700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:02:14Z",
+   "url": "https://m.bunjang.co.kr/products/465421301",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463911068,
+   "title": "Rtx4080 super 갤럭시 (as남음)",
+   "price": 1750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-27T12:36:38Z",
+   "url": "https://m.bunjang.co.kr/products/463911068",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -46,17 +68,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T19:27:15Z",
    "url": "https://m.bunjang.co.kr/products/464723926",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460343367,
-   "title": "ZOTAC GAMING 지포스 RTX 4080 SUPER Trinity OC 16GB 화이트",
-   "price": 1850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T12:44:50Z",
-   "url": "https://m.bunjang.co.kr/products/460343367",
    "favorites": 13,
    "tags": [],
    "condition": "중고"
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T01:10:11Z",
    "url": "https://m.bunjang.co.kr/products/449286771",
-   "favorites": 31,
+   "favorites": 32,
    "tags": [
     "AS/보증"
    ],
@@ -108,5 +119,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:37:43+09:00"
+ "collected_at": "2026-12-30T05:35:43+09:00"
 }

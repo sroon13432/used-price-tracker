@@ -1,14 +1,22 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 320000,
+ "product": "프로스킷 전문 전기작업용 공구세트 PK-1900NB",
+ "malls": 43,
+ "kind": "가격비교 최저가",
  "query": "공구세트",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EA%B3%B5%EA%B5%AC%EC%84%B8%ED%8A%B8"
  ],
- "product_url": null,
- "note": "새제품 판매처 확인 안 됨(검색 40건)",
- "checked_at": "2026-12-29T07:35:35+09:00",
- "candidates": []
+ "product_url": "https://mobile.enuri.com/catalog/119930177",
+ "note": "일치 1건/중앙값 320,000원",
+ "checked_at": "2026-12-30T07:40:26+09:00",
+ "candidates": [
+  {
+   "name": "프로스킷 전문 전기작업용 공구세트 PK-1900NB",
+   "price": 320000,
+   "offers": 43,
+   "sku": "119930177",
+   "url": "https://mobile.enuri.com/catalog/119930177"
+  }
+ ]
 }

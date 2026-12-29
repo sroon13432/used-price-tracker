@@ -4,34 +4,45 @@
   "하이브리드 자전거"
  ],
  "search_totals": {
-  "하이브리드 자전거": 127
+  "하이브리드 자전거": 124
  },
- "fetched": 107,
- "unique": 107,
- "kept": 71,
- "used_for_stats": 70,
+ "fetched": 120,
+ "unique": 120,
+ "kept": 72,
+ "used_for_stats": 71,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 36,
+ "dropped": 48,
  "stats": {
   "count": 65,
-  "count_before_iqr": 70,
+  "count_before_iqr": 71,
   "median": 170000,
-  "mean": 219831,
+  "mean": 212138,
   "p25": 100000,
   "p75": 300000,
-  "min": 70000,
-  "max": 670000
+  "min": 60000,
+  "max": 520000
  },
  "listings": [
   {
-   "pid": 410236052,
-   "title": "알톤 스피어21 하이브리드 자전거",
-   "price": 80000,
+   "pid": 418984873,
+   "title": "블랙잭 하이브리드 자전거 블랙/레드",
+   "price": 150000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T13:33:45Z",
-   "url": "https://m.bunjang.co.kr/products/410236052",
-   "favorites": 8,
+   "updated_at": "2026-12-29T13:00:54Z",
+   "url": "https://m.bunjang.co.kr/products/418984873",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440864857,
+   "title": "메리다 스피더 200 하이브리드 자전거",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:00:50Z",
+   "url": "https://m.bunjang.co.kr/products/440864857",
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -40,9 +51,20 @@
    "title": "마코 로드마스터 하이브리드 자전거 블랙",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T06:09:47Z",
+   "updated_at": "2026-12-28T22:28:05Z",
    "url": "https://m.bunjang.co.kr/products/465130855",
-   "favorites": 0,
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 410236052,
+   "title": "알톤 스피어21 하이브리드 자전거",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T13:33:45Z",
+   "url": "https://m.bunjang.co.kr/products/410236052",
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -141,7 +163,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T05:53:25Z",
    "url": "https://m.bunjang.co.kr/products/451410265",
-   "favorites": 9,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -190,17 +212,6 @@
    "condition": "중고"
   },
   {
-   "pid": 440864857,
-   "title": "메리다 스피더 200 하이브리드 자전거",
-   "price": 330000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T06:22:53Z",
-   "url": "https://m.bunjang.co.kr/products/440864857",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 460407833,
    "title": "알톤하이브리드 자전거(새상품급 급처)",
    "price": 210000,
@@ -217,22 +228,11 @@
   {
    "pid": 459552866,
    "title": "생활용 고급 하이브리드 자전거",
-   "price": 70000,
+   "price": 60000,
    "status": "SELLING",
    "updated_at": "2026-12-11T09:43:42Z",
    "url": "https://m.bunjang.co.kr/products/459552866",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418984873,
-   "title": "블랙잭 하이브리드 자전거 블랙/레드",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:19:02Z",
-   "url": "https://m.bunjang.co.kr/products/418984873",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -388,7 +388,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-13T04:30:21Z",
    "url": "https://m.bunjang.co.kr/products/448195866",
-   "favorites": 34,
+   "favorites": 35,
    "tags": [],
    "condition": "중고"
   },
@@ -804,6 +804,17 @@
    "condition": "중고"
   },
   {
+   "pid": 251264080,
+   "title": "하이브리드자전거",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-01-20T03:52:17Z",
+   "url": "https://m.bunjang.co.kr/products/251264080",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 383332752,
    "title": "알톤 알시티 엔도 24 하이브리드 자전거",
    "price": 300000,
@@ -815,5 +826,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:30:30+09:00"
+ "collected_at": "2026-12-30T06:29:07+09:00"
 }

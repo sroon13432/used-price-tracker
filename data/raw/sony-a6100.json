@@ -4,24 +4,24 @@
   "소니 A6100"
  ],
  "search_totals": {
-  "소니 A6100": 10
+  "소니 A6100": 9
  },
- "fetched": 10,
- "unique": 10,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 9,
+ "unique": 9,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 646000,
-  "mean": 665333,
-  "p25": 580000,
-  "p75": 735000,
-  "min": 520000,
-  "max": 900000
+  "count": 5,
+  "median": 675000,
+  "mean": 694400,
+  "p25": 600000,
+  "p75": 900000,
+  "min": 600000,
+  "max": 900000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -31,7 +31,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T11:48:11Z",
    "url": "https://m.bunjang.co.kr/products/432934151",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -53,18 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T05:03:24Z",
    "url": "https://m.bunjang.co.kr/products/463168379",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460664738,
-   "title": "소니 A6100 블랙 번들포함",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T06:24:50Z",
-   "url": "https://m.bunjang.co.kr/products/460664738",
-   "favorites": 21,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -91,5 +80,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:01:45+09:00"
+ "collected_at": "2026-12-30T06:00:20+09:00"
 }

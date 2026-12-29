@@ -5,23 +5,23 @@
   "인텔 코어 i9-13900K"
  ],
  "search_totals": {
-  "i9-13900K": 48,
+  "i9-13900K": 49,
   "인텔 코어 i9-13900K": 2
  },
- "fetched": 50,
- "unique": 48,
- "kept": 9,
- "used_for_stats": 7,
+ "fetched": 51,
+ "unique": 49,
+ "kept": 10,
+ "used_for_stats": 8,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 39,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 650000,
-  "mean": 613626,
-  "p25": 500000,
-  "p75": 744680,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 600000,
+  "mean": 599422,
+  "p25": 465175,
+  "p75": 731010,
   "min": 450000,
   "max": 750000
  },
@@ -29,7 +29,7 @@
   {
    "pid": 465277517,
    "title": "i9-13900k / MSI MPG Z790 EDGE WIFI",
-   "price": 500000,
+   "price": 450000,
    "status": "SELLING",
    "updated_at": "2026-12-28T14:24:43Z",
    "url": "https://m.bunjang.co.kr/products/465277517",
@@ -74,6 +74,17 @@
    "condition": "중고"
   },
   {
+   "pid": 456630236,
+   "title": "ROG STRIX Z790-E GAMING WIFI + Intel Core i9-13900K 일괄 판매합니다",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-17T09:53:36Z",
+   "url": "https://m.bunjang.co.kr/products/456630236",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 451780529,
    "title": "i9-13900KF Z790 쿨러 파워 케이스 반본체 대전직거래가능",
    "price": 690000,
@@ -93,7 +104,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-01T04:04:55Z",
    "url": "https://m.bunjang.co.kr/products/455733562",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
@@ -135,5 +146,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:01:45+09:00"
+ "collected_at": "2026-12-30T06:00:20+09:00"
 }

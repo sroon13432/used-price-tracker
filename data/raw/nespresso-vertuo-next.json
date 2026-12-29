@@ -21,11 +21,11 @@
   "count": 70,
   "count_before_iqr": 74,
   "median": 75000,
-  "mean": 83788,
+  "mean": 83503,
   "p25": 53750,
   "p75": 107285,
   "min": 40000,
-  "max": 200000
+  "max": 180000
  },
  "listings": [
   {
@@ -33,9 +33,90 @@
    "title": "네스프레소 버츄오 팝 핑크",
    "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T17:20:13Z",
+   "updated_at": "2026-12-29T15:55:00Z",
    "url": "https://m.bunjang.co.kr/products/455098611",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456324716,
+   "title": "네스프레소 버츄오 팝 플러스(화이트)",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T15:53:12Z",
+   "url": "https://m.bunjang.co.kr/products/456324716",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463742903,
+   "title": "네스프레소 버츄오 팝 블루보틀 커피 에디션",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T14:19:34Z",
+   "url": "https://m.bunjang.co.kr/products/463742903",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462602919,
+   "title": "미개봉 새상품 네스프레소 버츄오 업 펄 화이트 커피머신 MD1-WH 웰컴캡슐 12개 포함 홈카페 집들이선물 신혼가전",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T10:06:22Z",
+   "url": "https://m.bunjang.co.kr/products/462602919",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464922681,
+   "title": "네스프레소 버츄오팝 플러스 블루보틀 에디션",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:10:37Z",
+   "url": "https://m.bunjang.co.kr/products/464922681",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465194387,
+   "title": "버츄오 팝 블루보틀 네스프레소",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T05:23:49Z",
+   "url": "https://m.bunjang.co.kr/products/465194387",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463539149,
+   "title": "[미개봉 새제품]네스프레소 버츄오 업 펄 화이트 (2026년 신형)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T04:06:01Z",
+   "url": "https://m.bunjang.co.kr/products/463539149",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 439865988,
+   "title": "네스프레소 (시즌한정)버츄오캡슐 블루보틀-놀라스타일",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T02:10:23Z",
+   "url": "https://m.bunjang.co.kr/products/439865988",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -51,36 +132,12 @@
    "condition": "중고"
   },
   {
-   "pid": 463539149,
-   "title": "[미개봉 새제품]네스프레소 버츄오 업 펄 화이트 (2026년 신형)",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T12:21:20Z",
-   "url": "https://m.bunjang.co.kr/products/463539149",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 456189806,
    "title": "NESPRESSO 네스프레소 버츄오 플러스 화이트",
    "price": 75000,
    "status": "SELLING",
    "updated_at": "2026-12-28T10:33:16Z",
    "url": "https://m.bunjang.co.kr/products/456189806",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465194387,
-   "title": "버츄오 팝 블루보틀 네스프레소",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:53:51Z",
-   "url": "https://m.bunjang.co.kr/products/465194387",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -93,17 +150,6 @@
    "updated_at": "2026-12-28T06:07:41Z",
    "url": "https://m.bunjang.co.kr/products/420230213",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 439865988,
-   "title": "네스프레소 (시즌한정)버츄오캡슐 블루보틀-놀라스타일",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T23:45:15Z",
-   "url": "https://m.bunjang.co.kr/products/439865988",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -121,17 +167,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464922681,
-   "title": "네스프레소 버츄오팝 플러스 블루보틀 에디션",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T10:50:07Z",
-   "url": "https://m.bunjang.co.kr/products/464922681",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 464821384,
@@ -158,17 +193,6 @@
    "condition": "중고"
   },
   {
-   "pid": 456324716,
-   "title": "네스프레소 버츄오 팝 플러스(화이트)",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T15:28:34Z",
-   "url": "https://m.bunjang.co.kr/products/456324716",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 452713735,
    "title": "네스프레소 버츄오 팝 캔디 핑크 커피머신",
    "price": 85000,
@@ -186,7 +210,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T12:06:30Z",
    "url": "https://m.bunjang.co.kr/products/464343921",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -222,30 +246,6 @@
    "favorites": 4,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 463742903,
-   "title": "네스프레소 버츄오 팝 블루보틀 커피 에디션",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T22:20:29Z",
-   "url": "https://m.bunjang.co.kr/products/463742903",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462602919,
-   "title": "미개봉 새상품 네스프레소 버츄오 업 펄 화이트 커피머신 MD1-WH 웰컴캡슐 12개 포함 홈카페 집들이선물 신혼가전",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T10:06:12Z",
-   "url": "https://m.bunjang.co.kr/products/462602919",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 388943111,
@@ -333,7 +333,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T01:47:18Z",
    "url": "https://m.bunjang.co.kr/products/457703166",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -717,7 +717,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-09T07:47:25Z",
    "url": "https://m.bunjang.co.kr/products/396731942",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -1029,5 +1029,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:52:10+09:00"
+ "collected_at": "2026-12-30T05:50:38+09:00"
 }

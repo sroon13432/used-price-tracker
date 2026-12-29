@@ -6,36 +6,72 @@
   "Mac mini M2"
  ],
  "search_totals": {
-  "맥 미니 M2": 20,
-  "맥미니 M2": 21,
-  "Mac mini M2": 20
+  "맥 미니 M2": 22,
+  "맥미니 M2": 23,
+  "Mac mini M2": 22
  },
- "fetched": 61,
- "unique": 21,
- "kept": 7,
- "used_for_stats": 5,
+ "fetched": 67,
+ "unique": 23,
+ "kept": 9,
+ "used_for_stats": 7,
  "excluded_new": 1,
  "excluded_variant": 1,
  "dropped": 14,
  "stats": {
-  "count": 5,
-  "median": 730000,
-  "mean": 769800,
-  "p25": 570000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 870000,
+  "mean": 834143,
+  "p25": 700000,
   "p75": 1000000,
-  "min": 570000,
-  "max": 1000000,
-  "small_sample": true
+  "min": 650000,
+  "max": 1000000
  },
  "listings": [
   {
    "pid": 461681140,
    "title": "맥미니 M2 8gb ssd512",
-   "price": 730000,
+   "price": 720000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T06:48:49Z",
+   "updated_at": "2026-12-29T14:13:57Z",
    "url": "https://m.bunjang.co.kr/products/461681140",
    "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465575935,
+   "title": "애플 맥미니 M2 Pro 16GB 512GB 풀박 케이스 거치대 (직거래 가능)",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T14:09:12Z",
+   "url": "https://m.bunjang.co.kr/products/465575935",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 465523968,
+   "title": "애플 맥미니 M2 Pro 16GB 512GB 실버",
+   "price": 870000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T11:36:42Z",
+   "url": "https://m.bunjang.co.kr/products/465523968",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465422525,
+   "title": "맥미니 M2 8 512 + 매직마우스 2 8핀",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:06:31Z",
+   "url": "https://m.bunjang.co.kr/products/465422525",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -60,17 +96,6 @@
    "favorites": 2,
    "tags": [],
    "condition": "상위구성"
-  },
-  {
-   "pid": 463222066,
-   "title": "맥 미니 m2 8gb 256",
-   "price": 570000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T10:13:48Z",
-   "url": "https://m.bunjang.co.kr/products/463222066",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 444016016,
@@ -108,5 +133,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-29T05:37:43+09:00"
+ "collected_at": "2026-12-30T05:35:43+09:00"
 }

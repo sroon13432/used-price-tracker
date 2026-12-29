@@ -6,28 +6,76 @@
   "980 pro 1tb nvme"
  ],
  "search_totals": {
-  "980 PRO 1TB": 11,
+  "980 PRO 1TB": 13,
   "삼성 980프로 1테라": 0,
-  "980 pro 1tb nvme": 5
+  "980 pro 1tb nvme": 7
  },
- "fetched": 16,
- "unique": 11,
- "kept": 7,
- "used_for_stats": 6,
- "excluded_new": 1,
+ "fetched": 20,
+ "unique": 13,
+ "kept": 9,
+ "used_for_stats": 7,
+ "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 257500,
-  "mean": 281650,
-  "p25": 204500,
-  "p75": 376725,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 220000,
+  "mean": 272414,
+  "p25": 203000,
+  "p75": 369000,
   "min": 200000,
   "max": 399900
  },
  "listings": [
+  {
+   "pid": 465588623,
+   "title": "[미개봉/새상품] 삼성 980 PRO NVMe M.2 SSD 1TB",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T14:53:26Z",
+   "url": "https://m.bunjang.co.kr/products/465588623",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465481119,
+   "title": "삼성전자 980 PRO SSD 1TB NVMe M.2",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:18:59Z",
+   "url": "https://m.bunjang.co.kr/products/465481119",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459101650,
+   "title": "삼성정품 PM9A1 1TB M.2 NVMe PCle 4 7000MB/s (980PRO)SSD 2280",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:12:52Z",
+   "url": "https://m.bunjang.co.kr/products/459101650",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436606580,
+   "title": "[미개봉]삼성 980pro 1tb",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T06:10:59Z",
+   "url": "https://m.bunjang.co.kr/products/436606580",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 396562490,
    "title": "삼성정품 PM9A1 1TB 7000MB/s (980PRO)SSD 2280",
@@ -40,33 +88,9 @@
    "condition": "중고"
   },
   {
-   "pid": 436606580,
-   "title": "[미개봉]삼성 980pro 1tb",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T03:08:39Z",
-   "url": "https://m.bunjang.co.kr/products/436606580",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459101650,
-   "title": "삼성정품 PM9A1 1TB M.2 NVMe PCle 4 7000MB/s (980PRO)SSD 2280",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T06:17:29Z",
-   "url": "https://m.bunjang.co.kr/products/459101650",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459229253,
    "title": "(중고)삼성 980 PRO NVMe M.2 SSD 1TB",
-   "price": 206000,
+   "price": 203000,
    "status": "SELLING",
    "updated_at": "2026-12-27T03:42:36Z",
    "url": "https://m.bunjang.co.kr/products/459229253",
@@ -108,5 +132,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T05:37:43+09:00"
+ "collected_at": "2026-12-30T05:35:43+09:00"
 }

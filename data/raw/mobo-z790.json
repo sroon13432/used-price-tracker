@@ -5,27 +5,38 @@
   "Z790 메인보드"
  ],
  "search_totals": {
-  "Z790": 118,
-  "Z790 메인보드": 24
+  "Z790": 116,
+  "Z790 메인보드": 25
  },
- "fetched": 142,
- "unique": 117,
+ "fetched": 141,
+ "unique": 115,
  "kept": 30,
  "used_for_stats": 29,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 87,
+ "dropped": 85,
  "stats": {
   "count": 29,
   "count_before_iqr": 29,
   "median": 200000,
-  "mean": 260917,
+  "mean": 259193,
   "p25": 154800,
   "p75": 357500,
   "min": 120000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 447363731,
+   "title": "i5 13600kf,i7 10700 cpu,z790,b760 메인보드",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:33:48Z",
+   "url": "https://m.bunjang.co.kr/products/447363731",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460500888,
    "title": "I7 12700F MSI PRO Z790-P WIFI D5 메인보드",
@@ -40,7 +51,7 @@
   {
    "pid": 465277517,
    "title": "i9-13900k / MSI MPG Z790 EDGE WIFI",
-   "price": 500000,
+   "price": 450000,
    "status": "SELLING",
    "updated_at": "2026-12-28T14:24:43Z",
    "url": "https://m.bunjang.co.kr/products/465277517",
@@ -56,17 +67,6 @@
    "updated_at": "2026-12-28T11:24:25Z",
    "url": "https://m.bunjang.co.kr/products/383158906",
    "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447363731,
-   "title": "i5 13600kf,i7 10700 cpu,z790,b760 메인보드",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T10:36:04Z",
-   "url": "https://m.bunjang.co.kr/products/447363731",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -134,7 +134,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T13:06:10Z",
    "url": "https://m.bunjang.co.kr/products/463554181",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -365,5 +365,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-29T06:20:55+09:00"
+ "collected_at": "2026-12-30T06:19:30+09:00"
 }
