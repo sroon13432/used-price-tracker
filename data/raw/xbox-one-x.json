@@ -5,27 +5,40 @@
   "엑스박스 원 X"
  ],
  "search_totals": {
-  "엑스박스 원X": 24,
-  "엑스박스 원 X": 24
+  "엑스박스 원X": 25,
+  "엑스박스 원 X": 25
  },
- "fetched": 48,
- "unique": 24,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 50,
+ "unique": 25,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 23,
  "stats": {
-  "count": 1,
-  "median": 190000,
-  "mean": 190000,
-  "p25": 190000,
+  "count": 2,
+  "median": 185000,
+  "mean": 185000,
+  "p25": 180000,
   "p75": 190000,
-  "min": 190000,
+  "min": 180000,
   "max": 190000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465672150,
+   "title": "엑스박스 원 X XBOX ONE X",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:18:41Z",
+   "url": "https://m.bunjang.co.kr/products/465672150",
+   "favorites": 0,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 446808459,
    "title": "Xbox One X 1TB 블랙 엑스박스원 엑스 풀세트",
@@ -40,5 +53,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:05:08+09:00"
+ "collected_at": "2026-12-31T06:08:31+09:00"
 }

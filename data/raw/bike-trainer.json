@@ -5,27 +5,38 @@
   "자전거 스마트 트레이너"
  ],
  "search_totals": {
-  "스마트 트레이너": 5,
+  "스마트 트레이너": 6,
   "자전거 스마트 트레이너": 1
  },
- "fetched": 6,
- "unique": 5,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 7,
+ "unique": 6,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 1,
-  "median": 270000,
-  "mean": 270000,
+  "count": 2,
+  "median": 310000,
+  "mean": 310000,
   "p25": 270000,
-  "p75": 270000,
+  "p75": 350000,
   "min": 270000,
-  "max": 270000,
+  "max": 350000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465783027,
+   "title": "와후 키커 3세대 스마트 트레이너",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:55:55Z",
+   "url": "https://m.bunjang.co.kr/products/465783027",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 422917290,
    "title": "Tacx NEO 스마트 트레이너",
@@ -38,5 +49,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:29:07+09:00"
+ "collected_at": "2026-12-31T06:32:02+09:00"
 }

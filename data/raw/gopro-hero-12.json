@@ -12,22 +12,46 @@
  },
  "fetched": 117,
  "unique": 84,
- "kept": 58,
- "used_for_stats": 54,
+ "kept": 57,
+ "used_for_stats": 53,
  "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 26,
+ "dropped": 27,
  "stats": {
-  "count": 54,
-  "count_before_iqr": 54,
+  "count": 53,
+  "count_before_iqr": 53,
   "median": 350000,
-  "mean": 366426,
-  "p25": 317500,
-  "p75": 415500,
+  "mean": 366736,
+  "p25": 315000,
+  "p75": 417000,
   "min": 250000,
   "max": 500000
  },
  "listings": [
+  {
+   "pid": 434674677,
+   "title": "고프로12 단순개봉 판매",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:41:16Z",
+   "url": "https://m.bunjang.co.kr/products/434674677",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463644645,
+   "title": "고프로 12 블랙 액션캠 + 듀얼 충전기 + 배터리 3개 + 하우징2개",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:20:51Z",
+   "url": "https://m.bunjang.co.kr/products/463644645",
+   "favorites": 2,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 464018029,
    "title": "고프로 히어로12 블랙 정품 듀얼 충전기 체스트 마운트",
@@ -84,7 +108,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T12:09:20Z",
    "url": "https://m.bunjang.co.kr/products/464640652",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -108,30 +132,6 @@
    "url": "https://m.bunjang.co.kr/products/411753670",
    "favorites": 5,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 434674677,
-   "title": "고프로12 단순개봉 판매",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T08:59:07Z",
-   "url": "https://m.bunjang.co.kr/products/434674677",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463644645,
-   "title": "고프로 12 블랙 액션캠 + 듀얼 충전기 + 배터리 3개 + 하우징2개",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T00:36:12Z",
-   "url": "https://m.bunjang.co.kr/products/463644645",
-   "favorites": 2,
-   "tags": [
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -207,7 +207,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-07T22:19:33Z",
    "url": "https://m.bunjang.co.kr/products/455445254",
-   "favorites": 4,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -285,17 +285,6 @@
    "updated_at": "2026-11-09T02:20:30Z",
    "url": "https://m.bunjang.co.kr/products/447091869",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446468750,
-   "title": "고프로 히어로 12 블랙 패키지+삼성 256 pro sd 포함",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-11-07T02:21:46Z",
-   "url": "https://m.bunjang.co.kr/products/446468750",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -688,5 +677,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:45:37+09:00"
+ "collected_at": "2026-12-31T05:49:44+09:00"
 }

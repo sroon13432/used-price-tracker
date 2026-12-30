@@ -4,33 +4,716 @@
   "등산화"
  ],
  "search_totals": {
-  "등산화": 2986
+  "등산화": 2977
  },
  "fetched": 120,
  "unique": 119,
- "kept": 72,
+ "kept": 67,
  "used_for_stats": 50,
- "excluded_new": 22,
+ "excluded_new": 17,
  "excluded_variant": 0,
- "dropped": 47,
+ "dropped": 52,
  "stats": {
   "count": 50,
   "count_before_iqr": 50,
-  "median": 79500,
-  "mean": 91141,
-  "p25": 58750,
-  "p75": 129250,
+  "median": 70000,
+  "mean": 91510,
+  "p25": 55000,
+  "p75": 131500,
   "min": 40000,
   "max": 200000
  },
  "listings": [
   {
-   "pid": 455705756,
-   "title": "오보즈 와카타 퍼피 미드 등산화 270 아스팔트 새상품",
-   "price": 95500,
+   "pid": 465925010,
+   "title": "230 오보즈 쏘우투스 X 미드 B-DRY 라이 Rye 여성 등산화",
+   "price": 53000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T21:21:06Z",
-   "url": "https://m.bunjang.co.kr/products/455705756",
+   "updated_at": "2026-12-30T21:37:07Z",
+   "url": "https://m.bunjang.co.kr/products/465925010",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465924828,
+   "title": "230 오보즈 쏘우투스 X 미드 B-DRY 여성 등산화 차콜",
+   "price": 80700,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T21:32:13Z",
+   "url": "https://m.bunjang.co.kr/products/465924828",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418276219,
+   "title": "네파 고어텍스 등산화 샌드 베이지 230",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T21:30:35Z",
+   "url": "https://m.bunjang.co.kr/products/418276219",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463900130,
+   "title": "콜롬비아 등산화 아웃드라이 Columbia (265)",
+   "price": 63000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T17:40:44Z",
+   "url": "https://m.bunjang.co.kr/products/463900130",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462081311,
+   "title": "[새제품] 여성 오보즈 카타바틱 락폴 방수 등산화 235mm",
+   "price": 40900,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T17:29:15Z",
+   "url": "https://m.bunjang.co.kr/products/462081311",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 404030341,
+   "title": "아솔로 고어텍스등산화 240미리 FISSION GV 레드",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T16:20:11Z",
+   "url": "https://m.bunjang.co.kr/products/404030341",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383804061,
+   "title": "안전화겸등산화",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T16:19:20Z",
+   "url": "https://m.bunjang.co.kr/products/383804061",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465163216,
+   "title": "(새상품) 아이더 블랙 운동화 등산화 240 사이즈",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:59:56Z",
+   "url": "https://m.bunjang.co.kr/products/465163216",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 327428099,
+   "title": "새상품)네파 칸네토 트랙션 라이트 고어텍스 등산화 230",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:55:44Z",
+   "url": "https://m.bunjang.co.kr/products/327428099",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 444336925,
+   "title": "새상품) 트렉스타외 고어텍스 보아 다이얼 등산화 트레킹화 안전화",
+   "price": 81000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:33:49Z",
+   "url": "https://m.bunjang.co.kr/products/444336925",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464228244,
+   "title": "바토즈 빈벅 스니커즈 운동화 구동화 등산화 Vinbuck 신발",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:40:57Z",
+   "url": "https://m.bunjang.co.kr/products/464228244",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462281801,
+   "title": "K2 등산화 A급 ㅡ250c 구입 ㅡ25만",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:30:34Z",
+   "url": "https://m.bunjang.co.kr/products/462281801",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461591403,
+   "title": "금강제화 아웃도어 브랜드 랜드마스터 등산화, 하이킹 부츠",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:57:29Z",
+   "url": "https://m.bunjang.co.kr/products/461591403",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449396735,
+   "title": "프로스펙스 통가죽 등산화 280",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:54:44Z",
+   "url": "https://m.bunjang.co.kr/products/449396735",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459155479,
+   "title": "아이다스 테렉스 여성 고어텍스 등산화",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:16:48Z",
+   "url": "https://m.bunjang.co.kr/products/459155479",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 228976936,
+   "title": "스카르파 등산화 270사이즈",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:39:22Z",
+   "url": "https://m.bunjang.co.kr/products/228976936",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 403303027,
+   "title": "K2 고어텍스 남성 등산화 (사이즈 255)",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:38:52Z",
+   "url": "https://m.bunjang.co.kr/products/403303027",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457017966,
+   "title": "알트라 팀프5 하이커 GTX (새상품) 285. 등산화",
+   "price": 129000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:36:15Z",
+   "url": "https://m.bunjang.co.kr/products/457017966",
+   "favorites": 5,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 286119643,
+   "title": "아이더 트래킹화 등산화 245",
+   "price": 159000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:18:51Z",
+   "url": "https://m.bunjang.co.kr/products/286119643",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460717075,
+   "title": "블랙야크 유니언 GTX 등산화",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:42:03Z",
+   "url": "https://m.bunjang.co.kr/products/460717075",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463887827,
+   "title": "정품 코오롱스포츠 고어텍스 등산화 235mm 베이지",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:33:09Z",
+   "url": "https://m.bunjang.co.kr/products/463887827",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 310440963,
+   "title": "라푸마 고어텍스 등산화",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:32:37Z",
+   "url": "https://m.bunjang.co.kr/products/310440963",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 321009760,
+   "title": "몽벨 여성등산화",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:59:10Z",
+   "url": "https://m.bunjang.co.kr/products/321009760",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465770058,
+   "title": "네파 키즈 등산화 그레이 오렌지 네파 GT-204 안전화 그레이 오렌지 230",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:15:52Z",
+   "url": "https://m.bunjang.co.kr/products/465770058",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423029260,
+   "title": "오보즈  로우 B-DRY 등산화 트레킹화 240~245",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:59:25Z",
+   "url": "https://m.bunjang.co.kr/products/423029260",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436306776,
+   "title": "오보즈 여성용 쏘우투스 미드 B등산화 트레킹화 240~245",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:59:25Z",
+   "url": "https://m.bunjang.co.kr/products/436306776",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423032326,
+   "title": "오보즈 로우B-DRY트레킹 하이킹등산화235~240 튼튼",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:59:25Z",
+   "url": "https://m.bunjang.co.kr/products/423032326",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413007774,
+   "title": "오보즈 여성등산화 쏘우투스 X 로우 B-DRY 트레킹화240~245",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:59:25Z",
+   "url": "https://m.bunjang.co.kr/products/413007774",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422786958,
+   "title": "오보즈 여성 미드 B-DRY 등산화230~235 트레킹 하이킹 신발",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:59:25Z",
+   "url": "https://m.bunjang.co.kr/products/422786958",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 372798857,
+   "title": "알타이기어 미사용 트레킹 등산화",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:50:17Z",
+   "url": "https://m.bunjang.co.kr/products/372798857",
+   "favorites": 12,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 345217756,
+   "title": "코오롱스포츠 고어텍스 등산화 새제품",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:03:11Z",
+   "url": "https://m.bunjang.co.kr/products/345217756",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 451322109,
+   "title": "(280)나이키 ACG 마운틴 플라이2 로우 등산화 그레이",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:57:23Z",
+   "url": "https://m.bunjang.co.kr/products/451322109",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457003154,
+   "title": "240 NEPA 새제품택부착 미착용 풀박스 고어텍스 등산화240",
+   "price": 54000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:56:17Z",
+   "url": "https://m.bunjang.co.kr/products/457003154",
+   "favorites": 2,
+   "tags": [
+    "풀박스",
+    "박스있음",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 368432070,
+   "title": "거의새거 네파 스톰프 고어텍스 등산화트래킹화 운동화 네파신발 하이킹화 워",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:52:58Z",
+   "url": "https://m.bunjang.co.kr/products/368432070",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 427866029,
+   "title": "지벤 등산화 블랙 옐로우 ZB-166N 260mm",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:12:15Z",
+   "url": "https://m.bunjang.co.kr/products/427866029",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463781542,
+   "title": "빈티지하서 us8 250 머렐 미모사 글리 로우컷 트레일 슈즈 등산화 스니커즈",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:39:45Z",
+   "url": "https://m.bunjang.co.kr/products/463781542",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465690756,
+   "title": "아크테릭스 고어텍스 등산화 275사이즈",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:44:19Z",
+   "url": "https://m.bunjang.co.kr/products/465690756",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465352902,
+   "title": "후루룩구제3 260 캠프라인 오퍼스 고어텍스 등산화 트레킹화 261229",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:37:23Z",
+   "url": "https://m.bunjang.co.kr/products/465352902",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451800330,
+   "title": "후루룩구제3 265 코오롱 고어텍스 등산화 트레킹화 신발 261124",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:37:15Z",
+   "url": "https://m.bunjang.co.kr/products/451800330",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 370871389,
+   "title": "[새상품/무료배송] HUMTTO 험토 다이얼 트레킹화 등산화 전사이즈",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:35:27Z",
+   "url": "https://m.bunjang.co.kr/products/370871389",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 396451140,
+   "title": "[새상품/무료배송] HUMTTO 험토 다이얼 트레킹화 등산화 전사이즈",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:35:25Z",
+   "url": "https://m.bunjang.co.kr/products/396451140",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 296359772,
+   "title": "아식스 등산화겸 워커265",
+   "price": 99900,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:30:16Z",
+   "url": "https://m.bunjang.co.kr/products/296359772",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 296359993,
+   "title": "잠발란 고어텍스 등산화240",
+   "price": 99900,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:30:11Z",
+   "url": "https://m.bunjang.co.kr/products/296359993",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465668829,
+   "title": "275 K2 케이투 고어텍스 등산화 트레킹화 신발 275사이즈 완전좋아요",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:15:08Z",
+   "url": "https://m.bunjang.co.kr/products/465668829",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 291747450,
+   "title": "(새상품)트렉스터 *고어텍스* 4인치 다이얼 메쉬 활동화 캠핑화 외근화 등산화 260 270 275미리 정품",
+   "price": 91900,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:00:50Z",
+   "url": "https://m.bunjang.co.kr/products/291747450",
+   "favorites": 10,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 371789336,
+   "title": "노스페이스 스톰 보아 등산화 265 미리",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:18:29Z",
+   "url": "https://m.bunjang.co.kr/products/371789336",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 453807899,
+   "title": "[새상품/무료배송] 험토 HUMTTO 여성트레킹화 등산화 전사이즈",
+   "price": 79000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:15:22Z",
+   "url": "https://m.bunjang.co.kr/products/453807899",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 291586976,
+   "title": "라코스테 하이탑 스니커즈 265~270사이즈 등산화 로신어도됩니다",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:12:16Z",
+   "url": "https://m.bunjang.co.kr/products/291586976",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 382929050,
+   "title": "[새상품/무료배송] HUMTTO 험토 트레킹화 등산화 전사이즈",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:07:47Z",
+   "url": "https://m.bunjang.co.kr/products/382929050",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 385586974,
+   "title": "[새상품/무료배송] HUMTTO 험토 트레킹화 등산화 스포츠화 전사이즈",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:07:44Z",
+   "url": "https://m.bunjang.co.kr/products/385586974",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465652387,
+   "title": "275 컬럼비아 콜롬비아 등산화 트레킹화 신발 275사이즈 완전좋아요",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:01:53Z",
+   "url": "https://m.bunjang.co.kr/products/465652387",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465649805,
+   "title": "270 노스페이스 정품 고어텍스 등산화 트레킹화 270사이즈 좋아요",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:46:54Z",
+   "url": "https://m.bunjang.co.kr/products/465649805",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463747087,
+   "title": "K2 여성 고어텍스 등산화 250 & 255",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:14:39Z",
+   "url": "https://m.bunjang.co.kr/products/463747087",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456142568,
+   "title": "명광 수제 등산화 미드컷 등산화 사이즈: 280",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:10:05Z",
+   "url": "https://m.bunjang.co.kr/products/456142568",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 247964391,
+   "title": "노스페이스 고어텍스 보아 등산화 라이트옐로우",
+   "price": 119000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T23:39:34Z",
+   "url": "https://m.bunjang.co.kr/products/247964391",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465636915,
+   "title": "유니칸(UNIKHAN) 8 전술화(등산화)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T23:17:13Z",
+   "url": "https://m.bunjang.co.kr/products/465636915",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 253428793,
+   "title": "[245] Acg 나이키 에어 마다 등산화 트레킹화 고어텍스 판매",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T22:51:08Z",
+   "url": "https://m.bunjang.co.kr/products/253428793",
+   "favorites": 24,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462823932,
+   "title": "[새상품/경량등산화] 오보즈 카타바틱 미드 B-DRY 드리즐 235",
+   "price": 53300,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T22:10:54Z",
+   "url": "https://m.bunjang.co.kr/products/462823932",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465629834,
+   "title": "[새상품/여성등산화] 오보즈 쏘우투스 X 미드 B-DRY 락폴 230",
+   "price": 53300,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T22:05:50Z",
+   "url": "https://m.bunjang.co.kr/products/465629834",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465629453,
+   "title": "[새상품/여성등산화] 오보즈 쏘우투스 X 미드 B-DRY 차콜 230",
+   "price": 53300,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T22:01:57Z",
+   "url": "https://m.bunjang.co.kr/products/465629453",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
@@ -49,87 +732,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463900130,
-   "title": "콜롬비아 등산화 아웃드라이 Columbia (265)",
-   "price": 63000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T17:04:12Z",
-   "url": "https://m.bunjang.co.kr/products/463900130",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464260728,
-   "title": "스타필드 고어텍스 전문가용 등산화  워커 245미리부츠 블랙",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T16:51:07Z",
-   "url": "https://m.bunjang.co.kr/products/464260728",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 372878022,
-   "title": "K2 방한 등산화 / K2-58 안전화",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T16:35:56Z",
-   "url": "https://m.bunjang.co.kr/products/372878022",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457096886,
-   "title": "아디다스 휴먼메이드250 245새상품 마라톤 프리하이커 등산화250 등산화245 부스트창 테렉스 티렉스",
-   "price": 148000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T16:08:59Z",
-   "url": "https://m.bunjang.co.kr/products/457096886",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 365882063,
-   "title": "새상품)K2 남성 고어텍스 방한화 겨울 등산화 260",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T15:02:39Z",
-   "url": "https://m.bunjang.co.kr/products/365882063",
-   "favorites": 19,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 437597985,
-   "title": "머렐 등산화 하이킹화 트레킹화 275(US9.5) [2386]",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:43:44Z",
-   "url": "https://m.bunjang.co.kr/products/437597985",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456443928,
-   "title": "아크테릭스 노반 LD4 여성 트레일러닝화 등산화",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:20:42Z",
-   "url": "https://m.bunjang.co.kr/products/456443928",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465578725,
    "title": "코오롱스포츠 고어텍스 등산화 285mm",
    "price": 80000,
@@ -137,207 +739,6 @@
    "updated_at": "2026-12-29T14:18:34Z",
    "url": "https://m.bunjang.co.kr/products/465578725",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465574510,
-   "title": "캠프라인 산티아고 고어텍스 등산화 265mm",
-   "price": 93000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:04:23Z",
-   "url": "https://m.bunjang.co.kr/products/465574510",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415844949,
-   "title": "[새상품]k2 미라클 고어텍스 작업 캠핑 등산화 265미리 사이즈는 내용 참조",
-   "price": 128900,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T13:28:49Z",
-   "url": "https://m.bunjang.co.kr/products/415844949",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 444336925,
-   "title": "새상품) 트렉스타외 고어텍스 보아 다이얼 등산화 트레킹화 안전화",
-   "price": 81000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:57:12Z",
-   "url": "https://m.bunjang.co.kr/products/444336925",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464228244,
-   "title": "바토즈 빈벅 스니커즈 운동화 구동화 등산화 Vinbuck 신발",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:21:06Z",
-   "url": "https://m.bunjang.co.kr/products/464228244",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 321009760,
-   "title": "몽벨 여성등산화",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:48:34Z",
-   "url": "https://m.bunjang.co.kr/products/321009760",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452183959,
-   "title": "코오롱스포츠 경량 고어텍스 등산화 230 최윤지 썬러브 커버낫 시에라디자인 코이세이오",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:29:24Z",
-   "url": "https://m.bunjang.co.kr/products/452183959",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465498519,
-   "title": "구제짱짱맨 42/270 머렐 미드컷 아이스그립 등산화 트레킹화",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:18:44Z",
-   "url": "https://m.bunjang.co.kr/products/465498519",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 403303027,
-   "title": "K2 고어텍스 남성 등산화 (사이즈 255)",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:14:10Z",
-   "url": "https://m.bunjang.co.kr/products/403303027",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461591403,
-   "title": "금강제화 아웃도어 브랜드 랜드마스터 등산화, 하이킹 부츠",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:49:14Z",
-   "url": "https://m.bunjang.co.kr/products/461591403",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457017966,
-   "title": "알트라 팀프5 하이커 GTX (새상품) 285. 등산화",
-   "price": 129000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:40:16Z",
-   "url": "https://m.bunjang.co.kr/products/457017966",
-   "favorites": 5,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463747087,
-   "title": "K2 여성 고어텍스 등산화 250 & 255",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:28:42Z",
-   "url": "https://m.bunjang.co.kr/products/463747087",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465483317,
-   "title": "컬럼비아 워터프루프 방수 등산화(250cm, 박스풀셋O)",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:25:40Z",
-   "url": "https://m.bunjang.co.kr/products/465483317",
-   "favorites": 0,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 463487355,
-   "title": "새상품)) 블랙야크 여성등산화. 사이즈245",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:23:26Z",
-   "url": "https://m.bunjang.co.kr/products/463487355",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 354030957,
-   "title": "280 새제품) 스카르파 모히또 나이아가라 트레킹화 등산화 43",
-   "price": 149000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:06:17Z",
-   "url": "https://m.bunjang.co.kr/products/354030957",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 372798857,
-   "title": "알타이기어 미사용 트레킹 등산화",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:58:50Z",
-   "url": "https://m.bunjang.co.kr/products/372798857",
-   "favorites": 12,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 446950144,
-   "title": "트랙스타  레져타임  등산화 A급 235c ㅡ구입12만",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:46:18Z",
-   "url": "https://m.bunjang.co.kr/products/446950144",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418276219,
-   "title": "네파 고어텍스 등산화 샌드 베이지 230",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:35:40Z",
-   "url": "https://m.bunjang.co.kr/products/418276219",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -364,115 +765,12 @@
    "condition": "중고"
   },
   {
-   "pid": 431575139,
-   "title": "EIDER 등산화 블루 275",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T06:04:28Z",
-   "url": "https://m.bunjang.co.kr/products/431575139",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455840367,
-   "title": "머렐 등산화 280",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T05:06:51Z",
-   "url": "https://m.bunjang.co.kr/products/455840367",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 245038300,
-   "title": "로바 레니게이드 등산화",
-   "price": 161260,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:31:29Z",
-   "url": "https://m.bunjang.co.kr/products/245038300",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435640806,
-   "title": "몽벨 모션 스텝 BLACK ML0HAUTL001 등산화 230",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:23:42Z",
-   "url": "https://m.bunjang.co.kr/products/435640806",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462452264,
-   "title": "컬럼비아 블랙 방한화 등산화  235",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:15:04Z",
-   "url": "https://m.bunjang.co.kr/products/462452264",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465388152,
-   "title": "트렉스타 등산화 블랙",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:04:17Z",
-   "url": "https://m.bunjang.co.kr/products/465388152",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465387879,
    "title": "트렉스타고어텍스등산화(235)",
    "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-29T04:03:17Z",
    "url": "https://m.bunjang.co.kr/products/465387879",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459155479,
-   "title": "아이다스 테렉스 여성 고어텍스 등산화",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T03:45:31Z",
-   "url": "https://m.bunjang.co.kr/products/459155479",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456830032,
-   "title": "NEPA 240 새제품택부착 미착용 풀박스 고어텍스 등산화240 트레킹화",
-   "price": 54000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T03:38:43Z",
-   "url": "https://m.bunjang.co.kr/products/456830032",
-   "favorites": 0,
-   "tags": [
-    "풀박스",
-    "박스있음",
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465376304,
-   "title": "스카르파 고어텍스 등산화 정품 285사이즈",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T03:28:44Z",
-   "url": "https://m.bunjang.co.kr/products/465376304",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -489,41 +787,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459601579,
-   "title": "[새제품] LOWA 등산화 LOCARNO GTX MID 290",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T03:14:29Z",
-   "url": "https://m.bunjang.co.kr/products/459601579",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 444695243,
-   "title": "[정품] 대너 Danner Vertigo 917 버티고 부츠 280mm 워커 45EU 구두 10.5uk 하이킹부츠 등산화 11us",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:57:59Z",
-   "url": "https://m.bunjang.co.kr/products/444695243",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 449486532,
-   "title": "(250) 캠프라인 블랙스톰 시그마 블랙 등산화 [A급]",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:23:49Z",
-   "url": "https://m.bunjang.co.kr/products/449486532",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465353056,
    "title": "K2 등산화 정품 255사이즈 고어텍스 거의새거",
    "price": 90000,
@@ -533,337 +796,7 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 465352902,
-   "title": "후루룩구제3 260 캠프라인 오퍼스 고어텍스 등산화 트레킹화 261229",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:02:23Z",
-   "url": "https://m.bunjang.co.kr/products/465352902",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 415769228,
-   "title": "285 마운티아 고어텍스 등산화 트레킹화 285사이즈 깨끗해요",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:54:21Z",
-   "url": "https://m.bunjang.co.kr/products/415769228",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 368432070,
-   "title": "거의새거 네파 스톰프 고어텍스 등산화트래킹화 운동화 네파신발 하이킹화 워",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:12:16Z",
-   "url": "https://m.bunjang.co.kr/products/368432070",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458576075,
-   "title": "독일에서 제작된 한바그 알레스카 260 등산화",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:09:43Z",
-   "url": "https://m.bunjang.co.kr/products/458576075",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414861105,
-   "title": "(270)노스페이스 운동화.트레일러울트라 듀얼 레이스 러닝화.등산화.",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T00:57:04Z",
-   "url": "https://m.bunjang.co.kr/products/414861105",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 296359772,
-   "title": "아식스 등산화겸 워커265",
-   "price": 99900,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T00:48:57Z",
-   "url": "https://m.bunjang.co.kr/products/296359772",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 296359993,
-   "title": "잠발란 고어텍스 등산화240",
-   "price": 99900,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T00:48:52Z",
-   "url": "https://m.bunjang.co.kr/products/296359993",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465335244,
-   "title": "블랙야크 남성 등산화 280 새것",
-   "price": 105000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T00:30:13Z",
-   "url": "https://m.bunjang.co.kr/products/465335244",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425256585,
-   "title": "코오롱스포츠 등산화 어프로치락쿤230",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T00:03:46Z",
-   "url": "https://m.bunjang.co.kr/products/425256585",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459857446,
-   "title": "메렐 Moab Storm 남성 등산화 275",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:46:20Z",
-   "url": "https://m.bunjang.co.kr/products/459857446",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 369647733,
-   "title": "[새상품/무료배송] HUMTTO 험토 다이얼 트레킹화 등산화 전사이즈",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:15:57Z",
-   "url": "https://m.bunjang.co.kr/products/369647733",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 453791330,
-   "title": "[새상품/무료배송] 험토 HUMTTO 남성 트레킹화 등산화 전사이즈",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:15:54Z",
-   "url": "https://m.bunjang.co.kr/products/453791330",
-   "favorites": 7,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 382923401,
-   "title": "[새상품/무료배송] HUMTTO 험토 다이얼트레킹화 등산화 245 255",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:15:18Z",
-   "url": "https://m.bunjang.co.kr/products/382923401",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 442375570,
-   "title": "[새상품/무료배송] 험토 HUMTTO 다이얼 트레킹화 방수등산화 전사이즈",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:15:15Z",
-   "url": "https://m.bunjang.co.kr/products/442375570",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 369666699,
-   "title": "[새상품/무료배송] HUMTTO 험토 트레킹화 등산화 260",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:14:14Z",
-   "url": "https://m.bunjang.co.kr/products/369666699",
-   "favorites": 11,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 382157845,
-   "title": "[새상품/무료배송] HUMTTO 험토 트레킹화 등산화 전사이즈",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:09:42Z",
-   "url": "https://m.bunjang.co.kr/products/382157845",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 382181121,
-   "title": "[새상품/무료배송] HUMTTO 험토 트레킹화 등산화 전사이즈",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:09:37Z",
-   "url": "https://m.bunjang.co.kr/products/382181121",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463887827,
-   "title": "정품 코오롱스포츠 고어텍스 등산화 235mm 베이지",
-   "price": 42000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:08:19Z",
-   "url": "https://m.bunjang.co.kr/products/463887827",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 253428793,
-   "title": "[245] Acg 나이키 에어 마다 등산화 트레킹화 고어텍스 판매",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:00:40Z",
-   "url": "https://m.bunjang.co.kr/products/253428793",
-   "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 417045959,
-   "title": "K2 ALPINE LAB 고어텍스 등산화 270mm 사이즈",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T22:09:24Z",
-   "url": "https://m.bunjang.co.kr/products/417045959",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462050821,
-   "title": "[새상품/경량등산화] 오보즈 카타바틱 미드 B-DRY 미네랄 240",
-   "price": 81200,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T21:45:06Z",
-   "url": "https://m.bunjang.co.kr/products/462050821",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 457719354,
-   "title": "[새상품/경량등산화] 오보즈 카타바틱 미드 B-DRY 드리즐 245",
-   "price": 96100,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T21:43:46Z",
-   "url": "https://m.bunjang.co.kr/products/457719354",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465280523,
-   "title": "도봉산 수제 가죽 등산화 브라운 260~265",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:36:44Z",
-   "url": "https://m.bunjang.co.kr/products/465280523",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465244012,
-   "title": "마운티아 등산화 운동화 여성용 240 사이즈 새상품입니다",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T12:39:07Z",
-   "url": "https://m.bunjang.co.kr/products/465244012",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465163247,
-   "title": "잠발란 등산화  235",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T08:05:42Z",
-   "url": "https://m.bunjang.co.kr/products/465163247",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465163216,
-   "title": "(새상품) 아이더 블랙 운동화 등산화 240 사이즈",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T08:05:36Z",
-   "url": "https://m.bunjang.co.kr/products/465163216",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465157166,
-   "title": "노스페이스 트레킹(등산화)ㅡ230",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T07:44:39Z",
-   "url": "https://m.bunjang.co.kr/products/465157166",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465059177,
-   "title": "스카르파 고어텍스 등산화 브라운 39",
-   "price": 98000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:05:15Z",
-   "url": "https://m.bunjang.co.kr/products/465059177",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:38:44+09:00"
+ "collected_at": "2026-12-31T06:36:45+09:00"
 }

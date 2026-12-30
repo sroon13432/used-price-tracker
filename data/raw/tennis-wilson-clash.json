@@ -5,25 +5,25 @@
   "윌슨 클래시 100 테니스 라켓"
  ],
  "search_totals": {
-  "윌슨 클래시": 8,
+  "윌슨 클래시": 7,
   "윌슨 클래시 100 테니스 라켓": 2
  },
- "fetched": 10,
- "unique": 8,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 9,
+ "unique": 7,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 194000,
-  "mean": 202500,
-  "p25": 150250,
-  "p75": 255000,
+  "count": 5,
+  "median": 195000,
+  "mean": 211600,
+  "p25": 130000,
+  "p75": 300000,
   "min": 130000,
-  "max": 300000
+  "max": 300000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -60,24 +60,13 @@
    "condition": "중고"
   },
   {
-   "pid": 457031760,
-   "title": "[최저가] 윌슨 US오픈 클래시 테니스 라켓 265g (새생품!)",
-   "price": 157000,
-   "status": "SELLING",
-   "updated_at": "2026-12-04T12:02:55Z",
-   "url": "https://m.bunjang.co.kr/products/457031760",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 425124353,
    "title": "윌슨 클래시 라켓",
    "price": 195000,
    "status": "SELLING",
    "updated_at": "2026-08-23T11:31:23Z",
    "url": "https://m.bunjang.co.kr/products/425124353",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:14:43+09:00"
+ "collected_at": "2026-12-31T06:17:56+09:00"
 }

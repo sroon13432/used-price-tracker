@@ -4,19 +4,19 @@
   "페도라 유모차"
  ],
  "search_totals": {
-  "페도라 유모차": 33
+  "페도라 유모차": 34
  },
- "fetched": 33,
- "unique": 32,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 34,
+ "unique": 33,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 29,
  "stats": {
-  "count": 3,
-  "median": 60000,
-  "mean": 73333,
+  "count": 4,
+  "median": 80000,
+  "mean": 80000,
   "p25": 60000,
   "p75": 100000,
   "min": 60000,
@@ -24,6 +24,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465747364,
+   "title": "페도라 디럭스 유모차",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:03:58Z",
+   "url": "https://m.bunjang.co.kr/products/465747364",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 377986838,
    "title": "페도라 L4 디럭스 유모차",
@@ -58,5 +69,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:38:44+09:00"
+ "collected_at": "2026-12-31T06:36:45+09:00"
 }

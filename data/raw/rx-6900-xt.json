@@ -5,27 +5,38 @@
   "RX 6900 XT 16GB"
  ],
  "search_totals": {
-  "RX 6900 XT": 210,
+  "RX 6900 XT": 212,
   "RX 6900 XT 16GB": 1
  },
- "fetched": 109,
- "unique": 104,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 121,
+ "unique": 115,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 102,
+ "dropped": 112,
  "stats": {
-  "count": 2,
-  "median": 652500,
-  "mean": 652500,
-  "p25": 650000,
+  "count": 3,
+  "median": 650000,
+  "mean": 635000,
+  "p25": 600000,
   "p75": 655000,
-  "min": 650000,
+  "min": 600000,
   "max": 655000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465667541,
+   "title": "아수스 로그 스트릭스 lc rx6900xt 그래픽카드",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:47:00Z",
+   "url": "https://m.bunjang.co.kr/products/465667541",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458952907,
    "title": "ASUS TUF RX 6900 XT 16GB 그래픽카드",
@@ -44,10 +55,10 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T04:07:26Z",
    "url": "https://m.bunjang.co.kr/products/432821231",
-   "favorites": 29,
+   "favorites": 30,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:00:20+09:00"
+ "collected_at": "2026-12-31T06:03:50+09:00"
 }

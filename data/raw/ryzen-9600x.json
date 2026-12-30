@@ -5,23 +5,23 @@
   "라이젠 9600X"
  ],
  "search_totals": {
-  "9600X": 344,
-  "라이젠 9600X": 68
+  "9600X": 343,
+  "라이젠 9600X": 69
  },
- "fetched": 188,
- "unique": 146,
+ "fetched": 189,
+ "unique": 143,
  "kept": 23,
- "used_for_stats": 13,
- "excluded_new": 10,
+ "used_for_stats": 12,
+ "excluded_new": 11,
  "excluded_variant": 0,
- "dropped": 123,
+ "dropped": 120,
  "stats": {
-  "count": 13,
-  "count_before_iqr": 13,
+  "count": 12,
+  "count_before_iqr": 12,
   "median": 200000,
-  "mean": 210231,
-  "p25": 182000,
-  "p75": 240500,
+  "mean": 207333,
+  "p25": 171250,
+  "p75": 242500,
   "min": 148000,
   "max": 290000
  },
@@ -31,7 +31,7 @@
    "title": "AMD 라이젠 5 9600X CPU",
    "price": 190000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T10:19:57Z",
+   "updated_at": "2026-12-30T18:08:59Z",
    "url": "https://m.bunjang.co.kr/products/465498878",
    "favorites": 0,
    "tags": [],
@@ -40,11 +40,22 @@
   {
    "pid": 465486724,
    "title": "AMD 라이젠 5 9600X CPU",
-   "price": 174000,
+   "price": 165000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T09:37:21Z",
+   "updated_at": "2026-12-30T12:02:37Z",
    "url": "https://m.bunjang.co.kr/products/465486724",
-   "favorites": 0,
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462180293,
+   "title": "AMD 라이젠 5 9600X CPU",
+   "price": 165000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:38:28Z",
+   "url": "https://m.bunjang.co.kr/products/462180293",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -53,9 +64,31 @@
    "title": "AMD 라이젠 7 9700x (9600x 5800x3d 7800x3d 7500x3d)",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T01:13:38Z",
+   "updated_at": "2026-12-30T01:21:59Z",
    "url": "https://m.bunjang.co.kr/products/464719148",
-   "favorites": 7,
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456864569,
+   "title": "라이젠 9600X + Maxsun B850itx ice 세트",
+   "price": 290000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:58:12Z",
+   "url": "https://m.bunjang.co.kr/products/456864569",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 128491206,
+   "title": "AMD 라이젠 5 6세대 9600X CPU",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T23:39:44Z",
+   "url": "https://m.bunjang.co.kr/products/128491206",
+   "favorites": 30,
    "tags": [],
    "condition": "중고"
   },
@@ -86,17 +119,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 462180293,
-   "title": "AMD 라이젠 5 9600X CPU",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T06:16:57Z",
-   "url": "https://m.bunjang.co.kr/products/462180293",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 446990510,
    "title": "(미개봉)(CPU) 라이젠 9600X 팝니다. [내장그래픽탑재]",
    "price": 220000,
@@ -108,28 +130,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 456864569,
-   "title": "라이젠 9600X + Maxsun B850itx ice 세트",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T03:12:46Z",
-   "url": "https://m.bunjang.co.kr/products/456864569",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 128491206,
-   "title": "AMD 라이젠 5 6세대 9600X CPU",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T23:53:53Z",
-   "url": "https://m.bunjang.co.kr/products/128491206",
-   "favorites": 30,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 458623656,
@@ -165,7 +165,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-25T08:59:05Z",
    "url": "https://m.bunjang.co.kr/products/452119897",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "AS/보증"
    ],
@@ -178,7 +178,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-18T14:39:33Z",
    "url": "https://m.bunjang.co.kr/products/450372914",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -284,14 +284,16 @@
   },
   {
    "pid": 399513624,
-   "title": "AMD 라이젠5 9600X CPU",
-   "price": 231000,
+   "title": "[미개봉] AMD 라이젠5 9600X CPU (트레이)",
+   "price": 215000,
    "status": "SELLING",
    "updated_at": "2026-04-04T18:04:03Z",
    "url": "https://m.bunjang.co.kr/products/399513624",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 396325094,
@@ -305,5 +307,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:45:37+09:00"
+ "collected_at": "2026-12-31T05:49:44+09:00"
 }

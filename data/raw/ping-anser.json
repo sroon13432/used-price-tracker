@@ -5,27 +5,38 @@
   "핑 앤서 퍼터"
  ],
  "search_totals": {
-  "핑 앤서": 208,
+  "핑 앤서": 209,
   "핑 앤서 퍼터": 145
  },
  "fetched": 240,
  "unique": 143,
- "kept": 104,
- "used_for_stats": 104,
+ "kept": 105,
+ "used_for_stats": 105,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 39,
+ "dropped": 38,
  "stats": {
-  "count": 100,
-  "count_before_iqr": 104,
+  "count": 101,
+  "count_before_iqr": 105,
   "median": 95000,
-  "mean": 120353,
+  "mean": 119990,
   "p25": 70000,
-  "p75": 163750,
+  "p75": 162500,
   "min": 60000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 465915787,
+   "title": "핑 앤서 PING ANSER 8번 아이언경량스틸",
+   "price": 83700,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T17:48:19Z",
+   "url": "https://m.bunjang.co.kr/products/465915787",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465625284,
    "title": "핑 PING 앤서 ANSER 포지드 9번 아이언경량스틸 R",
@@ -1171,5 +1182,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:29:07+09:00"
+ "collected_at": "2026-12-31T06:32:02+09:00"
 }

@@ -6,26 +6,48 @@
  ],
  "search_totals": {
   "보쉬 함마": 132,
-  "보쉬 함마드릴": 129
+  "보쉬 함마드릴": 178
  },
  "fetched": 240,
- "unique": 122,
- "kept": 92,
- "used_for_stats": 91,
+ "unique": 157,
+ "kept": 91,
+ "used_for_stats": 90,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 30,
+ "dropped": 66,
  "stats": {
-  "count": 91,
-  "count_before_iqr": 91,
-  "median": 170000,
-  "mean": 164890,
+  "count": 90,
+  "count_before_iqr": 90,
+  "median": 165000,
+  "mean": 164722,
   "p25": 100000,
-  "p75": 200000,
+  "p75": 202500,
   "min": 40000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 459354660,
+   "title": "HILTI, 보쉬 함마드릴 비트",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:50:03Z",
+   "url": "https://m.bunjang.co.kr/products/459354660",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443510802,
+   "title": "보쉬함마드릴 1개남음",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:34:52Z",
+   "url": "https://m.bunjang.co.kr/products/443510802",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 437382270,
    "title": "보쉬 충전 로타리 함마드릴 GBH 36LI 몸체가격",
@@ -89,17 +111,6 @@
    "updated_at": "2026-12-28T04:15:38Z",
    "url": "https://m.bunjang.co.kr/products/462160042",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459354660,
-   "title": "HILTI, 보쉬 함마드릴 비트",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T16:23:52Z",
-   "url": "https://m.bunjang.co.kr/products/459354660",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -192,17 +203,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 443510802,
-   "title": "보쉬함마드릴 1개남음",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T01:26:32Z",
-   "url": "https://m.bunjang.co.kr/products/443510802",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 432558821,
@@ -1052,17 +1052,6 @@
    "condition": "중고"
   },
   {
-   "pid": 330153096,
-   "title": "보쉬 gbh5-38x 파괴 함마드릴 뿌레까",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-02-03T23:24:12Z",
-   "url": "https://m.bunjang.co.kr/products/330153096",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 378297265,
    "title": "보쉬 전동 함마드릴과 임펙 드라이버 세트",
    "price": 300000,
@@ -1085,5 +1074,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:38:44+09:00"
+ "collected_at": "2026-12-31T06:36:45+09:00"
 }

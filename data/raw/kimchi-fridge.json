@@ -4,26 +4,380 @@
   "김치냉장고"
  ],
  "search_totals": {
-  "김치냉장고": 339
+  "김치냉장고": 340
  },
- "fetched": 107,
- "unique": 103,
- "kept": 82,
- "used_for_stats": 79,
- "excluded_new": 3,
+ "fetched": 120,
+ "unique": 117,
+ "kept": 94,
+ "used_for_stats": 90,
+ "excluded_new": 4,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 23,
  "stats": {
-  "count": 79,
-  "count_before_iqr": 79,
+  "count": 89,
+  "count_before_iqr": 90,
   "median": 350000,
-  "mean": 420443,
-  "p25": 190000,
+  "mean": 445112,
+  "p25": 200000,
   "p75": 650000,
   "min": 130000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 465866322,
+   "title": "미닉스 더 시프트 슬림형 미니 39L 뚜껑 형 김치냉장고, 그레이지, MNKR-100G",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:26:19Z",
+   "url": "https://m.bunjang.co.kr/products/465866322",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444171261,
+   "title": "큐밍 더리얼 53L 김치냉장고(새제품)입니다.",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:23:16Z",
+   "url": "https://m.bunjang.co.kr/products/444171261",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465798981,
+   "title": "43) 중고김치냉장고 뚜껑식 2도어 221L",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:47:14Z",
+   "url": "https://m.bunjang.co.kr/products/465798981",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465777659,
+   "title": "(55) 중고김치냉장고 1도어",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:38:51Z",
+   "url": "https://m.bunjang.co.kr/products/465777659",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465775309,
+   "title": "44) 중고김치냉장고 2도어 174L",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:31:41Z",
+   "url": "https://m.bunjang.co.kr/products/465775309",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465767365,
+   "title": "(48) 중고김치냉장고 스탠드형 4도어 468L",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:08:24Z",
+   "url": "https://m.bunjang.co.kr/products/465767365",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465757775,
+   "title": "(43) 중고김치냉장고 뚜껑식 2도어 221L",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:37:44Z",
+   "url": "https://m.bunjang.co.kr/products/465757775",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465753111,
+   "title": "42) 중고김치냉장고 뚜껑식 2도어 138L",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:22:41Z",
+   "url": "https://m.bunjang.co.kr/products/465753111",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463173717,
+   "title": "LG 디오스 김치톡톡 김치냉장고 스탠드형 r-d334pmss 판매합니다.",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:07:50Z",
+   "url": "https://m.bunjang.co.kr/products/463173717",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465748318,
+   "title": "55) 중고김치냉장고 1도어",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:07:02Z",
+   "url": "https://m.bunjang.co.kr/products/465748318",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465745951,
+   "title": "(45) 중고김치냉장고 투도어 219L",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:59:47Z",
+   "url": "https://m.bunjang.co.kr/products/465745951",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465743474,
+   "title": "45) 중고김치냉장고 투도어 219L",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:52:02Z",
+   "url": "https://m.bunjang.co.kr/products/465743474",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465739249,
+   "title": "47) 중고김치냉장고 스탠드형 3도어 327L",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:37:33Z",
+   "url": "https://m.bunjang.co.kr/products/465739249",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465736896,
+   "title": "(42) 중고김치냉장고 뚜껑식 2도어 138L",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:30:07Z",
+   "url": "https://m.bunjang.co.kr/products/465736896",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465732454,
+   "title": "(44) 중고김치냉장고 2도어 174L",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:15:45Z",
+   "url": "https://m.bunjang.co.kr/products/465732454",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465721992,
+   "title": "46) 중고김치냉장고 투도어 202L",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:39:40Z",
+   "url": "https://m.bunjang.co.kr/products/465721992",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465719712,
+   "title": "(46) 중고김치냉장고 투도어 202L",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:31:41Z",
+   "url": "https://m.bunjang.co.kr/products/465719712",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456212167,
+   "title": "엘지 327리터 김치냉장고(배송비별도)",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:55:00Z",
+   "url": "https://m.bunjang.co.kr/products/456212167",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465700737,
+   "title": "(47) 중고김치냉장고 스탠드형 3도어 327L",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:21:47Z",
+   "url": "https://m.bunjang.co.kr/products/465700737",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463449334,
+   "title": "김치냉장고 겸 냉동고 102리터 무료배송",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:20:47Z",
+   "url": "https://m.bunjang.co.kr/products/463449334",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465696838,
+   "title": "(53) 중고 김치냉장고 스탠드형 3도어 330L",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:06:38Z",
+   "url": "https://m.bunjang.co.kr/products/465696838",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444808635,
+   "title": "(상태S급)삼성 비스포크 AI 김치냉장고",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:06:18Z",
+   "url": "https://m.bunjang.co.kr/products/444808635",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 415489052,
+   "title": "딤채 뚜껑형 김치냉장고 221L 수원역근거리배송포함",
+   "price": 570000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:58:24Z",
+   "url": "https://m.bunjang.co.kr/products/415489052",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 203002589,
+   "title": "LG 3단 서랍형 김치냉장고 140리터",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:38:04Z",
+   "url": "https://m.bunjang.co.kr/products/203002589",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 201151094,
+   "title": "LG 김장독 2단 서랍식 김치냉장고 91리터",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:38:01Z",
+   "url": "https://m.bunjang.co.kr/products/201151094",
+   "favorites": 21,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465673981,
+   "title": "(49) 중고김치냉장고 스탠드형 3도어 327L",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:36:26Z",
+   "url": "https://m.bunjang.co.kr/products/465673981",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465672173,
+   "title": "48) 중고김치냉장고 스탠드형 4도어 468L",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:28:53Z",
+   "url": "https://m.bunjang.co.kr/products/465672173",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465663014,
+   "title": "(54) 중고김치냉장고 1도어",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:51:01Z",
+   "url": "https://m.bunjang.co.kr/products/465663014",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465654789,
+   "title": "49) 중고김치냉장고 스탠드형 3도어 327L",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:13:52Z",
+   "url": "https://m.bunjang.co.kr/products/465654789",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 189260466,
+   "title": "냉장고 세탁기 김치냉장고 에어컨 티비 다양",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T23:07:31Z",
+   "url": "https://m.bunjang.co.kr/products/189260466",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464756445,
+   "title": "위니아 딤채 스탠드형 김치냉장고 쁘띠 100L",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T22:51:13Z",
+   "url": "https://m.bunjang.co.kr/products/464756445",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401695220,
+   "title": "LG김치냉장고2단서랍91L",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T22:46:37Z",
+   "url": "https://m.bunjang.co.kr/products/401695220",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463952820,
    "title": "LG DIOS 4도어 김치냉장고",
@@ -36,199 +390,12 @@
    "condition": "중고"
   },
   {
-   "pid": 465493162,
-   "title": "43) 중고김치냉장고 뚜껑식 2도어 221L",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:59:28Z",
-   "url": "https://m.bunjang.co.kr/products/465493162",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465472627,
-   "title": "(55) 중고김치냉장고 1도어",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:50:27Z",
-   "url": "https://m.bunjang.co.kr/products/465472627",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465470355,
-   "title": "44) 중고김치냉장고 2도어 174L",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:42:54Z",
-   "url": "https://m.bunjang.co.kr/products/465470355",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465463574,
-   "title": "(48) 중고김치냉장고 스탠드형 4도어 468L",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:20:38Z",
-   "url": "https://m.bunjang.co.kr/products/465463574",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465453380,
-   "title": "(43) 중고김치냉장고 뚜껑식 2도어 221L",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:49:43Z",
-   "url": "https://m.bunjang.co.kr/products/465453380",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465448831,
-   "title": "42) 중고김치냉장고 뚜껑식 2도어 138L",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:34:26Z",
-   "url": "https://m.bunjang.co.kr/products/465448831",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465444304,
-   "title": "55) 중고김치냉장고 1도어",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:18:51Z",
-   "url": "https://m.bunjang.co.kr/products/465444304",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465441988,
-   "title": "(45) 중고김치냉장고 투도어 219L",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:11:18Z",
-   "url": "https://m.bunjang.co.kr/products/465441988",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465439709,
-   "title": "45) 중고김치냉장고 투도어 219L",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:04:00Z",
-   "url": "https://m.bunjang.co.kr/products/465439709",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465434669,
-   "title": "47) 중고김치냉장고 스탠드형 3도어 327L",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T06:48:06Z",
-   "url": "https://m.bunjang.co.kr/products/465434669",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465432278,
-   "title": "(42) 중고김치냉장고 뚜껑식 2도어 138L",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T06:40:04Z",
-   "url": "https://m.bunjang.co.kr/products/465432278",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465427896,
-   "title": "(44) 중고김치냉장고 2도어 174L",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T06:24:58Z",
-   "url": "https://m.bunjang.co.kr/products/465427896",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465417311,
-   "title": "46) 중고김치냉장고 투도어 202L",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T05:48:02Z",
-   "url": "https://m.bunjang.co.kr/products/465417311",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465415041,
-   "title": "(46) 중고김치냉장고 투도어 202L",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T05:40:16Z",
-   "url": "https://m.bunjang.co.kr/products/465415041",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 226525011,
-   "title": "LG김치냉장고2단서랍91L",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:38:54Z",
-   "url": "https://m.bunjang.co.kr/products/226525011",
-   "favorites": 34,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465395004,
-   "title": "(47) 중고김치냉장고 스탠드형 3도어 327L",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:30:47Z",
-   "url": "https://m.bunjang.co.kr/products/465395004",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465394859,
    "title": "중고2025 엘지 1도어 냉동고&김치냉장고 한가지선택만가능",
    "price": 700000,
    "status": "SELLING",
    "updated_at": "2026-12-29T04:30:09Z",
    "url": "https://m.bunjang.co.kr/products/465394859",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465391190,
-   "title": "(53) 중고 김치냉장고 스탠드형 3도어 330L",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:15:43Z",
-   "url": "https://m.bunjang.co.kr/products/465391190",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -245,78 +412,12 @@
    "condition": "중고"
   },
   {
-   "pid": 465363638,
-   "title": "(49) 중고김치냉장고 스탠드형 3도어 327L",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:44:39Z",
-   "url": "https://m.bunjang.co.kr/products/465363638",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463173717,
-   "title": "LG 디오스 김치톡톡 김치냉장고 스탠드형 r-d334pmss 판매합니다.",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:41:27Z",
-   "url": "https://m.bunjang.co.kr/products/463173717",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463449334,
-   "title": "김치냉장고 겸 냉동고 102리터 무료배송",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:38:04Z",
-   "url": "https://m.bunjang.co.kr/products/463449334",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465361572,
-   "title": "48) 중고김치냉장고 스탠드형 4도어 468L",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:37:31Z",
-   "url": "https://m.bunjang.co.kr/products/465361572",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465352218,
-   "title": "(54) 중고김치냉장고 1도어",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:59:28Z",
-   "url": "https://m.bunjang.co.kr/products/465352218",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465351308,
    "title": "거의새거 LG 오브제 김치냉장고 갖다드려요",
    "price": 1200000,
    "status": "SELLING",
    "updated_at": "2026-12-29T01:55:34Z",
    "url": "https://m.bunjang.co.kr/products/465351308",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465344111,
-   "title": "49) 중고김치냉장고 스탠드형 3도어 327L",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:22:06Z",
-   "url": "https://m.bunjang.co.kr/products/465344111",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -344,74 +445,6 @@
    "condition": "중고"
   },
   {
-   "pid": 427622743,
-   "title": "RQ33C74C3S1 삼성김치냉장고 BESPOKE 김치플러스 3도어 키친핏 냉장고 313L",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T22:51:00Z",
-   "url": "https://m.bunjang.co.kr/products/427622743",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 395047105,
-   "title": "LG2단서랍김치냉장고91L",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T22:03:40Z",
-   "url": "https://m.bunjang.co.kr/products/395047105",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 330614581,
-   "title": "LG김치냉장고90L연두색",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T22:03:29Z",
-   "url": "https://m.bunjang.co.kr/products/330614581",
-   "favorites": 28,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464756445,
-   "title": "위니아 딤채 스탠드형 김치냉장고 쁘띠 100L",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T21:47:19Z",
-   "url": "https://m.bunjang.co.kr/products/464756445",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444171261,
-   "title": "큐밍 더리얼 53L 김치냉장고(새제품)입니다.",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:26:36Z",
-   "url": "https://m.bunjang.co.kr/products/444171261",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 464762035,
-   "title": "삼성 김치냉장고 221L 뚜껑형 에너지효율 1등급 판매",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T12:13:18Z",
-   "url": "https://m.bunjang.co.kr/products/464762035",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463591892,
    "title": "삼성 비스포크 김치냉장고 팝니다 (배달가능)",
    "price": 750000,
@@ -430,6 +463,17 @@
    "updated_at": "2026-12-28T06:14:49Z",
    "url": "https://m.bunjang.co.kr/products/465132173",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431063237,
+   "title": "딤채 김치냉장고 상태 A++",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T05:59:28Z",
+   "url": "https://m.bunjang.co.kr/products/431063237",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -495,7 +539,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T02:24:26Z",
    "url": "https://m.bunjang.co.kr/products/458613492",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -506,17 +550,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T02:24:08Z",
    "url": "https://m.bunjang.co.kr/products/460688211",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444808635,
-   "title": "(상태S급)삼성 비스포크 AI 김치냉장고",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T03:09:50Z",
-   "url": "https://m.bunjang.co.kr/products/444808635",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -643,17 +676,6 @@
    "condition": "중고"
   },
   {
-   "pid": 456212167,
-   "title": "엘지 327리터 김치냉장고(배송비별도)",
-   "price": 1000000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T05:57:46Z",
-   "url": "https://m.bunjang.co.kr/products/456212167",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461843979,
    "title": "LG 디오스 뚜껑형 김치냉장고 냉동전환",
    "price": 150000,
@@ -702,11 +724,11 @@
   {
    "pid": 453472534,
    "title": "미니김치냉장고",
-   "price": 600000,
+   "price": 550000,
    "status": "SELLING",
    "updated_at": "2026-12-15T04:26:36Z",
    "url": "https://m.bunjang.co.kr/products/453472534",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -785,6 +807,17 @@
    "status": "SELLING",
    "updated_at": "2026-11-29T13:52:22Z",
    "url": "https://m.bunjang.co.kr/products/455330294",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431533008,
+   "title": "김치냉장고",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-11-21T21:52:52Z",
+   "url": "https://m.bunjang.co.kr/products/431533008",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -878,6 +911,17 @@
    "condition": "중고"
   },
   {
+   "pid": 439281152,
+   "title": "361 LG 565리터 김치톡톡 양문형 스탠드형 김치냉장고 4도어 상태최상 찍힘없음 매직스페이스",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-10-27T09:54:36Z",
+   "url": "https://m.bunjang.co.kr/products/439281152",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 441553938,
    "title": "삼성 김치플러스 뚜껑형 김치냉장고 RP22A3111Z",
    "price": 430000,
@@ -900,6 +944,17 @@
    "condition": "중고"
   },
   {
+   "pid": 440433024,
+   "title": "무료배송설치 삼성 4도어 855L 냉장고 2018,6제조 김치냉장기능있음",
+   "price": 440000,
+   "status": "SELLING",
+   "updated_at": "2026-10-15T23:47:13Z",
+   "url": "https://m.bunjang.co.kr/products/440433024",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 439281785,
    "title": "625 딤채 412리터 중고김치냉장고 스탠드형 메탈",
    "price": 720000,
@@ -907,6 +962,28 @@
    "updated_at": "2026-10-11T13:07:19Z",
    "url": "https://m.bunjang.co.kr/products/439281785",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439281448,
+   "title": "620 딤채 467리터 4룸 양문형 중고김치냉장고 스탠드형 청정입체탈취 스마트쿨링",
+   "price": 980000,
+   "status": "SELLING",
+   "updated_at": "2026-10-11T13:06:20Z",
+   "url": "https://m.bunjang.co.kr/products/439281448",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 439280848,
+   "title": "359 LG DIOS 327리터 중고김치냉장고 스탠드형 메탈 상태깨끗 효율1등급",
+   "price": 620000,
+   "status": "SELLING",
+   "updated_at": "2026-10-11T13:04:18Z",
+   "url": "https://m.bunjang.co.kr/products/439280848",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -922,6 +999,17 @@
    "condition": "중고"
   },
   {
+   "pid": 171301806,
+   "title": "전국배송#삼성 지펠 아삭아삭 뚜껑 김치냉장고!!!",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-10-01T23:10:15Z",
+   "url": "https://m.bunjang.co.kr/products/171301806",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 340229215,
    "title": "LG 디오스 김치냉장고",
    "price": 200000,
@@ -931,7 +1019,53 @@
    "favorites": 10,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 435933383,
+   "title": "스탠드김치 냉장고 미사용진열",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-09-30T04:22:10Z",
+   "url": "https://m.bunjang.co.kr/products/435933383",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 433817464,
+   "title": "삼성 김치냉장고 RQ48T940101",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-09-22T02:41:06Z",
+   "url": "https://m.bunjang.co.kr/products/433817464",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433765206,
+   "title": "삼성김치냉장고",
+   "price": 1000000,
+   "status": "SELLING",
+   "updated_at": "2026-09-21T19:41:31Z",
+   "url": "https://m.bunjang.co.kr/products/433765206",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433649667,
+   "title": "딤채 김치냉장고 라이트그린",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-09-21T09:51:01Z",
+   "url": "https://m.bunjang.co.kr/products/433649667",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:29:07+09:00"
+ "collected_at": "2026-12-31T06:27:20+09:00"
 }

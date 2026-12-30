@@ -10,30 +10,599 @@
  },
  "fetched": 240,
  "unique": 118,
- "kept": 66,
- "used_for_stats": 60,
- "excluded_new": 6,
+ "kept": 62,
+ "used_for_stats": 59,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 52,
+ "dropped": 56,
  "stats": {
-  "count": 56,
-  "count_before_iqr": 60,
-  "median": 960000,
-  "mean": 989786,
-  "p25": 742500,
-  "p75": 1197500,
-  "min": 490000,
+  "count": 59,
+  "count_before_iqr": 59,
+  "median": 900000,
+  "mean": 980575,
+  "p25": 710000,
+  "p75": 1190000,
+  "min": 530000,
   "max": 1810000
  },
  "listings": [
   {
-   "pid": 330048147,
-   "title": "보테가베네타 패디드 테크 카세트백 썬더(그레이) 신동품",
-   "price": 1650000,
+   "pid": 455700917,
+   "title": "보테가 베네타 맨즈 카세트백",
+   "price": 990000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T20:12:56Z",
-   "url": "https://m.bunjang.co.kr/products/330048147",
+   "updated_at": "2026-12-30T20:37:54Z",
+   "url": "https://m.bunjang.co.kr/products/455700917",
    "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463675282,
+   "title": "보테가베네타 카세트백",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T18:49:00Z",
+   "url": "https://m.bunjang.co.kr/products/463675282",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461565261,
+   "title": "[정품] 보테가베네타 어반 레더 카세트백",
+   "price": 1580000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T18:21:32Z",
+   "url": "https://m.bunjang.co.kr/products/461565261",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447709575,
+   "title": "[정품] 보테가베네타 카세트백 블랙",
+   "price": 1380000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T18:21:17Z",
+   "url": "https://m.bunjang.co.kr/products/447709575",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 365182706,
+   "title": "보테가 베네타 체인 카세트백",
+   "price": 790000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T15:05:56Z",
+   "url": "https://m.bunjang.co.kr/products/365182706",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424004760,
+   "title": "[급처] 보테가베네타 카세트백 베이지",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:56:58Z",
+   "url": "https://m.bunjang.co.kr/products/424004760",
+   "favorites": 13,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 323580748,
+   "title": "보테가베네타 테크 카세트백",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:41:47Z",
+   "url": "https://m.bunjang.co.kr/products/323580748",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 286862656,
+   "title": "보테가베네타 카세트백미니",
+   "price": 530000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:20:13Z",
+   "url": "https://m.bunjang.co.kr/products/286862656",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381577640,
+   "title": "보테가 베네타 패딩 패디드 테크 카세트백 블랙",
+   "price": 970000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:00:18Z",
+   "url": "https://m.bunjang.co.kr/products/381577640",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 395395547,
+   "title": "보테가베네타 인트레치아토 캔디 패딩 카세트백",
+   "price": 790000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:44:05Z",
+   "url": "https://m.bunjang.co.kr/products/395395547",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463908731,
+   "title": "보테가베네타 카세트 백 블랙",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:31:09Z",
+   "url": "https://m.bunjang.co.kr/products/463908731",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461737376,
+   "title": "보테가 베네타 스몰 레더 카세트백",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:31:55Z",
+   "url": "https://m.bunjang.co.kr/products/461737376",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 354163904,
+   "title": "보테가베네타 블랙 카프스킨 빈티지레더 캔디 카세트백",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:53:03Z",
+   "url": "https://m.bunjang.co.kr/products/354163904",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465803171,
+   "title": "보테가 베네타 패딩 테크 카세트백 블랙",
+   "price": 1802000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:00:23Z",
+   "url": "https://m.bunjang.co.kr/products/465803171",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 343217593,
+   "title": "보테가베네타 신형 카세트백 애시드 키위 상태A급",
+   "price": 710000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:39:14Z",
+   "url": "https://m.bunjang.co.kr/products/343217593",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424595149,
+   "title": "보테가 베네타 카세트백 그린",
+   "price": 1250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:10:38Z",
+   "url": "https://m.bunjang.co.kr/products/424595149",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 418338848,
+   "title": "보테가베네타 패디드 테크 미니 카세트 벨트백",
+   "price": 680000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:10:29Z",
+   "url": "https://m.bunjang.co.kr/products/418338848",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425424203,
+   "title": "보테가 카세트 벨트백",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:10:22Z",
+   "url": "https://m.bunjang.co.kr/products/425424203",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 414954948,
+   "title": "[디어] 보테가베네타 패디드 체인 카세트백 631421",
+   "price": 1600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:49:30Z",
+   "url": "https://m.bunjang.co.kr/products/414954948",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443931428,
+   "title": "보테가 베네타 데님 카세트백",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:48:40Z",
+   "url": "https://m.bunjang.co.kr/products/443931428",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425770876,
+   "title": "보테가베네타 스몰 그린 카세트백",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:46:10Z",
+   "url": "https://m.bunjang.co.kr/products/425770876",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 444818088,
+   "title": "보테가베네타 카세트백 미니 블랙",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:04:04Z",
+   "url": "https://m.bunjang.co.kr/products/444818088",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424185035,
+   "title": "보테가베네타 카세트백",
+   "price": 860000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:35:58Z",
+   "url": "https://m.bunjang.co.kr/products/424185035",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433762213,
+   "title": "(새상품급)보테가 카세트백 패러킷",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:35:53Z",
+   "url": "https://m.bunjang.co.kr/products/433762213",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 462054445,
+   "title": "보테가베네타 브릭 카세트백",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:35:46Z",
+   "url": "https://m.bunjang.co.kr/products/462054445",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433762405,
+   "title": "보테가베네타 카세트백 위스테리아. 라벤더",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:35:35Z",
+   "url": "https://m.bunjang.co.kr/products/433762405",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 243553875,
+   "title": "보테가베네타 카세트백 미니 에시드키위",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:17:39Z",
+   "url": "https://m.bunjang.co.kr/products/243553875",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462921344,
+   "title": "보테가 베네타 카세트백 블랙",
+   "price": 531910,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:03:45Z",
+   "url": "https://m.bunjang.co.kr/products/462921344",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458808514,
+   "title": "보테가베네타 카세트 버킷백 블랙",
+   "price": 620000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:47:30Z",
+   "url": "https://m.bunjang.co.kr/products/458808514",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 422186037,
+   "title": "보테가베네타 카세트백 블랙 스몰",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:45:20Z",
+   "url": "https://m.bunjang.co.kr/products/422186037",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460958133,
+   "title": "보테가베네타 그린 레더 카세트 버킷백",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:40:00Z",
+   "url": "https://m.bunjang.co.kr/products/460958133",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465721086,
+   "title": "보테가베네타 카세트 버킷백",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:36:27Z",
+   "url": "https://m.bunjang.co.kr/products/465721086",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457975902,
+   "title": "보테가 베네타 미니 레더 카세트백 포리지",
+   "price": 740000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:19:43Z",
+   "url": "https://m.bunjang.co.kr/products/457975902",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 432771872,
+   "title": "보테가베네타 스트레치 카세트백",
+   "price": 860000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:14:53Z",
+   "url": "https://m.bunjang.co.kr/products/432771872",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446846600,
+   "title": "보테가베네타 카세트백 화이트",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:01:54Z",
+   "url": "https://m.bunjang.co.kr/products/446846600",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460087415,
+   "title": "보테가베네타 패디드 카세트백 챠콜(폰단테)",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:36:13Z",
+   "url": "https://m.bunjang.co.kr/products/460087415",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463956948,
+   "title": "보테가베네타 카세트백 블랙",
+   "price": 1050000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:16:17Z",
+   "url": "https://m.bunjang.co.kr/products/463956948",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448649056,
+   "title": "보테가베네타 패딩 카세트백 퍼플",
+   "price": 640000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:03:52Z",
+   "url": "https://m.bunjang.co.kr/products/448649056",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458206844,
+   "title": "[S급/당일배송] 보테가베네타 카세트백 베이지",
+   "price": 850000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:50:00Z",
+   "url": "https://m.bunjang.co.kr/products/458206844",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443972493,
+   "title": "보테가 베네타 스웨이드 카세트 백",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:46:31Z",
+   "url": "https://m.bunjang.co.kr/products/443972493",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431600596,
+   "title": "보테가베네타 인트레치아토 카세트백",
+   "price": 950000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:34:59Z",
+   "url": "https://m.bunjang.co.kr/products/431600596",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 258245331,
+   "title": "[OS]보테가 카세트백 패딩 미니",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:25:05Z",
+   "url": "https://m.bunjang.co.kr/products/258245331",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 240139097,
+   "title": "[OS]보테가 패딩 카세트백 미니",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:24:06Z",
+   "url": "https://m.bunjang.co.kr/products/240139097",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451594753,
+   "title": "보테가베네타 레더 카세트 버킷백 스몰",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:41:56Z",
+   "url": "https://m.bunjang.co.kr/products/451594753",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441539012,
+   "title": "보테가베네타 카세트백",
+   "price": 1450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:35:01Z",
+   "url": "https://m.bunjang.co.kr/products/441539012",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461558956,
+   "title": "[정품/영수증O] 보테가베네타 캔디 카세트백 리본 핑크",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:11:12Z",
+   "url": "https://m.bunjang.co.kr/products/461558956",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 371762936,
+   "title": "보테가베네타 미니 카세트백 아몬드",
+   "price": 900000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:37:34Z",
+   "url": "https://m.bunjang.co.kr/products/371762936",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417210477,
+   "title": "새제품)보테가베네타 카세트 미니 블랙",
+   "price": 1190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:28:46Z",
+   "url": "https://m.bunjang.co.kr/products/417210477",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 433953137,
+   "title": "보테가 베네타 카세트백",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:16:28Z",
+   "url": "https://m.bunjang.co.kr/products/433953137",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 441947571,
+   "title": "[ 새상품급 / 풀구성 ] 정품 보테가베네타 패디드 테크 미니 카세트 벨트백",
+   "price": 743000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:15:02Z",
+   "url": "https://m.bunjang.co.kr/products/441947571",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 318949196,
+   "title": "보테가베네타 패디드 카세트백",
+   "price": 1810000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T23:18:00Z",
+   "url": "https://m.bunjang.co.kr/products/318949196",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 377716148,
+   "title": "보테가 베네타 카세트 미니 버킷백",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T21:18:29Z",
+   "url": "https://m.bunjang.co.kr/products/377716148",
+   "favorites": 37,
    "tags": [],
    "condition": "중고"
   },
@@ -44,99 +613,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T17:37:03Z",
    "url": "https://m.bunjang.co.kr/products/465617478",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463675282,
-   "title": "보테가베네타 카세트백",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T17:15:06Z",
-   "url": "https://m.bunjang.co.kr/products/463675282",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446294304,
-   "title": "보테가베네타 스몰 레더 카세트 버킷백 블랙",
-   "price": 810000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T17:07:30Z",
-   "url": "https://m.bunjang.co.kr/products/446294304",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461737376,
-   "title": "보테가 베네타 스몰 레더 카세트백",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T16:25:04Z",
-   "url": "https://m.bunjang.co.kr/products/461737376",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458518478,
-   "title": "보테가베네타 카세트버킷백 (포리지) 새상품급",
-   "price": 760000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T16:01:19Z",
-   "url": "https://m.bunjang.co.kr/products/458518478",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 410327478,
-   "title": "보테가베네타 카세트백 핑크 풀세트",
-   "price": 490000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:57:39Z",
-   "url": "https://m.bunjang.co.kr/products/410327478",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 264120689,
-   "title": "보테가베네타 카세트 벨트백 미니 새상품",
-   "price": 1850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:47:31Z",
-   "url": "https://m.bunjang.co.kr/products/264120689",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463908731,
-   "title": "보테가베네타 카세트 백 블랙",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:31:30Z",
-   "url": "https://m.bunjang.co.kr/products/463908731",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444443405,
-   "title": "보테가베네타 카세트백",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:30:53Z",
-   "url": "https://m.bunjang.co.kr/products/444443405",
-   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -152,70 +629,13 @@
    "condition": "중고"
   },
   {
-   "pid": 323580748,
-   "title": "보테가베네타 테크 카세트백",
-   "price": 1100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:09:13Z",
-   "url": "https://m.bunjang.co.kr/products/323580748",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 381577640,
-   "title": "보테가 베네타 패딩 패디드 테크 카세트백 블랙",
-   "price": 970000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T13:45:01Z",
-   "url": "https://m.bunjang.co.kr/products/381577640",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465559360,
    "title": "보테가베네타 카세트백 다크그린 가방 패딩 테크",
    "price": 850000,
    "status": "SELLING",
    "updated_at": "2026-12-29T13:16:39Z",
    "url": "https://m.bunjang.co.kr/products/465559360",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 361855616,
-   "title": "보테가베네타 카세트백 블랙 유광",
-   "price": 2050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T13:10:02Z",
-   "url": "https://m.bunjang.co.kr/products/361855616",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464681479,
-   "title": "정품 보테가베네타 카세트백 라이트블루 급처",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:42:25Z",
-   "url": "https://m.bunjang.co.kr/products/464681479",
    "favorites": 1,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 463956948,
-   "title": "보테가베네타 카세트백 블랙",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:00:14Z",
-   "url": "https://m.bunjang.co.kr/products/463956948",
-   "favorites": 14,
    "tags": [],
    "condition": "중고"
   },
@@ -229,98 +649,6 @@
    "favorites": 11,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 361332041,
-   "title": "새상품) 보테가베네타 패디드 카세트백 폰단트",
-   "price": 1970000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:50:36Z",
-   "url": "https://m.bunjang.co.kr/products/361332041",
-   "favorites": 23,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 318949196,
-   "title": "보테가베네타 패디드 카세트백",
-   "price": 1810000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:38:04Z",
-   "url": "https://m.bunjang.co.kr/products/318949196",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414531220,
-   "title": "보테가베네타 패디드 카세트백",
-   "price": 1400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:30:56Z",
-   "url": "https://m.bunjang.co.kr/products/414531220",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 257259105,
-   "title": "보테가베네타 미니 카세트백 화이트",
-   "price": 600000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:04:43Z",
-   "url": "https://m.bunjang.co.kr/products/257259105",
-   "favorites": 32,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 424595149,
-   "title": "보테가 베네타 카세트백 그린",
-   "price": 1250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:22:34Z",
-   "url": "https://m.bunjang.co.kr/products/424595149",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 418338848,
-   "title": "보테가베네타 패디드 테크 미니 카세트 벨트백",
-   "price": 680000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:22:21Z",
-   "url": "https://m.bunjang.co.kr/products/418338848",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425424203,
-   "title": "보테가 카세트 벨트백",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:22:21Z",
-   "url": "https://m.bunjang.co.kr/products/425424203",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441948005,
-   "title": "[ 정품 / 새상품급 ] 보테가베네타 패딩 미니 카세트백 그린, 최저가",
-   "price": 520000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:20:30Z",
-   "url": "https://m.bunjang.co.kr/products/441948005",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 465477148,
@@ -345,206 +673,13 @@
    "condition": "중고"
   },
   {
-   "pid": 424004760,
-   "title": "[급처] 보테가베네타 카세트백 베이지",
-   "price": 1050000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:31:03Z",
-   "url": "https://m.bunjang.co.kr/products/424004760",
-   "favorites": 13,
-   "tags": [
-    "급처"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 189486521,
-   "title": "보테가베네타 카세트백 파운틴색상 새제품",
-   "price": 1590000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T06:38:02Z",
-   "url": "https://m.bunjang.co.kr/products/189486521",
-   "favorites": 6,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 432771872,
-   "title": "보테가베네타 스트레치 카세트백",
-   "price": 860000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T06:32:38Z",
-   "url": "https://m.bunjang.co.kr/products/432771872",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 384957413,
-   "title": "보테가 베네타 카세트백 블랙",
-   "price": 990000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T06:02:02Z",
-   "url": "https://m.bunjang.co.kr/products/384957413",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 377716148,
-   "title": "보테가 베네타 카세트 미니 버킷백",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T05:50:34Z",
-   "url": "https://m.bunjang.co.kr/products/377716148",
-   "favorites": 37,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457975902,
-   "title": "보테가 베네타 미니 레더 카세트백 포리지",
-   "price": 740000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T05:47:12Z",
-   "url": "https://m.bunjang.co.kr/products/457975902",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460958133,
-   "title": "보테가베네타 그린 레더 카세트 버킷백",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T05:40:00Z",
-   "url": "https://m.bunjang.co.kr/products/460958133",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438540992,
-   "title": "보테가 베네타 램스킨 카세트백 아몬드",
-   "price": 2300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T05:29:48Z",
-   "url": "https://m.bunjang.co.kr/products/438540992",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447485755,
-   "title": "보테가베네타 패딩 카세트백",
-   "price": 630000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T05:29:15Z",
-   "url": "https://m.bunjang.co.kr/products/447485755",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465410902,
    "title": "보테가베네타 743623 패디드 테크 카세트 카키 SCGCBR5L",
    "price": 1610000,
    "status": "SELLING",
    "updated_at": "2026-12-29T05:25:27Z",
    "url": "https://m.bunjang.co.kr/products/465410902",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444116692,
-   "title": "보테가베네타 카세트백 스트레치 블랙",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T05:12:43Z",
-   "url": "https://m.bunjang.co.kr/products/444116692",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446846600,
-   "title": "보테가베네타 카세트백 화이트",
-   "price": 1200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T03:50:33Z",
-   "url": "https://m.bunjang.co.kr/products/446846600",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458206844,
-   "title": "[S급/당일배송] 보테가베네타 카세트백 베이지",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T03:50:00Z",
-   "url": "https://m.bunjang.co.kr/products/458206844",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 330131403,
-   "title": "보테가 베네타 카세트백 그린",
-   "price": 1750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T03:19:08Z",
-   "url": "https://m.bunjang.co.kr/products/330131403",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 249149639,
-   "title": "보테가베네타 카세트백 (새상품) 판매",
-   "price": 2500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:46:51Z",
-   "url": "https://m.bunjang.co.kr/products/249149639",
-   "favorites": 8,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 443972493,
-   "title": "보테가 베네타 스웨이드 카세트 백",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:32:03Z",
-   "url": "https://m.bunjang.co.kr/products/443972493",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443931428,
-   "title": "보테가 베네타 데님 카세트백",
-   "price": 850000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:19:02Z",
-   "url": "https://m.bunjang.co.kr/products/443931428",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461558956,
-   "title": "[정품/영수증O] 보테가베네타 캔디 카세트백 리본 핑크",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:10:01Z",
-   "url": "https://m.bunjang.co.kr/products/461558956",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -556,94 +691,6 @@
    "updated_at": "2026-12-29T02:05:47Z",
    "url": "https://m.bunjang.co.kr/products/432733411",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448649056,
-   "title": "보테가베네타 패딩 카세트백 퍼플",
-   "price": 640000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:53:59Z",
-   "url": "https://m.bunjang.co.kr/products/448649056",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 441539012,
-   "title": "보테가베네타 카세트백",
-   "price": 1450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T00:50:55Z",
-   "url": "https://m.bunjang.co.kr/products/441539012",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455700917,
-   "title": "보테가 베네타 맨즈 카세트백",
-   "price": 990000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T00:03:39Z",
-   "url": "https://m.bunjang.co.kr/products/455700917",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 397305069,
-   "title": "보테가베네타 패딩카세트백 그린",
-   "price": 680000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:12:30Z",
-   "url": "https://m.bunjang.co.kr/products/397305069",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 374569572,
-   "title": "보테가 베네타 카세트백 블랙",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T22:27:48Z",
-   "url": "https://m.bunjang.co.kr/products/374569572",
-   "favorites": 33,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 435221460,
-   "title": "보테가베네타 패딩 카세트백",
-   "price": 680000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T22:09:15Z",
-   "url": "https://m.bunjang.co.kr/products/435221460",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 425346708,
-   "title": "보테가 베네타 위빙 카세트 카우레더 크로스바디 백 블랙",
-   "price": 2400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T21:50:32Z",
-   "url": "https://m.bunjang.co.kr/products/425346708",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 407931454,
-   "title": "보테가베네타 스몰 카세트 크로스바디백",
-   "price": 1120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T13:53:35Z",
-   "url": "https://m.bunjang.co.kr/products/407931454",
-   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -668,106 +715,7 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 465176078,
-   "title": "보테가베네타 카세트 폰덴테 네추럴",
-   "price": 1250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T08:47:53Z",
-   "url": "https://m.bunjang.co.kr/products/465176078",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 338928777,
-   "title": "정품) 보테가 베네타 브릭 카세트백 포리지",
-   "price": 2120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T05:15:27Z",
-   "url": "https://m.bunjang.co.kr/products/338928777",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442587837,
-   "title": "[S급/정품] 보테가 베네타 카세트백",
-   "price": 750000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:21:48Z",
-   "url": "https://m.bunjang.co.kr/products/442587837",
-   "favorites": 16,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455876243,
-   "title": "[당일발송/영수증포함] 보테가베네타 카세트백 그린",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T22:35:12Z",
-   "url": "https://m.bunjang.co.kr/products/455876243",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464935603,
-   "title": "[패피스] 보테가베네타 카세트백 화이트",
-   "price": 768000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T11:30:29Z",
-   "url": "https://m.bunjang.co.kr/products/464935603",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464785777,
-   "title": "보테가베네타 포리지 스몰 레더 카세트 버킷백",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:33:02Z",
-   "url": "https://m.bunjang.co.kr/products/464785777",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464784997,
-   "title": "보테가베네타 레더 밸트 카세트백",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:30:09Z",
-   "url": "https://m.bunjang.co.kr/products/464784997",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464784225,
-   "title": "보테가베네타 패러킷 스몰 레더 카세트백",
-   "price": 1700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:28:10Z",
-   "url": "https://m.bunjang.co.kr/products/464784225",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464783844,
-   "title": "보테가베네타 카세트백",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:26:45Z",
-   "url": "https://m.bunjang.co.kr/products/464783844",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:09:55+09:00"
+ "collected_at": "2026-12-31T06:13:13+09:00"
 }

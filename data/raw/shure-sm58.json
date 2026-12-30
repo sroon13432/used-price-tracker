@@ -6,9 +6,9 @@
  ],
  "search_totals": {
   "슈어 SM58": 23,
-  "슈어 SM58 마이크": 17
+  "슈어 SM58 마이크": 18
  },
- "fetched": 40,
+ "fetched": 41,
  "unique": 23,
  "kept": 11,
  "used_for_stats": 11,
@@ -16,16 +16,27 @@
  "excluded_variant": 0,
  "dropped": 12,
  "stats": {
-  "count": 11,
+  "count": 10,
   "count_before_iqr": 11,
-  "median": 110000,
-  "mean": 124545,
-  "p25": 90000,
-  "p75": 140000,
+  "median": 106500,
+  "mean": 116800,
+  "p25": 97500,
+  "p75": 132500,
   "min": 90000,
-  "max": 215000
+  "max": 180000
  },
  "listings": [
+  {
+   "pid": 465772455,
+   "title": "슈어 sm 58 다이나믹마이크 SHURE SM58 마이크 판매",
+   "price": 103000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:22:49Z",
+   "url": "https://m.bunjang.co.kr/products/465772455",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465488857,
    "title": "마오노 오인페 슈어 마이크 세트 sm58. Amc2 neo",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T09:44:56Z",
    "url": "https://m.bunjang.co.kr/products/465488857",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -44,18 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T11:45:51Z",
    "url": "https://m.bunjang.co.kr/products/465226832",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464265823,
-   "title": "슈어 SM58",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T07:29:20Z",
-   "url": "https://m.bunjang.co.kr/products/464265823",
-   "favorites": 1,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -121,7 +121,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-20T05:12:22Z",
    "url": "https://m.bunjang.co.kr/products/415101150",
-   "favorites": 52,
+   "favorites": 51,
    "tags": [],
    "condition": "중고"
   },
@@ -148,5 +148,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:19:30+09:00"
+ "collected_at": "2026-12-31T06:22:37+09:00"
 }

@@ -6,39 +6,28 @@
   "엠버튼2"
  ],
  "search_totals": {
-  "마샬 엠버튼 2": 12,
+  "마샬 엠버튼 2": 11,
   "Marshall Emberton II": 1,
-  "엠버튼2": 12
+  "엠버튼2": 11
  },
- "fetched": 25,
- "unique": 13,
- "kept": 7,
- "used_for_stats": 6,
+ "fetched": 23,
+ "unique": 12,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 183117,
-  "mean": 192539,
-  "p25": 177500,
-  "p75": 219250,
-  "min": 170000,
-  "max": 220000
+  "count": 5,
+  "median": 185234,
+  "mean": 197047,
+  "p25": 180000,
+  "p75": 220000,
+  "min": 180000,
+  "max": 220000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 464964547,
-   "title": "마샬 엠버튼 2 블루투스 스피커 크림 (스탠드+케이스 포함)",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:07:18Z",
-   "url": "https://m.bunjang.co.kr/products/464964547",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 458228074,
    "title": "마샬 엠버튼2 블랙 새상품",
@@ -108,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:45:37+09:00"
+ "collected_at": "2026-12-31T05:49:44+09:00"
 }

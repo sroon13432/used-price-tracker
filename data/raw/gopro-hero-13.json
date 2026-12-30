@@ -6,22 +6,22 @@
   "고프로13"
  ],
  "search_totals": {
-  "고프로 히어로 13": 14,
+  "고프로 히어로 13": 15,
   "GoPro Hero 13": 5,
-  "고프로13": 38
+  "고프로13": 39
  },
- "fetched": 57,
- "unique": 38,
+ "fetched": 59,
+ "unique": 39,
  "kept": 17,
  "used_for_stats": 15,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 22,
  "stats": {
   "count": 15,
   "count_before_iqr": 15,
   "median": 500000,
-  "mean": 498867,
+  "mean": 498667,
   "p25": 430000,
   "p75": 595000,
   "min": 380000,
@@ -29,13 +29,26 @@
  },
  "listings": [
   {
+   "pid": 463584055,
+   "title": "고프로 HERO13 블랙 본체, 듀얼 배터리 충전기 세트, 여행 키트 일괄 판매합니다.",
+   "price": 532000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:54:30Z",
+   "url": "https://m.bunjang.co.kr/products/463584055",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 460921790,
    "title": "[미사용] 딥큐브 DC-413Pro 고프로13 알루미늄 방수하우징 M67 풀박스",
    "price": 180000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T10:41:50Z",
+   "updated_at": "2026-12-30T01:11:24Z",
    "url": "https://m.bunjang.co.kr/products/460921790",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [
     "풀박스",
     "박스있음",
@@ -63,19 +76,6 @@
    "url": "https://m.bunjang.co.kr/products/446986064",
    "favorites": 2,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463584055,
-   "title": "고프로 HERO13 블랙 본체, 듀얼 배터리 충전기 세트, 여행 키트 일괄 판매합니다.",
-   "price": 535000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T04:44:43Z",
-   "url": "https://m.bunjang.co.kr/products/463584055",
-   "favorites": 1,
-   "tags": [
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -232,5 +232,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:45:37+09:00"
+ "collected_at": "2026-12-31T05:49:44+09:00"
 }

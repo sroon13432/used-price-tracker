@@ -4,26 +4,37 @@
   "덤벨 세트"
  ],
  "search_totals": {
-  "덤벨 세트": 75
+  "덤벨 세트": 114
  },
- "fetched": 75,
- "unique": 75,
- "kept": 27,
- "used_for_stats": 27,
+ "fetched": 114,
+ "unique": 114,
+ "kept": 28,
+ "used_for_stats": 28,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 48,
+ "dropped": 86,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 27,
+  "count": 28,
+  "count_before_iqr": 28,
   "median": 120000,
-  "mean": 137211,
-  "p25": 50000,
-  "p75": 230000,
+  "mean": 136596,
+  "p25": 51950,
+  "p75": 222500,
   "min": 40000,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 465855820,
+   "title": "핏분 무게조절덤벨 세트",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:57:07Z",
+   "url": "https://m.bunjang.co.kr/products/465855820",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 390697299,
    "title": "KOREA 덤벨 세트 팝니다",
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T12:01:21Z",
    "url": "https://m.bunjang.co.kr/products/465532575",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -75,7 +86,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T04:48:30Z",
    "url": "https://m.bunjang.co.kr/products/465108612",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -322,5 +333,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:14:43+09:00"
+ "collected_at": "2026-12-31T06:17:56+09:00"
 }

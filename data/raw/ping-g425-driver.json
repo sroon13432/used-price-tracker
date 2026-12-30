@@ -6,28 +6,39 @@
   "ping g425"
  ],
  "search_totals": {
-  "핑 G425": 220,
-  "G425 드라이버": 112,
-  "ping g425": 220
+  "핑 G425": 221,
+  "G425 드라이버": 114,
+  "ping g425": 221
  },
- "fetched": 352,
- "unique": 167,
- "kept": 29,
- "used_for_stats": 29,
+ "fetched": 327,
+ "unique": 159,
+ "kept": 30,
+ "used_for_stats": 30,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 138,
+ "dropped": 129,
  "stats": {
-  "count": 29,
-  "count_before_iqr": 29,
-  "median": 210000,
-  "mean": 282207,
+  "count": 30,
+  "count_before_iqr": 30,
+  "median": 195000,
+  "mean": 275800,
   "p25": 100000,
-  "p75": 515000,
-  "min": 95000,
+  "p75": 497500,
+  "min": 90000,
   "max": 650000
  },
  "listings": [
+  {
+   "pid": 465736003,
+   "title": "핑 G425 드라이버 S 샤프트",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:27:19Z",
+   "url": "https://m.bunjang.co.kr/products/465736003",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465442928,
    "title": "핑 G425 드라이버 SR 샤프트",
@@ -348,5 +359,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:55:27+09:00"
+ "collected_at": "2026-12-31T05:59:08+09:00"
 }

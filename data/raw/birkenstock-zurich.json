@@ -4,32 +4,54 @@
   "버켄스탁 취리히"
  ],
  "search_totals": {
-  "버켄스탁 취리히": 59
+  "버켄스탁 취리히": 60
  },
- "fetched": 59,
- "unique": 59,
- "kept": 44,
- "used_for_stats": 43,
+ "fetched": 60,
+ "unique": 60,
+ "kept": 45,
+ "used_for_stats": 44,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 15,
  "stats": {
-  "count": 43,
-  "count_before_iqr": 43,
+  "count": 44,
+  "count_before_iqr": 44,
   "median": 65000,
-  "mean": 77617,
-  "p25": 49000,
-  "p75": 106000,
+  "mean": 77217,
+  "p25": 49250,
+  "p75": 105750,
   "min": 40000,
   "max": 158000
  },
  "listings": [
   {
+   "pid": 443108083,
+   "title": "버켄스탁 취리히 블랙 250 (39)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:28:57Z",
+   "url": "https://m.bunjang.co.kr/products/443108083",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465837512,
+   "title": "버켄스탁 취리히 스웨이드 레더 타우페 내로우 265",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:58:13Z",
+   "url": "https://m.bunjang.co.kr/products/465837512",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 416527068,
    "title": "버켄스탁 취리히 스웨이드 샌들 EU41 275",
    "price": 110000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T09:15:05Z",
+   "updated_at": "2026-12-30T08:40:10Z",
    "url": "https://m.bunjang.co.kr/products/416527068",
    "favorites": 2,
    "tags": [],
@@ -42,17 +64,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T10:57:59Z",
    "url": "https://m.bunjang.co.kr/products/451945840",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443108083,
-   "title": "버켄스탁 취리히 블랙 250 (39)",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:56:53Z",
-   "url": "https://m.bunjang.co.kr/products/443108083",
    "favorites": 4,
    "tags": [],
    "condition": "중고"
@@ -511,5 +522,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:38:44+09:00"
+ "collected_at": "2026-12-31T06:41:27+09:00"
 }

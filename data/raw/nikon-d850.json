@@ -8,22 +8,33 @@
  },
  "fetched": 16,
  "unique": 16,
- "kept": 5,
- "used_for_stats": 5,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 10,
  "stats": {
-  "count": 5,
-  "median": 1800000,
-  "mean": 1836600,
-  "p25": 1500000,
-  "p75": 2100000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 1916500,
+  "mean": 1925750,
+  "p25": 1687500,
+  "p75": 2167875,
   "min": 1500000,
-  "max": 2100000,
-  "small_sample": true
+  "max": 2371500
  },
  "listings": [
+  {
+   "pid": 463485671,
+   "title": "니콘 D850 + 24-70mm F2.8E ED VR 렌즈 세트",
+   "price": 2371500,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T09:27:12Z",
+   "url": "https://m.bunjang.co.kr/products/463485671",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461750964,
    "title": "니콘 d850, 세로그립 스트로보 등 일괄",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T03:40:25Z",
    "url": "https://m.bunjang.co.kr/products/461750964",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:00:20+09:00"
+ "collected_at": "2026-12-31T06:03:50+09:00"
 }

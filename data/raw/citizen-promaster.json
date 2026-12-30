@@ -4,24 +4,24 @@
   "시티즌 프로마스터"
  ],
  "search_totals": {
-  "시티즌 프로마스터": 34
+  "시티즌 프로마스터": 33
  },
- "fetched": 34,
- "unique": 34,
+ "fetched": 33,
+ "unique": 33,
  "kept": 22,
  "used_for_stats": 20,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 11,
  "stats": {
   "count": 20,
   "count_before_iqr": 20,
   "median": 307500,
-  "mean": 309185,
+  "mean": 307285,
   "p25": 235000,
   "p75": 382425,
   "min": 140000,
-  "max": 470000
+  "max": 469000
  },
  "listings": [
   {
@@ -29,9 +29,31 @@
    "title": "시티즌 에코드라이브 프로마스터 다이버워치 CA0711-80H",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T08:46:17Z",
+   "updated_at": "2026-12-30T16:42:59Z",
    "url": "https://m.bunjang.co.kr/products/394103152",
    "favorites": 42,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465869144,
+   "title": "[빈티지/레트로] 시티즌 프로마스터 터프 에코드라이브 티타늄 시계 PMU56-2371(Cal.7828) 판매합니다.",
+   "price": 432000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:35:01Z",
+   "url": "https://m.bunjang.co.kr/products/465869144",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450065494,
+   "title": "최종)시티즌 프로마스터 ny2300 시계",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T23:01:03Z",
+   "url": "https://m.bunjang.co.kr/products/450065494",
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -42,33 +64,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T03:59:51Z",
    "url": "https://m.bunjang.co.kr/products/448926755",
-   "favorites": 14,
+   "favorites": 13,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 460635036,
-   "title": "시티즌 프로마스터 BJ7150-09L",
-   "price": 470000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:19:42Z",
-   "url": "https://m.bunjang.co.kr/products/460635036",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450065494,
-   "title": "최종)시티즌 프로마스터 ny2300 시계",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T00:40:36Z",
-   "url": "https://m.bunjang.co.kr/products/450065494",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 439152514,
@@ -273,5 +273,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:33:55+09:00"
+ "collected_at": "2026-12-31T06:36:45+09:00"
 }

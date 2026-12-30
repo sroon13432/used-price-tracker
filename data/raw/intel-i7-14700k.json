@@ -6,28 +6,39 @@
   "인텔 14700K"
  ],
  "search_totals": {
-  "14700K": 155,
-  "i7 14700K": 32,
-  "인텔 14700K": 127
+  "14700K": 152,
+  "i7 14700K": 28,
+  "인텔 14700K": 125
  },
- "fetched": 272,
- "unique": 152,
- "kept": 14,
- "used_for_stats": 11,
+ "fetched": 268,
+ "unique": 149,
+ "kept": 12,
+ "used_for_stats": 9,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 138,
+ "dropped": 137,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
+  "count": 9,
+  "count_before_iqr": 9,
   "median": 500000,
-  "mean": 504603,
-  "p25": 420000,
-  "p75": 600000,
-  "min": 409600,
+  "mean": 523944,
+  "p25": 442750,
+  "p75": 610000,
+  "min": 410000,
   "max": 650000
  },
  "listings": [
+  {
+   "pid": 462399178,
+   "title": "Intel Core i7 14700KF",
+   "price": 420000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:16:48Z",
+   "url": "https://m.bunjang.co.kr/products/462399178",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462941531,
    "title": "i7 14700k,  b760m 박격포 맥스 wifi cpu 보드 세트 팝니다.",
@@ -40,24 +51,13 @@
    "condition": "중고"
   },
   {
-   "pid": 462399178,
-   "title": "Intel Core i7 14700KF",
-   "price": 420000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T07:19:33Z",
-   "url": "https://m.bunjang.co.kr/products/462399178",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462482820,
    "title": "i7 14700kf + MSI B760M",
    "price": 465500,
    "status": "SELLING",
    "updated_at": "2026-12-29T03:03:57Z",
    "url": "https://m.bunjang.co.kr/products/462482820",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -73,30 +73,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 451805922,
-   "title": "인텔 코어 i7-14세대 14700KF 정품 박스 코잇",
-   "price": 425530,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:30:43Z",
-   "url": "https://m.bunjang.co.kr/products/451805922",
-   "favorites": 1,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 439635918,
-   "title": "인텔 코어 i7 14세대 14700KF 인텍엔 컴퍼니",
-   "price": 409600,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:26:24Z",
-   "url": "https://m.bunjang.co.kr/products/439635918",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 462883127,
@@ -191,5 +167,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:35:43+09:00"
+ "collected_at": "2026-12-31T05:40:19+09:00"
 }

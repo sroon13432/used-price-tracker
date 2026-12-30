@@ -4,26 +4,37 @@
   "마틴 기타"
  ],
  "search_totals": {
-  "마틴 기타": 35
+  "마틴 기타": 36
  },
- "fetched": 35,
- "unique": 35,
- "kept": 13,
- "used_for_stats": 12,
+ "fetched": 36,
+ "unique": 36,
+ "kept": 14,
+ "used_for_stats": 13,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 22,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 12,
-  "median": 825000,
-  "mean": 1065000,
-  "p25": 625000,
-  "p75": 1672500,
+  "count": 13,
+  "count_before_iqr": 13,
+  "median": 850000,
+  "mean": 1121538,
+  "p25": 650000,
+  "p75": 1690000,
   "min": 200000,
-  "max": 1700000
+  "max": 1800000
  },
  "listings": [
+  {
+   "pid": 465806301,
+   "title": "마틴 통기타 D-12E +케이스 팔아요",
+   "price": 1800000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:10:45Z",
+   "url": "https://m.bunjang.co.kr/products/465806301",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455833455,
    "title": "마틴 미니 기타 팝니다",
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T02:35:37Z",
    "url": "https://m.bunjang.co.kr/products/464201833",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -170,5 +181,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:33:55+09:00"
+ "collected_at": "2026-12-31T06:32:02+09:00"
 }

@@ -5,27 +5,38 @@
   "나이키 에어 조던 10"
  ],
  "search_totals": {
-  "조던 10": 2161,
-  "나이키 에어 조던 10": 1461
+  "조던 10": 2160,
+  "나이키 에어 조던 10": 1463
  },
  "fetched": 240,
- "unique": 163,
- "kept": 2,
- "used_for_stats": 2,
+ "unique": 161,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 161,
+ "dropped": 158,
  "stats": {
-  "count": 2,
-  "median": 154500,
-  "mean": 154500,
-  "p25": 129000,
+  "count": 3,
+  "median": 129000,
+  "mean": 116333,
+  "p25": 40000,
   "p75": 180000,
-  "min": 129000,
+  "min": 40000,
   "max": 180000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 461802303,
+   "title": "베어브릭 1985 마이클 조던 100% 은색상",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:31:02Z",
+   "url": "https://m.bunjang.co.kr/products/461802303",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 451408880,
    "title": "에어조던 10 레트로 론돈",
@@ -49,5 +60,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:33:55+09:00"
+ "collected_at": "2026-12-31T06:32:02+09:00"
 }

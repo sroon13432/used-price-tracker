@@ -8,22 +8,55 @@
  },
  "fetched": 89,
  "unique": 89,
- "kept": 60,
- "used_for_stats": 55,
+ "kept": 61,
+ "used_for_stats": 56,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 28,
  "stats": {
-  "count": 55,
-  "count_before_iqr": 55,
+  "count": 56,
+  "count_before_iqr": 56,
   "median": 1100000,
-  "mean": 1062455,
-  "p25": 800000,
-  "p75": 1290000,
+  "mean": 1069911,
+  "p25": 812500,
+  "p75": 1297500,
   "min": 300000,
   "max": 1800000
  },
  "listings": [
+  {
+   "pid": 443450587,
+   "title": "삼성 비스포크 냉장고 냉동고",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:56:17Z",
+   "url": "https://m.bunjang.co.kr/products/443450587",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463174658,
+   "title": "삼성 비스포크 240 L 리터 변온 냉장고 (김치, 냉장, 냉동) 1도어 판매합니다.",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:08:05Z",
+   "url": "https://m.bunjang.co.kr/products/463174658",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464165321,
+   "title": "삼성 비스포크 인피니트 키친핏 냉장고 구입가 550만",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:52:38Z",
+   "url": "https://m.bunjang.co.kr/products/464165321",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455496338,
    "title": "삼성 비스포크 871리터 4도어 양문형냉장고",
@@ -31,17 +64,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T09:47:14Z",
    "url": "https://m.bunjang.co.kr/products/455496338",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463174658,
-   "title": "삼성 비스포크 240 L 리터 변온 냉장고 (김치, 냉장, 냉동) 1도어 판매합니다.",
-   "price": 370000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T06:40:33Z",
-   "url": "https://m.bunjang.co.kr/products/463174658",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -141,17 +163,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T02:45:23Z",
    "url": "https://m.bunjang.co.kr/products/463101196",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464165321,
-   "title": "삼성 비스포크 인피니트 키친핏 냉장고 구입가 550만",
-   "price": 1500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T21:35:47Z",
-   "url": "https://m.bunjang.co.kr/products/464165321",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -695,5 +706,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:05:08+09:00"
+ "collected_at": "2026-12-31T06:08:31+09:00"
 }

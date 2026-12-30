@@ -4,22 +4,37 @@
   "KEF LSX"
  ],
  "search_totals": {
-  "KEF LSX": 4
+  "KEF LSX": 5
  },
- "fetched": 4,
- "unique": 4,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 5,
+ "unique": 5,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 500000,
+  "mean": 500000,
+  "p25": 500000,
+  "p75": 500000,
+  "min": 500000,
+  "max": 500000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2026-12-30T06:24:19+09:00"
+ "listings": [
+  {
+   "pid": 465866087,
+   "title": "KEF LSX 스피커 화이트",
+   "price": 500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:25:33Z",
+   "url": "https://m.bunjang.co.kr/products/465866087",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2026-12-31T06:27:20+09:00"
 }

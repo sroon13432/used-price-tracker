@@ -6,20 +6,20 @@
   "titleist sm10"
  ],
  "search_totals": {
-  "타이틀리스트 SM10": 133,
-  "SM10 웨지": 144,
-  "titleist sm10": 10
+  "타이틀리스트 SM10": 66,
+  "SM10 웨지": 62,
+  "titleist sm10": 12
  },
- "fetched": 250,
- "unique": 136,
- "kept": 45,
- "used_for_stats": 44,
+ "fetched": 140,
+ "unique": 66,
+ "kept": 46,
+ "used_for_stats": 45,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 91,
+ "dropped": 20,
  "stats": {
   "count": 42,
-  "count_before_iqr": 44,
+  "count_before_iqr": 45,
   "median": 190000,
   "mean": 191333,
   "p25": 153750,
@@ -28,6 +28,17 @@
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 465735031,
+   "title": "타이틀리스트 VOKEY 보키 SM10 54도,58도 웨지 세트",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:24:06Z",
+   "url": "https://m.bunjang.co.kr/products/465735031",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 438296650,
    "title": "아쿠쉬정품 타이틀리스트 보키 VOKEY SM10 58도 웨지",
@@ -57,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T23:05:07Z",
    "url": "https://m.bunjang.co.kr/products/464197109",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -134,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T02:12:15Z",
    "url": "https://m.bunjang.co.kr/products/459439928",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -178,7 +189,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-04T01:53:47Z",
    "url": "https://m.bunjang.co.kr/products/456845854",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -469,12 +480,12 @@
    "condition": "중고"
   },
   {
-   "pid": 407447935,
+   "pid": 407445456,
    "title": "타이틀리스트 보키 VOKEY SM10 58도 웨지",
    "price": 180000,
    "status": "SELLING",
-   "updated_at": "2026-05-11T09:44:35Z",
-   "url": "https://m.bunjang.co.kr/products/407447935",
+   "updated_at": "2026-05-11T09:32:15Z",
+   "url": "https://m.bunjang.co.kr/products/407445456",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -526,5 +537,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:50:38+09:00"
+ "collected_at": "2026-12-31T05:54:27+09:00"
 }

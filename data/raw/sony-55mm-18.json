@@ -7,35 +7,46 @@
  ],
  "search_totals": {
   "소니 55mm 1.8": 45,
-  "SEL55F18Z": 7,
-  "FE 55mm F1.8": 14
+  "SEL55F18Z": 6,
+  "FE 55mm F1.8": 11
  },
- "fetched": 66,
- "unique": 53,
- "kept": 12,
- "used_for_stats": 12,
+ "fetched": 62,
+ "unique": 50,
+ "kept": 13,
+ "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 41,
+ "dropped": 37,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 12,
-  "median": 405000,
-  "mean": 411700,
-  "p25": 377500,
-  "p75": 442750,
-  "min": 350000,
+  "count": 11,
+  "count_before_iqr": 13,
+  "median": 400000,
+  "mean": 405182,
+  "p25": 370000,
+  "p75": 437000,
+  "min": 340000,
   "max": 480000
  },
  "listings": [
+  {
+   "pid": 465736531,
+   "title": "소니 FE 55mm F1.8",
+   "price": 340000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T17:11:25Z",
+   "url": "https://m.bunjang.co.kr/products/465736531",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463724990,
    "title": "소니 칼자이스 55mm F1.8 ZA (SEL55F18Z) 판매합니다.(35)",
    "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T01:07:41Z",
+   "updated_at": "2026-12-30T01:09:46Z",
    "url": "https://m.bunjang.co.kr/products/463724990",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T07:00:41Z",
    "url": "https://m.bunjang.co.kr/products/461871835",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -123,7 +134,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-19T18:56:02Z",
    "url": "https://m.bunjang.co.kr/products/424892300",
-   "favorites": 3,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -134,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-06T07:48:29Z",
    "url": "https://m.bunjang.co.kr/products/407863126",
-   "favorites": 8,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -161,5 +172,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:45:37+09:00"
+ "collected_at": "2026-12-31T05:54:27+09:00"
 }

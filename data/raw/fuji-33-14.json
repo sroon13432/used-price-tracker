@@ -10,22 +10,33 @@
  },
  "fetched": 9,
  "unique": 9,
- "kept": 5,
- "used_for_stats": 5,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 3,
  "stats": {
   "count": 5,
+  "count_before_iqr": 6,
   "median": 700000,
-  "mean": 627600,
-  "p25": 260000,
-  "p75": 790000,
-  "min": 260000,
-  "max": 790000,
-  "small_sample": true
+  "mean": 687600,
+  "p25": 650000,
+  "p75": 719000,
+  "min": 650000,
+  "max": 738000
  },
  "listings": [
+  {
+   "pid": 465666591,
+   "title": "후지필름 XF 33mm F1.4 R LM WR 렌즈",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:05:40Z",
+   "url": "https://m.bunjang.co.kr/products/465666591",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 227968823,
    "title": "후지 xf 33mm f1.4 lm wr xf33.4 xf18.4",
@@ -40,7 +51,7 @@
   {
    "pid": 465233749,
    "title": "후지필름 XF33mm F1.4 R LM WR 렌즈",
-   "price": 790000,
+   "price": 700000,
    "status": "SELLING",
    "updated_at": "2026-12-28T12:07:51Z",
    "url": "https://m.bunjang.co.kr/products/465233749",
@@ -79,10 +90,10 @@
    "status": "SELLING",
    "updated_at": "2026-02-28T12:51:35Z",
    "url": "https://m.bunjang.co.kr/products/392286797",
-   "favorites": 47,
+   "favorites": 46,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:38:44+09:00"
+ "collected_at": "2026-12-31T06:41:27+09:00"
 }

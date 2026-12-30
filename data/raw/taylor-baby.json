@@ -12,22 +12,33 @@
  },
  "fetched": 11,
  "unique": 8,
- "kept": 3,
- "used_for_stats": 3,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 4,
  "stats": {
-  "count": 3,
-  "median": 700000,
-  "mean": 696667,
+  "count": 4,
+  "median": 710000,
+  "mean": 710000,
   "p25": 670000,
-  "p75": 720000,
+  "p75": 750000,
   "min": 670000,
-  "max": 720000,
+  "max": 750000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465800315,
+   "title": "랄프 로렌 퍼플라벨(Purple Label) 그레고리 핸드테일러드 베이비 코듀로이 트라우저 판매합니다.",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:51:53Z",
+   "url": "https://m.bunjang.co.kr/products/465800315",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460328571,
    "title": "테일러 스위프트 베이비 기타 팝니다",
@@ -65,5 +76,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:55:27+09:00"
+ "collected_at": "2026-12-31T05:59:08+09:00"
 }

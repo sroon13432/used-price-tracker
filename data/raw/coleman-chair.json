@@ -5,27 +5,38 @@
   "콜맨 캠핑의자"
  ],
  "search_totals": {
-  "콜맨 체어": 24,
-  "콜맨 캠핑의자": 10
+  "콜맨 체어": 25,
+  "콜맨 캠핑의자": 9
  },
  "fetched": 34,
- "unique": 22,
+ "unique": 23,
  "kept": 5,
  "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 18,
  "stats": {
   "count": 5,
-  "median": 100000,
-  "mean": 103200,
-  "p25": 60000,
+  "median": 96000,
+  "mean": 93600,
+  "p25": 52000,
   "p75": 150000,
-  "min": 60000,
+  "min": 52000,
   "max": 150000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465904015,
+   "title": "콜맨 x 카누 2way 캡틴체어",
+   "price": 52000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T16:00:13Z",
+   "url": "https://m.bunjang.co.kr/products/465904015",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462287879,
    "title": "콜맨 캠핑의자2개",
@@ -34,17 +45,6 @@
    "updated_at": "2026-12-20T15:11:05Z",
    "url": "https://m.bunjang.co.kr/products/462287879",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461040594,
-   "title": "콜맨 캠핑 의자 레드/그린",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T06:14:55Z",
-   "url": "https://m.bunjang.co.kr/products/461040594",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:38:44+09:00"
+ "collected_at": "2026-12-31T06:36:45+09:00"
 }

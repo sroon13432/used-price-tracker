@@ -5,27 +5,38 @@
   "캠핑 쿨러백"
  ],
  "search_totals": {
-  "쿨러백": 320,
-  "캠핑 쿨러백": 49
+  "쿨러백": 316,
+  "캠핑 쿨러백": 50
  },
- "fetched": 169,
- "unique": 148,
+ "fetched": 170,
+ "unique": 149,
  "kept": 28,
- "used_for_stats": 22,
- "excluded_new": 6,
+ "used_for_stats": 23,
+ "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 120,
+ "dropped": 121,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 22,
-  "median": 48750,
-  "mean": 51106,
+  "count": 21,
+  "count_before_iqr": 23,
+  "median": 49500,
+  "mean": 51149,
   "p25": 45000,
-  "p75": 58000,
+  "p75": 57000,
   "min": 40000,
   "max": 70000
  },
  "listings": [
+  {
+   "pid": 230217912,
+   "title": "칭따오보냉백쿨러백",
+   "price": 52000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:55:01Z",
+   "url": "https://m.bunjang.co.kr/products/230217912",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 327215673,
    "title": "말본골프 쿨러백",
@@ -36,19 +47,6 @@
    "favorites": 28,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 388144532,
-   "title": "(미개봉) 락앤락 도시락 드롭드롭드롭 콜라보 바이올렛 텀블러 쿨러백",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:31:59Z",
-   "url": "https://m.bunjang.co.kr/products/388144532",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 426968020,
@@ -355,5 +353,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:43:31+09:00"
+ "collected_at": "2026-12-31T06:41:27+09:00"
 }

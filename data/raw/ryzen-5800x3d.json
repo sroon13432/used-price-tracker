@@ -6,21 +6,21 @@
   "5800 x3d"
  ],
  "search_totals": {
-  "5800X3D": 40,
+  "5800X3D": 41,
   "라이젠 5800X3D": 16,
-  "5800 x3d": 38
+  "5800 x3d": 39
  },
- "fetched": 94,
- "unique": 40,
- "kept": 4,
- "used_for_stats": 4,
- "excluded_new": 0,
+ "fetched": 96,
+ "unique": 41,
+ "kept": 6,
+ "used_for_stats": 5,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 36,
+ "dropped": 35,
  "stats": {
-  "count": 4,
-  "median": 412500,
-  "mean": 393750,
+  "count": 5,
+  "median": 475000,
+  "mean": 410800,
   "p25": 250000,
   "p75": 500000,
   "min": 250000,
@@ -29,13 +29,37 @@
  },
  "listings": [
   {
+   "pid": 465665591,
+   "title": "amd 5800x3d   10주년 미개봉 새제품",
+   "price": 510000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:59:33Z",
+   "url": "https://m.bunjang.co.kr/products/465665591",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465708511,
+   "title": "5800x3d 10주년 정품",
+   "price": 479000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:51:33Z",
+   "url": "https://m.bunjang.co.kr/products/465708511",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464719148,
    "title": "AMD 라이젠 7 9700x (9600x 5800x3d 7800x3d 7500x3d)",
    "price": 250000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T01:13:38Z",
+   "updated_at": "2026-12-30T01:21:59Z",
    "url": "https://m.bunjang.co.kr/products/464719148",
-   "favorites": 7,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -46,7 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T02:56:06Z",
    "url": "https://m.bunjang.co.kr/products/464525387",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -73,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:35:43+09:00"
+ "collected_at": "2026-12-31T05:40:19+09:00"
 }

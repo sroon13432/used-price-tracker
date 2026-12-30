@@ -8,18 +8,18 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 19,
- "used_for_stats": 17,
+ "kept": 20,
+ "used_for_stats": 18,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 101,
+ "dropped": 100,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
-  "median": 49000,
-  "mean": 51288,
-  "p25": 42000,
-  "p75": 57500,
+  "count": 18,
+  "count_before_iqr": 18,
+  "median": 48450,
+  "mean": 50661,
+  "p25": 41500,
+  "p75": 56250,
   "min": 40000,
   "max": 75000
  },
@@ -29,9 +29,20 @@
    "title": "지포어 여성 골프장갑*양손*",
    "price": 75000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T21:26:19Z",
+   "updated_at": "2026-12-30T11:14:15Z",
    "url": "https://m.bunjang.co.kr/products/451454189",
    "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 236301510,
+   "title": "고급 반양피 골프장갑 10장 4만원 똥값에 처분해요!",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:16:32Z",
+   "url": "https://m.bunjang.co.kr/products/236301510",
+   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -132,7 +143,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T07:54:35Z",
    "url": "https://m.bunjang.co.kr/products/461886402",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -238,5 +249,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:38:44+09:00"
+ "collected_at": "2026-12-31T06:41:27+09:00"
 }

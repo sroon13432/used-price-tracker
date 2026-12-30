@@ -9,17 +9,17 @@
   "요넥스 나노레이 배드민턴": 9
  },
  "fetched": 129,
- "unique": 119,
+ "unique": 118,
  "kept": 12,
  "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 107,
+ "dropped": 106,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
-  "median": 100000,
-  "mean": 112636,
+  "median": 93000,
+  "mean": 110273,
   "p25": 80000,
   "p75": 150000,
   "min": 50000,
@@ -27,11 +27,22 @@
  },
  "listings": [
   {
+   "pid": 354326754,
+   "title": "NANORAY10F  나노 레이10F 요넥스 라켓",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T20:54:09Z",
+   "url": "https://m.bunjang.co.kr/products/354326754",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464799934,
    "title": "요넥스 나노레이 90DX 등 배드민턴 라켓 2개 일괄",
-   "price": 99000,
+   "price": 93000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T06:20:23Z",
+   "updated_at": "2026-12-30T01:30:32Z",
    "url": "https://m.bunjang.co.kr/products/464799934",
    "favorites": 1,
    "tags": [],
@@ -60,17 +71,6 @@
    "condition": "중고"
   },
   {
-   "pid": 354326754,
-   "title": "NANORAY10F  나노 레이10F 요넥스 라켓",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T22:11:04Z",
-   "url": "https://m.bunjang.co.kr/products/354326754",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 431499618,
    "title": "요넥스 나노레이750",
    "price": 150000,
@@ -95,7 +95,7 @@
   {
    "pid": 406607444,
    "title": "요넥스 나노레이 지스피드 오렌지",
-   "price": 100000,
+   "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-05-07T11:11:30Z",
    "url": "https://m.bunjang.co.kr/products/406607444",
@@ -163,5 +163,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:14:43+09:00"
+ "collected_at": "2026-12-31T06:17:56+09:00"
 }

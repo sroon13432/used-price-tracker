@@ -5,46 +5,390 @@
   "풋조이 골프화"
  ],
  "search_totals": {
-  "풋조이": 2095,
-  "풋조이 골프화": 567
+  "풋조이": 2101,
+  "풋조이 골프화": 574
  },
  "fetched": 240,
- "unique": 189,
+ "unique": 185,
  "kept": 106,
- "used_for_stats": 95,
- "excluded_new": 11,
+ "used_for_stats": 92,
+ "excluded_new": 14,
  "excluded_variant": 0,
- "dropped": 83,
+ "dropped": 79,
  "stats": {
-  "count": 94,
-  "count_before_iqr": 95,
-  "median": 69500,
-  "mean": 78361,
+  "count": 90,
+  "count_before_iqr": 92,
+  "median": 65000,
+  "mean": 76132,
   "p25": 50000,
-  "p75": 100000,
+  "p75": 95000,
   "min": 40000,
-  "max": 170000
+  "max": 159900
  },
  "listings": [
   {
-   "pid": 329593317,
-   "title": "풋조이 DRYJOYS S 자켓",
-   "price": 45000,
+   "pid": 424391552,
+   "title": "풋조이 골프화 285",
+   "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T21:23:24Z",
-   "url": "https://m.bunjang.co.kr/products/329593317",
+   "updated_at": "2026-12-30T19:36:59Z",
+   "url": "https://m.bunjang.co.kr/products/424391552",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424545794,
+   "title": "타이틀리스트 풋조이바지(정품)",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T16:19:20Z",
+   "url": "https://m.bunjang.co.kr/products/424545794",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459976508,
+   "title": "(새상품)풋조이 골프 여성 퀼트룩 피싱 기모 하프집업 반집업 S 골프웨어",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:46:16Z",
+   "url": "https://m.bunjang.co.kr/products/459976508",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465862502,
+   "title": "풋조이 DNA 골프화 블랙컬러 새상품 판매합니다.",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:13:38Z",
+   "url": "https://m.bunjang.co.kr/products/465862502",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464141425,
+   "title": "풋조이 골프 미니 백 샌드 새상품",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:00:52Z",
+   "url": "https://m.bunjang.co.kr/products/464141425",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 452656304,
+   "title": "골프화 남성 풋조이 보아 25",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:52:10Z",
+   "url": "https://m.bunjang.co.kr/products/452656304",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 362703449,
+   "title": "풋조이 하이퍼플렉스 보아 골프화 275mm",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:25:29Z",
+   "url": "https://m.bunjang.co.kr/products/362703449",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431725955,
+   "title": "풋조이 투어엑스 골프화",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T12:03:43Z",
+   "url": "https://m.bunjang.co.kr/products/431725955",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456526734,
+   "title": "풋조이 골프 스커트 블랙 73사이즈",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:55:16Z",
+   "url": "https://m.bunjang.co.kr/products/456526734",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431426315,
+   "title": "[30] 풋조이 FJ 그레이 골프바지",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:31:04Z",
+   "url": "https://m.bunjang.co.kr/products/431426315",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447749895,
+   "title": "풋조이 골프화",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:41:03Z",
+   "url": "https://m.bunjang.co.kr/products/447749895",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456418564,
+   "title": "[새제품급] 풋조이 방풍 스웨터 라벤더 L사이즈",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:28:25Z",
+   "url": "https://m.bunjang.co.kr/products/456418564",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465781970,
+   "title": "95)FJ 풋조이 골프 니트 집업 자켓",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:52:22Z",
+   "url": "https://m.bunjang.co.kr/products/465781970",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455732642,
+   "title": "FJ 풋조이 골프캡 블랙",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:50:28Z",
+   "url": "https://m.bunjang.co.kr/products/455732642",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 401250442,
+   "title": "풋조이 골프티 두바이 오메가 클래식 정품티 아랍에미레이트 xl",
+   "price": 69000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:40:47Z",
+   "url": "https://m.bunjang.co.kr/products/401250442",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460859800,
+   "title": "풋조이 PRO/SL 26 여성 골프화 화이트 블루",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:33:18Z",
+   "url": "https://m.bunjang.co.kr/products/460859800",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450322051,
+   "title": "풋조이 여성 골프화 225mm",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:09:12Z",
+   "url": "https://m.bunjang.co.kr/products/450322051",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465744434,
+   "title": "풋조이 FLOW 여성용 스파이크리스 골프화 245  화이트",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:54:54Z",
+   "url": "https://m.bunjang.co.kr/products/465744434",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 440099383,
+   "title": "말본 x 풋조이  베스트",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:27:36Z",
+   "url": "https://m.bunjang.co.kr/products/440099383",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460976970,
+   "title": "풋조이 경량 아노락 패딩 블랙",
+   "price": 159900,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:13:51Z",
+   "url": "https://m.bunjang.co.kr/products/460976970",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465728360,
+   "title": "풋조이 남성 골프 배색 하프집업 블루그레이(L) 261230_6",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:02:02Z",
+   "url": "https://m.bunjang.co.kr/products/465728360",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456864453,
+   "title": "풋조이 여성 경량 바람막이 자켓 베이지색 55사이즈 골프바람막이 골프자켓 거의새거 백화점정품",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T06:01:39Z",
+   "url": "https://m.bunjang.co.kr/products/456864453",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465681159,
+   "title": "2025 풋조이 골프니트",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:05:55Z",
+   "url": "https://m.bunjang.co.kr/products/465681159",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 219309396,
+   "title": "풋조이  바지",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:28:59Z",
+   "url": "https://m.bunjang.co.kr/products/219309396",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457601903,
+   "title": "풋조이 골프 파우치 미개봉",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:52:34Z",
+   "url": "https://m.bunjang.co.kr/products/457601903",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464657336,
+   "title": "(23호) 나이키 풋조이 헤지스 엑스기어 골프 양피장갑 새제품 8개",
+   "price": 74000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:41:16Z",
+   "url": "https://m.bunjang.co.kr/products/464657336",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465656583,
+   "title": "풋조이 FJ 패딩 퍼 귀달이 트루퍼햇 모자 블랙 프리",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:21:57Z",
+   "url": "https://m.bunjang.co.kr/products/465656583",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450826766,
+   "title": "풋조이 볼캡 화이트/블랙 새상품",
+   "price": 171000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:03:58Z",
+   "url": "https://m.bunjang.co.kr/products/450826766",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 465619606,
    "title": "풋조이 프리스타일 골프화 255(265)",
    "price": 69000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T18:06:12Z",
+   "updated_at": "2026-12-29T23:40:02Z",
    "url": "https://m.bunjang.co.kr/products/465619606",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431867320,
+   "title": "풋조이 하이퍼플렉스 보아 골프화 260mm",
+   "price": 98000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T23:29:57Z",
+   "url": "https://m.bunjang.co.kr/products/431867320",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 445894371,
+   "title": "FJ 풋조이 남성 반집업 티셔츠 그레이/블랙 (105)",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T23:28:51Z",
+   "url": "https://m.bunjang.co.kr/products/445894371",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463237602,
+   "title": "풋조이 구스 패딩베스트 S",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T23:04:22Z",
+   "url": "https://m.bunjang.co.kr/products/463237602",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -58,19 +402,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 459976508,
-   "title": "(새상품)풋조이 골프 여성 퀼트룩 피싱 기모 하프집업 반집업 S 골프웨어",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:54:59Z",
-   "url": "https://m.bunjang.co.kr/products/459976508",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 464661680,
@@ -90,29 +421,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T14:02:46Z",
    "url": "https://m.bunjang.co.kr/products/465573978",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 354615806,
-   "title": "풋조이 니트패딩 L사이즈 팝니다",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:00:42Z",
-   "url": "https://m.bunjang.co.kr/products/354615806",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460165775,
-   "title": "풋조이 터트넥니트 100사이즈 팝니다",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:00:31Z",
-   "url": "https://m.bunjang.co.kr/products/460165775",
-   "favorites": 6,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -128,35 +437,13 @@
    "condition": "중고"
   },
   {
-   "pid": 391523211,
-   "title": "풋조이 집업 기모",
-   "price": 63000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:55:03Z",
-   "url": "https://m.bunjang.co.kr/products/391523211",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465482919,
    "title": "정품) 풋조이 여성 네이비 화이트 지퍼 기모 패딩 조끼",
    "price": 53000,
    "status": "SELLING",
    "updated_at": "2026-12-29T09:24:20Z",
    "url": "https://m.bunjang.co.kr/products/465482919",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440794669,
-   "title": "풋조이 울 FJ1857 남성 골프바지",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T09:09:24Z",
-   "url": "https://m.bunjang.co.kr/products/440794669",
-   "favorites": 3,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -168,17 +455,6 @@
    "updated_at": "2026-12-29T08:56:52Z",
    "url": "https://m.bunjang.co.kr/products/465474489",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465319135,
-   "title": "풋조이골프정품방풍후리스자켓여성 S",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:44:56Z",
-   "url": "https://m.bunjang.co.kr/products/465319135",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -220,35 +496,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 349493465,
-   "title": "풋조이 골프화",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:07:02Z",
-   "url": "https://m.bunjang.co.kr/products/349493465",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452824058,
-   "title": "풋조이 flow 여성 골프화 스파이크리스 boa 230 사이즈6 와이드 92370 보아",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:03:19Z",
-   "url": "https://m.bunjang.co.kr/products/452824058",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465427434,
    "title": "FJ 풋조이 경량 패딩 조끼 그레이",
    "price": 75000,
    "status": "SELLING",
    "updated_at": "2026-12-29T06:23:11Z",
    "url": "https://m.bunjang.co.kr/products/465427434",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -259,18 +513,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T05:58:20Z",
    "url": "https://m.bunjang.co.kr/products/465420209",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465391410,
-   "title": "FJ 풋조이 기능성 반팔 카라티셔츠 L",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:16:33Z",
-   "url": "https://m.bunjang.co.kr/products/465391410",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -284,19 +527,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 398925660,
-   "title": "풋조이 PRO/SL 골프화 블랙 새상품",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:16:40Z",
-   "url": "https://m.bunjang.co.kr/products/398925660",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 412156228,
@@ -334,37 +564,13 @@
    "condition": "중고"
   },
   {
-   "pid": 464141425,
-   "title": "풋조이 골프 미니 백 샌드 새상품",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:18:38Z",
-   "url": "https://m.bunjang.co.kr/products/464141425",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465270001,
-   "title": "풋조이 조끼. 구스",
-   "price": 125000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T13:57:17Z",
-   "url": "https://m.bunjang.co.kr/products/465270001",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465239669,
    "title": "(67) 여성용 풋조이 FJ 골프 속기모 동계 방한 팬츠 바지",
    "price": 50000,
    "status": "SELLING",
    "updated_at": "2026-12-28T12:26:21Z",
    "url": "https://m.bunjang.co.kr/products/465239669",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -375,7 +581,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T07:55:53Z",
    "url": "https://m.bunjang.co.kr/products/465160399",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -404,36 +610,12 @@
    "condition": "중고"
   },
   {
-   "pid": 464657336,
-   "title": "(23호) 나이키 풋조이 헤지스 엑스기어 골프 양피장갑 새제품 8개",
-   "price": 74000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T02:46:28Z",
-   "url": "https://m.bunjang.co.kr/products/464657336",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 465062587,
    "title": "풋조이 플로우 2.0 골프화 55424",
    "price": 86000,
    "status": "SELLING",
    "updated_at": "2026-12-28T01:25:18Z",
    "url": "https://m.bunjang.co.kr/products/465062587",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460859800,
-   "title": "풋조이 PRO/SL 26 여성 골프화 화이트 블루",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T00:03:34Z",
-   "url": "https://m.bunjang.co.kr/products/460859800",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -461,24 +643,13 @@
    "condition": "중고"
   },
   {
-   "pid": 424545794,
-   "title": "타이틀리스트 풋조이바지(정품)",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T16:11:56Z",
-   "url": "https://m.bunjang.co.kr/products/424545794",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464947083,
    "title": "풋조이 여성 골프웨어 95,000원",
    "price": 95000,
    "status": "SELLING",
    "updated_at": "2026-12-27T12:03:11Z",
    "url": "https://m.bunjang.co.kr/products/464947083",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -529,24 +700,13 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 456149935,
-   "title": "[정품]풋조이(FootJoy) 여성 경량 패딩 골프 조끼 S~M",
-   "price": 79000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T12:38:00Z",
-   "url": "https://m.bunjang.co.kr/products/456149935",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464635571,
    "title": "풋조이 투어 알파보아 남성 골프화 270",
    "price": 65000,
    "status": "SELLING",
    "updated_at": "2026-12-26T11:54:44Z",
    "url": "https://m.bunjang.co.kr/products/464635571",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -590,7 +750,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T05:16:18Z",
    "url": "https://m.bunjang.co.kr/products/456383665",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -623,7 +783,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T14:21:32Z",
    "url": "https://m.bunjang.co.kr/products/464379922",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -661,23 +821,23 @@
    "condition": "중고"
   },
   {
-   "pid": 458781321,
-   "title": "풋조이(FootJoy) 여성 경량 후드 패딩 집업 자켓 / 여 M 블랙 화이트)",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T10:41:08Z",
-   "url": "https://m.bunjang.co.kr/products/458781321",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464042036,
    "title": "풋조이 아쿠쉬네트 코리아 정품 우비 비옷 발수자켓",
    "price": 45000,
    "status": "SELLING",
    "updated_at": "2026-12-24T09:00:30Z",
    "url": "https://m.bunjang.co.kr/products/464042036",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464032108,
+   "title": "(275) 풋조이 맨스 아크 SL 스파이크리스 골프화",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-24T08:22:32Z",
+   "url": "https://m.bunjang.co.kr/products/464032108",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -716,39 +876,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463830871,
-   "title": "풋조이(FJ) 공용 그레이 아가일 메리노울 방풍 반집업 골프니트",
-   "price": 118000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:06:57Z",
-   "url": "https://m.bunjang.co.kr/products/463830871",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463746609,
-   "title": "풋조이 블랙 남자 카라티 95",
-   "price": 51000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T08:14:25Z",
-   "url": "https://m.bunjang.co.kr/products/463746609",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463730023,
-   "title": "40 풋조이 신형 남성 봄여름 골프바지 빅사이즈 XXXL",
-   "price": 52000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T07:06:34Z",
-   "url": "https://m.bunjang.co.kr/products/463730023",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456143602,
    "title": "풋조이 트래디션 골프화",
    "price": 120000,
@@ -760,56 +887,12 @@
    "condition": "중고"
   },
   {
-   "pid": 463704662,
-   "title": "풋조이 화이트 남자 바지 31인치",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T05:24:26Z",
-   "url": "https://m.bunjang.co.kr/products/463704662",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463637361,
-   "title": "[상태좋음] 풋조이(FJ) 반집업니트 그레이 공용 골프 메리노울 안감방풍 긴팔 L",
-   "price": 118000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T23:35:38Z",
-   "url": "https://m.bunjang.co.kr/products/463637361",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463569080,
-   "title": "풋조이 블랙 와이드 겨울팬츠 67",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:52:13Z",
-   "url": "https://m.bunjang.co.kr/products/463569080",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 224936412,
    "title": "풋조이 스파이크리스 여성골프화 스트리트 하이탑 골프화 (230) HA78",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-22T10:32:18Z",
    "url": "https://m.bunjang.co.kr/products/224936412",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463237602,
-   "title": "풋조이 구스 패딩베스트 S",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-21T11:05:37Z",
-   "url": "https://m.bunjang.co.kr/products/463237602",
    "favorites": 3,
    "tags": [],
    "condition": "중고"
@@ -878,7 +961,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T07:29:10Z",
    "url": "https://m.bunjang.co.kr/products/462474638",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -907,17 +990,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461915377,
-   "title": "풋조이 경량 패딩",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-18T23:47:36Z",
-   "url": "https://m.bunjang.co.kr/products/461915377",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461860004,
    "title": "풋조이 말본 콜라보 골프화",
    "price": 100000,
@@ -925,28 +997,6 @@
    "updated_at": "2026-12-17T06:14:06Z",
    "url": "https://m.bunjang.co.kr/products/461860004",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461591266,
-   "title": "풋조이 체크 반바지",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T06:54:33Z",
-   "url": "https://m.bunjang.co.kr/products/461591266",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452656304,
-   "title": "골프화 남성 풋조이 보아 25",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T12:25:07Z",
-   "url": "https://m.bunjang.co.kr/products/452656304",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -969,17 +1019,6 @@
    "updated_at": "2026-12-15T03:23:24Z",
    "url": "https://m.bunjang.co.kr/products/460998560",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 362703449,
-   "title": "풋조이 하이퍼플렉스 보아 골프화 275mm",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-14T11:50:29Z",
-   "url": "https://m.bunjang.co.kr/products/362703449",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -1171,17 +1210,6 @@
    "condition": "중고"
   },
   {
-   "pid": 431867320,
-   "title": "풋조이 하이퍼플렉스 보아 골프화 260mm",
-   "price": 98000,
-   "status": "SELLING",
-   "updated_at": "2026-11-27T23:35:04Z",
-   "url": "https://m.bunjang.co.kr/products/431867320",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 452130454,
    "title": "풋조이 플렉스 XP 골프화",
    "price": 65000,
@@ -1191,29 +1219,7 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 450322051,
-   "title": "풋조이 여성 골프화 225mm",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-11-20T15:39:03Z",
-   "url": "https://m.bunjang.co.kr/products/450322051",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450465213,
-   "title": "j 풋조이 울트라 보아 골프화 255",
-   "price": 49900,
-   "status": "SELLING",
-   "updated_at": "2026-11-19T04:26:49Z",
-   "url": "https://m.bunjang.co.kr/products/450465213",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:29:07+09:00"
+ "collected_at": "2026-12-31T06:32:02+09:00"
 }

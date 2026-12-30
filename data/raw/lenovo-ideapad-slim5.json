@@ -5,31 +5,53 @@
   "레노버 아이디어패드 슬림5"
  ],
  "search_totals": {
-  "아이디어패드 슬림5": 36,
-  "레노버 아이디어패드 슬림5": 35
+  "아이디어패드 슬림5": 33,
+  "레노버 아이디어패드 슬림5": 32
  },
- "fetched": 71,
- "unique": 36,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 65,
+ "unique": 33,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 31,
+ "dropped": 26,
  "stats": {
-  "count": 5,
+  "count": 7,
+  "count_before_iqr": 7,
   "median": 700000,
-  "mean": 688000,
-  "p25": 460000,
-  "p75": 880000,
-  "min": 460000,
-  "max": 880000,
-  "small_sample": true
+  "mean": 685357,
+  "p25": 600000,
+  "p75": 817500,
+  "min": 400000,
+  "max": 880000
  },
  "listings": [
   {
+   "pid": 465792430,
+   "title": "아이디어패드 슬림5 16IMH 16IMH9 83DC0070KR 코어울트라5 16GB 512GB 11",
+   "price": 817500,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:25:33Z",
+   "url": "https://m.bunjang.co.kr/products/465792430",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465719077,
+   "title": "레노버 아이디어패드 슬림5 14인치",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:29:30Z",
+   "url": "https://m.bunjang.co.kr/products/465719077",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 463865847,
    "title": "레노버 아이디어패드 슬림 5 노트북",
-   "price": 460000,
+   "price": 400000,
    "status": "SELLING",
    "updated_at": "2026-12-23T15:05:57Z",
    "url": "https://m.bunjang.co.kr/products/463865847",
@@ -82,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:55:27+09:00"
+ "collected_at": "2026-12-31T06:03:50+09:00"
 }

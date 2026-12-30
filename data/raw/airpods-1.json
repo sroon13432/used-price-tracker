@@ -5,24 +5,38 @@
   "에어팟 1세대"
  ],
  "search_totals": {
-  "에어팟 1": 3082,
-  "에어팟 1세대": 1297
+  "에어팟 1": 3080,
+  "에어팟 1세대": 1295
  },
  "fetched": 240,
  "unique": 238,
- "kept": 1,
- "used_for_stats": 0,
+ "kept": 2,
+ "used_for_stats": 1,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 237,
+ "dropped": 236,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 70000,
+  "mean": 70000,
+  "p25": 70000,
+  "p75": 70000,
+  "min": 70000,
+  "max": 70000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 316465414,
+   "title": "에어팟 1세대",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:56:58Z",
+   "url": "https://m.bunjang.co.kr/products/316465414",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465024329,
    "title": "[배터리 신품교체] 에어팟1세대",
@@ -38,5 +52,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-30T06:43:31+09:00"
+ "collected_at": "2026-12-31T06:41:27+09:00"
 }

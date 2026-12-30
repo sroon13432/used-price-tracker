@@ -4,26 +4,37 @@
   "LG 전자레인지"
  ],
  "search_totals": {
-  "LG 전자레인지": 24
+  "LG 전자레인지": 25
  },
- "fetched": 24,
- "unique": 23,
- "kept": 12,
- "used_for_stats": 10,
+ "fetched": 25,
+ "unique": 24,
+ "kept": 13,
+ "used_for_stats": 11,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
   "count": 9,
-  "count_before_iqr": 10,
-  "median": 55000,
-  "mean": 66667,
-  "p25": 47500,
-  "p75": 76000,
-  "min": 45000,
-  "max": 138000
+  "count_before_iqr": 11,
+  "median": 50000,
+  "mean": 55778,
+  "p25": 45000,
+  "p75": 68500,
+  "min": 40000,
+  "max": 80000
  },
  "listings": [
+  {
+   "pid": 465920241,
+   "title": "LG전자 화이트 전자레인지",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T19:11:28Z",
+   "url": "https://m.bunjang.co.kr/products/465920241",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465069289,
    "title": "(새상품) (정품) LG 프리미엄 내열유리 다용도 밀폐 용기+진공 펌프 / 오븐 / 전자레인지",
@@ -161,5 +172,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:05:08+09:00"
+ "collected_at": "2026-12-31T06:08:31+09:00"
 }

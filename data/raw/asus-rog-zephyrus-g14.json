@@ -7,27 +7,49 @@
  ],
  "search_totals": {
   "ROG 제피러스 G14": 3,
-  "ASUS G14": 54,
+  "ASUS G14": 51,
   "제피러스 G14": 10
  },
- "fetched": 67,
- "unique": 59,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 64,
+ "unique": 56,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 54,
+ "dropped": 50,
  "stats": {
-  "count": 5,
-  "median": 920000,
-  "mean": 1036000,
-  "p25": 830000,
-  "p75": 1450000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 1000000,
+  "mean": 1113333,
+  "p25": 882500,
+  "p75": 1462500,
   "min": 830000,
-  "max": 1450000,
-  "small_sample": true
+  "max": 1500000
  },
  "listings": [
+  {
+   "pid": 465690057,
+   "title": "Asus 제피러스 G14 화이트 4060",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T15:01:22Z",
+   "url": "https://m.bunjang.co.kr/products/465690057",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464907574,
+   "title": "ASUS ROG 제피러스 G14 4070 게이밍노트북",
+   "price": 1450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:44:42Z",
+   "url": "https://m.bunjang.co.kr/products/464907574",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 412395829,
    "title": "아수스 노트북  제피러스 G14 RTX 3060",
@@ -46,18 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T03:42:39Z",
    "url": "https://m.bunjang.co.kr/products/464965004",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464907574,
-   "title": "ASUS ROG 제피러스 G14 4070 게이밍노트북",
-   "price": 1450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T23:35:03Z",
-   "url": "https://m.bunjang.co.kr/products/464907574",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -86,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:40:35+09:00"
+ "collected_at": "2026-12-31T05:45:01+09:00"
 }

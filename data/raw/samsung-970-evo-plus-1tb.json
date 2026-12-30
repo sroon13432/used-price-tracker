@@ -8,45 +8,34 @@
  "search_totals": {
   "970 EVO PLUS 1TB": 10,
   "970 에보 플러스": 0,
-  "970evo 1tb": 18
+  "970evo 1tb": 19
  },
- "fetched": 28,
- "unique": 18,
+ "fetched": 29,
+ "unique": 19,
  "kept": 17,
  "used_for_stats": 17,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 1,
+ "dropped": 2,
  "stats": {
   "count": 17,
   "count_before_iqr": 17,
   "median": 205000,
-  "mean": 209341,
-  "p25": 183500,
+  "mean": 209929,
+  "p25": 188500,
   "p75": 228000,
   "min": 180000,
   "max": 275000
  },
  "listings": [
   {
-   "pid": 464111779,
-   "title": "삼성전자 970 EVO Plus NVMe M.2 SSD 1TB D램 탑재",
-   "price": 195000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T15:42:14Z",
-   "url": "https://m.bunjang.co.kr/products/464111779",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463638117,
    "title": "삼성 970 EVO 1TB NVMe M.2 SSD 3개",
-   "price": 180000,
+   "price": 190000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T15:11:22Z",
+   "updated_at": "2026-12-30T15:48:11Z",
    "url": "https://m.bunjang.co.kr/products/463638117",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -55,9 +44,20 @@
    "title": "삼성 970evo plus 1tb ssd,kingston nv2 PCIe4.0 ssd 2tb 판매",
    "price": 275000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T12:43:32Z",
+   "updated_at": "2026-12-30T11:46:55Z",
    "url": "https://m.bunjang.co.kr/products/463940642",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464111779,
+   "title": "삼성전자 970 EVO Plus NVMe M.2 SSD 1TB D램 탑재",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T15:42:14Z",
+   "url": "https://m.bunjang.co.kr/products/464111779",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -216,5 +216,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:45:37+09:00"
+ "collected_at": "2026-12-31T05:49:44+09:00"
 }

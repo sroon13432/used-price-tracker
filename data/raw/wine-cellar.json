@@ -4,20 +4,20 @@
   "와인셀러"
  ],
  "search_totals": {
-  "와인셀러": 52
+  "와인셀러": 51
  },
- "fetched": 52,
- "unique": 51,
- "kept": 27,
+ "fetched": 51,
+ "unique": 50,
+ "kept": 26,
  "used_for_stats": 17,
- "excluded_new": 10,
+ "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 24,
  "stats": {
   "count": 15,
   "count_before_iqr": 17,
-  "median": 150000,
-  "mean": 183267,
+  "median": 120000,
+  "mean": 180600,
   "p25": 108000,
   "p75": 200000,
   "min": 90000,
@@ -25,26 +25,13 @@
  },
  "listings": [
   {
-   "pid": 465545271,
-   "title": "미개봉 새상품) LG 디오스 오브제컬렉션 와인셀러 베이지 W0082GBE (25년 7월 제조)",
-   "price": 290000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:36:33Z",
-   "url": "https://m.bunjang.co.kr/products/465545271",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 449318405,
    "title": "쿠잉 와인셀러 미니냉장고",
    "price": 110000,
    "status": "SELLING",
    "updated_at": "2026-12-28T11:38:13Z",
    "url": "https://m.bunjang.co.kr/products/449318405",
-   "favorites": 2,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -75,7 +62,7 @@
   {
    "pid": 464051309,
    "title": "개조 와인셀러 인큐 판매해요!",
-   "price": 150000,
+   "price": 110000,
    "status": "SELLING",
    "updated_at": "2026-12-24T09:39:29Z",
    "url": "https://m.bunjang.co.kr/products/464051309",
@@ -90,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T10:47:41Z",
    "url": "https://m.bunjang.co.kr/products/463231882",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -159,7 +146,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-02T22:38:52Z",
    "url": "https://m.bunjang.co.kr/products/431876645",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -345,5 +332,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:29:07+09:00"
+ "collected_at": "2026-12-31T06:27:20+09:00"
 }

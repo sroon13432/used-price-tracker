@@ -5,27 +5,38 @@
   "RTX 2060 6GB"
  ],
  "search_totals": {
-  "RTX 2060": 711,
+  "RTX 2060": 701,
   "RTX 2060 6GB": 31
  },
- "fetched": 138,
- "unique": 76,
+ "fetched": 151,
+ "unique": 78,
  "kept": 10,
  "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 66,
+ "dropped": 68,
  "stats": {
-  "count": 9,
+  "count": 10,
   "count_before_iqr": 10,
-  "median": 205000,
-  "mean": 204333,
-  "p25": 189500,
-  "p75": 222500,
-  "min": 170000,
+  "median": 197500,
+  "mean": 193246,
+  "p25": 170000,
+  "p75": 218750,
+  "min": 123456,
   "max": 230000
  },
  "listings": [
+  {
+   "pid": 422768039,
+   "title": "nvidia rtx2060 그래픽카드",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:04:16Z",
+   "url": "https://m.bunjang.co.kr/products/422768039",
+   "favorites": 71,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 447877931,
    "title": "급처!!) 풀박 상태좋운 기가바이트 RTX 2060 OC D6 6GB",
@@ -38,17 +49,6 @@
     "풀박스",
     "급처"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 464846117,
-   "title": "[2060] MSI 지포스 RTX 2060 게이밍 D6 6GB 트윈프로져7",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:23:07Z",
-   "url": "https://m.bunjang.co.kr/products/464846117",
-   "favorites": 4,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -69,7 +69,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T15:41:10Z",
    "url": "https://m.bunjang.co.kr/products/465013718",
-   "favorites": 8,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -113,7 +113,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T05:01:46Z",
    "url": "https://m.bunjang.co.kr/products/439968802",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -140,5 +140,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:00:20+09:00"
+ "collected_at": "2026-12-31T06:03:50+09:00"
 }

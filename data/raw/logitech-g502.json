@@ -4,22 +4,22 @@
   "로지텍 G502"
  ],
  "search_totals": {
-  "로지텍 G502": 68
+  "로지텍 G502": 72
  },
- "fetched": 68,
- "unique": 67,
+ "fetched": 72,
+ "unique": 71,
  "kept": 30,
  "used_for_stats": 23,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 41,
  "stats": {
   "count": 23,
   "count_before_iqr": 23,
   "median": 70000,
-  "mean": 67435,
+  "mean": 67261,
   "p25": 49000,
-  "p75": 82000,
+  "p75": 80000,
   "min": 42000,
   "max": 100000
  },
@@ -27,11 +27,22 @@
   {
    "pid": 462301208,
    "title": "로지텍 G502 LIGHTSPEED (무선 충전독 포함)",
-   "price": 82000,
+   "price": 79000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T13:26:40Z",
+   "updated_at": "2026-12-30T08:48:10Z",
    "url": "https://m.bunjang.co.kr/products/462301208",
    "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463807628,
+   "title": "로지텍 G502 무선",
+   "price": 43000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:35:56Z",
+   "url": "https://m.bunjang.co.kr/products/463807628",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -42,18 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T22:14:55Z",
    "url": "https://m.bunjang.co.kr/products/463860926",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463807628,
-   "title": "로지텍 G502 무선",
-   "price": 44000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:02:43Z",
-   "url": "https://m.bunjang.co.kr/products/463807628",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -64,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T02:45:12Z",
    "url": "https://m.bunjang.co.kr/products/458879280",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -369,5 +369,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:00:20+09:00"
+ "collected_at": "2026-12-31T06:03:50+09:00"
 }

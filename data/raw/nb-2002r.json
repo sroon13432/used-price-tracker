@@ -6,47 +6,367 @@
   "new balance 2002r"
  ],
  "search_totals": {
-  "뉴발란스 2002R": 621,
-  "뉴발 2002R": 621,
-  "new balance 2002r": 621
+  "뉴발란스 2002R": 622,
+  "뉴발 2002R": 622,
+  "new balance 2002r": 622
  },
  "fetched": 360,
  "unique": 120,
- "kept": 98,
- "used_for_stats": 94,
- "excluded_new": 4,
+ "kept": 97,
+ "used_for_stats": 89,
+ "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 22,
+ "dropped": 23,
  "stats": {
-  "count": 86,
-  "count_before_iqr": 94,
-  "median": 75500,
-  "mean": 79946,
+  "count": 78,
+  "count_before_iqr": 89,
+  "median": 72230,
+  "mean": 78697,
   "p25": 60000,
-  "p75": 91250,
+  "p75": 90000,
   "min": 40000,
   "max": 160000
  },
  "listings": [
   {
-   "pid": 446495491,
-   "title": "뉴발란스 2002R 블랙",
-   "price": 45000,
+   "pid": 434128543,
+   "title": "뉴발란스 2002R 딥 오션 그레이 슬레이트 270",
+   "price": 169000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T18:47:55Z",
-   "url": "https://m.bunjang.co.kr/products/446495491",
+   "updated_at": "2026-12-30T16:34:22Z",
+   "url": "https://m.bunjang.co.kr/products/434128543",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 456267486,
+   "title": "뉴발란스 2002R 웜 알파카",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T15:53:19Z",
+   "url": "https://m.bunjang.co.kr/products/456267486",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 417311960,
+   "title": "(새제품)뉴발란스 2002 그레이프 리프 m2002rgl 280 (마지막가격)",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T15:27:29Z",
+   "url": "https://m.bunjang.co.kr/products/417311960",
+   "favorites": 6,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 448888869,
+   "title": "뉴발란스 2002R 다크 그레이 270mm",
+   "price": 74460,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:41:10Z",
+   "url": "https://m.bunjang.co.kr/products/448888869",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465880717,
+   "title": "뉴발란스 x JJJJound 2002R 고어텍스 파인 270",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:15:36Z",
+   "url": "https://m.bunjang.co.kr/products/465880717",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 386883778,
+   "title": "뉴발란스 2002R 빈티지 네이비 250",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T13:13:56Z",
+   "url": "https://m.bunjang.co.kr/products/386883778",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459368139,
+   "title": "뉴발란스 2002r 나이트워치 그린 290",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:40:55Z",
+   "url": "https://m.bunjang.co.kr/products/459368139",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 369643692,
+   "title": "뉴발란스 2002R 그레이 스니커즈 290",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:26:18Z",
+   "url": "https://m.bunjang.co.kr/products/369643692",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 423353703,
+   "title": "뉴발란스 2002r 프리미엄빈티지 네이비(270) 판매",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:17:35Z",
+   "url": "https://m.bunjang.co.kr/products/423353703",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 449551644,
+   "title": "뉴발란스 2002R 네이비 (275)",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T11:02:26Z",
+   "url": "https://m.bunjang.co.kr/products/449551644",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465794837,
+   "title": "뉴발란스 2002R 그레이 블랙",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:34:00Z",
+   "url": "https://m.bunjang.co.kr/products/465794837",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
-   "pid": 465617470,
-   "title": "245 / 뉴발란스 ML2002R0 그레이",
+   "pid": 447306493,
+   "title": "[240] 뉴발란스 2002 R 스페셜 빈티지 베이지 운동화",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:23:04Z",
+   "url": "https://m.bunjang.co.kr/products/447306493",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 438247129,
+   "title": "뉴발란스 2002R 그레이 (245)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:10:21Z",
+   "url": "https://m.bunjang.co.kr/products/438247129",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461857479,
+   "title": "두하빈티지 245 뉴발란스 2002R 뮬 마블헤드 스니커즈",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:26:06Z",
+   "url": "https://m.bunjang.co.kr/products/461857479",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459128655,
+   "title": "뉴발란스 2002R 운동화 빈티지 265 새상품 판매합니다",
    "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T17:36:56Z",
-   "url": "https://m.bunjang.co.kr/products/465617470",
+   "updated_at": "2026-12-30T07:44:56Z",
+   "url": "https://m.bunjang.co.kr/products/459128655",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 460855990,
+   "title": "뉴발란스 자운드 2002r 270사이즈",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:14:00Z",
+   "url": "https://m.bunjang.co.kr/products/460855990",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442301391,
+   "title": "뉴발란스 2002R 프로텍션팩 레인 클라우드 그레이 285",
+   "price": 159000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T07:12:53Z",
+   "url": "https://m.bunjang.co.kr/products/442301391",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 291254945,
+   "title": "뉴발란스 2002R 280",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:59:06Z",
+   "url": "https://m.bunjang.co.kr/products/291254945",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465705101,
+   "title": "뉴발란스 2002R 그레이/블루 245mm",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:38:53Z",
+   "url": "https://m.bunjang.co.kr/products/465705101",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 321767120,
+   "title": "[뉴발란스230/새상품/미개봉] 2002R 다크 네이비",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:35:31Z",
+   "url": "https://m.bunjang.co.kr/products/321767120",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465276885,
+   "title": "뉴발란스 2002R 스니커즈 270",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:25:29Z",
+   "url": "https://m.bunjang.co.kr/products/465276885",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 332012546,
+   "title": "270 뉴발란스 2002R 러스트 옥사이드 M2002RCB",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:54:58Z",
+   "url": "https://m.bunjang.co.kr/products/332012546",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464152493,
+   "title": "235) 뉴발란스 2002r 그레이",
+   "price": 86000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:46:51Z",
+   "url": "https://m.bunjang.co.kr/products/464152493",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 204470842,
+   "title": "[새제품] 뉴발란스 X 디스이즈네버댓 2002R (265)",
+   "price": 360000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T03:08:06Z",
+   "url": "https://m.bunjang.co.kr/products/204470842",
+   "favorites": 14,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465108978,
+   "title": "뉴발란스 2002R 러스트 옥사이드 260",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:44:57Z",
+   "url": "https://m.bunjang.co.kr/products/465108978",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 386174598,
+   "title": "(새제품) 뉴발란스 x 키스 2002R 슬레이트 그레이 285",
+   "price": 285000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:36:27Z",
+   "url": "https://m.bunjang.co.kr/products/386174598",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 459600638,
+   "title": "뉴발란스 2002R 이클립스 캐슬락 네이비 사이즈265 박스,여분네이비끈포함 팝니다",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:31:24Z",
+   "url": "https://m.bunjang.co.kr/products/459600638",
+   "favorites": 3,
+   "tags": [
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 459793414,
+   "title": "뉴발란스 2002R 카키 올리브 260",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:23:46Z",
+   "url": "https://m.bunjang.co.kr/products/459793414",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450316682,
+   "title": "뉴발란스 2002R 블랙 265",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:14:54Z",
+   "url": "https://m.bunjang.co.kr/products/450316682",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 381366964,
+   "title": "뉴발란스 2002R 아이보리 운동화",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T22:20:28Z",
+   "url": "https://m.bunjang.co.kr/products/381366964",
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -62,28 +382,6 @@
    "condition": "중고"
   },
   {
-   "pid": 444024031,
-   "title": "뉴발란스 2002R 베이지 블루 280",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T15:55:40Z",
-   "url": "https://m.bunjang.co.kr/products/444024031",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448888869,
-   "title": "뉴발란스 2002R 다크 그레이 270mm",
-   "price": 74460,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:27:27Z",
-   "url": "https://m.bunjang.co.kr/products/448888869",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465560610,
    "title": "뉴발란스 2002R 그레이 운동화(280)",
    "price": 50000,
@@ -95,57 +393,13 @@
    "condition": "중고"
   },
   {
-   "pid": 438247129,
-   "title": "뉴발란스 2002R 그레이 (245)",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:18:54Z",
-   "url": "https://m.bunjang.co.kr/products/438247129",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 386883778,
-   "title": "뉴발란스 2002R 빈티지 네이비 250",
-   "price": 59000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T11:39:49Z",
-   "url": "https://m.bunjang.co.kr/products/386883778",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447306493,
-   "title": "[240] 뉴발란스 2002 R 스페셜 빈티지 베이지 운동화",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T11:12:15Z",
-   "url": "https://m.bunjang.co.kr/products/447306493",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402680018,
-   "title": "뉴발란스 2002R 브라운블랙 275",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:54:36Z",
-   "url": "https://m.bunjang.co.kr/products/402680018",
-   "favorites": 22,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465501043,
    "title": "[270] 뉴발란스 2002r 프리미엄 빈티지 네이비 그레이",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-29T10:26:51Z",
    "url": "https://m.bunjang.co.kr/products/465501043",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -161,46 +415,13 @@
    "condition": "중고"
   },
   {
-   "pid": 291254945,
-   "title": "뉴발란스 2002R 280",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:13:43Z",
-   "url": "https://m.bunjang.co.kr/products/291254945",
-   "favorites": 8,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459793414,
-   "title": "뉴발란스 2002R 카키 올리브 260",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:12:52Z",
-   "url": "https://m.bunjang.co.kr/products/459793414",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465276885,
-   "title": "뉴발란스 2002R 스니커즈 270",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:07:41Z",
-   "url": "https://m.bunjang.co.kr/products/465276885",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456790746,
    "title": "Newbalance뉴발란스/U2002R/AP",
    "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-29T07:10:22Z",
    "url": "https://m.bunjang.co.kr/products/456790746",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -212,52 +433,6 @@
    "updated_at": "2026-12-29T07:04:58Z",
    "url": "https://m.bunjang.co.kr/products/463995167",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459128655,
-   "title": "뉴발란스 2002R 운동화 265 새상품 판매합니다",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:22:53Z",
-   "url": "https://m.bunjang.co.kr/products/459128655",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 239014743,
-   "title": "뉴발란스 2002r ML2002RA (240)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T03:31:44Z",
-   "url": "https://m.bunjang.co.kr/products/239014743",
-   "favorites": 36,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460855990,
-   "title": "뉴발란스 자운드 2002r 270사이즈",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:44:06Z",
-   "url": "https://m.bunjang.co.kr/products/460855990",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465108978,
-   "title": "뉴발란스 2002R 러스트 옥사이드 260",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T02:22:19Z",
-   "url": "https://m.bunjang.co.kr/products/465108978",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -361,17 +536,6 @@
    "condition": "중고"
   },
   {
-   "pid": 456267486,
-   "title": "뉴발란스 2002R 웜 알파카",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T04:21:28Z",
-   "url": "https://m.bunjang.co.kr/products/456267486",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 456933049,
    "title": "(정품) 뉴발란스 2002R 스톤",
    "price": 55000,
@@ -394,19 +558,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459600638,
-   "title": "뉴발란스 2002R 이클립스 캐슬락 네이비 사이즈265 박스,여분네이비끈포함 팝니다",
-   "price": 76000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T09:38:11Z",
-   "url": "https://m.bunjang.co.kr/products/459600638",
-   "favorites": 3,
-   "tags": [
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
    "pid": 461098161,
    "title": "뉴발란스 2002R 260",
    "price": 50000,
@@ -424,17 +575,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T01:47:35Z",
    "url": "https://m.bunjang.co.kr/products/462912700",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464152493,
-   "title": "235) 뉴발란스 2002r 그레이",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T16:57:53Z",
-   "url": "https://m.bunjang.co.kr/products/464152493",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -479,7 +619,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T09:03:35Z",
    "url": "https://m.bunjang.co.kr/products/365363990",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -490,7 +630,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T07:50:25Z",
    "url": "https://m.bunjang.co.kr/products/464022897",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -528,17 +668,6 @@
    "condition": "중고"
   },
   {
-   "pid": 459368139,
-   "title": "뉴발란스 2002r 나이트워치 그린 290",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T02:02:25Z",
-   "url": "https://m.bunjang.co.kr/products/459368139",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463656798,
    "title": "뉴발란스 2002R 프리미엄 빈티지 그레이 280 (국내 정발 풀구성)",
    "price": 90000,
@@ -563,17 +692,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 463411796,
-   "title": "뉴발란스 2002R 그레이",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T04:32:07Z",
-   "url": "https://m.bunjang.co.kr/products/463411796",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463405162,
    "title": "o 뉴발란스 2002 r 남성운동화280",
    "price": 80000,
@@ -592,17 +710,6 @@
    "updated_at": "2026-12-20T16:38:23Z",
    "url": "https://m.bunjang.co.kr/products/463048809",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451661886,
-   "title": "[260]뉴발란스 2002R 블랙",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T13:49:46Z",
-   "url": "https://m.bunjang.co.kr/products/451661886",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -636,17 +743,6 @@
    "updated_at": "2026-12-20T02:36:17Z",
    "url": "https://m.bunjang.co.kr/products/453611296",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451513045,
-   "title": "뉴발란스 2002R 그레이 245",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-20T01:10:09Z",
-   "url": "https://m.bunjang.co.kr/products/451513045",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -695,17 +791,6 @@
    "condition": "중고"
   },
   {
-   "pid": 461857479,
-   "title": "두하빈티지 245 뉴발란스 2002R 뮬 마블헤드 스니커즈",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-17T06:03:59Z",
-   "url": "https://m.bunjang.co.kr/products/461857479",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461822059,
    "title": "뉴발란스 2002R 오렌지 스웨이드 남성 신발",
    "price": 80000,
@@ -735,17 +820,6 @@
    "updated_at": "2026-12-15T20:00:56Z",
    "url": "https://m.bunjang.co.kr/products/461479383",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 365446368,
-   "title": "뉴발란스 2002R 남성운동화 260 송치 스니커즈 HD17",
-   "price": 126000,
-   "status": "SELLING",
-   "updated_at": "2026-12-15T10:21:26Z",
-   "url": "https://m.bunjang.co.kr/products/365446368",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -972,39 +1046,6 @@
    "condition": "중고"
   },
   {
-   "pid": 454941537,
-   "title": "뉴발란스 2002R 이클립스 캐슬락",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-11-29T05:56:06Z",
-   "url": "https://m.bunjang.co.kr/products/454941537",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453914851,
-   "title": "뉴발란스 2002R 그레이 스웨이드 운동화 280",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T09:00:56Z",
-   "url": "https://m.bunjang.co.kr/products/453914851",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453907309,
-   "title": "뉴발란스 2002R 회색 운동화 280",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T08:51:39Z",
-   "url": "https://m.bunjang.co.kr/products/453907309",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 453904644,
    "title": "뉴발란스 2002R 네이비 270mm",
    "price": 70000,
@@ -1012,17 +1053,6 @@
    "updated_at": "2026-11-28T08:48:13Z",
    "url": "https://m.bunjang.co.kr/products/453904644",
    "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 453747332,
-   "title": "뉴발란스 2002R 그레이 스웨이드 운동화 280",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-11-28T06:10:46Z",
-   "url": "https://m.bunjang.co.kr/products/453747332",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -1071,39 +1101,6 @@
    "condition": "중고"
   },
   {
-   "pid": 451475598,
-   "title": "뉴발란스 2002R 올리브 270",
-   "price": 175000,
-   "status": "SELLING",
-   "updated_at": "2026-11-23T01:21:50Z",
-   "url": "https://m.bunjang.co.kr/products/451475598",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451285056,
-   "title": "뉴발란스 2002R 네이비/그레이 스니커즈",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-11-22T07:28:23Z",
-   "url": "https://m.bunjang.co.kr/products/451285056",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447479499,
-   "title": "뉴발란으2002r 오라리에디션",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-11-10T10:40:36Z",
-   "url": "https://m.bunjang.co.kr/products/447479499",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 447325275,
    "title": "[280] 뉴발란스 2002R T2 그레이 New Balance 2002R ML2002R0 새상품",
    "price": 159000,
@@ -1117,5 +1114,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-30T05:50:38+09:00"
+ "collected_at": "2026-12-31T05:54:27+09:00"
 }

@@ -10,22 +10,55 @@
  },
  "fetched": 125,
  "unique": 63,
- "kept": 45,
- "used_for_stats": 45,
+ "kept": 46,
+ "used_for_stats": 46,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 17,
  "stats": {
-  "count": 44,
-  "count_before_iqr": 45,
-  "median": 4475000,
-  "mean": 4605455,
-  "p25": 3875000,
-  "p75": 5255000,
+  "count": 45,
+  "count_before_iqr": 46,
+  "median": 4450000,
+  "mean": 4602000,
+  "p25": 3900000,
+  "p75": 5220000,
   "min": 3300000,
   "max": 6500000
  },
  "listings": [
+  {
+   "pid": 338330299,
+   "title": "오메가 씨마스터 플래닛 오션 600M 45.5mm",
+   "price": 5500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T08:38:45Z",
+   "url": "https://m.bunjang.co.kr/products/338330299",
+   "favorites": 46,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465658146,
+   "title": "오메가 씨마스터 플래닛오션 3세대 오렌지 43.5mm",
+   "price": 4450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T01:28:44Z",
+   "url": "https://m.bunjang.co.kr/products/465658146",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455216963,
+   "title": "오메가 씨마스터 600 플래닛 오션 43.5mm 청판",
+   "price": 5400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T22:55:20Z",
+   "url": "https://m.bunjang.co.kr/products/455216963",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 455280378,
    "title": "오메가 씨마스터 플래닛오션PO 오렌지 42mm",
@@ -60,17 +93,6 @@
    "condition": "중고"
   },
   {
-   "pid": 338330299,
-   "title": "오메가 씨마스터 플래닛 오션 600M 45.5mm",
-   "price": 5500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T05:32:26Z",
-   "url": "https://m.bunjang.co.kr/products/338330299",
-   "favorites": 46,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464525423,
    "title": "오메가 씨마스터 플래닛오션 검판 42mm 스틸 오토매틱",
    "price": 4900000,
@@ -78,17 +100,6 @@
    "updated_at": "2026-12-26T05:56:25Z",
    "url": "https://m.bunjang.co.kr/products/464525423",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455216963,
-   "title": "오메가 씨마스터 600 플래닛 오션 43.5mm 청판",
-   "price": 5400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T13:57:10Z",
-   "url": "https://m.bunjang.co.kr/products/455216963",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -533,5 +544,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:29:07+09:00"
+ "collected_at": "2026-12-31T06:27:20+09:00"
 }

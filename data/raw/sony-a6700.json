@@ -6,47 +6,58 @@
   "알파 6700"
  ],
  "search_totals": {
-  "A6700": 233,
+  "A6700": 239,
   "소니 A6700": 25,
   "알파 6700": 4
  },
  "fetched": 149,
  "unique": 122,
- "kept": 10,
- "used_for_stats": 10,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 112,
+ "dropped": 111,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 1495000,
-  "mean": 1561000,
-  "p25": 1352500,
-  "p75": 1860000,
-  "min": 1280000,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 1490000,
+  "mean": 1530000,
+  "p25": 1350000,
+  "p75": 1850000,
+  "min": 1200000,
   "max": 1900000
  },
  "listings": [
   {
-   "pid": 465381633,
-   "title": "소니 알파 미러리스 A6700",
-   "price": 1300000,
+   "pid": 457302348,
+   "title": "Sony a6700 미러리스 카메라 sony 1650포함",
+   "price": 1350000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T03:43:19Z",
-   "url": "https://m.bunjang.co.kr/products/465381633",
-   "favorites": 0,
+   "updated_at": "2026-12-30T03:38:12Z",
+   "url": "https://m.bunjang.co.kr/products/457302348",
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 464759053,
    "title": "소니 a6700",
-   "price": 1280000,
+   "price": 1250000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T00:57:47Z",
+   "updated_at": "2026-12-29T22:08:30Z",
    "url": "https://m.bunjang.co.kr/products/464759053",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465381633,
+   "title": "소니 알파 미러리스 A6700",
+   "price": 1200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-29T03:43:19Z",
+   "url": "https://m.bunjang.co.kr/products/465381633",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -143,5 +154,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:40:35+09:00"
+ "collected_at": "2026-12-31T05:45:01+09:00"
 }

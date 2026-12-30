@@ -20,14 +20,25 @@
  "stats": {
   "count": 8,
   "count_before_iqr": 8,
-  "median": 490000,
-  "mean": 488750,
+  "median": 487500,
+  "mean": 481875,
   "p25": 457500,
-  "p75": 527500,
+  "p75": 515000,
   "min": 400000,
-  "max": 550000
+  "max": 530000
  },
  "listings": [
+  {
+   "pid": 464343427,
+   "title": "야마하 p125 건반",
+   "price": 495000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:31:30Z",
+   "url": "https://m.bunjang.co.kr/products/464343427",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465410788,
    "title": "야마하 디지털피아노 P-125",
@@ -46,18 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T13:22:09Z",
    "url": "https://m.bunjang.co.kr/products/377507987",
-   "favorites": 54,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464343427,
-   "title": "야마하 p125 건반",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T12:04:58Z",
-   "url": "https://m.bunjang.co.kr/products/464343427",
-   "favorites": 0,
+   "favorites": 55,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T04:54:37Z",
    "url": "https://m.bunjang.co.kr/products/456496483",
-   "favorites": 15,
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -117,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:55:27+09:00"
+ "collected_at": "2026-12-31T05:59:08+09:00"
 }

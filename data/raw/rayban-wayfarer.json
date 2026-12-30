@@ -4,20 +4,20 @@
   "레이밴 웨이페어러"
  ],
  "search_totals": {
-  "레이밴 웨이페어러": 82
+  "레이밴 웨이페어러": 81
  },
- "fetched": 82,
- "unique": 82,
- "kept": 36,
+ "fetched": 81,
+ "unique": 81,
+ "kept": 35,
  "used_for_stats": 26,
- "excluded_new": 10,
+ "excluded_new": 9,
  "excluded_variant": 0,
  "dropped": 46,
  "stats": {
   "count": 26,
   "count_before_iqr": 26,
   "median": 110000,
-  "mean": 114346,
+  "mean": 113577,
   "p25": 81500,
   "p75": 145000,
   "min": 50000,
@@ -25,26 +25,50 @@
  },
  "listings": [
   {
-   "pid": 465571643,
-   "title": "레이밴 오리지널 웨이페어러 RB2140-A 901 50사이즈 아시안핏",
-   "price": 119000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T13:54:54Z",
-   "url": "https://m.bunjang.co.kr/products/465571643",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 447083062,
    "title": "레이밴 웨이페어러",
    "price": 86000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T09:30:31Z",
+   "updated_at": "2026-12-30T07:01:31Z",
    "url": "https://m.bunjang.co.kr/products/447083062",
    "favorites": 6,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 464830183,
+   "title": "레이밴 일제 빈티지 웨이페어러",
+   "price": 135000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T05:09:32Z",
+   "url": "https://m.bunjang.co.kr/products/464830183",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465571643,
+   "title": "레이밴 오리지널 웨이페어러 RB2140-A 901 50사이즈 아시안핏",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T02:43:20Z",
+   "url": "https://m.bunjang.co.kr/products/465571643",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465278068,
+   "title": "[새상품/미착용] 레이밴 웨이페어러 푸퍼 RB4940 601 87 50 사이즈",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T00:46:05Z",
+   "url": "https://m.bunjang.co.kr/products/465278068",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 463502770,
@@ -53,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T09:23:00Z",
    "url": "https://m.bunjang.co.kr/products/463502770",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -64,18 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T07:12:59Z",
    "url": "https://m.bunjang.co.kr/products/463210792",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464830183,
-   "title": "레이밴 일제 빈티지 웨이페어러",
-   "price": 135000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T04:50:45Z",
-   "url": "https://m.bunjang.co.kr/products/464830183",
-   "favorites": 0,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -102,19 +115,6 @@
    "favorites": 8,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 465278068,
-   "title": "[새상품/미착용] 레이밴 웨이페어러 푸퍼 RB4940 601 87 50 사이즈",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:26:44Z",
-   "url": "https://m.bunjang.co.kr/products/465278068",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 461032810,
@@ -156,7 +156,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T04:33:31Z",
    "url": "https://m.bunjang.co.kr/products/463412090",
-   "favorites": 4,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -235,7 +235,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T09:37:14Z",
    "url": "https://m.bunjang.co.kr/products/348980536",
-   "favorites": 15,
+   "favorites": 14,
    "tags": [
     "미개봉/새것"
    ],
@@ -294,7 +294,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-20T10:58:32Z",
    "url": "https://m.bunjang.co.kr/products/387628058",
-   "favorites": 18,
+   "favorites": 17,
    "tags": [
     "미개봉/새것"
    ],
@@ -358,19 +358,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 441250698,
-   "title": "[54 새상품] 레이밴 오리지널 웨이페어러 클래식 폴리쉬드 블랙 프레임 그린 클래식 G-15 렌즈 로우 브릿지 핏",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-10-18T17:21:19Z",
-   "url": "https://m.bunjang.co.kr/products/441250698",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 426295464,
@@ -443,5 +430,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:29:07+09:00"
+ "collected_at": "2026-12-31T06:27:20+09:00"
 }

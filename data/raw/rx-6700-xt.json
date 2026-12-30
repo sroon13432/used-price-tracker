@@ -7,27 +7,38 @@
  ],
  "search_totals": {
   "RX 6700 XT": 21,
-  "6700 XT 그래픽카드": 3,
+  "6700 XT 그래픽카드": 2,
   "6700xt": 23
  },
- "fetched": 47,
+ "fetched": 46,
  "unique": 23,
- "kept": 3,
- "used_for_stats": 3,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 19,
  "stats": {
-  "count": 3,
+  "count": 4,
   "median": 355000,
-  "mean": 350000,
+  "mean": 358750,
   "p25": 340000,
-  "p75": 355000,
+  "p75": 385000,
   "min": 340000,
-  "max": 355000,
+  "max": 385000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465902643,
+   "title": "ASUS TUF Gaming RX 6700 XT 12GB OC 판매합니다.",
+   "price": 385000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T17:00:00Z",
+   "url": "https://m.bunjang.co.kr/products/465902643",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 414486480,
    "title": "사파이어 rx 6700xt 니트로+",
@@ -62,5 +73,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:35:43+09:00"
+ "collected_at": "2026-12-31T05:40:19+09:00"
 }

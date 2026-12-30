@@ -4,26 +4,37 @@
   "마샬 메이저"
  ],
  "search_totals": {
-  "마샬 메이저": 98
+  "마샬 메이저": 95
  },
- "fetched": 98,
- "unique": 98,
- "kept": 83,
- "used_for_stats": 67,
+ "fetched": 95,
+ "unique": 95,
+ "kept": 81,
+ "used_for_stats": 65,
  "excluded_new": 16,
  "excluded_variant": 0,
- "dropped": 15,
+ "dropped": 14,
  "stats": {
-  "count": 67,
-  "count_before_iqr": 67,
+  "count": 65,
+  "count_before_iqr": 65,
   "median": 110000,
-  "mean": 110037,
-  "p25": 94000,
+  "mean": 110269,
+  "p25": 92000,
   "p75": 130000,
   "min": 44000,
   "max": 180000
  },
  "listings": [
+  {
+   "pid": 455465135,
+   "title": "마샬 메이저4 블루투스 헤드폰 블랙, 베이지 A급",
+   "price": 130000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T09:22:53Z",
+   "url": "https://m.bunjang.co.kr/products/455465135",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465412995,
    "title": "마샬 MAJOR V 블루투스 헤드폰 마샬 메이저 5",
@@ -43,17 +54,6 @@
    "updated_at": "2026-12-29T03:38:45Z",
    "url": "https://m.bunjang.co.kr/products/451757549",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465349088,
-   "title": "마샬 메이저5 (Major V) 무선 헤드폰 블랙 색상",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:46:37Z",
-   "url": "https://m.bunjang.co.kr/products/465349088",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -106,17 +106,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 464895406,
-   "title": "마샬 메이저 5",
-   "price": 110000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:19:38Z",
-   "url": "https://m.bunjang.co.kr/products/464895406",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 458351456,
    "title": "마샬 메이저5 미드나잇 블루 미개봉 새상품(정품)",
    "price": 120000,
@@ -147,7 +136,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T15:20:43Z",
    "url": "https://m.bunjang.co.kr/products/447797652",
-   "favorites": 14,
+   "favorites": 13,
    "tags": [
     "AS/보증"
    ],
@@ -399,17 +388,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-03T07:46:37Z",
    "url": "https://m.bunjang.co.kr/products/404084809",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455465135,
-   "title": "마샬 메이저4 블루투스 헤드폰 블랙, 베이지 A급",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-11-30T02:23:26Z",
-   "url": "https://m.bunjang.co.kr/products/455465135",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -984,5 +962,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-30T06:38:44+09:00"
+ "collected_at": "2026-12-31T06:36:45+09:00"
 }

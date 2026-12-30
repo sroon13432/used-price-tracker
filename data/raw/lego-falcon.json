@@ -5,27 +5,49 @@
   "레고 밀레니엄 팔콘 75192"
  ],
  "search_totals": {
-  "레고 팔콘": 144,
-  "레고 밀레니엄 팔콘 75192": 9
+  "레고 팔콘": 143,
+  "레고 밀레니엄 팔콘 75192": 7
  },
- "fetched": 129,
+ "fetched": 127,
  "unique": 121,
  "kept": 13,
- "used_for_stats": 10,
- "excluded_new": 3,
+ "used_for_stats": 11,
+ "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 108,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
-  "median": 380000,
-  "mean": 465000,
-  "p25": 285000,
-  "p75": 677500,
+  "count": 11,
+  "count_before_iqr": 11,
+  "median": 370000,
+  "mean": 456364,
+  "p25": 300000,
+  "p75": 650000,
   "min": 240000,
   "max": 900000
  },
  "listings": [
+  {
+   "pid": 465878328,
+   "title": "올드 레고 7190 스타워즈 밀레니엄 팔콘 1세대",
+   "price": 370000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:06:58Z",
+   "url": "https://m.bunjang.co.kr/products/465878328",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 419797717,
+   "title": "스타워즈 밀레니엄팔콘 호환레고 8445피스 +거치대+리모컨+사운드+라이트키트 포함",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:21:33Z",
+   "url": "https://m.bunjang.co.kr/products/419797717",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462021439,
    "title": "레고 75192 밀레니엄 팔콘 미개봉 [소장용]",
@@ -62,24 +84,13 @@
    "condition": "중고"
   },
   {
-   "pid": 419797717,
-   "title": "스타워즈 밀레니엄팔콘 호환레고 8445피스 +거치대+리모컨+사운드+라이트키트 포함",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:55:54Z",
-   "url": "https://m.bunjang.co.kr/products/419797717",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464960343,
    "title": "레고 스타워즈 UCS 밀레니엄 팔콘 75192",
    "price": 650000,
    "status": "SELLING",
    "updated_at": "2026-12-27T12:42:36Z",
    "url": "https://m.bunjang.co.kr/products/464960343",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -93,19 +104,6 @@
    "favorites": 4,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 464223265,
-   "title": "레고 스타워즈 UCS 밀레니엄 팔콘 75192 미개봉",
-   "price": 820000,
-   "status": "SELLING",
-   "updated_at": "2026-12-25T04:21:04Z",
-   "url": "https://m.bunjang.co.kr/products/464223265",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 385115330,
@@ -176,5 +174,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:19:30+09:00"
+ "collected_at": "2026-12-31T06:22:37+09:00"
 }

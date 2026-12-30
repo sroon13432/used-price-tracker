@@ -5,27 +5,38 @@
   "ASUS TUF 게이밍 A16"
  ],
  "search_totals": {
-  "ASUS TUF A16": 37,
-  "ASUS TUF 게이밍 A16": 21
+  "ASUS TUF A16": 38,
+  "ASUS TUF 게이밍 A16": 22
  },
- "fetched": 58,
- "unique": 37,
- "kept": 9,
- "used_for_stats": 8,
+ "fetched": 60,
+ "unique": 38,
+ "kept": 10,
+ "used_for_stats": 9,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 28,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 702500,
-  "mean": 738000,
-  "p25": 454750,
-  "p75": 930000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 750000,
+  "mean": 817111,
+  "p25": 479500,
+  "p75": 1125000,
   "min": 420000,
-  "max": 1300000
+  "max": 1450000
  },
  "listings": [
+  {
+   "pid": 465891273,
+   "title": "ASUS TUF 게이밍 A16 RTX 5050",
+   "price": 1450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T14:56:05Z",
+   "url": "https://m.bunjang.co.kr/products/465891273",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462856837,
    "title": "ASUS TUF GAMING A16(더 이상 가격 안 내립니다.)",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T07:32:02Z",
    "url": "https://m.bunjang.co.kr/products/462856837",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -128,5 +139,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T05:55:27+09:00"
+ "collected_at": "2026-12-31T06:03:50+09:00"
 }

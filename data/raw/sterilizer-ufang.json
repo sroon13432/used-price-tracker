@@ -5,16 +5,16 @@
   "유팡 젖병소독기"
  ],
  "search_totals": {
-  "유팡": 30,
+  "유팡": 32,
   "유팡 젖병소독기": 16
  },
- "fetched": 46,
- "unique": 30,
- "kept": 11,
+ "fetched": 48,
+ "unique": 32,
+ "kept": 12,
  "used_for_stats": 11,
- "excluded_new": 0,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 19,
+ "dropped": 20,
  "stats": {
   "count": 11,
   "count_before_iqr": 11,
@@ -26,6 +26,19 @@
   "max": 250000
  },
  "listings": [
+  {
+   "pid": 465695784,
+   "title": "유팡 새제품미개봉",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T04:02:24Z",
+   "url": "https://m.bunjang.co.kr/products/465695784",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 465482726,
    "title": "유팡 젖병소독기 화이트",
@@ -55,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T05:38:28Z",
    "url": "https://m.bunjang.co.kr/products/463427411",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -88,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-05T22:06:00Z",
    "url": "https://m.bunjang.co.kr/products/437488445",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -148,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-30T06:19:30+09:00"
+ "collected_at": "2026-12-31T06:17:56+09:00"
 }
