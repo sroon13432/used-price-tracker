@@ -8,22 +8,33 @@
  },
  "fetched": 120,
  "unique": 118,
- "kept": 24,
- "used_for_stats": 19,
+ "kept": 23,
+ "used_for_stats": 18,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 94,
+ "dropped": 95,
  "stats": {
-  "count": 18,
-  "count_before_iqr": 19,
-  "median": 44000,
-  "mean": 54211,
+  "count": 16,
+  "count_before_iqr": 18,
+  "median": 43000,
+  "mean": 48738,
   "p25": 40000,
-  "p75": 62500,
+  "p75": 53750,
   "min": 40000,
-  "max": 100000
+  "max": 80000
  },
  "listings": [
+  {
+   "pid": 447279611,
+   "title": "프로미스나인 2022 하모니카키링,포카 콘서트",
+   "price": 43000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T01:10:06Z",
+   "url": "https://m.bunjang.co.kr/products/447279611",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456451412,
    "title": "tombo 톰보 트레몰로 하모니카 30홀 (새상품)",
@@ -38,17 +49,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 460360371,
-   "title": "빈티지 독일호너] 크로모니카 280(64크로매틱)원목바디하모니카C키",
-   "price": 96000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T04:11:36Z",
-   "url": "https://m.bunjang.co.kr/products/460360371",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 457442664,
    "title": "고전키티 하모니카 핑크",
    "price": 40000,
@@ -56,17 +56,6 @@
    "updated_at": "2026-12-28T01:27:25Z",
    "url": "https://m.bunjang.co.kr/products/457442664",
    "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447279611,
-   "title": "프로미스나인 2022 하모니카키링,포카 콘서트",
-   "price": 43000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T03:11:51Z",
-   "url": "https://m.bunjang.co.kr/products/447279611",
-   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -299,5 +288,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:41:27+09:00"
+ "collected_at": "2027-01-01T06:55:05+09:00"
 }

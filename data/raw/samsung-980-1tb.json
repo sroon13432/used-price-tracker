@@ -5,27 +5,49 @@
   "삼성 980 1TB"
  ],
  "search_totals": {
-  "980 1TB": 64,
-  "삼성 980 1TB": 29
+  "980 1TB": 55,
+  "삼성 980 1TB": 18
  },
- "fetched": 93,
- "unique": 64,
+ "fetched": 73,
+ "unique": 55,
  "kept": 8,
  "used_for_stats": 7,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 56,
+ "dropped": 47,
  "stats": {
   "count": 6,
   "count_before_iqr": 7,
-  "median": 205000,
-  "mean": 198333,
-  "p25": 177500,
-  "p75": 212500,
-  "min": 170000,
+  "median": 210000,
+  "mean": 206667,
+  "p25": 195000,
+  "p75": 220000,
+  "min": 180000,
   "max": 220000
  },
  "listings": [
+  {
+   "pid": 458927888,
+   "title": "삼성 SSD 980 NVMe M.2 1TB",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T09:44:32Z",
+   "url": "https://m.bunjang.co.kr/products/458927888",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466061058,
+   "title": "삼성전자 NVMe M.2 SSD 980 1TB",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:24:54Z",
+   "url": "https://m.bunjang.co.kr/products/466061058",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 417530104,
    "title": "삼성전자 SSD 980 NVMe M.2 1TB 미사용 팝니다.",
@@ -40,17 +62,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458927888,
-   "title": "삼성 SSD 980 NVMe M.2 1TB",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T09:10:25Z",
-   "url": "https://m.bunjang.co.kr/products/458927888",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 461501543,
    "title": "삼성 nvme 1테라 980 ssd 1TB",
    "price": 210000,
@@ -62,24 +73,13 @@
    "condition": "중고"
   },
   {
-   "pid": 465461658,
-   "title": "삼성 SSD 980 NVME M.2 1Tb",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T04:17:38Z",
-   "url": "https://m.bunjang.co.kr/products/465461658",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464927752,
    "title": "삼성전자 SSD 980 NVMe M.2 1TB",
    "price": 180000,
    "status": "SELLING",
    "updated_at": "2026-12-27T11:05:23Z",
    "url": "https://m.bunjang.co.kr/products/464927752",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -117,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:03:50+09:00"
+ "collected_at": "2027-01-01T06:08:44+09:00"
 }

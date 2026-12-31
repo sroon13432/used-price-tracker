@@ -6,21 +6,21 @@
   "balmuda range"
  ],
  "search_totals": {
-  "발뮤다 더 레인지": 3,
-  "발뮤다 레인지": 4,
+  "발뮤다 더 레인지": 4,
+  "발뮤다 레인지": 5,
   "balmuda range": 0
  },
- "fetched": 7,
- "unique": 4,
- "kept": 4,
- "used_for_stats": 3,
+ "fetched": 9,
+ "unique": 5,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 0,
  "stats": {
-  "count": 3,
-  "median": 480000,
-  "mean": 500000,
+  "count": 4,
+  "median": 506000,
+  "mean": 508000,
   "p25": 420000,
   "p75": 600000,
   "min": 420000,
@@ -28,6 +28,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466010193,
+   "title": "발뮤다 오븐 더 레인지 화이트 K09B",
+   "price": 532000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T05:36:25Z",
+   "url": "https://m.bunjang.co.kr/products/466010193",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 417225830,
    "title": "발뮤다 레인지 블랙 K09B (미개봉, 새상품)",
@@ -48,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T07:19:49Z",
    "url": "https://m.bunjang.co.kr/products/463762334",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -75,5 +86,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T05:54:27+09:00"
+ "collected_at": "2027-01-01T05:59:29+09:00"
 }

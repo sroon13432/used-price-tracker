@@ -4,144 +4,585 @@
   "스투시 후디"
  ],
  "search_totals": {
-  "스투시 후디": 1989
+  "스투시 후디": 1987
  },
  "fetched": 120,
- "unique": 120,
- "kept": 102,
- "used_for_stats": 96,
- "excluded_new": 6,
+ "unique": 119,
+ "kept": 101,
+ "used_for_stats": 93,
+ "excluded_new": 8,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 96,
-  "count_before_iqr": 96,
-  "median": 86000,
-  "mean": 102655,
-  "p25": 59000,
-  "p75": 148000,
+  "count": 88,
+  "count_before_iqr": 93,
+  "median": 72500,
+  "mean": 82821,
+  "p25": 55000,
+  "p75": 100000,
   "min": 40000,
-  "max": 260000
+  "max": 180000
  },
  "listings": [
   {
-   "pid": 463613560,
-   "title": "스투시 아워레가시 후드티 L사이즈",
+   "pid": 465298858,
+   "title": "스투시 서울 후드티 블랙 M",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T17:51:41Z",
+   "url": "https://m.bunjang.co.kr/products/465298858",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466167222,
+   "title": "STUSSY 90's nyltla usa hoodie R6073",
+   "price": 78000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T17:17:23Z",
+   "url": "https://m.bunjang.co.kr/products/466167222",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 302737938,
+   "title": "스투시 기모 후드티. 블랙",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T16:56:43Z",
+   "url": "https://m.bunjang.co.kr/products/302737938",
+   "favorites": 44,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 460427194,
+   "title": "스투시 베이직 후드티",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T16:00:25Z",
+   "url": "https://m.bunjang.co.kr/products/460427194",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 316332426,
+   "title": "스투시 베이직 로고 후드티 블랙 L",
    "price": 85000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T21:07:24Z",
-   "url": "https://m.bunjang.co.kr/products/463613560",
+   "updated_at": "2026-12-31T15:33:58Z",
+   "url": "https://m.bunjang.co.kr/products/316332426",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 396878170,
+   "title": "스투시 네이비 후드티 XL",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T15:31:49Z",
+   "url": "https://m.bunjang.co.kr/products/396878170",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 365678435,
+   "title": "스투시 다이스 피그먼트 후드티 옐로우",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T15:31:23Z",
+   "url": "https://m.bunjang.co.kr/products/365678435",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466151243,
+   "title": "(데드스탁) 10'S 스투시 오버로고 후드티",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T15:08:10Z",
+   "url": "https://m.bunjang.co.kr/products/466151243",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 329985598,
+   "title": "스투시 STUSSY 후드티 남녀공용!!(특가이벤트)",
+   "price": 49000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:53:25Z",
+   "url": "https://m.bunjang.co.kr/products/329985598",
+   "favorites": 316,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451119375,
+   "title": "스투시 후드티",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T13:32:46Z",
+   "url": "https://m.bunjang.co.kr/products/451119375",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 369037963,
+   "title": "(S/97)Stussy 스투시 오벌 앱 로고 후드티셔츠 옐로우",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T13:26:21Z",
+   "url": "https://m.bunjang.co.kr/products/369037963",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 404310743,
+   "title": "스투시 STUSSY 후드티 애쉬헤더 새상품",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T12:58:33Z",
+   "url": "https://m.bunjang.co.kr/products/404310743",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 240793972,
+   "title": "90년대 올드 스투시 후드티",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T12:34:58Z",
+   "url": "https://m.bunjang.co.kr/products/240793972",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455177120,
+   "title": "스투시 후드티",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T11:36:40Z",
+   "url": "https://m.bunjang.co.kr/products/455177120",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 235069437,
+   "title": "스투시후드티 usa. 95",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T11:32:22Z",
+   "url": "https://m.bunjang.co.kr/products/235069437",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466102491,
+   "title": "스투시 일본판 골드탭 빅스탁로고 후드티 그레이",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T11:17:56Z",
+   "url": "https://m.bunjang.co.kr/products/466102491",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 319639228,
+   "title": "[L] 스투시 후드티 애쉬 헤더",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T10:35:21Z",
+   "url": "https://m.bunjang.co.kr/products/319639228",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466062044,
+   "title": "스투시 후드티 블랙 주사위 프린팅",
+   "price": 46000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T10:15:49Z",
+   "url": "https://m.bunjang.co.kr/products/466062044",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 355803057,
+   "title": "한정수량/정품) STUSSY 스투시 베이직 기모 후드티 3컬러 남여공용",
+   "price": 81490,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T10:05:34Z",
+   "url": "https://m.bunjang.co.kr/products/355803057",
+   "favorites": 69,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463811430,
+   "title": "스투시 도버스트릿 후드티",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T09:48:45Z",
+   "url": "https://m.bunjang.co.kr/products/463811430",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466078953,
+   "title": "스투시 후드티 서울",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T09:35:01Z",
+   "url": "https://m.bunjang.co.kr/products/466078953",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 357136085,
+   "title": "스투시후드티 L",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T09:32:38Z",
+   "url": "https://m.bunjang.co.kr/products/357136085",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466069442,
+   "title": "[XL] 스투시 스탁 크라운 빈티지 후드티",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:55:41Z",
+   "url": "https://m.bunjang.co.kr/products/466069442",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 358623091,
+   "title": "*STUSSY* 스투시 후드티 애쉬/블랙/그레이 (한정수랑 세일)",
+   "price": 48000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:46:44Z",
+   "url": "https://m.bunjang.co.kr/products/358623091",
+   "favorites": 86,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466062651,
+   "title": "스투시 8볼 후드티 (기모)",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:30:50Z",
+   "url": "https://m.bunjang.co.kr/products/466062651",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 333339748,
+   "title": "스투시 8볼맨 후드티 그레이",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:12:42Z",
+   "url": "https://m.bunjang.co.kr/products/333339748",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458635095,
+   "title": "스투시 마틴로즈 후드티 블랙",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:12:33Z",
+   "url": "https://m.bunjang.co.kr/products/458635095",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466050869,
+   "title": "스투시 서울스탁 후드티",
+   "price": 115900,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T07:51:49Z",
+   "url": "https://m.bunjang.co.kr/products/466050869",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466044131,
+   "title": "스투시 블랙 로고 후드티 XL",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T07:29:16Z",
+   "url": "https://m.bunjang.co.kr/products/466044131",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436417794,
+   "title": "(S) 스투시 후드티 머스타드",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T06:52:20Z",
+   "url": "https://m.bunjang.co.kr/products/436417794",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 442758014,
+   "title": "스투시 자수 후드티",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T06:35:39Z",
+   "url": "https://m.bunjang.co.kr/products/442758014",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 454956951,
+   "title": "스투시 월드투어 후드티 블랙",
+   "price": 46000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T06:23:39Z",
+   "url": "https://m.bunjang.co.kr/products/454956951",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 387151683,
+   "title": "스투시 화이트 후드티",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T06:10:03Z",
+   "url": "https://m.bunjang.co.kr/products/387151683",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448912728,
+   "title": "스투시 다이드 비너스 후드티 그레이 (M/실사이즈100)",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T05:37:29Z",
+   "url": "https://m.bunjang.co.kr/products/448912728",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457087053,
+   "title": "스투시 후드티 SS 애쉬 헤더 (새상품)",
+   "price": 155000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T05:35:56Z",
+   "url": "https://m.bunjang.co.kr/products/457087053",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 464511354,
+   "title": "스투시 후드티 블랙(새상품)M,L",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T05:28:13Z",
+   "url": "https://m.bunjang.co.kr/products/464511354",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 442780721,
+   "title": "스투시 스월 후드티 새상품",
+   "price": 108000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T04:38:05Z",
+   "url": "https://m.bunjang.co.kr/products/442780721",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 414389941,
+   "title": "스투시 서울 후드티 그레이 L",
+   "price": 92000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T04:36:16Z",
+   "url": "https://m.bunjang.co.kr/products/414389941",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465991121,
+   "title": "스투시 킹레게머핀 후드티 코랄핑크 L",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T04:22:09Z",
+   "url": "https://m.bunjang.co.kr/products/465991121",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 347242589,
+   "title": "[L] 스투시 스탁 로고 후디 마브 MAUVE",
+   "price": 240000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T03:52:31Z",
+   "url": "https://m.bunjang.co.kr/products/347242589",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458867608,
+   "title": "스투시 빅로고 후드티",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T03:22:10Z",
+   "url": "https://m.bunjang.co.kr/products/458867608",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465973213,
+   "title": "스투시 월드투어 후드티",
+   "price": 139000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T03:04:24Z",
+   "url": "https://m.bunjang.co.kr/products/465973213",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465479919,
+   "title": "스투시 후드티",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T03:02:42Z",
+   "url": "https://m.bunjang.co.kr/products/465479919",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 426390854,
+   "title": "정품/새상품) 스투시 베이직 백로고 기모 후드티 남녀공용 3컬러",
+   "price": 52900,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T02:30:54Z",
+   "url": "https://m.bunjang.co.kr/products/426390854",
+   "favorites": 358,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465004056,
+   "title": "나이키 스투시 후드티 판매합니다",
+   "price": 65000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T01:47:36Z",
+   "url": "https://m.bunjang.co.kr/products/465004056",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 450194857,
+   "title": "스투시 자수 기모 후드티 그레이",
+   "price": 44840,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T01:40:00Z",
+   "url": "https://m.bunjang.co.kr/products/450194857",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 447500521,
+   "title": "무료배송#스투시 베이직 기모 후드티 멜란지그레이/블랙 미개봉 새상품",
+   "price": 51000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T23:53:48Z",
+   "url": "https://m.bunjang.co.kr/products/447500521",
+   "favorites": 9,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 434580341,
+   "title": "[XL] 스투시 베이직 후드티",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T23:23:22Z",
+   "url": "https://m.bunjang.co.kr/products/434580341",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 392855488,
+   "title": "스투시 후드티(아워레가시) L",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T21:46:31Z",
+   "url": "https://m.bunjang.co.kr/products/392855488",
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 465920175,
    "title": "(L) 00s 미국산 올드 스투시 (Old Stussy) SINCE 1980 빈티지 후드티",
-   "price": 78000,
+   "price": 75000,
    "status": "SELLING",
    "updated_at": "2026-12-30T19:09:26Z",
    "url": "https://m.bunjang.co.kr/products/465920175",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 396622029,
-   "title": "[XL] 스투시 아워레거시 워크샵 워시드 후드티 블루",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T17:26:32Z",
-   "url": "https://m.bunjang.co.kr/products/396622029",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463168437,
-   "title": "스투시 피그먼트 후드집업 M Stussy Wear Zip Hoodie Pigment Dyed",
-   "price": 186200,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T16:59:38Z",
-   "url": "https://m.bunjang.co.kr/products/463168437",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 321729742,
-   "title": "스투시 후드티",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T16:46:34Z",
-   "url": "https://m.bunjang.co.kr/products/321729742",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446775963,
-   "title": "스투시 클래식닷 후드티",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T16:28:01Z",
-   "url": "https://m.bunjang.co.kr/products/446775963",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 446296223,
-   "title": "스투시 스탁 크라운 후드티",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T16:04:50Z",
-   "url": "https://m.bunjang.co.kr/products/446296223",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 393232490,
-   "title": "** stuusy ** 스투시 후드티 블랙 L",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T15:44:55Z",
-   "url": "https://m.bunjang.co.kr/products/393232490",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 365599268,
-   "title": "스투시 8볼 블랙 후드티",
-   "price": 51000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T15:26:35Z",
-   "url": "https://m.bunjang.co.kr/products/365599268",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 309266242,
-   "title": "스투시 SKULL & BONES PIG. DYED HOODIE 팝니다.",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T15:20:02Z",
-   "url": "https://m.bunjang.co.kr/products/309266242",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 320001904,
-   "title": "스투시 stu 후드티 그레이 L",
-   "price": 260000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T15:11:47Z",
-   "url": "https://m.bunjang.co.kr/products/320001904",
-   "favorites": 26,
    "tags": [],
    "condition": "중고"
   },
@@ -157,72 +598,6 @@
    "condition": "중고"
   },
   {
-   "pid": 329985598,
-   "title": "스투시 STUSSY 후드티 남녀공용!!(특가이벤트)",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:19:54Z",
-   "url": "https://m.bunjang.co.kr/products/329985598",
-   "favorites": 317,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 411509425,
-   "title": "스투시 부아나 피그먼트 후드티",
-   "price": 99000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T13:37:52Z",
-   "url": "https://m.bunjang.co.kr/products/411509425",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 454956951,
-   "title": "스투시 월드투어 후드티 블랙",
-   "price": 46000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:30:23Z",
-   "url": "https://m.bunjang.co.kr/products/454956951",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443796349,
-   "title": "스투시(STUSSY) 기모 후드티",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:13:43Z",
-   "url": "https://m.bunjang.co.kr/products/443796349",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465298858,
-   "title": "스투시 서울 후드티 블랙 M",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:08:57Z",
-   "url": "https://m.bunjang.co.kr/products/465298858",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 431282644,
-   "title": "스투시 월드투어 후드티 블랙xl",
-   "price": 83000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:07:51Z",
-   "url": "https://m.bunjang.co.kr/products/431282644",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465036288,
    "title": "스투시 터프기어 후드티",
    "price": 150000,
@@ -230,28 +605,6 @@
    "updated_at": "2026-12-30T12:03:07Z",
    "url": "https://m.bunjang.co.kr/products/465036288",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 257609320,
-   "title": "90s 스투시 stussy 그래피티 후드티",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:01:20Z",
-   "url": "https://m.bunjang.co.kr/products/257609320",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463811430,
-   "title": "스투시 도버스트릿 후드티",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T11:59:54Z",
-   "url": "https://m.bunjang.co.kr/products/463811430",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -267,190 +620,12 @@
    "condition": "중고"
   },
   {
-   "pid": 450786938,
-   "title": "스투시 8볼 후드티 l",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T11:06:05Z",
-   "url": "https://m.bunjang.co.kr/products/450786938",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463171601,
-   "title": "스투시 서울 기모 후드티",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T11:01:41Z",
-   "url": "https://m.bunjang.co.kr/products/463171601",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451119375,
-   "title": "스투시 후드티",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T10:33:02Z",
-   "url": "https://m.bunjang.co.kr/products/451119375",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 222329695,
-   "title": "[새상품] STUSSY PLUSH HOODIE (size XL)",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T10:32:25Z",
-   "url": "https://m.bunjang.co.kr/products/222329695",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 455375547,
-   "title": "스투시 17시즌 헤비 저지 후디 롱슬리브 티셔츠 XL사이즈",
-   "price": 65000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T10:17:59Z",
-   "url": "https://m.bunjang.co.kr/products/455375547",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 355803057,
-   "title": "한정수량/정품) STUSSY 스투시 베이직 기모 후드티 3컬러 남여공용",
-   "price": 81490,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T10:09:36Z",
-   "url": "https://m.bunjang.co.kr/products/355803057",
-   "favorites": 69,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 358623091,
-   "title": "*STUSSY* 스투시 후드티 애쉬/블랙/그레이 (한정수랑 세일)",
-   "price": 48000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T10:05:03Z",
-   "url": "https://m.bunjang.co.kr/products/358623091",
-   "favorites": 85,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457881181,
-   "title": "스투시 후드티 M사이즈",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T08:25:25Z",
-   "url": "https://m.bunjang.co.kr/products/457881181",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 333339748,
-   "title": "스투시 8볼맨 후드티 그레이",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T07:34:10Z",
-   "url": "https://m.bunjang.co.kr/products/333339748",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458635095,
-   "title": "스투시 마틴로즈 후드티 블랙",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T07:34:01Z",
-   "url": "https://m.bunjang.co.kr/products/458635095",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 421155417,
-   "title": "스투시 서울 후드티 판매합니다",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T06:52:24Z",
-   "url": "https://m.bunjang.co.kr/products/421155417",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 399006049,
-   "title": "[L] 90s 올드 스투시 후디 usa",
-   "price": 160000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T06:52:04Z",
-   "url": "https://m.bunjang.co.kr/products/399006049",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422104096,
-   "title": "스투시 스탁 호놀룰루 후드집업 (Stussy Stock Honolulu Zip Hoodie)",
-   "price": 240000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T06:47:59Z",
-   "url": "https://m.bunjang.co.kr/products/422104096",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448073804,
-   "title": "스투시 월드 투어 후디 올리브",
-   "price": 169190,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T06:31:19Z",
-   "url": "https://m.bunjang.co.kr/products/448073804",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465736430,
    "title": "스투시 도쿄 챕터 후드티 핑크 라벤더 M",
    "price": 90000,
    "status": "SELLING",
    "updated_at": "2026-12-30T06:28:38Z",
    "url": "https://m.bunjang.co.kr/products/465736430",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 414389941,
-   "title": "스투시 서울 후드티 그레이 L",
-   "price": 92000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T06:04:00Z",
-   "url": "https://m.bunjang.co.kr/products/414389941",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 440044749,
-   "title": "아워레가시 스투시 stussy 후드티",
-   "price": 69000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T05:49:29Z",
-   "url": "https://m.bunjang.co.kr/products/440044749",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -463,52 +638,6 @@
    "updated_at": "2026-12-30T05:39:45Z",
    "url": "https://m.bunjang.co.kr/products/465722019",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 442780721,
-   "title": "스투시 스월 후드티 새상품",
-   "price": 108000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T05:19:43Z",
-   "url": "https://m.bunjang.co.kr/products/442780721",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 443003755,
-   "title": "[S] 스투시 이스트 라이언 후드티 애쉬 헤더",
-   "price": 182000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T05:12:23Z",
-   "url": "https://m.bunjang.co.kr/products/443003755",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456365269,
-   "title": "스투시 후드티 베이지 m",
-   "price": 87000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T04:26:31Z",
-   "url": "https://m.bunjang.co.kr/products/456365269",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 302082905,
-   "title": "스투시 이스트 라이언 후드티 L 그린",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T04:17:36Z",
-   "url": "https://m.bunjang.co.kr/products/302082905",
-   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -526,144 +655,12 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 458867608,
-   "title": "스투시 빅로고 후드티",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T03:42:48Z",
-   "url": "https://m.bunjang.co.kr/products/458867608",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465479919,
-   "title": "스투시 후드티",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T03:18:55Z",
-   "url": "https://m.bunjang.co.kr/products/465479919",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 379708933,
-   "title": "스투시 노 베이컨시 인 플리스 후드티 M사이즈",
-   "price": 127000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T03:15:45Z",
-   "url": "https://m.bunjang.co.kr/products/379708933",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 448912728,
-   "title": "스투시 다이드 비너스 후드티 그레이 (M/실사이즈100)",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T03:10:31Z",
-   "url": "https://m.bunjang.co.kr/products/448912728",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383651749,
-   "title": "스투시 후드티",
-   "price": 91000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T03:04:38Z",
-   "url": "https://m.bunjang.co.kr/products/383651749",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 386277951,
-   "title": "스투시 월드투어 후드티 L 사이즈",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T03:00:34Z",
-   "url": "https://m.bunjang.co.kr/products/386277951",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450117071,
-   "title": "나이키 x 스투시 NRG RA 워시드 오버핏 후드티 105-110",
-   "price": 139000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T02:26:48Z",
-   "url": "https://m.bunjang.co.kr/products/450117071",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465661699,
    "title": "나이키x스투시 S&S 컬렉션 후드티",
    "price": 84000,
    "status": "SELLING",
    "updated_at": "2026-12-30T01:44:46Z",
    "url": "https://m.bunjang.co.kr/products/465661699",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 402870163,
-   "title": "스투시 후드티 스몰",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T01:44:34Z",
-   "url": "https://m.bunjang.co.kr/products/402870163",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465004056,
-   "title": "나이키 스투시 후드티 판매합니다",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T00:41:30Z",
-   "url": "https://m.bunjang.co.kr/products/465004056",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 338409616,
-   "title": "(1번착용) 스투시 서울 후드티 m",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T23:59:18Z",
-   "url": "https://m.bunjang.co.kr/products/338409616",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 450002406,
-   "title": "스투시 후드티 그레이/블랙 L사이즈",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T23:54:01Z",
-   "url": "https://m.bunjang.co.kr/products/450002406",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 460353114,
-   "title": "스투시 후드티 블랙 S",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T23:43:54Z",
-   "url": "https://m.bunjang.co.kr/products/460353114",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -687,17 +684,6 @@
    "updated_at": "2026-12-29T22:58:02Z",
    "url": "https://m.bunjang.co.kr/products/465634546",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 430685404,
-   "title": "스투시 서울 후드티 네이비 xl",
-   "price": 205000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T22:10:54Z",
-   "url": "https://m.bunjang.co.kr/products/430685404",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -733,19 +719,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 426390854,
-   "title": "정품/새상품) 스투시 베이직 백로고 기모 후드티 남녀공용 3컬러",
-   "price": 52900,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:20:38Z",
-   "url": "https://m.bunjang.co.kr/products/426390854",
-   "favorites": 353,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 461906652,
@@ -823,19 +796,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 447500521,
-   "title": "무료배송#스투시 베이직 기모 후드티 멜란지그레이/블랙 미개봉 새상품",
-   "price": 51000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T14:14:21Z",
-   "url": "https://m.bunjang.co.kr/products/447500521",
-   "favorites": 9,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 465007122,
@@ -1033,18 +993,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T16:26:09Z",
    "url": "https://m.bunjang.co.kr/products/464710699",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464615125,
-   "title": "100 스투시 스탁로고 베이직 후드티 #2316",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T10:48:45Z",
-   "url": "https://m.bunjang.co.kr/products/464615125",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -1095,7 +1044,7 @@
   {
    "pid": 464441064,
    "title": "스투시 후드티 블랙L",
-   "price": 47000,
+   "price": 45000,
    "status": "SELLING",
    "updated_at": "2026-12-26T00:58:32Z",
    "url": "https://m.bunjang.co.kr/products/464441064",
@@ -1121,6 +1070,39 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T13:15:26Z",
    "url": "https://m.bunjang.co.kr/products/450024424",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 253580039,
+   "title": "스투시 기모겉감 후리스뽀글이기모 로고자수 후드티셔츠 블랙 S",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-23T03:34:12Z",
+   "url": "https://m.bunjang.co.kr/products/253580039",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446519917,
+   "title": "스투시 스컬 & 본즈 피그먼트 다이드 후드티셔츠 판매합니다",
+   "price": 105000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T13:51:03Z",
+   "url": "https://m.bunjang.co.kr/products/446519917",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 443687357,
+   "title": "스투시 후드티셔츠 판매합니다",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T13:49:42Z",
+   "url": "https://m.bunjang.co.kr/products/443687357",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -1157,7 +1139,18 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 453905149,
+   "title": "스투시 베이직 스탁로고 후디 블랙",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-11-28T08:48:40Z",
+   "url": "https://m.bunjang.co.kr/products/453905149",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:17:56+09:00"
+ "collected_at": "2027-01-01T06:27:16+09:00"
 }

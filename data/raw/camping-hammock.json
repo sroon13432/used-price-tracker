@@ -5,35 +5,46 @@
   "캠핑 해먹"
  ],
  "search_totals": {
-  "해먹": 306,
+  "해먹": 303,
   "캠핑 해먹": 59
  },
  "fetched": 179,
- "unique": 157,
- "kept": 30,
- "used_for_stats": 28,
+ "unique": 158,
+ "kept": 31,
+ "used_for_stats": 29,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 127,
  "stats": {
-  "count": 25,
-  "count_before_iqr": 28,
+  "count": 27,
+  "count_before_iqr": 29,
   "median": 72000,
-  "mean": 68940,
-  "p25": 55000,
+  "mean": 68648,
+  "p25": 50000,
   "p75": 80000,
   "min": 40000,
-  "max": 110000
+  "max": 120000
  },
  "listings": [
   {
-   "pid": 465907189,
-   "title": "살로몬 해먹 (비매품)",
-   "price": 120000,
+   "pid": 447974758,
+   "title": "캠핑 해먹 체어",
+   "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T16:21:14Z",
-   "url": "https://m.bunjang.co.kr/products/465907189",
-   "favorites": 0,
+   "updated_at": "2026-12-31T14:27:27Z",
+   "url": "https://m.bunjang.co.kr/products/447974758",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 421502661,
+   "title": "스노우라인 포켓 해먹 풀셋트",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T06:11:47Z",
+   "url": "https://m.bunjang.co.kr/products/421502661",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -42,9 +53,31 @@
    "title": "캠핑 & 등산 써머레스트 슬래커 더블 해먹 블루색상",
    "price": 58000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T12:13:23Z",
+   "updated_at": "2026-12-31T00:50:14Z",
    "url": "https://m.bunjang.co.kr/products/260193950",
    "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 424134749,
+   "title": "버팔로 렉타타프 해먹",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T00:12:29Z",
+   "url": "https://m.bunjang.co.kr/products/424134749",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465907189,
+   "title": "살로몬 해먹 (비매품)",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T23:54:52Z",
+   "url": "https://m.bunjang.co.kr/products/465907189",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -104,17 +137,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463611125,
-   "title": "리얼가죽 아이콘 해먹백 배색 크로스",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T16:57:42Z",
-   "url": "https://m.bunjang.co.kr/products/463611125",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 447981943,
    "title": "캠핑 해먹 텐트. 에어매트. 플라이포함",
    "price": 55000,
@@ -155,17 +177,6 @@
    "updated_at": "2026-11-28T10:40:06Z",
    "url": "https://m.bunjang.co.kr/products/454006712",
    "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 447974758,
-   "title": "캠핑 해먹 체어",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-11-21T08:59:02Z",
-   "url": "https://m.bunjang.co.kr/products/447974758",
-   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -361,5 +372,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:32:02+09:00"
+ "collected_at": "2027-01-01T06:45:48+09:00"
 }

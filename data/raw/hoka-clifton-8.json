@@ -4,34 +4,47 @@
   "호카 클리프톤 8"
  ],
  "search_totals": {
-  "호카 클리프톤 8": 37
+  "호카 클리프톤 8": 38
  },
- "fetched": 37,
- "unique": 37,
- "kept": 29,
- "used_for_stats": 27,
+ "fetched": 38,
+ "unique": 38,
+ "kept": 30,
+ "used_for_stats": 28,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 8,
  "stats": {
-  "count": 27,
-  "count_before_iqr": 27,
+  "count": 28,
+  "count_before_iqr": 28,
   "median": 90000,
-  "mean": 93593,
-  "p25": 70000,
-  "p75": 110000,
+  "mean": 92929,
+  "p25": 71250,
+  "p75": 108750,
   "min": 40000,
   "max": 160000
  },
  "listings": [
   {
+   "pid": 363738313,
+   "title": "[새상품] 호카 클리프톤10 화이트+민트블루로고 [230~285]",
+   "price": 159000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T15:25:45Z",
+   "url": "https://m.bunjang.co.kr/products/363738313",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 463529787,
    "title": "호카 클리프톤 9 GTX 올블랙 285 (고어텍스)",
    "price": 99000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T11:30:57Z",
+   "updated_at": "2026-12-31T11:48:56Z",
    "url": "https://m.bunjang.co.kr/products/463529787",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -40,7 +53,7 @@
    "title": "호카 클리프톤 11 레귤러275 -280mm 미사용제품",
    "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T11:21:11Z",
+   "updated_at": "2026-12-31T11:02:24Z",
    "url": "https://m.bunjang.co.kr/products/464215467",
    "favorites": 0,
    "tags": [
@@ -53,8 +66,19 @@
    "title": "호카 클리프톤11  런닝화 275-280mm",
    "price": 80000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T10:31:37Z",
+   "updated_at": "2026-12-31T11:01:49Z",
    "url": "https://m.bunjang.co.kr/products/464918893",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466094071,
+   "title": "HOKA 호카 클리프톤 8 265",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T10:42:39Z",
+   "url": "https://m.bunjang.co.kr/products/466094071",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -64,7 +88,7 @@
    "title": "호카 클리프톤10 와이드 285",
    "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T02:31:37Z",
+   "updated_at": "2026-12-30T22:31:48Z",
    "url": "https://m.bunjang.co.kr/products/383999929",
    "favorites": 12,
    "tags": [],
@@ -121,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T16:36:00Z",
    "url": "https://m.bunjang.co.kr/products/463331788",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -212,19 +236,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 363738313,
-   "title": "[새상품] 호카 클리프톤10 화이트+민트블루로고 [230~285]",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-11-01T06:03:20Z",
-   "url": "https://m.bunjang.co.kr/products/363738313",
-   "favorites": 4,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 306563063,
@@ -348,5 +359,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:41:27+09:00"
+ "collected_at": "2027-01-01T06:59:42+09:00"
 }

@@ -6,28 +6,39 @@
   "엘지 스탠바이미"
  ],
  "search_totals": {
-  "LG 스탠바이미": 58,
-  "스탠바이미 27": 24,
-  "엘지 스탠바이미": 58
+  "LG 스탠바이미": 57,
+  "스탠바이미 27": 25,
+  "엘지 스탠바이미": 57
  },
- "fetched": 140,
- "unique": 61,
+ "fetched": 139,
+ "unique": 60,
  "kept": 41,
- "used_for_stats": 31,
- "excluded_new": 10,
+ "used_for_stats": 30,
+ "excluded_new": 11,
  "excluded_variant": 0,
- "dropped": 20,
+ "dropped": 19,
  "stats": {
-  "count": 31,
-  "count_before_iqr": 31,
-  "median": 700000,
-  "mean": 721129,
+  "count": 30,
+  "count_before_iqr": 30,
+  "median": 675000,
+  "mean": 713167,
   "p25": 500000,
   "p75": 950000,
   "min": 229000,
   "max": 1150000
  },
  "listings": [
+  {
+   "pid": 450157149,
+   "title": "LG 스탠바이미",
+   "price": 560000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T01:27:09Z",
+   "url": "https://m.bunjang.co.kr/products/450157149",
+   "favorites": 29,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465864304,
    "title": "LG 스탠바이미 27인치 화이트",
@@ -40,37 +51,28 @@
    "condition": "중고"
   },
   {
-   "pid": 450157149,
-   "title": "LG 스탠바이미",
-   "price": 560000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T07:19:20Z",
-   "url": "https://m.bunjang.co.kr/products/450157149",
-   "favorites": 28,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465638191,
-   "title": "LG 스탠바이미 2 MAX 32인치 화이트",
-   "price": 960000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T23:29:06Z",
-   "url": "https://m.bunjang.co.kr/products/465638191",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 101075640,
    "title": "[사은품]화이트 스탠바이미 스마트 구글 32 40 인치 FHD TV 티비",
    "price": 229000,
    "status": "SELLING",
    "updated_at": "2026-12-29T10:46:06Z",
    "url": "https://m.bunjang.co.kr/products/101075640",
-   "favorites": 334,
+   "favorites": 335,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 461118826,
+   "title": "LG 스탠바이미 2 27인치 미개봉 새상품",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2026-12-28T14:22:30Z",
+   "url": "https://m.bunjang.co.kr/products/461118826",
+   "favorites": 7,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 463437482,
@@ -123,7 +125,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-19T05:08:53Z",
    "url": "https://m.bunjang.co.kr/products/452157546",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -134,7 +136,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T12:51:24Z",
    "url": "https://m.bunjang.co.kr/products/461980196",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -156,7 +158,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-28T02:14:32Z",
    "url": "https://m.bunjang.co.kr/products/451721688",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [
     "미개봉/새것"
    ],
@@ -183,7 +185,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-16T20:42:02Z",
    "url": "https://m.bunjang.co.kr/products/437305799",
-   "favorites": 16,
+   "favorites": 17,
    "tags": [],
    "condition": "중고"
   },
@@ -205,7 +207,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-27T10:36:29Z",
    "url": "https://m.bunjang.co.kr/products/443623529",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [
     "미개봉/새것"
    ],
@@ -277,7 +279,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-28T06:27:47Z",
    "url": "https://m.bunjang.co.kr/products/435466226",
-   "favorites": 32,
+   "favorites": 33,
    "tags": [],
    "condition": "중고"
   },
@@ -503,5 +505,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-31T05:54:27+09:00"
+ "collected_at": "2027-01-01T05:59:29+09:00"
 }

@@ -5,27 +5,38 @@
   "펜더 챔피언 앰프"
  ],
  "search_totals": {
-  "펜더 챔피언": 9,
-  "펜더 챔피언 앰프": 5
+  "펜더 챔피언": 10,
+  "펜더 챔피언 앰프": 6
  },
- "fetched": 14,
- "unique": 9,
+ "fetched": 16,
+ "unique": 10,
  "kept": 9,
  "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 0,
+ "dropped": 1,
  "stats": {
   "count": 8,
   "count_before_iqr": 8,
   "median": 170000,
-  "mean": 180875,
+  "mean": 183500,
   "p25": 146250,
-  "p75": 250250,
+  "p75": 255500,
   "min": 85000,
   "max": 274000
  },
  "listings": [
+  {
+   "pid": 466043255,
+   "title": "펜더 챔피언 40 기타 앰프",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T07:26:23Z",
+   "url": "https://m.bunjang.co.kr/products/466043255",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463861694,
    "title": "펜더의 Champion 20",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T14:48:20Z",
    "url": "https://m.bunjang.co.kr/products/463861694",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T23:58:59Z",
    "url": "https://m.bunjang.co.kr/products/460984225",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [
     "미개봉/새것"
    ],
@@ -69,17 +80,6 @@
    "updated_at": "2026-12-18T02:56:56Z",
    "url": "https://m.bunjang.co.kr/products/338885724",
    "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461675908,
-   "title": "펜더 챔피언 II 25 앰프 블랙",
-   "price": 179000,
-   "status": "SELLING",
-   "updated_at": "2026-12-16T11:47:42Z",
-   "url": "https://m.bunjang.co.kr/products/461675908",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -128,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:22:37+09:00"
+ "collected_at": "2027-01-01T06:31:54+09:00"
 }

@@ -5,27 +5,49 @@
   "캠핑 워터저그"
  ],
  "search_totals": {
-  "워터저그": 156,
-  "캠핑 워터저그": 31
+  "워터저그": 157,
+  "캠핑 워터저그": 32
  },
- "fetched": 151,
- "unique": 129,
- "kept": 62,
- "used_for_stats": 56,
+ "fetched": 152,
+ "unique": 130,
+ "kept": 63,
+ "used_for_stats": 57,
  "excluded_new": 6,
  "excluded_variant": 0,
  "dropped": 67,
  "stats": {
-  "count": 56,
-  "count_before_iqr": 56,
-  "median": 62500,
-  "mean": 70305,
-  "p25": 45390,
-  "p75": 89750,
+  "count": 57,
+  "count_before_iqr": 57,
+  "median": 65000,
+  "mean": 71177,
+  "p25": 45460,
+  "p75": 90000,
   "min": 40000,
   "max": 150000
  },
  "listings": [
+  {
+   "pid": 255367036,
+   "title": "고전 얼굴키티 보냉 워터저그",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T15:41:50Z",
+   "url": "https://m.bunjang.co.kr/products/255367036",
+   "favorites": 35,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458809208,
+   "title": "빈티지 바바리아 워터저그&화병",
+   "price": 75000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T22:01:28Z",
+   "url": "https://m.bunjang.co.kr/products/458809208",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 449081662,
    "title": "스탠리 워터저그 3.8L",
@@ -113,17 +135,6 @@
    "updated_at": "2026-12-22T14:31:49Z",
    "url": "https://m.bunjang.co.kr/products/313263128",
    "favorites": 19,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458809208,
-   "title": "빈티지 바바리아 워터저그&화병",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T13:59:51Z",
-   "url": "https://m.bunjang.co.kr/products/458809208",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -721,5 +732,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:36:45+09:00"
+ "collected_at": "2027-01-01T06:50:27+09:00"
 }

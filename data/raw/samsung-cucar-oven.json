@@ -10,18 +10,18 @@
  },
  "fetched": 9,
  "unique": 6,
- "kept": 5,
- "used_for_stats": 3,
+ "kept": 6,
+ "used_for_stats": 4,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 1,
+ "dropped": 0,
  "stats": {
-  "count": 3,
-  "median": 300000,
-  "mean": 316667,
-  "p25": 250000,
+  "count": 4,
+  "median": 275000,
+  "mean": 282500,
+  "p25": 180000,
   "p75": 400000,
-  "min": 250000,
+  "min": 180000,
   "max": 400000,
   "small_sample": true
  },
@@ -31,13 +31,26 @@
    "title": "삼성 비스포크 큐커 오븐 32L 화이트 (MC32B7388LE / 새상품, 스팀쿠커 포함)",
    "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T13:24:03Z",
+   "updated_at": "2026-12-31T06:51:01Z",
    "url": "https://m.bunjang.co.kr/products/465259798",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 466001154,
+   "title": "[직거래만] 삼성 비스포크 큐커 22L 화이트 (MO22A7797CW / 21년 11월)",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T05:02:28Z",
+   "url": "https://m.bunjang.co.kr/products/466001154",
+   "favorites": 0,
+   "tags": [
+    "직거래"
+   ],
+   "condition": "중고"
   },
   {
    "pid": 432148306,
@@ -86,5 +99,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:08:31+09:00"
+ "collected_at": "2027-01-01T06:18:01+09:00"
 }

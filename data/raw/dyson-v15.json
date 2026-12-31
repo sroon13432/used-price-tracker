@@ -6,24 +6,24 @@
   "다이슨 브이15"
  ],
  "search_totals": {
-  "다이슨 V15": 41,
+  "다이슨 V15": 42,
   "V15 디텍트": 4,
   "다이슨 브이15": 0
  },
- "fetched": 45,
- "unique": 41,
- "kept": 9,
- "used_for_stats": 6,
+ "fetched": 46,
+ "unique": 42,
+ "kept": 10,
+ "used_for_stats": 7,
  "excluded_new": 3,
  "excluded_variant": 0,
  "dropped": 32,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 455000,
-  "mean": 452333,
-  "p25": 134500,
-  "p75": 760000,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 430000,
+  "mean": 449143,
+  "p25": 137000,
+  "p75": 750000,
   "min": 127000,
   "max": 790000
  },
@@ -73,6 +73,17 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 458287719,
+   "title": "다이슨 V15(정가 139만원) 서브마린 골드 무선청소기(물걸레 모드 가능)",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-21T01:48:21Z",
+   "url": "https://m.bunjang.co.kr/products/458287719",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 444494710,
@@ -137,5 +148,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T05:54:27+09:00"
+ "collected_at": "2027-01-01T05:59:29+09:00"
 }

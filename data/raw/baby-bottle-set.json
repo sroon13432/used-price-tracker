@@ -4,39 +4,26 @@
   "젖병 세트"
  ],
  "search_totals": {
-  "젖병 세트": 51
+  "젖병 세트": 53
  },
- "fetched": 51,
- "unique": 51,
- "kept": 8,
- "used_for_stats": 5,
- "excluded_new": 3,
+ "fetched": 53,
+ "unique": 53,
+ "kept": 9,
+ "used_for_stats": 7,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 43,
+ "dropped": 44,
  "stats": {
-  "count": 5,
-  "median": 50000,
-  "mean": 74000,
-  "p25": 45000,
-  "p75": 140000,
+  "count": 6,
+  "count_before_iqr": 7,
+  "median": 55000,
+  "mean": 58333,
+  "p25": 48750,
+  "p75": 66250,
   "min": 45000,
-  "max": 140000,
-  "small_sample": true
+  "max": 85000
  },
  "listings": [
-  {
-   "pid": 454902375,
-   "title": "(새상품/미개봉) 더블하트 노꼭지 젖병 330ml 4개세트 + 추빨대 330ml 2개 일괄판매합니다.",
-   "price": 86000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T11:39:16Z",
-   "url": "https://m.bunjang.co.kr/products/454902375",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
   {
    "pid": 462789459,
    "title": "(박스 새상품)닥터브라운 네로우 유리 젖병4 ,젖꼭지 세트",
@@ -59,6 +46,28 @@
    "updated_at": "2026-12-23T09:56:36Z",
    "url": "https://m.bunjang.co.kr/products/462183954",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446038663,
+   "title": "3개 세트) 산리오 베이비 코기뮹 베이비 위시미멜 젖병 시리즈 요시토쿠 손수건 세트",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-11-23T04:57:11Z",
+   "url": "https://m.bunjang.co.kr/products/446038663",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 446037764,
+   "title": "3개 세트)산리오 베이비 아기 젖병 코기뮹 베이비 위시미멜 베이비 젖병 코기뮹 생일 손수건 세트",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-11-05T10:22:52Z",
+   "url": "https://m.bunjang.co.kr/products/446037764",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -120,5 +129,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:17:56+09:00"
+ "collected_at": "2027-01-01T06:31:54+09:00"
 }

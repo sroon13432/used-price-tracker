@@ -4,22 +4,22 @@
   "LG 워시타워"
  ],
  "search_totals": {
-  "LG 워시타워": 28
+  "LG 워시타워": 29
  },
- "fetched": 28,
- "unique": 27,
- "kept": 17,
- "used_for_stats": 16,
+ "fetched": 29,
+ "unique": 28,
+ "kept": 18,
+ "used_for_stats": 17,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 1550000,
-  "mean": 1551875,
-  "p25": 1025000,
-  "p75": 1965000,
+  "count": 17,
+  "count_before_iqr": 17,
+  "median": 1500000,
+  "mean": 1537059,
+  "p25": 1050000,
+  "p75": 1960000,
   "min": 720000,
   "max": 2500000
  },
@@ -29,9 +29,20 @@
    "title": "LG 워시타워 세탁건조기 셋트 23KG/20KG 판매",
    "price": 1500000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T14:11:47Z",
+   "updated_at": "2026-12-31T10:47:53Z",
    "url": "https://m.bunjang.co.kr/products/456551194",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465948545,
+   "title": "LG 트롬 워시타워 세탁기 건조기 화이트(21년 6월 제조)",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T01:16:08Z",
+   "url": "https://m.bunjang.co.kr/products/465948545",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -42,7 +53,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T07:35:48Z",
    "url": "https://m.bunjang.co.kr/products/409159771",
-   "favorites": 11,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -214,5 +225,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:08:31+09:00"
+ "collected_at": "2027-01-01T06:18:01+09:00"
 }

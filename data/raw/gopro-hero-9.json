@@ -10,22 +10,33 @@
  },
  "fetched": 20,
  "unique": 12,
- "kept": 7,
- "used_for_stats": 7,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 5,
+ "dropped": 4,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 200000,
-  "mean": 209714,
-  "p25": 159000,
-  "p75": 250000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 210000,
+  "mean": 221000,
+  "p25": 169250,
+  "p75": 280000,
   "min": 149000,
-  "max": 290000
+  "max": 300000
  },
  "listings": [
+  {
+   "pid": 466163713,
+   "title": "고프로 히어로9 액션캠 풀세트",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T16:41:23Z",
+   "url": "https://m.bunjang.co.kr/products/466163713",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442788889,
    "title": "고프로 히어로9 블랙 액션캠 번들",
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-25T16:42:44Z",
    "url": "https://m.bunjang.co.kr/products/448004759",
-   "favorites": 18,
+   "favorites": 19,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +90,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-17T09:15:14Z",
    "url": "https://m.bunjang.co.kr/products/459790626",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -106,5 +117,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:08:31+09:00"
+ "collected_at": "2027-01-01T06:13:23+09:00"
 }

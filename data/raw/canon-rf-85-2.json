@@ -5,35 +5,46 @@
   "캐논 RF 85mm F2"
  ],
  "search_totals": {
-  "캐논 RF 85 F2": 12,
-  "캐논 RF 85mm F2": 12
+  "캐논 RF 85 F2": 13,
+  "캐논 RF 85mm F2": 13
  },
- "fetched": 24,
- "unique": 12,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 26,
+ "unique": 13,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 7,
  "stats": {
-  "count": 5,
-  "median": 575000,
-  "mean": 583400,
-  "p25": 535000,
-  "p75": 657000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 577000,
+  "mean": 582667,
+  "p25": 546250,
+  "p75": 614250,
   "min": 535000,
-  "max": 657000,
-  "small_sample": true
+  "max": 657000
  },
  "listings": [
   {
    "pid": 462653849,
    "title": "캐논 RF 85mm F2 MACRO IS STM 렌즈",
-   "price": 575000,
+   "price": 564000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T15:35:11Z",
+   "updated_at": "2026-12-31T04:46:42Z",
    "url": "https://m.bunjang.co.kr/products/462653849",
-   "favorites": 1,
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448192367,
+   "title": "캐논 RF 85mm F2 MACRO IS STM 렌즈",
+   "price": 590000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T03:30:58Z",
+   "url": "https://m.bunjang.co.kr/products/448192367",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T18:53:34Z",
    "url": "https://m.bunjang.co.kr/products/461451176",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:36:45+09:00"
+ "collected_at": "2027-01-01T06:50:27+09:00"
 }

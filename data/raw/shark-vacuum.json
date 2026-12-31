@@ -5,39 +5,63 @@
   "샤크 무선청소기"
  ],
  "search_totals": {
-  "샤크 청소기": 27,
-  "샤크 무선청소기": 24
+  "샤크 청소기": 28,
+  "샤크 무선청소기": 25
  },
- "fetched": 51,
- "unique": 27,
- "kept": 6,
- "used_for_stats": 5,
- "excluded_new": 1,
+ "fetched": 53,
+ "unique": 28,
+ "kept": 8,
+ "used_for_stats": 6,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 20,
  "stats": {
-  "count": 5,
+  "count": 6,
+  "count_before_iqr": 6,
   "median": 300000,
-  "mean": 261400,
-  "p25": 107000,
-  "p75": 350000,
+  "mean": 284500,
+  "p25": 214250,
+  "p75": 362500,
   "min": 107000,
-  "max": 350000,
-  "small_sample": true
+  "max": 400000
  },
  "listings": [
   {
-   "pid": 465558489,
-   "title": "샤크무선청소기 클린앤엠티 BU3521KR 미개봉새상품",
-   "price": 400000,
+   "pid": 465056191,
+   "title": "(미개봉) 샤크 무선청소기 클린앤엠티 BU3521KR",
+   "price": 399000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T11:18:59Z",
-   "url": "https://m.bunjang.co.kr/products/465558489",
+   "updated_at": "2026-12-31T18:12:44Z",
+   "url": "https://m.bunjang.co.kr/products/465056191",
    "favorites": 0,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 466128171,
+   "title": "샤크무선청소기 클린앤엠티 BU3521KR 미개봉새상품",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T13:11:49Z",
+   "url": "https://m.bunjang.co.kr/products/466128171",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 466048782,
+   "title": "샤크 에보파워 시스템 IQ+ 무선 청소기 (한번씀)",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T07:44:32Z",
+   "url": "https://m.bunjang.co.kr/products/466048782",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   },
   {
    "pid": 463579099,
@@ -90,10 +114,10 @@
    "status": "SELLING",
    "updated_at": "2026-04-27T09:23:13Z",
    "url": "https://m.bunjang.co.kr/products/404362295",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:08:31+09:00"
+ "collected_at": "2027-01-01T06:18:01+09:00"
 }

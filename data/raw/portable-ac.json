@@ -4,26 +4,83 @@
   "이동식 에어컨"
  ],
  "search_totals": {
-  "이동식 에어컨": 293
+  "이동식 에어컨": 287
  },
  "fetched": 120,
  "unique": 120,
- "kept": 80,
- "used_for_stats": 75,
+ "kept": 81,
+ "used_for_stats": 76,
  "excluded_new": 5,
  "excluded_variant": 0,
- "dropped": 40,
+ "dropped": 39,
  "stats": {
-  "count": 75,
-  "count_before_iqr": 75,
+  "count": 76,
+  "count_before_iqr": 76,
   "median": 270000,
-  "mean": 305393,
-  "p25": 180000,
-  "p75": 400000,
+  "mean": 303349,
+  "p25": 175500,
+  "p75": 397500,
   "min": 120000,
   "max": 700000
  },
  "listings": [
+  {
+   "pid": 317592152,
+   "title": "이동식에어컨",
+   "price": 300000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T18:31:46Z",
+   "url": "https://m.bunjang.co.kr/products/317592152",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 436627235,
+   "title": "(창원직거래)LG 휘센 이동식 에어컨",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T09:45:19Z",
+   "url": "https://m.bunjang.co.kr/products/436627235",
+   "favorites": 3,
+   "tags": [
+    "직거래"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 284185731,
+   "title": "파세코 이동식 에어컨.",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T09:24:35Z",
+   "url": "https://m.bunjang.co.kr/products/284185731",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466074809,
+   "title": "파센느 PSE-1 이동식 에어컨 15만원 판매합니다.",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T09:17:35Z",
+   "url": "https://m.bunjang.co.kr/products/466074809",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458240871,
+   "title": "LG 이동식 에어컨 듀얼코어 이동식 에어컨",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T04:16:20Z",
+   "url": "https://m.bunjang.co.kr/products/458240871",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 435538852,
    "title": "롯데이동식에어컨 ,이동식에어컨,롯데이동식에어컨 LPA-7000",
@@ -32,17 +89,6 @@
    "updated_at": "2026-12-30T17:17:37Z",
    "url": "https://m.bunjang.co.kr/products/435538852",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465785616,
-   "title": "파센느 PSE-1 이동식 에어컨 15만원 판매합니다.",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T09:04:38Z",
-   "url": "https://m.bunjang.co.kr/products/465785616",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -77,30 +123,6 @@
    "url": "https://m.bunjang.co.kr/products/465736185",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 317592152,
-   "title": "이동식에어컨",
-   "price": 300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T21:41:26Z",
-   "url": "https://m.bunjang.co.kr/products/317592152",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 436627235,
-   "title": "(창원직거래)LG 휘센 이동식 에어컨",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T12:23:33Z",
-   "url": "https://m.bunjang.co.kr/products/436627235",
-   "favorites": 3,
-   "tags": [
-    "직거래"
-   ],
    "condition": "중고"
   },
   {
@@ -143,17 +165,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T01:52:45Z",
    "url": "https://m.bunjang.co.kr/products/433807487",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 458240871,
-   "title": "LG 이동식 에어컨 듀얼코어 이동식 에어컨",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T09:22:31Z",
-   "url": "https://m.bunjang.co.kr/products/458240871",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
@@ -919,5 +930,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:32:02+09:00"
+ "collected_at": "2027-01-01T06:41:10+09:00"
 }

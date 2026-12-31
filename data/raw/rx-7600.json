@@ -6,28 +6,39 @@
   "라데온 7600"
  ],
  "search_totals": {
-  "RX 7600": 65,
+  "RX 7600": 66,
   "7600 그래픽카드": 7,
   "라데온 7600": 5
  },
- "fetched": 77,
- "unique": 55,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 78,
+ "unique": 56,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 51,
  "stats": {
-  "count": 4,
-  "median": 351000,
-  "mean": 355500,
-  "p25": 340000,
+  "count": 5,
+  "median": 340000,
+  "mean": 350400,
+  "p25": 330000,
   "p75": 380000,
-  "min": 340000,
+  "min": 330000,
   "max": 380000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466031539,
+   "title": "ASUS rx7600 8gb 판매합니다",
+   "price": 330000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T06:47:01Z",
+   "url": "https://m.bunjang.co.kr/products/466031539",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463687138,
    "title": "ASRock 라데온 RX7600 챌린저 OC 8GB 대원CTS 정품 박스유",
@@ -77,5 +88,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T05:40:19+09:00"
+ "collected_at": "2027-01-01T05:40:57+09:00"
 }

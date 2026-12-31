@@ -12,22 +12,33 @@
  },
  "fetched": 235,
  "unique": 82,
- "kept": 46,
- "used_for_stats": 45,
+ "kept": 45,
+ "used_for_stats": 44,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 36,
+ "dropped": 37,
  "stats": {
-  "count": 38,
-  "count_before_iqr": 45,
-  "median": 785000,
-  "mean": 787895,
-  "p25": 711250,
-  "p75": 910000,
+  "count": 37,
+  "count_before_iqr": 44,
+  "median": 770000,
+  "mean": 783162,
+  "p25": 707500,
+  "p75": 905000,
   "min": 470000,
   "max": 1100000
  },
  "listings": [
+  {
+   "pid": 445344115,
+   "title": "테일러메이드 P790 아이언 세트 SR 블랙 7개 4-9,P커버포함",
+   "price": 770000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T02:39:26Z",
+   "url": "https://m.bunjang.co.kr/products/445344115",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465683944,
    "title": "테일러메이드 2023년형 P790 아이언 판매합니다.",
@@ -36,17 +47,6 @@
    "updated_at": "2026-12-30T03:17:19Z",
    "url": "https://m.bunjang.co.kr/products/465683944",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445344115,
-   "title": "테일러메이드 P790 아이언 세트 SR 블랙 7개 4-9,P커버포함",
-   "price": 770000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T01:22:42Z",
-   "url": "https://m.bunjang.co.kr/products/445344115",
-   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -148,17 +148,6 @@
    "updated_at": "2026-12-06T12:25:29Z",
    "url": "https://m.bunjang.co.kr/products/458001741",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457998846,
-   "title": "테일러메이드 P790 5세대 950S 아이언",
-   "price": 963000,
-   "status": "SELLING",
-   "updated_at": "2026-12-06T12:20:35Z",
-   "url": "https://m.bunjang.co.kr/products/457998846",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -537,5 +526,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T05:54:27+09:00"
+ "collected_at": "2027-01-01T06:04:07+09:00"
 }

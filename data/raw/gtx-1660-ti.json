@@ -5,20 +5,20 @@
   "GTX 1660 Ti 6GB"
  ],
  "search_totals": {
-  "GTX 1660 Ti": 28,
-  "GTX 1660 Ti 6GB": 8
+  "GTX 1660 Ti": 35,
+  "GTX 1660 Ti 6GB": 10
  },
- "fetched": 36,
- "unique": 28,
+ "fetched": 45,
+ "unique": 35,
  "kept": 5,
  "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 23,
+ "dropped": 30,
  "stats": {
   "count": 5,
   "median": 160000,
-  "mean": 158000,
+  "mean": 157800,
   "p25": 100000,
   "p75": 219000,
   "min": 100000,
@@ -27,13 +27,24 @@
  },
  "listings": [
   {
+   "pid": 463076207,
+   "title": "이엠텍 NVIDIA GeForce GTX 1660 Ti 6GB",
+   "price": 160000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T03:32:15Z",
+   "url": "https://m.bunjang.co.kr/products/463076207",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 465784264,
    "title": "GTX1080 gtx1070TI gtx1660TI GTX1660SUPER gtx1650 그래픽카드 싸게 팝니다",
    "price": 100000,
    "status": "SELLING",
    "updated_at": "2026-12-30T09:00:09Z",
    "url": "https://m.bunjang.co.kr/products/465784264",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T07:43:55Z",
    "url": "https://m.bunjang.co.kr/products/465759626",
-   "favorites": 0,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -60,17 +71,6 @@
    "condition": "중고"
   },
   {
-   "pid": 463076207,
-   "title": "이엠텍 NVIDIA GeForce GTX 1660 Ti 6GB",
-   "price": 161000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T20:54:31Z",
-   "url": "https://m.bunjang.co.kr/products/463076207",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463639834,
    "title": "[중고] 제조사랜덤 지포스 GTX 1660 Ti 6GB GDDR6 그래픽카드",
    "price": 219000,
@@ -82,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:03:50+09:00"
+ "collected_at": "2027-01-01T06:08:44+09:00"
 }

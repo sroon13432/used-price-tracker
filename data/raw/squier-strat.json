@@ -5,27 +5,38 @@
   "스콰이어 스트라토캐스터"
  ],
  "search_totals": {
-  "스콰이어 스트랫": 15,
-  "스콰이어 스트라토캐스터": 17
+  "스콰이어 스트랫": 16,
+  "스콰이어 스트라토캐스터": 18
  },
- "fetched": 32,
- "unique": 28,
- "kept": 18,
- "used_for_stats": 18,
+ "fetched": 34,
+ "unique": 29,
+ "kept": 19,
+ "used_for_stats": 19,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 18,
+  "count": 19,
+  "count_before_iqr": 19,
   "median": 299000,
-  "mean": 315882,
-  "p25": 257500,
-  "p75": 362500,
+  "mean": 330000,
+  "p25": 250000,
+  "p75": 410000,
   "min": 180000,
-  "max": 600000
+  "max": 650000
  },
  "listings": [
+  {
+   "pid": 465992630,
+   "title": "스콰이어 어피니티 HH 스트랫 스트라토캐스터 (올림픽화이트)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T04:28:07Z",
+   "url": "https://m.bunjang.co.kr/products/465992630",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465902241,
    "title": "[이규석 자필사인]스콰이어 클래식바이브 70s SSS스트라토캐스터 일렉기타STRATOCASTER",
@@ -110,7 +121,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-15T02:03:42Z",
    "url": "https://m.bunjang.co.kr/products/460980848",
-   "favorites": 7,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -227,5 +238,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:22:37+09:00"
+ "collected_at": "2027-01-01T06:31:54+09:00"
 }

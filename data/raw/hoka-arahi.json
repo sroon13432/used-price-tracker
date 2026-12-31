@@ -4,26 +4,37 @@
   "호카 아라히"
  ],
  "search_totals": {
-  "호카 아라히": 22
+  "호카 아라히": 23
  },
- "fetched": 22,
- "unique": 22,
- "kept": 17,
- "used_for_stats": 16,
+ "fetched": 23,
+ "unique": 23,
+ "kept": 18,
+ "used_for_stats": 17,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 5,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
-  "median": 99500,
-  "mean": 103588,
-  "p25": 67875,
-  "p75": 128750,
+  "count": 17,
+  "count_before_iqr": 17,
+  "median": 99000,
+  "mean": 101612,
+  "p25": 66500,
+  "p75": 127500,
   "min": 45000,
   "max": 169000
  },
  "listings": [
+  {
+   "pid": 466091609,
+   "title": "호카 아라히 7 블랙 화이트 275",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T10:30:46Z",
+   "url": "https://m.bunjang.co.kr/products/466091609",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465776755,
    "title": "호카 아라히8 와이드 270 (AS기간 남음)",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T08:35:59Z",
    "url": "https://m.bunjang.co.kr/products/465776755",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -132,7 +143,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-10T14:26:45Z",
    "url": "https://m.bunjang.co.kr/products/438999594",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -214,5 +225,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:27:20+09:00"
+ "collected_at": "2027-01-01T06:41:10+09:00"
 }

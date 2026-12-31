@@ -5,33 +5,44 @@
   "스노우피크 IGT 테이블"
  ],
  "search_totals": {
-  "스노우피크 IGT": 43,
+  "스노우피크 IGT": 44,
   "스노우피크 IGT 테이블": 11
  },
- "fetched": 54,
- "unique": 43,
- "kept": 19,
- "used_for_stats": 17,
+ "fetched": 55,
+ "unique": 44,
+ "kept": 20,
+ "used_for_stats": 18,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 24,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
-  "median": 280000,
-  "mean": 315794,
+  "count": 18,
+  "count_before_iqr": 18,
+  "median": 300000,
+  "mean": 320472,
   "p25": 200000,
-  "p75": 410000,
+  "p75": 422500,
   "min": 125000,
   "max": 650000
  },
  "listings": [
   {
-   "pid": 464888178,
-   "title": "스노우피크 igt 테이블 세트",
+   "pid": 466170063,
+   "title": "스노우피크 igt쇼트 오리지날",
    "price": 450000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T15:13:15Z",
+   "updated_at": "2026-12-31T17:30:01Z",
+   "url": "https://m.bunjang.co.kr/products/466170063",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464888178,
+   "title": "스노우피크 igt 테이블 세트",
+   "price": 430000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T07:14:52Z",
    "url": "https://m.bunjang.co.kr/products/464888178",
    "favorites": 0,
    "tags": [],
@@ -77,11 +88,11 @@
   {
    "pid": 458315854,
    "title": "스노우피크 igt 테이블 셋트 팔아요~",
-   "price": 450000,
+   "price": 420000,
    "status": "SELLING",
    "updated_at": "2026-12-07T09:58:28Z",
    "url": "https://m.bunjang.co.kr/products/458315854",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -240,5 +251,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:17:56+09:00"
+ "collected_at": "2027-01-01T06:27:16+09:00"
 }

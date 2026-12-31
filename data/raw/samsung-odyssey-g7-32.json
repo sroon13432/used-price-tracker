@@ -6,28 +6,39 @@
   "G7 32인치 QHD 240"
  ],
  "search_totals": {
-  "오디세이 G7 32": 3,
-  "삼성 오디세이 G7": 11,
+  "오디세이 G7 32": 4,
+  "삼성 오디세이 G7": 12,
   "G7 32인치 QHD 240": 0
  },
- "fetched": 14,
- "unique": 11,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 16,
+ "unique": 12,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 9,
  "stats": {
-  "count": 2,
-  "median": 625000,
-  "mean": 625000,
-  "p25": 550000,
+  "count": 3,
+  "median": 550000,
+  "mean": 486667,
+  "p25": 210000,
   "p75": 700000,
-  "min": 550000,
+  "min": 210000,
   "max": 700000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 465995785,
+   "title": "삼성 오디세이 g7 240hz 팔아요(32인치)",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T04:41:07Z",
+   "url": "https://m.bunjang.co.kr/products/465995785",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 443619643,
    "title": "삼성 오디세이 G70D (4K 32인치)",
@@ -51,5 +62,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T05:40:19+09:00"
+ "collected_at": "2027-01-01T05:40:57+09:00"
 }

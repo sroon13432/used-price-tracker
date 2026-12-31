@@ -6,24 +6,24 @@
   "A7 IV"
  ],
  "search_totals": {
-  "A7M4": 128,
-  "소니 A7M4": 95,
-  "A7 IV": 39
+  "A7M4": 126,
+  "소니 A7M4": 93,
+  "A7 IV": 40
  },
- "fetched": 254,
- "unique": 160,
+ "fetched": 253,
+ "unique": 159,
  "kept": 62,
  "used_for_stats": 60,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 98,
+ "dropped": 97,
  "stats": {
   "count": 55,
   "count_before_iqr": 60,
   "median": 1900000,
-  "mean": 1928800,
+  "mean": 1927891,
   "p25": 1750000,
-  "p75": 2050000,
+  "p75": 2030000,
   "min": 1550000,
   "max": 2600000
  },
@@ -33,10 +33,23 @@
    "title": "소니 A7M4",
    "price": 1900000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T15:41:10Z",
+   "updated_at": "2026-12-31T18:28:40Z",
    "url": "https://m.bunjang.co.kr/products/465757499",
    "favorites": 0,
    "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464255356,
+   "title": "소니 알파 7 카메라 a7m4 + 배터리 한개 더",
+   "price": 1700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:22:21Z",
+   "url": "https://m.bunjang.co.kr/products/464255356",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
+   ],
    "condition": "중고"
   },
   {
@@ -46,7 +59,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T08:25:08Z",
    "url": "https://m.bunjang.co.kr/products/465773347",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -57,7 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T02:57:08Z",
    "url": "https://m.bunjang.co.kr/products/435885580",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -70,19 +83,6 @@
    "url": "https://m.bunjang.co.kr/products/465571632",
    "favorites": 0,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464255356,
-   "title": "소니 알파 7 카메라 a7m4 + 배터리 한개 더",
-   "price": 1700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T13:44:03Z",
-   "url": "https://m.bunjang.co.kr/products/464255356",
-   "favorites": 1,
-   "tags": [
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -114,7 +114,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T10:46:29Z",
    "url": "https://m.bunjang.co.kr/products/271344622",
-   "favorites": 69,
+   "favorites": 70,
    "tags": [],
    "condition": "중고"
   },
@@ -149,7 +149,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T17:10:42Z",
    "url": "https://m.bunjang.co.kr/products/464715875",
-   "favorites": 8,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -171,7 +171,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-24T16:43:54Z",
    "url": "https://m.bunjang.co.kr/products/464151254",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -214,11 +214,11 @@
   {
    "pid": 461046666,
    "title": "소니 a7m4, 28-70 렌즈 키트 및 악세사리",
-   "price": 2050000,
+   "price": 2000000,
    "status": "SELLING",
    "updated_at": "2026-12-23T07:02:48Z",
    "url": "https://m.bunjang.co.kr/products/461046666",
-   "favorites": 12,
+   "favorites": 13,
    "tags": [],
    "condition": "중고"
   },
@@ -253,7 +253,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T10:52:07Z",
    "url": "https://m.bunjang.co.kr/products/461658647",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "풀박스",
     "박스있음"
@@ -278,7 +278,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T03:00:40Z",
    "url": "https://m.bunjang.co.kr/products/460182789",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [
     "풀박스",
     "박스있음"
@@ -584,7 +584,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-04T08:57:47Z",
    "url": "https://m.bunjang.co.kr/products/417431913",
-   "favorites": 24,
+   "favorites": 23,
    "tags": [],
    "condition": "중고"
   },
@@ -746,5 +746,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T05:45:01+09:00"
+ "collected_at": "2027-01-01T05:50:18+09:00"
 }

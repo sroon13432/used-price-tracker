@@ -5,24 +5,49 @@
   "버버리 토트백"
  ],
  "search_totals": {
-  "버버리 토트": 791,
-  "버버리 토트백": 805
+  "버버리 토트": 797,
+  "버버리 토트백": 811
  },
  "fetched": 240,
- "unique": 130,
- "kept": 1,
- "used_for_stats": 0,
+ "unique": 133,
+ "kept": 3,
+ "used_for_stats": 2,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 129,
+ "dropped": 130,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 2,
+  "median": 600000,
+  "mean": 600000,
+  "p25": 600000,
+  "p75": 600000,
+  "min": 600000,
+  "max": 600000,
+  "small_sample": true
  },
  "listings": [
+  {
+   "pid": 349924944,
+   "title": "버버리 미디엄 트렌치 토트 밀리터리",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T07:08:17Z",
+   "url": "https://m.bunjang.co.kr/products/349924944",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 378338708,
+   "title": "버버리 토트 가방",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T01:26:52Z",
+   "url": "https://m.bunjang.co.kr/products/378338708",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 461611326,
    "title": "새제품급/버버리 복조리토트겸숄더",
@@ -37,5 +62,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2026-12-31T06:13:13+09:00"
+ "collected_at": "2027-01-01T06:22:38+09:00"
 }

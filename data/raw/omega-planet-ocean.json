@@ -5,27 +5,60 @@
   "오메가 플래닛 오션"
  ],
  "search_totals": {
-  "플래닛 오션": 63,
-  "오메가 플래닛 오션": 62
+  "플래닛 오션": 64,
+  "오메가 플래닛 오션": 63
  },
- "fetched": 125,
- "unique": 63,
- "kept": 46,
- "used_for_stats": 46,
+ "fetched": 127,
+ "unique": 64,
+ "kept": 47,
+ "used_for_stats": 47,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 17,
  "stats": {
-  "count": 45,
-  "count_before_iqr": 46,
-  "median": 4450000,
-  "mean": 4602000,
-  "p25": 3900000,
-  "p75": 5220000,
+  "count": 46,
+  "count_before_iqr": 47,
+  "median": 4475000,
+  "mean": 4620435,
+  "p25": 3925000,
+  "p75": 5292500,
   "min": 3300000,
   "max": 6500000
  },
  "listings": [
+  {
+   "pid": 465658146,
+   "title": "오메가 씨마스터 플래닛오션 3세대 오렌지 43.5mm",
+   "price": 4400000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T12:44:05Z",
+   "url": "https://m.bunjang.co.kr/products/465658146",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466069955,
+   "title": "오메가 씨마스터 플래닛오션 39.5mm",
+   "price": 5500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:57:45Z",
+   "url": "https://m.bunjang.co.kr/products/466069955",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455280378,
+   "title": "오메가 씨마스터 플래닛오션PO 오렌지 42mm",
+   "price": 3500000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T00:16:30Z",
+   "url": "https://m.bunjang.co.kr/products/455280378",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 338330299,
    "title": "오메가 씨마스터 플래닛 오션 600M 45.5mm",
@@ -34,17 +67,6 @@
    "updated_at": "2026-12-30T08:38:45Z",
    "url": "https://m.bunjang.co.kr/products/338330299",
    "favorites": 46,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465658146,
-   "title": "오메가 씨마스터 플래닛오션 3세대 오렌지 43.5mm",
-   "price": 4450000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T01:28:44Z",
-   "url": "https://m.bunjang.co.kr/products/465658146",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -60,24 +82,13 @@
    "condition": "중고"
   },
   {
-   "pid": 455280378,
-   "title": "오메가 씨마스터 플래닛오션PO 오렌지 42mm",
-   "price": 3500000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:33:42Z",
-   "url": "https://m.bunjang.co.kr/products/455280378",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465502544,
    "title": "오메가 씨마스터 플래닛오션 올림픽 스틸 시계 (522.30.46)",
    "price": 4500000,
    "status": "SELLING",
    "updated_at": "2026-12-29T10:32:24Z",
    "url": "https://m.bunjang.co.kr/products/465502544",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -402,7 +413,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-30T09:02:27Z",
    "url": "https://m.bunjang.co.kr/products/428554802",
-   "favorites": 20,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -544,5 +555,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:27:20+09:00"
+ "collected_at": "2027-01-01T06:41:10+09:00"
 }

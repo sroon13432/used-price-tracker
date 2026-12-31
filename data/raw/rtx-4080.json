@@ -6,28 +6,39 @@
   "지포스 4080"
  ],
  "search_totals": {
-  "RTX 4080": 442,
-  "4080 그래픽카드": 5,
-  "지포스 4080": 5
+  "RTX 4080": 443,
+  "4080 그래픽카드": 4,
+  "지포스 4080": 4
  },
- "fetched": 119,
- "unique": 110,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 115,
+ "unique": 108,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 109,
+ "dropped": 106,
  "stats": {
-  "count": 1,
-  "median": 1800000,
-  "mean": 1800000,
-  "p25": 1800000,
+  "count": 2,
+  "median": 1725000,
+  "mean": 1725000,
+  "p25": 1650000,
   "p75": 1800000,
-  "min": 1800000,
+  "min": 1650000,
   "max": 1800000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466114288,
+   "title": "RTX4080",
+   "price": 1650000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T12:08:33Z",
+   "url": "https://m.bunjang.co.kr/products/466114288",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460941527,
    "title": "rtx 4080 16g 벤투스 3x oc 모델",
@@ -40,5 +51,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T05:40:19+09:00"
+ "collected_at": "2027-01-01T05:40:57+09:00"
 }

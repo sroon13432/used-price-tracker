@@ -5,35 +5,46 @@
   "ASUS TUF 게이밍 A16"
  ],
  "search_totals": {
-  "ASUS TUF A16": 38,
+  "ASUS TUF A16": 40,
   "ASUS TUF 게이밍 A16": 22
  },
- "fetched": 60,
- "unique": 38,
- "kept": 10,
- "used_for_stats": 9,
+ "fetched": 62,
+ "unique": 40,
+ "kept": 11,
+ "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 29,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 750000,
-  "mean": 817111,
-  "p25": 479500,
-  "p75": 1125000,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 725000,
+  "mean": 804400,
+  "p25": 504250,
+  "p75": 1037500,
   "min": 420000,
   "max": 1450000
  },
  "listings": [
   {
+   "pid": 466096343,
+   "title": "ASUS TUF 시리즈 FX516P GeForce RTX 3060",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T10:53:08Z",
+   "url": "https://m.bunjang.co.kr/products/466096343",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 465891273,
    "title": "ASUS TUF 게이밍 A16 RTX 5050",
    "price": 1450000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T14:56:05Z",
+   "updated_at": "2026-12-31T07:02:48Z",
    "url": "https://m.bunjang.co.kr/products/465891273",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -51,11 +62,11 @@
   {
    "pid": 458952907,
    "title": "ASUS TUF RX 6900 XT 16GB 그래픽카드",
-   "price": 655000,
+   "price": 645000,
    "status": "SELLING",
    "updated_at": "2026-12-24T12:29:07Z",
    "url": "https://m.bunjang.co.kr/products/458952907",
-   "favorites": 20,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-23T00:27:28Z",
    "url": "https://m.bunjang.co.kr/products/463643362",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -139,5 +150,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:03:50+09:00"
+ "collected_at": "2027-01-01T06:08:44+09:00"
 }

@@ -8,15 +8,15 @@
  },
  "fetched": 24,
  "unique": 24,
- "kept": 3,
- "used_for_stats": 3,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 21,
+ "dropped": 20,
  "stats": {
-  "count": 3,
-  "median": 1197000,
-  "mean": 1549000,
+  "count": 4,
+  "median": 1398500,
+  "mean": 1561750,
   "p25": 1050000,
   "p75": 2400000,
   "min": 1050000,
@@ -25,13 +25,24 @@
  },
  "listings": [
   {
+   "pid": 466146939,
+   "title": "니콘 z6ii(17000컷) + 렌즈(24-70 f4 S) 세트",
+   "price": 1600000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:34Z",
+   "url": "https://m.bunjang.co.kr/products/466146939",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 465570595,
    "title": "니콘 Z6ii",
    "price": 1050000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T01:25:57Z",
+   "updated_at": "2026-12-31T09:04:06Z",
    "url": "https://m.bunjang.co.kr/products/465570595",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -58,5 +69,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:03:50+09:00"
+ "collected_at": "2027-01-01T06:13:23+09:00"
 }

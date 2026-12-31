@@ -10,20 +10,20 @@
  },
  "fetched": 125,
  "unique": 124,
- "kept": 86,
- "used_for_stats": 80,
+ "kept": 84,
+ "used_for_stats": 78,
  "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 38,
+ "dropped": 40,
  "stats": {
-  "count": 79,
-  "count_before_iqr": 80,
+  "count": 76,
+  "count_before_iqr": 78,
   "median": 150000,
-  "mean": 155411,
+  "mean": 151678,
   "p25": 95000,
-  "p75": 191600,
+  "p75": 185000,
   "min": 45000,
-  "max": 340000
+  "max": 320000
  },
  "listings": [
   {
@@ -354,7 +354,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-06T10:36:19Z",
    "url": "https://m.bunjang.co.kr/products/457941774",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -879,7 +879,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-14T13:16:05Z",
    "url": "https://m.bunjang.co.kr/products/440095009",
-   "favorites": 7,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -917,17 +917,6 @@
    "condition": "중고"
   },
   {
-   "pid": 435137232,
-   "title": "요넥스 이존 CB501 FORGED 4번단품 아이언 스틸 모두스 105S",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-09-27T06:36:20Z",
-   "url": "https://m.bunjang.co.kr/products/435137232",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 435076608,
    "title": "중고 요넥스 22 이존GT 7번단품 아이언 RK-03GT SR",
    "price": 60000,
@@ -946,17 +935,6 @@
    "updated_at": "2026-09-24T06:30:23Z",
    "url": "https://m.bunjang.co.kr/products/434395952",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 433546308,
-   "title": "요넥스 로얄이존 여성 아이언 샤프트 세트 7set  L 플렉스",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-09-21T03:46:13Z",
-   "url": "https://m.bunjang.co.kr/products/433546308",
-   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -985,5 +963,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:17:56+09:00"
+ "collected_at": "2027-01-01T06:31:54+09:00"
 }

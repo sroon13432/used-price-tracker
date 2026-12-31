@@ -4,26 +4,37 @@
   "삼성 전자레인지"
  ],
  "search_totals": {
-  "삼성 전자레인지": 32
+  "삼성 전자레인지": 34
  },
- "fetched": 32,
- "unique": 32,
- "kept": 23,
- "used_for_stats": 22,
+ "fetched": 34,
+ "unique": 34,
+ "kept": 24,
+ "used_for_stats": 23,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 9,
+ "dropped": 10,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 22,
-  "median": 72450,
-  "mean": 84295,
+  "count": 21,
+  "count_before_iqr": 23,
+  "median": 69900,
+  "mean": 82662,
   "p25": 50000,
-  "p75": 98750,
+  "p75": 97500,
   "min": 40000,
   "max": 200000
  },
  "listings": [
+  {
+   "pid": 466067474,
+   "title": "삼성전자 전자레인지 블랙 Quick Defrost",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:48:26Z",
+   "url": "https://m.bunjang.co.kr/products/466067474",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465875839,
    "title": "삼성전자 비스포크 전자레인지 글램베이지 23L MG23A5378CF",
@@ -283,5 +294,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:08:31+09:00"
+ "collected_at": "2027-01-01T06:18:01+09:00"
 }

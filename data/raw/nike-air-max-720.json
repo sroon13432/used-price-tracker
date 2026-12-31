@@ -10,22 +10,33 @@
  },
  "fetched": 240,
  "unique": 122,
- "kept": 74,
- "used_for_stats": 73,
+ "kept": 75,
+ "used_for_stats": 74,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 48,
+ "dropped": 47,
  "stats": {
-  "count": 72,
-  "count_before_iqr": 73,
+  "count": 73,
+  "count_before_iqr": 74,
   "median": 69000,
-  "mean": 75779,
+  "mean": 76097,
   "p25": 50000,
-  "p75": 93750,
+  "p75": 96000,
   "min": 40000,
   "max": 155000
  },
  "listings": [
+  {
+   "pid": 466106139,
+   "title": "나이키 에어맥스720 바이유 280",
+   "price": 99000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T11:33:02Z",
+   "url": "https://m.bunjang.co.kr/products/466106139",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 456819745,
    "title": "에어맥스 720 -818",
@@ -845,5 +856,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:41:27+09:00"
+ "collected_at": "2027-01-01T06:55:05+09:00"
 }

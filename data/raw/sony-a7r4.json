@@ -6,28 +6,39 @@
   "A7R IV"
  ],
  "search_totals": {
-  "A7R4": 21,
-  "소니 A7R4": 19,
-  "A7R IV": 20
+  "A7R4": 22,
+  "소니 A7R4": 20,
+  "A7R IV": 21
  },
- "fetched": 60,
- "unique": 39,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 63,
+ "unique": 41,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 30,
+ "dropped": 31,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
+  "count": 10,
+  "count_before_iqr": 10,
   "median": 1700000,
-  "mean": 1635556,
-  "p25": 1520000,
-  "p75": 1765000,
+  "mean": 1617000,
+  "p25": 1480000,
+  "p75": 1757500,
   "min": 1250000,
   "max": 1800000
  },
  "listings": [
+  {
+   "pid": 466008213,
+   "title": "소니 A7R4 판매합니다.",
+   "price": 1450000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T05:29:18Z",
+   "url": "https://m.bunjang.co.kr/products/466008213",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 407259344,
    "title": "소니 a7r4 + SmallRig 케이지",
@@ -46,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T07:59:54Z",
    "url": "https://m.bunjang.co.kr/products/462784365",
-   "favorites": 5,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -130,5 +141,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T05:49:44+09:00"
+ "collected_at": "2027-01-01T05:54:52+09:00"
 }

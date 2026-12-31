@@ -5,27 +5,38 @@
   "GTX 1650 SUPER 4GB"
  ],
  "search_totals": {
-  "GTX 1650 SUPER": 13,
-  "GTX 1650 SUPER 4GB": 2
+  "GTX 1650 SUPER": 14,
+  "GTX 1650 SUPER 4GB": 3
  },
- "fetched": 15,
- "unique": 13,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 17,
+ "unique": 14,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 9,
  "stats": {
-  "count": 4,
-  "median": 125000,
-  "mean": 112500,
+  "count": 5,
+  "median": 130000,
+  "mean": 123400,
   "p25": 70000,
-  "p75": 130000,
+  "p75": 167000,
   "min": 70000,
-  "max": 130000,
+  "max": 167000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466088646,
+   "title": "[중고] 제조사랜덤 지포스 GTX 1650 SUPER 4GB GDDR6 그래픽카드",
+   "price": 167000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T10:16:59Z",
+   "url": "https://m.bunjang.co.kr/products/466088646",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 458953901,
    "title": "갤럭시 GTX1650 Super",
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-30T14:48:16Z",
    "url": "https://m.bunjang.co.kr/products/455648924",
-   "favorites": 18,
+   "favorites": 19,
    "tags": [
     "급처"
    ],
@@ -73,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:03:50+09:00"
+ "collected_at": "2027-01-01T06:08:44+09:00"
 }

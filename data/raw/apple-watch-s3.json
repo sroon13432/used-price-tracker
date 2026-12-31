@@ -5,27 +5,52 @@
   "애플워치 시리즈 3"
  ],
  "search_totals": {
-  "애플워치 3": 989,
-  "애플워치 시리즈 3": 49
+  "애플워치 3": 997,
+  "애플워치 시리즈 3": 51
  },
- "fetched": 169,
+ "fetched": 171,
  "unique": 163,
- "kept": 22,
- "used_for_stats": 22,
+ "kept": 24,
+ "used_for_stats": 24,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 141,
+ "dropped": 139,
  "stats": {
-  "count": 22,
-  "count_before_iqr": 22,
+  "count": 24,
+  "count_before_iqr": 24,
   "median": 55000,
-  "mean": 64682,
-  "p25": 49500,
-  "p75": 76000,
+  "mean": 65125,
+  "p25": 48500,
+  "p75": 82000,
   "min": 40000,
   "max": 110000
  },
  "listings": [
+  {
+   "pid": 466134299,
+   "title": "Apple Watch Series 3 애플워치 시리즈 3 42mm",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T13:40:40Z",
+   "url": "https://m.bunjang.co.kr/products/466134299",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466056939,
+   "title": "애플워치 시리즈3 나이키 플러스 42mm GPS 실버 풀박스",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:11:57Z",
+   "url": "https://m.bunjang.co.kr/products/466056939",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
   {
    "pid": 424694121,
    "title": "애플워치 시리즈3 + 정품스트랩",
@@ -192,7 +217,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-24T07:22:11Z",
    "url": "https://m.bunjang.co.kr/products/425414671",
-   "favorites": 6,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -277,5 +302,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:27:20+09:00"
+ "collected_at": "2027-01-01T06:36:32+09:00"
 }

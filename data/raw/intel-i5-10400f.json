@@ -5,25 +5,25 @@
   "i5 10400F"
  ],
  "search_totals": {
-  "10400F": 678,
-  "i5 10400F": 394
+  "10400F": 694,
+  "i5 10400F": 405
  },
  "fetched": 240,
- "unique": 71,
- "kept": 6,
- "used_for_stats": 6,
+ "unique": 66,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 65,
+ "dropped": 61,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 135000,
-  "mean": 140667,
-  "p25": 98750,
-  "p75": 184750,
+  "count": 5,
+  "median": 120000,
+  "mean": 138800,
+  "p25": 95000,
+  "p75": 199000,
   "min": 95000,
-  "max": 199000
+  "max": 199000,
+  "small_sample": true
  },
  "listings": [
   {
@@ -66,7 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-11T02:27:34Z",
    "url": "https://m.bunjang.co.kr/products/443284898",
-   "favorites": 4,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -80,18 +80,7 @@
    "favorites": 3,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 431447081,
-   "title": "에즈락 B460 PRO4 + i5 10400f(쿨러x)",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-09-13T12:23:55Z",
-   "url": "https://m.bunjang.co.kr/products/431447081",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T05:49:44+09:00"
+ "collected_at": "2027-01-01T05:54:52+09:00"
 }

@@ -5,25 +5,25 @@
   "콜맨 캠핑의자"
  ],
  "search_totals": {
-  "콜맨 체어": 25,
-  "콜맨 캠핑의자": 9
+  "콜맨 체어": 26,
+  "콜맨 캠핑의자": 10
  },
- "fetched": 34,
- "unique": 23,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 36,
+ "unique": 24,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 5,
-  "median": 96000,
-  "mean": 93600,
-  "p25": 52000,
-  "p75": 150000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 98000,
+  "mean": 94667,
+  "p25": 58000,
+  "p75": 120000,
   "min": 52000,
-  "max": 150000,
-  "small_sample": true
+  "max": 150000
  },
  "listings": [
   {
@@ -44,7 +44,18 @@
    "status": "SELLING",
    "updated_at": "2026-12-20T15:11:05Z",
    "url": "https://m.bunjang.co.kr/products/462287879",
-   "favorites": 0,
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 461040594,
+   "title": "콜맨 캠핑 의자 레드/그린",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-15T06:14:55Z",
+   "url": "https://m.bunjang.co.kr/products/461040594",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -82,5 +93,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:36:45+09:00"
+ "collected_at": "2027-01-01T06:50:27+09:00"
 }

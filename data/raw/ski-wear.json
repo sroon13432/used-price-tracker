@@ -5,27 +5,587 @@
   "스키복·보드복"
  ],
  "search_totals": {
-  "스키복": 2924,
-  "스키복·보드복": 726
+  "스키복": 2899,
+  "스키복·보드복": 713
  },
  "fetched": 240,
- "unique": 188,
- "kept": 96,
- "used_for_stats": 89,
- "excluded_new": 7,
+ "unique": 195,
+ "kept": 95,
+ "used_for_stats": 87,
+ "excluded_new": 8,
  "excluded_variant": 0,
- "dropped": 92,
+ "dropped": 100,
  "stats": {
-  "count": 88,
-  "count_before_iqr": 89,
-  "median": 90000,
-  "mean": 106629,
-  "p25": 65000,
-  "p75": 137500,
+  "count": 86,
+  "count_before_iqr": 87,
+  "median": 90500,
+  "mean": 115655,
+  "p25": 70000,
+  "p75": 152250,
   "min": 40000,
-  "max": 250000
+  "max": 270000
  },
  "listings": [
+  {
+   "pid": 331851353,
+   "title": "[미착용품] 코모도 스퀘어 스키복 팬츠",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T20:24:15Z",
+   "url": "https://m.bunjang.co.kr/products/331851353",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466160411,
+   "title": "쉐펠 스키복자켓 XL사이즈 105정도",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T16:12:26Z",
+   "url": "https://m.bunjang.co.kr/products/466160411",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466158513,
+   "title": "카브 스키복 상하의 세트",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T15:57:29Z",
+   "url": "https://m.bunjang.co.kr/products/466158513",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 387508576,
+   "title": "말로야 스키복 잘만드는 독일 스키복으로 개성 디자인 못찍은 사진과 다른 개성파 디자인.강습시 20~50%인하",
+   "price": 195000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T15:55:42Z",
+   "url": "https://m.bunjang.co.kr/products/387508576",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465957819,
+   "title": "데상트 스키복 팀복 100",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:59:13Z",
+   "url": "https://m.bunjang.co.kr/products/465957819",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 380682744,
+   "title": "오클리 보드복 오클리스키복",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:46:13Z",
+   "url": "https://m.bunjang.co.kr/products/380682744",
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464955223,
+   "title": "노스페이스보드복  노스페아스스키복",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:46:09Z",
+   "url": "https://m.bunjang.co.kr/products/464955223",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464954559,
+   "title": "노스페이스보드복 노스페이스스키복 상9  바지8",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:46:02Z",
+   "url": "https://m.bunjang.co.kr/products/464954559",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 204352242,
+   "title": "네파보드복 스키복  뽀대남  색 이쁨     형광7   보라 7",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:52Z",
+   "url": "https://m.bunjang.co.kr/products/204352242",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463064880,
+   "title": "노스페이스보드복 스키복",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:44Z",
+   "url": "https://m.bunjang.co.kr/products/463064880",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455385192,
+   "title": "노스페이스보드복 노스페이스스키복",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:40Z",
+   "url": "https://m.bunjang.co.kr/products/455385192",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455377052,
+   "title": "노스페이스보드복 노스페이스스키복",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:37Z",
+   "url": "https://m.bunjang.co.kr/products/455377052",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 455379385,
+   "title": "노스페이스보드복 노스페이스스키복ㄷ",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:33Z",
+   "url": "https://m.bunjang.co.kr/products/455379385",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 210048585,
+   "title": "노스페이스보드복 스키복   노스페이스스키복",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:29Z",
+   "url": "https://m.bunjang.co.kr/products/210048585",
+   "favorites": 32,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 367206708,
+   "title": "추천  테크나인 보드복 스키복  뽀대남 빅사이즈보드복  밀리터리룩",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:17Z",
+   "url": "https://m.bunjang.co.kr/products/367206708",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464959829,
+   "title": "리복보드복 스키복",
+   "price": 53000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:05Z",
+   "url": "https://m.bunjang.co.kr/products/464959829",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 309970572,
+   "title": "솔리테어 여자 스키복 세트 (s)",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:45:02Z",
+   "url": "https://m.bunjang.co.kr/products/309970572",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 463358408,
+   "title": "빅사이즈보드복  스키복",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:44:57Z",
+   "url": "https://m.bunjang.co.kr/products/463358408",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 246575045,
+   "title": "빅사이즈보드복테크나인  보드복 스키복  힙합스타일 상의12    바지10",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:44:45Z",
+   "url": "https://m.bunjang.co.kr/products/246575045",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 451394120,
+   "title": "컬럼비아보드복 반짝거림 뽀대남 컬럼비아스키복",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:44:27Z",
+   "url": "https://m.bunjang.co.kr/products/451394120",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 383062639,
+   "title": "빅사이즈보드복  빅사이즈스키복",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:44:22Z",
+   "url": "https://m.bunjang.co.kr/products/383062639",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 379820681,
+   "title": "미사용 데상트 스키복 양옆 열림 데상트보드복  올드스쿨",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:43:55Z",
+   "url": "https://m.bunjang.co.kr/products/379820681",
+   "favorites": 12,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 247480857,
+   "title": "컬럼비아보드복 컬럼비아스키복",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:43:47Z",
+   "url": "https://m.bunjang.co.kr/products/247480857",
+   "favorites": 15,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 366493110,
+   "title": "예쁜 독일 명품 아웃도어 말로야 여성 스키복",
+   "price": 260000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:41:38Z",
+   "url": "https://m.bunjang.co.kr/products/366493110",
+   "favorites": 13,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465700311,
+   "title": "피닉스 남여 공용 데모 스키복",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:41:24Z",
+   "url": "https://m.bunjang.co.kr/products/465700311",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 380616472,
+   "title": "[남여공용 S] 피닉스 스키복 팬츠, 보드복 바지",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:34:33Z",
+   "url": "https://m.bunjang.co.kr/products/380616472",
+   "favorites": 7,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465791601,
+   "title": "데상트 스키복 140 주니어 상하의 세트 스키 자켓 바지 점퍼 팬츠 골드윈 피닉스",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:33:11Z",
+   "url": "https://m.bunjang.co.kr/products/465791601",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466120000,
+   "title": "카브(CARVE) 여성 스키복 M",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T12:34:23Z",
+   "url": "https://m.bunjang.co.kr/products/466120000",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457926243,
+   "title": "데상트 아우디 스키복 점퍼 자켓 고가라인 스키팀",
+   "price": 189000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T12:18:56Z",
+   "url": "https://m.bunjang.co.kr/products/457926243",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 375258802,
+   "title": "데상트 미들웨어 미드레이어 스키복 미들러",
+   "price": 102000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T12:15:13Z",
+   "url": "https://m.bunjang.co.kr/products/375258802",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 251168098,
+   "title": "온요네 여성 스키복 미들웨어 Onyone 미드레이어 이너자켓",
+   "price": 91000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T12:15:13Z",
+   "url": "https://m.bunjang.co.kr/products/251168098",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466097752,
+   "title": "(새상품)겨울 스키복 보드복 방수 아이더 스키복",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T10:57:24Z",
+   "url": "https://m.bunjang.co.kr/products/466097752",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 452206922,
+   "title": "노스페이스 키즈 반다나 스키복 상하의 세트(160)",
+   "price": 214330,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T09:57:00Z",
+   "url": "https://m.bunjang.co.kr/products/452206922",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466076301,
+   "title": "로시뇰 스키복 상하의 세트 S(95size) 새상품급",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T09:23:53Z",
+   "url": "https://m.bunjang.co.kr/products/466076301",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 466062555,
+   "title": "데상트 키즈 스키복 패딩 오리털 다운 점퍼 아동 사이즈 130 (8-9세)",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:30:31Z",
+   "url": "https://m.bunjang.co.kr/products/466062555",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465839681,
+   "title": "2024 동계 올림픽 윈터 자켓 스키복 세트",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T08:12:27Z",
+   "url": "https://m.bunjang.co.kr/products/465839681",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466017855,
+   "title": "컬럼비아 스키복 거위털 후드 자켓 95",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T06:03:16Z",
+   "url": "https://m.bunjang.co.kr/products/466017855",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 245093068,
+   "title": "카브 스키복상의(22/23 시즌)",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T05:45:54Z",
+   "url": "https://m.bunjang.co.kr/products/245093068",
+   "favorites": 19,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457999629,
+   "title": "26 글렌스키복 TP G SET - PHANTOM 스키복 세트",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T04:05:30Z",
+   "url": "https://m.bunjang.co.kr/products/457999629",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 458304354,
+   "title": "로시뇰 여성 스키복 상의(M사이즈),미사용품",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T02:57:14Z",
+   "url": "https://m.bunjang.co.kr/products/458304354",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 465131657,
+   "title": "스파이더 여성 스키복 상하의 세트(M사이즈)",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T02:56:52Z",
+   "url": "https://m.bunjang.co.kr/products/465131657",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 452330979,
+   "title": "아동용 SPYDER 스키복 상의 및 바지 세트(125사이즈)",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T02:55:50Z",
+   "url": "https://m.bunjang.co.kr/products/452330979",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 227977385,
+   "title": "[퀵실버] 후드아노락 스키보드 자켓 QA51SJ053 스키복,보드복",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T02:36:06Z",
+   "url": "https://m.bunjang.co.kr/products/227977385",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 459424054,
+   "title": "아동 스키복 피닉스 블리자드 140",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T01:59:28Z",
+   "url": "https://m.bunjang.co.kr/products/459424054",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465681933,
+   "title": "데상트 아우디 팀스키복 100",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T01:38:36Z",
+   "url": "https://m.bunjang.co.kr/products/465681933",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 202901893,
+   "title": "courreges 꾸레쥬 후드집업 여성패딩 스키복 보드복",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T00:23:16Z",
+   "url": "https://m.bunjang.co.kr/products/202901893",
+   "favorites": 17,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 392269096,
+   "title": "피닉스 ss 스키복",
+   "price": 172000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T23:50:51Z",
+   "url": "https://m.bunjang.co.kr/products/392269096",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465928766,
+   "title": "로이쉬 스키복 세트 다크네이비 S",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T22:32:24Z",
+   "url": "https://m.bunjang.co.kr/products/465928766",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465926303,
+   "title": "슈가포인트 여성 스노우보드 스키복 자켓 L (새상품)",
+   "price": 59000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T22:03:28Z",
+   "url": "https://m.bunjang.co.kr/products/465926303",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 388134077,
+   "title": "PING 골프웨어 스키복 보드복 구스다운 폭스퍼 패딩조끼 패딩바지",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T21:59:07Z",
+   "url": "https://m.bunjang.co.kr/products/388134077",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465905108,
    "title": "도프 스노우 리버시블 카모&니트 스키복 스노우보드복 베스트 조끼 (55~66)",
@@ -55,7 +615,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T15:56:39Z",
    "url": "https://m.bunjang.co.kr/products/465903396",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -93,180 +653,13 @@
    "condition": "중고"
   },
   {
-   "pid": 362236062,
-   "title": "로시놀 스키복 파리개성과 기능 고가 2223 고급라인 추천중고 강습시20~50%인하",
-   "price": 249000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T15:21:21Z",
-   "url": "https://m.bunjang.co.kr/products/362236062",
-   "favorites": 13,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 361943968,
-   "title": "온요네 스키복 색상별 미사용 새옷. 쥬니어 인기 데몬복 팔다리 허리기장조절 다기능.강습시20~50%인하",
-   "price": 159000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T15:21:21Z",
-   "url": "https://m.bunjang.co.kr/products/361943968",
-   "favorites": 10,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 361313807,
-   "title": "피닉스 스키복상의 새옷 일제피닉스중 최상급 다운 새팀복129만원 공구옷 색상별남은것 경쟁들해 객관정리 강습시20~50%인하",
-   "price": 199000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T15:21:21Z",
-   "url": "https://m.bunjang.co.kr/products/361313807",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465885893,
    "title": "온요네 스키복 세트 XL",
    "price": 300000,
    "status": "SELLING",
    "updated_at": "2026-12-30T14:34:34Z",
    "url": "https://m.bunjang.co.kr/products/465885893",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 380682744,
-   "title": "오클리 보드복 오클리스키복",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:07:42Z",
-   "url": "https://m.bunjang.co.kr/products/380682744",
-   "favorites": 12,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464955223,
-   "title": "노스페이스보드복  노스페아스스키복",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:07:33Z",
-   "url": "https://m.bunjang.co.kr/products/464955223",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464954559,
-   "title": "노스페이스보드복 노스페이스스키복 상9  바지8",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:07:29Z",
-   "url": "https://m.bunjang.co.kr/products/464954559",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 204352242,
-   "title": "네파보드복 스키복  뽀대남  색 이쁨     형광7   보라 7",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:07:19Z",
-   "url": "https://m.bunjang.co.kr/products/204352242",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463064880,
-   "title": "노스페이스보드복 스키복",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:07:10Z",
-   "url": "https://m.bunjang.co.kr/products/463064880",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455385192,
-   "title": "노스페이스보드복 노스페이스스키복",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:07:07Z",
-   "url": "https://m.bunjang.co.kr/products/455385192",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455377052,
-   "title": "노스페이스보드복 노스페이스스키복",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:07:04Z",
-   "url": "https://m.bunjang.co.kr/products/455377052",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455379385,
-   "title": "노스페이스보드복 노스페이스스키복ㄷ",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:06:59Z",
-   "url": "https://m.bunjang.co.kr/products/455379385",
-   "favorites": 7,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 210048585,
-   "title": "노스페이스보드복 스키복   노스페이스스키복",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:06:55Z",
-   "url": "https://m.bunjang.co.kr/products/210048585",
-   "favorites": 32,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 367206708,
-   "title": "추천  테크나인 보드복 스키복  뽀대남 빅사이즈보드복  밀리터리룩",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T14:06:43Z",
-   "url": "https://m.bunjang.co.kr/products/367206708",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 452206922,
-   "title": "노스페이스 키즈 반다나 스키복 상하의 세트(160)",
-   "price": 214330,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T13:59:37Z",
-   "url": "https://m.bunjang.co.kr/products/452206922",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 379187501,
-   "title": "[여성 S] 볼컴 스키복 팬츠, 보드복 바지",
-   "price": 67000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T13:52:30Z",
-   "url": "https://m.bunjang.co.kr/products/379187501",
-   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -277,74 +670,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T13:50:33Z",
    "url": "https://m.bunjang.co.kr/products/465873816",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 364575883,
-   "title": "노스페이스 남여공용 평창올림픽 스키복 보드복 자켓 95~100",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T13:19:46Z",
-   "url": "https://m.bunjang.co.kr/products/364575883",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459635767,
-   "title": "마운틴 락스타 파라슈트 팬츠 시즌 25/26. 사이즈 xl. 스키복 보드복",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T13:03:59Z",
-   "url": "https://m.bunjang.co.kr/products/459635767",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 457926243,
-   "title": "데상트 아우디 스키복 점퍼 자켓 고가라인 스키팀",
-   "price": 189000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:22:28Z",
-   "url": "https://m.bunjang.co.kr/products/457926243",
-   "favorites": 9,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465816844,
-   "title": "카브(CARVE)여성용 스키복 바지 M",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:19:56Z",
-   "url": "https://m.bunjang.co.kr/products/465816844",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 247507981,
-   "title": "아기 썰매복 스키복과  장갑 새상품 팔아요",
-   "price": 49000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:18:59Z",
-   "url": "https://m.bunjang.co.kr/products/247507981",
-   "favorites": 2,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465839681,
-   "title": "2024 동계 올림픽 윈터 자켓 스키복 세트",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:04:28Z",
-   "url": "https://m.bunjang.co.kr/products/465839681",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -361,39 +686,17 @@
    "condition": "중고"
   },
   {
-   "pid": 251168098,
-   "title": "온요네 여성 스키복 미들웨어 Onyone 미드레이어 이너자켓",
-   "price": 91000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T11:01:11Z",
-   "url": "https://m.bunjang.co.kr/products/251168098",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465807558,
    "title": "[정품/L] (새상품) 노스페이스 평창올림픽 패럴림픽 스키복 보드복 패딩",
    "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-30T10:15:31Z",
    "url": "https://m.bunjang.co.kr/products/465807558",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 447889046,
-   "title": "펠리체 덕다운 보드 스키복 패딩 여성",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T09:56:46Z",
-   "url": "https://m.bunjang.co.kr/products/447889046",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 465792122,
@@ -403,50 +706,6 @@
    "updated_at": "2026-12-30T09:24:32Z",
    "url": "https://m.bunjang.co.kr/products/465792122",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465791601,
-   "title": "데상트 스키복 140 주니어 상하의 세트 스키 자켓 바지 점퍼 팬츠 골드윈 피닉스",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T09:22:54Z",
-   "url": "https://m.bunjang.co.kr/products/465791601",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465790977,
-   "title": "피닉스 스키복 140 주니어 상하의 세트 스키 자켓 바지 점퍼 팬츠 골드윈 데상트",
-   "price": 54000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T09:21:38Z",
-   "url": "https://m.bunjang.co.kr/products/465790977",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 443777906,
-   "title": "푸조 스키복 85~90 푸조 보드복 85~90 푸조 스키보드복 85~90 패딩90 패딩 95",
-   "price": 46000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T08:20:55Z",
-   "url": "https://m.bunjang.co.kr/products/443777906",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 456933526,
-   "title": "STELLAMCOLRTHEY 스텔라맥카트니 스키복 방한복 베베드피노 아프리콧 미니로디니 보보쇼즈 스마포크",
-   "price": 95000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T07:50:25Z",
-   "url": "https://m.bunjang.co.kr/products/456933526",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -462,105 +721,6 @@
    "condition": "중고"
   },
   {
-   "pid": 465744553,
-   "title": "Roxy 스키복 세트 핑크 블랙 M",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T06:55:12Z",
-   "url": "https://m.bunjang.co.kr/products/465744553",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463318275,
-   "title": "노스페이스 그래비티 스키복 세트",
-   "price": 210000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T05:50:34Z",
-   "url": "https://m.bunjang.co.kr/products/463318275",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 388134077,
-   "title": "PING 골프웨어 스키복 보드복 구스다운 폭스퍼 패딩조끼 패딩바지",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T05:47:21Z",
-   "url": "https://m.bunjang.co.kr/products/388134077",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 444893821,
-   "title": "데상트 스키복 세트 95,85",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T05:17:21Z",
-   "url": "https://m.bunjang.co.kr/products/444893821",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464428697,
-   "title": "국내제작 경량 방수 패딩바지 55-77 여성 겨울 밴딩와이드핏 스키복",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T04:35:28Z",
-   "url": "https://m.bunjang.co.kr/products/464428697",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 202901893,
-   "title": "courreges 꾸레쥬 후드집업 여성패딩 스키복 보드복",
-   "price": 220000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T04:31:06Z",
-   "url": "https://m.bunjang.co.kr/products/202901893",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465700311,
-   "title": "피닉스 남여 공용 데모 스키복",
-   "price": 190000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T04:20:11Z",
-   "url": "https://m.bunjang.co.kr/products/465700311",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 227977385,
-   "title": "[퀵실버] 후드아노락 스키보드 자켓 QA51SJ053 스키복,보드복",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T03:52:36Z",
-   "url": "https://m.bunjang.co.kr/products/227977385",
-   "favorites": 11,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465681933,
-   "title": "데상트 아우디 팀스키복 100",
-   "price": 140000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T03:09:01Z",
-   "url": "https://m.bunjang.co.kr/products/465681933",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465665453,
    "title": "[100] 스파이더 스키복 보드복 자켓",
    "price": 79000,
@@ -568,17 +728,6 @@
    "updated_at": "2026-12-30T02:00:50Z",
    "url": "https://m.bunjang.co.kr/products/465665453",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 422374344,
-   "title": "골드윈 스키복 자켓 그린  봉-고",
-   "price": 75000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T23:50:45Z",
-   "url": "https://m.bunjang.co.kr/products/422374344",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -607,68 +756,13 @@
    "condition": "중고"
   },
   {
-   "pid": 378330864,
-   "title": "빈티지 골드윈 스키복바람막이져지트랙탑like고프코어",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T15:34:02Z",
-   "url": "https://m.bunjang.co.kr/products/378330864",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 380183004,
-   "title": "일본빈티지 기모스키복바람막이like고프코어",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T15:33:13Z",
-   "url": "https://m.bunjang.co.kr/products/380183004",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 461845986,
-   "title": "2013 평창 올림픽,빈티지 빈폴 패딩스키복",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T15:32:44Z",
-   "url": "https://m.bunjang.co.kr/products/461845986",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465588371,
-   "title": "카브 스키복 상하의 세트",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T14:52:27Z",
-   "url": "https://m.bunjang.co.kr/products/465588371",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465001604,
    "title": "파타고니아 여성 파우더 타운 자켓 XS 스키복 보드복",
-   "price": 145000,
+   "price": 139000,
    "status": "SELLING",
    "updated_at": "2026-12-29T14:37:13Z",
    "url": "https://m.bunjang.co.kr/products/465001604",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465562218,
-   "title": "데상트 스키복 150 세트 상하의 주니어 자켓 바지 점퍼 팬츠 스키 보드복 보드 골드윈 피닉스",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T13:25:13Z",
-   "url": "https://m.bunjang.co.kr/products/465562218",
-   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -682,63 +776,6 @@
    "favorites": 0,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 464959829,
-   "title": "리복보드복 스키복",
-   "price": 53000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:27:38Z",
-   "url": "https://m.bunjang.co.kr/products/464959829",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 246575045,
-   "title": "빅사이즈보드복테크나인  보드복 스키복  힙합스타일 상의12    바지10",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:25:49Z",
-   "url": "https://m.bunjang.co.kr/products/246575045",
-   "favorites": 17,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 451394120,
-   "title": "컬럼비아보드복 반짝거림 뽀대남 컬럼비아스키복",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:25:30Z",
-   "url": "https://m.bunjang.co.kr/products/451394120",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 383062639,
-   "title": "빅사이즈보드복  빅사이즈스키복",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:25:22Z",
-   "url": "https://m.bunjang.co.kr/products/383062639",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 379820681,
-   "title": "미사용 데상트 스키복 양옆 열림 데상트보드복  올드스쿨",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T10:24:32Z",
-   "url": "https://m.bunjang.co.kr/products/379820681",
-   "favorites": 12,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 465470596,
@@ -787,11 +824,11 @@
   {
    "pid": 465403023,
    "title": "스키복 상하세트/골드윈+데상트",
-   "price": 120000,
+   "price": 110000,
    "status": "SELLING",
    "updated_at": "2026-12-29T04:58:14Z",
    "url": "https://m.bunjang.co.kr/products/465403023",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -807,17 +844,6 @@
    "condition": "중고"
   },
   {
-   "pid": 465386847,
-   "title": "카브 스키복 하의 (일산주엽대화)",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T03:59:10Z",
-   "url": "https://m.bunjang.co.kr/products/465386847",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 465366501,
    "title": "록시걸 스키복 상하세트",
    "price": 150000,
@@ -829,83 +855,15 @@
    "condition": "중고"
   },
   {
-   "pid": 465315786,
-   "title": "쉐펠 스키복자켓 XL사이즈 105정도",
-   "price": 200000,
+   "pid": 463357955,
+   "title": "버튼 보드 스키 카고바지식  빅사이즈보드복 빅사이즈스키복",
+   "price": 40000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T20:44:54Z",
-   "url": "https://m.bunjang.co.kr/products/465315786",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465261561,
-   "title": "데상트 스키복 재킷 블랙 후드퍼 포함",
-   "price": 130000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T13:29:39Z",
-   "url": "https://m.bunjang.co.kr/products/465261561",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465256548,
-   "title": "프랑스스키복쁘아블랑유아복 택잇는새거",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T13:17:19Z",
-   "url": "https://m.bunjang.co.kr/products/465256548",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465250730,
-   "title": "다이네즈 스키복 팬츠 블랙 s사이즈",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T12:59:31Z",
-   "url": "https://m.bunjang.co.kr/products/465250730",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 247480857,
-   "title": "컬럼비아보드복 컬럼비아스키복",
-   "price": 50000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T11:31:53Z",
-   "url": "https://m.bunjang.co.kr/products/247480857",
-   "favorites": 15,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465195959,
-   "title": "뉴발란스키즈 방한스키복",
-   "price": 45000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T09:59:52Z",
-   "url": "https://m.bunjang.co.kr/products/465195959",
+   "updated_at": "2026-12-28T11:33:56Z",
+   "url": "https://m.bunjang.co.kr/products/463357955",
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 465133970,
-   "title": "[새제품] 빅사이즈 스키복 보드복 상하의 세트 상의 4XL 하의 3XL 방한복",
-   "price": 120000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T06:21:14Z",
-   "url": "https://m.bunjang.co.kr/products/465133970",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 465063297,
@@ -1075,6 +1033,28 @@
    "condition": "중고"
   },
   {
+   "pid": 374379304,
+   "title": "엘레쎄 LOCK ON 빈티지 스키복 스노우보드복 90 올드스쿨 스노보드복",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T09:51:48Z",
+   "url": "https://m.bunjang.co.kr/products/374379304",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 246222588,
+   "title": "686 여성 보드복 상의 스노우보드복 스키자켓 (M) AB90",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T09:47:53Z",
+   "url": "https://m.bunjang.co.kr/products/246222588",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462214637,
    "title": "95) 컬럼비아 수입라인  옴니테크 보드복 자켓 스키복 상의 점퍼 방풍자켓",
    "price": 85000,
@@ -1095,7 +1075,18 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 459956432,
+   "title": "데상트스키복95  보드복 남성패딩95",
+   "price": 190000,
+   "status": "SELLING",
+   "updated_at": "2026-12-12T11:41:18Z",
+   "url": "https://m.bunjang.co.kr/products/459956432",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:32:02+09:00"
+ "collected_at": "2027-01-01T06:45:48+09:00"
 }

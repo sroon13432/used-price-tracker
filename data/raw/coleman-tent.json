@@ -4,32 +4,43 @@
   "콜맨 텐트"
  ],
  "search_totals": {
-  "콜맨 텐트": 43
+  "콜맨 텐트": 42
  },
- "fetched": 43,
- "unique": 43,
+ "fetched": 42,
+ "unique": 42,
  "kept": 36,
  "used_for_stats": 33,
  "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 7,
+ "dropped": 6,
  "stats": {
   "count": 27,
   "count_before_iqr": 33,
   "median": 110000,
-  "mean": 112815,
-  "p25": 90000,
+  "mean": 110963,
+  "p25": 85000,
   "p75": 150000,
   "min": 45000,
   "max": 160000
  },
  "listings": [
   {
+   "pid": 439789900,
+   "title": "콜맨 웨더마스터 6인용 리빙쉘텐트",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T14:27:00Z",
+   "url": "https://m.bunjang.co.kr/products/439789900",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 440200381,
    "title": "콜맨 8인용 케빈텐트 외 모두일괄 택포",
    "price": 153000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T02:42:57Z",
+   "updated_at": "2026-12-31T11:54:55Z",
    "url": "https://m.bunjang.co.kr/products/440200381",
    "favorites": 4,
    "tags": [],
@@ -103,8 +114,8 @@
   },
   {
    "pid": 463127258,
-   "title": "콜맨 웨더마스터 브리스돔 240 텐트(플라이 스커트 있음)",
-   "price": 120000,
+   "title": "[새해할인-기간한정,30%]콜맨 웨더마스터 브리스돔 240 텐트(플라이 스커트 있음)",
+   "price": 70000,
    "status": "SELLING",
    "updated_at": "2026-12-21T04:10:08Z",
    "url": "https://m.bunjang.co.kr/products/463127258",
@@ -236,17 +247,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 439789900,
-   "title": "콜맨 웨더마스터 6인용 리빙쉘텐트",
-   "price": 85000,
-   "status": "SELLING",
-   "updated_at": "2026-11-08T03:01:41Z",
-   "url": "https://m.bunjang.co.kr/products/439789900",
-   "favorites": 5,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 445315434,
@@ -427,5 +427,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2026-12-31T06:17:56+09:00"
+ "collected_at": "2027-01-01T06:27:16+09:00"
 }
