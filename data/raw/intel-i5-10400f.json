@@ -5,20 +5,20 @@
   "i5 10400F"
  ],
  "search_totals": {
-  "10400F": 694,
-  "i5 10400F": 405
+  "10400F": 710,
+  "i5 10400F": 415
  },
  "fetched": 240,
- "unique": 66,
+ "unique": 63,
  "kept": 5,
  "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 61,
+ "dropped": 58,
  "stats": {
   "count": 5,
-  "median": 120000,
-  "mean": 138800,
+  "median": 100000,
+  "mean": 121800,
   "p25": 95000,
   "p75": 199000,
   "min": 95000,
@@ -26,6 +26,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466394735,
+   "title": "인텔 코어 i5-10400f CPU",
+   "price": 95000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T13:15:59Z",
+   "url": "https://m.bunjang.co.kr/products/466394735",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465245694,
    "title": "인텔 i5-10400F CPU",
@@ -44,17 +55,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T07:29:49Z",
    "url": "https://m.bunjang.co.kr/products/465755256",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465637144,
-   "title": "msi b460m(ddr4),cpu쿨러, i5-10400f 팔아요",
-   "price": 180000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T23:19:23Z",
-   "url": "https://m.bunjang.co.kr/products/465637144",
    "favorites": 0,
    "tags": [],
    "condition": "중고"
@@ -82,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:54:52+09:00"
+ "collected_at": "2027-01-02T05:55:30+09:00"
 }

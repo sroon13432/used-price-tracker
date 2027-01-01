@@ -4,32 +4,45 @@
   "필립스 에어프라이어"
  ],
  "search_totals": {
-  "필립스 에어프라이어": 29
+  "필립스 에어프라이어": 30
  },
- "fetched": 29,
- "unique": 29,
- "kept": 15,
+ "fetched": 30,
+ "unique": 30,
+ "kept": 16,
  "used_for_stats": 12,
- "excluded_new": 3,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 14,
  "stats": {
   "count": 10,
   "count_before_iqr": 12,
   "median": 45500,
-  "mean": 47300,
-  "p25": 44500,
+  "mean": 46800,
+  "p25": 42250,
   "p75": 50000,
   "min": 40000,
   "max": 60000
  },
  "listings": [
   {
+   "pid": 466315237,
+   "title": "미개봉 필립스 에어프라이어",
+   "price": 40000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T08:37:54Z",
+   "url": "https://m.bunjang.co.kr/products/466315237",
+   "favorites": 0,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 463660362,
    "title": "필립스 에어프라이어 블랙",
-   "price": 45000,
+   "price": 40000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T03:11:52Z",
+   "updated_at": "2027-01-01T08:19:58Z",
    "url": "https://m.bunjang.co.kr/products/463660362",
    "favorites": 0,
    "tags": [],
@@ -198,5 +211,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:18:01+09:00"
+ "collected_at": "2027-01-02T06:18:06+09:00"
 }

@@ -4,24 +4,24 @@
   "캠핑 테이블"
  ],
  "search_totals": {
-  "캠핑 테이블": 464
+  "캠핑 테이블": 463
  },
- "fetched": 107,
- "unique": 107,
- "kept": 13,
- "used_for_stats": 9,
- "excluded_new": 4,
+ "fetched": 120,
+ "unique": 119,
+ "kept": 11,
+ "used_for_stats": 8,
+ "excluded_new": 3,
  "excluded_variant": 0,
- "dropped": 94,
+ "dropped": 108,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 60000,
-  "mean": 80444,
-  "p25": 49000,
-  "p75": 120000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 56000,
+  "mean": 71125,
+  "p25": 46250,
+  "p75": 95000,
   "min": 42000,
-  "max": 149000
+  "max": 140000
  },
  "listings": [
   {
@@ -29,7 +29,7 @@
    "title": "(새상품)화로대 캠핑테이블",
    "price": 90000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T10:53:09Z",
+   "updated_at": "2027-01-01T13:23:21Z",
    "url": "https://m.bunjang.co.kr/products/214263912",
    "favorites": 30,
    "tags": [
@@ -38,13 +38,24 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 432249036,
-   "title": "[새상품] 버팔로 4인용 캠핑 테이블 의자 세트",
-   "price": 100000,
+   "pid": 449290997,
+   "title": "로티캠프 아이언 메쉬 그릴 캠핑테이블 1200",
+   "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T02:16:10Z",
-   "url": "https://m.bunjang.co.kr/products/432249036",
-   "favorites": 1,
+   "updated_at": "2027-01-01T11:14:31Z",
+   "url": "https://m.bunjang.co.kr/products/449290997",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465276669,
+   "title": "캠핑테이블 새상품 판매",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T02:13:13Z",
+   "url": "https://m.bunjang.co.kr/products/465276669",
+   "favorites": 0,
    "tags": [
     "미개봉/새것"
    ],
@@ -75,41 +86,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 434381931,
-   "title": "캠핑 테이블 원버너",
-   "price": 149000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T22:43:48Z",
-   "url": "https://m.bunjang.co.kr/products/434381931",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465276669,
-   "title": "캠핑테이블 새상품 판매",
-   "price": 90000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T12:20:47Z",
-   "url": "https://m.bunjang.co.kr/products/465276669",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 449290997,
-   "title": "로티캠프 아이언 메쉬 그릴 캠핑테이블 1200",
-   "price": 55000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T01:34:51Z",
-   "url": "https://m.bunjang.co.kr/products/449290997",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 442056393,
    "title": "플랜40 엑스테이블 올리브색상 캠핑 테이블",
    "price": 100000,
@@ -123,7 +99,7 @@
   {
    "pid": 452252421,
    "title": "코오롱 캠핑테이블",
-   "price": 53000,
+   "price": 52000,
    "status": "SELLING",
    "updated_at": "2026-11-25T22:03:06Z",
    "url": "https://m.bunjang.co.kr/products/452252421",
@@ -176,5 +152,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:27:16+09:00"
+ "collected_at": "2027-01-02T06:31:43+09:00"
 }

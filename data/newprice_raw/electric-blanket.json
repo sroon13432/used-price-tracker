@@ -1,15 +1,15 @@
 {
- "price": 36000,
- "product": "대호플러스 더안 프리볼트 탄소 전기요 YNC [초미니싱글, 50x140cm]",
- "malls": 21,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "전기요",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%A0%84%EA%B8%B0%EC%9A%94"
  ],
- "product_url": "https://mobile.enuri.com/catalog/138343686",
- "note": "이상치 12건 제외 일치 33건/중앙값 45,380원",
- "checked_at": "2027-01-01T08:07:47+09:00",
+ "product_url": null,
+ "note": "새제품 최저가가 중고 중앙값(62,500원)의 70% 미만 — 다른 모델·사이즈로 보고 제외 이상치 10건 제외 일치 33건/중앙값 46,800원",
+ "checked_at": "2027-01-02T08:06:14+09:00",
  "candidates": [
   {
    "name": "한일의료기 전기요 4P 온도조절기 HL-203D",
@@ -24,13 +24,6 @@
    "offers": 39,
    "sku": "131304522",
    "url": "https://mobile.enuri.com/catalog/131304522"
-  },
-  {
-   "name": "한일의료기 자전거 패턴 탄소 전기요 HLY-60 [더블, 135x180cm]",
-   "price": 24056,
-   "offers": 37,
-   "sku": "127912116",
-   "url": "https://mobile.enuri.com/catalog/127912116"
   },
   {
    "name": "한일의료기 포레스트 블루 전기요 [중형, 100x180cm]",
@@ -68,13 +61,6 @@
    "url": "https://mobile.enuri.com/catalog/127687689"
   },
   {
-   "name": "한일의료기 팬더 탄소 전기요 HL [더블, 135x180cm]",
-   "price": 29070,
-   "offers": 40,
-   "sku": "137517856",
-   "url": "https://mobile.enuri.com/catalog/137517856"
-  },
-  {
    "name": "한일의료기 돌고래 그레이 전기요 [싱글, 100x180cm]",
    "price": 29250,
    "offers": 125,
@@ -83,17 +69,31 @@
   },
   {
    "name": "한일의료기 눈꽃 사슴 탄소 전기요 HL-20 [더블, 135x180cm]",
-   "price": 29610,
-   "offers": 551,
+   "price": 29510,
+   "offers": 550,
    "sku": "128236018",
    "url": "https://mobile.enuri.com/catalog/128236018"
   },
   {
    "name": "메리노 해든마루 패턴형 프리볼트 여행용 탄소 전기요 [1인용, 50x150cm]",
-   "price": 31150,
+   "price": 31140,
    "offers": 89,
    "sku": "138921868",
    "url": "https://mobile.enuri.com/catalog/138921868"
+  },
+  {
+   "name": "대호플러스 더안 프리볼트 탄소 전기요 YNC [초미니싱글, 50x140cm]",
+   "price": 36000,
+   "offers": 21,
+   "sku": "138343686",
+   "url": "https://mobile.enuri.com/catalog/138343686"
+  },
+  {
+   "name": "한일의료기 무자계 안심 전기요 [대형, 135x180cm]",
+   "price": 36270,
+   "offers": 245,
+   "sku": "138313516",
+   "url": "https://mobile.enuri.com/catalog/138313516"
   }
  ]
 }

@@ -8,22 +8,33 @@
  },
  "fetched": 22,
  "unique": 22,
- "kept": 10,
- "used_for_stats": 9,
+ "kept": 9,
+ "used_for_stats": 8,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 12,
+ "dropped": 13,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 9,
-  "median": 700000,
-  "mean": 658444,
-  "p25": 333500,
-  "p75": 925000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 650000,
+  "mean": 633250,
+  "p25": 331250,
+  "p75": 937500,
   "min": 259000,
   "max": 990000
  },
  "listings": [
+  {
+   "pid": 465471730,
+   "title": "아수스 젠북 14인치 i7-11세대 터치 판매",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T01:19:36Z",
+   "url": "https://m.bunjang.co.kr/products/465471730",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463608515,
    "title": "ASUS 젠북 a14 노트북",
@@ -47,28 +58,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465471730,
-   "title": "아수스 젠북 14인치 i7-11세대 터치 판매",
-   "price": 700000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T08:47:30Z",
-   "url": "https://m.bunjang.co.kr/products/465471730",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464100506,
-   "title": "ASUS 젠북 a14 스냅드래곤 노트북",
-   "price": 860000,
-   "status": "SELLING",
-   "updated_at": "2026-12-24T12:41:15Z",
-   "url": "https://m.bunjang.co.kr/products/464100506",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 460126621,
@@ -140,5 +129,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

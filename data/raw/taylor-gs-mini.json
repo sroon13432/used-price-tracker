@@ -6,39 +6,28 @@
   "taylor gs mini"
  ],
  "search_totals": {
-  "테일러 GS 미니": 7,
-  "테일러 GS미니": 7,
+  "테일러 GS 미니": 6,
+  "테일러 GS미니": 6,
   "taylor gs mini": 1
  },
- "fetched": 15,
- "unique": 7,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 13,
+ "unique": 6,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 910000,
-  "mean": 961667,
-  "p25": 775000,
-  "p75": 1162500,
+  "count": 5,
+  "median": 870000,
+  "mean": 964000,
+  "p25": 700000,
+  "p75": 1350000,
   "min": 700000,
-  "max": 1350000
+  "max": 1350000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 460385503,
-   "title": "테일러 GSmini 로즈우드",
-   "price": 950000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T07:28:14Z",
-   "url": "https://m.bunjang.co.kr/products/460385503",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 459294788,
    "title": "테일러 GS Mini 어쿠스틱 기타",
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:04:07+09:00"
+ "collected_at": "2027-01-02T06:04:34+09:00"
 }

@@ -10,22 +10,33 @@
  },
  "fetched": 24,
  "unique": 24,
- "kept": 11,
- "used_for_stats": 11,
+ "kept": 12,
+ "used_for_stats": 12,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 13,
+ "dropped": 12,
  "stats": {
-  "count": 11,
-  "count_before_iqr": 11,
-  "median": 970000,
-  "mean": 946909,
+  "count": 12,
+  "count_before_iqr": 12,
+  "median": 1035000,
+  "mean": 959667,
   "p25": 730000,
-  "p75": 1170000,
+  "p75": 1160000,
   "min": 589000,
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 466355579,
+   "title": "소니 알파 A7R III 미러리스 카메라",
+   "price": 1100000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T11:06:27Z",
+   "url": "https://m.bunjang.co.kr/products/466355579",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463563240,
    "title": "소니 알파 a7R III 카메라 박스풀",
@@ -155,5 +166,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:13:23+09:00"
+ "collected_at": "2027-01-02T06:13:35+09:00"
 }

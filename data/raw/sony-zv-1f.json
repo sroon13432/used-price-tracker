@@ -4,34 +4,47 @@
   "소니 ZV-1F"
  ],
  "search_totals": {
-  "소니 ZV-1F": 62
+  "소니 ZV-1F": 63
  },
- "fetched": 62,
- "unique": 62,
+ "fetched": 63,
+ "unique": 63,
  "kept": 45,
- "used_for_stats": 45,
- "excluded_new": 0,
+ "used_for_stats": 44,
+ "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 18,
  "stats": {
-  "count": 45,
-  "count_before_iqr": 45,
+  "count": 44,
+  "count_before_iqr": 44,
   "median": 500000,
-  "mean": 527646,
+  "mean": 530548,
   "p25": 450000,
-  "p75": 610000,
+  "p75": 615000,
   "min": 300000,
   "max": 790000
  },
  "listings": [
   {
-   "pid": 465569269,
-   "title": "소니 ZV-1F + 슈팅그립 판매합니다",
-   "price": 550000,
+   "pid": 466411330,
+   "title": "소니 ZV-1F 브이로그 카메라 + 미사용 SD카드 128GB",
+   "price": 350000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T10:27:11Z",
-   "url": "https://m.bunjang.co.kr/products/465569269",
-   "favorites": 0,
+   "updated_at": "2027-01-01T14:12:11Z",
+   "url": "https://m.bunjang.co.kr/products/466411330",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 432650850,
+   "title": "소니 zv-1f 슈팅그립포함",
+   "price": 490000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T10:11:37Z",
+   "url": "https://m.bunjang.co.kr/products/432650850",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -40,7 +53,7 @@
    "title": "소니 ZV-1F 화이트 브이로그 카메라 | 배터리 2개 포함",
    "price": 370000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T15:24:10Z",
+   "updated_at": "2027-01-01T05:53:28Z",
    "url": "https://m.bunjang.co.kr/products/465088117",
    "favorites": 4,
    "tags": [
@@ -53,9 +66,20 @@
    "title": "소니정품 zv-1f 브이로그 와 사진",
    "price": 470000,
    "status": "SELLING",
-   "updated_at": "2026-12-28T05:53:30Z",
+   "updated_at": "2027-01-01T02:43:52Z",
    "url": "https://m.bunjang.co.kr/products/429888568",
-   "favorites": 5,
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465569269,
+   "title": "소니 ZV-1F + 슈팅그립 판매합니다",
+   "price": 550000,
+   "status": "SELLING",
+   "updated_at": "2026-12-30T10:27:11Z",
+   "url": "https://m.bunjang.co.kr/products/465569269",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -70,17 +94,6 @@
    "tags": [
     "배터리효율"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 432650850,
-   "title": "소니 zv-1f 슈팅그립포함",
-   "price": 490000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T11:15:38Z",
-   "url": "https://m.bunjang.co.kr/products/432650850",
-   "favorites": 7,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -148,7 +161,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T22:28:49Z",
    "url": "https://m.bunjang.co.kr/products/420395376",
-   "favorites": 23,
+   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -172,19 +185,6 @@
    "url": "https://m.bunjang.co.kr/products/456817251",
    "favorites": 8,
    "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 455915174,
-   "title": "소니 카메라 ZV-1f 블랙 + 배터리 3개 + 충전기",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-01T16:28:39Z",
-   "url": "https://m.bunjang.co.kr/products/455915174",
-   "favorites": 13,
-   "tags": [
-    "배터리효율"
-   ],
    "condition": "중고"
   },
   {
@@ -227,7 +227,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-13T03:38:39Z",
    "url": "https://m.bunjang.co.kr/products/405637798",
-   "favorites": 26,
+   "favorites": 27,
    "tags": [
     "배터리효율"
    ],
@@ -264,7 +264,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-22T06:04:38Z",
    "url": "https://m.bunjang.co.kr/products/433665188",
-   "favorites": 51,
+   "favorites": 53,
    "tags": [],
    "condition": "중고"
   },
@@ -426,7 +426,7 @@
    "status": "SELLING",
    "updated_at": "2026-06-20T04:20:10Z",
    "url": "https://m.bunjang.co.kr/products/411226266",
-   "favorites": 26,
+   "favorites": 27,
    "tags": [],
    "condition": "중고"
   },
@@ -545,5 +545,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:13:23+09:00"
+ "collected_at": "2027-01-02T06:13:35+09:00"
 }

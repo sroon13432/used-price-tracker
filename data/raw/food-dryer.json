@@ -8,11 +8,11 @@
  },
  "fetched": 58,
  "unique": 58,
- "kept": 22,
+ "kept": 23,
  "used_for_stats": 21,
- "excluded_new": 1,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 36,
+ "dropped": 35,
  "stats": {
   "count": 21,
   "count_before_iqr": 21,
@@ -25,11 +25,25 @@
  },
  "listings": [
   {
+   "pid": 466391211,
+   "title": "새제품 미개봉 풀박 식품건조기 스텐 오븐형 건조기 스테인리스 스테인레스",
+   "price": 145000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T13:04:29Z",
+   "url": "https://m.bunjang.co.kr/products/466391211",
+   "favorites": 0,
+   "tags": [
+    "풀박스",
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 350944402,
    "title": "리큅 고추건조기 식품건조기 투명 8단 대용량 LD-918TH",
    "price": 130000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T00:20:51Z",
+   "updated_at": "2027-01-01T04:11:52Z",
    "url": "https://m.bunjang.co.kr/products/350944402",
    "favorites": 8,
    "tags": [],
@@ -40,7 +54,7 @@
    "title": "고추건조기 리큅 10단 풀스텐 식품건조기 LOD-S1000SS",
    "price": 200000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T00:20:34Z",
+   "updated_at": "2027-01-01T04:11:41Z",
    "url": "https://m.bunjang.co.kr/products/403392391",
    "favorites": 32,
    "tags": [],
@@ -51,7 +65,7 @@
    "title": "중고 리큅식품건조기 8단",
    "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T01:06:28Z",
+   "updated_at": "2027-01-01T01:11:20Z",
    "url": "https://m.bunjang.co.kr/products/461618716",
    "favorites": 0,
    "tags": [],
@@ -269,5 +283,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:41:10+09:00"
+ "collected_at": "2027-01-02T06:45:15+09:00"
 }

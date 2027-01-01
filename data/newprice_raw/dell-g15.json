@@ -1,16 +1,23 @@
 {
- "price": 1765480,
- "product": "DELL G시리즈 G15 5530 UB01KR WIN11 [SSD 1TB]",
- "malls": 2,
- "kind": "가격비교 최저가",
+ "price": null,
+ "product": null,
+ "malls": 0,
+ "kind": "확인 불가",
  "query": "델 G15",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EB%8D%B8%20G15"
  ],
- "product_url": "https://mobile.enuri.com/catalog/123355988",
- "note": "일치 24건/중앙값 2,921,000원",
- "checked_at": "2027-01-01T08:03:09+09:00",
+ "product_url": null,
+ "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 25건/중앙값 2,889,000원",
+ "checked_at": "2027-01-02T07:57:11+09:00",
  "candidates": [
+  {
+   "name": "DELL G시리즈 G15 5530 WH01KR [SSD 512GB]",
+   "price": 1467840,
+   "offers": 1,
+   "sku": "132044577",
+   "url": "https://mobile.enuri.com/catalog/132044577"
+  },
   {
    "name": "DELL G시리즈 G15 5530 UB01KR WIN11 [SSD 1TB]",
    "price": 1765480,
@@ -87,13 +94,6 @@
    "offers": 2,
    "sku": "123356020",
    "url": "https://mobile.enuri.com/catalog/123356020"
-  },
-  {
-   "name": "DELL G시리즈 G15 5530 UB04KR WIN11 [SSD 2TB]",
-   "price": 2889000,
-   "offers": 4,
-   "sku": "134780077",
-   "url": "https://mobile.enuri.com/catalog/134780077"
   }
  ]
 }

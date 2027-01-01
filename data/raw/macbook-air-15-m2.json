@@ -16,8 +16,8 @@
  "stats": {
   "count": 28,
   "count_before_iqr": 28,
-  "median": 925000,
-  "mean": 962036,
+  "median": 965000,
+  "mean": 965607,
   "p25": 872500,
   "p75": 1057500,
   "min": 750000,
@@ -25,13 +25,35 @@
  },
  "listings": [
   {
+   "pid": 439734070,
+   "title": "맥북 에어 15인치 M2 8GB 512GB 판매합니다.",
+   "price": 970000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T04:00:57Z",
+   "url": "https://m.bunjang.co.kr/products/439734070",
+   "favorites": 23,
+   "tags": [],
+   "condition": "상위구성"
+  },
+  {
+   "pid": 465222011,
+   "title": "맥북에어 M2 15인치 8메모리256GB +애플케어플러스",
+   "price": 870000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T01:21:26Z",
+   "url": "https://m.bunjang.co.kr/products/465222011",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 466114638,
    "title": "맥북 에어 m2 15인치 8gb/256gb 배터리 100%",
-   "price": 880000,
+   "price": 980000,
    "status": "SELLING",
    "updated_at": "2026-12-31T15:40:48Z",
    "url": "https://m.bunjang.co.kr/products/466114638",
-   "favorites": 1,
+   "favorites": 4,
    "tags": [
     "배터리효율"
    ],
@@ -44,20 +66,9 @@
    "status": "SELLING",
    "updated_at": "2026-12-31T07:29:34Z",
    "url": "https://m.bunjang.co.kr/products/466044223",
-   "favorites": 2,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 439734070,
-   "title": "맥북 에어 15인치 M2 8GB 512GB 판매합니다.",
-   "price": 970000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T04:00:43Z",
-   "url": "https://m.bunjang.co.kr/products/439734070",
-   "favorites": 23,
-   "tags": [],
-   "condition": "상위구성"
   },
   {
    "pid": 426419821,
@@ -70,17 +81,6 @@
    "tags": [
     "풀박스"
    ],
-   "condition": "중고"
-  },
-  {
-   "pid": 465222011,
-   "title": "맥북에어 M2 15인치 8메모리256GB +애플케어플러스",
-   "price": 870000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T02:49:32Z",
-   "url": "https://m.bunjang.co.kr/products/465222011",
-   "favorites": 2,
-   "tags": [],
    "condition": "중고"
   },
   {
@@ -147,7 +147,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T17:14:28Z",
    "url": "https://m.bunjang.co.kr/products/464716246",
-   "favorites": 0,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -180,7 +180,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-16T08:33:18Z",
    "url": "https://m.bunjang.co.kr/products/459395841",
-   "favorites": 9,
+   "favorites": 10,
    "tags": [
     "미개봉/새것"
    ],
@@ -340,7 +340,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-18T06:05:02Z",
    "url": "https://m.bunjang.co.kr/products/441064317",
-   "favorites": 26,
+   "favorites": 27,
    "tags": [],
    "condition": "상위구성"
   },
@@ -584,7 +584,7 @@
    "status": "SELLING",
    "updated_at": "2026-02-18T04:09:34Z",
    "url": "https://m.bunjang.co.kr/products/389930422",
-   "favorites": 50,
+   "favorites": 52,
    "tags": [],
    "condition": "상위구성"
   },
@@ -611,5 +611,5 @@
    "condition": "상위구성"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

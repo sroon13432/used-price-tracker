@@ -5,36 +5,39 @@
   "후지필름 X100S"
  ],
  "search_totals": {
-  "후지 X100S": 8,
-  "후지필름 X100S": 8
+  "후지 X100S": 10,
+  "후지필름 X100S": 10
  },
- "fetched": 16,
- "unique": 8,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 20,
+ "unique": 10,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 7,
  "stats": {
-  "count": 2,
-  "median": 835000,
-  "mean": 835000,
-  "p25": 700000,
+  "count": 3,
+  "median": 700000,
+  "mean": 773333,
+  "p25": 650000,
   "p75": 970000,
-  "min": 700000,
+  "min": 650000,
   "max": 970000,
   "small_sample": true
  },
  "listings": [
   {
-   "pid": 462869039,
-   "title": "후지필름 X 100S 빈티지 디카",
-   "price": 700000,
+   "pid": 466269630,
+   "title": "[S급] 후지필름 X100S 실버 풀박스.",
+   "price": 650000,
    "status": "SELLING",
-   "updated_at": "2026-12-20T10:28:55Z",
-   "url": "https://m.bunjang.co.kr/products/462869039",
-   "favorites": 8,
-   "tags": [],
+   "updated_at": "2027-01-01T06:03:24Z",
+   "url": "https://m.bunjang.co.kr/products/466269630",
+   "favorites": 1,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
    "condition": "중고"
   },
   {
@@ -42,12 +45,23 @@
    "title": "후지필름X100S",
    "price": 970000,
    "status": "SELLING",
-   "updated_at": "2026-12-19T07:04:23Z",
+   "updated_at": "2027-01-01T05:41:01Z",
    "url": "https://m.bunjang.co.kr/products/443060835",
    "favorites": 13,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 462869039,
+   "title": "후지필름 X 100S 빈티지 디카",
+   "price": 700000,
+   "status": "SELLING",
+   "updated_at": "2026-12-20T10:28:55Z",
+   "url": "https://m.bunjang.co.kr/products/462869039",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:50:27+09:00"
+ "collected_at": "2027-01-02T06:49:46+09:00"
 }

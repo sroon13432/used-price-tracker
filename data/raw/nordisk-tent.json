@@ -5,33 +5,57 @@
   "노르디스크 텐트"
  ],
  "search_totals": {
-  "노르디스크": 250,
+  "노르디스크": 252,
   "노르디스크 텐트": 17
  },
- "fetched": 124,
- "unique": 121,
- "kept": 42,
- "used_for_stats": 35,
- "excluded_new": 7,
+ "fetched": 137,
+ "unique": 134,
+ "kept": 45,
+ "used_for_stats": 36,
+ "excluded_new": 9,
  "excluded_variant": 0,
- "dropped": 79,
+ "dropped": 89,
  "stats": {
-  "count": 34,
-  "count_before_iqr": 35,
-  "median": 445000,
-  "mean": 517206,
-  "p25": 300000,
+  "count": 35,
+  "count_before_iqr": 36,
+  "median": 440000,
+  "mean": 503571,
+  "p25": 288000,
   "p75": 700000,
   "min": 180000,
   "max": 1250000
  },
  "listings": [
   {
+   "pid": 390387871,
+   "title": "노르디스크 유틸리티 플리스 자켓 다크브라운",
+   "price": 180000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T15:00:55Z",
+   "url": "https://m.bunjang.co.kr/products/390387871",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 428627981,
+   "title": "[새제품] 노르디스크 프리미엄 고어텍스 등산 바람막이 정가 32.9만원",
+   "price": 199000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T09:12:28Z",
+   "url": "https://m.bunjang.co.kr/products/428627981",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 455419782,
    "title": "(새상품)노르디스크 패딩 오후스 DRY 크리스탈다운 점퍼 블랙 OWW26521Z1",
    "price": 320000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T06:43:30Z",
+   "updated_at": "2027-01-01T02:18:32Z",
    "url": "https://m.bunjang.co.kr/products/455419782",
    "favorites": 2,
    "tags": [
@@ -46,7 +70,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-31T02:59:49Z",
    "url": "https://m.bunjang.co.kr/products/449964083",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -73,17 +97,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465692607,
-   "title": "노르디스크 크리스탈 다운 패딩 베이지 90",
-   "price": 320000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T03:50:58Z",
-   "url": "https://m.bunjang.co.kr/products/465692607",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 417448628,
@@ -143,7 +156,7 @@
   {
    "pid": 463981488,
    "title": "노르디스크 휘게 노르딕패턴 플리스 자켓",
-   "price": 200000,
+   "price": 180000,
    "status": "SELLING",
    "updated_at": "2026-12-24T05:11:59Z",
    "url": "https://m.bunjang.co.kr/products/463981488",
@@ -398,6 +411,30 @@
    "condition": "중고"
   },
   {
+   "pid": 434188051,
+   "title": "노르디스크 프리마로프트 경량 패딩 새상품",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-09-23T09:14:34Z",
+   "url": "https://m.bunjang.co.kr/products/434188051",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 429663597,
+   "title": "노르디스크 여성 패딩",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2026-09-07T06:10:28Z",
+   "url": "https://m.bunjang.co.kr/products/429663597",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 326360048,
    "title": "노르디스크 알페임 19.6 새상품",
    "price": 500000,
@@ -505,5 +542,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:27:16+09:00"
+ "collected_at": "2027-01-02T06:31:43+09:00"
 }

@@ -5,27 +5,49 @@
   "인텔 코어 i9-9900K"
  ],
  "search_totals": {
-  "i9-9900K": 37,
-  "인텔 코어 i9-9900K": 6
+  "i9-9900K": 36,
+  "인텔 코어 i9-9900K": 5
  },
- "fetched": 43,
- "unique": 37,
+ "fetched": 41,
+ "unique": 36,
  "kept": 20,
  "used_for_stats": 20,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 16,
  "stats": {
-  "count": 17,
+  "count": 18,
   "count_before_iqr": 20,
-  "median": 254000,
-  "mean": 251676,
-  "p25": 229500,
-  "p75": 275000,
+  "median": 262000,
+  "mean": 262139,
+  "p25": 234250,
+  "p75": 281625,
   "min": 200000,
-  "max": 301000
+  "max": 370000
  },
  "listings": [
+  {
+   "pid": 466203560,
+   "title": "인텔 i9-9900K CPU+ 로그 막시무스 XI 히어로",
+   "price": 320000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T14:07:52Z",
+   "url": "https://m.bunjang.co.kr/products/466203560",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 457377975,
+   "title": "인텔 코어 i9-9900K CPU",
+   "price": 239000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T00:51:11Z",
+   "url": "https://m.bunjang.co.kr/products/457377975",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 466160139,
    "title": "인텔 코어 i9-9900K CPU",
@@ -33,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-31T16:10:48Z",
    "url": "https://m.bunjang.co.kr/products/466160139",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -44,18 +66,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-31T16:01:41Z",
    "url": "https://m.bunjang.co.kr/products/463973103",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465336691,
-   "title": "인텔 코어 i9-9900KS CPU",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T06:58:43Z",
-   "url": "https://m.bunjang.co.kr/products/465336691",
-   "favorites": 5,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -66,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T13:29:41Z",
    "url": "https://m.bunjang.co.kr/products/465867578",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -170,17 +181,6 @@
    "condition": "중고"
   },
   {
-   "pid": 457377975,
-   "title": "인텔 코어 i9-9900K CPU",
-   "price": 239000,
-   "status": "SELLING",
-   "updated_at": "2026-12-19T08:01:52Z",
-   "url": "https://m.bunjang.co.kr/products/457377975",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 462071181,
    "title": "i9-9900k",
    "price": 210000,
@@ -247,5 +247,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:13:35+09:00"
 }

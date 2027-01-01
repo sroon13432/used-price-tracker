@@ -5,20 +5,20 @@
   "노모스 탕겐테"
  ],
  "search_totals": {
-  "노모스": 61,
-  "노모스 탕겐테": 0
+  "노모스": 63,
+  "노모스 탕겐테": 1
  },
- "fetched": 61,
- "unique": 61,
- "kept": 5,
- "used_for_stats": 4,
+ "fetched": 64,
+ "unique": 63,
+ "kept": 6,
+ "used_for_stats": 5,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 56,
+ "dropped": 57,
  "stats": {
-  "count": 4,
-  "median": 1950000,
-  "mean": 2050000,
+  "count": 5,
+  "median": 2000000,
+  "mean": 2240000,
   "p25": 1300000,
   "p75": 3000000,
   "min": 1300000,
@@ -27,13 +27,26 @@
  },
  "listings": [
   {
+   "pid": 466384696,
+   "title": "노모스 탕겐테 스포츠 501 풀박",
+   "price": 3000000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T12:43:59Z",
+   "url": "https://m.bunjang.co.kr/products/466384696",
+   "favorites": 7,
+   "tags": [
+    "풀박스"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 450080743,
    "title": "노모스 클럽 703 36mm 시스루백 판매합니다",
    "price": 2000000,
    "status": "SELLING",
    "updated_at": "2026-12-30T14:03:00Z",
    "url": "https://m.bunjang.co.kr/products/450080743",
-   "favorites": 58,
+   "favorites": 59,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-29T15:12:37Z",
    "url": "https://m.bunjang.co.kr/products/465593415",
-   "favorites": 7,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -84,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:55:05+09:00"
+ "collected_at": "2027-01-02T06:58:49+09:00"
 }

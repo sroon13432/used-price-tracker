@@ -5,44 +5,66 @@
   "SK하이닉스 P41 1TB"
  ],
  "search_totals": {
-  "하이닉스 P41 1TB": 19,
-  "SK하이닉스 P41 1TB": 19
+  "하이닉스 P41 1TB": 20,
+  "SK하이닉스 P41 1TB": 20
  },
- "fetched": 38,
- "unique": 19,
- "kept": 11,
- "used_for_stats": 10,
+ "fetched": 40,
+ "unique": 20,
+ "kept": 12,
+ "used_for_stats": 11,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 8,
  "stats": {
-  "count": 9,
-  "count_before_iqr": 10,
+  "count": 11,
+  "count_before_iqr": 11,
   "median": 270000,
-  "mean": 276667,
+  "mean": 272727,
   "p25": 250000,
-  "p75": 300000,
+  "p75": 290000,
   "min": 240000,
   "max": 330000
  },
  "listings": [
   {
+   "pid": 466388571,
+   "title": "하이닉스 P41 1TB SSD 판매합니다.",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T12:56:34Z",
+   "url": "https://m.bunjang.co.kr/products/466388571",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 456431954,
    "title": "(총30시간) SK하이닉스 Platinum P41 SSD 1TB",
    "price": 330000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T06:38:34Z",
+   "updated_at": "2027-01-01T07:11:21Z",
    "url": "https://m.bunjang.co.kr/products/456431954",
-   "favorites": 4,
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466235206,
+   "title": "솔리다임 P44 Pro M.2 NVMe SSD 1TB(SK하이닉스 P41과 동급)",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T03:44:24Z",
+   "url": "https://m.bunjang.co.kr/products/466235206",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 422231369,
    "title": "하이닉스 P41 1TB",
-   "price": 300000,
+   "price": 290000,
    "status": "SELLING",
-   "updated_at": "2026-12-29T13:57:47Z",
+   "updated_at": "2027-01-01T02:14:38Z",
    "url": "https://m.bunjang.co.kr/products/422231369",
    "favorites": 5,
    "tags": [],
@@ -51,7 +73,7 @@
   {
    "pid": 465345267,
    "title": "SK하이닉스 Platinum P41 1TB NVMe SSD (국내 정발)",
-   "price": 280000,
+   "price": 260000,
    "status": "SELLING",
    "updated_at": "2026-12-29T01:28:00Z",
    "url": "https://m.bunjang.co.kr/products/465345267",
@@ -84,17 +106,6 @@
    "condition": "미개봉/새제품"
   },
   {
-   "pid": 463626205,
-   "title": "SK하이닉스 P41 SSD 1TB PCIe 4.0 NVMe M.24",
-   "price": 70000,
-   "status": "SELLING",
-   "updated_at": "2026-12-22T21:32:16Z",
-   "url": "https://m.bunjang.co.kr/products/463626205",
-   "favorites": 6,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 437940624,
    "title": "SK하이닉스 PLATINUM P41 NVMe SSD 1TB",
    "price": 250000,
@@ -123,7 +134,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-10T17:01:54Z",
    "url": "https://m.bunjang.co.kr/products/458908382",
-   "favorites": 11,
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -150,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:13:35+09:00"
 }

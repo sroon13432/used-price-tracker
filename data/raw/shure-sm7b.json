@@ -5,27 +5,38 @@
   "슈어 SM7B 마이크"
  ],
  "search_totals": {
-  "슈어 SM7B": 11,
-  "슈어 SM7B 마이크": 7
+  "슈어 SM7B": 12,
+  "슈어 SM7B 마이크": 8
  },
- "fetched": 18,
- "unique": 11,
- "kept": 9,
- "used_for_stats": 9,
+ "fetched": 20,
+ "unique": 12,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 2,
  "stats": {
   "count": 9,
-  "count_before_iqr": 9,
+  "count_before_iqr": 10,
   "median": 500000,
-  "mean": 482222,
-  "p25": 425000,
+  "mean": 504444,
+  "p25": 450000,
   "p75": 570000,
-  "min": 250000,
+  "min": 400000,
   "max": 600000
  },
  "listings": [
+  {
+   "pid": 466448463,
+   "title": "Shure SM7B + se dm1 Dynamite 프리앰프 + 아리스노보 마이크암 +반담마이크케이블 팝니다",
+   "price": 450000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T18:10:08Z",
+   "url": "https://m.bunjang.co.kr/products/466448463",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464887381,
    "title": "Shure 슈어 SM7B 팝니다!",
@@ -104,7 +115,7 @@
    "status": "SELLING",
    "updated_at": "2026-11-21T15:46:25Z",
    "url": "https://m.bunjang.co.kr/products/451151369",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -133,5 +144,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:31:54+09:00"
+ "collected_at": "2027-01-02T06:31:43+09:00"
 }

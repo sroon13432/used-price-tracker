@@ -5,21 +5,21 @@
   "나이키 에어 조던 12"
  ],
  "search_totals": {
-  "조던 12": 929,
-  "나이키 에어 조던 12": 519
+  "조던 12": 928,
+  "나이키 에어 조던 12": 520
  },
  "fetched": 240,
- "unique": 176,
+ "unique": 175,
  "kept": 13,
  "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 163,
+ "dropped": 162,
  "stats": {
   "count": 12,
   "count_before_iqr": 12,
   "median": 172500,
-  "mean": 194149,
+  "mean": 190775,
   "p25": 127500,
   "p75": 267500,
   "min": 50000,
@@ -27,13 +27,24 @@
  },
  "listings": [
   {
+   "pid": 462837569,
+   "title": "조던12",
+   "price": 199300,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T10:15:11Z",
+   "url": "https://m.bunjang.co.kr/products/462837569",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 465657558,
    "title": "나이키 에어조던 12 플레이오프",
    "price": 180000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T15:04:31Z",
+   "updated_at": "2027-01-01T06:07:30Z",
    "url": "https://m.bunjang.co.kr/products/465657558",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -60,20 +71,9 @@
    "condition": "중고"
   },
   {
-   "pid": 462837569,
-   "title": "조던12",
-   "price": 209790,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:29:26Z",
-   "url": "https://m.bunjang.co.kr/products/462837569",
-   "favorites": 3,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 464980732,
    "title": "조던 12 플루게임 - 2025",
-   "price": 350000,
+   "price": 320000,
    "status": "SELLING",
    "updated_at": "2026-12-27T13:39:21Z",
    "url": "https://m.bunjang.co.kr/products/464980732",
@@ -88,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-22T05:46:28Z",
    "url": "https://m.bunjang.co.kr/products/463429334",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [
     "미개봉/새것"
    ],
@@ -172,5 +172,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:18:01+09:00"
+ "collected_at": "2027-01-02T06:22:37+09:00"
 }

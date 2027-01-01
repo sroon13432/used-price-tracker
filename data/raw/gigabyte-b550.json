@@ -5,27 +5,49 @@
   "기가바이트 B550 메인보드"
  ],
  "search_totals": {
-  "기가바이트 B550": 14,
-  "기가바이트 B550 메인보드": 10
+  "기가바이트 B550": 16,
+  "기가바이트 B550 메인보드": 11
  },
- "fetched": 24,
- "unique": 14,
- "kept": 3,
- "used_for_stats": 2,
+ "fetched": 27,
+ "unique": 16,
+ "kept": 5,
+ "used_for_stats": 4,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 2,
+  "count": 4,
   "median": 92625,
-  "mean": 92625,
-  "p25": 90250,
-  "p75": 95000,
-  "min": 90250,
-  "max": 95000,
+  "mean": 104812,
+  "p25": 85000,
+  "p75": 149000,
+  "min": 85000,
+  "max": 149000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466452468,
+   "title": "기가바이트 B550M DS3H 메인보드",
+   "price": 85000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T19:35:09Z",
+   "url": "https://m.bunjang.co.kr/products/466452468",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466332689,
+   "title": "라이젠5 3600 기가바이트 B550M AORUS ELITE CPU 보드 세트",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T09:41:34Z",
+   "url": "https://m.bunjang.co.kr/products/466332689",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 438673456,
    "title": "(미개봉) 기가바이트 B550 Gaming X V2 메인보드 팝니다.",
@@ -62,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:13:23+09:00"
+ "collected_at": "2027-01-02T06:13:35+09:00"
 }

@@ -6,21 +6,21 @@
   "지포스 4090"
  ],
  "search_totals": {
-  "RTX 4090": 252,
+  "RTX 4090": 253,
   "4090 그래픽카드": 44,
-  "지포스 4090": 2
+  "지포스 4090": 3
  },
- "fetched": 153,
- "unique": 110,
- "kept": 4,
- "used_for_stats": 4,
+ "fetched": 156,
+ "unique": 112,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 106,
+ "dropped": 107,
  "stats": {
-  "count": 4,
-  "median": 4450000,
-  "mean": 4300000,
+  "count": 5,
+  "median": 4700000,
+  "mean": 4420000,
   "p25": 3400000,
   "p75": 4900000,
   "min": 3400000,
@@ -28,6 +28,17 @@
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466200536,
+   "title": "MSI 지포스 RTX 4090 슈프림 X D6X 24GB",
+   "price": 4900000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T00:23:34Z",
+   "url": "https://m.bunjang.co.kr/products/466200536",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465413005,
    "title": "기가바이트 AORUS RTX 4090 XTREME WATERFORCE 24G 그래픽카드 GPU VGA 수랭 풀박스 판매합니다",
@@ -76,5 +87,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:40:57+09:00"
+ "collected_at": "2027-01-02T05:41:54+09:00"
 }

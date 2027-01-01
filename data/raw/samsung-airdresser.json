@@ -6,15 +6,15 @@
   "비스포크 에어드레서"
  ],
  "search_totals": {
-  "삼성 에어드레서": 46,
-  "에어드레서": 64,
-  "비스포크 에어드레서": 16
+  "삼성 에어드레서": 45,
+  "에어드레서": 63,
+  "비스포크 에어드레서": 14
  },
- "fetched": 126,
- "unique": 64,
- "kept": 36,
+ "fetched": 122,
+ "unique": 63,
+ "kept": 35,
  "used_for_stats": 31,
- "excluded_new": 5,
+ "excluded_new": 4,
  "excluded_variant": 0,
  "dropped": 28,
  "stats": {
@@ -28,6 +28,19 @@
   "max": 1200000
  },
  "listings": [
+  {
+   "pid": 464912993,
+   "title": "[새제품]삼성전자 비스포크 에어드레서 DF18CG3100TR",
+   "price": 800000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T10:08:05Z",
+   "url": "https://m.bunjang.co.kr/products/464912993",
+   "favorites": 2,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
   {
    "pid": 435192442,
    "title": "삼성 에어드레서 의류관리기",
@@ -49,19 +62,6 @@
    "favorites": 2,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 464912993,
-   "title": "[새제품]삼성전자 비스포크 에어드레서 DF18CG3100TR",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T07:59:26Z",
-   "url": "https://m.bunjang.co.kr/products/464912993",
-   "favorites": 1,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 231252775,
@@ -99,26 +99,13 @@
    "condition": "중고"
   },
   {
-   "pid": 459369562,
-   "title": "(미개봉) 삼성 비스포크 에어드레서 (코타화이트)",
-   "price": 800000,
-   "status": "SELLING",
-   "updated_at": "2026-12-10T14:53:28Z",
-   "url": "https://m.bunjang.co.kr/products/459369562",
-   "favorites": 0,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
    "pid": 458995657,
    "title": "삼성전자 비스포크 AI 에어드레서 일반용량 3~5벌",
    "price": 850000,
    "status": "SELLING",
    "updated_at": "2026-12-09T11:03:11Z",
    "url": "https://m.bunjang.co.kr/products/458995657",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -208,7 +195,7 @@
    "status": "SELLING",
    "updated_at": "2026-09-12T11:01:26Z",
    "url": "https://m.bunjang.co.kr/products/425555248",
-   "favorites": 8,
+   "favorites": 9,
    "tags": [],
    "condition": "중고"
   },
@@ -437,5 +424,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:59:29+09:00"
+ "collected_at": "2027-01-02T06:00:02+09:00"
 }

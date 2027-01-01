@@ -5,27 +5,38 @@
   "GTX 1660 6GB"
  ],
  "search_totals": {
-  "GTX 1660": 1189,
-  "GTX 1660 6GB": 45
+  "GTX 1660": 1215,
+  "GTX 1660 6GB": 43
  },
- "fetched": 165,
- "unique": 105,
+ "fetched": 163,
+ "unique": 101,
  "kept": 16,
  "used_for_stats": 16,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 89,
+ "dropped": 85,
  "stats": {
   "count": 16,
   "count_before_iqr": 16,
   "median": 149500,
-  "mean": 153625,
-  "p25": 138000,
+  "mean": 152500,
+  "p25": 135750,
   "p75": 164750,
-  "min": 130000,
+  "min": 120000,
   "max": 204000
  },
  "listings": [
+  {
+   "pid": 466203765,
+   "title": "갤럭시 GTX1660 6gb 그래픽카드",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T00:50:11Z",
+   "url": "https://m.bunjang.co.kr/products/466203765",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442528828,
    "title": "[무료배송] 중고 컬러풀 지포스 GTX 1660 토마호크 D6 6GB",
@@ -34,17 +45,6 @@
    "updated_at": "2026-12-31T08:12:51Z",
    "url": "https://m.bunjang.co.kr/products/442528828",
    "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 465515037,
-   "title": "MSI GTX 1660 VENTUS XS OC 6GB 그래픽카드",
-   "price": 138000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T11:09:45Z",
-   "url": "https://m.bunjang.co.kr/products/465515037",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -203,5 +203,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

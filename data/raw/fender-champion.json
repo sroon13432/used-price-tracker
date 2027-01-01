@@ -5,27 +5,49 @@
   "펜더 챔피언 앰프"
  ],
  "search_totals": {
-  "펜더 챔피언": 10,
-  "펜더 챔피언 앰프": 6
+  "펜더 챔피언": 12,
+  "펜더 챔피언 앰프": 7
  },
- "fetched": 16,
- "unique": 10,
- "kept": 9,
- "used_for_stats": 8,
+ "fetched": 19,
+ "unique": 12,
+ "kept": 11,
+ "used_for_stats": 10,
  "excluded_new": 1,
  "excluded_variant": 0,
  "dropped": 1,
  "stats": {
-  "count": 8,
-  "count_before_iqr": 8,
-  "median": 170000,
-  "mean": 183500,
-  "p25": 146250,
-  "p75": 255500,
+  "count": 10,
+  "count_before_iqr": 10,
+  "median": 160000,
+  "mean": 182800,
+  "p25": 135000,
+  "p75": 271000,
   "min": 85000,
   "max": 274000
  },
  "listings": [
+  {
+   "pid": 463861694,
+   "title": "펜더의 Champion 20",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T10:36:10Z",
+   "url": "https://m.bunjang.co.kr/products/463861694",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466291737,
+   "title": "펜더챔피언 25와트",
+   "price": 270000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T07:20:15Z",
+   "url": "https://m.bunjang.co.kr/products/466291737",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 466043255,
    "title": "펜더 챔피언 40 기타 앰프",
@@ -34,17 +56,6 @@
    "updated_at": "2026-12-31T07:26:23Z",
    "url": "https://m.bunjang.co.kr/products/466043255",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 463861694,
-   "title": "펜더의 Champion 20",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T14:48:20Z",
-   "url": "https://m.bunjang.co.kr/products/463861694",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -95,6 +106,17 @@
    "condition": "중고"
   },
   {
+   "pid": 451237817,
+   "title": "펜더 챔피언 20 기타 앰프",
+   "price": 120000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T07:10:14Z",
+   "url": "https://m.bunjang.co.kr/products/451237817",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 452393399,
    "title": "레고 스피드 챔피언 77264 재규어 F-타입 & 랜드로버 디펜더 클래식",
    "price": 85000,
@@ -128,5 +150,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:31:54+09:00"
+ "collected_at": "2027-01-02T06:31:43+09:00"
 }

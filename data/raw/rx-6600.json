@@ -6,28 +6,39 @@
   "라데온 6600"
  ],
  "search_totals": {
-  "RX 6600": 59,
+  "RX 6600": 60,
   "6600 그래픽카드": 5,
   "라데온 6600": 8
  },
- "fetched": 72,
- "unique": 61,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 73,
+ "unique": 62,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 55,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 265000,
-  "mean": 260833,
-  "p25": 242500,
-  "p75": 278750,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 260000,
+  "mean": 256429,
+  "p25": 230000,
+  "p75": 275000,
   "min": 220000,
   "max": 290000
  },
  "listings": [
+  {
+   "pid": 466245113,
+   "title": "Rx6600",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T11:46:43Z",
+   "url": "https://m.bunjang.co.kr/products/466245113",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465689640,
    "title": "라데온 RX 6600 ASUS 8G",
@@ -35,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-31T05:37:56Z",
    "url": "https://m.bunjang.co.kr/products/465689640",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -57,7 +68,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T08:45:40Z",
    "url": "https://m.bunjang.co.kr/products/463197138",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -68,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-18T05:19:55Z",
    "url": "https://m.bunjang.co.kr/products/462129222",
-   "favorites": 7,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
@@ -98,5 +109,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:40:57+09:00"
+ "collected_at": "2027-01-02T05:41:54+09:00"
 }

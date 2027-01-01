@@ -5,31 +5,53 @@
   "아식스 젤 님버스 25"
  ],
  "search_totals": {
-  "젤 님버스 25": 29,
-  "아식스 젤 님버스 25": 29
+  "젤 님버스 25": 31,
+  "아식스 젤 님버스 25": 31
  },
- "fetched": 58,
- "unique": 29,
- "kept": 25,
- "used_for_stats": 23,
+ "fetched": 62,
+ "unique": 31,
+ "kept": 26,
+ "used_for_stats": 24,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 4,
+ "dropped": 5,
  "stats": {
-  "count": 23,
-  "count_before_iqr": 23,
-  "median": 90000,
-  "mean": 105087,
-  "p25": 65000,
-  "p75": 150000,
+  "count": 24,
+  "count_before_iqr": 24,
+  "median": 86500,
+  "mean": 102375,
+  "p25": 60500,
+  "p75": 147500,
   "min": 40000,
   "max": 199000
  },
  "listings": [
   {
+   "pid": 466321377,
+   "title": "아식스 젤님버스 22 블랙  (255)",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T09:00:14Z",
+   "url": "https://m.bunjang.co.kr/products/466321377",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 425457728,
+   "title": "아식스 / 젤 님버스 10.1 크림 그로브 / 255",
+   "price": 100000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T05:23:24Z",
+   "url": "https://m.bunjang.co.kr/products/425457728",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 433128471,
    "title": "아식스 언어펙티드 젤 님버스 250",
-   "price": 190000,
+   "price": 180000,
    "status": "SELLING",
    "updated_at": "2026-12-31T17:25:19Z",
    "url": "https://m.bunjang.co.kr/products/433128471",
@@ -60,17 +82,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 425457728,
-   "title": "아식스 / 젤 님버스 10.1 크림 그로브 / 255",
-   "price": 100000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T22:43:56Z",
-   "url": "https://m.bunjang.co.kr/products/425457728",
-   "favorites": 10,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 455018389,
@@ -308,5 +319,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:41:10+09:00"
+ "collected_at": "2027-01-02T06:40:44+09:00"
 }

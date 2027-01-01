@@ -5,35 +5,48 @@
   "오이스터 유모차"
  ],
  "search_totals": {
-  "오이스터": 1066,
+  "오이스터": 1064,
   "오이스터 유모차": 3
  },
  "fetched": 123,
  "unique": 122,
- "kept": 8,
- "used_for_stats": 7,
- "excluded_new": 1,
+ "kept": 7,
+ "used_for_stats": 5,
+ "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 114,
+ "dropped": 115,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 350000,
-  "mean": 419000,
-  "p25": 258000,
-  "p75": 550000,
+  "count": 5,
+  "median": 325000,
+  "mean": 417000,
+  "p25": 180000,
+  "p75": 780000,
   "min": 180000,
-  "max": 780000
+  "max": 780000,
+  "small_sample": true
  },
  "listings": [
   {
-   "pid": 287650776,
-   "title": "[1]언더마이카 마제인 오이스터 블랙",
-   "price": 550000,
+   "pid": 459594587,
+   "title": "[새상품] 뉴발란스 x 키스 992 에게안 블루 오이스터 250 (U992KT)",
+   "price": 745000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T12:21:37Z",
-   "url": "https://m.bunjang.co.kr/products/287650776",
-   "favorites": 6,
+   "updated_at": "2027-01-01T16:41:35Z",
+   "url": "https://m.bunjang.co.kr/products/459594587",
+   "favorites": 1,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 411942838,
+   "title": "캐피탈 14G 코튼 니트 오이스터 알로하 폴로 올리브",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T14:15:07Z",
+   "url": "https://m.bunjang.co.kr/products/411942838",
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -42,20 +55,9 @@
    "title": "빈티지 부로바 오이스터 살몬",
    "price": 780000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T09:44:20Z",
+   "updated_at": "2027-01-01T13:08:11Z",
    "url": "https://m.bunjang.co.kr/products/323135013",
    "favorites": 24,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 438592073,
-   "title": "[1] 언더마이카 마제인 멀티 버튼 오버사이즈 울 코트 블랙 오이스터 - 21FW",
-   "price": 258000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T00:46:47Z",
-   "url": "https://m.bunjang.co.kr/products/438592073",
-   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -77,22 +79,11 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T06:51:31Z",
    "url": "https://m.bunjang.co.kr/products/464843881",
-   "favorites": 2,
+   "favorites": 1,
    "tags": [
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 463815078,
-   "title": "(Orient oyster daydate 37mm) 오리엔트 오이스터 오토매틱",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-23T12:19:24Z",
-   "url": "https://m.bunjang.co.kr/products/463815078",
-   "favorites": 4,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 442550673,
@@ -117,5 +108,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:31:54+09:00"
+ "collected_at": "2027-01-02T06:31:43+09:00"
 }

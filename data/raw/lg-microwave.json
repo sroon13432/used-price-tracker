@@ -8,20 +8,20 @@
  },
  "fetched": 25,
  "unique": 24,
- "kept": 13,
- "used_for_stats": 11,
+ "kept": 12,
+ "used_for_stats": 10,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 12,
  "stats": {
   "count": 9,
-  "count_before_iqr": 11,
-  "median": 50000,
-  "mean": 55778,
-  "p25": 45000,
-  "p75": 68500,
-  "min": 40000,
-  "max": 80000
+  "count_before_iqr": 10,
+  "median": 55000,
+  "mean": 66667,
+  "p25": 47500,
+  "p75": 76000,
+  "min": 45000,
+  "max": 138000
  },
  "listings": [
   {
@@ -36,17 +36,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 465920241,
-   "title": "LG전자 화이트 전자레인지",
-   "price": 40000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T19:11:28Z",
-   "url": "https://m.bunjang.co.kr/products/465920241",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 450241863,
@@ -172,5 +161,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:18:01+09:00"
+ "collected_at": "2027-01-02T06:18:06+09:00"
 }

@@ -10,18 +10,33 @@
  },
  "fetched": 2,
  "unique": 2,
- "kept": 0,
- "used_for_stats": 0,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 2,
+ "dropped": 1,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 400000,
+  "mean": 400000,
+  "p25": 400000,
+  "p75": 400000,
+  "min": 400000,
+  "max": 400000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2027-01-01T06:31:54+09:00"
+ "listings": [
+  {
+   "pid": 440283055,
+   "title": "UAD-2 새틀라이트 쿼드 썬더볼트",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T16:38:28Z",
+   "url": "https://m.bunjang.co.kr/products/440283055",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2027-01-02T06:31:43+09:00"
 }

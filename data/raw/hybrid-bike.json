@@ -4,26 +4,59 @@
   "하이브리드 자전거"
  ],
  "search_totals": {
-  "하이브리드 자전거": 123
+  "하이브리드 자전거": 125
  },
  "fetched": 120,
  "unique": 120,
- "kept": 70,
- "used_for_stats": 69,
+ "kept": 71,
+ "used_for_stats": 70,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 50,
+ "dropped": 49,
  "stats": {
-  "count": 63,
-  "count_before_iqr": 69,
-  "median": 170000,
-  "mean": 213317,
-  "p25": 100000,
+  "count": 64,
+  "count_before_iqr": 70,
+  "median": 180000,
+  "mean": 214594,
+  "p25": 108750,
   "p75": 300000,
-  "min": 60000,
+  "min": 70000,
   "max": 520000
  },
  "listings": [
+  {
+   "pid": 466321944,
+   "title": "스페셜라이즈드 하이브리드 자전거 블랙",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T09:02:07Z",
+   "url": "https://m.bunjang.co.kr/products/466321944",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 413406817,
+   "title": "GIWENS 스피드스타 하이브리드 자전거 블랙",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T07:04:37Z",
+   "url": "https://m.bunjang.co.kr/products/413406817",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466228464,
+   "title": "후지 믹스테 하이브리드 자전거",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T03:12:32Z",
+   "url": "https://m.bunjang.co.kr/products/466228464",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 270815171,
    "title": "씨티크루저 제트21 하이브리드 자전거",
@@ -104,7 +137,7 @@
   {
    "pid": 465130855,
    "title": "마코 로드마스터 하이브리드 자전거 블랙",
-   "price": 90000,
+   "price": 85000,
    "status": "SELLING",
    "updated_at": "2026-12-30T22:43:41Z",
    "url": "https://m.bunjang.co.kr/products/465130855",
@@ -224,28 +257,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 459552866,
-   "title": "생활용 고급 하이브리드 자전거",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T09:43:42Z",
-   "url": "https://m.bunjang.co.kr/products/459552866",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 413406817,
-   "title": "GIWENS 스피드스타 하이브리드 자전거 블랙",
-   "price": 150000,
-   "status": "SELLING",
-   "updated_at": "2026-12-11T00:09:33Z",
-   "url": "https://m.bunjang.co.kr/products/413406817",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 459185567,
@@ -566,7 +577,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-23T06:48:20Z",
    "url": "https://m.bunjang.co.kr/products/421575442",
-   "favorites": 10,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -804,5 +815,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:45:48+09:00"
+ "collected_at": "2027-01-02T06:45:15+09:00"
 }

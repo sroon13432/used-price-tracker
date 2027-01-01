@@ -8,18 +8,18 @@
  },
  "fetched": 120,
  "unique": 120,
- "kept": 10,
- "used_for_stats": 10,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 110,
+ "dropped": 109,
  "stats": {
-  "count": 10,
-  "count_before_iqr": 10,
+  "count": 11,
+  "count_before_iqr": 11,
   "median": 240000,
-  "mean": 288100,
-  "p25": 135000,
-  "p75": 405750,
+  "mean": 316455,
+  "p25": 140000,
+  "p75": 600000,
   "min": 120000,
   "max": 600000
  },
@@ -133,7 +133,18 @@
    "favorites": 9,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 275655998,
+   "title": "삼성 갤럭시 Z 폴드 2 톰브라운 에디션 국내판 휴대폰 단품",
+   "price": 600000,
+   "status": "SELLING",
+   "updated_at": "2026-01-23T08:56:43Z",
+   "url": "https://m.bunjang.co.kr/products/275655998",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:04:07+09:00"
+ "collected_at": "2027-01-02T06:04:34+09:00"
 }

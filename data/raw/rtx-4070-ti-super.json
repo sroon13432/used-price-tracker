@@ -8,22 +8,37 @@
  "search_totals": {
   "RTX 4070 Ti SUPER": 203,
   "4070 Ti 슈퍼": 2,
-  "4070tis": 195
+  "4070tis": 196
  },
- "fetched": 219,
- "unique": 120,
- "kept": 0,
- "used_for_stats": 0,
+ "fetched": 242,
+ "unique": 130,
+ "kept": 1,
+ "used_for_stats": 1,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 120,
+ "dropped": 129,
  "stats": {
-  "count": 0,
-  "median": null,
-  "mean": null,
-  "p25": null,
-  "p75": null
+  "count": 1,
+  "median": 1350000,
+  "mean": 1350000,
+  "p25": 1350000,
+  "p75": 1350000,
+  "min": 1350000,
+  "max": 1350000,
+  "small_sample": true
  },
- "listings": [],
- "collected_at": "2027-01-01T05:40:57+09:00"
+ "listings": [
+  {
+   "pid": 466353249,
+   "title": "기가바이트 RTX 4070Ti SUPER",
+   "price": 1350000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T10:58:43Z",
+   "url": "https://m.bunjang.co.kr/products/466353249",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  }
+ ],
+ "collected_at": "2027-01-02T05:41:54+09:00"
 }

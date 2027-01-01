@@ -4,26 +4,37 @@
   "바벨 세트"
  ],
  "search_totals": {
-  "바벨 세트": 44
+  "바벨 세트": 43
  },
- "fetched": 44,
- "unique": 44,
- "kept": 15,
- "used_for_stats": 14,
+ "fetched": 43,
+ "unique": 43,
+ "kept": 16,
+ "used_for_stats": 15,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 29,
+ "dropped": 27,
  "stats": {
-  "count": 14,
-  "count_before_iqr": 14,
-  "median": 90000,
-  "mean": 125043,
-  "p25": 57100,
-  "p75": 192500,
+  "count": 15,
+  "count_before_iqr": 15,
+  "median": 80000,
+  "mean": 120040,
+  "p25": 55000,
+  "p75": 190000,
   "min": 44800,
   "max": 300000
  },
  "listings": [
+  {
+   "pid": 466302158,
+   "title": "바벨라토르 뉴 리쌤밴드 9종 풀세트",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T07:55:28Z",
+   "url": "https://m.bunjang.co.kr/products/466302158",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 439389396,
    "title": "헬스 전공서적 세트 (스타팅 스트렝스 기본 바벨훈련, 근육운동가이드, 헬스의정석)",
@@ -53,7 +64,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T05:43:29Z",
    "url": "https://m.bunjang.co.kr/products/465123836",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [
     "직거래"
    ],
@@ -198,5 +209,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:45:48+09:00"
+ "collected_at": "2027-01-02T06:45:15+09:00"
 }

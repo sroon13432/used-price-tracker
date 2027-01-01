@@ -5,27 +5,38 @@
   "에이서 니트로 5"
  ],
  "search_totals": {
-  "에이서 니트로5": 12,
-  "에이서 니트로 5": 12
+  "에이서 니트로5": 11,
+  "에이서 니트로 5": 11
  },
- "fetched": 24,
- "unique": 12,
- "kept": 1,
- "used_for_stats": 1,
+ "fetched": 22,
+ "unique": 11,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 11,
+ "dropped": 9,
  "stats": {
-  "count": 1,
-  "median": 851060,
-  "mean": 851060,
-  "p25": 851060,
+  "count": 2,
+  "median": 535530,
+  "mean": 535530,
+  "p25": 220000,
   "p75": 851060,
-  "min": 851060,
+  "min": 220000,
   "max": 851060,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466267543,
+   "title": "에이서 니트로5 AN515-52 (i5-8300H/8GB/윈10 설치완료/144Hz)",
+   "price": 220000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T05:55:30Z",
+   "url": "https://m.bunjang.co.kr/products/466267543",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 442100208,
    "title": "에이서 니트로5(AN515-45)",
@@ -38,5 +49,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

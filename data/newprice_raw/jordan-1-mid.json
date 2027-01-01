@@ -1,15 +1,15 @@
 {
- "price": null,
- "product": null,
- "malls": 0,
- "kind": "확인 불가",
+ "price": 193000,
+ "product": "나이키 에어 조던 1 미드 554725-077",
+ "malls": 17,
+ "kind": "가격비교 최저가",
  "query": "조던 1 미드",
  "query_urls": [
   "https://m.enuri.com/search.jsp?keyword=%EC%A1%B0%EB%8D%98%201%20%EB%AF%B8%EB%93%9C"
  ],
- "product_url": null,
- "note": "최저가가 중고 하한에 못 미쳐 표본 불신(임의 가격 미사용) 일치 4건/중앙값 276,405원",
- "checked_at": "2027-01-01T07:44:35+09:00",
+ "product_url": "https://mobile.enuri.com/catalog/117854095",
+ "note": "이상치 2건 제외 일치 7건/중앙값 204,610원",
+ "checked_at": "2027-01-02T07:39:01+09:00",
  "candidates": [
   {
    "name": "나이키 운동화 YQJ DQ8418-006 에어 조던 1 미드 SE",
@@ -19,11 +19,32 @@
    "url": "https://mobile.enuri.com/catalog/129075968"
   },
   {
+   "name": "나이키 우먼스 에어 조던 1 미드 BQ6472 100 운동화 스니커즈",
+   "price": 144000,
+   "offers": 6,
+   "sku": "45124253",
+   "url": "https://mobile.enuri.com/catalog/45124253"
+  },
+  {
+   "name": "나이키 에어 조던 1 미드 554725-077",
+   "price": 193000,
+   "offers": 17,
+   "sku": "117854095",
+   "url": "https://mobile.enuri.com/catalog/117854095"
+  },
+  {
    "name": "일본 Nike 에어 조던 1 MID LX DA5552-107 DA5552-107",
    "price": 204610,
    "offers": 1,
    "sku": "63802040",
    "url": "https://mobile.enuri.com/catalog/63802040"
+  },
+  {
+   "name": "나이키 에어 조던1 미드 (554724-074)",
+   "price": 298800,
+   "offers": 2,
+   "sku": "56427386",
+   "url": "https://mobile.enuri.com/catalog/56427386"
   },
   {
    "name": "조던 1 미드 SE 프렌치 블루 파이어 레드 DN3706-401 운동화",

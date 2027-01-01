@@ -4,15 +4,15 @@
   "타이틀리스트 스탠드백"
  ],
  "search_totals": {
-  "타이틀리스트 스탠드백": 70
+  "타이틀리스트 스탠드백": 71
  },
- "fetched": 70,
- "unique": 68,
+ "fetched": 71,
+ "unique": 69,
  "kept": 13,
  "used_for_stats": 12,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 55,
+ "dropped": 56,
  "stats": {
   "count": 12,
   "count_before_iqr": 12,
@@ -25,6 +25,17 @@
  },
  "listings": [
   {
+   "pid": 328680012,
+   "title": "타이틀리스트 스탠드백 골프백",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T12:15:04Z",
+   "url": "https://m.bunjang.co.kr/products/328680012",
+   "favorites": 28,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 465616727,
    "title": "타이틀리스트 골프 스탠드백 블랙",
    "price": 90000,
@@ -32,17 +43,6 @@
    "updated_at": "2026-12-29T17:27:16Z",
    "url": "https://m.bunjang.co.kr/products/465616727",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 328680012,
-   "title": "타이틀리스트 스탠드백 골프백",
-   "price": 250000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T16:34:12Z",
-   "url": "https://m.bunjang.co.kr/products/328680012",
-   "favorites": 28,
    "tags": [],
    "condition": "중고"
   },
@@ -170,5 +170,5 @@
    "condition": "미개봉/새제품"
   }
  ],
- "collected_at": "2027-01-01T06:27:16+09:00"
+ "collected_at": "2027-01-02T06:27:13+09:00"
 }

@@ -4,21 +4,21 @@
   "SK매직 정수기"
  ],
  "search_totals": {
-  "SK매직 정수기": 50
+  "SK매직 정수기": 52
  },
- "fetched": 50,
- "unique": 50,
- "kept": 33,
- "used_for_stats": 33,
+ "fetched": 52,
+ "unique": 52,
+ "kept": 34,
+ "used_for_stats": 34,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 17,
+ "dropped": 18,
  "stats": {
-  "count": 33,
-  "count_before_iqr": 33,
-  "median": 120000,
-  "mean": 137848,
-  "p25": 77500,
+  "count": 34,
+  "count_before_iqr": 34,
+  "median": 135000,
+  "mean": 141147,
+  "p25": 78750,
   "p75": 200000,
   "min": 40000,
   "max": 300000
@@ -333,6 +333,17 @@
    "condition": "중고"
   },
   {
+   "pid": 219120560,
+   "title": "SK매직 WPU-I220C 직수 얼음정수기",
+   "price": 250000,
+   "status": "SELLING",
+   "updated_at": "2026-03-24T22:42:01Z",
+   "url": "https://m.bunjang.co.kr/products/219120560",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 392692272,
    "title": "sk매직 정수기팝니다.",
    "price": 60000,
@@ -388,5 +399,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:41:10+09:00"
+ "collected_at": "2027-01-02T06:45:15+09:00"
 }

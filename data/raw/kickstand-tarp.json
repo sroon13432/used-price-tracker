@@ -4,20 +4,20 @@
   "캠핑 타프"
  ],
  "search_totals": {
-  "캠핑 타프": 207
+  "캠핑 타프": 208
  },
  "fetched": 120,
  "unique": 117,
- "kept": 72,
- "used_for_stats": 66,
+ "kept": 73,
+ "used_for_stats": 67,
  "excluded_new": 6,
  "excluded_variant": 0,
- "dropped": 45,
+ "dropped": 44,
  "stats": {
   "count": 59,
-  "count_before_iqr": 66,
+  "count_before_iqr": 67,
   "median": 70000,
-  "mean": 64514,
+  "mean": 64480,
   "p25": 50000,
   "p75": 75000,
   "min": 40000,
@@ -25,9 +25,33 @@
  },
  "listings": [
   {
+   "pid": 456868153,
+   "title": "비싼 어닝이 필요 할까요? [새제품] 차량용 블랙코팅 가오리 어닝타프 착탈식 어닝 캠핑용품 나들이 모임 햇빛가리개",
+   "price": 60000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T09:40:36Z",
+   "url": "https://m.bunjang.co.kr/products/456868153",
+   "favorites": 3,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
+   "pid": 466267107,
+   "title": "캠핑타프_어반포레스트 헥사 타이거카모",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T05:54:01Z",
+   "url": "https://m.bunjang.co.kr/products/466267107",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 462775772,
    "title": "B캠핑 uck 703 그늘 암막 타프 특대 블랙색상+스톤콜드 스트랩끈",
-   "price": 97000,
+   "price": 95000,
    "status": "SELLING",
    "updated_at": "2026-12-31T04:49:25Z",
    "url": "https://m.bunjang.co.kr/products/462775772",
@@ -45,19 +69,6 @@
    "favorites": 1,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 456868153,
-   "title": "비싼 어닝이 필요 할까요? [새제품] 차량용 블랙코팅 가오리 어닝타프 착탈식 어닝 캠핑용품 나들이 모임 햇빛가리개",
-   "price": 60000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T11:52:50Z",
-   "url": "https://m.bunjang.co.kr/products/456868153",
-   "favorites": 3,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
   },
   {
    "pid": 464104888,
@@ -829,5 +840,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:27:16+09:00"
+ "collected_at": "2027-01-02T06:31:43+09:00"
 }

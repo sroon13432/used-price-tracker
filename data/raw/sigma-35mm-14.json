@@ -6,28 +6,39 @@
   "35.4 시그마"
  ],
  "search_totals": {
-  "시그마 35mm 1.4": 19,
-  "Sigma 35mm F1.4": 10,
-  "35.4 시그마": 25
+  "시그마 35mm 1.4": 20,
+  "Sigma 35mm F1.4": 11,
+  "35.4 시그마": 26
  },
- "fetched": 54,
- "unique": 25,
- "kept": 5,
- "used_for_stats": 5,
+ "fetched": 57,
+ "unique": 26,
+ "kept": 6,
+ "used_for_stats": 6,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 20,
  "stats": {
-  "count": 5,
-  "median": 700000,
-  "mean": 677800,
-  "p25": 485000,
-  "p75": 887000,
+  "count": 6,
+  "count_before_iqr": 6,
+  "median": 675000,
+  "mean": 673167,
+  "p25": 509000,
+  "p75": 821750,
   "min": 485000,
-  "max": 887000,
-  "small_sample": true
+  "max": 887000
  },
  "listings": [
+  {
+   "pid": 466285542,
+   "title": "시그마 35mm F1.4 DG DN Art 렌즈",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T06:59:22Z",
+   "url": "https://m.bunjang.co.kr/products/466285542",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 431161740,
    "title": "시그마 A 35mm 1:1.4 DG ART 렌즈 (EF용) + 필터 세트",
@@ -86,5 +97,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:50:18+09:00"
+ "collected_at": "2027-01-02T05:50:59+09:00"
 }

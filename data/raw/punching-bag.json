@@ -5,27 +5,49 @@
   "복싱 샌드백"
  ],
  "search_totals": {
-  "샌드백": 115,
-  "복싱 샌드백": 41
+  "샌드백": 117,
+  "복싱 샌드백": 43
  },
- "fetched": 156,
- "unique": 113,
- "kept": 53,
- "used_for_stats": 53,
+ "fetched": 160,
+ "unique": 114,
+ "kept": 54,
+ "used_for_stats": 54,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 60,
  "stats": {
-  "count": 47,
-  "count_before_iqr": 53,
+  "count": 48,
+  "count_before_iqr": 54,
   "median": 50000,
-  "mean": 61872,
+  "mean": 62042,
   "p25": 45000,
   "p75": 70000,
   "min": 40000,
   "max": 130000
  },
  "listings": [
+  {
+   "pid": 459174728,
+   "title": "이주미 문달 에코백 샌드백",
+   "price": 170000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T07:08:38Z",
+   "url": "https://m.bunjang.co.kr/products/459174728",
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466232206,
+   "title": "링사이드 복싱 샌드백 블랙",
+   "price": 70000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T03:31:12Z",
+   "url": "https://m.bunjang.co.kr/products/466232206",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 463395392,
    "title": "타이어 샌드백 4단",
@@ -34,17 +56,6 @@
    "updated_at": "2026-12-31T08:49:47Z",
    "url": "https://m.bunjang.co.kr/products/463395392",
    "favorites": 1,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 459174728,
-   "title": "이주미 문달 에코백 샌드백",
-   "price": 170000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T07:39:29Z",
-   "url": "https://m.bunjang.co.kr/products/459174728",
-   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -363,7 +374,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-17T23:03:25Z",
    "url": "https://m.bunjang.co.kr/products/402294111",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -612,5 +623,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:45:48+09:00"
+ "collected_at": "2027-01-02T06:45:15+09:00"
 }

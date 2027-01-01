@@ -4,43 +4,32 @@
   "스콰이어 베이스"
  ],
  "search_totals": {
-  "스콰이어 베이스": 27
+  "스콰이어 베이스": 26
  },
- "fetched": 27,
- "unique": 27,
- "kept": 16,
- "used_for_stats": 16,
+ "fetched": 26,
+ "unique": 26,
+ "kept": 15,
+ "used_for_stats": 15,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 11,
  "stats": {
-  "count": 16,
-  "count_before_iqr": 16,
+  "count": 15,
+  "count_before_iqr": 15,
   "median": 300000,
-  "mean": 322438,
-  "p25": 267000,
-  "p75": 417500,
+  "mean": 330600,
+  "p25": 270000,
+  "p75": 440000,
   "min": 200000,
   "max": 463000
  },
  "listings": [
   {
-   "pid": 462551466,
-   "title": "펜더 스콰이어 어피니티 베이스기타 P Jazz",
-   "price": 266000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T03:56:30Z",
-   "url": "https://m.bunjang.co.kr/products/462551466",
-   "favorites": 14,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 463614568,
    "title": "스콰이어 재즈베이스 블루",
    "price": 270000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T03:14:33Z",
+   "updated_at": "2027-01-01T05:40:32Z",
    "url": "https://m.bunjang.co.kr/products/463614568",
    "favorites": 2,
    "tags": [],
@@ -51,9 +40,20 @@
    "title": "스콰이어 재즈베이스 핑크",
    "price": 270000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T03:14:26Z",
+   "updated_at": "2027-01-01T05:40:28Z",
    "url": "https://m.bunjang.co.kr/products/463614431",
-   "favorites": 7,
+   "favorites": 8,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462551466,
+   "title": "펜더 스콰이어 어피니티 베이스기타 P Jazz",
+   "price": 266000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T03:56:30Z",
+   "url": "https://m.bunjang.co.kr/products/462551466",
+   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -75,17 +75,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T09:05:08Z",
    "url": "https://m.bunjang.co.kr/products/465181055",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 464927129,
-   "title": "스콰이어 어패니티 프레시전 베이스기타(+엠프랑 잭 서비스로드립니다)",
-   "price": 200000,
-   "status": "SELLING",
-   "updated_at": "2026-12-27T11:03:37Z",
-   "url": "https://m.bunjang.co.kr/products/464927129",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -130,7 +119,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-28T15:08:38Z",
    "url": "https://m.bunjang.co.kr/products/422266961",
-   "favorites": 9,
+   "favorites": 8,
    "tags": [
     "급처"
    ],
@@ -143,7 +132,7 @@
    "status": "SELLING",
    "updated_at": "2026-10-25T02:48:39Z",
    "url": "https://m.bunjang.co.kr/products/442884127",
-   "favorites": 21,
+   "favorites": 20,
    "tags": [],
    "condition": "중고"
   },
@@ -154,7 +143,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-30T12:36:11Z",
    "url": "https://m.bunjang.co.kr/products/422423787",
-   "favorites": 20,
+   "favorites": 21,
    "tags": [],
    "condition": "중고"
   },
@@ -203,5 +192,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:45:48+09:00"
+ "collected_at": "2027-01-02T06:49:46+09:00"
 }

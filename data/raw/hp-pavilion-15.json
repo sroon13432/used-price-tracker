@@ -8,22 +8,33 @@
  },
  "fetched": 38,
  "unique": 35,
- "kept": 7,
- "used_for_stats": 7,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 28,
+ "dropped": 27,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 180000,
-  "mean": 221286,
-  "p25": 150000,
-  "p75": 300000,
+  "count": 8,
+  "count_before_iqr": 8,
+  "median": 219500,
+  "mean": 237250,
+  "p25": 152500,
+  "p75": 336750,
   "min": 150000,
   "max": 350000
  },
  "listings": [
+  {
+   "pid": 438596941,
+   "title": "hp pavilion 15~089TX 게임밍 노트북",
+   "price": 349000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T02:49:19Z",
+   "url": "https://m.bunjang.co.kr/products/438596941",
+   "favorites": 4,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464144639,
    "title": "HP 파빌리온 파빌리온 15-cs3014tx",
@@ -31,7 +42,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-31T06:30:12Z",
    "url": "https://m.bunjang.co.kr/products/464144639",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -102,5 +113,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

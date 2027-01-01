@@ -6,36 +6,47 @@
   "지포스 3060"
  ],
  "search_totals": {
-  "RTX 3060": 1026,
-  "3060 그래픽카드": 63,
+  "RTX 3060": 1077,
+  "3060 그래픽카드": 65,
   "지포스 3060": 16
  },
- "fetched": 199,
+ "fetched": 201,
  "unique": 82,
- "kept": 7,
- "used_for_stats": 7,
+ "kept": 9,
+ "used_for_stats": 9,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 75,
+ "dropped": 73,
  "stats": {
-  "count": 7,
-  "count_before_iqr": 7,
-  "median": 370000,
-  "mean": 355000,
-  "p25": 250000,
-  "p75": 435000,
+  "count": 9,
+  "count_before_iqr": 9,
+  "median": 350000,
+  "mean": 352778,
+  "p25": 275000,
+  "p75": 417500,
   "min": 230000,
   "max": 500000
  },
  "listings": [
   {
-   "pid": 465761037,
-   "title": "RTX2070SUPER ( RTX3060 보다 성능좋음) 그래픽카드 팝니다",
-   "price": 230000,
+   "pid": 466452569,
+   "title": "MSI 그래픽카드 GEFORCE RTX 3060 VENTUS 2X",
+   "price": 340000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T01:28:45Z",
-   "url": "https://m.bunjang.co.kr/products/465761037",
-   "favorites": 7,
+   "updated_at": "2027-01-01T19:38:06Z",
+   "url": "https://m.bunjang.co.kr/products/466452569",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466356401,
+   "title": "게인워드 그래픽카드 RTX 3060",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T11:09:38Z",
+   "url": "https://m.bunjang.co.kr/products/466356401",
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -44,9 +55,20 @@
    "title": "갤럭시 화이트 RTX3060 12G 그래픽카드 팝니다",
    "price": 370000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T09:03:36Z",
+   "updated_at": "2027-01-01T00:38:05Z",
    "url": "https://m.bunjang.co.kr/products/465785318",
-   "favorites": 6,
+   "favorites": 12,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 465761037,
+   "title": "RTX2070SUPER ( RTX3060 보다 성능좋음) 그래픽카드 팝니다",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T01:28:45Z",
+   "url": "https://m.bunjang.co.kr/products/465761037",
+   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -57,7 +79,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T04:42:13Z",
    "url": "https://m.bunjang.co.kr/products/465705996",
-   "favorites": 4,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -79,7 +101,7 @@
    "status": "SELLING",
    "updated_at": "2026-04-18T06:36:24Z",
    "url": "https://m.bunjang.co.kr/products/402399773",
-   "favorites": 6,
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -106,5 +128,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:40:57+09:00"
+ "collected_at": "2027-01-02T05:41:54+09:00"
 }

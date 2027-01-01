@@ -5,21 +5,21 @@
   "애플워치 시리즈 5"
  ],
  "search_totals": {
-  "애플워치 5": 804,
-  "애플워치 시리즈 5": 49
+  "애플워치 5": 810,
+  "애플워치 시리즈 5": 52
  },
- "fetched": 169,
- "unique": 147,
+ "fetched": 172,
+ "unique": 151,
  "kept": 13,
  "used_for_stats": 13,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 134,
+ "dropped": 138,
  "stats": {
   "count": 12,
   "count_before_iqr": 13,
-  "median": 79500,
-  "mean": 79250,
+  "median": 67500,
+  "mean": 76750,
   "p25": 52250,
   "p75": 97500,
   "min": 48000,
@@ -27,22 +27,11 @@
  },
  "listings": [
   {
-   "pid": 464365634,
-   "title": "애플워치 시리즈 5 44mm 스페이스그레이",
-   "price": 89000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T17:22:19Z",
-   "url": "https://m.bunjang.co.kr/products/464365634",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
    "pid": 459283230,
    "title": "애플워치5 44mm 배터리77% 나이키 실버 gps wifi 급처 애플워치 5세대",
    "price": 70000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T23:54:46Z",
+   "updated_at": "2027-01-01T10:31:17Z",
    "url": "https://m.bunjang.co.kr/products/459283230",
    "favorites": 3,
    "tags": [
@@ -54,11 +43,22 @@
   {
    "pid": 465295085,
    "title": "애플워치 시리즈5 44mm  + 스트랩 + 케이스 팝니다",
-   "price": 90000,
+   "price": 60000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T01:28:15Z",
+   "updated_at": "2027-01-01T03:34:37Z",
    "url": "https://m.bunjang.co.kr/products/465295085",
    "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 464365634,
+   "title": "애플워치 시리즈 5 44mm 스페이스그레이",
+   "price": 89000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T17:22:19Z",
+   "url": "https://m.bunjang.co.kr/products/464365634",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -177,5 +177,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

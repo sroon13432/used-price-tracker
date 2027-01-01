@@ -7,20 +7,20 @@
  ],
  "search_totals": {
   "RTX 4080": 443,
-  "4080 그래픽카드": 4,
+  "4080 그래픽카드": 6,
   "지포스 4080": 4
  },
- "fetched": 115,
- "unique": 108,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 123,
+ "unique": 115,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 106,
+ "dropped": 111,
  "stats": {
-  "count": 2,
-  "median": 1725000,
-  "mean": 1725000,
+  "count": 4,
+  "median": 1675000,
+  "mean": 1700000,
   "p25": 1650000,
   "p75": 1800000,
   "min": 1650000,
@@ -29,13 +29,38 @@
  },
  "listings": [
   {
+   "pid": 466303118,
+   "title": "NVIDIA RTX 4080fe 풀박스",
+   "price": 1700000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T13:29:06Z",
+   "url": "https://m.bunjang.co.kr/products/466303118",
+   "favorites": 2,
+   "tags": [
+    "풀박스",
+    "박스있음"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 466368981,
+   "title": "[인천] GALAX RTX 4080 16GB 그래픽카드",
+   "price": 1650000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T11:52:27Z",
+   "url": "https://m.bunjang.co.kr/products/466368981",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 466114288,
    "title": "RTX4080",
    "price": 1650000,
    "status": "SELLING",
    "updated_at": "2026-12-31T12:08:33Z",
    "url": "https://m.bunjang.co.kr/products/466114288",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -51,5 +76,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:40:57+09:00"
+ "collected_at": "2027-01-02T05:41:54+09:00"
 }

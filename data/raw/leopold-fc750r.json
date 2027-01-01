@@ -8,28 +8,39 @@
  },
  "fetched": 43,
  "unique": 43,
- "kept": 37,
- "used_for_stats": 36,
+ "kept": 38,
+ "used_for_stats": 37,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 6,
+ "dropped": 5,
  "stats": {
-  "count": 36,
-  "count_before_iqr": 36,
-  "median": 67500,
-  "mean": 78775,
+  "count": 37,
+  "count_before_iqr": 37,
+  "median": 70000,
+  "mean": 79078,
   "p25": 50000,
-  "p75": 106675,
+  "p75": 104450,
   "min": 45000,
   "max": 158900
  },
  "listings": [
   {
+   "pid": 466425587,
+   "title": "레오폴드 FC750RBT 에버그린 저소음 적축",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T15:08:08Z",
+   "url": "https://m.bunjang.co.kr/products/466425587",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 417466585,
    "title": "레오폴드 FC750R OE 한글 청축 + 맞춤 제작 코일 USB 케이블",
    "price": 50000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T03:26:33Z",
+   "updated_at": "2027-01-01T03:56:24Z",
    "url": "https://m.bunjang.co.kr/products/417466585",
    "favorites": 8,
    "tags": [],
@@ -143,7 +154,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-14T05:03:43Z",
    "url": "https://m.bunjang.co.kr/products/460636981",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -439,5 +450,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:31:54+09:00"
+ "collected_at": "2027-01-02T06:36:13+09:00"
 }

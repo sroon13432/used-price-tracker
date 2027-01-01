@@ -5,27 +5,38 @@
   "보스 카타나 기타앰프"
  ],
  "search_totals": {
-  "보스 카타나": 11,
-  "보스 카타나 기타앰프": 2
+  "보스 카타나": 12,
+  "보스 카타나 기타앰프": 3
  },
- "fetched": 13,
- "unique": 11,
- "kept": 3,
- "used_for_stats": 3,
+ "fetched": 15,
+ "unique": 12,
+ "kept": 4,
+ "used_for_stats": 4,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 8,
  "stats": {
-  "count": 3,
-  "median": 160000,
-  "mean": 236667,
-  "p25": 150000,
+  "count": 4,
+  "median": 155000,
+  "mean": 200000,
+  "p25": 90000,
   "p75": 400000,
-  "min": 150000,
+  "min": 90000,
   "max": 400000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466436962,
+   "title": "보스 카타나 미니",
+   "price": 90000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T16:06:50Z",
+   "url": "https://m.bunjang.co.kr/products/466436962",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 428636798,
    "title": "사운드블라스터 X 카타나 DOLBY 서브우퍼 게이밍 스피커 Katana 헤드셋 소니 보스",
@@ -60,5 +71,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:31:54+09:00"
+ "collected_at": "2027-01-02T06:31:43+09:00"
 }

@@ -5,35 +5,57 @@
   "3600 CPU"
  ],
  "search_totals": {
-  "라이젠 3600": 223,
-  "3600 CPU": 16
+  "라이젠 3600": 231,
+  "3600 CPU": 18
  },
- "fetched": 136,
- "unique": 60,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 138,
+ "unique": 55,
+ "kept": 8,
+ "used_for_stats": 8,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 54,
+ "dropped": 47,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 74500,
-  "mean": 74333,
-  "p25": 71500,
-  "p75": 76250,
-  "min": 70000,
-  "max": 80000
+  "count": 7,
+  "count_before_iqr": 8,
+  "median": 72000,
+  "mean": 70857,
+  "p25": 67000,
+  "p75": 75000,
+  "min": 63000,
+  "max": 75000
  },
  "listings": [
   {
-   "pid": 414788757,
-   "title": "AMD 라이젠5 3600 (마티스)",
-   "price": 80000,
+   "pid": 466441211,
+   "title": "AMD 라이젠 5 3600 CPU",
+   "price": 63000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T05:04:02Z",
-   "url": "https://m.bunjang.co.kr/products/414788757",
-   "favorites": 2,
+   "updated_at": "2027-01-01T16:39:32Z",
+   "url": "https://m.bunjang.co.kr/products/466441211",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466332689,
+   "title": "라이젠5 3600 기가바이트 B550M AORUS ELITE CPU 보드 세트",
+   "price": 149000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T09:41:34Z",
+   "url": "https://m.bunjang.co.kr/products/466332689",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 431137502,
+   "title": "라이젠5 3600",
+   "price": 67000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T04:07:05Z",
+   "url": "https://m.bunjang.co.kr/products/431137502",
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -96,5 +118,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:54:52+09:00"
+ "collected_at": "2027-01-02T05:55:30+09:00"
 }

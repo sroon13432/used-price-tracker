@@ -4,34 +4,45 @@
   "로에베 게이트"
  ],
  "search_totals": {
-  "로에베 게이트": 59
+  "로에베 게이트": 58
  },
- "fetched": 59,
- "unique": 57,
+ "fetched": 58,
+ "unique": 56,
  "kept": 39,
  "used_for_stats": 39,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 18,
+ "dropped": 17,
  "stats": {
   "count": 39,
   "count_before_iqr": 39,
   "median": 1000000,
-  "mean": 1046538,
+  "mean": 1041410,
   "p25": 720000,
-  "p75": 1400000,
+  "p75": 1300000,
   "min": 480000,
   "max": 1650000
  },
  "listings": [
   {
+   "pid": 392215030,
+   "title": "(정품) 로에베 게이트 소프트 카프스킨 자카드 미니_블랙",
+   "price": 1300000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T12:47:15Z",
+   "url": "https://m.bunjang.co.kr/products/392215030",
+   "favorites": 10,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 464697536,
    "title": "로에베 미니 게이트백",
-   "price": 1500000,
+   "price": 1300000,
    "status": "SELLING",
    "updated_at": "2026-12-28T04:57:48Z",
    "url": "https://m.bunjang.co.kr/products/464697536",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -43,17 +54,6 @@
    "updated_at": "2026-12-28T04:49:45Z",
    "url": "https://m.bunjang.co.kr/products/353826502",
    "favorites": 30,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 392215030,
-   "title": "(정품) 로에베 게이트 소프트 카프스킨 자카드 미니_블랙",
-   "price": 1300000,
-   "status": "SELLING",
-   "updated_at": "2026-12-28T01:19:33Z",
-   "url": "https://m.bunjang.co.kr/products/392215030",
-   "favorites": 10,
    "tags": [],
    "condition": "중고"
   },
@@ -75,7 +75,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-27T10:20:29Z",
    "url": "https://m.bunjang.co.kr/products/464913797",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -454,5 +454,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:50:27+09:00"
+ "collected_at": "2027-01-02T06:49:46+09:00"
 }

@@ -5,27 +5,38 @@
   "자전거 스마트 트레이너"
  ],
  "search_totals": {
-  "스마트 트레이너": 6,
+  "스마트 트레이너": 7,
   "자전거 스마트 트레이너": 1
  },
- "fetched": 7,
- "unique": 6,
- "kept": 2,
- "used_for_stats": 2,
+ "fetched": 8,
+ "unique": 7,
+ "kept": 3,
+ "used_for_stats": 3,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 2,
-  "median": 310000,
-  "mean": 310000,
-  "p25": 270000,
+  "count": 3,
+  "median": 270000,
+  "mean": 273333,
+  "p25": 200000,
   "p75": 350000,
-  "min": 270000,
+  "min": 200000,
   "max": 350000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466308505,
+   "title": "탁스 플러스 S 스마트 트레이너",
+   "price": 200000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T08:15:50Z",
+   "url": "https://m.bunjang.co.kr/products/466308505",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 465783027,
    "title": "와후 키커 3세대 스마트 트레이너",
@@ -33,7 +44,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T08:55:55Z",
    "url": "https://m.bunjang.co.kr/products/465783027",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -49,5 +60,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:45:48+09:00"
+ "collected_at": "2027-01-02T06:45:15+09:00"
 }

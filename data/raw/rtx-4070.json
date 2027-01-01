@@ -6,28 +6,39 @@
   "지포스 4070"
  ],
  "search_totals": {
-  "RTX 4070": 1226,
+  "RTX 4070": 1247,
   "4070 그래픽카드": 11,
   "지포스 4070": 12
  },
  "fetched": 143,
- "unique": 38,
- "kept": 1,
- "used_for_stats": 1,
+ "unique": 40,
+ "kept": 2,
+ "used_for_stats": 2,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 37,
+ "dropped": 38,
  "stats": {
-  "count": 1,
-  "median": 780000,
-  "mean": 780000,
-  "p25": 780000,
+  "count": 2,
+  "median": 765000,
+  "mean": 765000,
+  "p25": 750000,
   "p75": 780000,
-  "min": 780000,
+  "min": 750000,
   "max": 780000,
   "small_sample": true
  },
  "listings": [
+  {
+   "pid": 466423837,
+   "title": "갤럭시 RTX 4070 12GB 화이트",
+   "price": 750000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T15:01:23Z",
+   "url": "https://m.bunjang.co.kr/products/466423837",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 435323537,
    "title": "이엠텍 지포스 RTX 4070 Storm X Dual D6 12GB",
@@ -35,10 +46,10 @@
    "status": "SELLING",
    "updated_at": "2026-09-27T17:18:16Z",
    "url": "https://m.bunjang.co.kr/products/435323537",
-   "favorites": 12,
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:40:57+09:00"
+ "collected_at": "2027-01-02T05:41:54+09:00"
 }

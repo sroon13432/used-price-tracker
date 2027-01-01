@@ -8,26 +8,37 @@
  "search_totals": {
   "레노버 리전 고": 16,
   "Legion Go": 7,
-  "리전고": 109
+  "리전고": 108
  },
- "fetched": 132,
- "unique": 113,
- "kept": 17,
- "used_for_stats": 17,
+ "fetched": 131,
+ "unique": 112,
+ "kept": 18,
+ "used_for_stats": 18,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 96,
+ "dropped": 94,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 17,
+  "count": 18,
+  "count_before_iqr": 18,
   "median": 550000,
-  "mean": 600000,
-  "p25": 475000,
-  "p75": 725000,
+  "mean": 593333,
+  "p25": 472500,
+  "p75": 712500,
   "min": 250000,
   "max": 900000
  },
  "listings": [
+  {
+   "pid": 466202281,
+   "title": "리전고s z2go 스팀os 16/512",
+   "price": 480000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T00:37:43Z",
+   "url": "https://m.bunjang.co.kr/products/466202281",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 462539354,
    "title": "레노버 Legion Go S 512GB 스팀OS 화이트 판매합니다 (S급)",
@@ -134,7 +145,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-21T11:41:42Z",
    "url": "https://m.bunjang.co.kr/products/425091936",
-   "favorites": 23,
+   "favorites": 24,
    "tags": [],
    "condition": "중고"
   },
@@ -219,5 +230,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:50:18+09:00"
+ "collected_at": "2027-01-02T05:55:30+09:00"
 }

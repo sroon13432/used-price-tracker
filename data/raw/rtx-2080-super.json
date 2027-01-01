@@ -5,23 +5,23 @@
   "RTX 2080 SUPER 8GB"
  ],
  "search_totals": {
-  "RTX 2080 SUPER": 12,
-  "RTX 2080 SUPER 8GB": 3
+  "RTX 2080 SUPER": 13,
+  "RTX 2080 SUPER 8GB": 4
  },
- "fetched": 15,
- "unique": 12,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 17,
+ "unique": 13,
+ "kept": 7,
+ "used_for_stats": 7,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 6,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 315000,
-  "mean": 315322,
-  "p25": 277196,
-  "p75": 359750,
+  "count": 7,
+  "count_before_iqr": 7,
+  "median": 310000,
+  "mean": 314561,
+  "p25": 292929,
+  "p75": 350000,
   "min": 230000,
   "max": 389000
  },
@@ -31,9 +31,20 @@
    "title": "RTX2080SUPER ( RTX3070 동급) / 갤럭시 RTX3050 8G 그래픽카드 팝니다",
    "price": 230000,
    "status": "SELLING",
-   "updated_at": "2026-12-30T11:14:42Z",
+   "updated_at": "2027-01-01T03:42:19Z",
    "url": "https://m.bunjang.co.kr/products/465760446",
-   "favorites": 3,
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462290615,
+   "title": "MSI RTX 2080 Super TRIO D6 8GB",
+   "price": 310000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T01:04:49Z",
+   "url": "https://m.bunjang.co.kr/products/462290615",
+   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -44,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T03:30:10Z",
    "url": "https://m.bunjang.co.kr/products/465687188",
-   "favorites": 1,
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -93,5 +104,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

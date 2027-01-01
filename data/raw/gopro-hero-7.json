@@ -5,53 +5,42 @@
   "고프로 히어로 7 블랙"
  ],
  "search_totals": {
-  "고프로 히어로7": 10,
-  "고프로 히어로 7 블랙": 5
+  "고프로 히어로7": 9,
+  "고프로 히어로 7 블랙": 4
  },
- "fetched": 15,
- "unique": 10,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 13,
+ "unique": 9,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 4,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
+  "count": 5,
   "median": 135000,
-  "mean": 133457,
-  "p25": 112935,
-  "p75": 153750,
+  "mean": 135548,
+  "p25": 97740,
+  "p75": 165000,
   "min": 97740,
-  "max": 165000
+  "max": 165000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 465551511,
-   "title": "고프로 히어로 7 블랙 (GoPro HERO7 Black)",
-   "price": 118000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T07:49:47Z",
-   "url": "https://m.bunjang.co.kr/products/465551511",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 448640820,
    "title": "고프로 히어로7 액션캠 구성품 포함",
    "price": 97740,
    "status": "SELLING",
-   "updated_at": "2026-12-27T05:19:40Z",
+   "updated_at": "2027-01-01T05:29:17Z",
    "url": "https://m.bunjang.co.kr/products/448640820",
-   "favorites": 6,
+   "favorites": 8,
    "tags": [],
    "condition": "중고"
   },
   {
    "pid": 459538052,
    "title": "고프로 히어로7 GoPro HERO7 BLACK + 마운트 케이스 풀세트 액션캠 + 삼성 EVO Plus 256GB microSD",
-   "price": 140000,
+   "price": 135000,
    "status": "SELLING",
    "updated_at": "2026-12-11T08:51:13Z",
    "url": "https://m.bunjang.co.kr/products/459538052",
@@ -95,5 +84,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:59:42+09:00"
+ "collected_at": "2027-01-02T06:58:49+09:00"
 }

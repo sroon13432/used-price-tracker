@@ -5,31 +5,53 @@
   "애플워치 시리즈 8"
  ],
  "search_totals": {
-  "애플워치 8": 575,
-  "애플워치 시리즈 8": 50
+  "애플워치 8": 576,
+  "애플워치 시리즈 8": 53
  },
- "fetched": 170,
- "unique": 153,
- "kept": 15,
- "used_for_stats": 13,
+ "fetched": 160,
+ "unique": 142,
+ "kept": 18,
+ "used_for_stats": 16,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 138,
+ "dropped": 124,
  "stats": {
-  "count": 12,
-  "count_before_iqr": 13,
-  "median": 165000,
-  "mean": 173583,
-  "p25": 132250,
-  "p75": 217250,
+  "count": 15,
+  "count_before_iqr": 16,
+  "median": 150000,
+  "mean": 164867,
+  "p25": 130000,
+  "p75": 209000,
   "min": 100000,
   "max": 270000
  },
  "listings": [
   {
+   "pid": 466403108,
+   "title": "애플워치 시리즈 8 스테인리스 + 밀레니즈 루프",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T13:44:22Z",
+   "url": "https://m.bunjang.co.kr/products/466403108",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466363395,
+   "title": "애플워치 시리즈 8 41mm 실버 GPS",
+   "price": 110000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T11:34:02Z",
+   "url": "https://m.bunjang.co.kr/products/466363395",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 459256969,
    "title": "애플워치 시리즈8 45mm 스테인리스 그레파이트 배터리 100% (미사용)",
-   "price": 300000,
+   "price": 270000,
    "status": "SELLING",
    "updated_at": "2026-12-31T15:19:35Z",
    "url": "https://m.bunjang.co.kr/products/459256969",
@@ -43,7 +65,7 @@
   {
    "pid": 466147168,
    "title": "애플워치 시리즈 8 41mm GPS + 셀룰러",
-   "price": 150000,
+   "price": 140000,
    "status": "SELLING",
    "updated_at": "2026-12-31T14:47:03Z",
    "url": "https://m.bunjang.co.kr/products/466147168",
@@ -69,7 +91,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-31T01:35:10Z",
    "url": "https://m.bunjang.co.kr/products/445685793",
-   "favorites": 1,
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -127,6 +149,19 @@
    "favorites": 1,
    "tags": [
     "풀박스"
+   ],
+   "condition": "중고"
+  },
+  {
+   "pid": 455465214,
+   "title": "애플워치 시리즈8 45mm 알루미늄 셀룰러 배터리성능 100%(36703)",
+   "price": 140000,
+   "status": "SELLING",
+   "updated_at": "2026-12-01T07:43:37Z",
+   "url": "https://m.bunjang.co.kr/products/455465214",
+   "favorites": 1,
+   "tags": [
+    "배터리효율"
    ],
    "condition": "중고"
   },
@@ -199,5 +234,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

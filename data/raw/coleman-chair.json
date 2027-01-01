@@ -5,38 +5,27 @@
   "콜맨 캠핑의자"
  ],
  "search_totals": {
-  "콜맨 체어": 26,
+  "콜맨 체어": 25,
   "콜맨 캠핑의자": 10
  },
- "fetched": 36,
- "unique": 24,
- "kept": 6,
- "used_for_stats": 6,
+ "fetched": 35,
+ "unique": 23,
+ "kept": 5,
+ "used_for_stats": 5,
  "excluded_new": 0,
  "excluded_variant": 0,
  "dropped": 18,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 6,
-  "median": 98000,
-  "mean": 94667,
-  "p25": 58000,
-  "p75": 120000,
-  "min": 52000,
-  "max": 150000
+  "count": 5,
+  "median": 100000,
+  "mean": 103200,
+  "p25": 60000,
+  "p75": 150000,
+  "min": 60000,
+  "max": 150000,
+  "small_sample": true
  },
  "listings": [
-  {
-   "pid": 465904015,
-   "title": "콜맨 x 카누 2way 캡틴체어",
-   "price": 52000,
-   "status": "SELLING",
-   "updated_at": "2026-12-30T16:00:13Z",
-   "url": "https://m.bunjang.co.kr/products/465904015",
-   "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
   {
    "pid": 462287879,
    "title": "콜맨 캠핑의자2개",
@@ -93,5 +82,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:50:27+09:00"
+ "collected_at": "2027-01-02T06:54:17+09:00"
 }

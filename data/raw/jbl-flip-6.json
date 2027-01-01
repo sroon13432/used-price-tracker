@@ -8,24 +8,24 @@
  "search_totals": {
   "JBL 플립 6": 51,
   "JBL Flip 6": 51,
-  "플립6": 2831
+  "플립6": 2929
  },
  "fetched": 222,
- "unique": 141,
+ "unique": 144,
  "kept": 42,
  "used_for_stats": 40,
  "excluded_new": 2,
  "excluded_variant": 0,
- "dropped": 99,
+ "dropped": 102,
  "stats": {
-  "count": 40,
+  "count": 39,
   "count_before_iqr": 40,
   "median": 70000,
-  "mean": 72050,
-  "p25": 61250,
-  "p75": 85000,
+  "mean": 70179,
+  "p25": 60000,
+  "p75": 80000,
   "min": 40000,
-  "max": 120000
+  "max": 100000
  },
  "listings": [
   {
@@ -46,7 +46,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-31T02:19:08Z",
    "url": "https://m.bunjang.co.kr/products/465936929",
-   "favorites": 0,
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -57,7 +57,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-30T14:01:12Z",
    "url": "https://m.bunjang.co.kr/products/465875932",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -111,7 +111,7 @@
   {
    "pid": 464663394,
    "title": "JBL 플립 6 팝니다",
-   "price": 90000,
+   "price": 80000,
    "status": "SELLING",
    "updated_at": "2026-12-26T13:20:07Z",
    "url": "https://m.bunjang.co.kr/products/464663394",
@@ -219,13 +219,13 @@
    "condition": "중고"
   },
   {
-   "pid": 455075869,
-   "title": "JBL 플립 6 블루투스 스피커 민트",
-   "price": 90000,
+   "pid": 455785790,
+   "title": "JBL 플립 6 휴대용 블루투스 스피커 블랙",
+   "price": 75000,
    "status": "SELLING",
-   "updated_at": "2026-11-29T08:14:54Z",
-   "url": "https://m.bunjang.co.kr/products/455075869",
-   "favorites": 4,
+   "updated_at": "2026-12-02T06:33:45Z",
+   "url": "https://m.bunjang.co.kr/products/455785790",
+   "favorites": 2,
    "tags": [],
    "condition": "중고"
   },
@@ -506,5 +506,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:59:29+09:00"
+ "collected_at": "2027-01-02T06:00:02+09:00"
 }

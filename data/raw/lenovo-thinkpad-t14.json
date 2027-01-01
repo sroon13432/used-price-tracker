@@ -5,27 +5,38 @@
   "레노버 씽크패드 T14"
  ],
  "search_totals": {
-  "씽크패드 T14": 42,
-  "레노버 씽크패드 T14": 39
+  "씽크패드 T14": 34,
+  "레노버 씽크패드 T14": 31
  },
- "fetched": 81,
- "unique": 42,
- "kept": 10,
- "used_for_stats": 10,
+ "fetched": 65,
+ "unique": 34,
+ "kept": 11,
+ "used_for_stats": 11,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 32,
+ "dropped": 23,
  "stats": {
   "count": 10,
-  "count_before_iqr": 10,
-  "median": 485000,
-  "mean": 456500,
-  "p25": 421250,
-  "p75": 500000,
-  "min": 320000,
-  "max": 520000
+  "count_before_iqr": 11,
+  "median": 500000,
+  "mean": 478400,
+  "p25": 430000,
+  "p75": 505000,
+  "min": 395000,
+  "max": 539000
  },
  "listings": [
+  {
+   "pid": 466318243,
+   "title": "i7 11세대 지포스 T14 gen2 레노버 씽크패드 노트북",
+   "price": 539000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T08:48:53Z",
+   "url": "https://m.bunjang.co.kr/products/466318243",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 452020146,
    "title": "레노버 ThinkPad T14 Gen 2i i5 11세대 16GB SSD 256GB",
@@ -137,5 +148,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

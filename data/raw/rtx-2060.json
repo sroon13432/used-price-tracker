@@ -5,27 +5,60 @@
   "RTX 2060 6GB"
  ],
  "search_totals": {
-  "RTX 2060": 718,
-  "RTX 2060 6GB": 29
+  "RTX 2060": 741,
+  "RTX 2060 6GB": 32
  },
- "fetched": 149,
- "unique": 73,
- "kept": 7,
- "used_for_stats": 7,
+ "fetched": 152,
+ "unique": 70,
+ "kept": 10,
+ "used_for_stats": 10,
  "excluded_new": 0,
  "excluded_variant": 0,
- "dropped": 66,
+ "dropped": 60,
  "stats": {
-  "count": 6,
-  "count_before_iqr": 7,
-  "median": 207500,
+  "count": 9,
+  "count_before_iqr": 10,
+  "median": 209000,
   "mean": 205667,
-  "p25": 189750,
-  "p75": 217500,
+  "p25": 194000,
+  "p75": 212500,
   "min": 189000,
   "max": 225000
  },
  "listings": [
+  {
+   "pid": 466377250,
+   "title": "ASUS DUAL RTX 2060 O6G EVO",
+   "price": 209000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T12:18:58Z",
+   "url": "https://m.bunjang.co.kr/products/466377250",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 345590136,
+   "title": "RTX2060 MSI 6GB 트윈프로저",
+   "price": 210000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T04:17:20Z",
+   "url": "https://m.bunjang.co.kr/products/345590136",
+   "favorites": 9,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 466192915,
+   "title": "갤럭시 그래픽카드 지포스 RTX2060 6GB",
+   "price": 198000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T03:11:34Z",
+   "url": "https://m.bunjang.co.kr/products/466192915",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 460123353,
    "title": "ZOTAC RTX 2060 6GB 그래픽카드",
@@ -44,7 +77,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T04:12:41Z",
    "url": "https://m.bunjang.co.kr/products/465099540",
-   "favorites": 3,
+   "favorites": 5,
    "tags": [],
    "condition": "중고"
   },
@@ -55,7 +88,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-13T10:01:06Z",
    "url": "https://m.bunjang.co.kr/products/460315508",
-   "favorites": 3,
+   "favorites": 4,
    "tags": [],
    "condition": "중고"
   },
@@ -104,5 +137,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:08:44+09:00"
+ "collected_at": "2027-01-02T06:09:04+09:00"
 }

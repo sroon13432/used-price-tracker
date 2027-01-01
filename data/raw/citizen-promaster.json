@@ -4,36 +4,60 @@
   "시티즌 프로마스터"
  ],
  "search_totals": {
-  "시티즌 프로마스터": 32
+  "시티즌 프로마스터": 31
  },
- "fetched": 32,
- "unique": 32,
- "kept": 22,
- "used_for_stats": 20,
+ "fetched": 31,
+ "unique": 31,
+ "kept": 21,
+ "used_for_stats": 19,
  "excluded_new": 2,
  "excluded_variant": 0,
  "dropped": 10,
  "stats": {
-  "count": 20,
-  "count_before_iqr": 20,
-  "median": 307500,
-  "mean": 307610,
-  "p25": 231250,
-  "p75": 382425,
+  "count": 19,
+  "count_before_iqr": 19,
+  "median": 295000,
+  "mean": 299142,
+  "p25": 230000,
+  "p75": 359700,
   "min": 140000,
   "max": 469000
  },
  "listings": [
   {
-   "pid": 175007201,
-   "title": "시티즌 프로마스터 C300",
-   "price": 235000,
+   "pid": 394103152,
+   "title": "시티즌 에코드라이브 프로마스터 다이버워치 CA0711-80H",
+   "price": 220000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T20:43:47Z",
-   "url": "https://m.bunjang.co.kr/products/175007201",
-   "favorites": 51,
+   "updated_at": "2027-01-01T21:43:51Z",
+   "url": "https://m.bunjang.co.kr/products/394103152",
+   "favorites": 43,
    "tags": [],
    "condition": "중고"
+  },
+  {
+   "pid": 450065494,
+   "title": "최종)시티즌 프로마스터 ny2300 시계",
+   "price": 230000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T23:55:20Z",
+   "url": "https://m.bunjang.co.kr/products/450065494",
+   "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 448926755,
+   "title": "[새상품] 시티즌 프로마스터 다이버시계",
+   "price": 350000,
+   "status": "SELLING",
+   "updated_at": "2026-12-31T23:16:31Z",
+   "url": "https://m.bunjang.co.kr/products/448926755",
+   "favorites": 14,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
   },
   {
    "pid": 195427243,
@@ -47,13 +71,13 @@
    "condition": "중고"
   },
   {
-   "pid": 394103152,
-   "title": "시티즌 에코드라이브 프로마스터 다이버워치 CA0711-80H",
-   "price": 220000,
+   "pid": 175007201,
+   "title": "시티즌 프로마스터 C300",
+   "price": 235000,
    "status": "SELLING",
-   "updated_at": "2026-12-31T15:10:31Z",
-   "url": "https://m.bunjang.co.kr/products/394103152",
-   "favorites": 42,
+   "updated_at": "2026-12-31T20:43:47Z",
+   "url": "https://m.bunjang.co.kr/products/175007201",
+   "favorites": 51,
    "tags": [],
    "condition": "중고"
   },
@@ -65,44 +89,6 @@
    "updated_at": "2026-12-31T14:36:37Z",
    "url": "https://m.bunjang.co.kr/products/398728562",
    "favorites": 69,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 466141923,
-   "title": "시티즌 pmd56+프로마스터 파우치백(S급) 26.09 스탬핑 풀박스",
-   "price": 468500,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T14:17:16Z",
-   "url": "https://m.bunjang.co.kr/products/466141923",
-   "favorites": 2,
-   "tags": [
-    "풀박스",
-    "박스있음"
-   ],
-   "condition": "중고"
-  },
-  {
-   "pid": 448926755,
-   "title": "[새상품] 시티즌 프로마스터 다이버시계",
-   "price": 350000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T04:55:48Z",
-   "url": "https://m.bunjang.co.kr/products/448926755",
-   "favorites": 13,
-   "tags": [
-    "미개봉/새것"
-   ],
-   "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 450065494,
-   "title": "최종)시티즌 프로마스터 ny2300 시계",
-   "price": 230000,
-   "status": "SELLING",
-   "updated_at": "2026-12-29T23:01:03Z",
-   "url": "https://m.bunjang.co.kr/products/450065494",
-   "favorites": 11,
    "tags": [],
    "condition": "중고"
   },
@@ -236,7 +222,7 @@
    "status": "SELLING",
    "updated_at": "2026-08-30T02:17:57Z",
    "url": "https://m.bunjang.co.kr/products/427211905",
-   "favorites": 24,
+   "favorites": 25,
    "tags": [],
    "condition": "중고"
   },
@@ -258,7 +244,7 @@
    "status": "SELLING",
    "updated_at": "2026-07-16T11:58:59Z",
    "url": "https://m.bunjang.co.kr/products/415605687",
-   "favorites": 11,
+   "favorites": 12,
    "tags": [],
    "condition": "중고"
   },
@@ -276,5 +262,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:50:27+09:00"
+ "collected_at": "2027-01-02T06:49:46+09:00"
 }

@@ -8,24 +8,46 @@
   "에어 트레이너": 209,
   "나이키 에어 트레이너": 199
  },
- "fetched": 214,
- "unique": 113,
- "kept": 59,
- "used_for_stats": 52,
+ "fetched": 240,
+ "unique": 128,
+ "kept": 63,
+ "used_for_stats": 56,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 54,
+ "dropped": 65,
  "stats": {
-  "count": 52,
-  "count_before_iqr": 52,
+  "count": 56,
+  "count_before_iqr": 56,
   "median": 100000,
-  "mean": 109786,
+  "mean": 111153,
   "p25": 71250,
   "p75": 150000,
   "min": 40000,
-  "max": 200000
+  "max": 214000
  },
  "listings": [
+  {
+   "pid": 445722024,
+   "title": "나이키 에어 트레이너",
+   "price": 44320,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T17:06:15Z",
+   "url": "https://m.bunjang.co.kr/products/445722024",
+   "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 207087661,
+   "title": "[255] 나이키x트래비스 스캇 점프맨 에어 트레이너 1 아키오 브라운",
+   "price": 214000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T13:49:28Z",
+   "url": "https://m.bunjang.co.kr/products/207087661",
+   "favorites": 5,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 347461278,
    "title": "<275>트래비스 스캇 나이키 에어 트레이너 1 더스티 세이지",
@@ -45,17 +67,6 @@
    "updated_at": "2026-12-31T07:46:52Z",
    "url": "https://m.bunjang.co.kr/products/405904088",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 445722024,
-   "title": "나이키 에어 트레이너",
-   "price": 44320,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T03:51:35Z",
-   "url": "https://m.bunjang.co.kr/products/445722024",
-   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -479,6 +490,19 @@
    "condition": "미개봉/새제품"
   },
   {
+   "pid": 302108960,
+   "title": "(정품)스캇 에어트레이너 1 260 (급처)",
+   "price": 101740,
+   "status": "SELLING",
+   "updated_at": "2026-06-23T01:20:53Z",
+   "url": "https://m.bunjang.co.kr/products/302108960",
+   "favorites": 2,
+   "tags": [
+    "급처"
+   ],
+   "condition": "중고"
+  },
+  {
    "pid": 411903690,
    "title": "나이키 x 트래비스 스캇 에어 트레이너 1 아키오 브라운 앤 러스트 핑크",
    "price": 60000,
@@ -508,6 +532,17 @@
    "updated_at": "2026-05-21T05:13:07Z",
    "url": "https://m.bunjang.co.kr/products/358040744",
    "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 287933780,
+   "title": "[정품] 나이키 에어 트레이너3 메디신볼 메디슨볼",
+   "price": 150000,
+   "status": "SELLING",
+   "updated_at": "2026-05-19T01:54:48Z",
+   "url": "https://m.bunjang.co.kr/products/287933780",
+   "favorites": 7,
    "tags": [],
    "condition": "중고"
   },
@@ -576,6 +611,17 @@
    "updated_at": "2026-04-26T09:25:17Z",
    "url": "https://m.bunjang.co.kr/products/404148400",
    "favorites": 1,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 289486596,
+   "title": "나이키 에어 트레이너 빅터크루즈 스니커즈",
+   "price": 50000,
+   "status": "SELLING",
+   "updated_at": "2026-04-09T01:18:32Z",
+   "url": "https://m.bunjang.co.kr/products/289486596",
+   "favorites": 0,
    "tags": [],
    "condition": "중고"
   },
@@ -690,5 +736,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:45:48+09:00"
+ "collected_at": "2027-01-02T06:49:46+09:00"
 }

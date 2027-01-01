@@ -5,27 +5,38 @@
   "배드민턴 라켓 가방"
  ],
  "search_totals": {
-  "배드민턴 가방": 352,
+  "배드민턴 가방": 353,
   "배드민턴 라켓 가방": 80
  },
- "fetched": 187,
- "unique": 154,
- "kept": 41,
- "used_for_stats": 35,
- "excluded_new": 6,
+ "fetched": 200,
+ "unique": 162,
+ "kept": 44,
+ "used_for_stats": 37,
+ "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 113,
+ "dropped": 118,
  "stats": {
-  "count": 35,
-  "count_before_iqr": 35,
-  "median": 64000,
-  "mean": 64429,
+  "count": 37,
+  "count_before_iqr": 37,
+  "median": 60000,
+  "mean": 63568,
   "p25": 50000,
-  "p75": 80000,
+  "p75": 76000,
   "min": 40000,
   "max": 100000
  },
  "listings": [
+  {
+   "pid": 408203054,
+   "title": "KBB 2단 토너먼트 배드민턴 가방",
+   "price": 55000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T13:55:07Z",
+   "url": "https://m.bunjang.co.kr/products/408203054",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 466019424,
    "title": "배드민턴 가방",
@@ -435,6 +446,19 @@
    "condition": "중고"
   },
   {
+   "pid": 435929845,
+   "title": "프리미크 배드민턴 가방 새상품",
+   "price": 45000,
+   "status": "SELLING",
+   "updated_at": "2026-10-14T01:14:30Z",
+   "url": "https://m.bunjang.co.kr/products/435929845",
+   "favorites": 4,
+   "tags": [
+    "미개봉/새것"
+   ],
+   "condition": "미개봉/새제품"
+  },
+  {
    "pid": 439622956,
    "title": "라인업 배드민턴 가방",
    "price": 90000,
@@ -453,6 +477,17 @@
    "updated_at": "2026-09-22T12:44:30Z",
    "url": "https://m.bunjang.co.kr/products/167942613",
    "favorites": 11,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 433418552,
+   "title": "라이더 배드민턴 가방",
+   "price": 42000,
+   "status": "SELLING",
+   "updated_at": "2026-09-20T13:21:37Z",
+   "url": "https://m.bunjang.co.kr/products/433418552",
+   "favorites": 1,
    "tags": [],
    "condition": "중고"
   },
@@ -492,5 +527,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:59:42+09:00"
+ "collected_at": "2027-01-02T06:58:49+09:00"
 }

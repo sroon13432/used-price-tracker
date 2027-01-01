@@ -5,27 +5,49 @@
   "RX 580 8GB"
  ],
  "search_totals": {
-  "RX 580": 49,
-  "RX 580 8GB": 12
+  "RX 580": 53,
+  "RX 580 8GB": 15
  },
- "fetched": 61,
- "unique": 49,
- "kept": 19,
- "used_for_stats": 18,
+ "fetched": 68,
+ "unique": 53,
+ "kept": 21,
+ "used_for_stats": 20,
  "excluded_new": 1,
  "excluded_variant": 0,
- "dropped": 30,
+ "dropped": 32,
  "stats": {
-  "count": 17,
-  "count_before_iqr": 18,
-  "median": 89900,
-  "mean": 86347,
-  "p25": 80000,
-  "p75": 98000,
-  "min": 60000,
+  "count": 20,
+  "count_before_iqr": 20,
+  "median": 88950,
+  "mean": 83390,
+  "p25": 72500,
+  "p75": 97000,
+  "min": 40000,
   "max": 100000
  },
  "listings": [
+  {
+   "pid": 466434708,
+   "title": "[중고] 파워컬러 라데온 RX 580 Red Devil 8GB GDDR5 그래픽카드",
+   "price": 94000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T15:53:24Z",
+   "url": "https://m.bunjang.co.kr/products/466434708",
+   "favorites": 0,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 462084058,
+   "title": "사파이어 라데온 RX 580 니트로 4gb",
+   "price": 80000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T02:37:47Z",
+   "url": "https://m.bunjang.co.kr/products/462084058",
+   "favorites": 2,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 464526742,
    "title": "ASRock rx580 8gb 팬텀 게이밍 그래픽카드",
@@ -33,7 +55,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-31T08:45:57Z",
    "url": "https://m.bunjang.co.kr/products/464526742",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -49,17 +71,6 @@
     "미개봉/새것"
    ],
    "condition": "미개봉/새제품"
-  },
-  {
-   "pid": 462084058,
-   "title": "사파이어 라데온 RX 580 니트로 4gb",
-   "price": 80000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T02:26:18Z",
-   "url": "https://m.bunjang.co.kr/products/462084058",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
   },
   {
    "pid": 464650893,
@@ -114,7 +125,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-21T00:28:10Z",
    "url": "https://m.bunjang.co.kr/products/463082661",
-   "favorites": 5,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -126,6 +137,17 @@
    "updated_at": "2026-12-20T16:13:36Z",
    "url": "https://m.bunjang.co.kr/products/463026866",
    "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 437306011,
+   "title": "깔끔한 HIS RX580 4gb IceQ X2 그래픽카드 전주시",
+   "price": 65900,
+   "status": "SELLING",
+   "updated_at": "2026-12-19T02:03:02Z",
+   "url": "https://m.bunjang.co.kr/products/437306011",
+   "favorites": 16,
    "tags": [],
    "condition": "중고"
   },
@@ -240,5 +262,5 @@
    "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T06:36:32+09:00"
+ "collected_at": "2027-01-02T06:36:13+09:00"
 }

@@ -8,26 +8,48 @@
  "search_totals": {
   "LG 스타일러": 114,
   "엘지 스타일러": 114,
-  "스타일러 의류관리기": 17
+  "스타일러 의류관리기": 18
  },
- "fetched": 231,
- "unique": 119,
+ "fetched": 246,
+ "unique": 125,
  "kept": 76,
  "used_for_stats": 69,
  "excluded_new": 7,
  "excluded_variant": 0,
- "dropped": 43,
+ "dropped": 49,
  "stats": {
-  "count": 66,
+  "count": 68,
   "count_before_iqr": 69,
   "median": 650000,
-  "mean": 678924,
-  "p25": 495000,
-  "p75": 800000,
+  "mean": 715574,
+  "p25": 500000,
+  "p75": 875000,
   "min": 200000,
-  "max": 1300000
+  "max": 1500000
  },
  "listings": [
+  {
+   "pid": 462831254,
+   "title": "LG 오브제 스타일러 베이지 S5BBPU",
+   "price": 650000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T12:34:12Z",
+   "url": "https://m.bunjang.co.kr/products/462831254",
+   "favorites": 3,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
+   "pid": 386461019,
+   "title": "엘지 스타일러 3벌 10대 팝니다",
+   "price": 400000,
+   "status": "SELLING",
+   "updated_at": "2027-01-01T02:30:33Z",
+   "url": "https://m.bunjang.co.kr/products/386461019",
+   "favorites": 16,
+   "tags": [],
+   "condition": "중고"
+  },
   {
    "pid": 178577333,
    "title": "LG트롬 스타일러 5구 (S5MB)",
@@ -47,17 +69,6 @@
    "updated_at": "2026-12-31T07:26:30Z",
    "url": "https://m.bunjang.co.kr/products/466043297",
    "favorites": 0,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 386461019,
-   "title": "엘지 스타일러 3벌 10대 팝니다",
-   "price": 400000,
-   "status": "SELLING",
-   "updated_at": "2026-12-31T01:18:16Z",
-   "url": "https://m.bunjang.co.kr/products/386461019",
-   "favorites": 15,
    "tags": [],
    "condition": "중고"
   },
@@ -112,7 +123,7 @@
    "status": "SELLING",
    "updated_at": "2026-12-28T15:34:56Z",
    "url": "https://m.bunjang.co.kr/products/465293311",
-   "favorites": 2,
+   "favorites": 3,
    "tags": [],
    "condition": "중고"
   },
@@ -123,17 +134,6 @@
    "status": "SELLING",
    "updated_at": "2026-12-26T20:00:10Z",
    "url": "https://m.bunjang.co.kr/products/460648122",
-   "favorites": 2,
-   "tags": [],
-   "condition": "중고"
-  },
-  {
-   "pid": 462831254,
-   "title": "LG 오브제 스타일러 베이지 S5BBPU",
-   "price": 650000,
-   "status": "SELLING",
-   "updated_at": "2026-12-26T05:16:42Z",
-   "url": "https://m.bunjang.co.kr/products/462831254",
    "favorites": 2,
    "tags": [],
    "condition": "중고"
@@ -740,7 +740,7 @@
    "status": "SELLING",
    "updated_at": "2026-03-12T03:03:06Z",
    "url": "https://m.bunjang.co.kr/products/394687156",
-   "favorites": 7,
+   "favorites": 6,
    "tags": [],
    "condition": "중고"
   },
@@ -848,6 +848,17 @@
    "condition": "중고"
   },
   {
+   "pid": 284835487,
+   "title": "LG전자 오브제컬렉션 올 뉴 스타일러 SC5GMR80H",
+   "price": 1500000,
+   "status": "SELLING",
+   "updated_at": "2026-01-16T01:35:22Z",
+   "url": "https://m.bunjang.co.kr/products/284835487",
+   "favorites": 6,
+   "tags": [],
+   "condition": "중고"
+  },
+  {
    "pid": 381483214,
    "title": "LG 오브제컬렉션 스타일러 5벌 S5GFO 미스트그린 (21년식, 상태 최상)",
    "price": 690000,
@@ -868,18 +879,7 @@
    "favorites": 4,
    "tags": [],
    "condition": "중고"
-  },
-  {
-   "pid": 379482062,
-   "title": "LG 스타일러",
-   "price": 550000,
-   "status": "SELLING",
-   "updated_at": "2025-12-31T21:09:28Z",
-   "url": "https://m.bunjang.co.kr/products/379482062",
-   "favorites": 1,
-   "tags": [],
-   "condition": "중고"
   }
  ],
- "collected_at": "2027-01-01T05:59:29+09:00"
+ "collected_at": "2027-01-02T06:00:02+09:00"
 }
